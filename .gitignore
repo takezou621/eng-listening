@@ -50,3 +50,7 @@ expo-env.d.ts
 
 # Python
 __pycache__/
+
+# 生成物 (expo prebuild の Watch アイコン / asc-submit のローカル実行ジャーナル)
+/targets/watch/Assets.xcassets/
+/.asc-submit/
