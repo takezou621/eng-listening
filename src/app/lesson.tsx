@@ -547,6 +547,64 @@ function LessonPlayerScreen({
     statusRef.current = status;
   }, [status]);
 
+  const playedSecondsRef = useRef(0);
+  const sessionTotalSecondsRef = useRef(0);
+  const lastPlaybackTRef = useRef(0);
+  const playedDateRef = useRef<string>(localDateStr());
+  // 再生時間記録 (1秒以上の進行のみ蓄積)
+  useEffect(() => {
+    if (status.playing && status.currentTime > lastPlaybackTRef.current && status.currentTime - lastPlaybackTRef.current < 2) {
+      playedSecondsRef.current += status.currentTime - lastPlaybackTRef.current;
+      sessionTotalSecondsRef.current += status.currentTime - lastPlaybackTRef.current;
+    }
+    lastPlaybackTRef.current = status.currentTime;
+    const today = localDateStr();
+    if (today !== playedDateRef.current) {
+      if (playedSecondsRef.current >= 1) {
+        addStudySeconds(lesson.id, playedSecondsRef.current, playedDateRef.current);
+        playedSecondsRef.current = 0;
+      }
+      playedDateRef.current = today;
+    }
+  }, [status.currentTime, status.playing, lesson.id]);
+
+  useEffect(() => {
+    if (playedSecondsRef.current >= 1) {
+      addStudySeconds(lesson.id, playedSecondsRef.current, playedDateRef.current);
+      playedSecondsRef.current = 0;
+    }
+  }, [status.playing, status.didJustFinish, lesson.id]);
+
+  useEffect(() => {
+    return () => {
+      if (playedSecondsRef.current >= 1) {
+        addStudySeconds(lesson.id, playedSecondsRef.current, playedDateRef.current);
+        playedSecondsRef.current = 0;
+      }
+    };
+  }, [lesson.id]);
+
+  // レッスン完了直後のミニ聞き分けクイズ / 完了サマリの表示 (初回 1 回だけ)
+  const presentCompletion = () => {
+    if (summaryShownRef.current) return;
+    summaryShownRef.current = true;
+    setSummarySeconds(Math.round(sessionTotalSecondsRef.current));
+    // デモ時はクイズを出さず従来どおり。0 問なら完了サマリへフォールバック
+    const questions = demoParam ? [] : buildLessonQuiz(lesson, weakSentences);
+    if (questions.length > 0) {
+      setQuizQuestions(questions);
+      setQuizRun((n) => n + 1);
+      setShowQuiz(true);
+      logEvent('lesson_quiz_shown', { lessonId: lesson.id, questionCount: questions.length });
+    } else {
+      setShowSummary(true);
+    }
+  };
+  // 完了済みで、完了表示がまだのときだけ表示する (お手本区間再生 → 録音/聞き比べの後用)
+  const presentCompletionIfDone = () => {
+    if (completedRef.current) presentCompletion();
+  };
+
   // --- シャドーイング録音・連続聞き比べ状態 ---
   const [recordingSentence, setRecordingSentence] = useState<number | null>(null);
   const [recorderStatus, setRecorderStatus] = useState<RecordingStatus | null>(null);
@@ -640,62 +698,6 @@ function LessonPlayerScreen({
     }
   };
 
-  const startRecording = async (sentenceIndex: number) => {
-    if (recordingSentence !== null) return;
-    // 非同期の権限・音声モード設定の待機中にモード切替やキャンセルが入ったら
-    // 録音を開始しない (世代トークンで検証する)
-    const gen = recordGenRef.current;
-    player.pause();
-    userAudioRef.current?.pause();
-    const permission = await requestRecordingPermissionsAsync();
-    if (recordGenRef.current !== gen) return;
-    if (!permission.granted) {
-      setMicDenied(true);
-      append('マイク権限が拒否されています');
-      return;
-    }
-    setMicDenied(false);
-    try {
-      await setAudioModeAsync({ allowsRecording: true, playsInSilentMode: true });
-      if (recordGenRef.current !== gen) return;
-      recorder.record();
-      setRecordingSentence(sentenceIndex);
-      append(`録音開始: 文${sentenceIndex + 1}`);
-    } catch {
-      append('録音の開始に失敗しました');
-    }
-  };
-
-  const stopRecording = async (sentenceIndex: number) => {
-    const duration = recorder.currentTime;
-    try {
-      await recorder.stop();
-    } catch {
-      append('録音の停止に失敗しました');
-      setRecordingSentence(null);
-      return;
-    }
-    const uri = recorder.uri;
-    setRecordingSentence(null);
-    void setAudioModeAsync({ allowsRecording: false, playsInSilentMode: true }).catch(() => {});
-    if (!uri) {
-      append('録音ファイルを取得できませんでした');
-      return;
-    }
-    setLastRecordings((prev) => ({ ...prev, [sentenceIndex]: { uri, durationSec: duration } }));
-    setShadowingCounts(addShadowingCount(lesson.id, sentenceIndex));
-    setSessionShadowingCount((c) => c + 1);
-    addShadowingRecord(lesson.id);
-    const recSentence = sentences.find((s) => s.index === sentenceIndex);
-    const recTypes = recSentence ? recSentence.linking.map((n) => n.type) : [];
-    recordMasteryShadowing(recTypes);
-    if (focusType) {
-      markOvercomingStep('speak');
-    }
-    logEvent('shadowing_recorded', { lessonId: lesson.id });
-    append(`録音完了: 文${sentenceIndex + 1} ${duration.toFixed(1)} 秒`);
-  };
-
   const playModel = (sentenceIndex: number, keepCompareSeq = false) => {
     const sentence = sentences.find((s) => s.index === sentenceIndex);
     if (!sentence) return;
@@ -737,6 +739,7 @@ function LessonPlayerScreen({
     userPlayer.addListener('playbackStatusUpdate', (st) => {
       if (st.didJustFinish && userPlayTokenRef.current === token) {
         setComparing(null);
+        presentCompletionIfDone();
       }
     });
     userPlayer.play();
@@ -929,22 +932,6 @@ function LessonPlayerScreen({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [demoParam, player]);
 
-  const autoRecordRanRef = useRef(false);
-  useEffect(() => {
-    if (!__DEV__ || !autorecordParam || autoRecordRanRef.current) return;
-    autoRecordRanRef.current = true;
-    const target = sentences[clampedInitialPos]?.index ?? 0;
-    const timers: ReturnType<typeof setTimeout>[] = [];
-    // 録音ボタンと同じ導線 (お手本 → 文末停止 → 約0.6秒後に自動録音) を通す。
-    // 停止は録音開始より後に来るよう、お手本区間の長さ (再生速度込み) から求める
-    timers.push(setTimeout(() => void beginRecordFlow(target), 1800));
-    const seg = sentences[clampedInitialPos];
-    const modelSec = autoRecordAfterModel && seg ? (seg.endSec - seg.startSec) / rate + 0.6 : 0;
-    timers.push(setTimeout(() => void stopRecording(target), 1800 + modelSec * 1000 + 5000));
-    return () => timers.forEach(clearTimeout);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [autorecordParam, autoRecordAfterModel, rate]);
-
   const autoStudyRanRef = useRef(false);
   useEffect(() => {
     if (!__DEV__ || !autostudyParam || autoStudyRanRef.current) return;
@@ -960,10 +947,6 @@ function LessonPlayerScreen({
   const seekingRef = useRef(false);
   const repeatSentenceRef = useRef<number | null>(null);
   const abRef = useRef<{ a: number; b: number } | null>(null);
-  const playedSecondsRef = useRef(0);
-  const sessionTotalSecondsRef = useRef(0);
-  const lastPlaybackTRef = useRef(0);
-  const playedDateRef = useRef<string>(localDateStr());
 
   useEffect(() => {
     repeatSentenceRef.current = repeatSentence;
@@ -992,22 +975,96 @@ function LessonPlayerScreen({
           seconds: Math.round(sessionTotalSecondsRef.current),
         });
       }
-      if (!summaryShownRef.current) {
-        summaryShownRef.current = true;
-        setSummarySeconds(Math.round(sessionTotalSecondsRef.current));
-        // デモ時はクイズを出さず従来どおり。0 問なら完了サマリへフォールバック
-        const questions = demoParam ? [] : buildLessonQuiz(lesson, weakSentences);
-        if (questions.length > 0) {
-          setQuizQuestions(questions);
-          setQuizRun((n) => n + 1);
-          setShowQuiz(true);
-          logEvent('lesson_quiz_shown', { lessonId: lesson.id, questionCount: questions.length });
-        } else {
-          setShowSummary(true);
-        }
-      }
+      // 最終文のお手本区間再生 (録音予約・連続聞き比べ含む) は音声終端と文末が重なるため、
+      // 完了表示 (クイズ) を録音・聞き比べの後まで遅らせる。表示は各フローの終端で行う
+      const modelFlowActive =
+        comparing?.source === 'model' ||
+        recordingSentence !== null ||
+        pendingRecord !== null ||
+        compareSeqRef.current !== null;
+      if (modelFlowActive) return;
+      presentCompletion();
     }
-  }, [status.didJustFinish, lesson, sentences, demoParam, weakSentences]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [status.didJustFinish]);
+
+  const startRecording = async (sentenceIndex: number) => {
+    if (recordingSentence !== null) return;
+    // 非同期の権限・音声モード設定の待機中にモード切替やキャンセルが入ったら
+    // 録音を開始しない (世代トークンで検証する)
+    const gen = recordGenRef.current;
+    player.pause();
+    userAudioRef.current?.pause();
+    const permission = await requestRecordingPermissionsAsync();
+    if (recordGenRef.current !== gen) return;
+    if (!permission.granted) {
+      setMicDenied(true);
+      append('マイク権限が拒否されています');
+      presentCompletionIfDone();
+      return;
+    }
+    setMicDenied(false);
+    try {
+      await setAudioModeAsync({ allowsRecording: true, playsInSilentMode: true });
+      if (recordGenRef.current !== gen) return;
+      recorder.record();
+      setRecordingSentence(sentenceIndex);
+      append(`録音開始: 文${sentenceIndex + 1}`);
+    } catch {
+      append('録音の開始に失敗しました');
+      presentCompletionIfDone();
+    }
+  };
+
+  const stopRecording = async (sentenceIndex: number) => {
+    const duration = recorder.currentTime;
+    try {
+      await recorder.stop();
+    } catch {
+      append('録音の停止に失敗しました');
+      setRecordingSentence(null);
+      presentCompletionIfDone();
+      return;
+    }
+    const uri = recorder.uri;
+    setRecordingSentence(null);
+    void setAudioModeAsync({ allowsRecording: false, playsInSilentMode: true }).catch(() => {});
+    if (!uri) {
+      append('録音ファイルを取得できませんでした');
+      presentCompletionIfDone();
+      return;
+    }
+    setLastRecordings((prev) => ({ ...prev, [sentenceIndex]: { uri, durationSec: duration } }));
+    setShadowingCounts(addShadowingCount(lesson.id, sentenceIndex));
+    setSessionShadowingCount((c) => c + 1);
+    addShadowingRecord(lesson.id);
+    presentCompletionIfDone();
+    const recSentence = sentences.find((s) => s.index === sentenceIndex);
+    const recTypes = recSentence ? recSentence.linking.map((n) => n.type) : [];
+    recordMasteryShadowing(recTypes);
+    if (focusType) {
+      markOvercomingStep('speak');
+    }
+    logEvent('shadowing_recorded', { lessonId: lesson.id });
+    append(`録音完了: 文${sentenceIndex + 1} ${duration.toFixed(1)} 秒`);
+  };
+
+  const autoRecordRanRef = useRef(false);
+  useEffect(() => {
+    if (!__DEV__ || !autorecordParam || autoRecordRanRef.current) return;
+    autoRecordRanRef.current = true;
+    const target = sentences[clampedInitialPos]?.index ?? 0;
+    const timers: ReturnType<typeof setTimeout>[] = [];
+    // 録音ボタンと同じ導線 (お手本 → 文末停止 → 約0.6秒後に自動録音) を通す。
+    // 停止は録音開始より後に来るよう、お手本区間の長さ (再生速度込み) から求める
+    timers.push(setTimeout(() => void beginRecordFlow(target), 1800));
+    const seg = sentences[clampedInitialPos];
+    const modelSec = autoRecordAfterModel && seg ? (seg.endSec - seg.startSec) / rate + 0.6 : 0;
+    timers.push(setTimeout(() => void stopRecording(target), 1800 + modelSec * 1000 + 5000));
+    return () => timers.forEach(clearTimeout);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [autorecordParam]);
+
 
   // --- ミニ聞き分けクイズ (#103): 文区間の再生・解答・終了 ---
   // 既存 player のシーク→再生→文末 pause を使う (新しい Audio は作らない)。
@@ -1149,39 +1206,7 @@ function LessonPlayerScreen({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [status.currentTime, status.playing, status.didJustFinish, status.duration, repeatSentence]);
 
-  // 再生時間記録 (1秒以上の進行のみ蓄積)
   const t = status.currentTime;
-  useEffect(() => {
-    if (status.playing && t > lastPlaybackTRef.current && t - lastPlaybackTRef.current < 2) {
-      playedSecondsRef.current += t - lastPlaybackTRef.current;
-      sessionTotalSecondsRef.current += t - lastPlaybackTRef.current;
-    }
-    lastPlaybackTRef.current = t;
-    const today = localDateStr();
-    if (today !== playedDateRef.current) {
-      if (playedSecondsRef.current >= 1) {
-        addStudySeconds(lesson.id, playedSecondsRef.current, playedDateRef.current);
-        playedSecondsRef.current = 0;
-      }
-      playedDateRef.current = today;
-    }
-  }, [t, status.playing, lesson.id]);
-
-  useEffect(() => {
-    if (playedSecondsRef.current >= 1) {
-      addStudySeconds(lesson.id, playedSecondsRef.current, playedDateRef.current);
-      playedSecondsRef.current = 0;
-    }
-  }, [status.playing, status.didJustFinish, lesson.id]);
-
-  useEffect(() => {
-    return () => {
-      if (playedSecondsRef.current >= 1) {
-        addStudySeconds(lesson.id, playedSecondsRef.current, playedDateRef.current);
-        playedSecondsRef.current = 0;
-      }
-    };
-  }, [lesson.id]);
 
   // 現在文と表示対象文の導出 (宣言順序を維持して React Compiler に準拠)
   // 文間の無音区間でも直前に開始した文を維持し、シーク/再生開始前の t <= 0.01 では focusedPos を使う
@@ -1342,7 +1367,10 @@ function LessonPlayerScreen({
             playUserRecording(idx);
           }
         }, 400);
+        return;
       }
+      // 予約のないお手本再生だけなら、ここで完了表示を出す
+      presentCompletionIfDone();
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [t, comparing, comparingModelEndSec, status.duration, status.didJustFinish]);
