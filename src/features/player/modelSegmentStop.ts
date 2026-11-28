@@ -1,0 +1,29 @@
+// お手本区間再生 (playModel) の文末停止判定。
+// 再生位置は STATUS_UPDATE_INTERVAL_MILLIS (100ms) 間隔でしか更新されないため、
+// 文末ぴったりで判定するのではなく「文末に到達した / 超過した」ことを検出する。
+
+export type ModelSegmentStopInput = {
+  /** 対象文の終了位置 (秒) */
+  endSec: number;
+  /** 現在の再生位置 (秒) */
+  currentTime: number;
+  /** 音声の全体時間 (秒)。不明な場合は 0 */
+  duration: number;
+  /** お手本区間のシークが完了し再生が始まったかどうか */
+  started: boolean;
+  /** プレイヤーが音声終端まで到達したかどうか */
+  didJustFinish: boolean;
+};
+
+/**
+ * お手本区間再生を停止すべきかどうか。
+ * - 再生開始前 (シーク完了前) の古い再生位置では停止しない
+ * - 再生開始後は、文末に到達・超過した時点で必ず true を返す (窓なし)
+ */
+export function shouldStopModelSegment(input: ModelSegmentStopInput): boolean {
+  if (!input.started) return false;
+  if (input.didJustFinish) return true;
+  const endThreshold =
+    input.duration > 0 ? Math.min(input.endSec, input.duration - 0.05) : input.endSec;
+  return input.currentTime >= endThreshold;
+}

@@ -84,6 +84,7 @@ import {
   addShadowingCount,
   getShadowingCounts,
 } from '@/features/player/shadowingStore';
+import { shouldStopModelSegment } from '@/features/player/modelSegmentStop';
 import { formatTime } from '@/features/player/shared';
 import {
   addShadowingRecord,
@@ -570,6 +571,8 @@ function LessonPlayerScreen({
   const compareSeqRef = useRef<{ sentenceIndex: number; gen: number } | null>(null);
   const recordGenRef = useRef(0);
   const seekTokenRef = useRef(0);
+  // お手本区間再生: シーク完了・再生開始前は古い再生位置で文末判定しないためのフラグ
+  const modelStartedRef = useRef(false);
   const userAudioRef = useRef<AudioPlayer | null>(null);
   const userPlayTokenRef = useRef(0);
   const lastRecordingsRef = useRef(lastRecordings);
@@ -713,10 +716,13 @@ function LessonPlayerScreen({
       setPendingRecordBoth(null);
     }
     userAudioRef.current?.pause();
+    modelStartedRef.current = false;
     setComparing({ index: sentenceIndex, source: 'model' });
     const token = ++seekTokenRef.current;
     seekTo(sentence.startSec, `お手本再生: 文${sentenceIndex + 1}`, () => {
-      if (seekTokenRef.current === token) play();
+      if (seekTokenRef.current !== token) return;
+      modelStartedRef.current = true;
+      play();
     });
   };
 
@@ -929,8 +935,9 @@ function LessonPlayerScreen({
     autoRecordRanRef.current = true;
     const target = sentences[clampedInitialPos]?.index ?? 0;
     const timers: ReturnType<typeof setTimeout>[] = [];
-    timers.push(setTimeout(() => void startRecording(target), 1800));
-    timers.push(setTimeout(() => void stopRecording(target), 6800));
+    // 録音ボタンと同じ導線 (お手本 → 文末停止 → 自動録音) を通す
+    timers.push(setTimeout(() => void beginRecordFlow(target), 1800));
+    timers.push(setTimeout(() => void stopRecording(target), 9000));
     return () => timers.forEach(clearTimeout);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [autorecordParam]);
@@ -1291,6 +1298,8 @@ function LessonPlayerScreen({
     if (comparing?.source !== 'model') return null;
     return sentences.find((s) => s.index === comparing.index)?.endSec ?? null;
   }, [comparing, sentences]);
+  // ※ modelCompareActive は表示 (ハイライト) 専用。文末を超えたら false になるため、
+  //   停止判定には使わない (使うと文末を跨いだ瞬間に停止処理が走らなくなる)。
   const modelCompareActive =
     comparing?.source === 'model' && comparingModelEndSec !== null && t < comparingModelEndSec;
   const modelPausedRef = useRef(false);
@@ -1299,8 +1308,14 @@ function LessonPlayerScreen({
   }, [comparing]);
 
   useEffect(() => {
-    if (!modelCompareActive) return;
-    if (!modelPausedRef.current && t >= (comparingModelEndSec ?? 0) - 0.02) {
+    if (comparing?.source !== 'model' || comparingModelEndSec === null) return;
+    if (!modelPausedRef.current && shouldStopModelSegment({
+      endSec: comparingModelEndSec,
+      currentTime: t,
+      duration: status.duration,
+      started: modelStartedRef.current,
+      didJustFinish: status.didJustFinish,
+    })) {
       player.pause();
       modelPausedRef.current = true;
       const pending = pendingRecordRef.current;
@@ -1327,7 +1342,7 @@ function LessonPlayerScreen({
       }
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [t, modelCompareActive, comparingModelEndSec]);
+  }, [t, comparing, comparingModelEndSec, status.duration, status.didJustFinish]);
 
   const legendTypes = useMemo(() => {
     const set = new Set<LessonLinkingNote['type']>();
