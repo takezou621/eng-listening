@@ -15,6 +15,11 @@ export type ModelSegmentStopInput = {
   didJustFinish: boolean;
 };
 
+/** 文末の停止位置 (秒)。音声終端が文末より手前の場合は終端の 50ms 手前 */
+export function segmentEndThreshold(endSec: number, duration: number): number {
+  return duration > 0 ? Math.min(endSec, duration - 0.05) : endSec;
+}
+
 /**
  * お手本区間再生を停止すべきかどうか。
  * - 再生開始前 (シーク完了前) の古い再生位置では停止しない
@@ -23,7 +28,5 @@ export type ModelSegmentStopInput = {
 export function shouldStopModelSegment(input: ModelSegmentStopInput): boolean {
   if (!input.started) return false;
   if (input.didJustFinish) return true;
-  const endThreshold =
-    input.duration > 0 ? Math.min(input.endSec, input.duration - 0.05) : input.endSec;
-  return input.currentTime >= endThreshold;
+  return input.currentTime >= segmentEndThreshold(input.endSec, input.duration);
 }

@@ -935,12 +935,15 @@ function LessonPlayerScreen({
     autoRecordRanRef.current = true;
     const target = sentences[clampedInitialPos]?.index ?? 0;
     const timers: ReturnType<typeof setTimeout>[] = [];
-    // 録音ボタンと同じ導線 (お手本 → 文末停止 → 自動録音) を通す
+    // 録音ボタンと同じ導線 (お手本 → 文末停止 → 約0.6秒後に自動録音) を通す。
+    // 停止は録音開始より後に来るよう、お手本区間の長さ (再生速度込み) から求める
     timers.push(setTimeout(() => void beginRecordFlow(target), 1800));
-    timers.push(setTimeout(() => void stopRecording(target), 9000));
+    const seg = sentences[clampedInitialPos];
+    const modelSec = autoRecordAfterModel && seg ? (seg.endSec - seg.startSec) / rate + 0.6 : 0;
+    timers.push(setTimeout(() => void stopRecording(target), 1800 + modelSec * 1000 + 5000));
     return () => timers.forEach(clearTimeout);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [autorecordParam]);
+  }, [autorecordParam, autoRecordAfterModel, rate]);
 
   const autoStudyRanRef = useRef(false);
   useEffect(() => {

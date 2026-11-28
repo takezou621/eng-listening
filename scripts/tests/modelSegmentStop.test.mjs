@@ -1,4 +1,5 @@
 // 実行: node --test scripts/tests/modelSegmentStop.test.mjs
+// ※ .ts を直接 import するため Node 22.18+ / 23.6+ (型ストリッピング既定有効) が必要
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { shouldStopModelSegment } from '../../src/features/player/modelSegmentStop.ts';
