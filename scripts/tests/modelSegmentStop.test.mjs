@@ -7,7 +7,8 @@ import { shouldStopModelSegment } from '../../src/features/player/modelSegmentSt
 const base = { endSec: 4.5, currentTime: 0, duration: 120, started: true, didJustFinish: false };
 
 test('文末を 100ms の更新間隔で跨いでも停止する (取りこぼし無し)', () => {
-  // 文末 4.5 秒に対し、最後のサンプルが 4.46 → 次が 4.56 (20ms の窓に入らない案例)
+  // 文末 4.5 秒に対し、最後のサンプルが 4.46 → 次が 4.56。
+  // 更新間隔 100ms を跨ぐため、±20ms のような狭い許容窓では取りこぼす → 超過検出で必ず止まる
   assert.equal(shouldStopModelSegment({ ...base, currentTime: 4.46 }), false);
   assert.equal(shouldStopModelSegment({ ...base, currentTime: 4.56 }), true);
 });

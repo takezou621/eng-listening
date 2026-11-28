@@ -1038,10 +1038,11 @@ function LessonPlayerScreen({
     setShadowingCounts(addShadowingCount(lesson.id, sentenceIndex));
     setSessionShadowingCount((c) => c + 1);
     addShadowingRecord(lesson.id);
-    presentCompletionIfDone();
     const recSentence = sentences.find((s) => s.index === sentenceIndex);
     const recTypes = recSentence ? recSentence.linking.map((n) => n.type) : [];
+    // 習熟度を記録してから完了表示 (クイズの選題は完了表示の時点の状態で作られる)
     recordMasteryShadowing(recTypes);
+    presentCompletionIfDone();
     if (focusType) {
       markOvercomingStep('speak');
     }
@@ -1337,7 +1338,15 @@ function LessonPlayerScreen({
 
   useEffect(() => {
     if (comparing?.source !== 'model' || comparingModelEndSec === null) return;
-    if (!modelPausedRef.current && shouldStopModelSegment({
+    // 音声終端間近 (更新間隔 100ms 以内) では pause せず終端まで再生させる。
+    // 終端手前で止めると didJustFinish が発火せずレッスン完了が記録されずに終わるため。
+    // (全レッスンで最終文の endSec が音声終端と一致する。終端では didJustFinish 側で停止する)
+    // didJustFinish 自身は止める (pause は完了済み再生への no-op で、録音予約だけを行う)
+    const nearAudioTail =
+      status.duration > 0 &&
+      comparingModelEndSec >= status.duration - STATUS_UPDATE_INTERVAL_MILLIS / 1000 &&
+      status.duration - t <= STATUS_UPDATE_INTERVAL_MILLIS / 1000;
+    if (!modelPausedRef.current && !(nearAudioTail && !status.didJustFinish) && shouldStopModelSegment({
       endSec: comparingModelEndSec,
       currentTime: t,
       duration: status.duration,
@@ -1369,7 +1378,10 @@ function LessonPlayerScreen({
         }, 400);
         return;
       }
-      // 予約のないお手本再生だけなら、ここで完了表示を出す
+      // 予約のないお手本再生だけなら、ここで完了表示を出す。
+      // comparing をクリアしないと、後から届いた didJustFinish の完了判定が
+      // 「お手本再生中」扱いで止まり、完了表示が次のフロー終端まで持ち越される
+      setComparing(null);
       presentCompletionIfDone();
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
