@@ -1,0 +1,72 @@
+{
+ "id": "20261129-060011-545e",
+ "command": "run",
+ "title": "6837503600 → 1.9",
+ "meta": {
+  "app": "6837503600",
+  "version": "1.9",
+  "build": "17",
+  "spec": "release-1.9.json",
+  "platform": "IOS"
+ },
+ "status": "success",
+ "error": null,
+ "started_at": "2026-11-29T06:00:11.804319+09:00",
+ "finished_at": "2026-11-29T06:00:33.706551+09:00",
+ "steps": [
+  {
+   "name": "create/resolve version 1.9",
+   "status": "success",
+   "error": null,
+   "started_at": "2026-11-29T06:00:11.805781+09:00",
+   "finished_at": "2026-11-29T06:00:17.308188+09:00",
+   "log_start": 138,
+   "log_end": 219
+  },
+  {
+   "name": "phased release off",
+   "status": "success",
+   "error": null,
+   "started_at": "2026-11-29T06:00:17.309253+09:00",
+   "finished_at": "2026-11-29T06:00:18.452653+09:00",
+   "log_start": 219,
+   "log_end": 242
+  },
+  {
+   "name": "attach build 17",
+   "status": "success",
+   "error": null,
+   "started_at": "2026-11-29T06:00:18.453716+09:00",
+   "finished_at": "2026-11-29T06:00:26.478216+09:00",
+   "log_start": 242,
+   "log_end": 260
+  },
+  {
+   "name": "update localizations (ja)",
+   "status": "success",
+   "error": null,
+   "started_at": "2026-11-29T06:00:26.479199+09:00",
+   "finished_at": "2026-11-29T06:00:28.598983+09:00",
+   "log_start": 260,
+   "log_end": 282
+  },
+  {
+   "name": "set app-level metadata (subtitles, privacyUrls)",
+   "status": "success",
+   "error": null,
+   "started_at": "2026-11-29T06:00:28.600371+09:00",
+   "finished_at": "2026-11-29T06:00:32.308931+09:00",
+   "log_start": 282,
+   "log_end": 309
+  },
+  {
+   "name": "update App Review notes",
+   "status": "success",
+   "error": null,
+   "started_at": "2026-11-29T06:00:32.309689+09:00",
+   "finished_at": "2026-11-29T06:00:33.705610+09:00",
+   "log_start": 309,
+   "log_end": 330
+  }
+ ]
+}
