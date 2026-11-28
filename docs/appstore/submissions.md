@@ -2,6 +2,64 @@
 
 ミミトレ (App ID 6837503600) の審査提出記録。run ID・時刻・ゲート結果を残す。
 
+## v1.9 (build 18) — 2026-11-29
+
+- セッション開始: 2026-11-29 05:15 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 06:16:42 JST** (submit 06:16:40)
+  (所要 **約 62 分** — 3 時間ルール内)
+- 内容テーマ: **シャドーイングのお手本区間再生を該当文だけで確実に停止させる修正** (ユーザー報告「録音ボタンを押すとお手本が全フレーズを読む」)。
+  issue #129 / PR #130 (squash マージ `c67a43d`)。
+- 実原因 (監督側仮説どおり): `src/app/lesson.tsx` の文末停止 useEffect が `modelCompareActive` (`t < endSec` を含む) で
+  ゲートされており、再生位置が文末を跨いだ瞬間に停止処理が一切走らない構造。加えて停止判定の窓が 20ms で、
+  再生位置の更新間隔 100ms に対して狭かった。停止判定を `shouldStopModelSegment` (到達/超過検出・窓なし) に置換。
+- レビューで見つかった追加項目: 全 15 レッスンで最終文の `endSec` が音声終端と一致するため、(1) 最終文のお手本再生では
+  完了クイズのモーダルが自動録音に被さる → 完了**表示**をフロー終端へ遅延、(2) 終端 50ms 手前で pause すると
+  `didJustFinish` が発火せずレッスン完了が記録されない → 終端から更新間隔以内は終端まで再生させる、の 2 点を修正。
+- アプリコードの変更は `src/app/lesson.tsx`・`src/features/player/modelSegmentStop.ts` (新規)・`package.json` (`test` スクリプト)。
+  画面・文言・課金・計測イベントの変更は無し。`appConfig.json` の version 1.8 → 1.9。
+
+### 経路の記録
+
+| 手順 | 経路 | 時刻 (JST) | 結果 |
+|---|---|---|---|
+| 着手前事前確認 | ローカル + ASC API (読み取り) | 05:15–05:16 | (a) Watch: 最終 `.ipa` の `Watch/watch.app/Info.plist` で `CFBundleIconName=AppIcon`・`CFBundleVersion=18`・`UIBackgroundModes=audio` を確認 (下記ゲート) (b) Watch スクリーンショット: 既存の ja セットを ASC が引き継ぎ (内容変更なし・再取得不要) (c) `usesNonExemptEncryption` は spec に含まれない → VALID 後に API PATCH |
+| 実装 | DSH 本体 (omp は未インストール・`ZAI_API_KEY` 未設定のため、規定により DSH 本体で実施) | 05:16–05:25 | 修正 + 単体テスト 7 件 (`npm run test`)。typecheck / lint PASS。シミュレータ (iOS 27.0・dev client) で `?lesson=cafe-ordering&sentence=2&autorecord=1` を実行: 修正前は「録音開始」が来ない (10 秒後も再生継続)、修正後は「お手本再生」→ 約 4 秒後 (文 2 = 3.43 秒 + 0.6 秒) に「録音開始」 |
+| PR | PR #130 → squash マージ `c67a43d` | 05:33–06:14 | GitGuardian: PASS / cubic: skipping / CodeRabbit: pass (Actionable 2 件) / Greptile: 1 件。3 件とも実コードで確認して成立 → 対応 (上記「レビューで見つかった追加項目」と dev フックの停止タイマー)。返信 + resolve 後にマージ |
+| upload (1 回目) | m4 (Mac mini) ローカル `appstore-upload.sh --version 1.9 --build 16 --upload` (Aqua セッション直実行) | 05:41–05:44 | **build 16** アップロード成功 (id `7441ea99-…`)。レビュー対応前のコード。**提出には使っていない** |
+| upload (2 回目) | 同上 (レビュー対応後) | 05:49–05:54 | アーカイブは build 16 で検証 OK だったが、書き出した `.ipa` は **build 17** (既存 build 16 と重複するため Xcode の配布書き出しが自動増分)。**build 17** アップロード成功 (id `f135dd9f-…`)。この時点では最終修正 (音声終端間近の停止) 前 |
+| upload (3 回目・提出対象) | 同上 `--build 18` | 06:06–06:11 | **build 18** アップロード成功 (altool "UPLOAD SUCCEEDED with no errors"、id `4c6198be-25c9-477b-a8d2-3e386d9d7998`)。アーカイブ検証 OK: version=1.9 build=18。`.ipa` の `CFBundleVersion` = 18 |
+| VALID 確認 | ASC API (builds) | 06:15 | **build 18 = VALID** (uploadedDate 2026-11-28T13:13:15-08:00)。build 16 / 17 も VALID のまま残存 (未使用) |
+| 暗号申告 | ASC API PATCH | 06:15 | `usesNonExemptEncryption = false` を build 18 に適用 (再取得で false を確認) |
+| apply | ローカル asc-submit run (run `20261129-061607-fc7d`) | 06:16:07–06:16:19 | version 1.9 作成 (`a504b937-ff40-4132-b62e-934c63c0d411`) + build 18 割当 + メタデータ (What's New ja / 説明 / キーワード / サブタイトル / 審査メモ / phased release) 反映 |
+| submit | ローカル asc-submit submit --version 1.9 | 06:16:40 | **提出成功** (version 1.9 submitted for review) |
+| status | ASC API | 06:16:42 | **version 1.9 = WAITING_FOR_REVIEW** / releaseType AFTER_APPROVAL。reviewSubmission `af9e9d2a-1824-43bb-906a-10447febe51e` (iOS) = WAITING_FOR_REVIEW、item は appStoreVersion 1 件 (READY_FOR_REVIEW)。サブスクは IAP 変更なしのため提出対象外 (v1.4〜v1.8 と同じ) |
+
+- **build 番号について (指示からの乖離)**: 指示は build 16 だったが、レビュー対応で 2 回作り直した結果、提出したのは **build 18**。
+  build 16 (レビュー対応前) と build 17 (音声終端間近の修正前) は ASC に残っているが**提出には使っていない**。次版のビルド番号は 19 以上。
+- **upload 経路: m4 (Mac mini) ローカルのみ** (3 回とも第一候補で成功)。
+- **CI**: PR 向け GitHub Actions ワークフローは無し (App Store ワークフローのみ)。ローカル `npm run typecheck` / `npm run lint` / `npm run test` PASS。
+- What's New (1.9) = 「・シャドーイングで録音ボタンを押したとき、お手本が該当のフレーズだけを再生するよう修正しました」。審査メモ (review-notes.md) は 3,890 字で上限に近く追記なし。
+
+### 提出前ゲートの結果
+
+- **最終バイナ NS*UsageDescription 監査** (docs/operations.md §1.2、提出した build 18 の `.ipa` を展開し `Payload/` 配下の全 Info.plist を走査):
+  - `app.app/Info.plist` `NSMicrophoneUsageDescription` =
+    「シャドーイング練習であなたの発音を録音し、この端末の中でお手本の音声と聞き比べるために使用します。録音した音声が外部に送信されることはありません。」
+    — 確定文を維持 (スクリプトの用途文字列ゲート `[4/7]` PASS)
+  - `app.app/Info.plist` `NSLocalNetworkUsageDescription` =
+    "Expo Dev Launcher uses the local network to discover and connect to development servers running on your computer."
+    — expo-dev-client の既定文 (v1.1〜v1.8 と同一条件、審査通過実績あり)
+  - 上記 2 件のみ (プラグイン初期文 "Allow ... to access" は 0 件)。本版は新規権限を要求しない。
+  - 同梱 Watch バンドル (`Watch/watch.app`): NS*UsageDescription 0 件・`CFBundleIconName = AppIcon`・version 1.9 / build 18 を確認
+- **spec**: `dist/appstore/release-1.9.json` (version 1.9 / build 18 / AFTER_APPROVAL / phasedRelease false / What's New ja) — validate PASS
+- **UI ゲート (W2/W3/W7/W8)・iPhone Duo XCUITest**: 画面・レイアウト・設問の変更が無いため対象外 (v1.8 の確認を踏襲)。
+- 実機での耳での確認 (連続聞き比べ `compareSequential` を含む) は未実施。シミュレータの DEV ログによる確認のみ (スクリーンショットは dev client のエラーオーバーレイが手前に出るため添付せず)。
+
+### 教訓 (次回改善)
+
+- レビュー対応で再アーカイブすると Xcode の配布書き出しが既存ビルドと重複した場合にビルド番号を自動増分する。スクリプトの「アーカイブ検証 OK」は `.xcarchive` の値であり、**提出に使う `.ipa` 側の `CFBundleVersion` を必ず確認する**。再アーカイブ時は `--build` を明示的に +1 する。
+- 最終文の `endSec` が音声終端と一致するレッスン構造上、文末停止の閾値を `duration - 50ms` に挟むと完了イベント (`didJustFinish`) を潰す。再生系の停止判定では音声終端間近の扱いをセットで確認する。
+- 作業ブランチで `git add -A` を使うと prebuild / asc-submit が生成した未追跡ファイル (`targets/watch/Assets.xcassets/**`、`.asc-submit/runs/**`) を巻き込む (本版で実際に #130 に混入し、申請記録 PR で削除)。生成物は `.gitignore` に入れるか、add はパス指定にする。
+
 ## v1.8 (build 15) — 2026-11-28
 
 - セッション開始: 2026-11-28 05:33 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 05:52:45 JST** (submit 05:52:37)
