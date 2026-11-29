@@ -83,8 +83,8 @@ test('余白が許容を超える場合・duration 不明の場合は待たな�
 });
 
 test('最終文以外でも音声終端間近 (終端 100ms 以内) は終端まで待つ (v1.9 からある挙動を維持)', () => {
-  const base = { isLastSentence: false, didJustFinish: false, duration: 120.0, sentenceEndSec: 119.96 };
-  assert.equal(waitForAudioEnd({ ...base, currentTime: 119.95 }), true);
-  assert.equal(waitForAudioEnd({ ...base, currentTime: 119.80 }), false);
-  assert.equal(waitForAudioEnd({ ...base, currentTime: 119.95, sentenceEndSec: 100.0 }), false);
+  const waitInput = { isLastSentence: false, didJustFinish: false, duration: 120.0, sentenceEndSec: 119.96 };
+  assert.equal(waitForAudioEnd({ ...waitInput, currentTime: 119.95 }), true);
+  assert.equal(waitForAudioEnd({ ...waitInput, currentTime: 119.80 }), false);
+  assert.equal(waitForAudioEnd({ ...waitInput, currentTime: 119.95, sentenceEndSec: 100.0 }), false);
 });

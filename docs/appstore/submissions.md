@@ -2,6 +2,69 @@
 
 ミミトレ (App ID 6837503600) の審査提出記録。run ID・時刻・ゲート結果を残す。
 
+## v1.10 (build 19) — 2026-11-30
+
+- セッション開始: 2026-11-30 02:03 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 02:46:24 JST** (submit 02:45:55)
+  (所要 **約 43 分** — 3 時間ルール内)
+- 内容テーマ: **最終文のお手本 → 録音フローをユーザーが中断したときに完了クイズ / サマリが出ない問題の修正**。
+  issue #132 / PR #133 (squash マージ `8327354`)。
+- 実原因 (実コード・Simulator で裏取り):
+  1. v1.9 は完了判定 effect でお手本 → 録音 / 聞き比べフロー中は完了表示を各フローの終端に委ねていた。
+     ユーザーが再生・一時停止・文移動・3 秒戻し・モード切替 (`cancelAsyncFlow`) で中断すると終端が来ず、表示が失われていた
+     (issue #132 の修正案どおり)。
+  2. **追加で判明**: 全 15 レッスンの `audio.m4a` は最終文 `endSec` の後に **約 0.5 秒の無音** を含み (`afinfo` で実測)、
+     文末 ≠ 音声終端だった。v1.9 の文末停止は最終文でも `endSec` 到達で pause するため **`didJustFinish` が発火せず、
+     最終文のお手本 → 録音フローでは完了自体が記録されていなかった** (#130 の「最終文の endSec が音声終端と一致する」は
+     `lesson.json` の `durationSec` (= 最終文 endSec) との比較で、実音声の長さは見ていなかった)。
+- 修正: (1) 完了判定 effect でフロー中は完了表示を保留し、予約・比較・録音・連続聞き比べ (自分の録音再生中を含む) が
+  全て収まった時点で 1 回だけ表示する effect を追加 (2) 最終文は音声終端まで再生させ完了を記録させる
+  (`shouldWaitForAudioEnd`。音声終端間近の停止抑止も同関数に集約) (3) 判定を `completionFlow.ts` / `modelSegmentStop.ts` の
+  純粋関数にして単体テスト追加 (`npm run test` 18 件)。
+- レビュー (Greptile P1 / CodeRabbit Major の同件指摘): 連続聞き比べの自分の録音再生開始時にクイズが開く → 成立。
+  `comparingSource !== null` をフロー途中として扱うよう修正してマージ。
+- アプリコードの変更は `src/app/lesson.tsx`・`src/features/player/completionFlow.ts` (新規)・`modelSegmentStop.ts`・
+  テスト 2 ファイル。画面・文言・課金・計測イベントの変更は無し。`appConfig.json` の version 1.9 → 1.10。
+
+### 経路の記録
+
+| 手順 | 経路 | 時刻 (JST) | 結果 |
+|---|---|---|---|
+| 実装 | DSH 本体 (omp は未インストール・`ZAI_API_KEY` 未設定のため、規定により DSH 本体で実施) | 02:03–02:20 | 修正 + 単体テスト 18 件。typecheck / lint / test PASS。シミュレータ (iOS 27.0・dev client) で weekend-plans 文 8 を一時的な dev プローブで検証: v1.9 相当は `model-stop t=29.60 djf=false` → `completed=false` → クイズなし。修正後は「録音開始待ち (600ms) に文移動で中断」「連続聞き比べのお手本終了後の待ち (400ms) に文移動で中断」の両経路で `didJustFinish` → `presentCompletion` 1 回 → クイズ表示 (`docs/evidence/132/`) |
+| PR | PR #133 → squash マージ `8327354` | 02:27–02:42 | GitGuardian: PASS / cubic: skipping / CodeRabbit: Actionable 1 件 / Greptile: P1 1 件 (同件)。実コードで確認して成立 → 対応 (db3b976)。返信 + resolve 後にマージ。main と提出ブランチのツリー差分 0 行 |
+| upload | m4 (Mac mini) ローカル `appstore-upload.sh --version 1.10 --build 19 --upload` (Aqua セッション直実行) | 02:33–02:41 | **build 19** アップロード成功 (altool "UPLOAD SUCCEEDED with no errors"、Delivery UUID `87d50266-…`)。アーカイブ検証 OK: version=1.10 build=19。`.ipa` の `CFBundleVersion` = 19 |
+| VALID 確認 | ASC API (builds) | 02:44 | **build 19 = VALID** (id `87d50266-3a56-4775-81ad-dd0363f94bbf`, uploadedDate 2026-11-29T09:42:13-08:00) |
+| 暗号申告 | ASC API PATCH | 02:44 | `usesNonExemptEncryption = false` を build 19 に適用 (再取得で false を確認) |
+| apply | ローカル asc-submit run (run `20261130-024457-8fbd`) | 02:44:57–02:45:24 | version 1.10 作成 (`b329b8d8-e779-4820-b2e9-9d75c2636cc3`) + build 19 割当 + メタデータ (What's New ja / 説明 / キーワード / サブタイトル / 審査メモ / phased release) 反映 |
+| submit | ローカル asc-submit submit --version 1.10 | 02:45:55 | **提出成功** (version 1.10 submitted for review) |
+| status | ASC API | 02:46:24 | **version 1.10 = WAITING_FOR_REVIEW** / releaseType AFTER_APPROVAL。reviewSubmission `f2080f0c-76db-48d6-b777-28c2a322b09a` (iOS) = WAITING_FOR_REVIEW、item は appStoreVersion 1 件 (READY_FOR_REVIEW)。サブスクは IAP 変更なしのため提出対象外 (v1.4〜v1.9 と同じ) |
+
+- **upload 経路: m4 (Mac mini) ローカルのみ** (1 回で成功、ブランチ `db3b976` のコード = マージ後の main と同一)。
+- **CI**: PR 向け GitHub Actions ワークフローは無し (App Store ワークフローのみ)。ローカル `npm run typecheck` / `npm run lint` / `npm run test` (18 件) PASS。
+- What's New (1.10) = 「・レッスン最終文の練習を中断したとき、完了クイズが表示されない場合がある問題を修正しました」。
+  審査メモ (review-notes.md) は 3,890 字で上限に近く追記なし。
+- spec: `dist/appstore/release-1.10.json` (version 1.10 / build 19 / AFTER_APPROVAL / phasedRelease false)。`asc-submit validate` で no issues。
+
+### 提出前ゲートの結果
+
+- **最終バイナ NS*UsageDescription 監査** (docs/operations.md §1.2、提出した build 19 の `.ipa` を展開して確認):
+  - `app.app/Info.plist` `NSMicrophoneUsageDescription` =
+    「シャドーイング練習であなたの発音を録音し、この端末の中でお手本の音声と聞き比べるために使用します。録音した音声が外部に送信されることはありません。」
+    — 確定文を維持 (スクリプトの用途文字列ゲート PASS)
+  - `app.app/Info.plist` `NSLocalNetworkUsageDescription` =
+    "Expo Dev Launcher uses the local network to discover and connect to development servers running on your computer."
+    — expo-dev-client の既定文 (v1.1〜v1.9 と同一条件、審査通過実績あり)
+  - 上記 2 件のみ (プラグイン初期文 "Allow ... to access" は 0 件)。本版は新規権限を要求しない。
+  - 同梱 Watch バンドル (`Watch/watch.app`): NS*UsageDescription 0 件・`CFBundleIconName = AppIcon`・
+    `UIBackgroundModes = [audio]`・version 1.10 / build 19 を確認
+- 画面・文言の変更は無いため、スクリーンショット (Light/Dark) は `docs/evidence/132/` の Simulator 実画面 (Light) のみ。
+  W8 設問・iPhone Duo セーフエリアは対象画面の変更なし。
+
+### 教訓 (次回改善)
+
+- 「音声終端 = 最終文 endSec」は `lesson.json` 上の話。実音声 (`audio.m4a`) は末尾に約 0.5 秒の無音があり、
+  再生位置が音声終端に依存する処理は `status.duration` (実音声) で判断する
+- 完了表示の遅延は「保留フラグ + 収束判定」で持ち、フロー終端だけに頼らない
+
 ## v1.9 (build 18) — 2026-11-29
 
 - セッション開始: 2026-11-29 05:15 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 06:16:42 JST** (submit 06:16:40)

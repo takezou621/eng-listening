@@ -23,11 +23,8 @@ test('連続聞き比べの途中 (お手本終了 → 録音再生までの待�
   assert.equal(isModelFlowActive({ ...idle, compareSeqActive: true }), true);
 });
 
-test('ユーザーが中断して予約・比較・シーケンスが解除されたら収まったとみなす (#132)', () => {
-  assert.equal(
-    isModelFlowActive({ comparingSource: null, recordingSentence: null, pendingRecord: null, compareSeqActive: false }),
-    false
-  );
+test('予約だけ残っている (お手本再生後の録音開始待ち) 状態の組み合わせも途中', () => {
+  assert.equal(isModelFlowActive({ ...idle, comparingSource: 'model', pendingRecord: 7 }), true);
 });
 
 test('連続聞き比べの録音再生中 (source=user) もフローの途中 (自分の録音が流れている間は出さない)', () => {
