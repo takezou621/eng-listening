@@ -52,32 +52,39 @@ test('duration 不明 (0) の場合は文末をそのまま使う', () => {
 // --- 最終文: 文末の後に無音の余白がある音声は終端まで待つ (#132) ---
 test('最終文は文末で止めず音声終端まで待つ (末尾 0.5 秒の無音)', () => {
   assert.equal(
-    waitForAudioEnd({ isLastSentence: true, didJustFinish: false, duration: 30.01, sentenceEndSec: 29.557 }),
+    waitForAudioEnd({ isLastSentence: true, didJustFinish: false, duration: 30.01, sentenceEndSec: 29.557, currentTime: 29.6 }),
     true
   );
 });
 
 test('最終文でも音声終端に届いた (didJustFinish) ら待たない', () => {
   assert.equal(
-    waitForAudioEnd({ isLastSentence: true, didJustFinish: true, duration: 30.01, sentenceEndSec: 29.557 }),
+    waitForAudioEnd({ isLastSentence: true, didJustFinish: true, duration: 30.01, sentenceEndSec: 29.557, currentTime: 29.6 }),
     false
   );
 });
 
 test('最終文以外は待たない (文末で止める)', () => {
   assert.equal(
-    waitForAudioEnd({ isLastSentence: false, didJustFinish: false, duration: 30.01, sentenceEndSec: 20.0 }),
+    waitForAudioEnd({ isLastSentence: false, didJustFinish: false, duration: 30.01, sentenceEndSec: 20.0, currentTime: 20.5 }),
     false
   );
 });
 
 test('余白が許容を超える場合・duration 不明の場合は待たない', () => {
   assert.equal(
-    waitForAudioEnd({ isLastSentence: true, didJustFinish: false, duration: 32.0, sentenceEndSec: 29.5 }),
+    waitForAudioEnd({ isLastSentence: true, didJustFinish: false, duration: 32.0, sentenceEndSec: 29.5, currentTime: 30.1 }),
     false
   );
   assert.equal(
-    waitForAudioEnd({ isLastSentence: true, didJustFinish: false, duration: 0, sentenceEndSec: 29.5 }),
+    waitForAudioEnd({ isLastSentence: true, didJustFinish: false, duration: 0, sentenceEndSec: 29.5, currentTime: 30.1 }),
     false
   );
+});
+
+test('最終文以外でも音声終端間近 (終端 100ms 以内) は終端まで待つ (v1.9 からある挙動を維持)', () => {
+  const base = { isLastSentence: false, didJustFinish: false, duration: 120.0, sentenceEndSec: 119.96 };
+  assert.equal(waitForAudioEnd({ ...base, currentTime: 119.95 }), true);
+  assert.equal(waitForAudioEnd({ ...base, currentTime: 119.80 }), false);
+  assert.equal(waitForAudioEnd({ ...base, currentTime: 119.95, sentenceEndSec: 100.0 }), false);
 });

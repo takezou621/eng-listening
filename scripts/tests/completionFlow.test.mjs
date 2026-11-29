@@ -30,6 +30,6 @@ test('ユーザーが中断して予約・比較・シーケンスが解除さ�
   );
 });
 
-test('録音再生中 (source=user) は従来どおりフロー対象外 (再生終端で表示)', () => {
-  assert.equal(isModelFlowActive({ ...idle, comparingSource: 'user' }), false);
+test('連続聞き比べの録音再生中 (source=user) もフローの途中 (自分の録音が流れている間は出さない)', () => {
+  assert.equal(isModelFlowActive({ ...idle, comparingSource: 'user' }), true);
 });

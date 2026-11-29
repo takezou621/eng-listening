@@ -645,10 +645,14 @@ function LessonPlayerScreen({
     recordGenRef.current += 1;
   };
 
+  // お手本 → 録音 / 聞き比べフローの途中状態。遅延解除 effect から呼ぶため、
+  // ref ではなく state (comparing / recordingSentence / pendingRecord) を読む。
+  // compareSeqRef は比較中は必ず comparing が null にならない (compareSequential → playModel が同じイベント内で
+  // comparing を 'model' にする) ため、state の変更だけで effect が再実行される
   const modelFlowState = (): ModelFlowState => ({
     comparingSource: comparing?.source ?? null,
     recordingSentence,
-    pendingRecord: pendingRecordRef.current,
+    pendingRecord,
     compareSeqActive: compareSeqRef.current !== null,
   });
 
@@ -1006,7 +1010,7 @@ function LessonPlayerScreen({
     if (!completionDeferredRef.current) return;
     if (isModelFlowActive(modelFlowState())) return;
     completionDeferredRef.current = false;
-    presentCompletion();
+    presentCompletionIfDone();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [comparing, recordingSentence, pendingRecord]);
 
@@ -1360,23 +1364,16 @@ function LessonPlayerScreen({
 
   useEffect(() => {
     if (comparing?.source !== 'model' || comparingModelEndSec === null) return;
-    // 音声終端間近 (更新間隔 100ms 以内) では pause せず終端まで再生させる。
-    // 終端手前で止めると didJustFinish が発火せずレッスン完了が記録されずに終わるため。
-    // (全レッスンで最終文の endSec の後に約 0.5 秒の無音があり、最終文は音声終端まで再生させる — 下記)
-    // didJustFinish 自身は止める (pause は完了済み再生への no-op で、録音予約だけを行う)
-    const nearAudioTail =
-      status.duration > 0 &&
-      comparingModelEndSec >= status.duration - STATUS_UPDATE_INTERVAL_MILLIS / 1000 &&
-      status.duration - t <= STATUS_UPDATE_INTERVAL_MILLIS / 1000;
-    // 最終文の文末は音声終端ではない (末尾に無音の余白がある)。文末で止めると didJustFinish が
-    // 発火せずレッスン完了が記録されないため、最終文は終端まで再生させる (#132)
+    // 文末で止めず音声終端 (didJustFinish) まで待つかどうか (最終文の無音余白・音声終端間近)。
+    // 終端手前で止めると didJustFinish が発火せずレッスン完了が記録されないため
     const waitForAudioEnd = shouldWaitForAudioEnd({
       isLastSentence: comparing.index === sentences.length - 1,
       didJustFinish: status.didJustFinish,
       duration: status.duration,
       sentenceEndSec: comparingModelEndSec,
+      currentTime: t,
     });
-    if (!modelPausedRef.current && !waitForAudioEnd && !(nearAudioTail && !status.didJustFinish) && shouldStopModelSegment({
+    if (!modelPausedRef.current && !waitForAudioEnd && shouldStopModelSegment({
       endSec: comparingModelEndSec,
       currentTime: t,
       duration: status.duration,
