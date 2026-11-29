@@ -30,3 +30,22 @@ export function shouldStopModelSegment(input: ModelSegmentStopInput): boolean {
   if (input.didJustFinish) return true;
   return input.currentTime >= segmentEndThreshold(input.endSec, input.duration);
 }
+
+/** 最終文の文末から音声終端までの許容する無音の長さ (秒)。全レッスンの音声は文末の後に約 0.5 秒の無音を含む */
+export const LAST_SENTENCE_TAIL_MAX_SEC = 1.0;
+
+/**
+ * 最終文のお手本再生で、文末で止めず音声終端 (didJustFinish) まで待つべきか。
+ * 最終文の文末は音声終端と一致していない (末尾に無音の余白がある) ため、文末で止めると
+ * didJustFinish が発火せずレッスン完了が記録されない。余白が許容内なら終端まで再生させる。
+ */
+export function shouldWaitForAudioEnd(input: {
+  isLastSentence: boolean;
+  didJustFinish: boolean;
+  duration: number;
+  sentenceEndSec: number;
+}): boolean {
+  if (!input.isLastSentence || input.didJustFinish || input.duration <= 0) return false;
+  const tail = input.duration - input.sentenceEndSec;
+  return tail > 0 && tail <= LAST_SENTENCE_TAIL_MAX_SEC;
+}

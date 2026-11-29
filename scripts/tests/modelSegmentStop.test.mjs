@@ -2,7 +2,10 @@
 // ※ .ts を直接 import するため Node 22.18+ / 23.6+ (型ストリッピング既定有効) が必要
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { shouldStopModelSegment } from '../../src/features/player/modelSegmentStop.ts';
+import {
+  shouldStopModelSegment,
+  shouldWaitForAudioEnd as waitForAudioEnd,
+} from '../../src/features/player/modelSegmentStop.ts';
 
 const base = { endSec: 4.5, currentTime: 0, duration: 120, started: true, didJustFinish: false };
 
@@ -44,4 +47,37 @@ test('音声終端が文末より手前の場合は終端の手前 50ms をし�
 
 test('duration 不明 (0) の場合は文末をそのまま使う', () => {
   assert.equal(shouldStopModelSegment({ ...base, duration: 0, currentTime: 4.5 }), true);
+});
+
+// --- 最終文: 文末の後に無音の余白がある音声は終端まで待つ (#132) ---
+test('最終文は文末で止めず音声終端まで待つ (末尾 0.5 秒の無音)', () => {
+  assert.equal(
+    waitForAudioEnd({ isLastSentence: true, didJustFinish: false, duration: 30.01, sentenceEndSec: 29.557 }),
+    true
+  );
+});
+
+test('最終文でも音声終端に届いた (didJustFinish) ら待たない', () => {
+  assert.equal(
+    waitForAudioEnd({ isLastSentence: true, didJustFinish: true, duration: 30.01, sentenceEndSec: 29.557 }),
+    false
+  );
+});
+
+test('最終文以外は待たない (文末で止める)', () => {
+  assert.equal(
+    waitForAudioEnd({ isLastSentence: false, didJustFinish: false, duration: 30.01, sentenceEndSec: 20.0 }),
+    false
+  );
+});
+
+test('余白が許容を超える場合・duration 不明の場合は待たない', () => {
+  assert.equal(
+    waitForAudioEnd({ isLastSentence: true, didJustFinish: false, duration: 32.0, sentenceEndSec: 29.5 }),
+    false
+  );
+  assert.equal(
+    waitForAudioEnd({ isLastSentence: true, didJustFinish: false, duration: 0, sentenceEndSec: 29.5 }),
+    false
+  );
 });
