@@ -23,7 +23,7 @@ test('連続聞き比べの途中 (お手本終了 → 録音再生までの待�
   assert.equal(isModelFlowActive({ ...idle, compareSeqActive: true }), true);
 });
 
-test('予約だけ残っている (お手本再生後の録音開始待ち) 状態の組み合わせも途中', () => {
+test('お手本再生と録音予約が同時にある状態 (お手本の後に録音する予約中) も途中', () => {
   assert.equal(isModelFlowActive({ ...idle, comparingSource: 'model', pendingRecord: 7 }), true);
 });
 
