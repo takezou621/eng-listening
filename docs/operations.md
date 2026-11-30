@@ -55,7 +55,8 @@ xcodebuild test -workspace ios/app.xcworkspace -scheme duo-smoke -configuration 
 2026-11-22、v1.0 の審査が Apple の自動チェックでリジェクトされた（NSMicrophoneUsageDescription が Expo のデフォルト文 "Allow $(PRODUCT_NAME) to access your microphone" のままで、用途として不十分と判定）。再発防止として、以下を提出前の必須ゲートとする。
 
 - 提出する全ビルドについて、**最終バイナリ**（.ipa を展開した .app の Info.plist、またはアーカイブ済みアプリの Info.plist）に含まれるすべての `NS*UsageDescription` を一覧化し、文面を確認する。設定ファイル（app.config.ts やプラグイン設定）が正しくても提出可否の判定には使わない。判定は常に最終成果物で行う（W7 の「両テーマ確認」と同じ原則）。
-- プラグインやフレームワークのデフォルト文・汎用文（例: "Allow ... to access your ..."、"App needs ... access"）が1つでも残っていたら**提出禁止**。用途文字列は「どの機能で・何のために・データをどう扱うか（外部送信の有無を含む）」を具体的に書く。
+- プラグインやフレームワークのデフォルト文・汎用文（例: "Allow ... to access your ..."、"App needs ... access"）が1つでも残っていたら**提出禁止**。
+  - **既知の例外 (2026-11-30 時点)**: `NSLocalNetworkUsageDescription` の expo-dev-client 既定文 "Expo Dev Launcher uses the local network to discover and connect to development servers running on your computer." は、v1.1〜v1.11 で Apple の審査を通過している。マイク (ユーザーの音声を扱う) と違い開発時の LAN 接続の説明であり、ユーザーデータを扱わないため、この 1 文に限り例外として扱う。**他の権限・他の文面は例外にしない**。例外を無くす方向 (app.config.ts で用途文を上書き、または本体から expo-dev-client を外す) は次版候補 (`docs/appstore/submissions.md` v1.11 の教訓参照)。用途文字列は「どの機能で・何のために・データをどう扱うか（外部送信の有無を含む）」を具体的に書く。
 - 新しい権限（マイク、カメラ、写真、位置情報、通知、トラッキング等）を追加する PR は、用途文字列の設定を同じ PR に含め、文面を PR 本文に明記する。文面のない権限追加 PR はマージしない。
 - この監査は §1 の提出手順の一部であり、実施記録（確認した文字列の一覧）を提出時の報告に含める。
 - 2026-11-24 から `scripts/release/appstore-upload.sh` がこのゲートを自動実行する（生成直後の Info.plist とアーカイブ済み .app の Info.plist の両方で、プレースホルダ文を検出したらアーカイブ前に失敗する。マイク用途文は確定文の接頭一致も検査）。ただし自動化の有無にかかわらず、人が文面を読んで確認する義務は残る。

@@ -131,7 +131,8 @@
 - `appstore-upload.sh` は bash で起動する (上記)
 - ユーザー確認ダイアログ (`ask_user_question`) は応答が返るまでツール呼び出しが止まる。期限のあるリリース作業では
   使わず、判断は「除外して進め、報告に明記」で通す
-- GA4 Data API の認証 (`gcloud auth application-default login --scopes=analytics.readonly`) と ASC `vendorNumber` の確認は
+- `NSLocalNetworkUsageDescription` の expo-dev-client 既定文を §1.2 の例外として明記した (docs/operations.md §1.2)。例外を無くす (app.config.ts で用途文を上書き) ことは本体変更を伴うため次版候補
+- GA4 Data API の認証 (`gcloud auth application-default login --scopes=https://www.googleapis.com/auth/analytics.readonly`) と ASC `vendorNumber` の確認は
   12 月初旬の月次作業 (**2026-11 最終値の確定記入**) までに潰す (`docs/monthly-review.md` §5)
 
 ## v1.9 (build 18) — 2026-11-29
