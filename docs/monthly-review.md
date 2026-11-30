@@ -43,8 +43,8 @@ KPI の定義 (集計式・イベント名・注意点) は `docs/metrics-map.md
 手順 (所要 15〜20 分)。**各 KPI を出せるクエリは違う** (§4)。1 つのクエリで全 KPI を埋めようとしない。
 
 1. GA4 探索で §4 の保存クエリを開き、期間を前週 (月〜日) に変えて実行する。
-   - `Weekly KPI` → K1 (完走率)、K2、K4
-   - `Weekly KPI detail` → K3 (`completed = "true"` のみ分子)、K5 の **ユーザー数** (§2 の式)
+   - `KPI events` (§4) → K1 (完走率)、K2、K4
+   - `KPI detail` (§4) → K3 (`completed = "true"` のみ分子)、K5 の **ユーザー数** (§2 の式)
    - `North Star` (ユーザー別完了回数) → North Star
    - K7 は週次では見ない (コホートが月単位のため)。
 2. 結果を CSV で出力し、`docs/evidence/weekly/YYYY-Www.md` に次の表で転記する (数値だけ。判定は書かない)。
