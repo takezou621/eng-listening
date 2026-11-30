@@ -1,6 +1,6 @@
 # ミミトレ 運用手順書
 
-最終更新: 2026-12-01（2026-11 月次振り返り第 1 段の記録を `docs/monthly-review.md` §9 と `docs/evidence/monthly/2026-11.md` に追加）
+最終更新: 2026-12-01（v1.13 / build 22 提出。2026-11 月次振り返り第 1 段の記録を `docs/monthly-review.md` §9 と `docs/evidence/monthly/2026-11.md` に追加）
 
 日常運用とリリース作業の手順をまとめたものです。設計は `docs/architecture.md`、計測の定義は `docs/metrics.md`、KPI 集計定義は `docs/metrics-map.md` §4、月次振り返り (KPI 実測の手順・取得元) は `docs/monthly-review.md`、コンテンツ生成は `docs/content-pipeline.md` を参照してください。
 
