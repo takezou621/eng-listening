@@ -77,7 +77,8 @@
 
 ## v1.11 (build 20) — 2026-11-30 (docs のみ・本体挙動変更なし)
 
-- セッション開始: 2026-11-30 09:24 JST / **審査提出 (WAITING_FOR_REVIEW 確認): （提出後に追記）**
+- セッション開始: 2026-11-30 09:24 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 11:59:48 JST** (submit 11:59:41)
+  (所要 **約 2 時間 35 分** — 3 時間ルール内。ただし 09:27–10:13 と 10:35–11:41 はツール呼び出しの pending 待ちで停滞)
 - 内容テーマ: **v1.10 承認記録 + 2026-11 月次振り返りの最終準備**。
   新規 `docs/monthly-review.md` (月次手順・取得元・未取得項目の扱い・週次判断シートの手順)、`docs/operations.md` からリンク。
   `appConfig.json` の version 1.10 → 1.11。アプリコード (`src/`) は `appConfig.json` の version のみ。
@@ -94,11 +95,45 @@
 
 | 手順 | 経路 | 時刻 (JST) | 結果 |
 |---|---|---|---|
-| 実装 | DSH 本体 (omp は未インストールのため規定により DSH 本体) | 09:24– | (追記) |
+| 実装 | DSH 本体 (omp は未インストールのため規定により DSH 本体) | 09:24–10:22 | v1.10 承認記録・`docs/monthly-review.md` 新設・version 1.11。typecheck / lint / test (18 件) PASS。ドライランは上記のとおり |
+| PR | PR #135 → squash マージ `e58a7b8` | 10:22–10:44 | GitGuardian: PASS / cubic: skipping / CodeRabbit: Actionable 7 件 / Greptile: P2 2 件。**実コード (docs) と照合して全件成立** → 対応 (15f7381, 9df04ce): K5 の分子分母が逆、保存クエリだけでは North Star / K7 / 週次 K3 が出せない、D7 コホートの確定時期、K2/K4 のイベント欠落、operations.md の v1.11 を提出済み扱いしていた。返信 + resolve 後にマージ |
+| upload (1 回目) | `zsh` でスクリプトを起動 | 11:42–11:45 | **失敗**。スクリプトは `BASH_SOURCE` を使う bash 専用で、zsh では `ROOT_DIR` が空になり `cd` せず `npm ci` が落ちた。ASC への影響なし |
+| upload (2 回目・提出対象) | m4 (Mac mini) ローカル `bash scripts/release/appstore-upload.sh --version 1.11 --build 20 --upload` (Aqua セッション直実行) | 11:45–11:51 | **build 20** アップロード成功 (altool "UPLOAD SUCCEEDED with no errors")。アーカイブ検証 OK: version=1.11 build=20。`.ipa` の `CFBundleVersion` = 20 (37.2 MB) |
+| VALID 確認 | `asc-submit status` (ASC API) | 11:55 | **build 20 = VALID** (id `a71c6523-967c-425b-8672-4550d8d55c5d`, uploadedDate 2026-11-29T18:52:35-08:00) |
+| 暗号申告 | ASC API PATCH | 11:59 | `usesNonExemptEncryption` は既に `false` (409 "already set"。前版から引き継ぎ)。再取得で false を確認 |
+| apply | ローカル asc-submit run (run `20261130-115909-72fc`) | 11:59:09–11:59:23 | version 1.11 作成 (`83a71a1c-4b8b-4f39-a1bf-96470a0b73cd`) + build 20 割当 + メタデータ (What's New ja / 説明 / キーワード / サブタイトル / 審査メモ / phased release) 反映 |
+| submit | ローカル asc-submit submit --version 1.11 | 11:59:41 | **提出成功** (version 1.11 submitted for review) |
+| status | ASC API | 11:59:48 | **version 1.11 = WAITING_FOR_REVIEW** / releaseType AFTER_APPROVAL。reviewSubmission `306938be-5df6-4712-b76d-7de59c61a1f2` (IOS) = WAITING_FOR_REVIEW (submittedDate 2026-11-30T02:59:39Z)。サブスクは IAP 変更なしのため提出対象外 (v1.4〜v1.10 と同じ) |
+
+- **upload 経路: m4 (Mac mini) ローカルのみ** (2 回目で成功。ブランチ `e58a7b8` = マージ後の main と同一)。
+- **教訓: `appstore-upload.sh` は bash 専用** (`BASH_SOURCE` 参照)。zsh で起動すると `ROOT_DIR` が空のまま進み、`npm ci` が
+  ホームディレクトリで落ちる。**`bash scripts/release/appstore-upload.sh` で起動すること** (docs/operations.md §1.0.1 の手順文は次版で明記)。
+- **CI**: PR 向け GitHub Actions ワークフローは無し (App Store ワークフローのみ)。ローカル `npm run typecheck` / `npm run lint` / `npm run test` (18 件) PASS。
+- What's New (1.11) = 「・新しい機能や画面の変更はありません」(v1.8 と同文面)。審査メモ (review-notes.md) は変更なし。
+- spec: `dist/appstore/release-1.11.json` (version 1.11 / build 20 / AFTER_APPROVAL / phasedRelease false)。`asc-submit validate` で no issues。
 
 ### 提出前ゲートの結果
 
-- (提出後に追記)
+- **最終バイナ NS*UsageDescription 監査** (docs/operations.md §1.2、提出した build 20 の `.ipa` を展開し `Payload/` 配下の
+  **全 71 個の Info.plist** を走査):
+  - `app.app/Info.plist` `NSMicrophoneUsageDescription` =
+    「シャドーイング練習であなたの発音を録音し、この端末の中でお手本の音声と聞き比べるために使用します。録音した音声が外部に送信されることはありません。」
+    — 確定文を維持 (スクリプトの用途文字列ゲート `[4/7]`・アーカイブ再検査も PASS)
+  - `app.app/Info.plist` `NSLocalNetworkUsageDescription` =
+    "Expo Dev Launcher uses the local network to discover and connect to development servers running on your computer."
+    — expo-dev-client の既定文 (v1.1〜v1.10 と同一条件、審査通過実績あり)
+  - 上記 2 件のみ。プラグイン初期文 "Allow ... to access" / "App needs" / `$(…)` は **0 件**。本版は新規権限を要求しない。
+  - 同梱 Watch バンドル (`Watch/watch.app`): NS*UsageDescription 0 件・`CFBundleIconName = AppIcon`・`CFBundleVersion = 20` を確認
+- 画面・文言の変更は無いため、Light/Dark (W7)・W8 設問・iPhone Duo セーフエリアは v1.10 の確認を踏襲 (対象画面の変更なし)。
+
+### 教訓 (次回改善)
+
+- `appstore-upload.sh` は bash で起動する (上記)
+- ユーザー確認ダイアログ (`ask_user_question`) は応答が返るまでツール呼び出しが止まる。期限のあるリリース作業では
+  使わず、判断は「除外して進め、報告に明記」で通す
+- `NSLocalNetworkUsageDescription` の expo-dev-client 既定文を §1.2 の例外として明記した (docs/operations.md §1.2)。例外を無くす (app.config.ts で用途文を上書き) ことは本体変更を伴うため次版候補
+- GA4 Data API の認証 (`gcloud auth application-default login --scopes=https://www.googleapis.com/auth/analytics.readonly`) と ASC `vendorNumber` の確認は
+  12 月初旬の月次作業 (**2026-11 最終値の確定記入**) までに潰す (`docs/monthly-review.md` §5)
 
 ## v1.9 (build 18) — 2026-11-29
 

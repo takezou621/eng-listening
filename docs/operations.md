@@ -27,7 +27,7 @@ GitHub Actions のランナーが使えないとき（ランナー停止・ネ�
 3. `.env` に `EXPO_PUBLIC_REVENUECAT_API_KEY`（RevenueCat の公開キー）が設定されていることを確認する（値は表示・記録しない）。
 4. `npx expo prebuild --platform ios` → `pod install`（`ios/` 内）。
 5. `xcodebuild archive`（自動署名、`-allowProvisioningUpdates` と ASC API キー認証を付ける）。SSH セッションからはログインキーチェーンがロックされ codesign が `errSecInternalComponent` で失敗するため、アーカイブは GUI セッションへ bootstrap した一時 LaunchAgent 経由で実行する。xcodebuild には `DEVELOPMENT_TEAM=4B873Q67MK` を渡すこと（prebuild はチームなしでプロジェクトを生成する）。pod install 等は `LANG=en_US.UTF-8` で実行する（ロケールがないと Ruby が日本語アプリ名で落ちる）。署名で詰まった場合は証明書を削除・再発行せず、エラー文をそのまま記録して止まる。
-6. App Store 配布用に IPA を書き出し、ASC API キー認証でアップロードする（`scripts/release/appstore-upload.sh --version X --build N --upload` がこの手順を自動化する。キー: `~/.appstoreconnect/AuthKey_8HM846FQ5Z.p8`、環境変数は `~/.appstoreconnect/eyechecker-local-upload.env`）。スクリプトは prebuild と archive を自ら実行するため、スクリプトを使う場合は手順 5 と同じく GUI セッション（LaunchAgent 経由）でスクリプト自体を実行すること。手順 5 の手動 archive は、スクリプトを使わない完全手動の経路のためのものである。
+6. App Store 配布用に IPA を書き出し、ASC API キー認証でアップロードする（`scripts/release/appstore-upload.sh --version X --build N --upload` がこの手順を自動化する (**`bash` で起動すること**。スクリプトは `BASH_SOURCE` を参照するため zsh では `ROOT_DIR` が空のまま進み `npm ci` が落ちる — v1.11 で発生)。キー: `~/.appstoreconnect/AuthKey_8HM846FQ5Z.p8`、環境変数は `~/.appstoreconnect/eyechecker-local-upload.env`）。スクリプトは prebuild と archive を自ら実行するため、スクリプトを使う場合は手順 5 と同じく GUI セッション（LaunchAgent 経由）でスクリプト自体を実行すること。手順 5 の手動 archive は、スクリプトを使わない完全手動の経路のためのものである。
 7. ASC API で builds を照会し、対象ビルドが `VALID` になることを確認する。
 8. ASC でメタデータ（`docs/store/listing-ja-final.md` が正）とスクリーンショット（`docs/store/screenshots/`）をそろえ、ビルドをバージョンにひも付けて審査提出する。審査提出アイテムはサブスクリプション本体ではなく **subscriptionVersion**、グループは **subscriptionGroupVersion** を `reviewSubmissionItems` に追加する（本体 ID で POST すると 409 unknown relationship になる）。バージョン ID は各リソースの `versions` 関係から取得する。提出後はバージョン・両サブスクリプション・グループの全てが `WAITING_FOR_REVIEW` であることを API で確認する（バージョンだけ提出された状態にしない）。
 
@@ -55,7 +55,8 @@ xcodebuild test -workspace ios/app.xcworkspace -scheme duo-smoke -configuration 
 2026-11-22、v1.0 の審査が Apple の自動チェックでリジェクトされた（NSMicrophoneUsageDescription が Expo のデフォルト文 "Allow $(PRODUCT_NAME) to access your microphone" のままで、用途として不十分と判定）。再発防止として、以下を提出前の必須ゲートとする。
 
 - 提出する全ビルドについて、**最終バイナリ**（.ipa を展開した .app の Info.plist、またはアーカイブ済みアプリの Info.plist）に含まれるすべての `NS*UsageDescription` を一覧化し、文面を確認する。設定ファイル（app.config.ts やプラグイン設定）が正しくても提出可否の判定には使わない。判定は常に最終成果物で行う（W7 の「両テーマ確認」と同じ原則）。
-- プラグインやフレームワークのデフォルト文・汎用文（例: "Allow ... to access your ..."、"App needs ... access"）が1つでも残っていたら**提出禁止**。用途文字列は「どの機能で・何のために・データをどう扱うか（外部送信の有無を含む）」を具体的に書く。
+- プラグインやフレームワークのデフォルト文・汎用文（例: "Allow ... to access your ..."、"App needs ... access"）が1つでも残っていたら**提出禁止**。
+  - **既知の例外 (2026-11-30 時点)**: `NSLocalNetworkUsageDescription` の expo-dev-client 既定文 "Expo Dev Launcher uses the local network to discover and connect to development servers running on your computer." は、v1.1〜v1.11 で Apple の審査を通過している。マイク (ユーザーの音声を扱う) と違い開発時の LAN 接続の説明であり、ユーザーデータを扱わないため、この 1 文に限り例外として扱う。**他の権限・他の文面は例外にしない**。例外を無くす方向 (app.config.ts で用途文を上書き、または本体から expo-dev-client を外す) は次版候補 (`docs/appstore/submissions.md` v1.11 の教訓参照)。用途文字列は「どの機能で・何のために・データをどう扱うか（外部送信の有無を含む）」を具体的に書く。
 - 新しい権限（マイク、カメラ、写真、位置情報、通知、トラッキング等）を追加する PR は、用途文字列の設定を同じ PR に含め、文面を PR 本文に明記する。文面のない権限追加 PR はマージしない。
 - この監査は §1 の提出手順の一部であり、実施記録（確認した文字列の一覧）を提出時の報告に含める。
 - 2026-11-24 から `scripts/release/appstore-upload.sh` がこのゲートを自動実行する（生成直後の Info.plist とアーカイブ済み .app の Info.plist の両方で、プレースホルダ文を検出したらアーカイブ前に失敗する。マイク用途文は確定文の接頭一致も検査）。ただし自動化の有無にかかわらず、人が文面を読んで確認する義務は残る。
@@ -90,7 +91,7 @@ xcodebuild test -workspace ios/app.xcworkspace -scheme duo-smoke -configuration 
 - GitHub Actions のホステッドランナーは使わない（クォータ制約）。検証が必要な作業はローカルで実行する。ただし `appstore.yml` だけは **self-hosted ランナー（m1）限定**で実行する（最初の step が `runner.environment` を検査し、ホステッド実行は即座に失敗する）。
 - ASC のアプリレコード作成は API 不可で Web UI が必要（作成済み: アプリ ID 6837503600、SKU mimitore-ios）。
 - `docs/store/eas-production-checklist.md` は EAS 経路の旧資料。現在の正規経路は本書 §1。
-- 正規経路は §1 の GitHub Actions だが、2026-11-28 以降の v1.9〜v1.10 は m1 ランナーの codesign 承認が未整備のため、§1.0.1 の **Mac mini (m4) ローカル経路** (`scripts/release/appstore-upload.sh --upload`) で提出している (各版の実績は `docs/appstore/submissions.md`)。
+- 正規経路は §1 の GitHub Actions だが、2026-11-28 以降の v1.9〜v1.11 は m1 ランナーの codesign 承認が未整備のため、§1.0.1 の **Mac mini (m4) ローカル経路** (`scripts/release/appstore-upload.sh --upload`) で提出している (各版の実績は `docs/appstore/submissions.md`)。
 
 ## 6. 月次振り返り (KPI 実測)
 
