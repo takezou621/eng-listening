@@ -152,7 +152,8 @@
 
 ## v1.12 (build 21) — 2026-11-30 (docs のみ・本体挙動変更なし)
 
-- セッション開始: 2026-11-30 23:42 JST / **審査提出 (WAITING_FOR_REVIEW 確認): （提出後に追記）**
+- セッション開始: 2026-11-30 23:42 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 2026-12-01 00:19:35 JST** (submit 00:19:24)
+  (所要 **約 38 分** — 3 時間ルール内)
 - 内容テーマ: **v1.11 承認記録 + 2026-11 月次振り返り本番実施の最終整備** (eyechecker 2.55 / Kilde 0.56.0 と同型)。
   上記のとおり v1.11 の承認・公開を台帳へ転記。`docs/monthly-review.md` に本番実施前の最終確認 (§8) を追加し、
   取得元・取得可能時期・未取得項目の扱いを再確認。`appConfig.json` の version 1.11 → 1.12。
@@ -163,11 +164,40 @@
 
 | 手順 | 経路 | 時刻 (JST) | 結果 |
 |---|---|---|---|
-| 実装 | DSH 本体 (omp 未インストールのため) | 23:42– | (提出後に追記) |
+| 実装 | DSH 本体 (omp 未インストールのため) | 23:42–23:49 | v1.11 承認記録・`docs/monthly-review.md` §8 新設・version 1.12。typecheck / lint / test (18 件) PASS。spec 生成 + `asc-submit validate` no issues |
+| PR | PR #137 → squash マージ `b6cb2d5` (mergedAt 2026-11-30T15:03:38Z = 00:03:38 JST) | 23:49–00:03 | GitGuardian: PASS / cubic: skipping / Greptile: 指摘なし (Low impact) / CodeRabbit: Actionable 1 件 (**成立** — D1/D7 の確定コホート条件「D1 = 作業日 − 2 日 / D7 = 作業日 − 8 日」が GA4 の 48 時間遅延を含まない) → `30430d4` で「D1 = − 4 日 / D7 = − 10 日」に修正 (§1・§2・§8) → resolve 後にマージ |
+| upload | m4 (Mac mini) ローカル `bash scripts/release/appstore-upload.sh --version 1.12 --build 21 --upload` (Aqua セッション直実行) | 00:03:48–00:13:59 | **build 21** アップロード成功 (altool "UPLOAD SUCCEEDED with no errors", Delivery UUID `7b4a42a2-…`)。アーカイブ検証 OK: version=1.12 build=21。`.ipa` 37.2 MB |
+| VALID 確認 | `asc-submit status` (ASC API) | 00:18:22 | **build 21 = VALID** (id `7b4a42a2-ea4d-400d-880e-6966383b0e22`, uploadedDate 2026-11-30T07:15:18-08:00)。00:15 PROCESSING → 00:18 VALID |
+| apply | ローカル asc-submit run (run `20261201-001826-2d26`) | 00:18:26–00:18:44 | version 1.12 作成 (`a4e7b00b-f45f-41a5-9fd6-b15ea4031388`) + build 21 割当 + メタデータ (What's New ja / 説明 / キーワード / サブタイトル / 審査メモ / phased release) 反映 |
+| submit (1 回目) | ローカル asc-submit submit --version 1.12 | 00:18:54 | **拒否**: build 21 の `usesNonExemptEncryption` が未設定 (次の行で設定後に再実行) |
+| 暗号申告 | ASC API PATCH | 00:19:10 | build 21 は `usesNonExemptEncryption` **未設定** (None) で、1 回目の submit が「You must provide a value for the attribute 'usesNonExemptEncryption'」で拒否 → PATCH で `false` を設定 (v1.1 / v1.2 でも同じ拒否が発生) |
+| submit (2 回目・提出対象) | 同コマンドを再実行 | 00:19:24 | **提出成功** (version 1.12 submitted for review) |
+| status | ASC API | 00:19:35 | **version 1.12 = WAITING_FOR_REVIEW** / releaseType AFTER_APPROVAL。reviewSubmission `21141664-4a5f-46e8-9d1c-feddd69ef2f9` (IOS) = WAITING_FOR_REVIEW (submittedDate 2026-11-30T15:19:33Z)。サブスクは IAP 変更なしのため提出対象外 (v1.4〜v1.11 と同じ) |
 
 ### 提出前ゲートの結果
 
-- (提出後に追記)
+- **最終バイナリ NS*UsageDescription 監査** (docs/operations.md §1.2、提出した build 21 の `.ipa` を展開し `Payload/` 配下の
+  **全 71 個の Info.plist** を走査):
+  - `app.app/Info.plist` `NSMicrophoneUsageDescription` =
+    「シャドーイング練習であなたの発音を録音し、この端末の中でお手本の音声と聞き比べるために使用します。録音した音声が外部に送信されることはありません。」
+    — 確定文を維持 (スクリプトの用途文字列ゲート `[4/7]`・アーカイブ再検査も PASS)
+  - `app.app/Info.plist` `NSLocalNetworkUsageDescription` =
+    "Expo Dev Launcher uses the local network to discover and connect to development servers running on your computer."
+    — expo-dev-client の既定文 (§1.2 の既知の例外。v1.1〜v1.11 と同一条件)
+  - 上記 2 件のみ。プラグイン初期文 "Allow ... to access" / "App needs" / `$(…)` は **0 件**。本版は新規権限を要求しない。
+  - 同梱 Watch バンドル (`Watch/watch.app`): `CFBundleShortVersionString = 1.12`・`CFBundleVersion = 21`・`CFBundleIconName = AppIcon`・`UIBackgroundModes = audio` を確認
+- 画面・文言の変更は無いため、Light/Dark (W7)・W8 設問・iPhone Duo セーフエリアは v1.11 の確認を踏襲 (対象画面の変更なし)。
+- **upload 経路: m4 (Mac mini) ローカルのみ** (1 回で成功。`b6cb2d5` = マージ後の main)。`.env` の RevenueCat キーは設定済み (値は未記録)。
+- **CI**: PR 向け GitHub Actions ワークフローは無し (App Store ワークフローのみ)。ローカル `npm run typecheck` / `npm run lint` / `npm run test` (18 件) PASS。
+- What's New (1.12) = 「・新しい機能や画面の変更はありません」(v1.8 / v1.11 と同文面)。審査メモ (review-notes.md) は変更なし。
+- spec: `dist/appstore/release-1.12.json` (version 1.12 / build 21 / AFTER_APPROVAL / phasedRelease false)。`asc-submit validate` で no issues。
+
+### 教訓 (次回改善)
+
+- **build の `usesNonExemptEncryption` は引き継がれるとは限らない** (既に設定済みなら PATCH は 409 already set)。v1.11 では「前版から引き継ぎ」で 409 already set だったが、本版の build 21 は
+  未設定 (None) で submit が拒否された。**VALID 確認後に PATCH で `false` を設定してから submit する** を手順に固定する。
+  `docs/operations.md` §1.0.1 の手順 7 に明記した (本 PR)。
+- D1/D7 の確定コホート条件は GA4 の遅延 (上限 48 時間) を含めて「D1 = 作業日 − 4 日 / D7 = 作業日 − 10 日」(`docs/monthly-review.md` §1)。
 
 ## v1.9 (build 18) — 2026-11-29
 
