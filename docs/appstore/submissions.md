@@ -135,6 +135,40 @@
 - GA4 Data API の認証 (`gcloud auth application-default login --scopes=https://www.googleapis.com/auth/analytics.readonly`) と ASC `vendorNumber` の確認は
   12 月初旬の月次作業 (**2026-11 最終値の確定記入**) までに潰す (`docs/monthly-review.md` §5)
 
+### 承認・公開 (2026-11-30 23:43 JST 確認)
+
+| 項目 | 値 | 取得元・時刻 |
+|---|---|---|
+| ASC 版状態 | **v1.11 = READY_FOR_SALE** (version `83a71a1c-…`) / releaseType AFTER_APPROVAL | ASC API (`asc-submit status --version 1.11`) / 2026-11-30 23:44 JST |
+| 公開日時 | **2026-11-30T14:35:12Z (= 2026-11-30 23:35 JST)** / version 1.11 | iTunes Lookup (`id=6837503600&country=jp`) / 2026-11-30 23:39 JST (監督側確認) |
+| build | **20** (VALID のまま) | ASC API (`builds`) / 同時刻 |
+| 申請記録 | **PR #136 マージ済み** (squash `264eeb6`, mergedAt 2026-11-30T03:07:55Z = 12:07 JST) | `gh pr view 136` / 2026-11-30 23:44 JST |
+| 所要 | 提出 11:59:41 JST → 公開 23:35 JST (**約 11 時間 36 分**。前版 v1.10 の約 6 時間 23 分より長い) | 上記 2 つから算出 |
+
+- v1.11 は release-prep issue を切っていない (docs のみの版) ため、閉じる issue は無し。
+- v1.11 の教訓 (§1.0.1 の `bash` 起動の明記、`NSLocalNetworkUsageDescription` の例外記載) は PR #136 で
+  `docs/operations.md` に反映済み。GA4 Data API の再認証と ASC `vendorNumber` の確認は **未了のまま** →
+  v1.12 の最終確認 (`docs/monthly-review.md` §8) に引き継ぎ。
+
+## v1.12 (build 21) — 2026-11-30 (docs のみ・本体挙動変更なし)
+
+- セッション開始: 2026-11-30 23:42 JST / **審査提出 (WAITING_FOR_REVIEW 確認): （提出後に追記）**
+- 内容テーマ: **v1.11 承認記録 + 2026-11 月次振り返り本番実施の最終整備** (eyechecker 2.55 / Kilde 0.56.0 と同型)。
+  上記のとおり v1.11 の承認・公開を台帳へ転記。`docs/monthly-review.md` に本番実施前の最終確認 (§8) を追加し、
+  取得元・取得可能時期・未取得項目の扱いを再確認。`appConfig.json` の version 1.11 → 1.12。
+  アプリコード (`src/`) は `appConfig.json` の version のみ。**2026-11 の最終値の確定記入と月次判定は本版では実施していない**。
+- omp は本マシンにインストールされていない (`omp: command not found`) ため、規定により DSH 本体で実施。
+
+### 経路の記録
+
+| 手順 | 経路 | 時刻 (JST) | 結果 |
+|---|---|---|---|
+| 実装 | DSH 本体 (omp 未インストールのため) | 23:42– | (提出後に追記) |
+
+### 提出前ゲートの結果
+
+- (提出後に追記)
+
 ## v1.9 (build 18) — 2026-11-29
 
 - セッション開始: 2026-11-29 05:15 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 06:16:42 JST** (submit 06:16:40)

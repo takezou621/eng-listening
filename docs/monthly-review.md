@@ -1,6 +1,6 @@
 # 月次振り返り手順 (獲得・継続・収益)
 
-最終更新: 2026-11-30 (v1.11 / build 20。初版。ドライランは §5)
+最終更新: 2026-11-30 (v1.12 / build 21。本番実施前の最終確認は §8。ドライランは §5)
 
 月に 1 回、前月の KPI 実測を **誤りなく再現できる形** で集め、翌月の一手を決めるための手順。
 KPI の定義 (集計式・イベント名・注意点) は `docs/metrics-map.md` §4 の正本を参照し、本書は
@@ -37,7 +37,7 @@ KPI の定義 (集計式・イベント名・注意点) は `docs/metrics-map.md
 ## 3. 週次判断シート (手作業。スクリプトは未整備)
 
 **現状 (2026-11-30): 週次判断シートを生成するスクリプトはリポジトリに存在しない。** `scripts/` は
-`generate-icon.swift` / `release/` / `tests/` のみで、asc-submit にも GA4 連携は無い。本版では手順を固定し、
+`generate-icon.swift` / `release/` / `tests/` のみで、asc-submit にも GA4 連携は無い。v1.11 で手順を固定し、
 スクリプト化 (GA4 Data API → CSV/Markdown 変換) は次版候補とする (`docs/metrics-map.md` §5 に D-13 として記録)。
 
 手順 (所要 15〜20 分)。**各 KPI を出せるクエリは違う** (§4)。1 つのクエリで全 KPI を埋めようとしない。
@@ -116,7 +116,7 @@ POST https://analyticsdata.googleapis.com/v1beta/properties/565384874:runReport
 4. 取得に必要な準備 (ADC の再認証、vendor 番号の確認、保存クエリの作成) は `docs/metrics-map.md` §6 (オーナー作業) に追記し、
    次の月次作業の前に潰す。
 
-## 7. 是正 (ドライランで見つけ、本版で反映したもの)
+## 7. 是正 (ドライランで見つけ、v1.11 で反映したもの)
 
 | # | 是正 | 反映先 |
 |---|---|---|
@@ -125,3 +125,28 @@ POST https://analyticsdata.googleapis.com/v1beta/properties/565384874:runReport
 | 3 | GA4 Data API の認証が失効・スコープ不足 | §5 に是正コマンドを明記 |
 | 4 | `salesReports` は JSON でなく `application/a-gzip` 固定、`vendorNumber` 必須 | §2・§5 に明記 |
 | 5 | `docs/metrics-map.md` §6 に「12月の実測判断の前に確認する」項目があったが月次手順が無かった | 本書 §1 から §6 を参照させる |
+
+## 8. 本番実施前の最終確認 (2026-11-30 23:44 JST、v1.12)
+
+12 月初旬の月次作業の前に、ドライラン (§5) で未取得だった項目と手順の実走性を再確認した。**本確認も 2026-11 の最終値の記入ではない。**
+
+| 確認項目 | 結果 | 本番までに必要なこと |
+|---|---|---|
+| iTunes Lookup | **取得可** (v1.11 = `2026-11-30T14:35:12Z`。公開日時の突合に使う) | なし |
+| ASC API 版状態 (`asc-submit versions` / `status`) | **取得可** (v1.11 = READY_FOR_SALE / build 20 VALID) | なし |
+| ASC Sales and Trends (`/v1/salesReports`) | **未取得**。`ASC_VENDOR_NUMBER` は未設定 (本マシン・リポジトリともに値を置かない) | オーナーが ASC「売上とトレンド」→「レポート」で vendor 番号を確認し、実行時だけ環境変数 `ASC_VENDOR_NUMBER` として渡す。**月初は暫定値、中旬に確定値** (§1) |
+| GA4 Data API (`gcloud` ADC) | **未取得**。`gcloud auth application-default print-access-token` が `invalid_grant` (再確認時も失効したまま) | オーナーがブラウザで `gcloud auth application-default login --scopes=https://www.googleapis.com/auth/analytics.readonly` を実施。**実施前は GA4 コンソールの探索 (§4) で代替** (コンソールなら認証整備は不要) |
+| GA4 コンソール (探索・維持レポート) | **未実施** (ブラウザ操作が必要なため agent では実施不可)。保存クエリ (§4) の作成も未確認 | オーナーが §4 の 4 クエリ (`KPI events` / `KPI detail` / `North Star` / `K7 cohort`) を作成。**月次作業の 2〜3 日前に 1 回だけ行う** (初回のみ) |
+| 週次判断シートの生成スクリプト | **存在しない** (再確認: `scripts/` は `generate-icon.swift` / `release/appstore-spec.py` / `release/appstore-upload.sh` / `tests/*.test.mjs` のみ、最終変更 `bdf520c`。asc-submit にも GA4 連携なし) | 週次は **§3 の手作業** (GA4 探索 → CSV → `docs/evidence/weekly/YYYY-Www.md` に転記)、月次は **§1・§2・§4・§6 と下のチェックリスト** (`docs/evidence/monthly/YYYY-MM.md` に転記) で行う。スクリプト化は D-13 のまま次版候補 |
+| `docs/evidence/monthly/` `docs/evidence/weekly/` | **未作成** | 初回の月次・週次作業でディレクトリを作成してファイルを置く |
+
+### 本番実施チェックリスト (12 月初旬、`docs/evidence/monthly/2026-11.md` を新規作成)
+
+1. **作業日を決める**: 12 月 2〜3 営業日目以降。D7 の確定コホートは「作業日 − 8 日」以前、D1 は「作業日 − 2 日」以前 (§1)。
+2. **認証を潰す**: GA4 コンソールにログインできることを確認 (Data API を使う場合のみ ADC の再認証)。Sales and Trends を API で取る場合のみ `ASC_VENDOR_NUMBER` を用意。
+3. **K1〜K5・North Star・K7** を §4 のクエリで取得 (月次は期間を `2026-11-01`〜`2026-11-30` にする)。**North Star のセグメント閾値は月次では `lesson_completed` ≥ 12 に変える** (セグメントは週次の ≥ 3 のままだと「月 3 回以上」になり別の指標になる — §4)。`KPI detail` で `completed` / `choice` / `progress_bucket` 等のパラメータで割る場合は、事前に `docs/metrics-map.md` §6-2 のカスタム定義の登録状況を確認する (未登録のパラメータは探索に出ない)。ユーザー ID 列は保存しない。
+4. **K6 D1 / D7** を維持レポートから取得。月末コホートは「未確定」と書く。
+5. **売上・サブスク** を ASC コンソールから暫定で取得し「暫定」の印を付ける (§6-3)。
+6. **取得できなかった項目は「未取得」** と書き、その KPI の月次判定は「判定保留」にする (§6-1, §6-2)。**0 を入れない**。
+7. **獲得** (App Analytics のインプレッション・プロダクトページビュー・ダウンロード数・転換率、レビュー数・評価) を ASC コンソールと iTunes Lookup から取得する (§2)。
+8. 判定 (目標対比・前月比。初回は前月比なし) と翌月の一手をシート末尾に書き、issue を切る。
