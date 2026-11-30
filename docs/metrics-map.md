@@ -146,11 +146,12 @@
 | D-9 | 識別不能 | `weak_phrase_added` は手動登録とクイズ不正解による自動登録が同じ関数から発火し、区別できない | v1.6 の「クイズ → 苦手フレーズ登録」の数を単独で数えられない (近似値: `lesson_quiz_answered` (`correct` = `false`, `was_weak` = `false`) の件数) |
 | D-10 | 識別不能 | `shadowing_recorded` はレッスン内と復習プレイリスト内の両方から発火し、同じ `lesson_id` のみ | 復習プレイリストでのシャドーイング実施数を単独で数えられない |
 | D-11 | コメントの古さ | `analyticsStore.ts` の `logEvent` にある JSDoc に「課金関連イベントの呼び出し箇所は現状存在しない」とあるが、`paywall.tsx` で発火している | 挙動への影響なし。次にコードに触れる版でコメントを直す |
-| D-12 | 識別不能 | `purchase_completed` / `purchase_started` に `from` (ペイウォールの流入元) と `plan` が無い。`from` は `paywall_viewed` にだけある | K5 を流入元別に分離できない (§4 K5)。`paywall_viewed` 時点の `from` を購入完了まで持ち回すパラメータの追加が次版候補 |
+| D-12 | 識別不能 | `purchase_completed` / `purchase_started` に `from` (ペイウォールの流入元) と `plan` が無い。`from` は `paywall_viewed` にだけある | K5 を流入元別に分離できない (§4 K5)。`paywall_viewed` 時点の `from` を購入完了まで持ち回るパラメータの追加が次版候補 |
+| D-13 | 手順の未整備 | 週次判断シートを生成するスクリプトが存在しない (`scripts/` は `generate-icon.swift` / `release/` / `tests/` のみ、asc-submit にも GA4 連携なし)。GA4 Data API の認証も 2026-11-30 時点で失効 (ADC `invalid_grant`)・スコープ不足 | v1.11 で手作業手順を `docs/monthly-review.md` §3 に固定。Data API → CSV / Markdown のスクリプト化は次版候補 (§4 のイベント集合を `inListFilter` で指定する形) |
 
 ## 6. GA4 側の確認事項 (オーナー作業)
 
-アプリ外の設定で済む項目。12月の実測判断の前に確認する。
+アプリ外の設定で済む項目。12月の実測判断の前に確認する。月次手順全体は `docs/monthly-review.md`。
 
 1. **キーイベント**: `purchase_completed` / `onboarding_completed` / `lesson_completed` をキーイベントに設定する (`docs/metrics.md` §1 の保留事項。各イベントが一度でもプロパティに到達している必要がある)。
 2. **カスタム定義 (イベント スコープのディメンション)**: 2026-11-22 時点で 13 件のみ登録。v1.4〜v1.7 で増えたパラメータのうち、**レポートや探索で分割して使うもの** は登録が要る可能性がある (未登録のパラメータは BigQuery エクスポートにしか出ない)。対象: `choice`, `sentence_index`, `question_count`, `question_index`, `was_weak`, `answered_count`, `played_count`, `completed`, `item_count`, `delta_accuracy`, `progress_bucket`, `from`, `plan`, `reason`, `action`, `level`。登録状況は GA4 コンソールで確認する。

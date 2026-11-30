@@ -65,6 +65,41 @@
   再生位置が音声終端に依存する処理は `status.duration` (実音声) で判断する
 - 完了表示の遅延は「保留フラグ + 収束判定」で持ち、フロー終端だけに頼らない
 
+### 承認・公開 (2026-11-30 確認)
+
+| 項目 | 値 | 取得元・時刻 |
+|---|---|---|
+| ASC 版状態 | **v1.10 = READY_FOR_SALE** (version `b329b8d8-…`, createdDate 2026-11-29T09:44:58-08:00) / releaseType AFTER_APPROVAL | ASC API (`appStoreVersions`) / 2026-11-30 10:15 JST |
+| 公開日時 | **2026-11-30T00:09:29Z (= 2026-11-30 09:09 JST)** / version 1.10 | iTunes Lookup (`id=6837503600&country=jp`) / 同時刻 |
+| build | **19** (VALID のまま) | ASC API (`builds`) / 同時刻 |
+| issue | **#132 CLOSED** (closedAt 2026-11-29T17:41:30Z) | `gh issue view 132` / 同時刻 |
+| 所要 | 提出 02:46 JST → 公開 09:09 JST (**約 6 時間 23 分**、前版 v1.9 と同程度) | 上記 2 つから算出 |
+
+## v1.11 (build 20) — 2026-11-30 (docs のみ・本体挙動変更なし)
+
+- セッション開始: 2026-11-30 09:24 JST / **審査提出 (WAITING_FOR_REVIEW 確認): （提出後に追記）**
+- 内容テーマ: **v1.10 承認記録 + 2026-11 月次振り返りの最終準備**。
+  新規 `docs/monthly-review.md` (月次手順・取得元・未取得項目の扱い・週次判断シートの手順)、`docs/operations.md` からリンク。
+  `appConfig.json` の version 1.10 → 1.11。アプリコード (`src/`) は `appConfig.json` の version のみ。
+- ドライランの結果 (2026-11-30 10:05–10:20 JST、詳細は `docs/monthly-review.md` §5):
+  - ASC API: 版状態・build 処理状態・reviewSubmission 状態は **取得可**。Sales and Trends (`salesReports`) は
+    `vendorNumber` 未解決のため 400、IAP 一覧は API キー権限で 403 → **売上・サブスク件数は未取得**。
+  - GA4 Data API: `gcloud` ADC は `invalid_grant` で失効、ユーザートークンは Data API スコープ不足で 403 → **K1〜K7・North Star は未取得**。
+    取得には `gcloud auth application-default login --scopes=https://www.googleapis.com/auth/analytics.readonly` が必要。
+  - iTunes Lookup: 取得可 (version・`currentVersionReleaseDate`)。
+  - 週次判断シート: **生成スクリプトはリポジトリに存在しない** (`scripts/` は `generate-icon.swift` / `release/` / `tests/` のみ、
+    asc-submit にも GA4 連携なし)。本版は手順 (手作業 + GA4 探索の保存クエリ) を docs に固定し、スクリプト化は次版候補。
+
+### 経路の記録
+
+| 手順 | 経路 | 時刻 (JST) | 結果 |
+|---|---|---|---|
+| 実装 | DSH 本体 (omp は未インストールのため規定により DSH 本体) | 09:24– | (追記) |
+
+### 提出前ゲートの結果
+
+- (提出後に追記)
+
 ## v1.9 (build 18) — 2026-11-29
 
 - セッション開始: 2026-11-29 05:15 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 06:16:42 JST** (submit 06:16:40)

@@ -150,3 +150,11 @@ https://www.apple.com/legal/internet-services/itunes/dev/stdeula (Apple 標準 E
 ```text
 ・レッスン最終文の練習を中断したとき、完了クイズが表示されない場合がある問題を修正しました
 ```
+
+## What's New (1.11)
+
+(docs のみの版。アプリの挙動・画面の変更は無い。v1.8 と同じ「機能追加を示唆しない」文面)
+
+```text
+・新しい機能や画面の変更はありません
+```
