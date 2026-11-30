@@ -2,6 +2,33 @@
 
 ミミトレ (App ID 6837503600) の審査提出記録。run ID・時刻・ゲート結果を残す。
 
+## v1.13 (build 22) — 2026-12-01 (docs のみ・本体挙動変更なし)
+
+- セッション開始: 2026-12-01 08:33 JST / **審査提出 (WAITING_FOR_REVIEW 確認): （提出後に追記）**
+- 内容テーマ: **v1.12 承認記録 + 2026-11 月次振り返り本番実施の第 1 段**。
+  v1.12 の承認・公開を台帳へ転記 (下記「承認・公開」)。`docs/evidence/monthly/2026-11.md` を新設し、
+  2026-12-01 08:34 JST 時点で **API / Lookup で取得できた最終値** (ASC 版状態・build・iTunes Lookup (US) の公開日時・レビュー数・評価) を記入。
+  GA4 (K1〜K7・North Star)・ASC 売上・App Analytics は **未取得** のまま「未取得」と明記し、取得元・取得可能時期・扱いを確定した。
+  **月次判定の最終結論は出していない** (第 2 段で実施)。
+  `docs/monthly-review.md` §3 の週次判断シートの生成手順を現行 `scripts/` で再確認し、結果を §9 に記録
+  (スクリプトは存在せず、asc-submit にも GA4 連携は無い。§3 の手作業が唯一の経路)。
+  アプリコード (`src/`) は `appConfig.json` の version 1.12 → 1.13 のみ。**画面・文言・課金・計測イベントの変更は無し**。
+- omp は `ZAI_API_KEY` 未設定で「Set an API key environment variable」と停止したため、規定により DSH 本体で実施。
+
+### 経路の記録
+
+| 手順 | 経路 | 時刻 (JST) | 結果 |
+|---|---|---|---|
+| 実装 | DSH 本体 (omp は API キー環境変数が無く起動せず) | 08:33– | (提出後に追記) |
+
+### 提出前ゲートの結果
+
+- (提出後に追記)
+
+### 教訓 (次回改善)
+
+- (提出後に追記)
+
 ## v1.10 (build 19) — 2026-11-30
 
 - セッション開始: 2026-11-30 02:03 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 02:46:24 JST** (submit 02:45:55)
@@ -198,6 +225,20 @@
   未設定 (None) で submit が拒否された。**VALID 確認後に PATCH で `false` を設定してから submit する** を手順に固定する。
   `docs/operations.md` §1.0.1 の手順 7 に明記した (本 PR)。
 - D1/D7 の確定コホート条件は GA4 の遅延 (上限 48 時間) を含めて「D1 = 作業日 − 4 日 / D7 = 作業日 − 10 日」(`docs/monthly-review.md` §1)。
+
+### 承認・公開 (2026-12-01 08:34 JST 確認)
+
+| 項目 | 値 | 取得元・時刻 |
+|---|---|---|
+| ASC 版状態 | **v1.12 = READY_FOR_SALE** (version `a4e7b00b-…`, createdDate 2026-11-30T07:18:28-08:00 = 2026-12-01 00:18:28 JST) / releaseType AFTER_APPROVAL | ASC API (`asc-submit versions` / `status --version 1.12`) / 2026-12-01 08:33 JST |
+| 公開日時 | **2026-11-30T23:23:33Z (= 2026-12-01 08:23:33 JST)** / version 1.12 | iTunes Lookup (`id=6837503600`)。**US ストアは 1.12 を返した** (08:33 JST、監督側 08:29 JST の確認と一致)。**jp ストアは 08:33 JST 時点でまだ 1.11 / 14:35:12Z のまま** (CDN の反映遅延。ASC API の READY_FOR_SALE が正) |
+| build | **21** (VALID のまま、`usesNonExemptEncryption = false` を再取得で確認) | ASC API (`builds`) / 同時刻 (id `7b4a42a2-ea4d-400d-880e-6966383b0e22`, uploadedDate 2026-11-30T07:15:18-08:00) |
+| 申請記録 | **PR #138 マージ済み** (squash `3db7fe0`, mergedAt 2026-11-30T15:32:37Z = 2026-12-01 00:32 JST) | `gh pr view 138` / 2026-12-01 08:34 JST |
+| 所要 | 提出 00:19:24 JST → 公開 08:23:33 JST (**約 8 時間 04 分**。前版 v1.11 の約 11 時間 36 分より短い) | 上記 2 つから算出 |
+
+- v1.12 は release-prep issue を切っていない (docs のみの版) ため、閉じる issue は無し。
+- iTunes Lookup の jp と US で公開バージョンが食い違う期間 (数時間) がある。公開日時の突合は **ASC API の `appStoreState` を正** とし、
+  Lookup は `currentVersionReleaseDate` の取得に使う (国を指定せず取得すると反映が早い)。
 
 ## v1.9 (build 18) — 2026-11-29
 
