@@ -1,6 +1,6 @@
 # ミミトレ 運用手順書
 
-最終更新: 2026-12-01（v1.12 / build 21 提出。VALID 確認後に `usesNonExemptEncryption` を PATCH する手順を §1.0.1 に追記）
+最終更新: 2026-12-01（2026-11 月次振り返り第 1 段の記録を `docs/monthly-review.md` §9 と `docs/evidence/monthly/2026-11.md` に追加）
 
 日常運用とリリース作業の手順をまとめたものです。設計は `docs/architecture.md`、計測の定義は `docs/metrics.md`、KPI 集計定義は `docs/metrics-map.md` §4、月次振り返り (KPI 実測の手順・取得元) は `docs/monthly-review.md`、コンテンツ生成は `docs/content-pipeline.md` を参照してください。
 
@@ -95,7 +95,7 @@ xcodebuild test -workspace ios/app.xcworkspace -scheme duo-smoke -configuration 
 
 ## 6. 月次振り返り (KPI 実測)
 
-月初に前月の KPI (完走率・復習完走率・ペイウォール CVR・D1/D7・North Star・売上) を集めて判定する手順は `docs/monthly-review.md` が正本。手順・取得元 (GA4 / ASC / iTunes Lookup)・取得時期・未取得項目の扱い (0 を入れない・判定保留) が定義してある。2026-11 分の最終値の確定記入は 2026-12 初旬の月次作業で行う (v1.11 ではドライランのみ)。
+月初に前月の KPI (完走率・復習完走率・ペイウォール CVR・D1/D7・North Star・売上) を集めて判定する手順は `docs/monthly-review.md` が正本。手順・取得元 (GA4 / ASC / iTunes Lookup)・取得時期・未取得項目の扱い (0 を入れない・判定保留) が定義してある。2026-11 分は v1.13 (2026-12-01) で **第 1 段** (API / Lookup で取得できる最終値の記入と未取得項目の扱いの確定) を実施済み (`docs/evidence/monthly/2026-11.md`)。GA4・ASC 売上・App Analytics は未取得のため、**第 2 段** (オーナーのコンソール作業後に判定) が残っている。
 
 
 ### Apple Watch 同梱レッスンの再同期

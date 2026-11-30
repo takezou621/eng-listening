@@ -1,6 +1,6 @@
 # 計測マップ: イベント ↔ 発火箇所 ↔ KPI 対応表
 
-最終更新: 2026-11-30（v1.12: D-13 に再確認結果を追記。v1.8: v1.1〜v1.7 の学習ループ計測の棚卸し・突合。アプリの挙動・イベントの追加・削除・改名はしていない）
+最終更新: 2026-12-01（v1.13: 2026-11 月次シート第 1 段を `docs/evidence/monthly/2026-11.md` に新設、D-13 に再確認結果を追記。v1.12: D-13 に再確認結果を追記。v1.8: v1.1〜v1.7 の学習ループ計測の棚卸し・突合。アプリの挙動・イベントの追加・削除・改名はしていない）
 
 `docs/metrics.md` がイベント定義の正であり、本書はその **実コードとの突合結果** と **KPI の集計定義** をまとめた参照表です。イベントの定義を変えるときは `docs/metrics.md` を先に更新し、本書の対応表も同じ PR で更新します。
 
@@ -147,7 +147,7 @@
 | D-10 | 識別不能 | `shadowing_recorded` はレッスン内と復習プレイリスト内の両方から発火し、同じ `lesson_id` のみ | 復習プレイリストでのシャドーイング実施数を単独で数えられない |
 | D-11 | コメントの古さ | `analyticsStore.ts` の `logEvent` にある JSDoc に「課金関連イベントの呼び出し箇所は現状存在しない」とあるが、`paywall.tsx` で発火している | 挙動への影響なし。次にコードに触れる版でコメントを直す |
 | D-12 | 識別不能 | `purchase_completed` / `purchase_started` に `from` (ペイウォールの流入元) と `plan` が無い。`from` は `paywall_viewed` にだけある | K5 を流入元別に分離できない (§4 K5)。`paywall_viewed` 時点の `from` を購入完了まで持ち回るパラメータの追加が次版候補 |
-| D-13 | 手順の未整備 | 週次判断シートを生成するスクリプトが存在しない (`scripts/` は `generate-icon.swift` / `release/` / `tests/` のみ、asc-submit にも GA4 連携なし)。GA4 Data API の認証も 2026-11-30 時点で失効 (ADC `invalid_grant`)・スコープ不足 | v1.11 で手作業手順を `docs/monthly-review.md` §3 に固定。Data API → CSV / Markdown のスクリプト化は次版候補 (`docs/monthly-review.md` §4 のイベント集合を `inListFilter` で指定する形)。2026-11-30 23:44 JST の再確認 (v1.12) でもスクリプトは追加されておらず、ADC は失効したまま (`docs/monthly-review.md` §8) |
+| D-13 | 手順の未整備 | 週次判断シートを生成するスクリプトが存在しない (`scripts/` は `generate-icon.swift` / `release/` / `tests/` のみ、asc-submit にも GA4 連携なし)。GA4 Data API の認証も 2026-11-30 時点で失効 (ADC `invalid_grant`)・スコープ不足 | v1.11 で手作業手順を `docs/monthly-review.md` §3 に固定。Data API → CSV / Markdown のスクリプト化は次版候補 (`docs/monthly-review.md` §4 のイベント集合を `inListFilter` で指定する形)。2026-11-30 23:44 JST の再確認 (v1.12) でもスクリプトは追加されておらず、ADC は失効したまま (`docs/monthly-review.md` §8)。2026-12-01 08:35 JST の再確認 (v1.13) でも `scripts/` は 5 ファイルのまま (最終変更 `bdf520c`)、GA4 連携は 0 件 (`docs/monthly-review.md` §9) |
 
 ## 6. GA4 側の確認事項 (オーナー作業)
 
