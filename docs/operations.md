@@ -1,8 +1,8 @@
 # ミミトレ 運用手順書
 
-最終更新: 2026-11-24（リリースの正規経路を GitHub Actions（m1 ランナー）+ asc-submit に変更）
+最終更新: 2026-11-30（月次振り返り手順を `docs/monthly-review.md` に新設。v1.11 / build 20）
 
-日常運用とリリース作業の手順をまとめたものです。設計は `docs/architecture.md`、計測の定義は `docs/metrics.md`、コンテンツ生成は `docs/content-pipeline.md` を参照してください。
+日常運用とリリース作業の手順をまとめたものです。設計は `docs/architecture.md`、計測の定義は `docs/metrics.md`、KPI 集計定義は `docs/metrics-map.md` §4、月次振り返り (KPI 実測の手順・取得元) は `docs/monthly-review.md`、コンテンツ生成は `docs/content-pipeline.md` を参照してください。
 
 ## 1. リリース手順（iOS）
 
@@ -90,6 +90,11 @@ xcodebuild test -workspace ios/app.xcworkspace -scheme duo-smoke -configuration 
 - GitHub Actions のホステッドランナーは使わない（クォータ制約）。検証が必要な作業はローカルで実行する。ただし `appstore.yml` だけは **self-hosted ランナー（m1）限定**で実行する（最初の step が `runner.environment` を検査し、ホステッド実行は即座に失敗する）。
 - ASC のアプリレコード作成は API 不可で Web UI が必要（作成済み: アプリ ID 6837503600、SKU mimitore-ios）。
 - `docs/store/eas-production-checklist.md` は EAS 経路の旧資料。現在の正規経路は本書 §1。
+- 正規経路は §1 の GitHub Actions だが、2026-11-28 以降の v1.9〜v1.11 は m1 ランナーの codesign 承認が未整備のため、§1.0.1 の **Mac mini (m4) ローカル経路** (`scripts/release/appstore-upload.sh --upload`) で提出している (各版の実績は `docs/appstore/submissions.md`)。
+
+## 6. 月次振り返り (KPI 実測)
+
+月初に前月の KPI (完走率・復習完走率・ペイウォール CVR・D1/D7・North Star・売上) を集めて判定する手順は `docs/monthly-review.md` が正本。手順・取得元 (GA4 / ASC / iTunes Lookup)・取得時期・未取得項目の扱い (0 を入れない・判定保留) が定義してある。2026-11 分の最終値の確定記入は 2026-12 初旬の月次作業で行う (v1.11 ではドライランのみ)。
 
 
 ### Apple Watch 同梱レッスンの再同期
