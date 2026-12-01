@@ -164,7 +164,7 @@ POST https://analyticsdata.googleapis.com/v1beta/properties/565384874:runReport
 | GA4 Data API (`gcloud` ADC) | **未取得** (§8 から変化なし) | `gcloud auth application-default print-access-token` が `invalid_grant`。是正は §5 のオーナー作業 |
 | GA4 コンソール (探索・維持レポート) | **未実施** | ブラウザ操作が必要。K1〜K7・North Star は全て「未取得」で記入 |
 | ASC Sales and Trends (`/v1/salesReports`) | **未取得** (§8 から変化なし) | `ASC_VENDOR_NUMBER` 未設定。売上・サブスクは「未取得」で記入 (暫定値も未取得) |
-| ASC App Analytics (獲得) | **未取得** | 当時「API では取得不可 (コンソールのみ)」と記載 (§10 で Analytics Reports API の実測結果へ更新)。オーナーの CSV 取得待ち |
+| ASC App Analytics (獲得) | **未取得** | 当時は本表で「API では取得不可 (コンソールのみ)」、シート `2026-11.md` §2.3 で「追加の権限が必要」と記載 (どちらも実測は `/v1/analyticsReports` の 403 のみ。§10 で Analytics Reports API の実測結果へ更新)。オーナーの CSV 取得待ち |
 | 週次判断シートの生成スクリプト | **存在しない** (再確認) | 下記 |
 
 ### 週次判断シートの生成手順の再確認 (§3)
