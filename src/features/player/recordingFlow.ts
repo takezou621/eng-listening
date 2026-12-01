@@ -89,7 +89,8 @@ export async function startRecorderRecording(recorder: RecorderLike): Promise<St
 
 /**
  * 停止前に getStatus().durationMillis を取得 → await stop() → 停止後に getStatus().fileSize を取得。
- * durationMillis > 0 かつ fileSize > 0 かつ uri があるときだけ ok:true。
+ * durationMillis > 0 かつ fileSize > 0 (停止後の fileSize 読み取りに失敗したときは確認しない) かつ
+ * uri があるときだけ ok:true。
  * stop() の例外は reason:'error' (捕捉した例外は error に添える)。停止後は durationMillis が 0 に
  * 戻るため、必ず停止前に取る。ok:false でも recorder は停止する。
  * uri は呼び出し側の後始末用に返す (録音していなくても null でないことがある)。

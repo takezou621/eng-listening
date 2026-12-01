@@ -638,6 +638,9 @@ function LessonPlayerScreen({
   const recordBusyRef = useRef(false);
   // recordingSentence の ref 鏡。停止タイマー等の古いクロージャから現在の録音状態を見るために使う
   const recordingSentenceRef = useRef<number | null>(null);
+  // 画面がアンマウントされたか。stopRecording の await 後に状態更新・完了表示を走らせないために使う
+  // (recordGenRef はモード切替等の通常操作でも更新されるため、ここには使えない)
+  const unmountedRef = useRef(false);
   // 録音中の経過秒 (UI 表示用)。録音時間は getStatus() の durationMillis から取る (currentTime は使わない)。
   // 録音中の間だけ定期的に更新し、録音が終わったら 0 に戻す
   const [recordingElapsedSec, setRecordingElapsedSec] = useState(0);
@@ -940,7 +943,10 @@ function LessonPlayerScreen({
 
   // アンマウント時に録音と一時ファイルを破棄 (GM 決定)
   useEffect(() => {
+    // StrictMode 等で effect が再実行されたときは生存状態に戻す
+    unmountedRef.current = false;
     return () => {
+      unmountedRef.current = true;
       // 権限・音声モード・録音準備の待機中に閉じられたら、復帰後の処理を走らせない
       recordGenRef.current += 1;
       if (recordStartTimerRef.current) clearTimeout(recordStartTimerRef.current);
@@ -1107,10 +1113,12 @@ function LessonPlayerScreen({
         append(`録音開始: 文${sentenceIndex + 1}`);
       } catch (e) {
         recordError(e, 'lesson start recording');
-        append('録音の開始に失敗しました');
-        setRecordingStartError(RECORDING_START_FAILED_MESSAGE);
         void setAudioModeAsync({ allowsRecording: false, playsInSilentMode: true }).catch(() => {});
-        presentCompletionIfDone();
+        if (recordGenRef.current === gen) {
+          append('録音の開始に失敗しました');
+          setRecordingStartError(RECORDING_START_FAILED_MESSAGE);
+          presentCompletionIfDone();
+        }
       }
     } catch (e) {
       // 権限要求など内側の try の外にある await が拒否された場合。呼び出し側は void で catch しないため
@@ -1131,15 +1139,14 @@ function LessonPlayerScreen({
     // 未録音時に停止処理を走らせると保存済みの録音を誤って消す)。連打は準備中フラグで弾く
     if (recordBusyRef.current || recordingSentenceRef.current === null) return;
     recordBusyRef.current = true;
-    const gen = recordGenRef.current;
     try {
       // 停止前に録音時間を取り、停止後にファイルの有無を検証する (recordingFlow)。
       // 録音できていない録音は登録せず、回数・習熟度・計測も記録しない
       const result = await stopRecorderRecording(recorder);
-      if (recordGenRef.current !== gen) {
-        // 停止を待っている間に閉じられた。状態更新・永続化・完了表示は走らせず、
-        // 採用した録音のファイルも消す (アンマウントの後始末は lastRecordings の既存分しか消さない)
-        if (result.ok && result.uri.startsWith('file://')) {
+      if (unmountedRef.current) {
+        // 停止を待っている間に画面が閉じられた。状態更新・永続化・完了表示は走らせず、
+        // 録音ファイルも消す (アンマウントの後始末は lastRecordings の既存分しか消さない)
+        if (result.uri?.startsWith('file://')) {
           void deleteAsync(result.uri, { idempotent: true }).catch(() => {});
         }
         return;
