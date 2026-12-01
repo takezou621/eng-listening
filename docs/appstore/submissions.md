@@ -21,7 +21,7 @@
 
 | 手順 | 経路 | 時刻 (JST) | 結果 |
 |---|---|---|---|
-| 実装 | DSH 本体 (omp は API キー環境変数が無く起動せず) | 00:12–00:27 | v1.13 承認記録・`docs/evidence/monthly/2026-11.md` 第 2 段・`monthly-review.md` §10・version 1.14。typecheck / lint / test PASS。spec 生成 + `asc-submit validate` no issues |
+| 実装 | DSH 本体 (omp は API キー環境変数が無く起動せず) | 00:12–00:21 | v1.13 承認記録・`docs/evidence/monthly/2026-11.md` 第 2 段・`monthly-review.md` §10・version 1.14。typecheck / lint / test PASS。spec 生成 + `asc-submit validate` no issues |
 | PR | PR #(TBD) | | (申請記録 PR で追記) |
 
 (upload 以降の行・提出前ゲートの結果は提出後に申請記録 PR で追記する)
@@ -86,7 +86,7 @@
 
 | 項目 | 値 | 取得元・時刻 |
 |---|---|---|
-| ASC 版状態 | **v1.13 = READY_FOR_SALE** (version `b1f3decf-…`, createdDate 2026-11-30T15:52:03-08:00 = 2026-12-01 16:52:03 JST) / appVersionState READY_FOR_DISTRIBUTION / releaseType AFTER_APPROVAL | ASC API (`appStoreVersions`) / 2026-12-02 00:14 JST |
+| ASC 版状態 | **v1.13 = READY_FOR_SALE** (version `b1f3decf-…`, createdDate 2026-11-30T15:52:03-08:00 = 2026-12-01 08:52:03 JST) / appVersionState READY_FOR_DISTRIBUTION / releaseType AFTER_APPROVAL | ASC API (`appStoreVersions`) / 2026-12-02 00:14 JST |
 | 公開日時 | **2026-12-01T15:01:18Z (= 2026-12-02 00:01:18 JST)** / version 1.13 | iTunes Lookup (`id=6837503600`)。**US・jp ともに 00:13 JST 時点で 1.13** を返した (監督側 00:09 JST の確認と一致)。国を指定しない Lookup だけがまだ 1.12 / 23:23:33Z を返した (CDN の反映遅延。ASC API の READY_FOR_SALE が正) |
 | build | **22** (VALID のまま、`usesNonExemptEncryption = false` を再取得で確認) | ASC API (`builds`) / 同時刻 (id `8f46a95b-2c0f-4c7c-a5cc-fe3a0feacd75`, uploadedDate 2026-11-30T15:49:13-08:00) |
 | 申請記録 | **PR #140 マージ済み** (squash `bb5d4e2`, mergedAt 2026-12-01T00:00:28Z = 09:00:28 JST) | `gh pr view 140` / 2026-12-02 00:14 JST |
@@ -95,7 +95,7 @@
 - v1.13 は release-prep issue を切っていない (docs のみの版) ため、閉じる issue は無し。
 - 公開は JST 基準で **2026-12-02** (UTC では 12-01)。2026-11 分の公開は 12 版 (1.0.1〜1.11) のまま (`docs/evidence/monthly/2026-11.md` §2.4)。
 - v1.13 の教訓 (Analytics Reports API の権限、D7 コホートは 12/10 以降に確定) は `docs/evidence/monthly/2026-11.md` §4 に反映済み。
-  **App Analytics の API 取り出しは未了** (v1.14 で再確認: `/v1/analyticsReports` は GET_COLLECTION を許さず CREATE / GET_INSTANCE のみ。
+  **App Analytics の API 取り出しは未了** (v1.14 で再確認: `/v1/analyticsReports` は GET_INSTANCE のみ (GET_COLLECTION 不可)、`/v1/analyticsReportRequests` は CREATE / DELETE / GET_INSTANCE のみ。
   レポート要求の作成は外部状態の変更のため本版では行っていない → 引き続きコンソール CSV)。
 
 ## v1.10 (build 19) — 2026-11-30

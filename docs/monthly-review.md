@@ -195,7 +195,7 @@ POST https://analyticsdata.googleapis.com/v1beta/properties/565384874:runReport
 | GA4 Data API (`gcloud` ADC) | **未取得** (§9 から変化なし) | `invalid_grant`。是正は §5 のオーナー作業 |
 | GA4 コンソール (探索・維持レポート) | **未実施** | K1〜K7・North Star は全て「未取得」のまま |
 | ASC Sales and Trends (`/v1/salesReports`) | **未取得** (§9 から変化なし) | `ASC_VENDOR_NUMBER` 未設定。`Accept: application/json` では 406 (a-gzip が必須、§5 どおり) |
-| ASC App Analytics (獲得) | **未取得** (§9 の「権限不足」から内容を更新) | `/v1/analyticsReports` は `GET_COLLECTION` 不可 (CREATE / GET_INSTANCE / DELETE のみ)。**一覧取得は仕様に無い**。レポート要求の作成は ASC の状態を変えるため agent では行わない → オーナーが 1 回だけ作成して ID を記録、またはコンソール CSV |
+| ASC App Analytics (獲得) | **未取得** (§9 の「API では取得不可」・第 1 段の「追加の権限が必要」から内容を更新) | `/v1/analyticsReports` は `GET_INSTANCE` のみ (`GET_COLLECTION` 不可)、`/v1/analyticsReportRequests` は CREATE / DELETE / GET_INSTANCE のみ。**一覧取得は仕様に無い**。レポート要求の作成は ASC の状態を変えるため agent では行わない → オーナーが 1 回だけ作成して ID を記録、またはコンソール CSV |
 | 週次判断シートの生成スクリプト | **存在しない** (再確認) | 下記 |
 
 ### 週次判断シートの生成手順の再確認 (§3)
