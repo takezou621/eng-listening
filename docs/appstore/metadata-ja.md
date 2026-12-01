@@ -182,3 +182,11 @@ https://www.apple.com/legal/internet-services/itunes/dev/stdeula (Apple 標準 E
 ```text
 ・新しい機能や画面の変更はありません
 ```
+
+## What's New (1.15)
+
+(issue #142: シャドーイング録音が実際には録音されない問題への修正)
+
+```text
+・シャドーイングの録音が正しく動作するよう修正しました
+```

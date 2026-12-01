@@ -251,7 +251,7 @@ export function ShadowingStage({
           </ThemedText>
         ) : recorderError ? (
           <ThemedText variant="caption" style={{ color: dangerColor }}>
-            録音エラーが発生しました: {recorderError}
+            {recorderError}
           </ThemedText>
         ) : null}
 
