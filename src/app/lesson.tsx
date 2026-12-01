@@ -103,6 +103,7 @@ import {
 } from '@/features/player/lessonResumeStore';
 import {
   getRecordingElapsedSec,
+  RECORDING_START_FAILED_MESSAGE,
   recordingErrorMessage,
   startRecorderRecording,
   stopRecorderRecording,
@@ -631,6 +632,9 @@ function LessonPlayerScreen({
   // 録音の開始・停止に失敗したときのユーザー向け文言。ステージの recorderError 経由で表示し、
   // 録音が始まったら消す (マイク権限の案内は別の micDenied)
   const [recordingStartError, setRecordingStartError] = useState<string | null>(null);
+  // 録音の開始準備中・停止処理中はボタンの連打を弾く (prepareToRecordAsync / stop() の待機中に
+  // 2 重に走ると、録音の破壊や「録音された音声がありません」の誤表示になる)
+  const recordBusyRef = useRef(false);
   // 録音中の経過秒 (UI 表示用)。録音時間は getStatus() の durationMillis から取る (currentTime は使わない)。
   // 録音中の間だけ定期的に更新し、録音が終わったら 0 に戻す
   const [recordingElapsedSec, setRecordingElapsedSec] = useState(0);
@@ -705,6 +709,7 @@ function LessonPlayerScreen({
     seekTokenRef.current += 1;
     userAudioRef.current?.pause();
     setComparing(null);
+    setRecordingStartError(null);
   };
 
   const play = (label = 'play()') => {
@@ -933,6 +938,8 @@ function LessonPlayerScreen({
   // アンマウント時に録音と一時ファイルを破棄 (GM 決定)
   useEffect(() => {
     return () => {
+      // 権限・音声モード・録音準備の待機中に閉じられたら、復帰後の処理を走らせない
+      recordGenRef.current += 1;
       if (recordStartTimerRef.current) clearTimeout(recordStartTimerRef.current);
       if (compareTimerRef.current) clearTimeout(compareTimerRef.current);
       try {
@@ -1046,77 +1053,105 @@ function LessonPlayerScreen({
   }, [comparing, recordingSentence, pendingRecord]);
 
   const startRecording = async (sentenceIndex: number) => {
-    if (recordingSentence !== null) return;
+    if (recordingSentence !== null || recordBusyRef.current) return;
     // 非同期の権限・音声モード設定の待機中にモード切替やキャンセルが入ったら
     // 録音を開始しない (世代トークンで検証する)
     const gen = recordGenRef.current;
+    recordBusyRef.current = true;
     player.pause();
     userAudioRef.current?.pause();
-    const permission = await requestRecordingPermissionsAsync();
-    if (recordGenRef.current !== gen) return;
-    if (!permission.granted) {
-      setMicDenied(true);
-      append('マイク権限が拒否されています');
-      presentCompletionIfDone();
-      return;
-    }
-    setMicDenied(false);
     try {
-      await setAudioModeAsync({ allowsRecording: true, playsInSilentMode: true });
+      const permission = await requestRecordingPermissionsAsync();
       if (recordGenRef.current !== gen) return;
-      const result = await startRecorderRecording(recorder);
-      if (recordGenRef.current !== gen) {
-        // 録音の準備を待っている間にキャンセルが入った。実際に始まっていた録音は止めて採用しない
-        if (result.ok) void stopRecorderRecording(recorder);
-        void setAudioModeAsync({ allowsRecording: false, playsInSilentMode: true }).catch(() => {});
-        return;
-      }
-      if (!result.ok) {
-        // 録音できていないので録音中の扱いにせず、回数・計測も記録しない
-        const message = recordingErrorMessage(result);
-        append(message);
-        setRecordingStartError(message);
-        void setAudioModeAsync({ allowsRecording: false, playsInSilentMode: true }).catch(() => {});
+      if (!permission.granted) {
+        setMicDenied(true);
+        append('マイク権限が拒否されています');
         presentCompletionIfDone();
         return;
       }
-      setRecordingStartError(null);
-      setRecordingSentence(sentenceIndex);
-      append(`録音開始: 文${sentenceIndex + 1}`);
-    } catch {
-      append('録音の開始に失敗しました');
-      presentCompletionIfDone();
+      setMicDenied(false);
+      try {
+        await setAudioModeAsync({ allowsRecording: true, playsInSilentMode: true });
+        if (recordGenRef.current !== gen) {
+          void setAudioModeAsync({ allowsRecording: false, playsInSilentMode: true }).catch(() => {});
+          return;
+        }
+        const result = await startRecorderRecording(recorder);
+        if (recordGenRef.current !== gen) {
+          // 録音の準備を待っている間にキャンセルが入った。実際に始まっていた録音は止めて採用しない
+          if (result.ok) {
+            const cancelled = await stopRecorderRecording(recorder);
+            if (cancelled.uri?.startsWith('file://')) {
+              void deleteAsync(cancelled.uri, { idempotent: true }).catch(() => {});
+            }
+          }
+          void setAudioModeAsync({ allowsRecording: false, playsInSilentMode: true }).catch(() => {});
+          return;
+        }
+        if (!result.ok) {
+          // 録音できていないので録音中の扱いにせず、回数・計測も記録しない
+          const message = recordingErrorMessage(result);
+          append(message);
+          setRecordingStartError(message);
+          void setAudioModeAsync({ allowsRecording: false, playsInSilentMode: true }).catch(() => {});
+          presentCompletionIfDone();
+          return;
+        }
+        setRecordingStartError(null);
+        setRecordingSentence(sentenceIndex);
+        append(`録音開始: 文${sentenceIndex + 1}`);
+      } catch {
+        append('録音の開始に失敗しました');
+        setRecordingStartError(RECORDING_START_FAILED_MESSAGE);
+        void setAudioModeAsync({ allowsRecording: false, playsInSilentMode: true }).catch(() => {});
+        presentCompletionIfDone();
+      }
+    } finally {
+      recordBusyRef.current = false;
     }
   };
 
   const stopRecording = async (sentenceIndex: number) => {
-    // 停止前に録音時間を取り、停止後にファイルの有無を検証する (recordingFlow)。
-    // 録音できていない録音は登録せず、回数・習熟度・計測も記録しない
-    const result = await stopRecorderRecording(recorder);
-    setRecordingSentence(null);
-    void setAudioModeAsync({ allowsRecording: false, playsInSilentMode: true }).catch(() => {});
-    if (!result.ok) {
-      const message = recordingErrorMessage(result);
-      append(message);
-      setRecordingStartError(message);
+    // 録音中 (または開始準備中) でなければ何もしない。連打は準備中フラグで弾く
+    if (recordBusyRef.current) return;
+    const wasRecording = recordingSentence !== null;
+    recordBusyRef.current = true;
+    try {
+      // 停止前に録音時間を取り、停止後にファイルの有無を検証する (recordingFlow)。
+      // 録音できていない録音は登録せず、回数・習熟度・計測も記録しない
+      const result = await stopRecorderRecording(recorder);
+      setRecordingSentence(null);
+      void setAudioModeAsync({ allowsRecording: false, playsInSilentMode: true }).catch(() => {});
+      if (!result.ok) {
+        // 採用しない録音のファイルも後始末する (recordingFlow は後始末用に uri を返す)
+        if (result.uri?.startsWith('file://')) {
+          void deleteAsync(result.uri, { idempotent: true }).catch(() => {});
+        }
+        if (!wasRecording) return;
+        const message = recordingErrorMessage(result);
+        append(message);
+        setRecordingStartError(message);
+        presentCompletionIfDone();
+        return;
+      }
+      const { uri, durationSec: duration } = result;
+      setLastRecordings((prev) => ({ ...prev, [sentenceIndex]: { uri, durationSec: duration } }));
+      setShadowingCounts(addShadowingCount(lesson.id, sentenceIndex));
+      setSessionShadowingCount((c) => c + 1);
+      addShadowingRecord(lesson.id);
+      const recSentence = sentences.find((s) => s.index === sentenceIndex);
+      const recTypes = recSentence ? recSentence.linking.map((n) => n.type) : [];
+      // 習熟度を記録してから完了表示 (クイズの選題は完了表示の時点の状態で作られる)
+      recordMasteryShadowing(recTypes);
       presentCompletionIfDone();
-      return;
+      if (focusType) {
+        markOvercomingStep('speak');
+      }
+      logEvent('shadowing_recorded', { lessonId: lesson.id });
+      append(`録音完了: 文${sentenceIndex + 1} ${duration.toFixed(1)} 秒`);
+    } finally {
+      recordBusyRef.current = false;
     }
-    const { uri, durationSec: duration } = result;
-    setLastRecordings((prev) => ({ ...prev, [sentenceIndex]: { uri, durationSec: duration } }));
-    setShadowingCounts(addShadowingCount(lesson.id, sentenceIndex));
-    setSessionShadowingCount((c) => c + 1);
-    addShadowingRecord(lesson.id);
-    const recSentence = sentences.find((s) => s.index === sentenceIndex);
-    const recTypes = recSentence ? recSentence.linking.map((n) => n.type) : [];
-    // 習熟度を記録してから完了表示 (クイズの選題は完了表示の時点の状態で作られる)
-    recordMasteryShadowing(recTypes);
-    presentCompletionIfDone();
-    if (focusType) {
-      markOvercomingStep('speak');
-    }
-    logEvent('shadowing_recorded', { lessonId: lesson.id });
-    append(`録音完了: 文${sentenceIndex + 1} ${duration.toFixed(1)} 秒`);
   };
 
   const autoRecordRanRef = useRef(false);

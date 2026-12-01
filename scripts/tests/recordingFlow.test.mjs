@@ -268,3 +268,60 @@ test('recordingErrorMessage は理由ごとに空でない日本語文字列を�
   // 開始失敗 / 音声なし / ファイルなし / 停止失敗 の 4 種類に分かれる
   assert.equal(messages.size, 4);
 });
+
+// --- 11. fileSize は「停止後」に取る契約。録音中はフラッシュ前で 0 になり得る ---
+test('録音中は fileSize 0・stop() 後だけ fileSize > 0 になるモックでも ok:true (fileSize を停止前に取ると落ちる)', async () => {
+  const recorder = makeFakeRecorder();
+  const base = recorder.getStatus.bind(recorder);
+  let stopped = false;
+  recorder.getStatus = () => {
+    const s = base();
+    return { ...s, fileSize: stopped ? s.fileSize || 4096 : 0 };
+  };
+  const baseStop = recorder.stop.bind(recorder);
+  recorder.stop = async () => {
+    await baseStop();
+    stopped = true;
+  };
+  assert.equal((await startRecorderRecording(recorder)).ok, true);
+  recorder.advance(800);
+  const result = await stopRecorderRecording(recorder);
+  assert.equal(result.ok, true);
+  assert.equal(result.durationSec, 0.8);
+});
+
+// --- 12. 開始失敗時は recorder を止めて返す (実際に始まっていた場合の備え) ---
+test('startRecorderRecording の失敗時は stop() が呼ばれる (isRecording が true を返さないモック)', async () => {
+  const recorder = makeFakeRecorder();
+  let stopCalls = 0;
+  recorder.stop = async () => {
+    stopCalls += 1;
+  };
+  recorder.getStatus = () => ({ isRecording: false, durationMillis: 0, fileSize: 0 });
+  const result = await startRecorderRecording(recorder);
+  assert.equal(result.ok, false);
+  assert.equal(result.reason, 'not_recording');
+  assert.equal(stopCalls, 1);
+});
+
+// --- 13. getStatus() が例外を投げても経過秒は 0 を返す ---
+test('getRecordingElapsedSec は getStatus() が例外を投げたら 0', () => {
+  const recorder = makeFakeRecorder();
+  recorder.getStatus = () => {
+    throw new Error('released');
+  };
+  assert.equal(getRecordingElapsedSec(recorder), 0);
+});
+
+// --- 14. reason:error のときは捕捉した例外を error に添える (呼び出し側の診断用) ---
+test('stop() の例外は result.error に添えられる', async () => {
+  const recorder = await recordingFor1500ms();
+  const boom = new Error('boom');
+  recorder.stop = async () => {
+    throw boom;
+  };
+  const result = await stopRecorderRecording(recorder);
+  assert.equal(result.ok, false);
+  assert.equal(result.reason, 'error');
+  assert.equal(result.error, boom);
+});
