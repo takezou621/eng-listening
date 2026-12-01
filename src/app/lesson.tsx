@@ -635,6 +635,8 @@ function LessonPlayerScreen({
   // 録音の開始準備中・停止処理中はボタンの連打を弾く (prepareToRecordAsync / stop() の待機中に
   // 2 重に走ると、録音の破壊や「録音された音声がありません」の誤表示になる)
   const recordBusyRef = useRef(false);
+  // recordingSentence の ref 鏡。停止タイマー等の古いクロージャから現在の録音状態を見るために使う
+  const recordingSentenceRef = useRef<number | null>(null);
   // 録音中の経過秒 (UI 表示用)。録音時間は getStatus() の durationMillis から取る (currentTime は使わない)。
   // 録音中の間だけ定期的に更新し、録音が終わったら 0 に戻す
   const [recordingElapsedSec, setRecordingElapsedSec] = useState(0);
@@ -1053,14 +1055,14 @@ function LessonPlayerScreen({
   }, [comparing, recordingSentence, pendingRecord]);
 
   const startRecording = async (sentenceIndex: number) => {
-    if (recordingSentence !== null || recordBusyRef.current) return;
+    if (recordingSentenceRef.current !== null || recordBusyRef.current) return;
     // 非同期の権限・音声モード設定の待機中にモード切替やキャンセルが入ったら
     // 録音を開始しない (世代トークンで検証する)
     const gen = recordGenRef.current;
     recordBusyRef.current = true;
-    player.pause();
-    userAudioRef.current?.pause();
     try {
+      player.pause();
+      userAudioRef.current?.pause();
       const permission = await requestRecordingPermissionsAsync();
       if (recordGenRef.current !== gen) return;
       if (!permission.granted) {
@@ -1098,6 +1100,7 @@ function LessonPlayerScreen({
           return;
         }
         setRecordingStartError(null);
+        recordingSentenceRef.current = sentenceIndex;
         setRecordingSentence(sentenceIndex);
         append(`録音開始: 文${sentenceIndex + 1}`);
       } catch {
@@ -1112,14 +1115,15 @@ function LessonPlayerScreen({
   };
 
   const stopRecording = async (sentenceIndex: number) => {
-    // 録音中 (または開始準備中) でなければ何もしない。連打は準備中フラグで弾く
-    if (recordBusyRef.current) return;
-    const wasRecording = recordingSentence !== null;
+    // 録音中でなければ何もしない (停止後も recorder.uri は直前の録音ファイルを指すため、
+    // 未録音時に停止処理を走らせると保存済みの録音を誤って消す)。連打は準備中フラグで弾く
+    if (recordBusyRef.current || recordingSentenceRef.current === null) return;
     recordBusyRef.current = true;
     try {
       // 停止前に録音時間を取り、停止後にファイルの有無を検証する (recordingFlow)。
       // 録音できていない録音は登録せず、回数・習熟度・計測も記録しない
       const result = await stopRecorderRecording(recorder);
+      recordingSentenceRef.current = null;
       setRecordingSentence(null);
       void setAudioModeAsync({ allowsRecording: false, playsInSilentMode: true }).catch(() => {});
       if (!result.ok) {
@@ -1127,7 +1131,6 @@ function LessonPlayerScreen({
         if (result.uri?.startsWith('file://')) {
           void deleteAsync(result.uri, { idempotent: true }).catch(() => {});
         }
-        if (!wasRecording) return;
         const message = recordingErrorMessage(result);
         append(message);
         setRecordingStartError(message);
