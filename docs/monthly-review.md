@@ -1,6 +1,6 @@
 # 月次振り返り手順 (獲得・継続・収益)
 
-最終更新: 2026-12-01 (v1.13 / build 21→22。本番実施の第 1 段の記録は §9。実施結果は `docs/evidence/monthly/2026-11.md`。最終確認は §8、ドライランは §5)
+最終更新: 2026-12-02 (v1.14 / build 23。本番実施の第 2 段の記録は §10、第 1 段は §9。実施結果は `docs/evidence/monthly/2026-11.md`。最終確認は §8、ドライランは §5)
 
 月に 1 回、前月の KPI 実測を **誤りなく再現できる形** で集め、翌月の一手を決めるための手順。
 KPI の定義 (集計式・イベント名・注意点) は `docs/metrics-map.md` §4 の正本を参照し、本書は
@@ -180,3 +180,41 @@ POST https://analyticsdata.googleapis.com/v1beta/properties/565384874:runReport
 - 結論: **週次判断シートは現行 scripts では生成できない。§3 の手作業 (GA4 探索 → CSV → `docs/evidence/weekly/YYYY-Www.md`
   への転記) が唯一の経路** のまま。初回の週次作業 (2026-W48 以降) で `docs/evidence/weekly/` を作成する。
   スクリプト化 (D-13) は GA4 Data API の認証が戻らない限り意味が無いため、**ADC 再認証を先に潰す**ことが前提。
+
+## 10. 本番実施 第 2 段の記録 (2026-12-02 00:13 JST、v1.14)
+
+第 2 段は v1.13 の公開 (2026-12-02 00:01 JST) 直後に手順 6「公開→次版即開始」で実施した。第 1 段で未取得だった項目のうち
+**API / Lookup で新たに取得できたもの** を `docs/evidence/monthly/2026-11.md` に記入し、なお未取得の項目の扱いを確定した。
+**月次判定の最終結論は出していない** (第 3 段で実施)。
+
+| 項目 | 結果 | 詳細 |
+|---|---|---|
+| v1.13 の承認・公開 | **取得可 → 台帳に記入済み** | READY_FOR_SALE / build 22 VALID / Lookup `2026-12-01T15:01:18Z` (US・jp ともに 1.13)。`docs/appstore/submissions.md` v1.13 の節 |
+| ASC 初回版の版名・build | **取得可 → 記入済み (第 1 段の修正)** | ASC 台帳の初回版は **`1.0.1` / build 7** (`1.0` は存在しない)。第 1 段では「1.0 / build 未取得」としていた |
+| iTunes Lookup レビュー数・評価 | **取得可 → 再確認** | `userRatingCount = 0` / `averageUserRating = 0` (変化なし) |
+| GA4 Data API (`gcloud` ADC) | **未取得** (§9 から変化なし) | `invalid_grant`。是正は §5 のオーナー作業 |
+| GA4 コンソール (探索・維持レポート) | **未実施** | K1〜K7・North Star は全て「未取得」のまま |
+| ASC Sales and Trends (`/v1/salesReports`) | **未取得** (§9 から変化なし) | `ASC_VENDOR_NUMBER` 未設定。`Accept: application/json` では 406 (a-gzip が必須、§5 どおり) |
+| ASC App Analytics (獲得) | **未取得** (§9 の「権限不足」から内容を更新) | `/v1/analyticsReports` は `GET_COLLECTION` 不可 (CREATE / GET_INSTANCE / DELETE のみ)。**一覧取得は仕様に無い**。レポート要求の作成は ASC の状態を変えるため agent では行わない → オーナーが 1 回だけ作成して ID を記録、またはコンソール CSV |
+| 週次判断シートの生成スクリプト | **存在しない** (再確認) | 下記 |
+
+### 週次判断シートの生成手順の再確認 (§3)
+
+2026-12-02 00:13 JST、`main` (`bb5d4e2`) で再確認した。
+
+- `scripts/` は `generate-icon.swift` / `release/appstore-spec.py` / `release/appstore-upload.sh` /
+  `tests/completionFlow.test.mjs` / `tests/modelSegmentStop.test.mjs` の 5 ファイルのみ (§9 から変化なし。
+  `scripts/` を最後に触れたコミットは `bdf520c` のまま)。
+- `scripts/` と asc-submit (`~/dev/asc-submit`) に `analyticsdata` / `ga4` / `bigquery` / `runReport` の参照は **0 件**。
+  `package.json` の `scripts` にも GA4 関連のコマンドは無い。
+- `docs/evidence/weekly/` は **未作成** (週次シートは 1 度も置かれていない)。
+- 結論: **週次判断シートは現行 scripts では生成できない。§3 の手作業が唯一の経路** のまま (3 回連続で同じ結論)。
+  スクリプト化 (D-13) は ADC 再認証が前提で、**2 版連続 (v1.13・v1.14) で GA4 の未取得が解消されていない**。
+  次版は「agent がリリース作業に同乗して転記だけを行い、GA4・売上の取得はオーナーが先行して行う」形に切り替える (§2 の取得元は変えない)。
+
+### 第 3 段 (判定) の開始条件
+
+1. オーナーが GA4 コンソールで §4 の 4 クエリを実行し、結果 (ユーザー数・イベント数だけ。ユーザー ID 列は除く) を `docs/evidence/monthly/` に置く。
+2. オーナーが ASC コンソールで Sales and Trends (11 月暫定) と App Analytics の CSV を `docs/evidence/monthly/` に置く。
+3. **K6 を全コホートで確定させるなら 12/10 以降** (D7 = 初回起動日 + 10 日。11/30 コホート = 12/10)。D1 だけなら 12/4 以降。
+4. 揃った時点で `docs/evidence/monthly/2026-11.md` §2 を埋め、§3 の判定と翌月の一手を記入する。

@@ -2,6 +2,30 @@
 
 ミミトレ (App ID 6837503600) の審査提出記録。run ID・時刻・ゲート結果を残す。
 
+## v1.14 (build 23) — 2026-12-02 (docs のみ・本体挙動変更なし)
+
+- セッション開始: 2026-12-02 00:12 JST / **審査提出 (WAITING_FOR_REVIEW 確認): (申請記録 PR で追記)**
+- 内容テーマ: **v1.13 承認記録 + 2026-11 月次振り返り本番実施の第 2 段** (手順 6「公開→次版即開始」ルールで開始。
+  v1.13 の公開を iTunes Lookup (US / jp ともに 1.13、`currentVersionReleaseDate` 2026-12-01T15:01:18Z = 12-02 00:01 JST) と ASC API で確認)。
+  v1.13 の承認・公開を台帳へ転記 (下記「承認・公開」)。`docs/evidence/monthly/2026-11.md` を第 2 段として更新し、
+  第 1 段で未取得だった項目のうち **API / Lookup で新たに取得できた最終値** (v1.13 の公開日時・build、ASC 台帳の初回版が
+  「1.0.1 / build 7」であること、Lookup の jp が 1.13 に追いついたこと) を記入した。
+  GA4 (K1〜K7・North Star)・ASC 売上・App Analytics は **引き続き未取得** のまま「未取得」と明記し、取得元・取得可能時期・扱いを確定した。
+  **月次判定の最終結論は出していない** (GA4・売上が揃うまで判定保留)。
+  `docs/monthly-review.md` §3 の週次判断シートの生成手順を現行 `scripts/` で再確認し、結果を §10 に記録
+  (スクリプトは存在せず、asc-submit にも GA4 連携は無い。§3 の手作業が唯一の経路)。
+  アプリコード (`src/`) は `appConfig.json` の version 1.13 → 1.14 のみ。**画面・文言・課金・計測イベントの変更は無し**。
+- omp は `ZAI_API_KEY` 未設定で API キーを求めて停止したため (00:13 JST)、規定により DSH 本体で実施。
+
+### 経路の記録
+
+| 手順 | 経路 | 時刻 (JST) | 結果 |
+|---|---|---|---|
+| 実装 | DSH 本体 (omp は API キー環境変数が無く起動せず) | 00:12–00:27 | v1.13 承認記録・`docs/evidence/monthly/2026-11.md` 第 2 段・`monthly-review.md` §10・version 1.14。typecheck / lint / test PASS。spec 生成 + `asc-submit validate` no issues |
+| PR | PR #(TBD) | | (申請記録 PR で追記) |
+
+(upload 以降の行・提出前ゲートの結果は提出後に申請記録 PR で追記する)
+
 ## v1.13 (build 22) — 2026-12-01 (docs のみ・本体挙動変更なし)
 
 - セッション開始: 2026-12-01 08:33 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 08:52:31 JST** (submit 08:52:19)
@@ -57,6 +81,22 @@
 - **App Analytics は Analytics Reports API (`/v1/analyticsReports`) で取得できる**が、手元の ASC API キー (Admin) では 403。第 2 段で必要なら Analytics 権限付きのキーを検討 (それまではコンソール CSV)。
 - 2026-11 の D7 コホートは 11/23〜11/30 の全てが 12 月に確定する (11/30 コホートは 12/10)。第 2 段は **12/10 以降** に実施すれば 11 月コホートを全て確定値で記入できる。
 - 新規 worktree からの upload は derived data が空のためアーカイブが約 2 倍かかる。期限が厳しいときは前版の derived data をコピーするか main 側で実行する。
+
+### 承認・公開 (2026-12-02 00:13 JST 確認)
+
+| 項目 | 値 | 取得元・時刻 |
+|---|---|---|
+| ASC 版状態 | **v1.13 = READY_FOR_SALE** (version `b1f3decf-…`, createdDate 2026-11-30T15:52:03-08:00 = 2026-12-01 16:52:03 JST) / appVersionState READY_FOR_DISTRIBUTION / releaseType AFTER_APPROVAL | ASC API (`appStoreVersions`) / 2026-12-02 00:14 JST |
+| 公開日時 | **2026-12-01T15:01:18Z (= 2026-12-02 00:01:18 JST)** / version 1.13 | iTunes Lookup (`id=6837503600`)。**US・jp ともに 00:13 JST 時点で 1.13** を返した (監督側 00:09 JST の確認と一致)。国を指定しない Lookup だけがまだ 1.12 / 23:23:33Z を返した (CDN の反映遅延。ASC API の READY_FOR_SALE が正) |
+| build | **22** (VALID のまま、`usesNonExemptEncryption = false` を再取得で確認) | ASC API (`builds`) / 同時刻 (id `8f46a95b-2c0f-4c7c-a5cc-fe3a0feacd75`, uploadedDate 2026-11-30T15:49:13-08:00) |
+| 申請記録 | **PR #140 マージ済み** (squash `bb5d4e2`, mergedAt 2026-12-01T00:00:28Z = 09:00:28 JST) | `gh pr view 140` / 2026-12-02 00:14 JST |
+| 所要 | 提出 08:52:19 JST → 公開 00:01:18 JST (**約 15 時間 09 分**。前版 v1.12 の約 8 時間 04 分より長い) | 上記 2 つから算出 |
+
+- v1.13 は release-prep issue を切っていない (docs のみの版) ため、閉じる issue は無し。
+- 公開は JST 基準で **2026-12-02** (UTC では 12-01)。2026-11 分の公開は 12 版 (1.0.1〜1.11) のまま (`docs/evidence/monthly/2026-11.md` §2.4)。
+- v1.13 の教訓 (Analytics Reports API の権限、D7 コホートは 12/10 以降に確定) は `docs/evidence/monthly/2026-11.md` §4 に反映済み。
+  **App Analytics の API 取り出しは未了** (v1.14 で再確認: `/v1/analyticsReports` は GET_COLLECTION を許さず CREATE / GET_INSTANCE のみ。
+  レポート要求の作成は外部状態の変更のため本版では行っていない → 引き続きコンソール CSV)。
 
 ## v1.10 (build 19) — 2026-11-30
 
