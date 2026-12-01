@@ -105,11 +105,19 @@ export async function stopRecorderRecording(recorder: RecorderLike): Promise<Sto
   }
   try {
     await recorder.stop();
-    const fileSize = positiveOrZero(recorder.getStatus()?.fileSize);
+    // 停止後の fileSize 読み取りに失敗しても error にしない (durationMillis > 0 なら実録音済み。
+    // 誤って error / no_file 扱いにすると呼び出し側が uri を削除して録音が失われる)
+    let fileSize = 0;
+    let fileSizeUnreadable = false;
+    try {
+      fileSize = positiveOrZero(recorder.getStatus()?.fileSize);
+    } catch {
+      fileSizeUnreadable = true;
+    }
     if (durationMillis === 0) {
       return { ok: false, uri, reason: 'no_duration', message: NO_AUDIO_MESSAGE };
     }
-    if (fileSize === 0) {
+    if (!fileSizeUnreadable && fileSize === 0) {
       return { ok: false, uri, reason: 'no_file', message: NO_AUDIO_MESSAGE };
     }
     if (!uri) {

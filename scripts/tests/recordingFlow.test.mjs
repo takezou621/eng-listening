@@ -344,3 +344,18 @@ test('停止前の getStatus() が例外を投げても stop() は呼ばれ、re
   assert.equal(result.ok, false);
   assert.equal(result.reason, 'no_duration');
 });
+
+// --- 16. 停止後の getStatus() が例外でも、録音時間があれば実録音として採用する ---
+test('停止後の getStatus() が例外を投げても durationMillis > 0 なら ok:true (error 扱いにして録音を失わせない)', async () => {
+  const recorder = await recordingFor1500ms();
+  recorder.advance(300);
+  let calls = 0;
+  recorder.getStatus = () => {
+    calls += 1;
+    if (calls >= 2) throw new Error('released');
+    return { isRecording: true, durationMillis: 1800, fileSize: 0 };
+  };
+  const result = await stopRecorderRecording(recorder);
+  assert.equal(result.ok, true);
+  assert.equal(result.durationSec, 1.8);
+});

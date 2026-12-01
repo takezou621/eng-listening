@@ -26,6 +26,7 @@ import {
   type PlaybackRate,
 } from '@/config/appConfig';
 import { logEvent } from '@/features/analytics/analyticsStore';
+import { recordError } from '@/features/analytics/crash';
 import {
   claimWatchPlayback,
   pushWatchPlayback,
@@ -1092,6 +1093,7 @@ function LessonPlayerScreen({
         }
         if (!result.ok) {
           // 録音できていないので録音中の扱いにせず、回数・計測も記録しない
+          if (result.reason === 'error') recordError(result.error, 'lesson start recording');
           const message = recordingErrorMessage(result);
           append(message);
           setRecordingStartError(message);
@@ -1103,10 +1105,20 @@ function LessonPlayerScreen({
         recordingSentenceRef.current = sentenceIndex;
         setRecordingSentence(sentenceIndex);
         append(`録音開始: 文${sentenceIndex + 1}`);
-      } catch {
+      } catch (e) {
+        recordError(e, 'lesson start recording');
         append('録音の開始に失敗しました');
         setRecordingStartError(RECORDING_START_FAILED_MESSAGE);
         void setAudioModeAsync({ allowsRecording: false, playsInSilentMode: true }).catch(() => {});
+        presentCompletionIfDone();
+      }
+    } catch (e) {
+      // 権限要求など内側の try の外にある await が拒否された場合。呼び出し側は void で catch しないため
+      // ここで拾わないと未処理 rejection になる
+      recordError(e, 'lesson start recording');
+      if (recordGenRef.current === gen) {
+        append('録音の開始に失敗しました');
+        setRecordingStartError(RECORDING_START_FAILED_MESSAGE);
         presentCompletionIfDone();
       }
     } finally {
@@ -1119,10 +1131,19 @@ function LessonPlayerScreen({
     // 未録音時に停止処理を走らせると保存済みの録音を誤って消す)。連打は準備中フラグで弾く
     if (recordBusyRef.current || recordingSentenceRef.current === null) return;
     recordBusyRef.current = true;
+    const gen = recordGenRef.current;
     try {
       // 停止前に録音時間を取り、停止後にファイルの有無を検証する (recordingFlow)。
       // 録音できていない録音は登録せず、回数・習熟度・計測も記録しない
       const result = await stopRecorderRecording(recorder);
+      if (recordGenRef.current !== gen) {
+        // 停止を待っている間に閉じられた。状態更新・永続化・完了表示は走らせず、
+        // 採用した録音のファイルも消す (アンマウントの後始末は lastRecordings の既存分しか消さない)
+        if (result.ok && result.uri.startsWith('file://')) {
+          void deleteAsync(result.uri, { idempotent: true }).catch(() => {});
+        }
+        return;
+      }
       recordingSentenceRef.current = null;
       setRecordingSentence(null);
       void setAudioModeAsync({ allowsRecording: false, playsInSilentMode: true }).catch(() => {});
@@ -1131,6 +1152,7 @@ function LessonPlayerScreen({
         if (result.uri?.startsWith('file://')) {
           void deleteAsync(result.uri, { idempotent: true }).catch(() => {});
         }
+        if (result.reason === 'error') recordError(result.error, 'lesson stop recording');
         const message = recordingErrorMessage(result);
         append(message);
         setRecordingStartError(message);
