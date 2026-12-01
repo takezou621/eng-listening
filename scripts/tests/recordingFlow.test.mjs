@@ -325,3 +325,22 @@ test('stop() の例外は result.error に添えられる', async () => {
   assert.equal(result.reason, 'error');
   assert.equal(result.error, boom);
 });
+
+// --- 15. 停止前の getStatus() が例外でも recorder は止める ---
+test('停止前の getStatus() が例外を投げても stop() は呼ばれ、reason:no_duration で返る', async () => {
+  const recorder = await recordingFor1500ms();
+  let statusCalls = 0;
+  recorder.getStatus = () => {
+    statusCalls += 1;
+    if (statusCalls === 1) throw new Error('released');
+    return { isRecording: false, durationMillis: 0, fileSize: 1024 };
+  };
+  let stopped = false;
+  recorder.stop = async () => {
+    stopped = true;
+  };
+  const result = await stopRecorderRecording(recorder);
+  assert.equal(stopped, true);
+  assert.equal(result.ok, false);
+  assert.equal(result.reason, 'no_duration');
+});

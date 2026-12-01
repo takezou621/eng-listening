@@ -96,8 +96,14 @@ export async function startRecorderRecording(recorder: RecorderLike): Promise<St
  */
 export async function stopRecorderRecording(recorder: RecorderLike): Promise<StopRecordingResult> {
   const uri = readUri(recorder);
+  // 停止前の録音時間。読めなくても (released 済み等) 停止は続ける
+  let durationMillis = 0;
   try {
-    const durationMillis = positiveOrZero(recorder.getStatus()?.durationMillis);
+    durationMillis = positiveOrZero(recorder.getStatus()?.durationMillis);
+  } catch {
+    // 0 のまま進む (no_duration として扱う)
+  }
+  try {
     await recorder.stop();
     const fileSize = positiveOrZero(recorder.getStatus()?.fileSize);
     if (durationMillis === 0) {
