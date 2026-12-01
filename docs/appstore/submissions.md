@@ -53,7 +53,7 @@
 
 ### 教訓 (次回改善)
 
-- **ASC の日付は PST (-08:00)。JST への換算は +17 時間** (UTC +9 ではない)。`createdDate` 等を JST 表記するときは同じ版の経路表 (apply 時刻) と突合する。
+- **ASC API のタイムスタンプはフィールドにより Pacific Time と UTC が混在する** (`builds.uploadedDate` / `appStoreVersions.createdDate` は `-08:00` (PST。夏時間は `-07:00`)、`reviewSubmissions.submittedDate` は `Z`)。末尾のオフセットを確認して JST へ換算する (`-08:00` は +17 時間、`-07:00` は +16 時間、`Z` は +9 時間)。`createdDate` 等を JST 表記するときは同じ版の経路表 (apply 時刻) と突合する。
 - **Analytics Reports API の一覧は `GET /v1/apps/{id}/analyticsReportRequests`** (レポート本体 `/v1/analyticsReports` は GET_INSTANCE のみで一覧不可)。
   12/02 時点でレポート要求は 0 件。取得するには CREATE で要求を作る必要があり、これは ASC の状態を変えるため agent のリリース作業では行わない。
 - **JST 換算や時刻表記はレビュー前に `date -u` / 経路表と突合する** (本版は createdDate の換算ミスと、実装時刻を commit より後に書いた 2 件が bot と Gemini の両方で指摘された)。
