@@ -25,6 +25,11 @@ import {
   wordLinkMap,
 } from '@/features/lesson/linkingViz';
 import type { LessonLinkingNote, LessonSentence } from '@/features/lesson/types';
+import {
+  recordingErrorMessage,
+  startRecorderRecording,
+  stopRecorderRecording,
+} from '@/features/player/recordingFlow';
 import { useTheme } from '@/theme/AppThemeProvider';
 
 export interface PhrasePlaylistItem {
@@ -189,6 +194,7 @@ export function PhrasePlaylistSheet({
   const [isPlaying, setIsPlaying] = useState(false);
   const [isRecording, setIsRecording] = useState(false);
   const [micDenied, setMicDenied] = useState(false);
+  const [recordErrorText, setRecordErrorText] = useState<string | null>(null);
   const [recordedUri, setRecordedUri] = useState<string | null>(null);
   const [isUserPlaying, setIsUserPlaying] = useState(false);
   const [playedCount, setPlayedCount] = useState(0);
@@ -224,6 +230,7 @@ export function PhrasePlaylistSheet({
     // 前の文・前モードの録音は使い回さない (ファイルは effect の後始末で破棄)
     setRecordedUri(null);
     setMicDenied(false);
+    setRecordErrorText(null);
   }
 
   const clearAutoAdvanceTimer = useCallback(() => {
@@ -335,6 +342,7 @@ export function PhrasePlaylistSheet({
       clearRecording();
       setRecordedUri(null);
       setMicDenied(false);
+      setRecordErrorText(null);
       setIndex(target);
     },
     [items.length, logFinished, clearRecording]
@@ -448,6 +456,7 @@ export function PhrasePlaylistSheet({
     if (isRecordingRef.current) return;
     clearRecording();
     setRecordedUri(null);
+    setRecordErrorText(null);
     const token = ++recordTokenRef.current;
 
     try {
@@ -464,7 +473,26 @@ export function PhrasePlaylistSheet({
         void setAudioModeAsync(PLAYBACK_AUDIO_MODE).catch(() => {});
         return;
       }
-      recorder.record();
+      const result = await startRecorderRecording(recorder);
+      if (recordTokenRef.current !== token) {
+        // 録音の準備を待っている間に閉じる・文送りが入った。実際に始まっていた録音は止めて破棄し、
+        // 音声モードだけ戻す
+        if (result.ok) {
+          recorder
+            .stop()
+            .catch(() => {})
+            .then(() => deleteRecordingFile(recorder.uri));
+        }
+        void setAudioModeAsync(PLAYBACK_AUDIO_MODE).catch(() => {});
+        return;
+      }
+      if (!result.ok) {
+        // 録音できていないので録音中の扱いにしない
+        console.warn(`[playlist] 録音を開始できませんでした (${result.reason})`);
+        setRecordErrorText(recordingErrorMessage(result));
+        void setAudioModeAsync(PLAYBACK_AUDIO_MODE).catch(() => {});
+        return;
+      }
       isRecordingRef.current = true;
       setIsRecording(true);
     } catch (e) {
@@ -481,20 +509,20 @@ export function PhrasePlaylistSheet({
       isRecordingRef.current = false;
       setIsRecording(false);
       const token = recordTokenRef.current;
-      let uri: string | null = null;
-      try {
-        await recorder.stop();
-        uri = recorder.uri;
-      } catch (e) {
-        recordError(e, 'playlist stop recording');
-      }
+      const result = await stopRecorderRecording(recorder);
       void setAudioModeAsync(PLAYBACK_AUDIO_MODE).catch(() => {});
       // 停止を待っている間に閉じる・文送りが入ったら、この録音は採用しない
       if (recordTokenRef.current !== token) {
-        deleteRecordingFile(uri);
+        deleteRecordingFile(result.uri);
         return;
       }
-      if (!uri) return;
+      if (!result.ok) {
+        // 録音できていない録音は採用しない (聞き終えにも数えない)
+        console.warn(`[playlist] 録音を停止できませんでした (${result.reason})`);
+        setRecordErrorText(recordingErrorMessage(result));
+        return;
+      }
+      const { uri } = result;
       recordedUriRef.current = uri;
       setRecordedUri(uri);
       markPlayed(itemIndex);
@@ -645,6 +673,11 @@ export function PhrasePlaylistSheet({
                 {micDenied ? (
                   <ThemedText variant="caption" style={{ color: colors.danger }}>
                     設定でマイクを許可すると録音できます
+                  </ThemedText>
+                ) : null}
+                {recordErrorText ? (
+                  <ThemedText variant="caption" style={{ color: colors.danger }}>
+                    {recordErrorText}
                   </ThemedText>
                 ) : null}
               </>
