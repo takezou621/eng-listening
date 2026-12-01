@@ -2,7 +2,78 @@
 
 ミミトレ (App ID 6837503600) の審査提出記録。run ID・時刻・ゲート結果を残す。
 
-## v1.14 (build 23) — 2026-12-02 (docs のみ・本体挙動変更なし)
+## v1.15 (build 27) — 2026-12-02 (issue #142: シャドーイング録音の修正)
+
+- セッション開始: 2026-12-02 01:23 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 07:37:22 JST** (submit 07:37:07)
+  (所要 **約 6 時間 14 分** — 3 時間ルール**超過**。03:25 JST に build 27 の apply で ASC 409「現在の状態では新バージョンを
+  作成できない」(前版 v1.14 が WAITING_FOR_REVIEW) となり、取り下げの判断を監督側へ確認中に 4 時間強待機。
+  監督指示「v1.14 を取り下げて v1.15 を提出」で再開し、07:37 に提出)
+- 内容テーマ: **シャドーイング録音が実際には録音されない不具合の修正** (issue #142 / PR #144、squash マージ `f1fc7c9`)。
+  - 根本原因: `src/app/lesson.tsx` と `PhrasePlaylistSheet.tsx` の `startRecording` が `recorder.record()` の前に
+    `await recorder.prepareToRecordAsync()` を呼んでいなかった。expo-audio ~58.0.12 の iOS ネイティブは未 prepare の `record()` を
+    例外なく no-op で返し、`uri` は常にファイル URL を返すため、duration 0 の「幽霊録音」が登録され回数と `shadowing_recorded` まで
+    記録されていた。
+  - 修正: `src/features/player/recordingFlow.ts` (新設・純粋関数) に prepare → record → `isRecording` 確認、停止前 `durationMillis`
+    取得 → `stop()` → 停止後 `fileSize` 検証を集約。両画面はこれを呼び、検証を通った録音だけ登録・加算・計測する。
+    経過秒・duration は `getStatus().durationMillis` 基準に統一 (`recorder.currentTime` 不使用)。
+  - レビュー対応: 開始準備中・停止処理中の連打排他 (`recordBusyRef`、`recordingSentenceRef`)、未録音時の停止要求で保存済み録音を
+    誤削除しない、キャンセル・失敗時のファイル削除と音声モード復帰、アンマウント時 (`unmountedRef`) のみ状態更新を抑止、
+    エラー文言の重複解消 (docs/ui-design-rules.md P5)、失敗理由を Crashlytics へ記録。
+  - 画面デザインの変更は無し (エラー文言の表示追加のみ)。課金・法務申告の変更は無し。
+- 実装は omp (GLM-5.4、login shell 経由で `ZAI_API_KEY` を参照) で実施。レビューは Gemini Neon が 5 ラウンド
+  (1〜4 ラウンド目は要修正 → 修正、5 ラウンド目 Merge 可)。Neon の 4 ラウンド目は、セルフレビュー対応で入れた
+  `recordGenRef` による停止後の世代検証がモード切替 (`switchMode` → `cancelAsyncFlow`) で誤発火して録音状態が固着する
+  回帰を検出し、`unmountedRef` に置き換えた。
+
+### 経路の記録
+
+| 手順 | 経路 | 時刻 (JST) | 結果 |
+|---|---|---|---|
+| 実装 | Orchestrator + omp (`--model zai/glm-5.4`, print モード) → Orchestrator レビュー | 01:23–02:05 | omp が初版を実装。typecheck / lint / test PASS。シミュレータ (Mimitore-67 / iOS 27.0 / dev client) で `?lesson=cafe-ordering&sentence=2&autorecord=1`: 開始 `isRecording=true`、停止後 `durationSec=4.597` / `fileSize=58,550` B / `afinfo` 実測 4.619 s (`docs/evidence/142/simulator-autorecord-after-fix.png`) |
+| レビュー | Gemini Neon (agy) + セルフレビュー | 02:05–03:10 | 4 ラウンドの指摘 (連打競合・文言重複・アンマウント時世代更新・未録音停止での誤削除・fileSize 取得タイミング・`recordGenRef` 回帰) をすべて修正。テスト 38 件 (突然変異で fileSize 停止後取得の検出を確認) |
+| PR | PR #144 → squash マージ `f1fc7c9` | 01:56–03:20 | GitGuardian: PASS / cubic: PASS (全指摘対応) / CodeRabbit: skipping / Greptile P1・P2 は成立 → 対応して resolve。main と提出ブランチの `src/` 差分 0 行 |
+| upload | m4 (Mac mini) ローカル `bash scripts/release/appstore-upload.sh --version 1.15 --build N --upload` (Aqua セッション、別 worktree) | 02:10–03:18 | レビュー修正のたびに再アップロード: build 24 (02:21) → 25 (02:40) → 26 (02:58) → **build 27** (03:18、採用。Delivery UUID `14627e38-a91a-4605-b00c-d90509573f15`、37.2 MB)。24〜26 は未使用 |
+| VALID 確認 | ASC API (`builds`) | 03:24 | **build 27 = VALID** (uploadedDate 2026-12-01T10:21:31-08:00) |
+| 暗号申告 | ASC API PATCH | 03:24 | build 27 は未設定 → PATCH で `usesNonExemptEncryption = false` |
+| v1.14 取り下げ | ローカル asc-submit cancel-submission --version 1.14 (監督指示 07:27) | 07:27 | v1.14 = **DEVELOPER_REJECTED** (docs のみの版のため失うアプリ変更は無し) |
+| apply | ローカル asc-submit run (run `20261202-073633-3697`) | 07:36:33–07:36:48 | 取り下げ後も新バージョン作成は 409 のまま (約 9 分再試行)。**取り下げた v1.14 の版レコードの versionString を 1.15 へ PATCH** して流用 (id `8cd4ae26-6273-431e-8e19-2c18110575af`)。build 27 割当 + What's New / 説明 / キーワード / サブタイトル / 審査メモ / phased release 反映。API で build 27 (VALID・暗号申告 false) と What's New を確認 |
+| submit | ローカル asc-submit submit --version 1.15 | 07:37:07 | **提出成功**。reviewSubmission `b79fe5ae-5c9e-4d5f-b2de-2d173a512b83` (IOS) = WAITING_FOR_REVIEW (submittedDate 2026-12-01T22:37:21Z)、item は appStoreVersion 1 件。サブスクは IAP 変更なしのため提出対象外 |
+| status | ASC API | 07:37:22 | **version 1.15 = WAITING_FOR_REVIEW** / releaseType AFTER_APPROVAL。issue #142 は PR の Closes でクローズ |
+
+- **upload 経路: m4 (Mac mini) ローカルのみ** (build 27 のコード = ブランチ `f869c22` = マージ後の main と `src/` 差分 0 行)。
+- **CI**: PR 向け GitHub Actions ワークフローは無し。ローカル `npm run typecheck` / `npm run lint` / `npm run test` (38 件) PASS。
+- What's New (1.15) = 「・シャドーイングの録音が正しく動作するよう修正しました」。審査メモは変更なし。
+- spec: `dist/appstore/release-1.15.json` (version 1.15 / build 27 / AFTER_APPROVAL / phasedRelease false)。`asc-submit validate` で no issues。
+
+### 提出前ゲートの結果
+
+- **最終バイナリ NS*UsageDescription 監査** (docs/operations.md §1.2、提出した build 27 の `.ipa` を展開し `Payload/` 配下の
+  **全 71 個の Info.plist** を走査):
+  - `app.app/Info.plist` `NSMicrophoneUsageDescription` =
+    「シャドーイング練習であなたの発音を録音し、この端末の中でお手本の音声と聞き比べるために使用します。録音した音声が外部に送信されることはありません。」
+    — 確定文を維持 (本版は新規権限を要求しない)
+  - `app.app/Info.plist` `NSLocalNetworkUsageDescription` = "Expo Dev Launcher uses the local network to discover and connect to development servers running on your computer."
+    — expo-dev-client の既定文 (v1.1〜v1.14 と同一条件、審査通過実績ありの例外)
+  - 上記 2 件のみ。プラグイン初期文 ("Allow ... to access" / "$(...)") は 0 件。同梱 Watch バンドルは version 1.15 / build 27。
+- Light / Dark・W8 設問・iPhone Duo: 画面デザインの変更は無し (エラー文言の追加のみ)。シミュレータ Light の実画面のみ
+  (`docs/evidence/142/`)。本版でエラー文言の Dark 表示は未撮影 — 次版の画面変更時に確認する。
+
+### 教訓 (次回改善)
+
+- **前版が審査中 (WAITING_FOR_REVIEW) だと新バージョンを作成できない** (ASC 409)。取り下げても作成 409 が残る場合は、
+  取り下げた版レコードの versionString を PATCH して新バージョンとして流用できる。
+- `asc-submit create-version` の既定 platform は **MAC_OS**。iOS 版を作るときは `run` (spec の platform) を使う。
+  本版では手動 create-version で macOS 版 1.15 を誤作成し、DELETE して解消した。
+- レビュー修正のたびに再アップロードすると build 番号を消費する (本版 24〜26 は未使用)。提出する build は
+  レビューが「Merge 可」になってから 1 回だけ作る方が安全。
+- セルフレビューの指摘をそのまま入れる前に、既存フロー (`switchMode` など) との相互作用を確認する
+  (`recordGenRef` の世代検証が通常操作で誤発火した件)。
+- 残課題 (次版候補): 連続復習で録音開始に失敗したときの空の一時ファイル削除、停止直後の `fileSize` が 0 の場合の再読み取り。
+
+## v1.14 (build 23) — 2026-12-02 (docs のみ・本体挙動変更なし・**審査取り下げ**) — v1.15 に置き換え
+
+> 2026-12-02 07:27 JST、v1.15 (issue #142 の修正) を提出するため監督指示で審査を取り下げた (DEVELOPER_REJECTED)。
+> v1.14 は docs のみの版でアプリ変更は無く、その内容は v1.15 に含まれる。版レコードは versionString を 1.15 へ変更して流用。
 
 - セッション開始: 2026-12-02 00:12 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 01:01:04 JST** (submit 01:00:12)
   (所要 **約 49 分** — 3 時間ルール内)
