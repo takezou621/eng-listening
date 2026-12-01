@@ -95,8 +95,8 @@
 - v1.13 は release-prep issue を切っていない (docs のみの版) ため、閉じる issue は無し。
 - 公開は JST 基準で **2026-12-02** (UTC では 12-01)。2026-11 分の公開は 12 版 (1.0.1〜1.11) のまま (`docs/evidence/monthly/2026-11.md` §2.4)。
 - v1.13 の教訓 (Analytics Reports API の権限、D7 コホートは 12/10 以降に確定) は `docs/evidence/monthly/2026-11.md` §4 に反映済み。
-  **App Analytics の API 取り出しは未了** (v1.14 で再確認: `/v1/analyticsReports` は GET_INSTANCE のみ (GET_COLLECTION 不可)、`/v1/analyticsReportRequests` は CREATE / DELETE / GET_INSTANCE のみ。
-  レポート要求の作成は外部状態の変更のため本版では行っていない → 引き続きコンソール CSV)。
+  **App Analytics の API 取り出しは未了** (v1.14 で再確認: `/v1/analyticsReports` は GET_INSTANCE のみ (GET_COLLECTION 不可)。要求一覧 `GET /v1/apps/{id}/analyticsReportRequests` は取得可だが 0 件 (00:28 JST)。
+  レポート要求の作成 (CREATE) は外部状態の変更のため本版では行っていない → 引き続きコンソール CSV)。
 
 ## v1.10 (build 19) — 2026-11-30
 

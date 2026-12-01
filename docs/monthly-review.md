@@ -158,7 +158,7 @@ POST https://analyticsdata.googleapis.com/v1beta/properties/565384874:runReport
 
 | 項目 | 結果 | 詳細 |
 |---|---|---|
-| ASC API 版状態・build | **取得可 → 記入済み** | 1.0 〜 1.12 が全て READY_FOR_SALE。v1.12 = build 21 VALID (`usesNonExemptEncryption = false`) |
+| ASC API 版状態・build | **取得可 → 記入済み** | 1.0.1 〜 1.12 が全て READY_FOR_SALE (§10 で初回版が `1.0.1` と判明。当時 `1.0` と記した)。v1.12 = build 21 VALID (`usesNonExemptEncryption = false`) |
 | iTunes Lookup `currentVersionReleaseDate` | **取得可 → 記入済み** | v1.12 = `2026-11-30T23:23:33Z` (08:23:33 JST)。**jp は 08:33 JST 時点でまだ 1.11 を返した** (US は 1.12)。版の公開判定は ASC API を正とする |
 | iTunes Lookup レビュー数・評価 | **取得可 → 記入済み** | `userRatingCount = 0` / `averageUserRating = 0` (レビュー 0 件)。未取得ではなく確定値の 0 |
 | GA4 Data API (`gcloud` ADC) | **未取得** (§8 から変化なし) | `gcloud auth application-default print-access-token` が `invalid_grant`。是正は §5 のオーナー作業 |
@@ -195,7 +195,7 @@ POST https://analyticsdata.googleapis.com/v1beta/properties/565384874:runReport
 | GA4 Data API (`gcloud` ADC) | **未取得** (§9 から変化なし) | `invalid_grant`。是正は §5 のオーナー作業 |
 | GA4 コンソール (探索・維持レポート) | **未実施** | K1〜K7・North Star は全て「未取得」のまま |
 | ASC Sales and Trends (`/v1/salesReports`) | **未取得** (§9 から変化なし) | `ASC_VENDOR_NUMBER` 未設定。`Accept: application/json` では 406 (a-gzip が必須、§5 どおり) |
-| ASC App Analytics (獲得) | **未取得** (§9 の「API では取得不可」・第 1 段の「追加の権限が必要」から内容を更新) | `/v1/analyticsReports` は `GET_INSTANCE` のみ (`GET_COLLECTION` 不可)、`/v1/analyticsReportRequests` は CREATE / DELETE / GET_INSTANCE のみ。**一覧取得は仕様に無い**。レポート要求の作成は ASC の状態を変えるため agent では行わない → オーナーが 1 回だけ作成して ID を記録、またはコンソール CSV |
+| ASC App Analytics (獲得) | **未取得** (§9 の「API では取得不可」・第 1 段の「追加の権限が必要」から内容を更新: 一覧は取れるが要求が 0 件) | レポート本体 `/v1/analyticsReports` は `GET_INSTANCE` のみ。要求一覧 `GET /v1/apps/{id}/analyticsReportRequests` は取得可だが **0 件** (00:28 JST 実測)。レポート取得には CREATE での要求作成が必須。レポート要求の作成は ASC の状態を変えるため agent では行わない → オーナーが 1 回だけ作成して ID を記録、またはコンソール CSV |
 | 週次判断シートの生成スクリプト | **存在しない** (再確認) | 下記 |
 
 ### 週次判断シートの生成手順の再確認 (§3)
@@ -215,6 +215,7 @@ POST https://analyticsdata.googleapis.com/v1beta/properties/565384874:runReport
 ### 第 3 段 (判定) の開始条件
 
 1. オーナーが GA4 コンソールで §4 の 4 クエリを実行し、結果 (ユーザー数・イベント数だけ。ユーザー ID 列は除く) を `docs/evidence/monthly/` に置く。
+   **あわせて維持レポート (K6 D1 / D7、`first_open` 起点・新規ユーザーのリテンション) の結果も同じ場所に置く** (§4 のクエリでは K6 は出ない。ユーザー ID 列は保存しない)。
 2. オーナーが ASC コンソールで Sales and Trends (11 月暫定) と App Analytics の CSV を `docs/evidence/monthly/` に置く。
-3. **K6 を全コホートで確定させるなら 12/10 以降** (D7 = 初回起動日 + 10 日。11/30 コホート = 12/10)。D1 だけなら 12/4 以降。
+3. **K6 を全コホートで確定させるなら 12/10 以降** (D7 の対象日 = 初回起動日 + 7 日、確定 = 遅延 48 時間込みで + 10 日の 0 時以降。11/30 コホートは対象日 12/7・確定 12/10)。D1 だけなら 12/4 以降 (11/30 コホートの対象日 12/1・確定 12/4)。
 4. 揃った時点で `docs/evidence/monthly/2026-11.md` §2 を埋め、§3 の判定と翌月の一手を記入する。
