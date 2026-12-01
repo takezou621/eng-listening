@@ -4,7 +4,8 @@
 
 ## v1.13 (build 22) — 2026-12-01 (docs のみ・本体挙動変更なし)
 
-- セッション開始: 2026-12-01 08:33 JST / **審査提出 (WAITING_FOR_REVIEW 確認): （提出後に追記）**
+- セッション開始: 2026-12-01 08:33 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 08:52:31 JST** (submit 08:52:19)
+  (所要 **約 19 分** — 3 時間ルール内)
 - 内容テーマ: **v1.12 承認記録 + 2026-11 月次振り返り本番実施の第 1 段**。
   v1.12 の承認・公開を台帳へ転記 (下記「承認・公開」)。`docs/evidence/monthly/2026-11.md` を新設し、
   2026-12-01 08:34 JST 時点で **API / Lookup で取得できた最終値** (ASC 版状態・build・iTunes Lookup (US) の公開日時・レビュー数・評価) を記入。
@@ -19,15 +20,43 @@
 
 | 手順 | 経路 | 時刻 (JST) | 結果 |
 |---|---|---|---|
-| 実装 | DSH 本体 (omp は API キー環境変数が無く起動せず) | 08:33– | (提出後に追記) |
+| 実装 | DSH 本体 (omp は API キー環境変数が無く起動せず) | 08:33–08:36 | v1.12 承認記録・`docs/evidence/monthly/2026-11.md` 新設・`monthly-review.md` §9・version 1.13。typecheck / lint / test (18 件) PASS。spec 生成 + `asc-submit validate` no issues |
+| PR | PR #139 → squash マージ `239f4b2` (mergedAt 2026-11-30T23:47:24Z = 08:47:24 JST) | 08:37–08:47 | GitGuardian: PASS / cubic: skipping / Greptile: P2 4 件 / CodeRabbit: Actionable 4 件 + outside-diff 1 件。**9 件とも実コード (docs) と照合して成立** → `7c407ca` で対応: (1) 11 月の公開数に JST で 12/01 の v1.12 を含めていた → JST 基準を明記し 12 版 (1.0〜1.11) に修正 (v1.12 は括弧書きで 12 月分) (2) v1.10 の Lookup 実測値 (09:09 JST) が submissions.md にあるのに未取得としていた → 転記 (3) v1.0 の提出日が公開日より後 (v1.0 の節が無い) → 提出日・build を未取得に (4) operations.md の最終更新を提出前に「提出済み」としていた → 「提出」を外す (v1.12 の b6cb2d5 と同じ運用) (5) App Analytics を「API では取得不可」としていた → Analytics Reports API が存在することを明記し、手元の Admin キーでは 403 だった実測 (08:42 JST) を併記 (6) D7 の確定時期を第 2 段の作業日依存に (11/30 コホートは 12/10) (7) §3 のクエリ名 `Weekly KPI` を §4 の保存名 `KPI events` に一致。返信 + resolve 後にマージ |
+| upload | m4 (Mac mini) ローカル `bash scripts/release/appstore-upload.sh --version 1.13 --build 22 --upload` (Aqua セッション直実行、ブランチ `7c407ca` の作業ツリーから。レビュー対応の待ち時間に並行して開始) | 08:40:19–08:47:20 | **build 22** アップロード成功 (altool "UPLOAD SUCCEEDED with no errors", Delivery UUID `8f46a95b-2c0f-4c7c-a5cc-fe3a0feacd75`)。アーカイブ検証 OK: version=1.13 build=22。`.ipa` 37.2 MB (`CFBundleShortVersionString` 1.13 / `CFBundleVersion` 22) |
+| VALID 確認 | `asc-submit status` (ASC API) | 08:51:48 | **build 22 = VALID** (id `8f46a95b-2c0f-4c7c-a5cc-fe3a0feacd75`, uploadedDate 2026-11-30T15:49:13-08:00)。08:49 PROCESSING → 08:51 VALID |
+| 暗号申告 | ASC API PATCH | 08:51:59 | build 22 は `usesNonExemptEncryption` **未設定** (null) → PATCH で `false` を設定 (再取得で false を確認)。§1.0.1 の手順 7 のとおり submit 前に実施 (v1.12 の教訓) |
+| apply | ローカル asc-submit run (run `20261201-085201-b7a6`) | 08:52:01–08:52:16 | version 1.13 作成 (`b1f3decf-072e-41f1-b703-1aa1283652e2`, PREPARE_FOR_SUBMISSION) + build 22 割当 + メタデータ (What's New ja / 説明 / キーワード / サブタイトル / 審査メモ / phased release) 反映 |
+| submit | ローカル asc-submit submit --version 1.13 | 08:52:19 | **提出成功 (1 回目で通過)** (version 1.13 submitted for review) |
+| status | ASC API | 08:52:31 | **version 1.13 = WAITING_FOR_REVIEW** / releaseType AFTER_APPROVAL。reviewSubmission `9d1112eb-28fb-4020-981a-474bf6a9d9d6` (IOS) = WAITING_FOR_REVIEW (submittedDate 2026-11-30T23:52:29Z)、item は appStoreVersion 1 件 (READY_FOR_REVIEW)。サブスク (Premium Annual / Monthly) とグループ (Premium) は **APPROVED のまま** — IAP 変更なしのため提出対象外 (v1.4〜v1.12 と同じ) |
+
+- **upload 経路: m4 (Mac mini) ローカルのみ** (1 回で成功)。ブランチ `7c407ca` (= マージ後の main `239f4b2` とツリー差分 0 行)。
+  新規 worktree で derived data が空のためアーカイブは約 6 分 (前版は増分で約 3 分)。`.env` の RevenueCat キーは設定済み (値は未記録)。
+- **CI**: PR 向け GitHub Actions ワークフローは無し (App Store ワークフローのみ)。ローカル `npm run typecheck` / `npm run lint` / `npm run test` (18 件) PASS。
+- What's New (1.13) = 「・新しい機能や画面の変更はありません」(v1.8 / v1.11 / v1.12 と同文面)。審査メモ (review-notes.md) は変更なし。
+- spec: `dist/appstore/release-1.13.json` (version 1.13 / build 22 / AFTER_APPROVAL / phasedRelease false)。`asc-submit validate` で no issues。
 
 ### 提出前ゲートの結果
 
-- (提出後に追記)
+- **最終バイナリ NS*UsageDescription 監査** (docs/operations.md §1.2、提出した build 22 の `.ipa` を展開し `Payload/` 配下の
+  **全 71 個の Info.plist** を走査):
+  - `app.app/Info.plist` `NSMicrophoneUsageDescription` =
+    「シャドーイング練習であなたの発音を録音し、この端末の中でお手本の音声と聞き比べるために使用します。録音した音声が外部に送信されることはありません。」
+    — 確定文を維持 (スクリプトの用途文字列ゲート `[4/7]`・アーカイブ再検査も PASS)
+  - `app.app/Info.plist` `NSLocalNetworkUsageDescription` =
+    "Expo Dev Launcher uses the local network to discover and connect to development servers running on your computer."
+    — expo-dev-client の既定文 (§1.2 の既知の例外。v1.1〜v1.12 と同一条件)
+  - 上記 2 件のみ。プラグイン初期文 "Allow ... to access" / "App needs" / `$(…)` は **0 件**。本版は新規権限を要求しない。
+  - 同梱 Watch バンドル (`Watch/watch.app`): `CFBundleShortVersionString = 1.13`・`CFBundleVersion = 22`・`CFBundleIconName = AppIcon`・`UIBackgroundModes = audio`・NS*UsageDescription 0 件を確認
+- 画面・文言の変更は無いため、Light/Dark (W7)・W8 設問・iPhone Duo セーフエリアは v1.12 の確認を踏襲 (対象画面の変更なし)。
 
 ### 教訓 (次回改善)
 
-- (提出後に追記)
+- **iTunes Lookup の jp と US で公開バージョンが食い違う期間 (数時間) がある** (v1.12 公開直後、US は 1.12 / jp は 1.11)。
+  公開の突合は ASC API の `appStoreState` を正とし、Lookup は国を指定せず `currentVersionReleaseDate` を取る。
+- **公開の月への帰属は JST 基準で行う** (ASC の日付は PST、UTC との境界でも変わる)。v1.12 は UTC 11-30 / JST 12-01 のため 2026-12 分。
+- **App Analytics は Analytics Reports API (`/v1/analyticsReports`) で取得できる**が、手元の ASC API キー (Admin) では 403。第 2 段で必要なら Analytics 権限付きのキーを検討 (それまではコンソール CSV)。
+- 2026-11 の D7 コホートは 11/23〜11/30 の全てが 12 月に確定する (11/30 コホートは 12/10)。第 2 段は **12/10 以降** に実施すれば 11 月コホートを全て確定値で記入できる。
+- 新規 worktree からの upload は derived data が空のためアーカイブが約 2 倍かかる。期限が厳しいときは前版の derived data をコピーするか main 側で実行する。
 
 ## v1.10 (build 19) — 2026-11-30
 
