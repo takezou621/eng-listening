@@ -2,6 +2,49 @@
 
 ミミトレ (App ID 6837503600) の審査提出記録。run ID・時刻・ゲート結果を残す。
 
+## v1.17 (build 29) — 2026-12-03 (v1.16 承認記録と Watch アプリ表示名修正 PR #149 の初回出荷・本体画面変更なし)
+
+- セッション開始: 2026-12-03 03:21 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 提出後に追記**
+- 内容テーマ: **v1.16 承認記録と、Watch アプリ表示名修正 (PR #149・マージ済み) の初回出荷**。
+  v1.16 (build 28) の承認・公開を ASC API / iTunes Lookup で確認して台帳へ転記し (v1.16 節「承認・公開」)、
+  2026-12-02 13:27 JST に main へマージ済みで提出済みバイナリには未収載だった PR #149 (issue #148: iPhone の Watch アプリ一覧で
+  Watch アプリが「watch」と表示される) を v1.17 / build 29 として初めて出荷する。
+  アプリコード (`src/`) は `appConfig.json` の version 1.16 → 1.17 のみ。**iPhone 本体の画面・文言・課金・計測イベントの変更は無し**
+  (設定画面のバージョン表示のみ v1.17 に変わる)。変更の実体は `targets/watch/expo-target.config.js` の `displayName` 1 行 (PR #149、main 既存)。
+- 実装は DSH 本体 (GLM-5.4) で実施。**omp は `ZAI_API_KEY` が非 login shell・login shell (`zsh -lc`) のいずれでも未設定のため使用不可**
+  (手順1の例外条項。理由をここに記録)。DSH Lead が ASC API / iTunes Lookup の実物と照合。release-prep issue: #150。
+
+### 経路の記録
+
+| 手順 | 経路 | 時刻 (JST) | 結果 |
+|---|---|---|---|
+| 実物確認 | ASC API (`appStoreVersions` / `reviewSubmissions` / `builds`) + iTunes Lookup (jp / us) + `git log origin/main` + `gh pr view 149` | 03:21–03:22 | v1.16 = READY_FOR_SALE / reviewSubmission COMPLETE・APPROVED / Lookup 1.16 @ 2026-12-02T18:13:56Z。ASC 最大 build = 28 → **1.17 / build 29**。PR #149 MERGED (`c91297a`) を origin/main で確認 |
+| PR | PR #151 → squash マージ (後に追記) | (後に追記) | (後に追記) |
+| upload | m4 (Mac mini) ローカル `bash scripts/release/appstore-upload.sh --version 1.17 --build 29 --upload` (Aqua セッション直実行、別 worktree `~/dev/el-v1.17-wt`) | (後に追記) | (後に追記) |
+| VALID 確認 | ASC API (`builds`) | (後に追記) | (後に追記) |
+| 暗号申告 | ASC API PATCH | (後に追記) | (後に追記) |
+| apply | ローカル asc-submit run | (後に追記) | (後に追記) |
+| submit | ローカル asc-submit submit --version 1.17 | (後に追記) | (後に追記) |
+| status | `asc-submit status` + ASC API | (後に追記) | (後に追記) |
+
+- **upload 経路: m4 (Mac mini) ローカル** (後に追記)
+- **CI:** PR 向け GitHub Actions ワークフローは無し (App Store ワークフローのみ)。ローカル `npm run typecheck` / `npm run lint` / `npm run test` (後に追記)
+- What's New (1.17) = 「・Apple Watch アプリの名前が「watch」と表示される問題を修正しました」「・新しい機能や画面の変更はありません」
+- spec: `dist/appstore/release-1.17.json` (version 1.17 / build 29 / AFTER_APPROVAL / phasedRelease false)。`asc-submit validate` の結果: (後に追記)
+
+### 提出前ゲートの結果
+
+- 画面・文言の変更は無いため v1.16 の確認を踏襲。設定画面の「バージョン」行は **v1.17** に変わる (版上げに伴う表示のみ)。
+- **Watch ターゲット表示名の確認 (prebuild 生成物)**: `ios/app.xcodeproj/project.pbxproj` の Watch ターゲット (`watch`) について
+  `INFOPLIST_KEY_CFBundleDisplayName = ミミトレ` が Debug / Release の両構成で出ることを提出前に確認 (結果は後に追記)。
+- **最終バイナリ NS*UsageDescription 監査** (docs/operations.md §1.2、提出した build 29 の `.ipa` を展開し `Payload/` 配下の全 Info.plist を走査): (後に追記)
+- Light/Dark (W7)・W8 設問・iPhone Duo: 対象画面の変更なし (設定画面のバージョン表示のみ) のため v1.16 の確認を踏襲。
+- issue #150 (release-prep) は本 PR (#151、`Closes #150`) のマージでクローズする (v1.15 の issue #142 と同じ運用)。
+
+### 教訓 (次回改善)
+
+- (提出後に追記)
+
 ## v1.16 (build 28) — 2026-12-02 (docs のみ・本体挙動変更なし)
 
 - セッション開始: 2026-12-02 10:13 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 11:01:34 JST** (submit 11:01:23)
@@ -46,6 +89,20 @@
   - 上記 2 件のみ。プラグイン初期文 ("Allow ... to access" / "App needs" / `$(…)`) は **0 件**。同梱 Watch バンドル (`Watch/watch.app`) は version 1.16 / build 28、NS*UsageDescription 0 件
 - Light/Dark (W7)・W8 設問・iPhone Duo: 対象画面の変更なし (設定画面のバージョン表示のみ) のため v1.15 の確認を踏襲
 - v1.16 は release-prep issue を切っていない (docs のみの版) ため、閉じる issue は無し。
+
+### 承認・公開 (2026-12-03 03:22–03:24 JST 確認)
+
+| 項目 | 値 | 取得元・時刻 |
+|---|---|---|
+| ASC 版状態 | **v1.16 = READY_FOR_SALE** (version `0b8ef573-2e2f-4604-a0b4-0a76f20bc608`、createdDate 2026-12-01T18:00:32-08:00 = 2026-12-02 11:00:32 JST) / appVersionState READY_FOR_DISTRIBUTION / releaseType AFTER_APPROVAL | `asc-submit versions` / ASC API (`appStoreVersions`) / 03:22 JST |
+| reviewSubmission | `e64cc097-43ca-4a12-a560-19f00a67beeb` (IOS)、submittedDate 2026-12-02T02:01:23Z (= 2026-12-02 11:01:23 JST)、state = **COMPLETE**、item 1 件 = **APPROVED** | ASC API (`reviewSubmissions` + items) / 03:22 JST |
+| 公開日時 | **2026-12-02T18:13:56Z (= 2026-12-03 03:13:56 JST)** / version 1.16 | iTunes Lookup (`id=6837503600`、country=jp / us、`Cache-Control: no-cache` + キャッシュバスター付き)。**2 つとも 1.16 で一致** / 03:22 JST |
+| build | **28** (VALID、`usesNonExemptEncryption = false`、id `c7adc904-9a2e-4a1b-a9ab-42a7d54bf0e7`、uploadedDate 2026-12-01T17:43:17-08:00 = 2026-12-02 10:43:17 JST) | ASC API (`builds`) / 03:22 JST |
+| 申請記録 PR | **PR #147 マージ済み** (`1260025`、mergedAt 2026-12-02T02:10:32Z = 11:10:32 JST、docs(appstore): v1.16 (build 28) 申請記録を追記)。前提の PR #145 (v1.15 申請記録) も PR #146 (`f81020d`) 経由で main に含まれる | `gh pr view 147` / `git log origin/main` / 03:24 JST |
+| 所要 | 提出 11:01:23 JST (submit) → 公開 03:13:56 JST = **約 16 時間 12 分** (厳密には 16 時間 12 分 33 秒。前版 v1.15 は約 2 時間 26 分) | 提出時刻 (経路表 submit) と公開日時 (Lookup) から算出 |
+
+- 公開は JST 基準で **2026-12-03** (UTC は 12-02)。
+- 公開を受けて次版 v1.17 (build 29) の準備を同セッションで開始 (手順6: 公開 → 次版即開始ルール)。
 
 ### 教訓 (次回改善)
 

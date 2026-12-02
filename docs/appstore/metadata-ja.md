@@ -198,3 +198,12 @@ https://www.apple.com/legal/internet-services/itunes/dev/stdeula (Apple 標準 E
 ```text
 ・新しい機能や画面の変更はありません
 ```
+
+## What's New (1.17)
+
+(issue #148 / PR #149: iPhone の Watch アプリ一覧で Watch アプリが「watch」と表示される不具合の修正を初出荷。アプリ本体の画面・機能の変更は無し)
+
+```text
+・Apple Watch アプリの名前が「watch」と表示される問題を修正しました
+・新しい機能や画面の変更はありません
+```
