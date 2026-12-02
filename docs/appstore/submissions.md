@@ -8,7 +8,7 @@
 - 内容テーマ: **v1.16 承認記録と、Watch アプリ表示名修正 (PR #149・マージ済み) の初回出荷**。
   v1.16 (build 28) の承認・公開を ASC API / iTunes Lookup で確認して台帳へ転記し (v1.16 節「承認・公開」)、
   2026-12-02 13:27 JST に main へマージ済みで提出済みバイナリには未収載だった PR #149 (issue #148: iPhone の Watch アプリ一覧で
-  Watch アプリが 'watch' と表示される) を v1.17 / build 29 として初めて出荷する。
+  Watch アプリが「watch」と表示される) を v1.17 / build 29 として初めて出荷する。
   アプリコード (`src/`) は `appConfig.json` の version 1.16 → 1.17 のみ。**iPhone 本体の画面・文言・課金・計測イベントの変更は無し**
   (設定画面のバージョン表示のみ v1.17 に変わる)。変更の実体は `targets/watch/expo-target.config.js` の `displayName` 1 行 (PR #149、main 既存)。
 - 実装は DSH 本体 (GLM-5.4) で実施。**omp は `ZAI_API_KEY` が非 login shell・login shell (`zsh -lc`) のいずれでも未設定のため使用不可**
@@ -30,7 +30,7 @@
 - **upload 経路: m4 (Mac mini) ローカル** (後に追記)
 - **CI:** PR 向け GitHub Actions ワークフローは無し (App Store ワークフローのみ)。ローカル `npm run typecheck` / `npm run lint` / `npm run test` (後に追記)
 - What's New (1.17) = 「・Apple Watch アプリの名前が「watch」と表示される問題を修正しました」「・新しい機能や画面の変更はありません」
-- spec: `dist/appstore/release-1.17.json` (version 1.17 / build 29 / AFTER_APPROVAL / phasedRelease false)。`asc-submit validate` で no issues (後に追記)
+- spec: `dist/appstore/release-1.17.json` (version 1.17 / build 29 / AFTER_APPROVAL / phasedRelease false)。`asc-submit validate` の結果: (後に追記)
 
 ### 提出前ゲートの結果
 
@@ -90,7 +90,7 @@
 - Light/Dark (W7)・W8 設問・iPhone Duo: 対象画面の変更なし (設定画面のバージョン表示のみ) のため v1.15 の確認を踏襲
 - v1.16 は release-prep issue を切っていない (docs のみの版) ため、閉じる issue は無し。
 
-### 承認・公開 (2026-12-03 03:22 JST 確認)
+### 承認・公開 (2026-12-03 03:22–03:24 JST 確認)
 
 | 項目 | 値 | 取得元・時刻 |
 |---|---|---|
@@ -99,7 +99,7 @@
 | 公開日時 | **2026-12-02T18:13:56Z (= 2026-12-03 03:13:56 JST)** / version 1.16 | iTunes Lookup (`id=6837503600`、country=jp / us、`Cache-Control: no-cache` + キャッシュバスター付き)。**2 つとも 1.16 で一致** / 03:22 JST |
 | build | **28** (VALID、`usesNonExemptEncryption = false`、id `c7adc904-9a2e-4a1b-a9ab-42a7d54bf0e7`、uploadedDate 2026-12-01T17:43:17-08:00 = 2026-12-02 10:43:17 JST) | ASC API (`builds`) / 03:22 JST |
 | 申請記録 PR | **PR #147 マージ済み** (`1260025`、mergedAt 2026-12-02T02:10:32Z = 11:10:32 JST、docs(appstore): v1.16 (build 28) 申請記録を追記)。前提の PR #145 (v1.15 申請記録) も PR #146 (`f81020d`) 経由で main に含まれる | `gh pr view 147` / `git log origin/main` / 03:24 JST |
-| 所要 | 提出 11:01:23 JST (submit) → 公開 03:13:56 JST = **約 16 時間 12 分** (前版 v1.15 は約 2 時間 26 分) | 提出時刻 (経路表 submit) と公開日時 (Lookup) から算出 |
+| 所要 | 提出 11:01:23 JST (submit) → 公開 03:13:56 JST = **約 16 時間 12 分** (厳密には 16 時間 12 分 33 秒。前版 v1.15 は約 2 時間 26 分) | 提出時刻 (経路表 submit) と公開日時 (Lookup) から算出 |
 
 - 公開は JST 基準で **2026-12-03** (UTC は 12-02)。
 - 公開を受けて次版 v1.17 (build 29) の準備を同セッションで開始 (手順6: 公開 → 次版即開始ルール)。
