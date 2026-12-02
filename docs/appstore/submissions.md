@@ -39,7 +39,7 @@
   `INFOPLIST_KEY_CFBundleDisplayName = ミミトレ` が Debug / Release の両構成で出ることを提出前に確認 (結果は後に追記)。
 - **最終バイナリ NS*UsageDescription 監査** (docs/operations.md §1.2、提出した build 29 の `.ipa` を展開し `Payload/` 配下の全 Info.plist を走査): (後に追記)
 - Light/Dark (W7)・W8 設問・iPhone Duo: 対象画面の変更なし (設定画面のバージョン表示のみ) のため v1.16 の確認を踏襲。
-- issue #150 (release-prep) は申請記録 PR でクローズする。
+- issue #150 (release-prep) は本 PR (#151、`Closes #150`) のマージでクローズする (v1.15 の issue #142 と同じ運用)。
 
 ### 教訓 (次回改善)
 
