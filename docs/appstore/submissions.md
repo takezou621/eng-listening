@@ -25,10 +25,10 @@
 | VALID 確認 | ASC API (`builds`、sort=-uploadedDate、20 秒間隔でポーリング) | 03:44:05 | **build 29 = VALID** (id `fc40efe1-ad4e-49e9-810e-67f59c284492`, uploadedDate 2026-12-02T10:38:04-08:00 = 03:38:04 JST)。アップロード完了 (03:36:46) から約 7 分で VALID |
 | 暗号申告 | ASC API PATCH | 03:44–03:47 | build 29 は `usesNonExemptEncryption` **未設定** (null) → PATCH で `false` を設定 (再取得で false を確認、03:47:21)。§1.0.1 の手順 7 のとおり submit 前に実施 (v1.12 の教訓)。1 回目の PATCH は応答が停止したが反映は完了しており、GET で確認済み |
 | apply | ローカル asc-submit run (run `20261203-034736-006b`) | 03:47:36–03:47:54 | version 1.17 作成 (`715ce49a-587a-4502-a585-1860c2330dcd`, PREPARE_FOR_SUBMISSION、createdDate 2026-12-02T10:47:38-08:00 = 03:47:38 JST) + build 29 割当 + メタデータ (What's New ja / 説明 / キーワード / サブタイトル / 審査メモ / phased release) 反映。API で build 29 (VALID・暗号申告 false) と What's New を確認 |
-| submit | ローカル asc-submit submit --version 1.17 | 03:48:26–03:48:39 | **提出成功 (1 回目で通過)** (version 1.17 submitted for review)。reviewSubmission `ee7349c3-49ed-47e0-a2bb-e11b5a13f8bb` (IOS) = WAITING_FOR_REVIEW (submittedDate 2026-12-02T18:48:37Z)、item は appStoreVersion 1 件 (READY_FOR_REVIEW)。サブスク (Premium Annual / Monthly) は IAP 変更なしのため提出対象外 (v1.4〜v1.16 と同じ) |
+| submit | ローカル asc-submit submit --version 1.17 | 03:48:26–03:48:39 | **提出成功 (1 回目で通過)** (version 1.17 submitted for review)。reviewSubmission `ee7349c3-49ed-47e0-a2bb-e11b5a13f8bb` (IOS) = WAITING_FOR_REVIEW (submittedDate 2026-12-02T18:48:37Z = 03:48:37 JST)、item は appStoreVersion 1 件 (READY_FOR_REVIEW)。サブスク (Premium Annual / Monthly) は IAP 変更なしのため提出対象外 (v1.4〜v1.16 と同じ) |
 | status | `asc-submit status` + ASC API | 03:48:58 | **version 1.17 = WAITING_FOR_REVIEW** / appVersionState WAITING_FOR_REVIEW / releaseType AFTER_APPROVAL |
 
-- **upload 経路: m4 (Mac mini) ローカルのみ** (最終的に 1 本で成功)。build 29 のコード = ブランチ `1a5053b` = マージ後の main `24a6135` と `src/`・`targets/`・lockfile 差分 0 行 (マージ前の差分は docs のレビュー対応のみ)。
+- **upload 経路: m4 (Mac mini) ローカルのみ** (最終的に 1 本で成功)。build 29 のコード = ブランチ `1a5053b` = マージ後の main `24a6135` と `src/`・`targets/`・`app.config.ts`・lockfile 差分 0 行 (マージ前の差分は docs のレビュー対応のみ)。
   クリーンな derived data からのアーカイブは約 7 分。`.env` の RevenueCat キーは設定済み (値は未記録)。
 - **CI:** PR 向け GitHub Actions ワークフローは無し (App Store ワークフローのみ)。ローカル `npm run typecheck` / `npm run lint` / `npm run test` (38 件) PASS。
 - What's New (1.17) = 「・Apple Watch アプリの名前が「watch」と表示される問題を修正しました」「・新しい機能や画面の変更はありません」
@@ -52,7 +52,8 @@
   - 上記 2 件のみ。プラグイン初期文 ("Allow ... to access" / "App needs" / `$(…)`) は **0 件**。同梱 Watch バンドル (`Watch/watch.app`) は version 1.17 / build 29、NS*UsageDescription 0 件
 - Light/Dark (W7)・W8 設問・iPhone Duo: 対象画面の変更なし (設定画面のバージョン表示のみ) のため v1.16 の確認を踏襲。
 - issue #150 (release-prep) は PR #151 (`Closes #150`) のマージでクローズ済み (v1.15 の issue #142 と同じ運用)。
-- Gemini Neon (agy `gemini-4-neon-high`) レビュー: **Merge 可**、ブロッカーなし。指摘 4 件 (Low 1 / Nit 3: validate 結果の先書き文言、確認時刻の幅、所要の秒、引用符の統一) はすべて成立 → `abcc1cf` で対応。
+- **PR #151 の Gemini Neon (agy `gemini-4-neon-high`) レビュー**: **Merge 可**、ブロッカーなし。指摘 4 件 (Low 1 / Nit 3: validate 結果の先書き文言、確認時刻の幅、所要の秒、引用符の統一) はすべて成立 → `abcc1cf` で対応。
+  申請記録 PR #152 (本節の実績追記) にも同じレビューを実施し、指摘 3 件 (レビュー対象の明示・差分 0 行の対象リスト統一・submittedDate の JST 併記) に対応した。
 
 ### 教訓 (次回改善)
 
