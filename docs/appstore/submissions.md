@@ -5,7 +5,7 @@
 ## v1.16 (build 28) — 2026-12-02 (docs のみ・本体挙動変更なし)
 
 - セッション開始: 2026-12-02 10:13 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 11:01:34 JST** (submit 11:01:23)
-  (所要 **約 1 時間 48 分** — 3 時間ルール内)
+  (所要 **約 48 分** — 3 時間ルール内)
 - 内容テーマ: **v1.15 承認記録と録音修正の公開後計測開始記録**。
   v1.15 (build 27、issue #142 シャドーイング録音の修正) の承認・公開を ASC API / iTunes Lookup で確認して台帳へ転記し (v1.15 節「承認・公開」)、
   録音修正の公開後確認の計測開始時点と確認項目・取得元を確定した (同節「録音修正の公開後確認」)。
@@ -17,8 +17,8 @@
 
 | 手順 | 経路 | 時刻 (JST) | 結果 |
 |---|---|---|---|
-| 実装 | omp (GLM-5.4、login shell 経由で `ZAI_API_KEY` を参照、`-p` print モード) が docs を編集 → DSH Lead が ASC API / iTunes Lookup の実物と照合、version 1.16 / spec 生成 | 10:13–10:35 | ASC API: v1.15 = READY_FOR_SALE / build 27 VALID / reviewSubmission COMPLETE・APPROVED。Lookup (jp / us / 指定なし、キャッシュバスター付き) = 1.15 / 2026-12-02T01:03:04Z。omp の記述 6 点を Lead が実コード (`recordError` の context 文字列、`docs/monthly-review.md` §4 のイベント集合) と照合して成立。typecheck / lint / test (38 件) PASS。spec 生成 + `asc-submit validate` no issues |
-| PR | PR #146 → squash マージ `f81020d` (mergedAt 2026-12-02T02:00:20Z = 11:00:20 JST)。ブランチは PR #145 の head `7847db8` を基底にし、PR #145 のコミットを含む | 10:35–11:00 | GitGuardian: PASS / cubic: P2 1 + P3 1 / Greptile: P2 3 / CodeRabbit: skipping。**5 件とも実コードと照合して成立** → `9a4a6f6` で対応: (1) `shadowing_compared ÷ shadowing_recorded` は連続復習の録音を分母に含み、`shadowing_compared` はレッスン画面の連続聞き比べの開始時のみ発火 (`compareSequential`) → 到達率ではなく「参考比率」に改め、限界を明記 (2) Crashlytics の録音失敗は `reason === 'error'` のみ送信で `not_recording` / `no_duration` / `no_file` は出ない → 補助指標に格下げ (3) W50 の確定を 12/14 暫定 → 12/16 以降に (4) 設定画面のバージョン表示が v1.16 に変わることをゲートに明記。返信 + resolve 後にマージ。main と提出ブランチの `src/` 差分 0 行 |
+| 実装 | omp (GLM-5.4、login shell 経由で `ZAI_API_KEY` を参照、`-p` print モード) が docs を編集 → DSH Lead が ASC API / iTunes Lookup の実物と照合、version 1.16 / spec 生成 | 10:13–10:32 | ASC API: v1.15 = READY_FOR_SALE / build 27 VALID / reviewSubmission COMPLETE・APPROVED。Lookup (jp / us / 指定なし、キャッシュバスター付き) = 1.15 / 2026-12-02T01:03:04Z。omp の記述 6 点を Lead が実コード (`recordError` の context 文字列、`docs/monthly-review.md` §4 のイベント集合) と照合して成立。typecheck / lint / test (38 件) PASS。spec 生成 + `asc-submit validate` no issues |
+| PR | PR #146 → squash マージ `f81020d` (mergedAt 2026-12-02T02:00:20Z = 11:00:20 JST)。ブランチは PR #145 の head `7847db8` を基底にし、PR #145 のコミットを含む | 10:32–11:00 | GitGuardian: PASS / cubic: P2 1 + P3 1 / Greptile: P2 3 / CodeRabbit: skipping。**5 件とも実コードと照合して成立** → `9a4a6f6` で対応: (1) `shadowing_compared ÷ shadowing_recorded` は連続復習の録音を分母に含み、`shadowing_compared` はレッスン画面の連続聞き比べの開始時のみ発火 (`compareSequential`) → 到達率ではなく「参考比率」に改め、限界を明記 (2) Crashlytics の録音失敗は `reason === 'error'` のみ送信で `not_recording` / `no_duration` / `no_file` は出ない → 補助指標に格下げ (3) W50 の確定を 12/14 暫定 → 12/16 以降に (4) 設定画面のバージョン表示が v1.16 に変わることをゲートに明記。返信 + resolve 後にマージ。main と提出ブランチの `src/` 差分 0 行 |
 | upload | m4 (Mac mini) ローカル `bash scripts/release/appstore-upload.sh --version 1.16 --build 28 --upload` (Aqua セッション直実行、別 worktree `~/dev/el-v1.16-wt`、ブランチ `9eceb5a`。PR 作成後すぐに開始し、レビュー対応と並行) | 10:32:51–10:41:52 | **build 28** アップロード成功 (altool "UPLOAD SUCCEEDED with no errors", Delivery UUID `c7adc904-9a2e-4a1b-a9ab-42a7d54bf0e7`)。アーカイブ検証 OK: version=1.16 build=28。`.ipa` 37.2 MB (`CFBundleShortVersionString` 1.16 / `CFBundleVersion` 28)。スクリプトの用途文字列ゲート `[4/7]` とアーカイブ再検査も PASS |
 | VALID 確認 | ASC API (`builds`、version=28 を 20 秒間隔でポーリング) | 10:45:55 | **build 28 = VALID** (id `c7adc904-9a2e-4a1b-a9ab-42a7d54bf0e7`, uploadedDate 2026-12-01T17:43:17-08:00 = 10:43:17 JST)。10:42〜10:45 は builds に現れない状態 → 10:45 VALID |
 | 暗号申告 | ASC API PATCH | 10:46:02 | build 28 は `usesNonExemptEncryption` **未設定** (null) → PATCH で `false` を設定 (再取得で false を確認)。§1.0.1 の手順 7 のとおり submit 前に実施 (v1.12 の教訓) |
@@ -50,7 +50,7 @@
 ### 教訓 (次回改善)
 
 - **申請記録 PR (#145) が未マージのまま次版が公開された**。v1.15 の申請記録 PR #145 は公開時点 (10:03 JST) でも OPEN で、v1.16 のブランチは #145 の head を基底にするしかなかった (同じ `submissions.md` の先頭に追記するため、main 基底では競合する)。**申請記録 PR は提出と同じセッションでマージまで完了させる** (提出 → 記録 PR → マージを 1 セッションの完了条件にする)。
-- **GitHub ルールセットで `required_review_thread_resolution` が有効**。bot のレビュースレッド (Greptile / cubic) を resolve するまで `mergeStateStatus` が BLOCKED のままになる。Greptile のチェックは push 後 10 分以上報告されないことがあるため、指摘対応したらスレッドの resolve までをレビュー対応に含める。
+- **GitHub ルールセットで `required_review_thread_resolution` が有効**。bot のレビュースレッド (Greptile / cubic) を resolve するまで `mergeStateStatus` が BLOCKED のままになる。bot は指摘に対応しても自動で resolve しないため、対応後のスレッドの resolve をレビュー対応に含める。Greptile のチェックは push 後 10 分以上報告されないことがある。
 - **iTunes Lookup は CDN キャッシュで旧値を返す** (v1.15 節の承認・公開の記録どおり)。`Cache-Control: no-cache` + キャッシュバスター付きで取得し、ASC API の `appStoreState` を正とする。
 - マージ方法はルールセットで squash / rebase のみ。PR #146 を squash マージしたため PR #145 のコミットは main に別 SHA で入っており、**PR #145 は OPEN のまま残っている** (内容は全て main に含まれる)。クローズは監督側の判断で行う (本セッションでは外部状態の変更を避け未実施)。
 
