@@ -2,6 +2,42 @@
 
 ミミトレ (App ID 6837503600) の審査提出記録。run ID・時刻・ゲート結果を残す。
 
+## v1.16 (build 28) — 2026-12-02 (docs のみ・本体挙動変更なし)
+
+- セッション開始: 2026-12-02 10:13 JST / **審査提出 (WAITING_FOR_REVIEW 確認): (提出後に追記)** (所要 (提出後に追記))
+- 内容テーマ: **v1.15 承認記録と録音修正の公開後計測開始記録**。
+  v1.15 (build 27、issue #142 シャドーイング録音の修正) の承認・公開を ASC API / iTunes Lookup で確認して台帳へ転記し (v1.15 節「承認・公開」)、
+  録音修正の公開後確認の計測開始時点と確認項目・取得元を確定した (同節「録音修正の公開後確認」)。
+  **実測値の判定結論は出していない** (公開直後のため実測なし)。
+  アプリコード (`src/`) は `appConfig.json` の version 1.15 → 1.16 のみ。**画面・文言・課金・計測イベントの変更は無し**。
+- 実装は omp (GLM-5.4、login shell 経由で `ZAI_API_KEY` を参照) で実施。DSH Lead が統括し、ASC API / iTunes Lookup の実物と照合。
+
+### 経路の記録
+
+| 手順 | 経路 | 時刻 (JST) | 結果 |
+|---|---|---|---|
+| 実装 | omp (GLM-5.4) が docs を編集 → DSH Lead が ASC API / Lookup の実物と照合、version 1.16 / spec 生成 | 10:13– | typecheck / lint / test と spec 生成 (`asc-submit validate`) は実施後に追記 |
+| PR | (提出後に追記) | (提出後に追記) | (提出後に追記) |
+| upload | (提出後に追記) | (提出後に追記) | (提出後に追記) |
+| VALID 確認 | (提出後に追記) | (提出後に追記) | (提出後に追記) |
+| 暗号申告 | (提出後に追記) | (提出後に追記) | (提出後に追記) |
+| apply | (提出後に追記) | (提出後に追記) | (提出後に追記) |
+| submit | (提出後に追記) | (提出後に追記) | (提出後に追記) |
+| status | (提出後に追記) | (提出後に追記) | (提出後に追記) |
+
+- **upload 経路:** (提出後に追記)
+- **CI:** PR 向け GitHub Actions ワークフローは無し (App Store ワークフローのみ)。ローカル `npm run typecheck` / `npm run lint` / `npm run test` の結果は (実施後に追記)。
+- What's New (1.16) = 「・新しい機能や画面の変更はありません」(v1.8 / v1.11〜v1.14 と同文面)。
+- spec: `dist/appstore/release-1.16.json` (version 1.16 / build 28 / AFTER_APPROVAL / phasedRelease false)。生成と `asc-submit validate` の結果は (提出後に追記)。
+
+### 提出前ゲートの結果
+
+- 画面・文言の変更は無いため v1.15 の確認を踏襲。最終バイナリ NS*UsageDescription 監査は提出前に実施し結果を追記。
+
+### 教訓 (次回改善)
+
+- (提出後に追記)
+
 ## v1.15 (build 27) — 2026-12-02 (issue #142: シャドーイング録音の修正)
 
 - セッション開始: 2026-12-02 01:23 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 07:37:22 JST** (submit 07:37:07)
@@ -69,6 +105,49 @@
 - セルフレビューの指摘をそのまま入れる前に、既存フロー (`switchMode` など) との相互作用を確認する
   (`recordGenRef` の世代検証が通常操作で誤発火した件)。
 - 残課題 (次版候補): 連続復習で録音開始に失敗したときの空の一時ファイル削除、停止直後の `fileSize` が 0 の場合の再読み取り。
+
+### 承認・公開 (2026-12-02 10:16 JST 確認)
+
+| 項目 | 値 | 取得元・時刻 |
+|---|---|---|
+| ASC 版状態 | **v1.15 = READY_FOR_SALE** (version `8cd4ae26-6273-431e-8e19-2c18110575af`, createdDate 2026-12-01T07:59:35-08:00 = 2026-12-02 00:59:35 JST。v1.14 として作成され versionString を 1.15 へ PATCH して流用した版レコード) / appVersionState READY_FOR_DISTRIBUTION / releaseType AFTER_APPROVAL | `asc-submit versions` / 10:14:56 JST、ASC API (`appStoreVersions`) / 10:15 JST |
+| reviewSubmission | `b79fe5ae-5c9e-4d5f-b2de-2d173a512b83` (IOS)、submittedDate 2026-12-01T22:37:21Z (= 2026-12-02 07:37:21 JST)、state = **COMPLETE**、item 1 件 = **APPROVED** | ASC API (`reviewSubmissions`) / 10:15 JST |
+| 公開日時 | **2026-12-02T01:03:04Z (= 2026-12-02 10:03:04 JST)** / version 1.15。releaseNotes「・シャドーイングの録音が正しく動作するよう修正しました」、averageUserRating 0 / userRatingCount 0 (jp) | iTunes Lookup (`id=6837503600`、country=jp / us / 指定なし)。**3 つとも 1.15 で一致** (`Cache-Control: no-cache` + キャッシュバスター付き) / 10:13〜10:16 JST |
+| build | **27** (VALID のまま、`usesNonExemptEncryption = false` を再取得で確認) | ASC API (`builds`) / 10:15 JST (id `14627e38-a91a-4605-b00c-d90509573f15`, uploadedDate 2026-12-01T10:21:31-08:00 = 2026-12-02 03:21:31 JST) |
+| 申請記録 PR | **PR #145 は 10:12 JST 時点で OPEN・未マージ** (docs/v1.15-submission-record、head `7847db8`)。CodeRabbit / GitGuardian / Greptile / cubic はすべて pass、レビューは COMMENTED のみ | `gh pr view 145` / 2026-12-02 10:12 JST 時点 |
+| 所要 | 提出 07:37:07 JST (submit) → 公開 10:03:04 JST = **約 2 時間 26 分** (直近の公開 v1.13 は約 15 時間 09 分。前版 v1.14 は取り下げで未公開) | 提出時刻 (経路表 submit) と公開日時 (Lookup) から算出 |
+
+- 公開は JST 基準で **2026-12-02** (UTC も 12-02)。
+- **iTunes Lookup は CDN キャッシュで旧値を返すことがある**: 10:13 JST の 1 回目の curl (Cache-Control 無し) は 1.13 / 2026-12-01T15:01:18Z
+  (前版 v1.13 の値) を返し、`Cache-Control: no-cache` + キャッシュバスター付きの再取得で 1.15 / 01:03:04Z になった。
+  **Lookup はキャッシュバスターを付けて取得する**。
+- **申請記録 PR #145 は未マージのまま公開に至った** (10:12 JST 時点で OPEN)。本版 (v1.16) のブランチは PR #145 の head `7847db8` を基底とし、
+  PR #145 のコミットを含むため、v1.16 の PR のマージで一緒に main に入る。
+
+### 録音修正の公開後確認 (計測開始時点・確認項目)
+
+- **判定結論は出さない** (公開直後のため実測なし)。以下は計測の開始時点と、後続チェックで取得する項目の定義のみ。
+- **計測開始時点**: v1.15 公開日時 **2026-12-02T01:03:04Z (= 10:03:04 JST)**。v1.15 以降のバイナリで発火する `shadowing_recorded` は検証を通った録音のみ
+  (v1.15 未満は duration 0 の空録音も発火していた — 上記「内容テーマ」の根本原因記録どおり)。
+  **v1.15 公開前の `shadowing_recorded` は実録音数として使えない** (過大計上)。比較基準は取れないため、公開後の絶対値と
+  `shadowing_compared` との比で見る。
+
+| 項目 | 指標・取得元 | 取得可能時期 | 扱い |
+|---|---|---|---|
+| 録音の実施 | GA4 `shadowing_recorded` (イベント数・ユーザー数、`lesson_id` 別)。GA4 プロパティ `565384874` の探索 / Data API (`docs/monthly-review.md` §2) | 24〜48 時間後から日次で取得可。週次で傾向 (標本が少ないため 1 週間は判定しない) | 公開後の実録音数の水平線 (v1.15 未満のバイナリからの発火は空録音を含むため、アプリバージョンで v1.15 以降に絞る) |
+| 聞き比べへの到達 | GA4 `shadowing_compared` ÷ `shadowing_recorded` (ユーザー単位) | 同上 | 録音 → 比較の流れが実際に完走しているか (項目 1 と同じくアプリバージョン v1.15 以降に絞る) |
+| 録音失敗・回帰 | Crashlytics の非致命エラー `lesson start recording` / `lesson stop recording` (v1.15 で `recordError` を追加。`src/app/lesson.tsx`) と PhrasePlaylistSheet 側 (`playlist start recording` / `playlist stop recording`)。取得元: Firebase コンソール | クラッシュレポートは数時間〜 1 日遅れ | 公開後に新規発生がなければ修正が安定している証拠、多発すれば次版候補 (v1.15 節の残課題と突合) |
+| レッスン継続への波及 | GA4 `lesson_completed` / `lesson_abandoned` (progress_bucket) / `overcoming_step_completed` (step = speak) | 週次 (月曜締め)。`docs/evidence/weekly/` の週次判断シートに数値だけ記入 (判定は月次へ持ち越す) | 録音が動くようになったことで speak ステップの完了が増えたか |
+| レビュー・評価 | iTunes Lookup (`averageUserRating` / `userRatingCount`、country=jp、**キャッシュバスター付き**) と ASC のカスタマーレビュー | 即時 (日次) | 公開時点は 0 件 / 評価 0。録音できない旨のレビューが減る / 出ないことを見る |
+
+- **実施方法**: 既存の手順 (`docs/monthly-review.md` §3 週次判断シート、§2 取得元) に乗せ、新規スクリプトは作らない。
+  §4 の保存クエリの共通イベント集合に `shadowing_recorded` / `shadowing_compared` / `overcoming_step_completed` は含まれないため、
+  GA4 探索のイベントフィルタに追加して取得する。
+  最初の取得は **2026-12-09 (公開 1 週間後)** に行い、`docs/evidence/weekly/2026-W50.md` 相当 (ISO 週) に数値だけ記録する。
+  12/09 は水曜で月曜締め (前週 月〜日) の外であり、直近 24〜48 時間は GA4 の遅延で未確定のため **この時点は暫定値**。
+  2026-W50 (12/07〜12/13) の確定値は **12/14 (月) 以降** の週次判断で同じファイルに記録する。
+  月次は `docs/evidence/monthly/2026-12.md` (未作成) に「v1.15 録音修正 公開後」欄を設ける。
+- **非ゴール**: 本版では効果判定をしない。#97 (ハンズフリー連続再生) など録音周りの機能追加は実測を見てから優先順位を決める。
 
 ## v1.14 (build 23) — 2026-12-02 (docs のみ・本体挙動変更なし・**審査取り下げ**) — v1.15 に置き換え
 
