@@ -4,7 +4,8 @@
 
 ## v1.16 (build 28) — 2026-12-02 (docs のみ・本体挙動変更なし)
 
-- セッション開始: 2026-12-02 10:13 JST / **審査提出 (WAITING_FOR_REVIEW 確認): (提出後に追記)** (所要 (提出後に追記))
+- セッション開始: 2026-12-02 10:13 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 11:01:34 JST** (submit 11:01:23)
+  (所要 **約 1 時間 48 分** — 3 時間ルール内)
 - 内容テーマ: **v1.15 承認記録と録音修正の公開後計測開始記録**。
   v1.15 (build 27、issue #142 シャドーイング録音の修正) の承認・公開を ASC API / iTunes Lookup で確認して台帳へ転記し (v1.15 節「承認・公開」)、
   録音修正の公開後確認の計測開始時点と確認項目・取得元を確定した (同節「録音修正の公開後確認」)。
@@ -16,28 +17,42 @@
 
 | 手順 | 経路 | 時刻 (JST) | 結果 |
 |---|---|---|---|
-| 実装 | omp (GLM-5.4) が docs を編集 → DSH Lead が ASC API / Lookup の実物と照合、version 1.16 / spec 生成 | 10:13– | typecheck / lint / test と spec 生成 (`asc-submit validate`) は実施後に追記 |
-| PR | (提出後に追記) | (提出後に追記) | (提出後に追記) |
-| upload | (提出後に追記) | (提出後に追記) | (提出後に追記) |
-| VALID 確認 | (提出後に追記) | (提出後に追記) | (提出後に追記) |
-| 暗号申告 | (提出後に追記) | (提出後に追記) | (提出後に追記) |
-| apply | (提出後に追記) | (提出後に追記) | (提出後に追記) |
-| submit | (提出後に追記) | (提出後に追記) | (提出後に追記) |
-| status | (提出後に追記) | (提出後に追記) | (提出後に追記) |
+| 実装 | omp (GLM-5.4、login shell 経由で `ZAI_API_KEY` を参照、`-p` print モード) が docs を編集 → DSH Lead が ASC API / iTunes Lookup の実物と照合、version 1.16 / spec 生成 | 10:13–10:35 | ASC API: v1.15 = READY_FOR_SALE / build 27 VALID / reviewSubmission COMPLETE・APPROVED。Lookup (jp / us / 指定なし、キャッシュバスター付き) = 1.15 / 2026-12-02T01:03:04Z。omp の記述 6 点を Lead が実コード (`recordError` の context 文字列、`docs/monthly-review.md` §4 のイベント集合) と照合して成立。typecheck / lint / test (38 件) PASS。spec 生成 + `asc-submit validate` no issues |
+| PR | PR #146 → squash マージ `f81020d` (mergedAt 2026-12-02T02:00:20Z = 11:00:20 JST)。ブランチは PR #145 の head `7847db8` を基底にし、PR #145 のコミットを含む | 10:35–11:00 | GitGuardian: PASS / cubic: P2 1 + P3 1 / Greptile: P2 3 / CodeRabbit: skipping。**5 件とも実コードと照合して成立** → `9a4a6f6` で対応: (1) `shadowing_compared ÷ shadowing_recorded` は連続復習の録音を分母に含み、`shadowing_compared` はレッスン画面の連続聞き比べの開始時のみ発火 (`compareSequential`) → 到達率ではなく「参考比率」に改め、限界を明記 (2) Crashlytics の録音失敗は `reason === 'error'` のみ送信で `not_recording` / `no_duration` / `no_file` は出ない → 補助指標に格下げ (3) W50 の確定を 12/14 暫定 → 12/16 以降に (4) 設定画面のバージョン表示が v1.16 に変わることをゲートに明記。返信 + resolve 後にマージ。main と提出ブランチの `src/` 差分 0 行 |
+| upload | m4 (Mac mini) ローカル `bash scripts/release/appstore-upload.sh --version 1.16 --build 28 --upload` (Aqua セッション直実行、別 worktree `~/dev/el-v1.16-wt`、ブランチ `9eceb5a`。PR 作成後すぐに開始し、レビュー対応と並行) | 10:32:51–10:41:52 | **build 28** アップロード成功 (altool "UPLOAD SUCCEEDED with no errors", Delivery UUID `c7adc904-9a2e-4a1b-a9ab-42a7d54bf0e7`)。アーカイブ検証 OK: version=1.16 build=28。`.ipa` 37.2 MB (`CFBundleShortVersionString` 1.16 / `CFBundleVersion` 28)。スクリプトの用途文字列ゲート `[4/7]` とアーカイブ再検査も PASS |
+| VALID 確認 | ASC API (`builds`、version=28 を 20 秒間隔でポーリング) | 10:45:55 | **build 28 = VALID** (id `c7adc904-9a2e-4a1b-a9ab-42a7d54bf0e7`, uploadedDate 2026-12-01T17:43:17-08:00 = 10:43:17 JST)。10:42〜10:45 は builds に現れない状態 → 10:45 VALID |
+| 暗号申告 | ASC API PATCH | 10:46:02 | build 28 は `usesNonExemptEncryption` **未設定** (null) → PATCH で `false` を設定 (再取得で false を確認)。§1.0.1 の手順 7 のとおり submit 前に実施 (v1.12 の教訓) |
+| apply | ローカル asc-submit run (run `20261202-110029-a32d`) | 11:00:29–11:00:56 | version 1.16 作成 (`0b8ef573-2e2f-4604-a0b4-0a76f20bc608`, PREPARE_FOR_SUBMISSION、createdDate 2026-12-01T18:00:32-08:00 = 11:00:32 JST) + build 28 割当 + メタデータ (What's New ja / 説明 / キーワード / サブタイトル / 審査メモ / phased release) 反映。API で build 28 (VALID・暗号申告 false) と What's New を確認 |
+| submit | ローカル asc-submit submit --version 1.16 | 11:01:23 | **提出成功 (1 回目で通過)** (version 1.16 submitted for review)。reviewSubmission `e64cc097-43ca-4a12-a560-19f00a67beeb` (IOS) = WAITING_FOR_REVIEW (submittedDate 2026-12-02T02:01:23Z)、item は appStoreVersion 1 件 (READY_FOR_REVIEW)。サブスク (Premium Annual / Monthly) は **APPROVED のまま** — IAP 変更なしのため提出対象外 (v1.4〜v1.15 と同じ) |
+| status | `asc-submit status` + ASC API | 11:01:34 | **version 1.16 = WAITING_FOR_REVIEW** / appVersionState WAITING_FOR_REVIEW / releaseType AFTER_APPROVAL |
 
-- **upload 経路:** (提出後に追記)
-- **CI:** PR 向け GitHub Actions ワークフローは無し (App Store ワークフローのみ)。ローカル `npm run typecheck` / `npm run lint` / `npm run test` の結果は (実施後に追記)。
+- **upload 経路: m4 (Mac mini) ローカルのみ** (1 回で成功)。build 28 のコード = ブランチ `9eceb5a` = マージ後の main `f81020d` と `src/` 差分 0 行 (マージ前の差分は docs のレビュー対応のみ)。
+  新規 worktree で derived data が空のためアーカイブは約 9 分。`.env` の RevenueCat キーは設定済み (値は未記録)。
+- **CI:** PR 向け GitHub Actions ワークフローは無し (App Store ワークフローのみ)。ローカル `npm run typecheck` / `npm run lint` / `npm run test` (38 件) PASS。
 - What's New (1.16) = 「・新しい機能や画面の変更はありません」(v1.8 / v1.11〜v1.14 と同文面)。
-- spec: `dist/appstore/release-1.16.json` (version 1.16 / build 28 / AFTER_APPROVAL / phasedRelease false)。生成と `asc-submit validate` の結果は (提出後に追記)。
+- spec: `dist/appstore/release-1.16.json` (version 1.16 / build 28 / AFTER_APPROVAL / phasedRelease false)。`asc-submit validate` で no issues。
 
 ### 提出前ゲートの結果
 
 - 画面・文言の変更は無いため v1.15 の確認を踏襲。ただし設定画面の「バージョン」行 (`src/app/(tabs)/settings.tsx` が `appConfig.version` を表示) は **v1.16** に変わる (版上げに伴う表示のみ)。
-  最終バイナリ NS*UsageDescription 監査は提出前に実施し結果を追記。
+
+- **最終バイナリ NS*UsageDescription 監査** (docs/operations.md §1.2、提出した build 28 の `.ipa` を展開し `Payload/` 配下の
+  **全 71 個の Info.plist** を走査):
+  - `app.app/Info.plist` `NSMicrophoneUsageDescription` =
+    「シャドーイング練習であなたの発音を録音し、この端末の中でお手本の音声と聞き比べるために使用します。録音した音声が外部に送信されることはありません。」
+    — 確定文を維持 (本版は新規権限を要求しない)
+  - `app.app/Info.plist` `NSLocalNetworkUsageDescription` = "Expo Dev Launcher uses the local network to discover and connect to development servers running on your computer."
+    — expo-dev-client の既定文 (v1.1〜v1.15 と同一条件、審査通過実績ありの既知の例外)
+  - 上記 2 件のみ。プラグイン初期文 ("Allow ... to access" / "App needs" / `$(…)`) は **0 件**。同梱 Watch バンドル (`Watch/watch.app`) は version 1.16 / build 28、NS*UsageDescription 0 件
+- Light/Dark (W7)・W8 設問・iPhone Duo: 対象画面の変更なし (設定画面のバージョン表示のみ) のため v1.15 の確認を踏襲
+- v1.16 は release-prep issue を切っていない (docs のみの版) ため、閉じる issue は無し。
 
 ### 教訓 (次回改善)
 
-- (提出後に追記)
+- **申請記録 PR (#145) が未マージのまま次版が公開された**。v1.15 の申請記録 PR #145 は公開時点 (10:03 JST) でも OPEN で、v1.16 のブランチは #145 の head を基底にするしかなかった (同じ `submissions.md` の先頭に追記するため、main 基底では競合する)。**申請記録 PR は提出と同じセッションでマージまで完了させる** (提出 → 記録 PR → マージを 1 セッションの完了条件にする)。
+- **GitHub ルールセットで `required_review_thread_resolution` が有効**。bot のレビュースレッド (Greptile / cubic) を resolve するまで `mergeStateStatus` が BLOCKED のままになる。Greptile のチェックは push 後 10 分以上報告されないことがあるため、指摘対応したらスレッドの resolve までをレビュー対応に含める。
+- **iTunes Lookup は CDN キャッシュで旧値を返す** (v1.15 節の承認・公開の記録どおり)。`Cache-Control: no-cache` + キャッシュバスター付きで取得し、ASC API の `appStoreState` を正とする。
+- マージ方法はルールセットで squash / rebase のみ。PR #146 を squash マージしたため PR #145 のコミットは main に別 SHA で入っており、**PR #145 は OPEN のまま残っている** (内容は全て main に含まれる)。クローズは監督側の判断で行う (本セッションでは外部状態の変更を避け未実施)。
 
 ## v1.15 (build 27) — 2026-12-02 (issue #142: シャドーイング録音の修正)
 
