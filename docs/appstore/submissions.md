@@ -9,7 +9,7 @@
   v1.15 (build 27、issue #142 シャドーイング録音の修正) の承認・公開を ASC API / iTunes Lookup で確認して台帳へ転記し (v1.15 節「承認・公開」)、
   録音修正の公開後確認の計測開始時点と確認項目・取得元を確定した (同節「録音修正の公開後確認」)。
   **実測値の判定結論は出していない** (公開直後のため実測なし)。
-  アプリコード (`src/`) は `appConfig.json` の version 1.15 → 1.16 のみ。**画面・文言・課金・計測イベントの変更は無し**。
+  アプリコード (`src/`) は `appConfig.json` の version 1.15 → 1.16 のみ。**画面・文言・課金・計測イベントの変更は無し** (設定画面のバージョン表示のみ v1.16 に変わる)。
 - 実装は omp (GLM-5.4、login shell 経由で `ZAI_API_KEY` を参照) で実施。DSH Lead が統括し、ASC API / iTunes Lookup の実物と照合。
 
 ### 経路の記録
@@ -32,7 +32,8 @@
 
 ### 提出前ゲートの結果
 
-- 画面・文言の変更は無いため v1.15 の確認を踏襲。最終バイナリ NS*UsageDescription 監査は提出前に実施し結果を追記。
+- 画面・文言の変更は無いため v1.15 の確認を踏襲。ただし設定画面の「バージョン」行 (`src/app/(tabs)/settings.tsx` が `appConfig.version` を表示) は **v1.16** に変わる (版上げに伴う表示のみ)。
+  最終バイナリ NS*UsageDescription 監査は提出前に実施し結果を追記。
 
 ### 教訓 (次回改善)
 
@@ -129,14 +130,14 @@
 - **判定結論は出さない** (公開直後のため実測なし)。以下は計測の開始時点と、後続チェックで取得する項目の定義のみ。
 - **計測開始時点**: v1.15 公開日時 **2026-12-02T01:03:04Z (= 10:03:04 JST)**。v1.15 以降のバイナリで発火する `shadowing_recorded` は検証を通った録音のみ
   (v1.15 未満は duration 0 の空録音も発火していた — 上記「内容テーマ」の根本原因記録どおり)。
-  **v1.15 公開前の `shadowing_recorded` は実録音数として使えない** (過大計上)。比較基準は取れないため、公開後の絶対値と
-  `shadowing_compared` との比で見る。
+  **v1.15 公開前の `shadowing_recorded` は実録音数として使えない** (過大計上)。比較基準は取れないため、公開後の絶対値で見る
+  (`shadowing_compared` との比は下記のとおり参考値に留める)。
 
 | 項目 | 指標・取得元 | 取得可能時期 | 扱い |
 |---|---|---|---|
 | 録音の実施 | GA4 `shadowing_recorded` (イベント数・ユーザー数、`lesson_id` 別)。GA4 プロパティ `565384874` の探索 / Data API (`docs/monthly-review.md` §2) | 24〜48 時間後から日次で取得可。週次で傾向 (標本が少ないため 1 週間は判定しない) | 公開後の実録音数の水平線 (v1.15 未満のバイナリからの発火は空録音を含むため、アプリバージョンで v1.15 以降に絞る) |
-| 聞き比べへの到達 | GA4 `shadowing_compared` ÷ `shadowing_recorded` (ユーザー単位) | 同上 | 録音 → 比較の流れが実際に完走しているか (項目 1 と同じくアプリバージョン v1.15 以降に絞る) |
-| 録音失敗・回帰 | Crashlytics の非致命エラー `lesson start recording` / `lesson stop recording` (v1.15 で `recordError` を追加。`src/app/lesson.tsx`) と PhrasePlaylistSheet 側 (`playlist start recording` / `playlist stop recording`)。取得元: Firebase コンソール | クラッシュレポートは数時間〜 1 日遅れ | 公開後に新規発生がなければ修正が安定している証拠、多発すれば次版候補 (v1.15 節の残課題と突合) |
+| 聞き比べの利用 (参考比率) | GA4 `shadowing_compared` ÷ `shadowing_recorded` (ユーザー単位) | 同上 | **到達率ではない** (参考値)。`shadowing_compared` はレッスン画面の連続聞き比べの**開始時**にのみ発火し (`src/app/lesson.tsx` `compareSequential`)、連続復習 (PhrasePlaylistSheet) の録音は分母に含まれるが比較イベントは出ない。また比較の中断は取れない。「レッスン内で聞き比べを開始したユーザーの参考比率」として読み、経路別の正確な到達率はイベントに `source` を足す次版以降で判定する (項目 1 と同じくアプリバージョン v1.15 以降に絞る) |
+| 録音失敗・回帰 (補助指標) | Crashlytics の非致命エラー `lesson start recording` / `lesson stop recording` (v1.15 で `recordError` を追加。`src/app/lesson.tsx`) と PhrasePlaylistSheet 側 (`playlist start recording` / `playlist stop recording`)。取得元: Firebase コンソール | クラッシュレポートは数時間〜 1 日遅れ | **例外の増加を見る補助指標に留める**。両画面とも `recordError` を呼ぶのは `reason === 'error'` (例外) の場合だけで、録音が始まらない `not_recording` や空になる `no_duration` / `no_file` / `no_uri` (`src/features/player/recordingFlow.ts`) は送信しない。**0 件でも空録音の再発を否定できない**ため、実際に録音が使われたかは項目 1 の件数とレビュー (項目 5) で別途確認する。多発すれば次版候補 (v1.15 節の残課題と突合) |
 | レッスン継続への波及 | GA4 `lesson_completed` / `lesson_abandoned` (progress_bucket) / `overcoming_step_completed` (step = speak) | 週次 (月曜締め)。`docs/evidence/weekly/` の週次判断シートに数値だけ記入 (判定は月次へ持ち越す) | 録音が動くようになったことで speak ステップの完了が増えたか |
 | レビュー・評価 | iTunes Lookup (`averageUserRating` / `userRatingCount`、country=jp、**キャッシュバスター付き**) と ASC のカスタマーレビュー | 即時 (日次) | 公開時点は 0 件 / 評価 0。録音できない旨のレビューが減る / 出ないことを見る |
 
@@ -145,7 +146,8 @@
   GA4 探索のイベントフィルタに追加して取得する。
   最初の取得は **2026-12-09 (公開 1 週間後)** に行い、`docs/evidence/weekly/2026-W50.md` 相当 (ISO 週) に数値だけ記録する。
   12/09 は水曜で月曜締め (前週 月〜日) の外であり、直近 24〜48 時間は GA4 の遅延で未確定のため **この時点は暫定値**。
-  2026-W50 (12/07〜12/13) の確定値は **12/14 (月) 以降** の週次判断で同じファイルに記録する。
+  2026-W50 (12/07〜12/13) は **12/14 (月) の週次判断で暫定値**を同じファイルに記録し、GA4 の遅延 (最大 48 時間) で日曜分が揃わないため
+  **12/16 (水) 以降に再取得して確定**する (以降の週も同じ: 月曜暫定 → 水曜以降確定)。
   月次は `docs/evidence/monthly/2026-12.md` (未作成) に「v1.15 録音修正 公開後」欄を設ける。
 - **非ゴール**: 本版では効果判定をしない。#97 (ハンズフリー連続再生) など録音周りの機能追加は実測を見てから優先順位を決める。
 
