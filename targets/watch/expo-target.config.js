@@ -2,6 +2,7 @@
 module.exports = {
   type: 'watch',
   name: 'watch',
+  displayName: 'ミミトレ',
   bundleIdentifier: '.watchkitapp',
   icon: './icon.png',
   deploymentTarget: '10.0',
