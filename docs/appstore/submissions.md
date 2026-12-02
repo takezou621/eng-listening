@@ -4,7 +4,8 @@
 
 ## v1.17 (build 29) — 2026-12-03 (v1.16 承認記録と Watch アプリ表示名修正 PR #149 の初回出荷・本体画面変更なし)
 
-- セッション開始: 2026-12-03 03:21 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 提出後に追記**
+- セッション開始: 2026-12-03 03:21 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 03:48:58 JST** (submit 03:48:26–03:48:39)
+  (所要 **約 28 分** — 3 時間ルール内)
 - 内容テーマ: **v1.16 承認記録と、Watch アプリ表示名修正 (PR #149・マージ済み) の初回出荷**。
   v1.16 (build 28) の承認・公開を ASC API / iTunes Lookup で確認して台帳へ転記し (v1.16 節「承認・公開」)、
   2026-12-02 13:27 JST に main へマージ済みで提出済みバイナリには未収載だった PR #149 (issue #148: iPhone の Watch アプリ一覧で
@@ -19,31 +20,46 @@
 | 手順 | 経路 | 時刻 (JST) | 結果 |
 |---|---|---|---|
 | 実物確認 | ASC API (`appStoreVersions` / `reviewSubmissions` / `builds`) + iTunes Lookup (jp / us) + `git log origin/main` + `gh pr view 149` | 03:21–03:22 | v1.16 = READY_FOR_SALE / reviewSubmission COMPLETE・APPROVED / Lookup 1.16 @ 2026-12-02T18:13:56Z。ASC 最大 build = 28 → **1.17 / build 29**。PR #149 MERGED (`c91297a`) を origin/main で確認 |
-| PR | PR #151 → squash マージ (後に追記) | (後に追記) | (後に追記) |
-| upload | m4 (Mac mini) ローカル `bash scripts/release/appstore-upload.sh --version 1.17 --build 29 --upload` (Aqua セッション直実行、別 worktree `~/dev/el-v1.17-wt`) | (後に追記) | (後に追記) |
-| VALID 確認 | ASC API (`builds`) | (後に追記) | (後に追記) |
-| 暗号申告 | ASC API PATCH | (後に追記) | (後に追記) |
-| apply | ローカル asc-submit run | (後に追記) | (後に追記) |
-| submit | ローカル asc-submit submit --version 1.17 | (後に追記) | (後に追記) |
-| status | `asc-submit status` + ASC API | (後に追記) | (後に追記) |
+| PR | PR #151 → squash マージ `24a6135` (mergedAt 2026-12-02T18:49:37Z = 03:49:37 JST) | 03:25–03:49 | GitGuardian: PASS / cubic: P3 1 件 / CodeRabbit: SUCCESS。cubic 指摘 (issue #150 のクローズタイミングが台帳と PR 本文で不一致) は成立 → `201b19d` で台帳を PR 本文 (`Closes #150`) に揃えて返信 + resolve。Gemini Neon レビュー (別項) の 4 件も `abcc1cf` で対応。`mergeStateStatus` CLEAN を確認してマージ。issue #150 はマージでクローズ。main と提出ブランチの `src/`・`targets/`・`app.config.ts`・lockfile 差分 0 行 |
+| upload | m4 (Mac mini) ローカル `bash scripts/release/appstore-upload.sh --version 1.17 --build 29 --upload` (Aqua セッション直実行、別 worktree `~/dev/el-v1.17-wt`、ブランチ `1a5053b`。PR 作成後すぐに開始し、レビュー対応と並行) | 1 回目 03:26:50–03:28:18 (失敗) → **2 回目 03:30:02–03:36:46 (成功)** | **build 29** アップロード成功 (altool "UPLOAD SUCCEEDED with no errors", Delivery UUID `fc40efe1-ad4e-49e9-810e-67f59c284492`)。アーカイブ検証 OK: version=1.17 build=29。`.ipa` 37.2 MB。スクリプトの用途文字列ゲート `[4/7]` とアーカイブ再検査も PASS。**1 回目は ARCHIVE FAILED** — 別 worktree (v1.14) の derived data を APFS クローンで流用したところ、ExpoModulesJSI のスクリプトフェーズが「stale build state」を検出して内部 xcodebuild が「Supported platforms for the buildables in the current scheme is empty」で失敗し、watch ターゲットの SwiftCompile も失敗。`dist/appstore/derived` と `app.xcarchive` を削除してクリーン再実行で成功 (教訓参照) |
+| VALID 確認 | ASC API (`builds`、sort=-uploadedDate、20 秒間隔でポーリング) | 03:44:05 | **build 29 = VALID** (id `fc40efe1-ad4e-49e9-810e-67f59c284492`, uploadedDate 2026-12-02T10:38:04-08:00 = 03:38:04 JST)。アップロード完了 (03:36:46) から約 7 分で VALID |
+| 暗号申告 | ASC API PATCH | 03:44–03:47 | build 29 は `usesNonExemptEncryption` **未設定** (null) → PATCH で `false` を設定 (再取得で false を確認、03:47:21)。§1.0.1 の手順 7 のとおり submit 前に実施 (v1.12 の教訓)。1 回目の PATCH は応答が停止したが反映は完了しており、GET で確認済み |
+| apply | ローカル asc-submit run (run `20261203-034736-006b`) | 03:47:36–03:47:54 | version 1.17 作成 (`715ce49a-587a-4502-a585-1860c2330dcd`, PREPARE_FOR_SUBMISSION、createdDate 2026-12-02T10:47:38-08:00 = 03:47:38 JST) + build 29 割当 + メタデータ (What's New ja / 説明 / キーワード / サブタイトル / 審査メモ / phased release) 反映。API で build 29 (VALID・暗号申告 false) と What's New を確認 |
+| submit | ローカル asc-submit submit --version 1.17 | 03:48:26–03:48:39 | **提出成功 (1 回目で通過)** (version 1.17 submitted for review)。reviewSubmission `ee7349c3-49ed-47e0-a2bb-e11b5a13f8bb` (IOS) = WAITING_FOR_REVIEW (submittedDate 2026-12-02T18:48:37Z)、item は appStoreVersion 1 件 (READY_FOR_REVIEW)。サブスク (Premium Annual / Monthly) は IAP 変更なしのため提出対象外 (v1.4〜v1.16 と同じ) |
+| status | `asc-submit status` + ASC API | 03:48:58 | **version 1.17 = WAITING_FOR_REVIEW** / appVersionState WAITING_FOR_REVIEW / releaseType AFTER_APPROVAL |
 
-- **upload 経路: m4 (Mac mini) ローカル** (後に追記)
-- **CI:** PR 向け GitHub Actions ワークフローは無し (App Store ワークフローのみ)。ローカル `npm run typecheck` / `npm run lint` / `npm run test` (後に追記)
+- **upload 経路: m4 (Mac mini) ローカルのみ** (最終的に 1 本で成功)。build 29 のコード = ブランチ `1a5053b` = マージ後の main `24a6135` と `src/`・`targets/`・lockfile 差分 0 行 (マージ前の差分は docs のレビュー対応のみ)。
+  クリーンな derived data からのアーカイブは約 7 分。`.env` の RevenueCat キーは設定済み (値は未記録)。
+- **CI:** PR 向け GitHub Actions ワークフローは無し (App Store ワークフローのみ)。ローカル `npm run typecheck` / `npm run lint` / `npm run test` (38 件) PASS。
 - What's New (1.17) = 「・Apple Watch アプリの名前が「watch」と表示される問題を修正しました」「・新しい機能や画面の変更はありません」
-- spec: `dist/appstore/release-1.17.json` (version 1.17 / build 29 / AFTER_APPROVAL / phasedRelease false)。`asc-submit validate` の結果: (後に追記)
+- spec: `dist/appstore/release-1.17.json` (version 1.17 / build 29 / AFTER_APPROVAL / phasedRelease false)。`asc-submit validate` で no issues。
 
 ### 提出前ゲートの結果
 
 - 画面・文言の変更は無いため v1.16 の確認を踏襲。設定画面の「バージョン」行は **v1.17** に変わる (版上げに伴う表示のみ)。
 - **Watch ターゲット表示名の確認 (prebuild 生成物)**: `ios/app.xcodeproj/project.pbxproj` の Watch ターゲット (`watch`) について
-  `INFOPLIST_KEY_CFBundleDisplayName = ミミトレ` が Debug / Release の両構成で出ることを提出前に確認 (結果は後に追記)。
-- **最終バイナリ NS*UsageDescription 監査** (docs/operations.md §1.2、提出した build 29 の `.ipa` を展開し `Payload/` 配下の全 Info.plist を走査): (後に追記)
+  `INFOPLIST_KEY_CFBundleDisplayName = ミミトレ` が Debug / Release の両構成で出ることを提出前に確認。
+  **結果: OK** — `PBXNativeTarget:watch` (bundle `com.takezou.englistening.watchkitapp`) の Debug / Release 両方で `INFOPLIST_KEY_CFBundleDisplayName = "ミミトレ"`、
+  バンドル ID は不変。app ターゲットは `ios/app/Info.plist` の `CFBundleDisplayName = ミミトレ` (変更なし)。
+  **最終バイナリでも確認**: build 29 の `.ipa` 展開後の `Watch/watch.app/Info.plist` で `CFBundleDisplayName = ミミトレ` / `CFBundleIdentifier = com.takezou.englistening.watchkitapp` / version 1.17 / build 29。
+- **最終バイナリ NS*UsageDescription 監査** (docs/operations.md §1.2、提出した build 29 の `.ipa` を展開し `Payload/` 配下の
+  **全 71 個の Info.plist** を走査):
+  - `app.app/Info.plist` `NSMicrophoneUsageDescription` =
+    「シャドーイング練習であなたの発音を録音し、この端末の中でお手本の音声と聞き比べるために使用します。録音した音声が外部に送信されることはありません。」
+    — 確定文を維持 (本版は新規権限を要求しない)
+  - `app.app/Info.plist` `NSLocalNetworkUsageDescription` = "Expo Dev Launcher uses the local network to discover and connect to development servers running on your computer."
+    — expo-dev-client の既定文 (v1.1〜v1.16 と同一条件、審査通過実績ありの既知の例外)
+  - 上記 2 件のみ。プラグイン初期文 ("Allow ... to access" / "App needs" / `$(…)`) は **0 件**。同梱 Watch バンドル (`Watch/watch.app`) は version 1.17 / build 29、NS*UsageDescription 0 件
 - Light/Dark (W7)・W8 設問・iPhone Duo: 対象画面の変更なし (設定画面のバージョン表示のみ) のため v1.16 の確認を踏襲。
-- issue #150 (release-prep) は本 PR (#151、`Closes #150`) のマージでクローズする (v1.15 の issue #142 と同じ運用)。
+- issue #150 (release-prep) は PR #151 (`Closes #150`) のマージでクローズ済み (v1.15 の issue #142 と同じ運用)。
+- Gemini Neon (agy `gemini-4-neon-high`) レビュー: **Merge 可**、ブロッカーなし。指摘 4 件 (Low 1 / Nit 3: validate 結果の先書き文言、確認時刻の幅、所要の秒、引用符の統一) はすべて成立 → `abcc1cf` で対応。
 
 ### 教訓 (次回改善)
 
-- (提出後に追記)
+- **別 worktree の derived data をクローンで流用しない**。ExpoModulesJSI のスクリプトフェーズが stale 状態を検出して内部 xcodebuild が失敗し、アーカイブ全体が落ちる (本版 1 回目)。`dist/appstore/derived` は削除してクリーンに走らせる (クリーンでも約 7 分)。
+- **agy の headless レビューは `--sandbox` だと `command` 権限が自動拒否されて出力が無い**。差分をプロンプト本文に埋め込んで `--mode plan` で渡せばツール呼び出しが不要になり確実に完走する。
+- **ASC API の PATCH が応答停止することがある**。反映は完了している場合があるため、再送せず GET で状態を確認してから次へ進む。
+- **申請記録 PR は提出と同じセッションでマージまで完了させる** (v1.16 の教訓どおり本版は実施)。
 
 ## v1.16 (build 28) — 2026-12-02 (docs のみ・本体挙動変更なし)
 
