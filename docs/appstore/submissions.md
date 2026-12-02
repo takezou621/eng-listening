@@ -59,7 +59,7 @@
 
 - **別 worktree の derived data をクローンで流用しない**。ExpoModulesJSI のスクリプトフェーズが stale 状態を検出して内部 xcodebuild が失敗し、アーカイブ全体が落ちる (本版 1 回目)。`dist/appstore/derived` は削除してクリーンに走らせる (クリーンでも約 7 分)。
 - **agy の headless レビューは `--sandbox` だと `command` 権限が自動拒否されて出力が無い**。差分をプロンプト本文に埋め込んで `--mode plan` で渡せばツール呼び出しが不要になり確実に完走する。
-- **ASC API の PATCH が応答停止することがある**。反映は完了している場合があるため、再送せず GET で状態を確認してから次へ進む。
+- **ASC API の PATCH が応答停止することがある** (本版は PATCH の完了応答が返らず、GET では反映済みだった)。同一 PATCH は冪等 (`usesNonExemptEncryption` への boolean 代入) なので、**応答が返らない場合はまず GET で状態を確認し、未反映なら PATCH を再送、反映済みなら次へ進む**。反映を確認するまで apply / submit に進まない (§1.0.1 の手順 7)。
 - **申請記録 PR は提出と同じセッションでマージまで完了させる** (v1.16 の教訓どおり本版は実施)。
 
 ## v1.16 (build 28) — 2026-12-02 (docs のみ・本体挙動変更なし)
