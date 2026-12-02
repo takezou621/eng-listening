@@ -2,7 +2,7 @@
 module.exports = {
   type: 'watch',
   name: 'watch',
-  displayName: 'ミミトレ',
+  displayName: require('../../src/config/appConfig.json').appName,
   bundleIdentifier: '.watchkitapp',
   icon: './icon.png',
   deploymentTarget: '10.0',
