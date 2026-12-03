@@ -58,6 +58,8 @@
 
 - **ASC API のフィルタは角括弧 `filter[app]=…` が正しい**。丸括弧 `filter(app=…)` で送るとパラメータ名 `filter(app` として 400 (`PARAMETER_ERROR.ILLEGAL`) になる (本版の照会スクリプトの誤り。
   curl は `&` の展開を避けるためクォートし、`filter[app]` をそのまま送るには `-g` を付ける)。代替は `apps/{id}/builds`・`apps/{id}/reviewSubmissions` のネスト型 endpoint (`sort` は不可)。
+  **`builds?sort=-uploadedDate` の一覧には同じチームの別アプリの build が混ざるため、`version` だけでは対象を特定できない** (本版も build 66 など別アプリの build が並んでいた)。
+  対象は必ずアップロード時の Delivery UUID (= build の `id`) で照合する。
 - **Python の `urllib` だと ASC API の GET が 150 秒でも読み取りタイムアウトになる一方、`curl` は 0.5 秒で返る** (同一 JWT)。ASC API の照会は `curl` ベースで行う。
 - **JWT は約 20 分で失効** (v1.1 の教訓どおり)。VALID 待ちのポーリングの前にトークンを再生成する。
 - **`required_review_thread_resolution` が有効**なため、bot の指摘スレッドは返信後に resolve しないと `mergeStateStatus` が BLOCKED のままになる。
