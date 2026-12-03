@@ -24,11 +24,11 @@
 | upload | m4 (Mac mini) ローカル `bash scripts/release/appstore-upload.sh --version 1.18 --build 30 --upload` (別 worktree `~/dev/el-v1.18-wt`、版上げ commit `fd58675`。docs 編集と並行して開始) | 11:58:56–12:05:48 (1 回で成功、約 7 分) | **build 30** アップロード成功 (altool "UPLOAD SUCCEEDED with no errors", Delivery UUID `55a68c59-f965-47ae-8081-20b3de870268`)。アーカイブ検証 OK: version=1.18 build=30。`.ipa` 37.2 MB (37,248,296 B)。スクリプトの用途文字列ゲート `[4/7]` とアーカイブ再検査も PASS。新規 worktree のクリーンな derived data から実行 (v1.17 の教訓どおり) |
 | VALID 確認 | ASC API (`builds?sort=-uploadedDate`) | 12:17:08 | **build 30 = VALID** (id `55a68c59-f965-47ae-8081-20b3de870268`, uploadedDate 2026-12-02T19:07:37-08:00 = 2026-12-03 12:07:37 JST)。アップロード完了 (12:05:48) の約 2 分後の uploadedDate |
 | 暗号申告 | ASC API PATCH | 12:17:18 | build 30 は `usesNonExemptEncryption` **未設定** (null) → PATCH で `false` を設定 (再取得で false を確認)。§1.0.1 の手順 7 のとおり submit 前に実施 |
-| apply | ローカル asc-submit run (run `20261203-122123-8eb7`) | 12:21:23–12:21:39 | version 1.18 作成 (`98204c8a-297e-4597-9957-75a5d4cb28b8`, PREPARE_FOR_SUBMISSION、createdDate 2026-12-02T19:21:25-08:00 = 12:21:25 JST) + build 30 割当 + メタデータ (What's New ja / 説明 / キーワード / サブタイトル / 審査メモ / phased release) 反映。API で build 30 (VALID・暗号申告 false) と What's New を確認 |
-| submit | ローカル asc-submit submit --version 1.18 | 12:22:26–12:22:39 | **提出成功 (1 回目で通過)** (version 1.18 submitted for review)。reviewSubmission `fcc80669-a559-44f5-ac8f-44149df6b248` (IOS) = WAITING_FOR_REVIEW (submittedDate 2026-12-03T03:22:37.570Z = 12:22:37 JST)、item は appStoreVersion 1 件 (READY_FOR_REVIEW)。サブスク (Premium Annual / Monthly) は IAP 変更なしのため提出対象外 (v1.4〜v1.17 と同じ) |
+| apply | ローカル asc-submit run (run `20261203-122123-8eb7`) | 12:21:23–12:21:39 | version 1.18 作成 (`98204c8a-297e-4597-9957-75a5d4cb28b8`, PREPARE_FOR_SUBMISSION、createdDate 2026-12-02T19:21:25-08:00 = 2026-12-03 12:21:25 JST) + build 30 割当 + メタデータ (What's New ja / 説明 / キーワード / サブタイトル / 審査メモ / phased release) 反映。API で build 30 (VALID・暗号申告 false) と What's New を確認 |
+| submit | ローカル asc-submit submit --version 1.18 | 12:22:26–12:22:39 | **提出成功 (1 回目で通過)** (version 1.18 submitted for review)。reviewSubmission `fcc80669-a559-44f5-ac8f-44149df6b248` (IOS) = WAITING_FOR_REVIEW (submittedDate 2026-12-03T03:22:37.570Z = 12:22:37.570 JST)、item は appStoreVersion 1 件 (READY_FOR_REVIEW)。サブスク (Premium Annual / Monthly) は IAP 変更なしのため提出対象外 (v1.4〜v1.17 と同じ) |
 | status | ASC API (`appStoreVersions` / `reviewSubmissions` + items) | 12:22:41 | **version 1.18 = WAITING_FOR_REVIEW** / appVersionState WAITING_FOR_REVIEW / releaseType AFTER_APPROVAL |
 
-- **upload 経路: m4 (Mac mini) ローカルのみ** (1 本で成功、フォールバックなし)。build 30 のコード = ブランチ `fd58675` = マージ後の main `fd11ce8` と `src/`・`targets/`・`app.config.ts`・lockfile 差分 0 行 (マージ前の差分は docs のレビュー対応のみ)。
+- **upload 経路: m4 (Mac mini) ローカルのみ** (1 本で成功、フォールバックなし)。build 30 のコード (= ブランチ `fd58675`) はマージ後の main (`fd11ce8`) と `src/`・`targets/`・`app.config.ts`・lockfile 差分 0 行 (マージ前の差分は docs のレビュー対応のみ)。
   `.env` の RevenueCat キーは設定済み (値は未記録)。
 - **CI:** PR 向け GitHub Actions ワークフローは無し (App Store ワークフローのみ、self-hosted 専用・ホステッドへは切り替えない)。ローカル `npm run typecheck` / `npm run lint` / `npm run test` (38 件) PASS (12:01 JST)。
 - **PR**: PR #154 → squash マージ `fd11ce8` (mergedAt 2026-12-03T03:20:51Z = 12:20:51 JST)。GitGuardian: PASS / cubic: PASS (指摘本文なし) / CodeRabbit: skipping / Greptile: P2 1 件 (Watch 同期の取得失敗はエラー件数に現れないため「0 件 = 正常」と読める — `getPendingWatchSessions()` が例外を空配列に変えることを実コードで確認して成立) → 注意書きを追記して返信 + resolve。
@@ -48,16 +48,16 @@
     — 確定文を維持 (本版は新規権限を要求しない)
   - `app.app/Info.plist` `NSLocalNetworkUsageDescription` = "Expo Dev Launcher uses the local network to discover and connect to development servers running on your computer."
     — expo-dev-client の既定文 (v1.1〜v1.17 と同一条件、審査通過実績ありの既知の例外)
-  - 上記 2 件のみ。プラグイン初期文 ("Allow ... to access" / "App needs" / `$(…)`) は **0 件**。同梱 Watch バンドルは NS*UsageDescription 0 件
+  - 上記 2 件のみ。プラグイン初期文 ("Allow ... to access" / "App needs" / `$(…)`) は **0 件**。同梱 Watch バンドルは NS*UsageDescription 0 件。
 - Light/Dark (W7)・W8 設問・iPhone Duo: 対象画面の変更なし (設定画面のバージョン表示のみ) のため v1.17 の確認を踏襲。
 - **PR #154 の Gemini Neon (agy `gemini-4-neon-high`) レビュー**: 2 ラウンドとも **Merge 可**、ブロッカーなし。1 回目 Low 4 / Nit 3
   (`watch_user` の永続性、配布バイナリ確認の条件、回帰の観測範囲、検証結果の記入、文の途切れ、ミリ秒、表記ゆれ) → すべて成立して対応。
-  2 回目 (対応後) は Nit 1 件 (句点抜け) → 対応。申請記録 PR (本節の実績追記) にも同じレビューを実施。
+  2 回目 (対応後) は Nit 1 件 (句点抜け) → 対応。
 
 ### 教訓 (次回改善)
 
-- **ASC API の `filter(app=…)` 付きクエリが本日は 400 (`PARAMETER_ERROR.ILLEGAL`、parameter 'filter(app') で通らない**。`apps/{id}/builds`・`apps/{id}/reviewSubmissions` の
-  ネスト型 endpoint (`sort` は不可) か、`builds?sort=-uploadedDate&limit=N` (他アプリの build が混ざるため version で絞る) を使う。
+- **ASC API のフィルタは角括弧 `filter[app]=…` が正しい**。丸括弧 `filter(app=…)` で送るとパラメータ名 `filter(app` として 400 (`PARAMETER_ERROR.ILLEGAL`) になる (本版の照会スクリプトの誤り。
+  curl は `&` の展開を避けるためクォートし、`filter[app]` をそのまま送るには `-g` を付ける)。代替は `apps/{id}/builds`・`apps/{id}/reviewSubmissions` のネスト型 endpoint (`sort` は不可)。
 - **Python の `urllib` だと ASC API の GET が 150 秒でも読み取りタイムアウトになる一方、`curl` は 0.5 秒で返る** (同一 JWT)。ASC API の照会は `curl` ベースで行う。
 - **JWT は約 20 分で失効** (v1.1 の教訓どおり)。VALID 待ちのポーリングの前にトークンを再生成する。
 - **`required_review_thread_resolution` が有効**なため、bot の指摘スレッドは返信後に resolve しないと `mergeStateStatus` が BLOCKED のままになる。
