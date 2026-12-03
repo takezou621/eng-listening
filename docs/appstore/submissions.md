@@ -2,6 +2,40 @@
 
 ミミトレ (App ID 6837503600) の審査提出記録。run ID・時刻・ゲート結果を残す。
 
+## v1.18 (build 30) — 2026-12-03 (v1.17 承認記録と Watch 表示名修正の出荷後計測開始の記録・本体画面変更なし)
+
+- セッション開始: 2026-12-03 11:51 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 【提出後に記入】**
+- 内容テーマ: **v1.17 の承認記録と、Watch ターゲット表示名修正 (PR #149) 出荷後の計測開始の記録**。
+  v1.17 (build 29) の承認・公開を ASC API / iTunes Lookup で確認して台帳へ転記し (v1.17 節「承認・公開」)、
+  Watch 表示名修正が出荷済み (v1.17 バイナリの `Watch/watch.app` で `CFBundleDisplayName = ミミトレ` を v1.17 節のゲートで確認済み) である旨を明記し、
+  出荷後確認の計測開始時点と確認項目・取得元を確定した (同節「Watch 表示名修正の出荷後確認」)。
+  **判定結論は出していない** (公開直後のため実測なし・実機確認は監督側の対応)。
+  アプリコード (`src/`) は `appConfig.json` の version 1.17 → 1.18 のみ。**iPhone 本体の画面・文言・課金・計測イベントの変更は無し**
+  (設定画面のバージョン表示のみ v1.18 に変わる)。
+- 実装は DSH 本体 (GLM-5.4) で実施。**omp は `ZAI_API_KEY` が非 login shell・login shell (`zsh -lc`) のいずれでも未設定のため使用不可**
+  (手順1の例外条項。v1.17 と同じ条件。理由をここに記録)。DSH Lead が ASC API / iTunes Lookup の実物と照合。
+
+### 経路の記録
+
+| 手順 | 経路 | 時刻 (JST) | 結果 |
+|---|---|---|---|
+| 実物確認 | iTunes Lookup (jp / us、キャッシュバスター付き) + ASC API (`appStoreVersions` / `reviewSubmissions` + items / `builds`) + `gh pr view 152` | 11:53–11:57 | v1.17 = READY_FOR_SALE / reviewSubmission COMPLETE・item APPROVED / Lookup jp・us とも 1.17 @ 2026-12-03T02:36:28Z。ASC 最大 build = 29 (VALID) → **1.18 / build 30** (詳細は v1.17 節「承認・公開」) |
+| upload | m4 (Mac mini) ローカル `bash scripts/release/appstore-upload.sh --version 1.18 --build 30 --upload` (別 worktree `~/dev/el-v1.18-wt`、版上げ commit `fd58675`。docs 編集と並行して開始) | 【記入】 | 【記入】 |
+| VALID 確認 | ASC API (`builds`) | 【記入】 | 【記入】 |
+| 暗号申告 | ASC API PATCH | 【記入】 | 【記入】 |
+| apply | ローカル asc-submit run | 【記入】 | 【記入】 |
+| submit | ローカル asc-submit submit --version 1.18 | 【記入】 | 【記入】 |
+| status | `asc-submit status` + ASC API | 【記入】 | 【記入】 |
+
+- **upload 経路: m4 (Mac mini) ローカル** (第一候補)。
+- **CI:** PR 向け GitHub Actions ワークフローは無し (App Store ワークフローのみ、self-hosted 専用)。ローカル `npm run typecheck` / `npm run lint` / `npm run test` の結果は【記入】。
+- What's New (1.18) = 「・新しい機能や画面の変更はありません」(v1.16 と同文面)。
+- spec: `dist/appstore/release-1.18.json` (version 1.18 / build 30 / AFTER_APPROVAL / phasedRelease false)。
+
+### 提出前ゲートの結果
+
+【記入】
+
 ## v1.17 (build 29) — 2026-12-03 (v1.16 承認記録と Watch アプリ表示名修正 PR #149 の初回出荷・本体画面変更なし)
 
 - セッション開始: 2026-12-03 03:21 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 03:48:58 JST** (submit 03:48:26–03:48:39)
@@ -54,6 +88,42 @@
 - issue #150 (release-prep) は PR #151 (`Closes #150`) のマージでクローズ済み (v1.15 の issue #142 と同じ運用)。
 - **PR #151 の Gemini Neon (agy `gemini-4-neon-high`) レビュー**: **Merge 可**、ブロッカーなし。指摘 4 件 (Low 1 / Nit 3: validate 結果の先書き文言、確認時刻の幅、所要の秒、引用符の統一) はすべて成立 → `abcc1cf` で対応。
   申請記録 PR #152 (本節の実績追記) にも同じレビューを実施し、指摘 3 件 (レビュー対象の明示・差分 0 行の対象リスト統一・submittedDate の JST 併記) に対応した。
+
+### 承認・公開 (2026-12-03 11:53–11:57 JST 確認)
+
+| 項目 | 値 | 取得元・時刻 |
+|---|---|---|
+| ASC 版状態 | **v1.17 = READY_FOR_SALE** (version `715ce49a-587a-4502-a585-1860c2330dcd`、createdDate 2026-12-02T10:47:38-08:00 = 2026-12-03 03:47:38 JST) / appVersionState READY_FOR_DISTRIBUTION / releaseType AFTER_APPROVAL | ASC API (`appStoreVersions`) / 11:53–11:57 JST |
+| reviewSubmission | `ee7349c3-49ed-47e0-a2bb-e11b5a13f8bb` (IOS)、submittedDate 2026-12-02T18:48:37Z (= 2026-12-03 03:48:37 JST)、state = **COMPLETE**、item 1 件 (appStoreVersion) = **APPROVED** | ASC API (`apps/{id}/reviewSubmissions` + items) / 11:57 JST |
+| 公開日時 | **2026-12-03T02:36:28Z (= 2026-12-03 11:36:28 JST)** / version 1.17 | iTunes Lookup (`id=6837503600`、country=jp / us、キャッシュバスター付き)。**2 つとも 1.17 で一致** / 11:53 JST |
+| build | **29** (VALID、`usesNonExemptEncryption = false`、id `fc40efe1-ad4e-49e9-810e-67f59c284492`、uploadedDate 2026-12-02T10:38:04-08:00 = 2026-12-03 03:38:04 JST)。ASC に登録されている本アプリの最大 build | ASC API (`builds`) / 11:57 JST |
+| 申請記録 PR | **PR #152 マージ済み** (`f1b73c1`、mergedAt 2026-12-02T18:59:40Z = 2026-12-03 03:59:40 JST、docs(appstore): v1.17 (build 29) 申請記録を追記) | `gh pr view 152` / `git log origin/main` / 11:57 JST |
+| 所要 | 提出 03:48:37 JST (submittedDate) → 公開 11:36:28 JST = **約 7 時間 48 分** (厳密には 7 時間 47 分 51 秒。前版 v1.16 は約 16 時間 12 分) | submittedDate (ASC API) と公開日時 (Lookup) から算出 |
+| レビュー・評価 | `averageUserRating` 0 / `userRatingCount` 0 (現行版も 0 件) | iTunes Lookup (country=jp) / 11:57 JST |
+
+- **Watch ターゲット表示名の修正 (PR #149、issue #148) は v1.17 で出荷済み**: 出荷バイナリ build 29 の `.ipa` 展開後の `Watch/watch.app/Info.plist` で
+  `CFBundleDisplayName = ミミトレ` / `CFBundleIdentifier = com.takezou.englistening.watchkitapp` を上記「提出前ゲートの結果」のとおり提出前に確認したバイナリが、
+  変更なしに承認・公開された (承認後にバイナリの差し替えは行っていない)。App Store 配布の v1.17 以降では、iPhone の Watch アプリ一覧の表示名は「ミミトレ」になるはずである
+  (実機での見え方の確認は下記「出荷後確認」)。
+
+### Watch 表示名修正の出荷後確認
+
+- **判定結論は出さない** (公開直後)。以下は計測の開始時点と、後続チェックで取得する項目の定義のみ。
+- **計測開始時点**: v1.17 公開日時 **2026-12-03T02:36:28Z (= 11:36:28 JST)**。これより前にインストールされた v1.16 以前のバイナリでは Watch アプリ名は「watch」のままである
+  (表示名は iPhone 本体に同梱される Watch バンドルの Info.plist で決まるため、Watch 側だけの更新では直らない。iPhone 側アプリの更新が必要)。
+
+| 項目 | 指標・取得元 | 取得可能時期 | 扱い |
+|---|---|---|---|
+| 表示名の実機確認 (主指標) | App Store 配布の v1.17 以降を iPhone にインストールした状態で、iPhone の Watch アプリ → アプリ一覧の表示名が「ミミトレ」であること。実施は監督側 (issue #148 はユーザー実機での発見)。確認できたら `docs/evidence/148/` に画面写真を置き、本節に結果を追記 | 即時 (v1.17 公開済みのためいつでも) | **本修正の成否はこれで確定する**。バイナリ側の裏付け (build 29 の `CFBundleDisplayName = ミミトレ`) は取れているが、iOS が表示に使う名前の実表示は実機でしか確認できない |
+| 表示名の残存バイナリ確認 | ASC API `builds` と iTunes Lookup で公開版が 1.17 の間、`appStoreVersions` の build が 29 であること | 日次 | 公開版が v1.17 (build 29) である限り、修正入りバイナリが配布されている |
+| Watch 利用の波及 (参考指標) | GA4 `watch_session_synced` (イベント数・ユーザー数) とユーザープロパティ `watch_user`。GA4 プロパティ `565384874` の探索 / Data API (`docs/monthly-review.md` §2)。**アプリバージョン v1.17 以降に絞る** | 24〜48 時間後から日次で取得可 | 表示名修正と `watch_session_synced` に直接の因果は無い (イベントは Watch 単体学習の取り込みで発火し、`src/features/progress/progressStore.ts`)。「watch」という名前で気づかれなかった Watch アプリの利用が増えたかを**波及監視**として見るのみで、効果の判定には使わない |
+| Watch バンドルの回帰 (補助指標) | Crashlytics の非致命エラー (Watch セッション取り込み失敗) と ASC のクラッシュ率。取得元: Firebase コンソール / ASC | 数時間〜 1 日遅れ | 表示名の変更が Watch バンドルの起動・同期を壊していないことの確認のみ。多発すれば次版候補 |
+| レビュー・評価 | iTunes Lookup (`averageUserRating` / `userRatingCount`、country=jp、**キャッシュバスター付き**) と ASC のカスタマーレビュー | 即時 (日次) | 公開時点は 0 件 / 評価 0。Watch アプリ名が「watch」である旨のレビューが出ないことを見る |
+
+- **実施方法**: 既存の手順 (`docs/monthly-review.md` §3 週次判断シート、§2 取得元) に乗せ、新規スクリプトは作らない。
+  `watch_session_synced` は §4 の保存クエリの共通イベント集合に含まれないため、GA4 探索のイベントフィルタに追加して取得する。
+  最初の取得は **2026-12-10 (公開 1 週間後)** に行い、`docs/evidence/weekly/2026-W50.md` 相当 (ISO 週) に数値だけ記録する (12/10 は木曜で月曜締めの外、直近 24〜48 時間は未確定のため暫定値。**12/14 (月) の週次判断で暫定値 → 12/16 (水) 以降に確定**、v1.16 節と同じ運用)。
+- **非ゴール**: 本版では効果判定をしない。Watch 関連の機能追加 (#97 ハンズフリー等) は実機確認と実測を見てから優先順位を決める。
 
 ### 教訓 (次回改善)
 
