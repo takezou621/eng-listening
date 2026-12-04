@@ -2,6 +2,39 @@
 
 ミミトレ (App ID 6837503600) の審査提出記録。run ID・時刻・ゲート結果を残す。
 
+## v1.20 (build 32) — 2026-12-05 (v1.19 承認記録と公開後計測開始の記録・本体画面変更なし)
+
+- セッション開始: 2026-12-05 04:11 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 提出後の申請記録 PR で記入**
+- 内容テーマ: **v1.19 の承認記録と公開後計測開始の記録**。
+  v1.19 (build 31) の承認・公開を ASC API / iTunes Lookup で確認して台帳へ転記し (v1.19 節「承認・公開」)、
+  公開時点 (`2026-12-04T18:57:02Z` = `2026-12-05 03:57:02 JST`) を v1.19 以降の継続指標の計測開始点として固定した (同節「公開後計測開始の記録」)。
+  **判定結論は出していない** (公開当日のため実測なし)。
+  アプリコード (`src/`) は `src/config/appConfig.json` の version `1.19 → 1.20` のみ。**iPhone 本体の画面・文言・課金・計測イベントの変更は無し**
+  (設定画面のバージョン表示のみ v1.20 に変わる)。
+
+### 経路の記録
+
+| 手順 | 経路 | 時刻 (JST) | 結果 |
+|---|---|---|---|
+| 実物確認 | iTunes Lookup (jp / us、`Cache-Control: no-cache` + キャッシュバスター付き) + ASC API (`apps/6837503600/appStoreVersions` / `reviewSubmissions` + items / `builds?filter[app]=6837503600`) + `gh pr view 156` / `gh pr view 157` | 04:12–04:13 | v1.19 = READY_FOR_SALE / reviewSubmission COMPLETE・item APPROVED / Lookup jp・us とも 1.19 @ 2026-12-04T18:57:02Z (= 2026-12-05 03:57:02 JST)。ASC 最大 build = 31 (VALID) → **1.20 / build 32** (詳細は v1.19 節「承認・公開」) |
+| upload | Mac mini ローカル `bash scripts/release/appstore-upload.sh --version 1.20 --build 32 --upload` (別 worktree `~/dev/el-v1.20-wt`) | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
+| VALID 確認 | ASC API (`builds?filter[app]=6837503600&sort=-uploadedDate`) | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
+| 暗号申告 | ASC API PATCH (`usesNonExemptEncryption = false`) | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
+| apply | ローカル `asc-submit run` (`dist/appstore/release-1.20.json`) | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
+| submit | ローカル `asc-submit submit --version 1.20` | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
+| status | `asc-submit status` + ASC API | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
+
+- **upload 経路**: 運用正本 (`docs/operations.md` §1) の正規経路は GitHub Actions (self-hosted m1 ランナー) とし、同 §5 の既知の運用 (m1 ランナーの codesign 承認未整備に伴う v1.9 以降の実績) により、本版も §1.0.1 の Mac mini ローカル経路をフォールバックとして使用する。
+- **CI**: PR 向け GitHub Actions ワークフローは無し (App Store ワークフローのみ、self-hosted 専用・ホステッドへは切り替えない)。ローカル `npm run typecheck` / `npm run lint` / `npm run test` (38 件) PASS (04:19 JST)。
+- What's New (1.20) = 「・新しい機能や画面の変更はありません」(v1.19 と同文面)。
+- spec: `dist/appstore/release-1.20.json` (version 1.20 / build 32 / `AFTER_APPROVAL` / `phasedRelease: false`)。`asc-submit validate` で `no issues found` (04:19 JST)。
+
+### 提出前ゲートの結果
+
+- 画面・文言の変更は無いため v1.17 / v1.18 / v1.19 の確認を踏襲。設定画面の「バージョン」行 (`src/app/(tabs)/settings.tsx` が `appConfig.version` を表示) は **v1.20** に変わる (版上げに伴う表示のみ)。
+- **Watch ターゲット表示名の確認 (最終バイナリ)** および **最終バイナリ `NS*UsageDescription` 監査** (`docs/operations.md` §1.2): ビルド・アーカイブ生成後に実バイナリを監査し、結果を申請記録 PR へ記入する。
+- Light/Dark (W7)・W8 設問・iPhone Duo: 対象画面の変更なし (設定画面のバージョン表示のみ) のため v1.17 / v1.18 / v1.19 の確認を踏襲。
+
 ## v1.19 (build 31) — 2026-12-04 (v1.18 承認記録と公開後計測開始の記録・本体画面変更なし)
 
 - セッション開始: 2026-12-04 15:39 JST (15:39:15) / **審査提出 (WAITING_FOR_REVIEW 確認): 16:03:13 JST** (submit 16:02:31–16:03:09)
@@ -45,6 +78,35 @@
     — expo-dev-client の既定文 (v1.1〜v1.18 と同一条件、審査通過実績ありの既知の例外)
   - 上記 2 件のみ。プラグイン初期文 (`Allow ... to access` / `App needs` / `$(…)`) は **0 件**。同梱 Watch バンドル (`app.app/Watch/watch.app`) は `NS*UsageDescription` 0 件。
 - Light/Dark (W7)・W8 設問・iPhone Duo: 対象画面の変更なし (設定画面のバージョン表示のみ) のため v1.17 / v1.18 の確認を踏襲。
+
+### 承認・公開 (2026-12-05 04:13 JST 確認)
+
+| 項目 | 値 | 取得元・時刻 |
+|---|---|---|
+| ASC 版状態 | **v1.19 = READY_FOR_SALE** (version `c69b686b-3f55-472f-a80d-5cce952a62fd`、createdDate `2026-12-03T23:01:45-08:00` = `2026-12-04 16:01:45 JST`) / `appVersionState = READY_FOR_DISTRIBUTION` / `releaseType = AFTER_APPROVAL` | ASC API (`apps/6837503600/appStoreVersions` + `appStoreVersions/c69b686b-...`) / 04:13 JST |
+| reviewSubmission | `681ed695-7c2a-4015-8fb9-f6d72ca4b149` (IOS)、submittedDate `2026-12-04T07:03:05.406Z` (= `2026-12-04 16:03:05 JST`)、state = **COMPLETE**、item 1 件 (`appStoreVersion`) = **APPROVED** | ASC API (`apps/6837503600/reviewSubmissions` + items) / 04:13 JST |
+| 公開日時 | **2026-12-04T18:57:02Z (= 2026-12-05 03:57:02 JST)** / version 1.19 | iTunes Lookup (`id=6837503600`、country=jp / us、`Cache-Control: no-cache` + キャッシュバスター付き)。**2 つとも 1.19 で一致** / 04:12 JST |
+| build | **31** (`VALID`、`usesNonExemptEncryption = false`、id `c07995e7-68df-4a7e-971d-980e35d0fc8c`、uploadedDate `2026-12-03T22:52:58-08:00` = `2026-12-04 15:52:58 JST`)。ASC の本アプリの最大 build | ASC API (`builds?filter[app]=6837503600&sort=-uploadedDate`、`appStoreVersions/c69b686b-.../build`) / 04:13 JST |
+| 申請記録 PR | **PR #157 マージ済み** (`622362d`、mergedAt `2026-12-04T07:08:18Z` = `2026-12-04 16:08:18 JST`、`docs(appstore): v1.19 (build 31) 申請記録を追記`)。版上げ PR #156 マージ済み (`908d973`、mergedAt `2026-12-04T07:01:24Z` = `16:01:24 JST`) | `gh pr view 156` / `gh pr view 157` / 04:13 JST |
+| 所要 | 提出 `2026-12-04 16:03:05 JST` (`submittedDate`) → 公開 `2026-12-05 03:57:02 JST` = **約 11 時間 54 分** (秒単位で 11 時間 53 分 57 秒。前版 v1.18 は約 13 時間 41 分) | `submittedDate` (ASC API) と公開日時 (Lookup) から算出 |
+| レビュー・評価 | `averageUserRating` 0 / `userRatingCount` 0 | iTunes Lookup (`country=jp`) / 04:12 JST |
+
+- 公開は JST 基準で **2026-12-05** (UTC は 12-04)。監督側が 2026-12-05 04:09 JST に公開を検知し、手順 6 (公開→次版即開始ルール) により v1.20 (build 32) の準備を開始した。
+
+### 公開後計測開始の記録
+
+- **判定結論は出さない** (公開当日のため実測なし)。本節は v1.19 の公開時点を継続指標の計測開始点として台帳に固定し、v1.19 以降の推移を誤りなく判定できるようにするための基準記録のみ。
+- **計測開始時点**: v1.19 公開日時 **2026-12-04T18:57:02Z (= 2026-12-05 03:57:02 JST)**。
+  v1.19 は docs のみの版であり、iPhone 本体の画面・挙動・課金・計測イベントの変更は無い (設定画面のバージョン表示のみ v1.19)。配布バイナリ (build 31) の `Watch/watch.app/Info.plist` では `CFBundleDisplayName = ミミトレ` が提出前ゲートで確認済みであり、v1.17 (build 29) で出荷された Watch 表示名修正 (PR #149) を引き続き維持している。
+
+| 項目 | 指標・取得元 | 取得時期・確定基準 | 扱い |
+|---|---|---|---|
+| 配布中バイナリの継続確認 | iTunes Lookup (`id=6837503600`、`country=jp` / `country=us` の両方、`Cache-Control: no-cache` + キャッシュバスター付き) の公開版が互いに一致し、かつ ASC API (`apps/6837503600/appStoreVersions` の `platform = IOS` で `appVersionState = READY_FOR_DISTRIBUTION` / `appStoreState = READY_FOR_SALE` の最新版) とも一致して **1.19 以降**であること + その公開版に紐づく `build` リレーションが **31 以降**であること (公開直後の CDN 反映待ちは別扱いとする) | 日次 | 公開版・紐づけ build の乖離やロールバックが無いことの確認 |
+| 継続 KPI (K1 / K3 / K5 / K6 / North Star) | GA4 プロパティ `565384874` (`docs/monthly-review.md` §2〜§4 の保存クエリおよび維持レポート。定義の正本は `docs/metrics-map.md` §4) | 週次判断シート (`docs/monthly-review.md` §3) に乗せる。v1.19 公開日を含む `2026-W49` (11/30–12/06) は 12/07 (月) 暫定 → 12/09 (水) 以降確定、公開後初のフル 7 日窓となる `2026-W50` (12/07–12/13) は **12/14 (月) 暫定 → 12/16 (水) 以降確定** (GA4 日次 24〜48 時間遅延を考慮)。K6 は `docs/monthly-review.md` §1 のとおり作業日 − 10 日以前の初回起動コホートのみ D7 確定、− 4 日以前のみ D1 確定 (12/05 公開日コホートは D1 が 12/09 以降、D7 が 12/15 以降に確定) | 既存手順のまま記録する (新規スクリプトは作成しない)。v1.19 自体は docs のみの版のため、v1.19 単独での効果判定ではなく v1.17 (Watch 表示名修正) を含む出荷後の継続推移の基準点として扱う |
+| 品質・回帰 (補助指標) | Firebase Crashlytics のクラッシュフリー率・非致命エラーおよび ASC のクラッシュ率 (**アプリバージョン v1.19 以降に絞る**) | 数時間〜1 日遅れ | ビルド差し替えに伴うクラッシュ増加や非致命エラーの回帰が無いことの確認 |
+| レビュー・評価 | iTunes Lookup (`averageUserRating` / `userRatingCount`、`country=jp`、`Cache-Control: no-cache` + キャッシュバスター付き) と ASC カスタマーレビュー | 即時 (日次) | 公開時点は 0 件 / 評価 0。公開後のユーザー反応の推移を記録 |
+
+- **非ゴール**: 本版では効果判定を行わない。
 
 ## v1.18 (build 30) — 2026-12-03 (v1.17 承認記録と Watch 表示名修正の出荷後計測開始の記録・本体画面変更なし)
 
