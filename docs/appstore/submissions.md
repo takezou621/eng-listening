@@ -24,7 +24,7 @@
 | submit | ローカル `asc-submit submit --version 1.19` | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
 | status | `asc-submit status` + ASC API | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
 
-- **upload 経路**: Mac mini ローカルを第一候補とする。
+- **upload 経路**: 運用正本 (`docs/operations.md` §1) の正規経路は GitHub Actions (self-hosted m1 ランナー) とし、同 §5 の既知の運用 (m1 ランナーの codesign 承認未整備に伴う v1.9 以降の実績) により、本版も §1.0.1 の Mac mini ローカル経路をフォールバックとして使用する。
 - **CI**: PR 向け GitHub Actions ワークフローは無し (App Store ワークフローのみ、self-hosted 専用・ホステッドへは切り替えない)。ローカル `npm run typecheck` / `npm run lint` / `npm run test` (38 件) PASS (15:42 JST)。
 - What's New (1.19) = 「・新しい機能や画面の変更はありません」(v1.18 と同文面)。
 - spec: `dist/appstore/release-1.19.json` (version 1.19 / build 31 / `AFTER_APPROVAL` / `phasedRelease: false`)。`asc-submit validate` で `no issues found` (15:42 JST)。
@@ -110,7 +110,7 @@
 
 | 項目 | 指標・取得元 | 取得時期・確定基準 | 扱い |
 |---|---|---|---|
-| 配布中バイナリの継続確認 | iTunes Lookup (`id=6837503600`、`Cache-Control: no-cache` + キャッシュバスター付き) で公開版が **1.18 以降** + ASC API `appStoreVersions` の `build` リレーションで紐づく build が **30 以降** であること | 日次 | 公開版・紐づけ build の乖離やロールバックが無いことの確認 |
+| 配布中バイナリの継続確認 | iTunes Lookup (`id=6837503600`、`Cache-Control: no-cache` + キャッシュバスター付き) の公開版と ASC API (`apps/6837503600/appStoreVersions` の `READY_FOR_SALE` 版) が一致し、ともに **1.18 以降**であること + その公開版に紐づく `build` リレーションが **30 以降**であること (公開直後の CDN 反映待ちは別扱いとする) | 日次 | 公開版・紐づけ build の乖離やロールバックが無いことの確認 |
 | 継続 KPI (K1 / K3 / K5 / K6 / North Star) | GA4 プロパティ `565384874` (`docs/monthly-review.md` §2〜§4 の保存クエリおよび維持レポート。定義の正本は `docs/metrics-map.md` §4) | 週次判断シート (`docs/monthly-review.md` §3) に乗せる。v1.18 公開日を含む `2026-W49` (11/30–12/06) は 12/07 (月) 暫定 → 12/09 (水) 以降確定、公開後初のフル 7 日窓となる `2026-W50` (12/07–12/13) は **12/14 (月) 暫定 → 12/16 (水) 以降確定** (GA4 日次 24〜48 時間遅延を考慮)。K6 は `docs/monthly-review.md` §1 のとおり作業日 − 10 日以前の初回起動コホートのみ D7 確定、− 4 日以前のみ D1 確定 (12/04 公開日コホートは D1 が 12/08 以降、D7 が 12/14 以降に確定) | 既存手順のまま記録する (新規スクリプトは作成しない)。v1.18 自体は docs のみの版のため、v1.18 単独での効果判定ではなく v1.17 (Watch 表示名修正) を含む出荷後の継続推移の基準点として扱う |
 | 品質・回帰 (補助指標) | Firebase Crashlytics のクラッシュフリー率・非致命エラーおよび ASC のクラッシュ率 (**アプリバージョン v1.18 以降に絞る**) | 数時間〜1 日遅れ | ビルド差し替えに伴うクラッシュ増加や非致命エラーの回帰が無いことの確認 |
 | レビュー・評価 | iTunes Lookup (`averageUserRating` / `userRatingCount`、`country=jp`、`Cache-Control: no-cache` + キャッシュバスター付き) と ASC カスタマーレビュー | 即時 (日次) | 公開時点は 0 件 / 評価 0。公開後のユーザー反応の推移を記録 |
