@@ -4,7 +4,8 @@
 
 ## v1.19 (build 31) — 2026-12-04 (v1.18 承認記録と公開後計測開始の記録・本体画面変更なし)
 
-- セッション開始: 2026-12-04 15:39 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 提出後の申請記録 PR で記入**
+- セッション開始: 2026-12-04 15:39 JST (15:39:15) / **審査提出 (WAITING_FOR_REVIEW 確認): 16:03:13 JST** (submit 16:02:31–16:03:09)
+  (所要 **約 24 分**、厳密には 23 分 58 秒 — 3 時間ルール内)
 - 内容テーマ: **v1.18 の承認記録と公開後計測開始の記録**。
   v1.18 (build 30) の承認・公開を ASC API / iTunes Lookup で確認して台帳へ転記し (v1.18 節「承認・公開」)、
   公開時点 (`2026-12-03T17:03:47Z` = `2026-12-04 02:03:47 JST`) を v1.18 以降の継続指標の計測開始点として固定した (同節「公開後計測開始の記録」)。
@@ -17,22 +18,32 @@
 | 手順 | 経路 | 時刻 (JST) | 結果 |
 |---|---|---|---|
 | 実物確認 | iTunes Lookup (jp / us、`Cache-Control: no-cache` + キャッシュバスター付き) + ASC API (`apps/6837503600/appStoreVersions` / `reviewSubmissions` + items / `builds?filter[app]=6837503600`) + `gh pr view 155` | 15:40–15:41 | v1.18 = READY_FOR_SALE / reviewSubmission COMPLETE・item APPROVED / Lookup jp・us とも 1.18 @ 2026-12-03T17:03:47Z (= 2026-12-04 02:03:47 JST)。ASC 最大 build = 30 (VALID) → **1.19 / build 31** (詳細は v1.18 節「承認・公開」) |
-| upload | Mac mini ローカル `bash scripts/release/appstore-upload.sh --version 1.19 --build 31 --upload` (別 worktree `~/dev/el-v1.19-wt`) | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
-| VALID 確認 | ASC API (`builds?filter[app]=6837503600&sort=-uploadedDate`) | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
-| 暗号申告 | ASC API PATCH (`usesNonExemptEncryption = false`) | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
-| apply | ローカル `asc-submit run` (`dist/appstore/release-1.19.json`) | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
-| submit | ローカル `asc-submit submit --version 1.19` | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
-| status | `asc-submit status` + ASC API | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
+| upload | Mac mini ローカル `bash scripts/release/appstore-upload.sh --version 1.19 --build 31 --upload` (Aqua セッション一時 LaunchAgent 経由、別 worktree `~/dev/el-v1.19-wt`、commit `0a824ff`、クリーンな derived data から実行) | 15:45:07–15:51:45 (1 回で成功、6 分 38 秒) | **build 31** アップロード成功 (altool `"UPLOAD SUCCEEDED with no errors"`、Delivery UUID `c07995e7-68df-4a7e-971d-980e35d0fc8c`)。アーカイブ検証 OK (`version=1.19 build=31`)。`.ipa` 37.2 MB (37,249,840 B)。用途文字列ゲート `[4/7]`・アーカイブ再検査とも PASS |
+| VALID 確認 | ASC API (`builds?filter[app]=6837503600&sort=-uploadedDate`) | 15:56:18 | **build 31 = VALID** (id `c07995e7-68df-4a7e-971d-980e35d0fc8c`、`uploadedDate = 2026-12-03T22:52:58-08:00` = `2026-12-04 15:52:58 JST`) |
+| 暗号申告 | ASC API PATCH (`builds/c07995e7-68df-4a7e-971d-980e35d0fc8c`) | 15:56:30 | build 31 は `usesNonExemptEncryption` **未設定** (null) → PATCH で `false` を設定し、GET 再取得で `false` を確認 (`docs/operations.md` §1.0.1 手順 7) |
+| apply | ローカル `asc-submit run` (run `20261204-160144-9d0e`、`dist/appstore/release-1.19.json`) | 16:01:43–16:02:00 (API 確認 16:02:02) | version `1.19` 作成 (`c69b686b-3f55-472f-a80d-5cce952a62fd`、`PREPARE_FOR_SUBMISSION`、`createdDate = 2026-12-03T23:01:45-08:00` = `2026-12-04 16:01:45 JST`) + build 31 割当 + メタデータ (What's New ja / 説明 / キーワード / サブタイトル / 審査メモ / phased release) 反映。API で build 31 (`VALID`・暗号申告 `false`) と What's New を確認 |
+| submit | ローカル `asc-submit submit 6837503600 --version 1.19` | 16:02:31–16:03:09 | **提出成功 (1 回目で通過)** (`version 1.19 submitted for review`)。`reviewSubmission` `681ed695-7c2a-4015-8fb9-f6d72ca4b149` (`IOS`) = `WAITING_FOR_REVIEW` (`submittedDate = 2026-12-04T07:03:05.406Z` = `16:03:05.406 JST`)、item は `appStoreVersion` 1 件 (`READY_FOR_REVIEW`)。サブスク (Premium Annual / Monthly) は IAP 変更なしのため提出対象外 (v1.4〜v1.18 と同じ) |
+| status | `asc-submit status 6837503600 --version 1.19` + ASC API (`apps/6837503600/appStoreVersions` / `reviewSubmissions` + items) | 16:03:13 | **version 1.19 = `WAITING_FOR_REVIEW`** / `appVersionState = WAITING_FOR_REVIEW` / `releaseType = AFTER_APPROVAL` / build = `31` (`VALID`) |
 
-- **upload 経路**: 運用正本 (`docs/operations.md` §1) の正規経路は GitHub Actions (self-hosted m1 ランナー) とし、同 §5 の既知の運用 (m1 ランナーの codesign 承認未整備に伴う v1.9 以降の実績) により、本版も §1.0.1 の Mac mini ローカル経路をフォールバックとして使用する。
+- **upload 経路**: 運用正本 (`docs/operations.md` §1) の正規経路は GitHub Actions (self-hosted m1 ランナー) だが、同 §5 の既知の運用 (m1 ランナーの codesign 承認未整備に伴う v1.9 以降の実績) により、本版も §1.0.1 の Mac mini ローカル経路をフォールバックとして実行し 1 回で成功。build 31 のコード (= commit `0a824ff`) はマージ後の `origin/main` (`908d973`) と `src/`・`targets/`・`app.config.ts`・`package-lock.json` 差分 0 行 (マージ前差分は `docs/appstore/submissions.md` のレビュー対応のみ)。`.env` の RevenueCat キーは設定済み (値は未記録)。
 - **CI**: PR 向け GitHub Actions ワークフローは無し (App Store ワークフローのみ、self-hosted 専用・ホステッドへは切り替えない)。ローカル `npm run typecheck` / `npm run lint` / `npm run test` (38 件) PASS (15:42 JST)。
+- **PR**: PR #156 → squash マージ `908d973` (`mergedAt = 2026-12-04T07:01:24Z` = `16:01:24 JST`)。GitGuardian: PASS / Greptile: PASS (5/5、指摘なし) / CodeRabbit: PASS → NEUTRAL (Lookup と ASC 公開版の照合に関する指摘 1 件) / cubic: PASS (upload 経路の正本整合 1 件、Lookup 地域 jp/us と ASC 公開版条件の明記 2 件の計 3 件)。計 4 件のレビュー指摘を `bde9140`・`04bc5bf` で反映・返信・resolve し、`mergeStateStatus = CLEAN`・未解決スレッド 0 件を確認してマージ。
 - What's New (1.19) = 「・新しい機能や画面の変更はありません」(v1.18 と同文面)。
 - spec: `dist/appstore/release-1.19.json` (version 1.19 / build 31 / `AFTER_APPROVAL` / `phasedRelease: false`)。`asc-submit validate` で `no issues found` (15:42 JST)。
 
 ### 提出前ゲートの結果
 
 - 画面・文言の変更は無いため v1.17 / v1.18 の確認を踏襲。設定画面の「バージョン」行 (`src/app/(tabs)/settings.tsx` が `appConfig.version` を表示) は **v1.19** に変わる (版上げに伴う表示のみ)。
-- **Watch ターゲット表示名の確認 (最終バイナリ)** および **最終バイナリ `NS*UsageDescription` 監査** (`docs/operations.md` §1.2): ビルド・アーカイブ生成後に実バイナリを監査し、結果を申請記録 PR へ記入する。
+- **Watch ターゲット表示名の確認 (最終バイナリ)**: build 31 の `.ipa` 展開後の `app.app/Watch/watch.app/Info.plist` で
+  `CFBundleDisplayName = ミミトレ` / `CFBundleIdentifier = com.takezou.englistening.watchkitapp` / version `1.19` / build `31` を確認 (OK、`15:52:18 JST`)。
+- **最終バイナリ `NS*UsageDescription` 監査** (`docs/operations.md` §1.2、提出した build 31 の `.ipa` を展開し `Payload/` 配下の
+  **全 71 個の `Info.plist`** を走査、`15:52:18 JST`):
+  - `app.app/Info.plist` `NSMicrophoneUsageDescription` =
+    「シャドーイング練習であなたの発音を録音し、この端末の中でお手本の音声と聞き比べるために使用します。録音した音声が外部に送信されることはありません。」
+    — 確定文を維持 (本版は新規権限を要求しない)
+  - `app.app/Info.plist` `NSLocalNetworkUsageDescription` = `"Expo Dev Launcher uses the local network to discover and connect to development servers running on your computer."`
+    — expo-dev-client の既定文 (v1.1〜v1.18 と同一条件、審査通過実績ありの既知の例外)
+  - 上記 2 件のみ。プラグイン初期文 (`Allow ... to access` / `App needs` / `$(…)`) は **0 件**。同梱 Watch バンドル (`app.app/Watch/watch.app`) は `NS*UsageDescription` 0 件。
 - Light/Dark (W7)・W8 設問・iPhone Duo: 対象画面の変更なし (設定画面のバージョン表示のみ) のため v1.17 / v1.18 の確認を踏襲。
 
 ## v1.18 (build 30) — 2026-12-03 (v1.17 承認記録と Watch 表示名修正の出荷後計測開始の記録・本体画面変更なし)
