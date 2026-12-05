@@ -5,7 +5,7 @@
  * - 3 フローとも原則ロケータ (screen.getByRole / getByText) で書く。
  * - エージェントステップ (agent.act) は「レッスンを開いて再生開始」の
  *   1 箇所のみ (増やさない)。1 回タイムアウトしたら同じ導線を
- *   スクリプトで実行して先へ進む (止まらない)。
+ *   スクリプトで実行して先へ進む (モデルサーバーに届かない等の環境エラーは失敗にする)。
  * - agent.assert は使わない。確認はすべて expect で行う。
  * - エージェントのモデルは e2e.config.ts のローカル Ollama (glm-4.7-flash) のみ。
  * - GA4 は起動引数 -FIRAnalyticsCollectionEnabled NO で無効化 (e2e.config.ts)。
@@ -38,6 +38,17 @@ async function resetToHome(app: App, screen: Screen): Promise<void> {
   await expect(screen.getByRole('button', { name: TODAY_CARD })).toBeVisible();
 }
 
+/**
+ * フォールバックせず失敗させる (環境・契約のエラー)。モデルサーバーに届かない・
+ * キャッシュの記録が再生できない状態でスクリプトだけで通っても検証にならないため。
+ */
+const FATAL_AGENT_ERROR_CODES = new Set([
+  'MODEL_PROVIDER_FAILED',
+  'MODEL_UNAVAILABLE',
+  'REPLAY_STALE',
+  'POLICY_DENIED',
+]);
+
 /** ログ用にエラーの本文だけを取り出す */
 function describeError(error: unknown): string {
   return error instanceof Error ? error.message : String(error);
@@ -62,6 +73,10 @@ async function actOrFallback(
     await goal();
     return 'agent';
   } catch (error) {
+    if (isAgentError(error) && FATAL_AGENT_ERROR_CODES.has(error.code)) {
+      console.log(`[agent step fatal: ${error.code}] ${describeError(error)}`);
+      throw error;
+    }
     // agent.act 自体の失敗か、act が完了判定しても goal に達していなかったかを区別して残す
     let code: string;
     if (actCompleted) {
@@ -194,6 +209,8 @@ test(
  * ストアフロント別の厳密な表示セット。価格は RevenueCat から取得したストアの実価格で
  * 表示されるため、端末のストアフロントごとに金額とトライアル表記が異なる。
  * 行のボタン名は「<プラン> <価格>, <補足>」の形 (価格行と補足の文字列を結合したもの)。
+ * US はシミュレータで確認した実表記。JP は src/app/paywall.tsx の表示ロジックから導いた
+ * 表記で未実行 (JP のストアフロントで初回実行した時に実表記へ合わせる)。
  */
 const PAYWALL_STOREFRONTS = {
   JP: {
@@ -201,12 +218,18 @@ const PAYWALL_STOREFRONTS = {
     monthly: /^月額 ¥680, 自動更新・いつでも解約可（無料トライアルなし）。$/,
     annual: /^年額 ¥4,800 \(初回 7 日間無料\), 7日間無料 → 終了後は年額 ¥4,800 で自動更新/,
     purchase: /^7 日間無料で始める$/,
+    summary: /初回 7 日間無料 → 終了後は年額 ¥4,800 で自動更新/,
+    // JP の画面に表示されていてはいけない表記
+    foreign: /\$/,
   },
   US: {
     label: 'US',
     monthly: /^月額 \$3\.99, 自動更新・いつでも解約可（無料トライアルなし）。$/,
     annual: /^年額 \$29\.99, 月あたり約 \$2・自動更新・いつでも解約できます。$/,
     purchase: /^年額 \$29\.99 で始める$/,
+    summary: /^年額 \$29\.99 で自動更新されます。/,
+    // US の画面に表示されていてはいけない表記 (US の商品にトライアルはない)
+    foreign: /[¥￥]|日間無料/,
   },
 } as const;
 type Storefront = keyof typeof PAYWALL_STOREFRONTS;
@@ -217,7 +240,8 @@ type Storefront = keyof typeof PAYWALL_STOREFRONTS;
  * 表示されるため、行が有効になるまで待ってから読む。
  */
 async function detectStorefront(screen: Screen): Promise<Storefront> {
-  const monthlyRow = screen.getByRole('button', { name: /^月額 [¥$][\d,.]+, / });
+  // 通貨記号で絞らない (未対応のフロントでも 20 秒待たず実表記付きで失敗させる)
+  const monthlyRow = screen.getByRole('button', { name: /^月額 [^,]+, / });
   await monthlyRow.waitFor({ timeout: 20_000 });
   await expect(monthlyRow).toBeEnabled({ timeout: 20_000 });
   const text = await monthlyRow.textContent();
@@ -242,8 +266,7 @@ test('ペイウォール: ストアフロントを判定し、そのフロント
   // 価格表記からストアフロントを判定する (soft にはしない: 判定できなければ失敗)
   const storefront = await detectStorefront(screen);
   const expected = PAYWALL_STOREFRONTS[storefront];
-  console.log(`[paywall] storefront=${expected.label} (${storefront === 'JP' ? '¥680 / ¥4,800 + 7 日間トライアル' : '$3.99 / $29.99'})`);
-  expect(storefront, `ストアフロント判定 (${expected.label})`).toBe(storefront);
+  console.log(`[paywall] storefront=${expected.label}`);
 
   // 判定したフロントの金額セット (厳密に一致。他のフロントの表記は表示されないこと)
   const monthlyRow = screen.getByRole('button', { name: expected.monthly });
@@ -252,13 +275,11 @@ test('ペイウォール: ストアフロントを判定し、そのフロント
   await expect(monthlyRow, `月額行 (${expected.label})`).toBeEnabled();
   await expect(annualRow, `年額行 (${expected.label})`).toBeEnabled();
   await expect(annualRow, `既定で年額が選択される (${expected.label})`).toBeSelected();
-  await expect(purchaseButton, `購入ボタン (${expected.label})`).toBeVisible();
-  // 他のフロントの金額・トライアル表記が混ざっていないこと。
-  // JP は年額に 7 日間トライアルがあり購入ボタンが「7 日間無料で始める」、US はトライアルなし
-  const other = storefront === 'JP' ? PAYWALL_STOREFRONTS.US : PAYWALL_STOREFRONTS.JP;
-  await expect(screen.getByRole('button', { name: other.monthly }), '他フロントの月額表記').toBeHidden();
-  await expect(screen.getByRole('button', { name: other.annual }), '他フロントの年額表記').toBeHidden();
-  await expect(screen.getByRole('button', { name: other.purchase }), '他フロントの購入ボタン表記').toBeHidden();
+  await expect(purchaseButton, `購入ボタン (${expected.label})`).toBeEnabled();
+  await expect(screen.getByText(expected.summary), `請求の説明 (${expected.label})`).toBeVisible();
+  // 他のフロントの通貨・トライアル表記が画面のどこにも混ざっていないこと
+  // (JP は年額に 7 日間トライアルあり、US はトライアルなし)
+  await expect(screen.getByText(expected.foreign), `他フロントの表記 (${expected.label})`).toBeHidden();
 
   // 閉じる: ヘッダーの戻る → 設定画面に戻り、ペイウォールの要素が消える
   await screen.getByRole('button', { name: '戻る' }).tap();

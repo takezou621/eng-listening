@@ -6,7 +6,7 @@
  */
 import { test as base } from '@e2e-dev/mobile';
 
-export const test = base.extend<{}, { installedApp: void }>({
+export const test = base.extend<Record<never, never>, { installedApp: void }>({
   installedApp: [
     async ({ device }, use) => {
       await device.installApp();

@@ -16,7 +16,7 @@ GitHub Actions は作らない (ホステッドランナー枠の都合上、検
 | e2e | `e2e` 0.26.1 / `@e2e-dev/mobile` 0.13.1 / `ai` 7.1.1 / `@ai-sdk/openai-compatible` 3.0.100 (厳密固定。`package.json` の `^` を戻さない) |
 | iOS シミュレータ | Xcode 付属。既定の端末名は `iPhone 17 Pro` |
 | アプリ | 既存 `ios/` ワークスペースから作った **Release シミュレータビルド** (JS バンドル同梱。署名なし) |
-| モデルサーバー | `http://192.168.2.164:11434/v1` (EVO / Ollama, OpenAI 互換)。`glm-4.7-flash` が載っていること |
+| モデルサーバー | `http://192.168.2.164:11434/v1` (EVO / Ollama, OpenAI 互換、この Mac のローカル環境の固定アドレス)。`glm-4.7-flash` が載っていること |
 | GA4 | 起動引数 `-FIRAnalyticsCollectionEnabled NO` で常時無効 (`e2e.config.ts`)。実行による計測の汚れはない |
 
 環境変数で上書きできる項目 (`e2e.config.ts`):
@@ -36,7 +36,7 @@ GitHub Actions は作らない (ホステッドランナー枠の都合上、検
 ```bash
 export NVM_DIR="$HOME/.nvm"; . "$NVM_DIR/nvm.sh"; nvm use 24.22.2
 npm ci
-LANG=en_US.UTF-8 npx expo prebuild --platform ios      # ios/ 生成 + pod install
+rm -rf ios && LANG=en_US.UTF-8 npx expo prebuild --platform ios   # ios/ 生成 + pod install (残骸を残さない)
 xcodebuild build -workspace ios/app.xcworkspace -scheme app -configuration Release \
   -destination "generic/platform=iOS Simulator" -derivedDataPath /tmp/el-e2e/dd \
   ARCHS=arm64 ONLY_ACTIVE_ARCH=YES CODE_SIGNING_ALLOWED=NO
@@ -45,9 +45,13 @@ xcodebuild build -workspace ios/app.xcworkspace -scheme app -configuration Relea
 - 成功すると `/tmp/el-e2e/dd/Build/Products/Release-iphonesimulator/app.app` ができる (`** BUILD SUCCEEDED **`)
 - `app.config.ts` (プラグイン設定) やネイティブ依存を変えたら作り直す。`src/` の JS 変更も同梱バンドルに反映されるので作り直す
 - 別の場所に作った場合は `E2E_APP_PATH` を指定する
-- `pod install` はロケールがないと Ruby が落ちるため `LANG=en_US.UTF-8` を付ける (`docs/operations.md` § と同じ)
+- `.env` がないままビルドすると RevenueCat が初期化されず、ペイウォールのプラン行が無効のままになる (ストアフロント判定が `toBeEnabled` でタイムアウトして失敗する)
+- `pod install` はロケールがないと Ruby が落ちるため `LANG=en_US.UTF-8` を付ける (`docs/operations.md` §1.0.1 と同じ)
 
 ## 2. 実行する
+
+`npm run test:e2e` はテレメリを無効化した `npx e2e run`。`npx e2e` を直接使うときは初回に
+`npx e2e telemetry disable` を 1 回実行しておく (または毎回 `E2E_TELEMETRY_DISABLED=1` を付ける)。
 
 ```bash
 export NVM_DIR="$HOME/.nvm"; . "$NVM_DIR/nvm.sh"; nvm use 24.22.2
@@ -81,7 +85,9 @@ npm run test:e2e                 # = npx e2e run (3 フロー、1〜2 分)
 - 判定できない表記、ストア商品が取得できていない (プラン行が無効) 状態は失敗にする
 - 他方のフロントの表記が混ざって表示されていたら失敗にする
 - 判定結果は実行ログに `[paywall] storefront=US` の形で出る。`report.json` には assert したロケータ (金額を含む正規表現) が記録される
-- 新しいフロントで実行する場合は `PAYWALL_STOREFRONTS` に実表記を追加する (実機で確認した表記のみ。推測で足さない)
+- **US はこの Mac のシミュレータで実行・確認済み。JP は未実行**: `src/app/paywall.tsx` の表示ロジック (RevenueCat の `priceString`、`introPrice` の有無での分岐) から導いた表記にしている。JP のストアフロントで初回実行した時に失敗したら、失敗時の画面 (`screen-at-failure.txt`) の実表記に合わせて `PAYWALL_STOREFRONTS.JP` を更新する。推測で足さない
+- JP でトライアルが表示されるかはストア側のイントロオファー (`annualHasFreeTrial`) に依存する。JP でトライアル表記がない・金額が違う場合はアプリではなく ASC の商品設定を確認する
+- 新しいフロントで実行する場合は `PAYWALL_STOREFRONTS` に実表記を追加する (実表記のみ)
 - 課金価格・ペイウォール文言はアプリ側の正本 (`src/features/billing/`) のまま。テスト側のアサーションだけを変える
 
 ## 4. 失敗時の trace の読み方
@@ -101,16 +107,18 @@ npm run test:e2e                 # = npx e2e run (3 フロー、1〜2 分)
 |---|---|---|
 | `LOCATOR_NOT_FOUND` | ロール・名前が違う、画面が開いていない | 失敗時のツリーにある名前と照合する |
 | `LOCATOR_AMBIGUOUS` | 2 つ一致した | スコープを絞る / `filter` / `exact` |
-| `ASSERTION_FAILED` | 期待違い、または状態が 5 秒以内に確定しない | `Observed:` と比較、`{ timeout }` |
+| `ASSERTION_FAILED` | 期待違い、または状態が `assertionTimeout` (15 秒) 以内に確定しない | `Observed:` と比較、`{ timeout }` |
 | `STEP_TIMEOUT` / `STEP_BUDGET_EXHAUSTED` | エージェントの目的が大きい・曖昧 | 指示を畳み込む (現行は 90 秒・6 ステップ) |
 | `MODEL_PROVIDER_FAILED` | Ollama に届かない | EVO の Ollama と `glm-4.7-flash` の稼働を確認 |
 | `REPLAY_STALE` | `--strict-cache` 時にコミット済みの記録が再生できない | read-write で再実行してキャッシュを更新 |
 
 エージェントステップがタイムアウト・失敗したときは、テストが同じ導線をスクリプトで実行して先へ進む (`[agent step failed: …]` → `[lesson navigation] scripted`)。到達は `expect` で必ず確認するので、結果自体は PASS になりうるが、ログに `scripted` が出ていたらエージェント側 (モデル or 指示) の衰退シグナルとして点検する。
 
+フォールバック **しない** エラー (`[agent step fatal: …]` で即失敗、終了コード 3): `MODEL_PROVIDER_FAILED` (Ollama に届かない) / `MODEL_UNAVAILABLE` / `REPLAY_STALE` / `POLICY_DENIED`。環境が壊れたままスクリプトだけで通っても検証にならないため。
+
 ## 5. 再生キャッシュ (`.e2e/cache/`)
 
-エージェントステップの操作記録 (tap の対象など)。**コミット対象**。2 回目以降はモデルを呼ばずに記録を再生する (実行ログの `Cache 1 replayed`、`report.json` の `run.usage.modelTokens` が 0)。
+エージェントステップの操作記録 (tap の対象など)。**コミット対象** (エージェントステップが 1 箇所なのでエントリは 1 ファイル)。2 回目以降はモデルを呼ばずに記録を再生する (実行ログの `Cache 1 replayed`、`report.json` の `run.usage.modelTokens` が 0)。
 
 - 生成物 (`report.json` / `results/` / `timings.json`) は `.gitignore` で除外している
 - 一覧: `npx e2e cache ls`、全削除: `npx e2e cache clear`
@@ -125,8 +133,10 @@ npm run test:e2e                    # 2 回目: 再生できること (Cache 1 r
 git add .e2e/cache && git commit    # 更新されたエントリをコミット
 ```
 
-- アプリの画面・文言を変えたら必ず再生成する (古い記録のままでも、到達確認が通れば PASS になる)
-- ライブ動作 (モデルが本当に導線を通せるか) を確認したいときは `npx e2e run --no-cache` を 1 回
+- アプリの画面・文言 (初期おすすめレッスン・既定目標・カード文言を含む) を変えたら必ず再生成する (古い記録のままでも、到達確認が通れば PASS になる)
+- 再生成後は `ls .e2e/cache` でエントリが 1 つ (`npx e2e cache stats` で entries 1) であることを確認する。テスト名・指示文を変えると別ハッシュのファイルが増え、旧ファイルは自動削除されない
+- 節目 (リリース前・指示文変更後) には `npx e2e run --no-cache` を 1 回実行し、モデルがライブで導線を通せること (`[lesson navigation] agent`、`Cache 1 missed`) を確認する
+- キャッシュには画面のアクセシビリティ文字列がそのまま記録される。現在はホーム・レッスン画面のみで秘密は含まれないが、アカウント情報等を扱う画面へエージェントステップを広げる場合は記録内容を点検してからコミットする
 - CI (環境変数 `CI`) ではキャッシュは read-only になる
 
 ## 6. 制約
