@@ -40,62 +40,30 @@ async function resetToHome(app: App, screen: Screen): Promise<void> {
 }
 
 /**
- * フォールバックせず失敗させるエージェントエラーのコード (環境・契約のエラー)。
- * モデルサーバーに届かない・キャッシュの記録が再生できない状態でスクリプトだけで
- * 通っても検証にならないため。
- */
-const FATAL_AGENT_ERROR_CODES = new Set([
-  'MODEL_PROVIDER_FAILED',
-  'MODEL_UNAVAILABLE',
-  'REPLAY_STALE',
-  'POLICY_DENIED',
-]);
-
-/**
- * フォールバックせず失敗させる (環境・エンジン起因の) エラーかどうか。
- * agent.act だけでなく goal / scripted の expect がエンジン断 (ENGINE_FAILURE 等、
- * category = infrastructure) を投げることもあるため、AgentError に限らず category で判定する。
- * 通常の goal 未達 (アサーション失敗 = category test) はフォールバックの対象。
+ * フォールバックせず失敗させる (環境・エンジン・設定起因の) エラーかどうか。
+ * フォールバックしてよいのは agent.act や goal (expect) の通常の失敗 (category = test:
+ * タイムアウト・予算切れ・アサーション失敗) のみ。モデルサーバーに届かない・エンジン断
+ * (ENGINE_FAILURE) などの状態でスクリプトだけで通っても検証にならないため、
+ * category が test 以外はすべて (AgentError かどうかを問わず) 失敗させる。
  */
 function isFatalError(error: unknown): string | null {
   if (!isE2EError(error)) return null;
-  if (error.category === 'infrastructure') return error.code;
-  if (isAgentError(error) && FATAL_AGENT_ERROR_CODES.has(error.code)) return error.code;
-  return null;
+  return error.category === 'test' ? null : error.code;
 }
 
-type ButtonLocator = ReturnType<Screen['getByRole']>;
-
 /**
- * いずれかのロケータが表示されるまで待ち、表示されたものを返す (どれも出なければ null)。
+ * ロケータが timeout 内に表示されたかどうか。表示されなかった場合 (LOCATOR_NOT_FOUND /
+ * 待ち時間切れ = category test) は false を返し、それ以外のエラーはそのまま投げる。
  * isVisible() は待機しないため、画面遷移中の状態判定にはこれを使う。
  */
-async function waitForAnyVisible(
-  locators: readonly ButtonLocator[],
-  timeout: number,
-  message: string
-): Promise<ButtonLocator | null> {
-  let found: ButtonLocator | null = null;
+async function visibleWithin(locator: ReturnType<Screen['getByRole']>, timeout: number): Promise<boolean> {
   try {
-    await expect
-      .poll(
-        async () => {
-          found = null;
-          for (const locator of locators) {
-            if (await locator.isVisible()) {
-              found = locator;
-              return true;
-            }
-          }
-          return false;
-        },
-        { timeout, message }
-      )
-      .toBe(true);
-  } catch {
-    return null;
+    await locator.waitFor({ timeout });
+    return true;
+  } catch (error) {
+    if (isFatalError(error) !== null) throw error;
+    return false;
   }
-  return found;
 }
 
 /** ログ用にエラーの本文だけを取り出す */
@@ -203,21 +171,15 @@ test(
       },
       async () => {
         // isVisible() は待機しないので、遷移中に false を読んでやり直さないよう
-        // 表示されるまで待ってから状態を判定する
-        const lessonControl = await waitForAnyVisible(
-          [pauseButton, playButton],
-          10_000,
-          'レッスン画面 (再生 / 一時停止ボタン) かホーム (今日の1本) が表示されること'
-        );
-        if (lessonControl === pauseButton) return; // 既に再生中
-        if (lessonControl !== playButton) {
+        // レッスン画面のボタンが表示されるまで待ってから状態を判定する
+        // (再生ボタンと一時停止ボタンは排他なので or() は多重一致しない)
+        if (await visibleWithin(pauseButton.or(playButton), 5_000)) {
+          if (await pauseButton.isVisible()) return; // 既に再生中 (直前の待機で画面は安定済み)
+        } else {
           // レッスン画面ではない → ホームか別画面かを確認してからカードを開く
-          const card = await waitForAnyVisible(
-            [todayCard],
-            5_000,
-            'ホーム (今日の1本) が表示されること'
-          );
-          if (card === null) await resetToHome(app, screen); // 別画面なら初回状態からやり直す
+          if (!(await visibleWithin(todayCard, 5_000))) {
+            await resetToHome(app, screen); // 別画面なら初回状態からやり直す
+          }
           await todayCard.tap();
         }
         await playButton.tap(); // レッスン画面の描画待ちは tap の自動待機に任せる
