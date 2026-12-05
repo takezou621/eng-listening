@@ -123,7 +123,8 @@ test('レッスン開始: ホームからレッスンを開き、再生してプ
   // カラオケ風表示 (聞くモード): 単語単位のステージと凡例が並ぶ
   await expect(screen.getByLabel('聞くモード')).toBeSelected();
   await expect(screen.getByRole('button', { name: '音変化の凡例を開く' })).toBeVisible();
-  await expect(screen.getByText(/^文 1 \/ \d+$/)).toBeVisible();
+  // 再生中は文が進むため、文番号は固定しない
+  await expect(screen.getByText(/^文 \d+ \/ \d+$/)).toBeVisible();
 
   // 速度変更: 再生速度ボタン → シートで 0.85x → ボタン表記が変わる
   await screen.getByRole('button', { name: /^再生速度と区間リピート（現在: / }).tap();
@@ -161,13 +162,9 @@ test('ペイウォール: 月額 ¥680 / 年額 ¥4,800・7 日間トライア�
   // 価格とトライアル表記。ストア (RevenueCat) から取得した実価格で表示されるため、
   // 端末のストアフロント (通貨・イントロオファー) が異なると失敗する。
   // 閉じる導線も確認できるよう soft にする (失敗はテスト末尾で集計される)。
-  expect
-    .soft(screen.getByText(/^月額 ¥680/), '月額 ¥680 の表示')
-    .toBeVisible();
-  expect
-    .soft(screen.getByText(/^年額 ¥4,800/), '年額 ¥4,800 の表示')
-    .toBeVisible();
-  expect.soft(screen.getByText(/7 ?日間/), '7 日間トライアルの表示').toBeVisible();
+  await expect.soft(screen.getByText(/^月額 ¥680/), '月額 ¥680 の表示').toBeVisible();
+  await expect.soft(screen.getByText(/^年額 ¥4,800/), '年額 ¥4,800 の表示').toBeVisible();
+  await expect.soft(screen.getByText(/7 ?日間/), '7 日間トライアルの表示').toBeVisible();
 
   // 閉じる: ヘッダーの戻る → 設定画面に戻り、ペイウォールの要素が消える
   await screen.getByRole('button', { name: '戻る' }).tap();
