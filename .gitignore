@@ -54,3 +54,6 @@ __pycache__/
 # 生成物 (expo prebuild の Watch アイコン / asc-submit のローカル実行ジャーナル)
 /targets/watch/Assets.xcassets/
 /.asc-submit/
+
+# e2e パイロット: 実行結果・レポート・再実行キャッシュ (ローカルのみ)
+/.e2e/
