@@ -55,14 +55,15 @@ function readOptionalPlistKey(
   if (result.status === 0) {
     return result.stdout.trim();
   }
-  const stderr = result.stderr.trim();
-  if (/Could not extract value/.test(stderr)) {
-    return undefined; // キー不在
-  }
+  // 起動に失敗した場合 (非 macOS で plutil が無い等) は stderr が無いので先に判定する
   if (result.error) {
     throw new Error(result.error.message);
   }
-  throw new Error(stderr);
+  const stderr = (result.stderr ?? '').trim();
+  if (/Could not extract value/.test(stderr)) {
+    return undefined; // キー不在
+  }
+  throw new Error(stderr || `plutil が終了コード ${result.status ?? '不明'} で失敗しました`);
 }
 
 /**

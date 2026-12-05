@@ -19,7 +19,7 @@ OUT=${2:?出力先 .app を指定してください}
 # 末尾スラッシュをすべて除き、実パスで比較する (/tmp は /private/tmp へのシンボリックリンク)
 while [ "$SRC" != "/" ] && [ "${SRC%/}" != "$SRC" ]; do SRC=${SRC%/}; done
 while [ "$OUT" != "/" ] && [ "${OUT%/}" != "$OUT" ]; do OUT=${OUT%/}; done
-SRC_REAL=$(cd "$SRC" 2>/dev/null && pwd -P) || {
+SRC_REAL=$(cd -- "$SRC" 2>/dev/null && pwd -P) || {
   echo "元の .app が見つかりません: $SRC" >&2
   exit 1
 }
@@ -27,7 +27,7 @@ SRC_REAL=$(cd "$SRC" 2>/dev/null && pwd -P) || {
   echo "元の .app に Info.plist がありません: $SRC" >&2
   exit 1
 }
-case "$(basename "$OUT")" in
+case "$(basename -- "$OUT")" in
   *.app) ;;
   *)
     echo "出力先は .app で終わるパスにしてください: $OUT" >&2
@@ -40,17 +40,38 @@ resolve_dir() {
   local dir="$1"
   local rel=""
   while [ ! -d "$dir" ]; do
-    rel="/$(basename "$dir")$rel"
+    rel="/$(basename -- "$dir")$rel"
     local parent
-    parent=$(dirname "$dir")
+    parent=$(dirname -- "$dir")
     [ "$parent" = "$dir" ] && break
     dir="$parent"
   done
   local base_real
-  base_real=$(cd "$dir" && pwd -P) || exit 1
-  printf '%s%s\n' "${base_real%/}" "$rel"
+  base_real=$(cd -- "$dir" && pwd -P) || exit 1
+  # 未存在部分に含まれる "." / ".." を文字列で畳む (畳まないと同一/親子判定をすり抜ける)
+  local raw="${base_real}${rel}"
+  local -a raw_parts=() parts=()
+  IFS=/ read -r -a raw_parts <<< "$raw"
+  local seg
+  for seg in "${raw_parts[@]}"; do
+    case "$seg" in
+      "" | ".") continue ;;
+      "..")
+        if [ "${#parts[@]}" -gt 0 ]; then
+          unset "parts[$((${#parts[@]} - 1))]"
+        fi
+        ;;
+      *) parts+=("$seg") ;;
+    esac
+  done
+  if [ "${#parts[@]}" -eq 0 ]; then
+    printf '/\n'
+  else
+    printf '/%s' "${parts[@]}"
+    printf '\n'
+  fi
 }
-OUT_REAL="$(resolve_dir "$(dirname "$OUT")")/$(basename "$OUT")"
+OUT_REAL="$(resolve_dir "$(dirname -- "$OUT")")/$(basename -- "$OUT")"
 if [ "$SRC_REAL" = "$OUT_REAL" ] || [ "$SRC" -ef "$OUT" ]; then
   echo "出力先は元の .app と同じです: $OUT" >&2
   exit 1
@@ -69,7 +90,7 @@ esac
 PLIST_BUDDY=/usr/libexec/PlistBuddy
 WORK=$(mktemp -d)
 trap 'rm -rf "${WORK:?}"' EXIT
-STAGING="$WORK/$(basename "$OUT")"
+STAGING="$WORK/$(basename -- "$OUT")"
 
 cp -Rc "$SRC_REAL" "$STAGING"
 # 既存キーがあっても上書きできるよう、一旦削除してから追加する
@@ -84,7 +105,7 @@ if [ -d "$STAGING/_CodeSignature" ]; then
     "$STAGING" >/dev/null
 fi
 
-mkdir -p "$(dirname "$OUT")"
+mkdir -p -- "$(dirname -- "$OUT")"
 rm -rf "${OUT:?}"
 mv "$STAGING" "$OUT"
 
