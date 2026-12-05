@@ -8,7 +8,8 @@
  *   スクリプトで実行して先へ進む (止まらない)。
  * - agent.assert は使わない。確認はすべて expect で行う。
  * - エージェントのモデルは e2e.config.ts のローカル Ollama (glm-4.7-flash) のみ。
- * - GA4 は起動引数 -FIRAnalyticsCollectionEnabled NO で無効化 (e2e.config.ts)。
+ * - GA4 は Info.plist を書き換えた .app で無効化 (scripts/e2e/make-ga4off-app.sh。
+ *   e2e.config.ts がビルドを検査して保証する。起動引数では無効化できない)。
  */
 import { isAgentError, type Agent, type App, type Screen } from 'e2e';
 import { expect, test } from './fixtures';
