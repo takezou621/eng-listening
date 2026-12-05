@@ -50,7 +50,7 @@ xcodebuild build -workspace ios/app.xcworkspace -scheme app -configuration Relea
 
 ## 2. 実行する
 
-`npm run test:e2e` はテレメリを無効化した `npx e2e run`。`npx e2e` を直接使うときは初回に
+`npm run test:e2e` はテレメトリを無効化した `npx e2e run`。`npx e2e` を直接使うときは初回に
 `npx e2e telemetry disable` を 1 回実行しておく (または毎回 `E2E_TELEMETRY_DISABLED=1` を付ける)。
 
 ```bash
@@ -114,7 +114,7 @@ npm run test:e2e                 # = npx e2e run (3 フロー、1〜2 分)
 
 エージェントステップがタイムアウト・失敗したときは、テストが同じ導線をスクリプトで実行して先へ進む (`[agent step failed: …]` → `[lesson navigation] scripted`)。到達は `expect` で必ず確認するので、結果自体は PASS になりうるが、ログに `scripted` が出ていたらエージェント側 (モデル or 指示) の衰退シグナルとして点検する。
 
-フォールバック **しない** エラー (`[agent step fatal: …]` で即失敗、終了コード 3): `MODEL_PROVIDER_FAILED` (Ollama に届かない) / `MODEL_UNAVAILABLE` / `REPLAY_STALE` / `POLICY_DENIED`。環境が壊れたままスクリプトだけで通っても検証にならないため。
+フォールバック **しない** エラー (`[agent step fatal: …]` で即失敗): `MODEL_PROVIDER_FAILED` (Ollama に届かない。終了コード 3) / `MODEL_UNAVAILABLE` / `REPLAY_STALE` / `POLICY_DENIED` (終了コード 2) / `ENVIRONMENT_UNAVAILABLE` / `APP_UNREACHABLE` / `CANCELLED`。環境が壊れたままスクリプトだけで通っても検証にならないため。
 
 ## 5. 再生キャッシュ (`.e2e/cache/`)
 

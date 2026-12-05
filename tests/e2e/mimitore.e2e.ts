@@ -47,6 +47,9 @@ const FATAL_AGENT_ERROR_CODES = new Set([
   'MODEL_UNAVAILABLE',
   'REPLAY_STALE',
   'POLICY_DENIED',
+  'ENVIRONMENT_UNAVAILABLE',
+  'APP_UNREACHABLE',
+  'CANCELLED',
 ]);
 
 /** ログ用にエラーの本文だけを取り出す */
@@ -241,7 +244,7 @@ type Storefront = keyof typeof PAYWALL_STOREFRONTS;
  */
 async function detectStorefront(screen: Screen): Promise<Storefront> {
   // 通貨記号で絞らない (未対応のフロントでも 20 秒待たず実表記付きで失敗させる)
-  const monthlyRow = screen.getByRole('button', { name: /^月額 [^,]+, / });
+  const monthlyRow = screen.getByRole('button', { name: /^月額 .+, / });
   await monthlyRow.waitFor({ timeout: 20_000 });
   await expect(monthlyRow).toBeEnabled({ timeout: 20_000 });
   const text = await monthlyRow.textContent();
@@ -279,7 +282,7 @@ test('ペイウォール: ストアフロントを判定し、そのフロント
   await expect(screen.getByText(expected.summary), `請求の説明 (${expected.label})`).toBeVisible();
   // 他のフロントの通貨・トライアル表記が画面のどこにも混ざっていないこと
   // (JP は年額に 7 日間トライアルあり、US はトライアルなし)
-  await expect(screen.getByText(expected.foreign), `他フロントの表記 (${expected.label})`).toBeHidden();
+  await expect(screen.getByText(expected.foreign), `他フロントの表記 (${expected.label})`).toHaveCount(0);
 
   // 閉じる: ヘッダーの戻る → 設定画面に戻り、ペイウォールの要素が消える
   await screen.getByRole('button', { name: '戻る' }).tap();
