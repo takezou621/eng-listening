@@ -200,7 +200,7 @@ test(
     // 音声は約 36 秒と短く再生が自動停止するため、再生中の確認はここまでで終え、
     // 速度変更は停止状態で確認する。
     // ループ条件の isVisible() は即時判定でよい: 直前の waitFor / expect で停止を確認済みか、
-    // 直後に playButton.waitFor(3 秒) で待っているため
+    // ループ内で visibleWithin(playButton, 3 秒) により停止を待っているため
     for (let attempt = 1; attempt <= 3 && !(await playButton.isVisible()); attempt += 1) {
       try {
         await pauseButton.tap();
