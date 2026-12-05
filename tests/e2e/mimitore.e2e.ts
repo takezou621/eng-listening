@@ -38,6 +38,11 @@ async function resetToHome(app: App, screen: Screen): Promise<void> {
   await expect(screen.getByRole('button', { name: TODAY_CARD })).toBeVisible();
 }
 
+/** ログ用にエラーの本文だけを取り出す */
+function describeError(error: unknown): string {
+  return error instanceof Error ? error.message : String(error);
+}
+
 /**
  * エージェントステップを 1 回だけ試し、失敗 (タイムアウト含む) なら同じ導線を
  * スクリプトで実行して先へ進める。到達は goal (expect) で必ず確認する。
@@ -50,7 +55,6 @@ async function actOrFallback(
   goal: () => Promise<void>,
   scripted: () => Promise<void>
 ): Promise<'agent' | 'scripted'> {
-  const describe = (error: unknown) => (error instanceof Error ? error.message : String(error));
   let actCompleted = false;
   try {
     await agent.act(instruction, { timeout: 90_000, maxSteps: 6, maxModelCalls: 12 });
@@ -64,13 +68,13 @@ async function actOrFallback(
       : isAgentError(error)
         ? error.code
         : 'UNKNOWN';
-    console.log(`[agent step failed: ${code}] ${describe(error)}\n→ 残りの導線をスクリプトで実行する`);
+    console.log(`[agent step failed: ${code}] ${describeError(error)}\n→ 残りの導線をスクリプトで実行する`);
     try {
       await scripted();
       await goal();
     } catch (fallbackError) {
       // フォールバック失敗の原因が agent 側のエラーで上書きされないようにする
-      console.log(`[scripted fallback failed after ${code}] ${describe(fallbackError)}`);
+      console.log(`[scripted fallback failed after ${code}] ${describeError(fallbackError)}`);
       throw fallbackError;
     }
     return 'scripted';
@@ -159,13 +163,14 @@ test(
     for (let attempt = 1; attempt <= 3 && !(await playButton.isVisible()); attempt += 1) {
       try {
         await pauseButton.tap();
-      } catch {
+      } catch (error) {
+        console.log(`[pause attempt ${attempt}] tap failed: ${describeError(error)}`);
         continue; // タップ自体が失敗したら次の試行で再タップする
       }
       try {
         await playButton.waitFor({ timeout: 3_000 });
       } catch {
-        // まだ停止していなければ次の試行で再度タップする
+        console.log(`[pause attempt ${attempt}] still playing, retrying tap`);
       }
     }
     await expect(playButton).toBeVisible();
