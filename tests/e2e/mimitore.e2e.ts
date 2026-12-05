@@ -22,6 +22,8 @@ const PAYWALL_TITLE = 'プレミアムに切り替える';
 const SETTINGS_TAB = /^設定, tab/;
 const PREMIUM_ROW = /^プレミアムについて/;
 const DIAGNOSTIC_QUESTIONS = 8;
+/** 画面遷移が収まるのを待つ時間 (フォールバック時の状態判定) */
+const SETTLE_TIMEOUT = 5_000;
 /** 設問画面で選択肢以外のボタン (選択肢の文言は問ごとに変わるため、除外で特定する) */
 const NON_CHOICE_BUTTON =
   /^(音声を再生する|音声を再生中|もう一度再生する|スキップしてライブラリへ|次の問題へ|結果を見る)$/;
@@ -45,24 +47,25 @@ async function resetToHome(app: App, screen: Screen): Promise<void> {
  * タイムアウト・予算切れ・アサーション失敗) のみ。モデルサーバーに届かない・エンジン断
  * (ENGINE_FAILURE) などの状態でスクリプトだけで通っても検証にならないため、
  * category が test 以外はすべて (AgentError かどうかを問わず) 失敗させる。
+ * テスト全体の期限切れ (TEST_TIMEOUT) も同様にフォールバックの対象にしない。
  */
 function isFatalError(error: unknown): string | null {
   if (!isE2EError(error)) return null;
-  return error.category === 'test' ? null : error.code;
+  return error.category === 'test' && error.code !== 'TEST_TIMEOUT' ? null : error.code;
 }
 
 /**
- * ロケータが timeout 内に表示されたかどうか。表示されなかった場合 (LOCATOR_NOT_FOUND /
- * 待ち時間切れ = category test) は false を返し、それ以外のエラーはそのまま投げる。
- * isVisible() は待機しないため、画面遷移中の状態判定にはこれを使う。
+ * ロケータが timeout 内に表示されたかどうか。待ち時間切れで表示されなかった場合
+ * (LOCATOR_NOT_FOUND) だけ false を返し、それ以外のエラー (多重一致・致命エラー等) は
+ * そのまま投げる。isVisible() は待機しないため、画面遷移中の状態判定にはこれを使う。
  */
 async function visibleWithin(locator: ReturnType<Screen['getByRole']>, timeout: number): Promise<boolean> {
   try {
     await locator.waitFor({ timeout });
     return true;
   } catch (error) {
-    if (isFatalError(error) !== null) throw error;
-    return false;
+    if (isE2EError(error) && error.code === 'LOCATOR_NOT_FOUND') return false;
+    throw error;
   }
 }
 
@@ -159,7 +162,7 @@ test(
     // 導線 (ホーム → 今日の1本 → 再生開始) のみエージェントに任せる (スイート唯一のエージェントステップ)。
     // 失敗したら、その時点の画面から残りをスクリプトで実行する。
     const playButton = screen.getByRole('button', { name: '再生', exact: true });
-    const pauseButton = screen.getByRole('button', { name: '一時停止' });
+    const pauseButton = screen.getByRole('button', { name: '一時停止', exact: true });
     const todayCard = screen.getByRole('button', { name: TODAY_CARD });
     const how = await actOrFallback(
       agent,
@@ -173,11 +176,11 @@ test(
         // isVisible() は待機しないので、遷移中に false を読んでやり直さないよう
         // レッスン画面のボタンが表示されるまで待ってから状態を判定する
         // (再生ボタンと一時停止ボタンは排他なので or() は多重一致しない)
-        if (await visibleWithin(pauseButton.or(playButton), 5_000)) {
+        if (await visibleWithin(pauseButton.or(playButton), SETTLE_TIMEOUT)) {
           if (await pauseButton.isVisible()) return; // 既に再生中 (直前の待機で画面は安定済み)
         } else {
           // レッスン画面ではない → ホームか別画面かを確認してからカードを開く
-          if (!(await visibleWithin(todayCard, 5_000))) {
+          if (!(await visibleWithin(todayCard, SETTLE_TIMEOUT))) {
             await resetToHome(app, screen); // 別画面なら初回状態からやり直す
           }
           await todayCard.tap();
