@@ -10,7 +10,7 @@
  * - エージェントのモデルは e2e.config.ts のローカル Ollama (glm-4.7-flash) のみ。
  * - GA4 は起動引数 -FIRAnalyticsCollectionEnabled NO で無効化 (e2e.config.ts)。
  */
-import { isAgentError, type Agent, type App, type Screen } from 'e2e';
+import type { Agent, App, Screen } from 'e2e';
 import { isE2EError } from 'e2e/runner';
 import { expect, test } from './fixtures';
 
@@ -46,11 +46,13 @@ async function resetToHome(app: App, screen: Screen): Promise<void> {
  * フォールバックしてよいのは agent.act や goal (expect) の通常の失敗 (category = test:
  * タイムアウト・予算切れ・アサーション失敗) のみ。モデルサーバーに届かない・エンジン断
  * (ENGINE_FAILURE) などの状態でスクリプトだけで通っても検証にならないため、
- * category が test 以外はすべて (AgentError かどうかを問わず) 失敗させる。
- * テスト全体の期限切れ (TEST_TIMEOUT) も同様にフォールバックの対象にしない。
+ * 「テスト本体の失敗」(category = test) と明示された E2EError だけをフォールバックの対象にし、
+ * それ以外はすべて (category が test 以外のもの、テスト全体の期限切れ TEST_TIMEOUT、
+ * E2EError ではない未知のエラー) を失敗させる (fail-closed)。
+ * 返り値は致命エラーの場合にログ用のラベル、フォールバック可能な場合に null。
  */
 function isFatalError(error: unknown): string | null {
-  if (!isE2EError(error)) return null;
+  if (!isE2EError(error)) return `UNKNOWN (${error instanceof Error ? error.name : typeof error})`;
   return error.category === 'test' && error.code !== 'TEST_TIMEOUT' ? null : error.code;
 }
 
@@ -99,14 +101,8 @@ async function actOrFallback(
       throw error;
     }
     // agent.act 自体の失敗か、act が完了判定しても goal に達していなかったかを区別して残す
-    let code: string;
-    if (actCompleted) {
-      code = 'GOAL_NOT_MET';
-    } else if (isAgentError(error)) {
-      code = error.code;
-    } else {
-      code = 'UNKNOWN';
-    }
+    // (ここに来るのは category = test の E2EError のみ)
+    const code = actCompleted ? 'GOAL_NOT_MET' : isE2EError(error) ? error.code : 'UNKNOWN';
     console.log(`[agent step failed: ${code}] ${describeError(error)}\n→ 残りの導線をスクリプトで実行する`);
     try {
       await scripted();
@@ -209,14 +205,13 @@ test(
       try {
         await pauseButton.tap();
       } catch (error) {
+        // 再試行するのはテスト本体の失敗のみ。致命・未知のエラーはここで失敗させる
+        if (isFatalError(error) !== null) throw error;
         console.log(`[pause attempt ${attempt}] tap failed: ${describeError(error)}`);
         continue; // タップ自体が失敗したら次の試行で再タップする
       }
-      try {
-        await playButton.waitFor({ timeout: 3_000 });
-      } catch {
-        console.log(`[pause attempt ${attempt}] still playing, retrying tap`);
-      }
+      if (await visibleWithin(playButton, 3_000)) break; // 停止した
+      console.log(`[pause attempt ${attempt}] still playing, retrying tap`);
     }
     await expect(playButton).toBeVisible();
 
