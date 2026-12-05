@@ -19,5 +19,15 @@
   ],
   // e2e パイロット (tests/e2e, e2e.config.ts) は Node 型が必要なため別設定で検査する
   // (tsconfig.e2e.json。npm run typecheck が両方を実行する)。アプリ本体に Node 型を漏らさない。
-  "exclude": ["tests", "e2e.config.ts", ".e2e"]
+  "exclude": [
+    "node_modules",
+    "babel.config.js",
+    "metro.config.js",
+    "jest.config.js",
+    "android",
+    "ios",
+    "tests",
+    "e2e.config.ts",
+    ".e2e"
+  ]
 }

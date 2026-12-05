@@ -64,11 +64,14 @@ async function actOrFallback(
     return 'agent';
   } catch (error) {
     // agent.act 自体の失敗か、act が完了判定しても goal に達していなかったかを区別して残す
-    const code = actCompleted
-      ? 'GOAL_NOT_MET'
-      : isAgentError(error)
-        ? error.code
-        : 'UNKNOWN';
+    let code: string;
+    if (actCompleted) {
+      code = 'GOAL_NOT_MET';
+    } else if (isAgentError(error)) {
+      code = error.code;
+    } else {
+      code = 'UNKNOWN';
+    }
     console.log(`[agent step failed: ${code}] ${describeError(error)}\n→ 残りの導線をスクリプトで実行する`);
     try {
       await scripted();

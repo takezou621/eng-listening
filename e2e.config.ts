@@ -1,4 +1,3 @@
-/// <reference types="node" />
 /**
  * e2e (e2e-inc/e2e) パイロット設定 (spike/e2e-pilot)。
  *
@@ -7,7 +6,8 @@
  *   従量課金 API は使わない (失敗時は止めて報告する)。
  * - テレメトリは opt-out (npx e2e telemetry disable / E2E_TELEMETRY_DISABLED=1)。
  */
-import { execFileSync } from 'child_process';
+import { spawnSync } from 'child_process';
+import { existsSync } from 'fs';
 import { join, resolve } from 'path';
 import { createOpenAICompatible } from '@ai-sdk/openai-compatible';
 import { mobile } from '@e2e-dev/mobile';
@@ -40,13 +40,29 @@ const APP_PATH = resolve(
 /**
  * Info.plist の 1 キーを文字列として読む (raw)。JSON 変換は Data 型を含む
  * Info.plist で失敗するため使わない。真偽値は "true" / "false" の文字列で返る。
+ * キーが無ければ undefined、型が違えばエラー。
  */
-function readPlistKey(appPath: string, key: string): string {
-  return execFileSync(
+function readOptionalPlistKey(
+  appPath: string,
+  key: string,
+  expectType: 'bool' | 'string'
+): string | undefined {
+  const result = spawnSync(
     '/usr/bin/plutil',
-    ['-extract', key, 'raw', '-o', '-', join(appPath, 'Info.plist')],
-    { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }
-  ).trim();
+    ['-extract', key, 'raw', '-expect', expectType, '-o', '-', join(appPath, 'Info.plist')],
+    { encoding: 'utf8' }
+  );
+  if (result.status === 0) {
+    return result.stdout.trim();
+  }
+  const stderr = result.stderr.trim();
+  if (/Could not extract value/.test(stderr)) {
+    return undefined; // キー不在
+  }
+  if (result.error) {
+    throw new Error(result.error.message);
+  }
+  throw new Error(stderr);
 }
 
 /**
@@ -58,34 +74,20 @@ function readPlistKey(appPath: string, key: string): string {
  *   (別アプリの .app を渡して、端末に残った GA4 有効ビルドが起動するのを防ぐ)。
  */
 function assertGa4Disabled(appPath: string): void {
-  let infoPlistKey: (key: string) => string;
-  try {
-    execFileSync('/usr/bin/plutil', ['-lint', join(appPath, 'Info.plist')], {
-      encoding: 'utf8',
-      stdio: ['ignore', 'pipe', 'pipe'],
-    });
-    infoPlistKey = (key) => readPlistKey(appPath, key);
-  } catch (error) {
+  if (!existsSync(join(appPath, 'Info.plist'))) {
     throw new Error(
-      `e2e: .app の Info.plist を読めません: ${appPath} ` +
-        `(scripts/e2e/make-ga4off-app.sh で作成してください): ${describeError(error)}`
+      `e2e: .app が見つかりません: ${appPath} (scripts/e2e/make-ga4off-app.sh で作成してください)`
     );
   }
-  if (infoPlistKey('CFBundleIdentifier') !== BUNDLE_ID) {
+  const bundleId = readOptionalPlistKey(appPath, 'CFBundleIdentifier', 'string');
+  if (bundleId !== BUNDLE_ID) {
     throw new Error(
-      `e2e: .app の CFBundleIdentifier が ${BUNDLE_ID} ではありません: ${appPath}`
+      `e2e: .app の CFBundleIdentifier が ${BUNDLE_ID} ではありません: ${appPath} (${bundleId ?? '不明'})`
     );
   }
-  let disabled: boolean;
-  try {
-    disabled =
-      infoPlistKey('FIREBASE_ANALYTICS_COLLECTION_ENABLED') === 'false' ||
-      infoPlistKey('FIREBASE_ANALYTICS_COLLECTION_DEACTIVATED') === 'true';
-  } catch (error) {
-    throw new Error(
-      `e2e: .app の Info.plist キーを読めません: ${appPath}: ${describeError(error)}`
-    );
-  }
+  const disabled =
+    readOptionalPlistKey(appPath, 'FIREBASE_ANALYTICS_COLLECTION_ENABLED', 'bool') === 'false' ||
+    readOptionalPlistKey(appPath, 'FIREBASE_ANALYTICS_COLLECTION_DEACTIVATED', 'bool') === 'true';
   if (!disabled) {
     throw new Error(
       `e2e: GA4 収集が無効化されていない .app です: ${appPath}。` +
@@ -94,11 +96,14 @@ function assertGa4Disabled(appPath: string): void {
   }
 }
 
-function describeError(error: unknown): string {
-  return error instanceof Error ? error.message.split('\n').slice(-3).join(' ') : String(error);
+try {
+  assertGa4Disabled(APP_PATH);
+} catch (error) {
+  // macOS 以外 (plutil が無い) なども、原因が分かるメッセージに整えて伝える
+  throw new Error(
+    `e2e.config: GA4 無効化ガードに失敗しました (macOS と E2E_APP_PATH の .app が必要です): ${error instanceof Error ? error.message : String(error)}`
+  );
 }
-
-assertGa4Disabled(APP_PATH);
 
 /** シミュレータ名 (既定はこの Mac の Xcode 環境にある端末)。環境変数で上書きできる */
 const IOS_DEVICE = process.env.E2E_IOS_DEVICE ?? 'iPhone 17 Pro';

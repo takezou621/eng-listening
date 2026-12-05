@@ -2,6 +2,8 @@
   // e2e パイロット用の型検査設定 (tests/e2e と e2e.config.ts)。アプリ本体は tsconfig.json。
   "extends": "./tsconfig.json",
   "compilerOptions": {
+    // Node 型は推移的依存の @types/node を使う (ロックファイルの差分を最小化するため
+    // 直接依存にはせず。本採用時は devDependencies に明記する)
     "types": ["node"]
   },
   "exclude": [],
