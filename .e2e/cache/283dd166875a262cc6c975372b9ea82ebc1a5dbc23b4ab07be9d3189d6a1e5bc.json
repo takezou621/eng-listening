@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-05T08:24:17.016Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"今日の1本: ホテルでチェックインする。今日の目標は 0 分 / 3 分\"",
+        "target": {
+          "role": "button",
+          "name": "今日の1本: ホテルでチェックインする。今日の目標は 0 分 / 3 分"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"再生\"",
+        "target": {
+          "role": "button",
+          "name": "再生"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "tests/e2e/mimitore.e2e.ts::%E3%83%AC%E3%83%83%E3%82%B9%E3%83%B3%E9%96%8B%E5%A7%8B%3A%20%E3%83%9B%E3%83%BC%E3%83%A0%E3%81%8B%E3%82%89%E3%83%AC%E3%83%83%E3%82%B9%E3%83%B3%E3%82%92%E9%96%8B%E3%81%8D%E3%80%81%E5%86%8D%E7%94%9F%E3%81%97%E3%81%A6%E3%83%97%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC%20UI%20%E3%82…",
+      "targetId": "ios",
+      "instructionDigest": "1209792665bf4c0d82c0ab23191037b07630b7000625e7f83be5b0bb5e017706",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default",
+      "identityDigest": "4c171a760e71a8287d4865b4e63abd67fe4708af777a1382141accfa2f7644f5"
+    },
+    "recordedBy": {
+      "provider": "ollama.chat",
+      "model": "glm-4.7-flash"
+    },
+    "summary": "「今日の1本」カード（ホテルでチェックインする）をタップしてレッスンを開き、再生ボタン「再生」をタップした結果、プレイヤーが再生中になり、ボタンが「一時停止」に変わったことを確認しました。",
+    "startPath": "com.takezou.englistening",
+    "endPath": "com.takezou.englistening / ホテルでチェックインする",
+    "endAnchors": [
+      {
+        "role": "button",
+        "name": "戻る",
+        "testId": "BackButton"
+      },
+      {
+        "role": "text",
+        "name": "ホテルでチェックインする"
+      },
+      {
+        "role": "other",
+        "name": "聞くモード",
+        "states": [
+          "selected"
+        ]
+      },
+      {
+        "role": "other",
+        "name": "読むモード"
+      },
+      {
+        "role": "other",
+        "name": "話すモード"
+      },
+      {
+        "role": "other",
+        "name": "スクリプトモード"
+      },
+      {
+        "role": "button",
+        "name": "今日のキーフレーズ: Could you（口蓋化）の解説を開く"
+      },
+      {
+        "role": "button",
+        "name": "音変化の凡例を開く"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "button",
+        "name": "連続学習 0 日、進捗画面を開く"
+      },
+      {
+        "role": "button",
+        "name": "今日の1本: ホテルでチェックインする。今日の目標は 0 分 / 3 分"
+      },
+      {
+        "role": "button",
+        "name": "あなた向けカリキュラムを見る"
+      },
+      {
+        "role": "button",
+        "name": "すべて",
+        "states": [
+          "selected"
+        ]
+      },
+      {
+        "role": "button",
+        "name": "★ お気に入り"
+      },
+      {
+        "role": "button",
+        "name": "会話"
+      },
+      {
+        "role": "button",
+        "name": "モノローグ"
+      },
+      {
+        "role": "other",
+        "name": "Vertical scroll bar, 1 page",
+        "value": "0%"
+      }
+    ],
+    "endWaitMs": 15960,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "69c3ca6c5feecd3b25386dae28064f1c20f18e84434de9357b20c40de92e63bc",
+      "platform": "ios",
+      "engineName": "mobile",
+      "engineSpiVersion": 1,
+      "appIdentity": "1ad5468fdb93622a64800c74113d5a3b4284a31af255f70eb458a90911ced213",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}
