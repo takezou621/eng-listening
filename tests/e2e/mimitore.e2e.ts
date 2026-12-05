@@ -191,7 +191,7 @@ test(
     console.log(`[lesson navigation] ${how}`);
 
     // 再生中: 再生ボタンが「一時停止」になり、再生位置 (0:00 / 0:36 形式) が現れる
-    await expect(screen.getByRole('button', { name: '一時停止' })).toBeVisible();
+    await expect(pauseButton).toBeVisible();
     await expect(screen.getByLabel('再生位置')).toBeVisible();
 
     // カラオケ風表示 (聞くモード): 単語単位のステージと凡例が並ぶ
