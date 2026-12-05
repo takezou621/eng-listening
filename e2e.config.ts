@@ -63,7 +63,7 @@ function readOptionalPlistKey(
   if (/Could not extract value/.test(stderr)) {
     return undefined; // キー不在
   }
-  throw new Error(stderr || `plutil が終了コード ${result.status ?? '不明'} で失敗しました`);
+  throw new Error(stderr || `plutil が終了コード ${result.status ?? result.signal ?? '不明'} で失敗しました`);
 }
 
 /**

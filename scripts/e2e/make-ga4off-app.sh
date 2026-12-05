@@ -71,7 +71,8 @@ resolve_dir() {
     printf '\n'
   fi
 }
-OUT_REAL="$(resolve_dir "$(dirname -- "$OUT")")/$(basename -- "$OUT")"
+OUT_DIR=$(resolve_dir "$(dirname -- "$OUT")")
+OUT_REAL="${OUT_DIR%/}/$(basename -- "$OUT")"
 if [ "$SRC_REAL" = "$OUT_REAL" ] || [ "$SRC" -ef "$OUT" ]; then
   echo "出力先は元の .app と同じです: $OUT" >&2
   exit 1
@@ -105,10 +106,12 @@ if [ -d "$STAGING/_CodeSignature" ]; then
     "$STAGING" >/dev/null
 fi
 
-mkdir -p -- "$(dirname -- "$OUT")"
-rm -rf "${OUT:?}"
-mv "$STAGING" "$OUT"
+# 以降の操作先は正規化済みの実パスに統一する (未正規化の OUT に mkdir すると
+# 元の .app の中に空ディレクトリができることがあるため)
+mkdir -p -- "$(dirname -- "$OUT_REAL")"
+rm -rf -- "${OUT_REAL:?}"
+mv -- "$STAGING" "$OUT_REAL"
 
-echo "GA4 収集を無効化した .app を作成しました: $OUT"
-echo "  FIREBASE_ANALYTICS_COLLECTION_ENABLED=$("$PLIST_BUDDY" -c 'Print :FIREBASE_ANALYTICS_COLLECTION_ENABLED' "$OUT/Info.plist")"
-echo "  FIREBASE_ANALYTICS_COLLECTION_DEACTIVATED=$("$PLIST_BUDDY" -c 'Print :FIREBASE_ANALYTICS_COLLECTION_DEACTIVATED' "$OUT/Info.plist")"
+echo "GA4 収集を無効化した .app を作成しました: $OUT_REAL"
+echo "  FIREBASE_ANALYTICS_COLLECTION_ENABLED=$("$PLIST_BUDDY" -c 'Print :FIREBASE_ANALYTICS_COLLECTION_ENABLED' "$OUT_REAL/Info.plist")"
+echo "  FIREBASE_ANALYTICS_COLLECTION_DEACTIVATED=$("$PLIST_BUDDY" -c 'Print :FIREBASE_ANALYTICS_COLLECTION_DEACTIVATED' "$OUT_REAL/Info.plist")"
