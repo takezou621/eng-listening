@@ -83,7 +83,7 @@ esac
 case "$SRC_REAL/" in
   "$OUT_REAL"/*) echo "出力先に元の .app を含む場所は指定できません: $OUT" >&2; exit 1 ;;
 esac
-[ -L "$OUT" ] && {
+{ [ -L "$OUT" ] || [ -L "$OUT_REAL" ]; } && {
   echo "出力先がシンボリックリンクです: $OUT" >&2
   exit 1
 }
