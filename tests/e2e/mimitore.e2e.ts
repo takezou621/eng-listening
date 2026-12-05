@@ -107,11 +107,11 @@ test('レッスン開始: ホームからレッスンを開き、再生してプ
       'レッスン画面の下部にある再生ボタン「再生」を押して再生を始める。' +
       '再生ボタンが「一時停止」に変わったら完了。',
     async () => {
-      await screen.getByRole('button', { name: TODAY_CARD }).tap();
-      await screen.getByRole('button', { name: '再生', exact: true }).tap();
+      await expect(screen.getByRole('button', { name: '一時停止' })).toBeVisible();
     },
     async () => {
-      await expect(screen.getByRole('button', { name: '一時停止' })).toBeVisible();
+      await screen.getByRole('button', { name: TODAY_CARD }).tap();
+      await screen.getByRole('button', { name: '再生', exact: true }).tap();
     }
   );
   console.log(`[lesson navigation] ${how}`);
@@ -154,8 +154,9 @@ test('ペイウォール: 月額 ¥680 / 年額 ¥4,800・7 日間トライア�
   // 表示確認 (音声なし・購入なし・タップなし)
   await expect(screen.getByText(PAYWALL_TITLE)).toBeVisible();
   await expect(screen.getByText('料金プラン')).toBeVisible();
-  await expect(screen.getByRole('button', { name: /^月額 / })).toBeVisible();
-  await expect(screen.getByRole('button', { name: /^年額 / })).toBeVisible();
+  // 料金プランの 2 行 (ボタン名は「月額 <価格>, <補足>」の形。購入ボタン「年額 … で始める」と区別する)
+  await expect(screen.getByRole('button', { name: /^月額 .+, / })).toBeVisible();
+  await expect(screen.getByRole('button', { name: /^年額 .+, / })).toBeVisible();
 
   // 価格とトライアル表記。ストア (RevenueCat) から取得した実価格で表示されるため、
   // 端末のストアフロント (通貨・イントロオファー) が異なると失敗する。
