@@ -1,0 +1,9 @@
+{
+  // e2e パイロット用の型検査設定 (tests/e2e と e2e.config.ts)。アプリ本体は tsconfig.json。
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "types": ["node"]
+  },
+  "exclude": [],
+  "include": ["e2e.config.ts", "tests/**/*.ts"]
+}

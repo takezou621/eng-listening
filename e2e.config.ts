@@ -8,7 +8,7 @@
  * - テレメトリは opt-out (npx e2e telemetry disable / E2E_TELEMETRY_DISABLED=1)。
  */
 import { execFileSync } from 'child_process';
-import { join } from 'path';
+import { join, resolve } from 'path';
 import { createOpenAICompatible } from '@ai-sdk/openai-compatible';
 import { mobile } from '@e2e-dev/mobile';
 import { mobileTools } from '@e2e-dev/mobile/tools';
@@ -23,36 +23,69 @@ const OLLAMA_BASE_URL =
 // 推論トークンを消費するモデルなので max_tokens (maxOutputTokens) は設定しない。
 const OLLAMA_MODEL = process.env.E2E_OLLAMA_MODEL ?? 'glm-4.7-flash';
 
+/** アプリのバンドル ID (src/config/appConfig.json と同じ値) */
+const BUNDLE_ID = 'com.takezou.englistening';
+
 /**
  * 既存 ios ワークスペースから作ったシミュレータビルド (Release, JS バンドル同梱) を
  * GA4 収集無効化したもの。scripts/e2e/make-ga4off-app.sh で作る。
  * 起動引数では無効化できないため (下のガード参照)、Info.plist を書き換えた .app を使う。
+ * プロジェクトルート (このファイルの位置) 基準の絶対パスに正規化する。
  */
-const APP_PATH = process.env.E2E_APP_PATH ?? '/tmp/el-e2e/app-ga4off.app';
+const APP_PATH = resolve(
+  import.meta.dirname,
+  process.env.E2E_APP_PATH || '/tmp/el-e2e/app-ga4off.app'
+);
+
+/**
+ * Info.plist の 1 キーを文字列として読む (raw)。JSON 変換は Data 型を含む
+ * Info.plist で失敗するため使わない。真偽値は "true" / "false" の文字列で返る。
+ */
+function readPlistKey(appPath: string, key: string): string {
+  return execFileSync(
+    '/usr/bin/plutil',
+    ['-extract', key, 'raw', '-o', '-', join(appPath, 'Info.plist')],
+    { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }
+  ).trim();
+}
 
 /**
  * GA4 (Firebase Analytics) が本番プロパティに送信しないことを、ビルドの Info.plist で
- * 保証するガード。起動引数 -FIRAnalyticsCollectionEnabled NO は効かない
- * (Firebase 13.1.1 でログは "Analytics collection enabled" のまま)。
- * 無効化されていない .app を指定したら設定エラーで止める。
+ * 保証するガード (fail-closed。.app が無ければ e2e report / cache 等も設定エラーで止まる)。
+ * - 起動引数 -FIRAnalyticsCollectionEnabled NO は効かない (Firebase 13.1.1 で
+ *   ログは "Analytics collection enabled" のまま)。
+ * - 対象 .app の CFBundleIdentifier が target の bundleId と一致することも確認する
+ *   (別アプリの .app を渡して、端末に残った GA4 有効ビルドが起動するのを防ぐ)。
  */
 function assertGa4Disabled(appPath: string): void {
-  let infoPlist: Record<string, unknown>;
+  let infoPlistKey: (key: string) => string;
   try {
-    const json = execFileSync(
-      '/usr/bin/plutil',
-      ['-convert', 'json', '-o', '-', join(appPath, 'Info.plist')],
-      { encoding: 'utf8' }
-    );
-    infoPlist = JSON.parse(json) as Record<string, unknown>;
-  } catch {
+    execFileSync('/usr/bin/plutil', ['-lint', join(appPath, 'Info.plist')], {
+      encoding: 'utf8',
+      stdio: ['ignore', 'pipe', 'pipe'],
+    });
+    infoPlistKey = (key) => readPlistKey(appPath, key);
+  } catch (error) {
     throw new Error(
-      `e2e: .app の Info.plist を読めません: ${appPath} (scripts/e2e/make-ga4off-app.sh で作成してください)`
+      `e2e: .app の Info.plist を読めません: ${appPath} ` +
+        `(scripts/e2e/make-ga4off-app.sh で作成してください): ${describeError(error)}`
     );
   }
-  const disabled =
-    infoPlist.FIREBASE_ANALYTICS_COLLECTION_ENABLED === false ||
-    infoPlist.FIREBASE_ANALYTICS_COLLECTION_DEACTIVATED === true;
+  if (infoPlistKey('CFBundleIdentifier') !== BUNDLE_ID) {
+    throw new Error(
+      `e2e: .app の CFBundleIdentifier が ${BUNDLE_ID} ではありません: ${appPath}`
+    );
+  }
+  let disabled: boolean;
+  try {
+    disabled =
+      infoPlistKey('FIREBASE_ANALYTICS_COLLECTION_ENABLED') === 'false' ||
+      infoPlistKey('FIREBASE_ANALYTICS_COLLECTION_DEACTIVATED') === 'true';
+  } catch (error) {
+    throw new Error(
+      `e2e: .app の Info.plist キーを読めません: ${appPath}: ${describeError(error)}`
+    );
+  }
   if (!disabled) {
     throw new Error(
       `e2e: GA4 収集が無効化されていない .app です: ${appPath}。` +
@@ -60,6 +93,11 @@ function assertGa4Disabled(appPath: string): void {
     );
   }
 }
+
+function describeError(error: unknown): string {
+  return error instanceof Error ? error.message.split('\n').slice(-3).join(' ') : String(error);
+}
+
 assertGa4Disabled(APP_PATH);
 
 /** シミュレータ名 (既定はこの Mac の Xcode 環境にある端末)。環境変数で上書きできる */
@@ -80,7 +118,7 @@ export default {
       name: 'ios',
       engine: ios,
       app: {
-        bundleId: 'com.takezou.englistening',
+        bundleId: BUNDLE_ID,
         appPath: APP_PATH,
         linkBase: 'englistening://',
       },

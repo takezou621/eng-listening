@@ -210,10 +210,10 @@ test('ペイウォール: 月額 ¥680 / 年額 ¥4,800・7 日間トライア�
   // 価格とトライアル表記。ストア (RevenueCat) から取得した実価格で表示されるため、
   // 端末のストアフロント (通貨・イントロオファー) が異なると失敗する。
   // 閉じる導線も確認できるよう soft にする (失敗はテスト末尾で集計される)。
-  await expect.soft(screen.getByRole('button', { name: /^月額 ¥680/ }), '月額 ¥680 の表示').toBeVisible({ timeout: 5_000 });
-  await expect.soft(screen.getByRole('button', { name: /^年額 ¥4,800/ }), '年額 ¥4,800 の表示').toBeVisible({ timeout: 5_000 });
+  await expect.soft(screen.getByRole('button', { name: /^月額 ¥680(?:\D|$)/ }), '月額 ¥680 の表示').toBeVisible({ timeout: 5_000 });
+  await expect.soft(screen.getByRole('button', { name: /^年額 ¥4,800(?:\D|$)/ }), '年額 ¥4,800 の表示').toBeVisible({ timeout: 5_000 });
   // トライアル表記は年額ボタンのラベル内にある (テキストノードの分割に依存しないようボタンで特定する)
-  await expect.soft(screen.getByRole('button', { name: /^年額 ¥4,800.*7 ?日間/ }), '7 日間トライアルの表示').toBeVisible({ timeout: 5_000 });
+  await expect.soft(screen.getByRole('button', { name: /^年額 ¥4,800(?:\D|$).*7 ?日間/ }), '7 日間トライアルの表示').toBeVisible({ timeout: 5_000 });
 
   // 閉じる: ヘッダーの戻る → 設定画面に戻り、ペイウォールの要素が消える
   await screen.getByRole('button', { name: '戻る' }).tap();

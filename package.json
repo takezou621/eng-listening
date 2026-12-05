@@ -28,7 +28,6 @@
     "@ai-sdk/openai-compatible": "^3.0.100",
     "@bacons/apple-targets": "^5.0.0",
     "@e2e-dev/mobile": "^0.13.1",
-    "@types/node": "^24.19.4",
     "@types/react": "~19.3.0",
     "ai": "^7.1.1",
     "e2e": "^0.26.1",
@@ -42,7 +41,7 @@
     "ios": "expo run:ios",
     "web": "expo start --web",
     "lint": "expo lint",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.e2e.json",
     "test": "node --test scripts/tests/*.test.mjs",
     "test:e2e": "E2E_TELEMETRY_DISABLED=1 e2e run"
   },
