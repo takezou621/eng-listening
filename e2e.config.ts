@@ -11,6 +11,7 @@ import { mobile } from '@e2e-dev/mobile';
 import { mobileTools } from '@e2e-dev/mobile/tools';
 import type { E2EConfig } from 'e2e';
 
+// EVO のローカル Ollama。ホストは環境変数で上書きできる (パイロット用の既定値)。
 const OLLAMA_BASE_URL =
   process.env.E2E_OLLAMA_BASE_URL ?? 'http://192.168.2.164:11434/v1';
 // 第 2 ラウンド: gpt-oss:120b は応答途絶したため glm-4.7-flash を使う。
@@ -22,7 +23,10 @@ const APP_PATH =
   process.env.E2E_APP_PATH ??
   '/tmp/el-e2e/dd/Build/Products/Release-iphonesimulator/app.app';
 
-const ios = mobile({ platform: 'ios', device: 'iPhone 17 Pro' });
+/** シミュレータ名 (既定はこの Mac の Xcode 環境にある端末)。環境変数で上書きできる */
+const IOS_DEVICE = process.env.E2E_IOS_DEVICE ?? 'iPhone 17 Pro';
+
+const ios = mobile({ platform: 'ios', device: IOS_DEVICE });
 
 const ollama = createOpenAICompatible({
   name: 'ollama',

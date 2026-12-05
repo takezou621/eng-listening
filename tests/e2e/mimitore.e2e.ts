@@ -41,6 +41,8 @@ async function resetToHome(app: App, screen: Screen): Promise<void> {
 /**
  * エージェントステップを 1 回だけ試し、失敗 (タイムアウト含む) なら同じ導線を
  * スクリプトで実行して先へ進める。到達は goal (expect) で必ず確認する。
+ * scripted は現在の画面状態を見て残りの操作だけを行う (エージェントが途中まで
+ * 進めていることがあるため、最初からやり直さない)。
  */
 async function actOrFallback(
   agent: Agent,
@@ -50,14 +52,20 @@ async function actOrFallback(
 ): Promise<'agent' | 'scripted'> {
   try {
     await agent.act(instruction, { timeout: 90_000, maxSteps: 6, maxModelCalls: 12 });
+    await goal();
     return 'agent';
   } catch (error) {
     const code = isAgentError(error) ? error.code : 'UNKNOWN';
-    console.log(`[agent.act failed: ${code}] 同じ導線をスクリプトで実行する`);
-    await scripted();
+    console.log(`[agent.act failed: ${code}] 残りの導線をスクリプトで実行する`);
+    try {
+      await scripted();
+      await goal();
+    } catch (fallbackError) {
+      // フォールバック失敗の原因が agent 側のエラーで上書きされないようにする
+      console.log(`[scripted fallback failed after agent error ${code}]`, fallbackError);
+      throw fallbackError;
+    }
     return 'scripted';
-  } finally {
-    await goal();
   }
 }
 
@@ -100,18 +108,23 @@ test('レッスン開始: ホームからレッスンを開き、再生してプ
   await resetToHome(app, screen);
 
   // 導線 (ホーム → 今日の1本 → 再生開始) のみエージェントに任せる (スイート唯一のエージェントステップ)。
-  // 失敗したらスクリプトで同じ導線を実行する。
+  // 失敗したら、その時点の画面から残りをスクリプトで実行する。
+  const playButton = screen.getByRole('button', { name: '再生', exact: true });
+  const pauseButton = screen.getByRole('button', { name: '一時停止' });
   const how = await actOrFallback(
     agent,
     'ホーム画面の「今日の1本」で始まる名前のカードを押してレッスンを開き、' +
       'レッスン画面の下部にある再生ボタン「再生」を押して再生を始める。' +
       '再生ボタンが「一時停止」に変わったら完了。',
     async () => {
-      await expect(screen.getByRole('button', { name: '一時停止' })).toBeVisible();
+      await expect(pauseButton).toBeVisible();
     },
     async () => {
-      await screen.getByRole('button', { name: TODAY_CARD }).tap();
-      await screen.getByRole('button', { name: '再生', exact: true }).tap();
+      if (await pauseButton.isVisible()) return; // 既に再生中
+      if (!(await playButton.isVisible())) {
+        await screen.getByRole('button', { name: TODAY_CARD }).tap(); // まだホーム
+      }
+      await playButton.tap();
     }
   );
   console.log(`[lesson navigation] ${how}`);
@@ -131,14 +144,18 @@ test('レッスン開始: ホームからレッスンを開き、再生してプ
   await expect(screen.getByText('再生と練習の設定')).toBeVisible();
   await screen.getByRole('button', { name: '0.85x' }).tap();
   await screen.getByRole('button', { name: '閉じる', exact: true }).tap();
+  await expect(screen.getByText('再生と練習の設定')).toBeHidden();
   await expect(
     screen.getByRole('button', { name: '再生速度と区間リピート（現在: 0.85x）' })
   ).toBeVisible();
 
   // 後片付け: 一時停止して停止状態に戻す (シートを閉じた直後はタップが吸収されることがあるため再試行する)
-  const playButton = screen.getByRole('button', { name: '再生', exact: true });
   for (let attempt = 1; attempt <= 3 && !(await playButton.isVisible()); attempt += 1) {
-    await screen.getByRole('button', { name: '一時停止' }).tap();
+    try {
+      await pauseButton.tap();
+    } catch {
+      continue; // タップ自体が失敗したら次の試行で再タップする
+    }
     try {
       await playButton.waitFor({ timeout: 3_000 });
     } catch {
