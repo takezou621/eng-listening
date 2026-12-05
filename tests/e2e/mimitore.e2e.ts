@@ -97,7 +97,7 @@ test('初回診断: 8 問回答して診断結果とスコア表示を確認す�
 
   // 結果画面とスコア表示 (x / 8 問正解)
   await expect(screen.getByText('診断結果')).toBeVisible();
-  await expect(screen.getByText(/^\d+ \/ 8 問正解$/)).toBeVisible();
+  await expect(screen.getByText(/^[0-8] \/ 8 問正解$/)).toBeVisible();
 });
 
 test('レッスン開始: ホームからレッスンを開き、再生してプレイヤー UI を確認する', async ({
@@ -178,11 +178,11 @@ test('ペイウォール: 月額 ¥680 / 年額 ¥4,800・7 日間トライア�
   await expect(screen.getByText(PAYWALL_TITLE)).toBeVisible();
 
   // 表示確認 (音声なし・購入なし・タップなし)
-  await expect(screen.getByText(PAYWALL_TITLE)).toBeVisible();
   await expect(screen.getByText('料金プラン')).toBeVisible();
-  // 料金プランの 2 行 (ボタン名は「月額 <価格>, <補足>」の形。購入ボタン「年額 … で始める」と区別する)
-  await expect(screen.getByRole('button', { name: /^月額 .+, / })).toBeVisible();
-  await expect(screen.getByRole('button', { name: /^年額 .+, / })).toBeVisible();
+  // 料金プランの 2 行 (ボタン名は「月額 <価格>, <補足>」の形で、価格に数字を含む。
+  // 購入ボタン「年額 … で始める」と区別する)
+  await expect(screen.getByRole('button', { name: /^月額 .*\d.*, / })).toBeVisible();
+  await expect(screen.getByRole('button', { name: /^年額 .*\d.*, / })).toBeVisible();
 
   // 価格とトライアル表記。ストア (RevenueCat) から取得した実価格で表示されるため、
   // 端末のストアフロント (通貨・イントロオファー) が異なると失敗する。

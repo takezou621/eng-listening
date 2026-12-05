@@ -66,7 +66,7 @@ export default {
     default: {
       model: ollama.chatModel(OLLAMA_MODEL),
       tools: mobileTools(ios),
-      // 導線 1 区間 (2〜3 操作) で済むようステップを分割するため既定のままで足りる
+      // 導線 1 区間 (2〜3 操作) で足りる上限。テスト側からはさらに絞って指定する
       maxSteps: 12,
       maxModelCalls: 24,
     },
