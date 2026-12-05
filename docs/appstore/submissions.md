@@ -4,8 +4,8 @@
 
 ## v1.21 (build 33) — 2026-12-05 (v1.20 承認記録と公開後計測開始の記録・本体画面変更なし)
 
-- セッション開始: 2026-12-05 14:31 JST (14:31:04) / **審査提出 (WAITING_FOR_REVIEW 確認): 提出後の申請記録 PR で記入**
-  (所要 **提出後の申請記録 PR で記入**)
+- セッション開始: 2026-12-05 14:31 JST (14:31:04) / **審査提出 (WAITING_FOR_REVIEW 確認): 14:58:05 JST** (submit 14:57:38–14:57:51)
+  (所要 **約 27 分**、厳密には 27 分 1 秒 — 3 時間ルール内)
 - 内容テーマ: **v1.20 の承認記録と公開後計測開始の記録**。
   v1.20 (build 32) の承認・公開を ASC API / iTunes Lookup で確認して台帳へ転記し (v1.20 節「承認・公開」)、
   公開時点 (`2026-12-05T05:19:02Z` = `2026-12-05 14:19:02 JST`) を v1.20 以降の継続指標の計測開始点として固定した (同節「公開後計測開始の記録」)。
@@ -20,23 +20,33 @@
 | 手順 | 経路 | 時刻 (JST) | 結果 |
 |---|---|---|---|
 | 実物確認 | iTunes Lookup (jp / us、`Cache-Control: no-cache` + キャッシュバスター付き) + ASC API (`apps/6837503600/appStoreVersions` + build / `reviewSubmissions` + items / `builds?filter[app]=6837503600&sort=-uploadedDate`) + `gh pr view 158` / `gh pr view 159` | 14:32–14:33 | v1.20 = READY_FOR_SALE / reviewSubmission COMPLETE・item APPROVED / Lookup jp・us とも 1.20 @ 2026-12-05T05:19:02Z (= `2026-12-05 14:19:02 JST`)。ASC 最大 build = 32 (VALID) → **1.21 / build 33** (詳細は v1.20 節「承認・公開」) |
-| upload | Mac mini ローカル `bash scripts/release/appstore-upload.sh --version 1.21 --build 33 --upload` (Aqua セッション一時 LaunchAgent 経由、別 worktree `~/dev/el-v1.21-wt`、マージ後の `origin/main`) | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
-| VALID 確認 | ASC API (`builds?filter[app]=6837503600&sort=-uploadedDate`) | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
-| 暗号申告 | ASC API PATCH (`builds/<build 33 の id>`) | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
-| apply | ローカル `asc-submit run` (`dist/appstore/release-1.21.json`) | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
-| submit | ローカル `asc-submit submit 6837503600 --version 1.21` | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
-| status | `asc-submit status 6837503600 --version 1.21` + ASC API | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
+| upload | Mac mini ローカル `bash scripts/release/appstore-upload.sh --version 1.21 --build 33 --upload` (GUI セッション一時 LaunchAgent 経由、別 worktree `~/dev/el-v1.21-wt`、マージ後の `origin/main` = `1cd1857`、クリーンな derived data から実行) | 14:45:46–14:52:31 (PATH 修正後の 1 回で成功、6 分 45 秒) | **build 33** アップロード成功 (altool `"UPLOAD SUCCEEDED with no errors"`、Delivery UUID `bc875114-bd7b-4121-95b2-ad1106bb6d0c`)。アーカイブ検証 OK (`version=1.21 build=33`)。`.ipa` 37.2 MB (37,249,730 B)。用途文字列ゲート `[4/7]`・アーカイブ再検査とも PASS |
+| VALID 確認 | ASC API (`builds?filter[app]=6837503600&filter[version]=33`) | 14:56:48 | **build 33 = VALID** (id `bc875114-bd7b-4121-95b2-ad1106bb6d0c`、`uploadedDate = 2026-12-04T21:53:42-08:00` = `2026-12-05 14:53:42 JST`)。アップロード完了 (14:52:31) から一覧掲載 (14:56:48 頃) まで約 4 分待った |
+| 暗号申告 | ASC API PATCH (`builds/bc875114-bd7b-4121-95b2-ad1106bb6d0c`) | 14:56:58 (GET 確認 14:57:01) | build 33 は `usesNonExemptEncryption` **未設定** (null) → PATCH で `false` を設定し、GET 再取得で `false` を確認 (`docs/operations.md` §1.0.1 手順 7) |
+| apply | ローカル `asc-submit run` (run `20261205-145713-b7a5`、`dist/appstore/release-1.21.json`) | 14:57:13–14:57:28 (API 確認 14:57:37) | version `1.21` 作成 (`fd50131f-4713-4051-93ef-583e4ed6c1a1`、`PREPARE_FOR_SUBMISSION`、`createdDate = 2026-12-04T21:57:14-08:00` = `2026-12-05 14:57:14 JST`) + build 33 割当 + メタデータ (What's New ja / 説明 / キーワード / サブタイトル / 審査メモ / phased release) 反映。API で build 33 (`VALID`・暗号申告 `false`) と What's New を確認 |
+| submit | ローカル `asc-submit submit 6837503600 --version 1.21` | 14:57:38–14:57:51 | **提出成功 (1 回目で通過)** (`version 1.21 submitted for review`)。`reviewSubmission` `29b2e0ff-6bde-4d6f-8a36-728057a3451d` (`IOS`) = `WAITING_FOR_REVIEW` (`submittedDate = 2026-12-05T05:57:49.57Z` = `2026-12-05 14:57:49.570 JST`)、item は `appStoreVersion` 1 件 (`READY_FOR_REVIEW`)。サブスク (Premium Annual / Monthly) は IAP 変更なしのため提出対象外 (v1.4〜v1.20 と同じ) |
+| status | ASC API (`apps/6837503600/appStoreVersions?filter[versionString]=1.21` + build / `reviewSubmissions` + items / `appStoreVersionLocalizations`) | 14:58:05–14:58:09 | **version 1.21 = `WAITING_FOR_REVIEW`** / `appVersionState = WAITING_FOR_REVIEW` / `releaseType = AFTER_APPROVAL` / build = `33` (`VALID`・`usesNonExemptEncryption = false`) / What's New ja = 「・新しい機能や画面の変更はありません」 |
 
-- **upload 経路**: 運用正本 (`docs/operations.md` §1) の正規経路は GitHub Actions (self-hosted m1 ランナー) とし、同 §5 の既知の運用 (m1 ランナーの codesign 承認未整備に伴う v1.9 以降の実績) により、本版も §1.0.1 の Mac mini ローカル経路をフォールバックとして使用する (第一候補。詰まったら繰り返さず切り替える)。
-- **CI**: PR 向け GitHub Actions ワークフローは無し (App Store ワークフローのみ、self-hosted 専用・ホステッドへは切り替えない)。ローカル `npm run typecheck` / `npm run lint` / `npm run test` の結果は PR 本文に記録。
-- **PR**: 版上げ PR → マージ後にこの行を申請記録 PR で確定する。
+- **upload 経路**: 運用正本 (`docs/operations.md` §1) の正規経路は GitHub Actions (self-hosted m1 ランナー) だが、同 §5 の既知の運用 (m1 ランナーの codesign 承認未整備に伴う v1.9 以降の実績) により、本版も §1.0.1 の Mac mini ローカル経路をフォールバックとして実行。build 33 のコードはマージ後の `origin/main` (`1cd1857`) そのもの (PR #160 の差分は docs 2 ファイルと `appConfig.json` の 1 行のみ)。LaunchAgent の起動シェルは `/bin/bash -l`。最初の起動 (14:45:32) は `bash -l` の PATH に node が無く、スクリプト先頭のツール検査 (`node が見つかりません`) で `npm ci` の前に停止したため、ラッパー側で nvm の node と `/opt/homebrew/bin` を PATH に明示して再起動し (14:45:46)、再起動後の 1 回で成功。`.env` の RevenueCat キーは設定済み (値は未記録)。
+- **CI**: PR 向け GitHub Actions ワークフローは無し (App Store ワークフローのみ、self-hosted 専用・ホステッドへは切り替えない)。ローカル `npm run typecheck` / `npm run lint` / `npm run test` (38 件) PASS (14:34 JST)。
+- **PR**: PR #160 → squash マージ `1cd1857` (`mergedAt = 2026-12-05T05:45:20Z` = `2026-12-05 14:45:20 JST`)。GitGuardian: PASS / cubic: PASS (No issues found、confidence 5/5) / CodeRabbit: PASS (actionable 指摘なし)。レビュー (Gemini Neon) で PR #158 マージ時刻の JST 換算誤り (Major 1) と所要時間の秒表記・所要行の先取り表記 (Minor 2) の計 3 件を修正 → 再レビューで指摘なし。`mergeStateStatus = CLEAN` を確認してマージ。
 - What's New (1.21) = 「・新しい機能や画面の変更はありません」(v1.20 と同文面)。
-- spec: `dist/appstore/release-1.21.json` (version 1.21 / build 33 / `AFTER_APPROVAL` / `phasedRelease: false`)。`asc-submit validate` の結果は PR 本文に記録。
+- spec: `dist/appstore/release-1.21.json` (version 1.21 / build 33 / `AFTER_APPROVAL` / `phasedRelease: false`)。`asc-submit validate` で `no issues found` (14:33 JST)。
 
 ### 提出前ゲートの結果
 
 - 画面・文言の変更は無いため v1.17 / v1.18 / v1.19 / v1.20 の確認を踏襲。設定画面の「バージョン」行 (`src/app/(tabs)/settings.tsx` が `appConfig.version` を表示) は **v1.21** に変わる (版上げに伴う表示のみ)。
-- **Watch ターゲット表示名の確認 (最終バイナリ)** および **最終バイナリ `NS*UsageDescription` 監査** (`docs/operations.md` §1.2): ビルド・アーカイブ生成後に実バイナリを監査し、結果を申請記録 PR へ記入する。
+- **Watch ターゲット表示名の確認 (最終バイナリ)**: build 33 の `.ipa` 展開後の `app.app/Watch/watch.app/Info.plist` で
+  `CFBundleDisplayName = ミミトレ` / `CFBundleIdentifier = com.takezou.englistening.watchkitapp` / version `1.21` / build `33` を確認 (OK、`14:52:41 JST`)。
+- **最終バイナリ `NS*UsageDescription` 監査** (`docs/operations.md` §1.2、提出した build 33 の `.ipa` を展開し `Payload/` 配下の
+  **全 71 個の `Info.plist`** を走査、`14:52:41 JST`):
+  - `app.app/Info.plist` `NSMicrophoneUsageDescription` =
+    「シャドーイング練習であなたの発音を録音し、この端末の中でお手本の音声と聞き比べるために使用します。録音した音声が外部に送信されることはありません。」
+    — 確定文を維持 (本版は新規権限を要求しない)
+  - `app.app/Info.plist` `NSLocalNetworkUsageDescription` = `"Expo Dev Launcher uses the local network to discover and connect to development servers running on your computer."`
+    — expo-dev-client の既定文 (v1.1〜v1.20 と同一条件、審査通過実績ありの既知の例外)
+  - 上記 2 件のみ。プラグイン初期文 (`Allow ... to access` / `App needs` / `$(…)`) は **0 件**。同梱 Watch バンドル (`app.app/Watch/watch.app`) は `NS*UsageDescription` 0 件。
+  - 監査はアップロード **後**の同一 `.ipa` (`dist/appstore/app.ipa`、37,249,730 B) に対して実施。アップロード前のゲートはスクリプト内の `[4/7]` (生成直後の Info.plist) とアーカイブ再検査 (アーカイブ済み .app) が PASS。
 - Light/Dark (W7)・W8 設問・iPhone Duo: 対象画面の変更なし (設定画面のバージョン表示のみ) のため v1.17 / v1.18 / v1.19 / v1.20 の確認を踏襲。
 
 ## v1.20 (build 32) — 2026-12-05 (v1.19 承認記録と公開後計測開始の記録・本体画面変更なし)
