@@ -135,9 +135,13 @@ test('レッスン開始: ホームからレッスンを開き、再生してプ
     screen.getByRole('button', { name: '再生速度と区間リピート（現在: 0.85x）' })
   ).toBeVisible();
 
-  // 後片付け: 一時停止して停止状態に戻す
-  await screen.getByRole('button', { name: '一時停止' }).tap();
-  await expect(screen.getByRole('button', { name: '再生', exact: true })).toBeVisible();
+  // 後片付け: 一時停止して停止状態に戻す (シートを閉じた直後はタップが吸収されることがあるため再試行する)
+  const playButton = screen.getByRole('button', { name: '再生', exact: true });
+  for (let attempt = 1; attempt <= 3 && !(await playButton.isVisible()); attempt += 1) {
+    await screen.getByRole('button', { name: '一時停止' }).tap();
+    await expect(playButton).toBeVisible({ timeout: 3_000 });
+  }
+  await expect(playButton).toBeVisible();
 });
 
 test('ペイウォール: 月額 ¥680 / 年額 ¥4,800・7 日間トライアルを確認して閉じる', async ({
@@ -162,9 +166,9 @@ test('ペイウォール: 月額 ¥680 / 年額 ¥4,800・7 日間トライア�
   // 価格とトライアル表記。ストア (RevenueCat) から取得した実価格で表示されるため、
   // 端末のストアフロント (通貨・イントロオファー) が異なると失敗する。
   // 閉じる導線も確認できるよう soft にする (失敗はテスト末尾で集計される)。
-  await expect.soft(screen.getByText(/^月額 ¥680/), '月額 ¥680 の表示').toBeVisible();
-  await expect.soft(screen.getByText(/^年額 ¥4,800/), '年額 ¥4,800 の表示').toBeVisible();
-  await expect.soft(screen.getByText(/7 ?日間/), '7 日間トライアルの表示').toBeVisible();
+  await expect.soft(screen.getByText(/^月額 ¥680/), '月額 ¥680 の表示').toBeVisible({ timeout: 5_000 });
+  await expect.soft(screen.getByText(/^年額 ¥4,800/), '年額 ¥4,800 の表示').toBeVisible({ timeout: 5_000 });
+  await expect.soft(screen.getByText(/7 ?日間/), '7 日間トライアルの表示').toBeVisible({ timeout: 5_000 });
 
   // 閉じる: ヘッダーの戻る → 設定画面に戻り、ペイウォールの要素が消える
   await screen.getByRole('button', { name: '戻る' }).tap();
