@@ -63,11 +63,14 @@ async function actOrFallback(
     return 'agent';
   } catch (error) {
     // agent.act 自体の失敗か、act が完了判定しても goal に達していなかったかを区別して残す
-    const code = actCompleted
-      ? 'GOAL_NOT_MET'
-      : isAgentError(error)
-        ? error.code
-        : 'UNKNOWN';
+    let code: string;
+    if (actCompleted) {
+      code = 'GOAL_NOT_MET';
+    } else if (isAgentError(error)) {
+      code = error.code;
+    } else {
+      code = 'UNKNOWN';
+    }
     console.log(`[agent step failed: ${code}] ${describeError(error)}\n→ 残りの導線をスクリプトで実行する`);
     try {
       await scripted();
@@ -210,12 +213,13 @@ type Storefront = keyof typeof PAYWALL_STOREFRONTS;
 
 /**
  * 月額行の価格表記 (通貨記号) からストアフロントを判定する。
- * ストア商品が取得できるまで待ってから判定する (取得前はアプリ内の既定値
- * 「¥680」が表示され、JP と同じ表記になるため、判定後に有効化も確認する)。
+ * ストア商品の取得前は行が無効で、アプリ内の既定値「¥680」(JP と同じ表記) が
+ * 表示されるため、行が有効になるまで待ってから読む。
  */
 async function detectStorefront(screen: Screen): Promise<Storefront> {
   const monthlyRow = screen.getByRole('button', { name: /^月額 [¥$][\d,.]+, / });
   await monthlyRow.waitFor({ timeout: 20_000 });
+  await expect(monthlyRow).toBeEnabled({ timeout: 20_000 });
   const text = await monthlyRow.textContent();
   if (text?.startsWith('月額 ¥')) return 'JP';
   if (text?.startsWith('月額 $')) return 'US';
@@ -249,16 +253,12 @@ test('ペイウォール: ストアフロントを判定し、そのフロント
   await expect(annualRow, `年額行 (${expected.label})`).toBeEnabled();
   await expect(annualRow, `既定で年額が選択される (${expected.label})`).toBeSelected();
   await expect(purchaseButton, `購入ボタン (${expected.label})`).toBeVisible();
-  // JP は年額に 7 日間トライアル、US はトライアル表記なし
+  // 他のフロントの金額・トライアル表記が混ざっていないこと。
+  // JP は年額に 7 日間トライアルがあり購入ボタンが「7 日間無料で始める」、US はトライアルなし
   const other = storefront === 'JP' ? PAYWALL_STOREFRONTS.US : PAYWALL_STOREFRONTS.JP;
-  await expect(screen.getByRole('button', { name: other.monthly }), `他フロントの月額表記`).toBeHidden();
-  await expect(screen.getByRole('button', { name: other.annual }), `他フロントの年額表記`).toBeHidden();
-  const trialButtons = screen.getByRole('button', { name: /日間無料/ });
-  if (storefront === 'JP') {
-    await expect(trialButtons, '7 日間トライアル表記').toBeVisible();
-  } else {
-    await expect(trialButtons, 'トライアル表記なし').toBeHidden();
-  }
+  await expect(screen.getByRole('button', { name: other.monthly }), '他フロントの月額表記').toBeHidden();
+  await expect(screen.getByRole('button', { name: other.annual }), '他フロントの年額表記').toBeHidden();
+  await expect(screen.getByRole('button', { name: other.purchase }), '他フロントの購入ボタン表記').toBeHidden();
 
   // 閉じる: ヘッダーの戻る → 設定画面に戻り、ペイウォールの要素が消える
   await screen.getByRole('button', { name: '戻る' }).tap();
