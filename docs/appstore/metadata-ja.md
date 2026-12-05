@@ -231,3 +231,11 @@ https://www.apple.com/legal/internet-services/itunes/dev/stdeula (Apple 標準 E
 ```text
 ・新しい機能や画面の変更はありません
 ```
+
+## What's New (1.21)
+
+(docs のみの版。アプリの挙動・画面の変更は無い。v1.8 / v1.11 / v1.12 / v1.13 / v1.14 / v1.16 / v1.18 / v1.19 / v1.20 と同じ「機能追加を示唆しない」文面)
+
+```text
+・新しい機能や画面の変更はありません
+```
