@@ -51,13 +51,19 @@ async function actOrFallback(
   scripted: () => Promise<void>
 ): Promise<'agent' | 'scripted'> {
   const describe = (error: unknown) => (error instanceof Error ? error.message : String(error));
+  let actCompleted = false;
   try {
     await agent.act(instruction, { timeout: 90_000, maxSteps: 6, maxModelCalls: 12 });
+    actCompleted = true;
     await goal();
     return 'agent';
   } catch (error) {
     // agent.act 自体の失敗か、act が完了判定しても goal に達していなかったかを区別して残す
-    const code = isAgentError(error) ? error.code : 'GOAL_NOT_MET';
+    const code = actCompleted
+      ? 'GOAL_NOT_MET'
+      : isAgentError(error)
+        ? error.code
+        : 'UNKNOWN';
     console.log(`[agent step failed: ${code}] ${describe(error)}\n→ 残りの導線をスクリプトで実行する`);
     try {
       await scripted();
@@ -108,72 +114,72 @@ test(
   // エージェントステップが 90 秒でタイムアウトしてもフォールバック分の余裕を持たせる
   { timeout: 240_000 },
   async ({ agent, app, screen }) => {
-  await resetToHome(app, screen);
+    await resetToHome(app, screen);
 
-  // 導線 (ホーム → 今日の1本 → 再生開始) のみエージェントに任せる (スイート唯一のエージェントステップ)。
-  // 失敗したら、その時点の画面から残りをスクリプトで実行する。
-  const playButton = screen.getByRole('button', { name: '再生', exact: true });
-  const pauseButton = screen.getByRole('button', { name: '一時停止' });
-  const todayCard = screen.getByRole('button', { name: TODAY_CARD });
-  const how = await actOrFallback(
-    agent,
-    'ホーム画面の「今日の1本」で始まる名前のカードを押してレッスンを開き、' +
-      'レッスン画面の下部にある再生ボタン「再生」を押して再生を始める。' +
-      '再生ボタンが「一時停止」に変わったら完了。',
-    async () => {
-      await expect(pauseButton).toBeVisible();
-    },
-    async () => {
-      if (await pauseButton.isVisible()) return; // 既に再生中
-      if (!(await playButton.isVisible())) {
-        if (!(await todayCard.isVisible())) {
-          // ホームでもレッスン画面でもない (遷移中・別画面) なら初回状態からやり直す
-          await resetToHome(app, screen);
+    // 導線 (ホーム → 今日の1本 → 再生開始) のみエージェントに任せる (スイート唯一のエージェントステップ)。
+    // 失敗したら、その時点の画面から残りをスクリプトで実行する。
+    const playButton = screen.getByRole('button', { name: '再生', exact: true });
+    const pauseButton = screen.getByRole('button', { name: '一時停止' });
+    const todayCard = screen.getByRole('button', { name: TODAY_CARD });
+    const how = await actOrFallback(
+      agent,
+      'ホーム画面の「今日の1本」で始まる名前のカードを押してレッスンを開き、' +
+        'レッスン画面の下部にある再生ボタン「再生」を押して再生を始める。' +
+        '再生ボタンが「一時停止」に変わったら完了。',
+      async () => {
+        await expect(pauseButton).toBeVisible();
+      },
+      async () => {
+        if (await pauseButton.isVisible()) return; // 既に再生中
+        if (!(await playButton.isVisible())) {
+          if (!(await todayCard.isVisible())) {
+            // ホームでもレッスン画面でもない (遷移中・別画面) なら初回状態からやり直す
+            await resetToHome(app, screen);
+          }
+          await todayCard.tap();
         }
-        await todayCard.tap();
+        await playButton.tap(); // レッスン画面の描画待ちは tap の自動待機に任せる
       }
-      await playButton.tap(); // レッスン画面の描画待ちは tap の自動待機に任せる
+    );
+    console.log(`[lesson navigation] ${how}`);
+
+    // 再生中: 再生ボタンが「一時停止」になり、再生位置 (0:00 / 0:36 形式) が現れる
+    await expect(screen.getByRole('button', { name: '一時停止' })).toBeVisible();
+    await expect(screen.getByLabel('再生位置')).toBeVisible();
+
+    // カラオケ風表示 (聞くモード): 単語単位のステージと凡例が並ぶ
+    await expect(screen.getByLabel('聞くモード')).toBeSelected();
+    await expect(screen.getByRole('button', { name: '音変化の凡例を開く' })).toBeVisible();
+    // 再生中は文が進むため、文番号は固定しない
+    await expect(screen.getByText(/^文 \d+ \/ \d+$/)).toBeVisible();
+
+    // 一時停止して停止状態に戻す (タップが吸収されることがあるため再試行する)。
+    // 音声は約 36 秒と短く再生が自動停止するため、再生中の確認はここまでで終え、
+    // 速度変更は停止状態で確認する。
+    for (let attempt = 1; attempt <= 3 && !(await playButton.isVisible()); attempt += 1) {
+      try {
+        await pauseButton.tap();
+      } catch {
+        continue; // タップ自体が失敗したら次の試行で再タップする
+      }
+      try {
+        await playButton.waitFor({ timeout: 3_000 });
+      } catch {
+        // まだ停止していなければ次の試行で再度タップする
+      }
     }
-  );
-  console.log(`[lesson navigation] ${how}`);
+    await expect(playButton).toBeVisible();
 
-  // 再生中: 再生ボタンが「一時停止」になり、再生位置 (0:00 / 0:36 形式) が現れる
-  await expect(screen.getByRole('button', { name: '一時停止' })).toBeVisible();
-  await expect(screen.getByLabel('再生位置')).toBeVisible();
-
-  // カラオケ風表示 (聞くモード): 単語単位のステージと凡例が並ぶ
-  await expect(screen.getByLabel('聞くモード')).toBeSelected();
-  await expect(screen.getByRole('button', { name: '音変化の凡例を開く' })).toBeVisible();
-  // 再生中は文が進むため、文番号は固定しない
-  await expect(screen.getByText(/^文 \d+ \/ \d+$/)).toBeVisible();
-
-  // 一時停止して停止状態に戻す (タップが吸収されることがあるため再試行する)。
-  // 音声は約 36 秒と短く再生が自動停止するため、再生中の確認はここまでで終え、
-  // 速度変更は停止状態で確認する。
-  for (let attempt = 1; attempt <= 3 && !(await playButton.isVisible()); attempt += 1) {
-    try {
-      await pauseButton.tap();
-    } catch {
-      continue; // タップ自体が失敗したら次の試行で再タップする
-    }
-    try {
-      await playButton.waitFor({ timeout: 3_000 });
-    } catch {
-      // まだ停止していなければ次の試行で再度タップする
-    }
-  }
-  await expect(playButton).toBeVisible();
-
-  // 速度変更: 再生速度ボタン → シートで 0.85x → ボタン表記が変わる
-  await screen.getByRole('button', { name: /^再生速度と区間リピート（現在: / }).tap();
-  await expect(screen.getByText('再生と練習の設定')).toBeVisible();
-  await screen.getByRole('button', { name: '0.85x' }).tap();
-  await screen.getByRole('button', { name: '閉じる', exact: true }).tap();
-  await expect(screen.getByText('再生と練習の設定')).toBeHidden();
-  await expect(
-    screen.getByRole('button', { name: '再生速度と区間リピート（現在: 0.85x）' })
-  ).toBeVisible();
-  await expect(playButton).toBeVisible();
+    // 速度変更: 再生速度ボタン → シートで 0.85x → ボタン表記が変わる
+    await screen.getByRole('button', { name: /^再生速度と区間リピート（現在: / }).tap();
+    await expect(screen.getByText('再生と練習の設定')).toBeVisible();
+    await screen.getByRole('button', { name: '0.85x' }).tap();
+    await screen.getByRole('button', { name: '閉じる', exact: true }).tap();
+    await expect(screen.getByText('再生と練習の設定')).toBeHidden();
+    await expect(
+      screen.getByRole('button', { name: '再生速度と区間リピート（現在: 0.85x）' })
+    ).toBeVisible();
+    await expect(playButton).toBeVisible();
 });
 
 test('ペイウォール: 月額 ¥680 / 年額 ¥4,800・7 日間トライアルを確認して閉じる', async ({
@@ -200,7 +206,8 @@ test('ペイウォール: 月額 ¥680 / 年額 ¥4,800・7 日間トライア�
   // 閉じる導線も確認できるよう soft にする (失敗はテスト末尾で集計される)。
   await expect.soft(screen.getByRole('button', { name: /^月額 ¥680/ }), '月額 ¥680 の表示').toBeVisible({ timeout: 5_000 });
   await expect.soft(screen.getByRole('button', { name: /^年額 ¥4,800/ }), '年額 ¥4,800 の表示').toBeVisible({ timeout: 5_000 });
-  await expect.soft(screen.getByText(/7 ?日間/), '7 日間トライアルの表示').toBeVisible({ timeout: 5_000 });
+  // トライアル表記は年額ボタンのラベル内にある (テキストノードの分割に依存しないようボタンで特定する)
+  await expect.soft(screen.getByRole('button', { name: /^年額 ¥4,800.*7 ?日間/ }), '7 日間トライアルの表示').toBeVisible({ timeout: 5_000 });
 
   // 閉じる: ヘッダーの戻る → 設定画面に戻り、ペイウォールの要素が消える
   await screen.getByRole('button', { name: '戻る' }).tap();
