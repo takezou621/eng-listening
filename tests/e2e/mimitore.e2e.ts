@@ -139,7 +139,11 @@ test('レッスン開始: ホームからレッスンを開き、再生してプ
   const playButton = screen.getByRole('button', { name: '再生', exact: true });
   for (let attempt = 1; attempt <= 3 && !(await playButton.isVisible()); attempt += 1) {
     await screen.getByRole('button', { name: '一時停止' }).tap();
-    await expect(playButton).toBeVisible({ timeout: 3_000 });
+    try {
+      await playButton.waitFor({ timeout: 3_000 });
+    } catch {
+      // まだ停止していなければ次の試行で再度タップする
+    }
   }
   await expect(playButton).toBeVisible();
 });
