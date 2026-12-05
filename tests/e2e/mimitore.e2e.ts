@@ -11,6 +11,7 @@
  * - GA4 は起動引数 -FIRAnalyticsCollectionEnabled NO で無効化 (e2e.config.ts)。
  */
 import { isAgentError, type Agent, type App, type Screen } from 'e2e';
+import { isE2EError } from 'e2e/runner';
 import { expect, test } from './fixtures';
 
 const ONBOARDING_TITLE = 'はじめての 60 秒診断';
@@ -39,18 +40,63 @@ async function resetToHome(app: App, screen: Screen): Promise<void> {
 }
 
 /**
- * フォールバックせず失敗させる (環境・契約のエラー)。モデルサーバーに届かない・
- * キャッシュの記録が再生できない状態でスクリプトだけで通っても検証にならないため。
+ * フォールバックせず失敗させるエージェントエラーのコード (環境・契約のエラー)。
+ * モデルサーバーに届かない・キャッシュの記録が再生できない状態でスクリプトだけで
+ * 通っても検証にならないため。
  */
 const FATAL_AGENT_ERROR_CODES = new Set([
   'MODEL_PROVIDER_FAILED',
   'MODEL_UNAVAILABLE',
   'REPLAY_STALE',
   'POLICY_DENIED',
-  'ENVIRONMENT_UNAVAILABLE',
-  'APP_UNREACHABLE',
-  'CANCELLED',
 ]);
+
+/**
+ * フォールバックせず失敗させる (環境・エンジン起因の) エラーかどうか。
+ * agent.act だけでなく goal / scripted の expect がエンジン断 (ENGINE_FAILURE 等、
+ * category = infrastructure) を投げることもあるため、AgentError に限らず category で判定する。
+ * 通常の goal 未達 (アサーション失敗 = category test) はフォールバックの対象。
+ */
+function isFatalError(error: unknown): string | null {
+  if (!isE2EError(error)) return null;
+  if (error.category === 'infrastructure') return error.code;
+  if (isAgentError(error) && FATAL_AGENT_ERROR_CODES.has(error.code)) return error.code;
+  return null;
+}
+
+type ButtonLocator = ReturnType<Screen['getByRole']>;
+
+/**
+ * いずれかのロケータが表示されるまで待ち、表示されたものを返す (どれも出なければ null)。
+ * isVisible() は待機しないため、画面遷移中の状態判定にはこれを使う。
+ */
+async function waitForAnyVisible(
+  locators: readonly ButtonLocator[],
+  timeout: number,
+  message: string
+): Promise<ButtonLocator | null> {
+  let found: ButtonLocator | null = null;
+  try {
+    await expect
+      .poll(
+        async () => {
+          found = null;
+          for (const locator of locators) {
+            if (await locator.isVisible()) {
+              found = locator;
+              return true;
+            }
+          }
+          return false;
+        },
+        { timeout, message }
+      )
+      .toBe(true);
+  } catch {
+    return null;
+  }
+  return found;
+}
 
 /** ログ用にエラーの本文だけを取り出す */
 function describeError(error: unknown): string {
@@ -76,8 +122,9 @@ async function actOrFallback(
     await goal();
     return 'agent';
   } catch (error) {
-    if (isAgentError(error) && FATAL_AGENT_ERROR_CODES.has(error.code)) {
-      console.log(`[agent step fatal: ${error.code}] ${describeError(error)}`);
+    const fatalCode = isFatalError(error);
+    if (fatalCode !== null) {
+      console.log(`[agent step fatal: ${fatalCode}] ${describeError(error)}`);
       throw error;
     }
     // agent.act 自体の失敗か、act が完了判定しても goal に達していなかったかを区別して残す
@@ -155,12 +202,22 @@ test(
         await expect(pauseButton).toBeVisible();
       },
       async () => {
-        if (await pauseButton.isVisible()) return; // 既に再生中
-        if (!(await playButton.isVisible())) {
-          if (!(await todayCard.isVisible())) {
-            // ホームでもレッスン画面でもない (遷移中・別画面) なら初回状態からやり直す
-            await resetToHome(app, screen);
-          }
+        // isVisible() は待機しないので、遷移中に false を読んでやり直さないよう
+        // 表示されるまで待ってから状態を判定する
+        const lessonControl = await waitForAnyVisible(
+          [pauseButton, playButton],
+          10_000,
+          'レッスン画面 (再生 / 一時停止ボタン) かホーム (今日の1本) が表示されること'
+        );
+        if (lessonControl === pauseButton) return; // 既に再生中
+        if (lessonControl !== playButton) {
+          // レッスン画面ではない → ホームか別画面かを確認してからカードを開く
+          const card = await waitForAnyVisible(
+            [todayCard],
+            5_000,
+            'ホーム (今日の1本) が表示されること'
+          );
+          if (card === null) await resetToHome(app, screen); // 別画面なら初回状態からやり直す
           await todayCard.tap();
         }
         await playButton.tap(); // レッスン画面の描画待ちは tap の自動待機に任せる
@@ -181,6 +238,8 @@ test(
     // 一時停止して停止状態に戻す (タップが吸収されることがあるため再試行する)。
     // 音声は約 36 秒と短く再生が自動停止するため、再生中の確認はここまでで終え、
     // 速度変更は停止状態で確認する。
+    // ループ条件の isVisible() は即時判定でよい: 直前の waitFor / expect で停止を確認済みか、
+    // 直後に playButton.waitFor(3 秒) で待っているため
     for (let attempt = 1; attempt <= 3 && !(await playButton.isVisible()); attempt += 1) {
       try {
         await pauseButton.tap();
