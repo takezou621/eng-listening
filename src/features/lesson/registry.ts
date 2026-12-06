@@ -1,6 +1,9 @@
 import airportJson from '@/assets/lessons/at-the-airport/lesson.json';
+import beachJson from '@/assets/lessons/a-day-at-the-beach/lesson.json';
+import bicycleJson from '@/assets/lessons/renting-a-bicycle/lesson.json';
 import cafeJson from '@/assets/lessons/cafe-ordering/lesson.json';
 import directionsJson from '@/assets/lessons/asking-directions/lesson.json';
+import doctorJson from '@/assets/lessons/seeing-a-doctor/lesson.json';
 import gymJson from '@/assets/lessons/gym-signup/lesson.json';
 import hometownJson from '@/assets/lessons/introducing-my-hometown/lesson.json';
 import hotelJson from '@/assets/lessons/hotel-checkin/lesson.json';
@@ -16,9 +19,9 @@ import smallTalkJson from '@/assets/lessons/small-talk-coworker/lesson.json';
 import { assertValidLesson, type LessonData } from '@/features/lesson/types';
 
 /**
- * パイプライン生成レッスンの登録表 (v1.0 12 本 + v1.2 希少音変化特化 3 本 = 15 本)。
+ * パイプライン生成レッスンの登録表 (v1.0 12 本 + v1.2 希少音変化特化 3 本 + v1.22 第 2 波 3 本 = 18 本)。
  *
- * - CATALOG が計画の全 15 本。BUNDLES は音声付きで同梱済みのもの。
+ * - CATALOG が計画の全 18 本。BUNDLES は音声付きで同梱済みのもの。
  * - BUNDLES に無いレッスンは「準備中」表示になり、クラッシュしない
  *   (音声の生成は tools/content/ のパイプラインで行う。docs/content-pipeline.md)。
  * - Metro がアセットを静的に解決するため、require のパスはリテラルで書く。
@@ -44,11 +47,14 @@ export const LESSON_CATALOG: CatalogEntry[] = [
   { id: 'small-talk-coworker', title: 'Small Talk with a Coworker', titleJa: '同僚との雑談', type: 'conversation', level: 'intermediate' },
   { id: 'gym-signup', title: 'Joining a Gym', titleJa: 'ジムに入会する', type: 'conversation', level: 'beginner' },
   { id: 'weekend-plans', title: 'Making Weekend Plans', titleJa: '週末の計画を立てる', type: 'conversation', level: 'intermediate' },
+  { id: 'seeing-a-doctor', title: 'Seeing a Doctor', titleJa: '診察を受ける', type: 'conversation', level: 'intermediate' },
+  { id: 'renting-a-bicycle', title: 'Renting a Bicycle', titleJa: '自転車をレンタルする', type: 'conversation', level: 'beginner' },
   { id: 'my-morning-routine', title: 'My Morning Routine', titleJa: '朝の習慣', type: 'monologue', level: 'beginner' },
   { id: 'weekend-in-kyoto', title: 'A Weekend Trip to Kyoto', titleJa: '週末の京都旅行', type: 'monologue', level: 'intermediate' },
   { id: 'introducing-my-hometown', title: 'Introducing My Hometown', titleJa: '故郷の紹介', type: 'monologue', level: 'intermediate' },
   { id: 'my-favorite-movie', title: 'My Favorite Movie', titleJa: '好きな映画', type: 'monologue', level: 'beginner' },
   { id: 'rainy-day-indoors', title: 'A Rainy Day Indoors', titleJa: '雨の日はおうち時間', type: 'monologue', level: 'intermediate' },
+  { id: 'a-day-at-the-beach', title: 'A Day at the Beach', titleJa: '海での一日', type: 'monologue', level: 'beginner' },
 ];
 
 function loadLesson(json: unknown, id: string): LessonData {
@@ -107,6 +113,14 @@ export const BUNDLES: Record<string, LessonBundle> = {
     data: loadLesson(plansJson, 'weekend-plans'),
     audio: require('@/assets/lessons/weekend-plans/audio.m4a') as number,
   },
+  'seeing-a-doctor': {
+    data: loadLesson(doctorJson, 'seeing-a-doctor'),
+    audio: require('@/assets/lessons/seeing-a-doctor/audio.m4a') as number,
+  },
+  'renting-a-bicycle': {
+    data: loadLesson(bicycleJson, 'renting-a-bicycle'),
+    audio: require('@/assets/lessons/renting-a-bicycle/audio.m4a') as number,
+  },
   'my-morning-routine': {
     data: loadLesson(morningJson, 'my-morning-routine'),
     audio: require('@/assets/lessons/my-morning-routine/audio.m4a') as number,
@@ -127,6 +141,10 @@ export const BUNDLES: Record<string, LessonBundle> = {
     data: loadLesson(rainyJson, 'rainy-day-indoors'),
     audio: require('@/assets/lessons/rainy-day-indoors/audio.m4a') as number,
   },
+  'a-day-at-the-beach': {
+    data: loadLesson(beachJson, 'a-day-at-the-beach'),
+    audio: require('@/assets/lessons/a-day-at-the-beach/audio.m4a') as number,
+  },
 };
 
 export const DEFAULT_LESSON_ID = 'cafe-ordering';
@@ -137,7 +155,7 @@ export interface LessonListItem {
   bundle: LessonBundle | null;
 }
 
-/** 計画 15 本の一覧。音声の有無を含めて返す */
+/** 計画 18 本の一覧。音声の有無を含めて返す */
 export function getLessonList(): LessonListItem[] {
   return LESSON_CATALOG.map((entry) => ({
     entry,

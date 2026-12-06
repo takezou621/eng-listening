@@ -1,0 +1,1230 @@
+{
+ "id": "renting-a-bicycle",
+ "title": "Renting a Bicycle",
+ "titleJa": "自転車をレンタルする",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "transport",
+ "audio": "audio.m4a",
+ "durationSec": 49.282,
+ "speakerNames": {
+  "female": "Clerk",
+  "male": "Guest"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-06T01:12:42Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "male",
+   "startSec": 0.0,
+   "endSec": 2.724,
+   "text": "Hi, I'd like to rent a bike for two hours.",
+   "translationJa": "こんにちは。自転車を 2 時間借りたいのですが。",
+   "chunks": [
+    {
+     "text": "Hi,",
+     "startSec": 0.0,
+     "endSec": 0.28
+    },
+    {
+     "text": "I'd like to rent a bike",
+     "startSec": 0.54,
+     "endSec": 1.4
+    },
+    {
+     "text": "for two hours.",
+     "startSec": 1.4,
+     "endSec": 2.12
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi,",
+     "startSec": 0.0,
+     "endSec": 0.28
+    },
+    {
+     "text": "I'd",
+     "startSec": 0.54,
+     "endSec": 0.72
+    },
+    {
+     "text": "like",
+     "startSec": 0.72,
+     "endSec": 0.82
+    },
+    {
+     "text": "to",
+     "startSec": 0.82,
+     "endSec": 0.94
+    },
+    {
+     "text": "rent",
+     "startSec": 0.94,
+     "endSec": 1.1
+    },
+    {
+     "text": "a",
+     "startSec": 1.1,
+     "endSec": 1.22
+    },
+    {
+     "text": "bike",
+     "startSec": 1.22,
+     "endSec": 1.4
+    },
+    {
+     "text": "for",
+     "startSec": 1.4,
+     "endSec": 1.62
+    },
+    {
+     "text": "two",
+     "startSec": 1.62,
+     "endSec": 1.8
+    },
+    {
+     "text": "hours.",
+     "startSec": 1.8,
+     "endSec": 2.12
+    }
+   ],
+   "linking": [
+    {
+     "span": "to",
+     "type": "weak-form",
+     "ipa": "/tə/",
+     "noteJa": "不定詞の to は弱形になり、「トゥー」ではなく「タ」に近い短い音で発音されます。"
+    },
+    {
+     "span": "rent a",
+     "type": "linking",
+     "ipa": "/rɛnt‿ə/",
+     "noteJa": "rent の語尾の /t/ が次の a につながって「レンタ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "female",
+   "startSec": 3.224,
+   "endSec": 6.914,
+   "text": "Sure. We have city bikes, and that includes a helmet.",
+   "translationJa": "はい。シティサイクルがあります。ヘルメットも含まれます。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 3.224,
+     "endSec": 3.504
+    },
+    {
+     "text": "We have city bikes,",
+     "startSec": 3.844,
+     "endSec": 4.784
+    },
+    {
+     "text": "and that includes a helmet.",
+     "startSec": 5.244,
+     "endSec": 6.244
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 3.224,
+     "endSec": 3.504
+    },
+    {
+     "text": "We",
+     "startSec": 3.844,
+     "endSec": 4.024
+    },
+    {
+     "text": "have",
+     "startSec": 4.024,
+     "endSec": 4.224
+    },
+    {
+     "text": "city",
+     "startSec": 4.224,
+     "endSec": 4.444
+    },
+    {
+     "text": "bikes,",
+     "startSec": 4.444,
+     "endSec": 4.784
+    },
+    {
+     "text": "and",
+     "startSec": 5.244,
+     "endSec": 5.324
+    },
+    {
+     "text": "that",
+     "startSec": 5.324,
+     "endSec": 5.444
+    },
+    {
+     "text": "includes",
+     "startSec": 5.444,
+     "endSec": 5.724
+    },
+    {
+     "text": "a",
+     "startSec": 5.724,
+     "endSec": 6.024
+    },
+    {
+     "text": "helmet.",
+     "startSec": 6.024,
+     "endSec": 6.244
+    }
+   ],
+   "linking": [
+    {
+     "span": "and",
+     "type": "weak-form",
+     "ipa": "/ən/",
+     "noteJa": "and は弱形になり、/d/ が落ちて「アンド」ではなく「アン」のように軽く聞こえます。"
+    },
+    {
+     "span": "includes a",
+     "type": "linking",
+     "ipa": "/ɪnˈkluːdz‿ə/",
+     "noteJa": "includes の語尾の /z/ が次の a につながって「インクルードザ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "startSec": 7.414,
+   "endSec": 10.272,
+   "text": "Do I have to pay for the helmet, or is it free?",
+   "translationJa": "ヘルメットは有料ですか、それとも無料ですか。",
+   "chunks": [
+    {
+     "text": "Do I have to pay",
+     "startSec": 7.414,
+     "endSec": 8.014
+    },
+    {
+     "text": "for the helmet,",
+     "startSec": 8.014,
+     "endSec": 8.574
+    },
+    {
+     "text": "or is it free?",
+     "startSec": 8.574,
+     "endSec": 9.394
+    }
+   ],
+   "words": [
+    {
+     "text": "Do",
+     "startSec": 7.414,
+     "endSec": 7.514
+    },
+    {
+     "text": "I",
+     "startSec": 7.514,
+     "endSec": 7.614
+    },
+    {
+     "text": "have",
+     "startSec": 7.614,
+     "endSec": 7.734
+    },
+    {
+     "text": "to",
+     "startSec": 7.734,
+     "endSec": 7.834
+    },
+    {
+     "text": "pay",
+     "startSec": 7.834,
+     "endSec": 8.014
+    },
+    {
+     "text": "for",
+     "startSec": 8.014,
+     "endSec": 8.194
+    },
+    {
+     "text": "the",
+     "startSec": 8.194,
+     "endSec": 8.294
+    },
+    {
+     "text": "helmet,",
+     "startSec": 8.294,
+     "endSec": 8.574
+    },
+    {
+     "text": "or",
+     "startSec": 8.574,
+     "endSec": 8.934
+    },
+    {
+     "text": "is",
+     "startSec": 8.934,
+     "endSec": 9.074
+    },
+    {
+     "text": "it",
+     "startSec": 9.074,
+     "endSec": 9.174
+    },
+    {
+     "text": "free?",
+     "startSec": 9.174,
+     "endSec": 9.394
+    }
+   ],
+   "linking": [
+    {
+     "span": "for",
+     "type": "weak-form",
+     "ipa": "/fər/",
+     "noteJa": "前置詞の for は弱形になり、「フォー」ではなく「ファ」のように短く発音されます。"
+    },
+    {
+     "span": "is it",
+     "type": "linking",
+     "ipa": "/ɪz‿ɪt/",
+     "noteJa": "is の /z/ が次の it につながり、「イズ イット」ではなく「イジット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "startSec": 10.772,
+   "endSec": 13.962,
+   "text": "It's free, but you have to leave it at the counter.",
+   "translationJa": "無料です。ただ、カウンターに置いていただきます。",
+   "chunks": [
+    {
+     "text": "It's free,",
+     "startSec": 10.772,
+     "endSec": 11.252
+    },
+    {
+     "text": "but you have to leave it at the counter.",
+     "startSec": 11.572,
+     "endSec": 12.972
+    }
+   ],
+   "words": [
+    {
+     "text": "It's",
+     "startSec": 10.772,
+     "endSec": 11.012
+    },
+    {
+     "text": "free,",
+     "startSec": 11.012,
+     "endSec": 11.252
+    },
+    {
+     "text": "but",
+     "startSec": 11.572,
+     "endSec": 11.712
+    },
+    {
+     "text": "you",
+     "startSec": 11.712,
+     "endSec": 11.852
+    },
+    {
+     "text": "have",
+     "startSec": 11.852,
+     "endSec": 12.012
+    },
+    {
+     "text": "to",
+     "startSec": 12.012,
+     "endSec": 12.152
+    },
+    {
+     "text": "leave",
+     "startSec": 12.152,
+     "endSec": 12.332
+    },
+    {
+     "text": "it",
+     "startSec": 12.332,
+     "endSec": 12.492
+    },
+    {
+     "text": "at",
+     "startSec": 12.492,
+     "endSec": 12.592
+    },
+    {
+     "text": "the",
+     "startSec": 12.592,
+     "endSec": 12.712
+    },
+    {
+     "text": "counter.",
+     "startSec": 12.712,
+     "endSec": 12.972
+    }
+   ],
+   "linking": [
+    {
+     "span": "to",
+     "type": "weak-form",
+     "ipa": "/tə/",
+     "noteJa": "have to の to は弱形になり、「トゥー」ではなく「タ」に近い音になります。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "startSec": 14.462,
+   "endSec": 16.749,
+   "text": "Can I return it at the station near the park?",
+   "translationJa": "公園の近くの駅で返せますか。",
+   "chunks": [
+    {
+     "text": "Can I return it",
+     "startSec": 14.462,
+     "endSec": 15.142
+    },
+    {
+     "text": "at the station near the park?",
+     "startSec": 15.142,
+     "endSec": 16.222
+    }
+   ],
+   "words": [
+    {
+     "text": "Can",
+     "startSec": 14.462,
+     "endSec": 14.582
+    },
+    {
+     "text": "I",
+     "startSec": 14.582,
+     "endSec": 14.662
+    },
+    {
+     "text": "return",
+     "startSec": 14.662,
+     "endSec": 14.902
+    },
+    {
+     "text": "it",
+     "startSec": 14.902,
+     "endSec": 15.142
+    },
+    {
+     "text": "at",
+     "startSec": 15.142,
+     "endSec": 15.202
+    },
+    {
+     "text": "the",
+     "startSec": 15.202,
+     "endSec": 15.302
+    },
+    {
+     "text": "station",
+     "startSec": 15.302,
+     "endSec": 15.602
+    },
+    {
+     "text": "near",
+     "startSec": 15.602,
+     "endSec": 15.862
+    },
+    {
+     "text": "the",
+     "startSec": 15.862,
+     "endSec": 15.982
+    },
+    {
+     "text": "park?",
+     "startSec": 15.982,
+     "endSec": 16.222
+    }
+   ],
+   "linking": [
+    {
+     "span": "at the",
+     "type": "weak-form",
+     "ipa": "/ət ðə/",
+     "noteJa": "at は弱形になり /æ/ が /ə/ に変わって、「アット ザ」ではなく「アッザ」のように軽く聞こえます。"
+    },
+    {
+     "span": "return it",
+     "type": "linking",
+     "ipa": "/rɪˈtɜrn‿ɪt/",
+     "noteJa": "return の語尾の /n/ が次の it につながって「リターンイット」ではなく「リターニット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "startSec": 17.249,
+   "endSec": 22.53,
+   "text": "Yes, you can. Just bring it back by five and drop it at the same spot.",
+   "translationJa": "はい、できます。5 時までに同じ場所に返してください。",
+   "chunks": [
+    {
+     "text": "Yes, you can.",
+     "startSec": 17.249,
+     "endSec": 18.389
+    },
+    {
+     "text": "Just bring it back by five",
+     "startSec": 18.749,
+     "endSec": 20.169
+    },
+    {
+     "text": "and drop it at the same spot.",
+     "startSec": 20.169,
+     "endSec": 21.629
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 17.249,
+     "endSec": 17.489
+    },
+    {
+     "text": "you",
+     "startSec": 17.889,
+     "endSec": 18.089
+    },
+    {
+     "text": "can.",
+     "startSec": 18.089,
+     "endSec": 18.389
+    },
+    {
+     "text": "Just",
+     "startSec": 18.749,
+     "endSec": 19.009
+    },
+    {
+     "text": "bring",
+     "startSec": 19.009,
+     "endSec": 19.269
+    },
+    {
+     "text": "it",
+     "startSec": 19.269,
+     "endSec": 19.409
+    },
+    {
+     "text": "back",
+     "startSec": 19.409,
+     "endSec": 19.629
+    },
+    {
+     "text": "by",
+     "startSec": 19.629,
+     "endSec": 19.849
+    },
+    {
+     "text": "five",
+     "startSec": 19.849,
+     "endSec": 20.169
+    },
+    {
+     "text": "and",
+     "startSec": 20.169,
+     "endSec": 20.409
+    },
+    {
+     "text": "drop",
+     "startSec": 20.409,
+     "endSec": 20.569
+    },
+    {
+     "text": "it",
+     "startSec": 20.569,
+     "endSec": 20.769
+    },
+    {
+     "text": "at",
+     "startSec": 20.769,
+     "endSec": 20.889
+    },
+    {
+     "text": "the",
+     "startSec": 20.889,
+     "endSec": 20.989
+    },
+    {
+     "text": "same",
+     "startSec": 20.989,
+     "endSec": 21.189
+    },
+    {
+     "text": "spot.",
+     "startSec": 21.189,
+     "endSec": 21.629
+    }
+   ],
+   "linking": [
+    {
+     "span": "and",
+     "type": "weak-form",
+     "ipa": "/ən/",
+     "noteJa": "and は子音の前で弱形になり、/d/ が落ちて「アンド」ではなく「アン」のように聞こえます。"
+    },
+    {
+     "span": "drop it",
+     "type": "linking",
+     "ipa": "/drɑp‿ɪt/",
+     "noteJa": "drop の語尾の /p/ が次の it につながって「ドロップイット」ではなく「ドロッピット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "startSec": 23.03,
+   "endSec": 26.317,
+   "text": "What happens if I'm late and I can't bring it back in time?",
+   "translationJa": "遅れて時間までに返せなかったらどうなりますか。",
+   "chunks": [
+    {
+     "text": "What happens",
+     "startSec": 23.03,
+     "endSec": 23.43
+    },
+    {
+     "text": "if I'm late",
+     "startSec": 23.43,
+     "endSec": 24.01
+    },
+    {
+     "text": "and I can't bring it back in time?",
+     "startSec": 24.01,
+     "endSec": 25.47
+    }
+   ],
+   "words": [
+    {
+     "text": "What",
+     "startSec": 23.03,
+     "endSec": 23.13
+    },
+    {
+     "text": "happens",
+     "startSec": 23.13,
+     "endSec": 23.43
+    },
+    {
+     "text": "if",
+     "startSec": 23.43,
+     "endSec": 23.63
+    },
+    {
+     "text": "I'm",
+     "startSec": 23.63,
+     "endSec": 23.81
+    },
+    {
+     "text": "late",
+     "startSec": 23.81,
+     "endSec": 24.01
+    },
+    {
+     "text": "and",
+     "startSec": 24.01,
+     "endSec": 24.19
+    },
+    {
+     "text": "I",
+     "startSec": 24.19,
+     "endSec": 24.29
+    },
+    {
+     "text": "can't",
+     "startSec": 24.29,
+     "endSec": 24.57
+    },
+    {
+     "text": "bring",
+     "startSec": 24.57,
+     "endSec": 24.71
+    },
+    {
+     "text": "it",
+     "startSec": 24.71,
+     "endSec": 24.85
+    },
+    {
+     "text": "back",
+     "startSec": 24.85,
+     "endSec": 25.03
+    },
+    {
+     "text": "in",
+     "startSec": 25.03,
+     "endSec": 25.19
+    },
+    {
+     "text": "time?",
+     "startSec": 25.19,
+     "endSec": 25.47
+    }
+   ],
+   "linking": [
+    {
+     "span": "and I",
+     "type": "weak-form",
+     "ipa": "/ən‿aɪ/",
+     "noteJa": "and は弱形になり、/d/ が落ちて次の I につながり、「アンドアイ」ではなく「アナイ」のように聞こえます。"
+    },
+    {
+     "span": "happens if",
+     "type": "linking",
+     "ipa": "/ˈhæpənz‿ɪf/",
+     "noteJa": "happens の語尾の /z/ が次の if につながって「ハップンズ イフ」ではなく「ハップンズィフ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "startSec": 26.817,
+   "endSec": 30.776,
+   "text": "You can call us, and we will pick it up for two thousand yen.",
+   "translationJa": "電話をいただければ、2,000 円で引き取りに伺います。",
+   "chunks": [
+    {
+     "text": "You can call us,",
+     "startSec": 26.817,
+     "endSec": 27.637
+    },
+    {
+     "text": "and we will pick it up",
+     "startSec": 27.917,
+     "endSec": 28.817
+    },
+    {
+     "text": "for two thousand yen.",
+     "startSec": 28.817,
+     "endSec": 29.877
+    }
+   ],
+   "words": [
+    {
+     "text": "You",
+     "startSec": 26.817,
+     "endSec": 26.937
+    },
+    {
+     "text": "can",
+     "startSec": 26.937,
+     "endSec": 27.097
+    },
+    {
+     "text": "call",
+     "startSec": 27.097,
+     "endSec": 27.317
+    },
+    {
+     "text": "us,",
+     "startSec": 27.317,
+     "endSec": 27.637
+    },
+    {
+     "text": "and",
+     "startSec": 27.917,
+     "endSec": 28.037
+    },
+    {
+     "text": "we",
+     "startSec": 28.037,
+     "endSec": 28.157
+    },
+    {
+     "text": "will",
+     "startSec": 28.157,
+     "endSec": 28.317
+    },
+    {
+     "text": "pick",
+     "startSec": 28.317,
+     "endSec": 28.497
+    },
+    {
+     "text": "it",
+     "startSec": 28.497,
+     "endSec": 28.677
+    },
+    {
+     "text": "up",
+     "startSec": 28.677,
+     "endSec": 28.817
+    },
+    {
+     "text": "for",
+     "startSec": 28.817,
+     "endSec": 29.037
+    },
+    {
+     "text": "two",
+     "startSec": 29.037,
+     "endSec": 29.179
+    },
+    {
+     "text": "thousand",
+     "startSec": 29.179,
+     "endSec": 29.557
+    },
+    {
+     "text": "yen.",
+     "startSec": 29.557,
+     "endSec": 29.877
+    }
+   ],
+   "linking": [
+    {
+     "span": "can",
+     "type": "weak-form",
+     "ipa": "/kən/",
+     "noteJa": "助動詞の can は弱形になり、「キャン」ではなく「クン」のように軽く聞こえます。"
+    },
+    {
+     "span": "and we",
+     "type": "weak-form",
+     "ipa": "/ən wi/",
+     "noteJa": "and は弱形になり、/d/ が落ちて「アンドゥイー」ではなく「アンウィー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "startSec": 31.276,
+   "endSec": 35.05,
+   "text": "That's a bit expensive, but it's better than walking for an hour.",
+   "translationJa": "それは少し高いですね。でも 1 時間歩くよりましです。",
+   "chunks": [
+    {
+     "text": "That's a bit expensive,",
+     "startSec": 31.276,
+     "endSec": 32.236
+    },
+    {
+     "text": "but it's better",
+     "startSec": 32.236,
+     "endSec": 33.036
+    },
+    {
+     "text": "than walking for an hour.",
+     "startSec": 33.036,
+     "endSec": 34.156
+    }
+   ],
+   "words": [
+    {
+     "text": "That's",
+     "startSec": 31.276,
+     "endSec": 31.516
+    },
+    {
+     "text": "a",
+     "startSec": 31.516,
+     "endSec": 31.576
+    },
+    {
+     "text": "bit",
+     "startSec": 31.576,
+     "endSec": 31.716
+    },
+    {
+     "text": "expensive,",
+     "startSec": 31.716,
+     "endSec": 32.236
+    },
+    {
+     "text": "but",
+     "startSec": 32.236,
+     "endSec": 32.696
+    },
+    {
+     "text": "it's",
+     "startSec": 32.696,
+     "endSec": 32.876
+    },
+    {
+     "text": "better",
+     "startSec": 32.876,
+     "endSec": 33.036
+    },
+    {
+     "text": "than",
+     "startSec": 33.036,
+     "endSec": 33.276
+    },
+    {
+     "text": "walking",
+     "startSec": 33.276,
+     "endSec": 33.496
+    },
+    {
+     "text": "for",
+     "startSec": 33.496,
+     "endSec": 33.816
+    },
+    {
+     "text": "an",
+     "startSec": 33.816,
+     "endSec": 33.916
+    },
+    {
+     "text": "hour.",
+     "startSec": 33.916,
+     "endSec": 34.156
+    }
+   ],
+   "linking": [
+    {
+     "span": "than",
+     "type": "weak-form",
+     "ipa": "/ðən/",
+     "noteJa": "接続詞の than は弱形になり、母音が /æ/ から /ə/ に変わって「ザーン」のようにはっきりではなく「ザン」と軽く短く聞こえます。"
+    },
+    {
+     "span": "for an",
+     "type": "weak-form",
+     "ipa": "/fər‿ən/",
+     "noteJa": "for も an も弱形になり、つながって「フォアン」ではなく「ファラン」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "startSec": 35.55,
+   "endSec": 41.568,
+   "text": "Do you want to add insurance? It's only three hundred yen and it covers rain and flat tires.",
+   "translationJa": "保険を付けますか。300 円で、雨の日やパンクにも対応します。",
+   "chunks": [
+    {
+     "text": "Do you want to add insurance?",
+     "startSec": 35.55,
+     "endSec": 36.61
+    },
+    {
+     "text": "It's only three hundred yen",
+     "startSec": 37.33,
+     "endSec": 38.61
+    },
+    {
+     "text": "and it covers rain and flat tires.",
+     "startSec": 38.61,
+     "endSec": 40.55
+    }
+   ],
+   "words": [
+    {
+     "text": "Do",
+     "startSec": 35.55,
+     "endSec": 35.65
+    },
+    {
+     "text": "you",
+     "startSec": 35.65,
+     "endSec": 35.75
+    },
+    {
+     "text": "want",
+     "startSec": 35.75,
+     "endSec": 35.89
+    },
+    {
+     "text": "to",
+     "startSec": 35.89,
+     "endSec": 36.03
+    },
+    {
+     "text": "add",
+     "startSec": 36.03,
+     "endSec": 36.19
+    },
+    {
+     "text": "insurance?",
+     "startSec": 36.19,
+     "endSec": 36.61
+    },
+    {
+     "text": "It's",
+     "startSec": 37.33,
+     "endSec": 37.53
+    },
+    {
+     "text": "only",
+     "startSec": 37.53,
+     "endSec": 37.69
+    },
+    {
+     "text": "three",
+     "startSec": 37.69,
+     "endSec": 37.84
+    },
+    {
+     "text": "hundred",
+     "startSec": 37.84,
+     "endSec": 38.05
+    },
+    {
+     "text": "yen",
+     "startSec": 38.05,
+     "endSec": 38.61
+    },
+    {
+     "text": "and",
+     "startSec": 38.61,
+     "endSec": 38.81
+    },
+    {
+     "text": "it",
+     "startSec": 38.81,
+     "endSec": 38.91
+    },
+    {
+     "text": "covers",
+     "startSec": 38.91,
+     "endSec": 39.17
+    },
+    {
+     "text": "rain",
+     "startSec": 39.17,
+     "endSec": 39.53
+    },
+    {
+     "text": "and",
+     "startSec": 39.53,
+     "endSec": 39.85
+    },
+    {
+     "text": "flat",
+     "startSec": 39.85,
+     "endSec": 40.09
+    },
+    {
+     "text": "tires.",
+     "startSec": 40.09,
+     "endSec": 40.55
+    }
+   ],
+   "linking": [
+    {
+     "span": "to",
+     "type": "weak-form",
+     "ipa": "/tə/",
+     "noteJa": "want to の to は弱形になり、「トゥー」ではなく「タ」に近い短い音になります。"
+    },
+    {
+     "span": "and it",
+     "type": "weak-form",
+     "ipa": "/ən‿ɪt/",
+     "noteJa": "and は弱形になり、/d/ が落ちて it につながり、「アンドイット」ではなく「アニット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "male",
+   "startSec": 42.068,
+   "endSec": 45.508,
+   "text": "No, thank you. I'll be careful and lock it every time.",
+   "translationJa": "いいえ、結構です。気をつけて、毎回鍵をかけます。",
+   "chunks": [
+    {
+     "text": "No, thank you.",
+     "startSec": 42.068,
+     "endSec": 42.968
+    },
+    {
+     "text": "I'll be careful",
+     "startSec": 43.288,
+     "endSec": 43.848
+    },
+    {
+     "text": "and lock it every time.",
+     "startSec": 43.848,
+     "endSec": 45.008
+    }
+   ],
+   "words": [
+    {
+     "text": "No,",
+     "startSec": 42.068,
+     "endSec": 42.248
+    },
+    {
+     "text": "thank",
+     "startSec": 42.528,
+     "endSec": 42.708
+    },
+    {
+     "text": "you.",
+     "startSec": 42.708,
+     "endSec": 42.968
+    },
+    {
+     "text": "I'll",
+     "startSec": 43.288,
+     "endSec": 43.408
+    },
+    {
+     "text": "be",
+     "startSec": 43.408,
+     "endSec": 43.508
+    },
+    {
+     "text": "careful",
+     "startSec": 43.508,
+     "endSec": 43.848
+    },
+    {
+     "text": "and",
+     "startSec": 43.848,
+     "endSec": 44.088
+    },
+    {
+     "text": "lock",
+     "startSec": 44.088,
+     "endSec": 44.268
+    },
+    {
+     "text": "it",
+     "startSec": 44.268,
+     "endSec": 44.448
+    },
+    {
+     "text": "every",
+     "startSec": 44.448,
+     "endSec": 44.648
+    },
+    {
+     "text": "time.",
+     "startSec": 44.648,
+     "endSec": 45.008
+    }
+   ],
+   "linking": [
+    {
+     "span": "and",
+     "type": "weak-form",
+     "ipa": "/ən/",
+     "noteJa": "and は子音の前で弱形になり、/d/ が落ちて「アンド」ではなく「アン」のように聞こえます。"
+    },
+    {
+     "span": "lock it",
+     "type": "linking",
+     "ipa": "/lɑk‿ɪt/",
+     "noteJa": "lock の語尾の /k/ が次の it につながって「ロック イット」ではなく「ロキット」に近く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "female",
+   "startSec": 46.008,
+   "endSec": 49.282,
+   "text": "Great. Here is your key, and enjoy your day!",
+   "translationJa": "かしこまりました。こちらが鍵です。良い一日を!",
+   "chunks": [
+    {
+     "text": "Great.",
+     "startSec": 46.008,
+     "endSec": 46.288
+    },
+    {
+     "text": "Here is your key,",
+     "startSec": 46.708,
+     "endSec": 47.508
+    },
+    {
+     "text": "and enjoy your day!",
+     "startSec": 47.868,
+     "endSec": 48.768
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 46.008,
+     "endSec": 46.288
+    },
+    {
+     "text": "Here",
+     "startSec": 46.708,
+     "endSec": 46.928
+    },
+    {
+     "text": "is",
+     "startSec": 46.928,
+     "endSec": 47.128
+    },
+    {
+     "text": "your",
+     "startSec": 47.128,
+     "endSec": 47.248
+    },
+    {
+     "text": "key,",
+     "startSec": 47.248,
+     "endSec": 47.508
+    },
+    {
+     "text": "and",
+     "startSec": 47.868,
+     "endSec": 47.988
+    },
+    {
+     "text": "enjoy",
+     "startSec": 47.988,
+     "endSec": 48.228
+    },
+    {
+     "text": "your",
+     "startSec": 48.228,
+     "endSec": 48.528
+    },
+    {
+     "text": "day!",
+     "startSec": 48.528,
+     "endSec": 48.768
+    }
+   ],
+   "linking": [
+    {
+     "span": "Here is",
+     "type": "linking",
+     "ipa": "/hɪr‿ɪz/",
+     "noteJa": "here の語尾の /r/ が次の is につながって「ヒアイズ」ではなく「ヒアリズ」のように聞こえます。"
+    },
+    {
+     "span": "and enjoy",
+     "type": "weak-form",
+     "ipa": "/ən ɪnˈdʒɔɪ/",
+     "noteJa": "and は母音の前で弱形になり、「アンド」ではなく「アン」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

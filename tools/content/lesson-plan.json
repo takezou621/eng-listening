@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "noteJa": "v1.0 の 12 本計画 (GM 決定: 会話 8 本 + モノローグ 4 本、初級 6 + 中級 6)。シチュエーションは重複しない。行数の目安: 会話 8〜12 行、モノローグ 10〜14 行。speakerNames と lines は LLM 生成 (generate_scripts.py) が決めるため、ここには書かない。v1.2 (#104): 希少音変化タイプ (同化・侵入・弱形) に焦点を当てた 3 本を追加 (situation にタイプ別の注釈方針を記載)。",
+  "noteJa": "v1.0 の 12 本計画 (GM 決定: 会話 8 本 + モノローグ 4 本、初級 6 + 中級 6)。シチュエーションは重複しない。行数の目安: 会話 8〜12 行、モノローグ 10〜14 行。speakerNames と lines は LLM 生成 (generate_scripts.py) が決めるため、ここには書かない。v1.2 (#104): 希少音変化タイプ (同化・侵入・弱形) に焦点を当てた 3 本を追加 (situation にタイプ別の注釈方針を記載)。 v1.22 (#104 第 2 波): 同タイプを焦点とする 3 本 (seeing-a-doctor 同化 / a-day-at-the-beach 侵入 / renting-a-bicycle 弱形) を追加。各レッスンの focus {type, minCount} は generate_scripts.py の validate_script が強制する (不足時は再生成)。",
   "lessons": [
     {
       "id": "cafe-ordering",
@@ -151,6 +151,48 @@
       "category": "leisure",
       "situation": "雨で出かけられなかった日曜日に、家で映画や読書、お茶、夜の食事をどう過ごしたかを話すモノローグ。音変化注釈は侵入 (intrusion: 「the idea of it」「saw a movie」「law and order」のように、語末母音の後に /r/・/w/・/j/ が挟まって聞こえる現象) を中心に配置し、レッスン全体で intrusion を最低 4 箇所含める。それ以外は自然な音変化で合計 6 箇所以上。",
       "speakers": ["narrator"]
+    },
+    {
+      "id": "seeing-a-doctor",
+      "title": "Seeing a Doctor",
+      "titleJa": "診察を受ける",
+      "type": "conversation",
+      "level": "intermediate",
+      "category": "medical",
+      "situation": "診察室で医師と患者が話す。どこが痛いか・いつからか・薬の飲み方・次の予約を具体的に決める。音変化注釈は同化 (assimilation) のみを中心に配置する: 語尾の子音が次の語頭の子音に合わせて調音位置が変わるもの (n→m: ten minutes / can pay / on Monday / green pill / in the morning×不可。n→ŋ: in case / can go / one cup / then come。d→b: good boy / good plan / bad pain / would be。t→p: best price / that book / right place / white bread)。レッスン全体で assimilation を最低 7 箇所含める。同化は起きない語の組 (basic plan など) に assimilation を付けない。それ以外は自然な音変化で合計 8 箇所以上。",
+      "speakers": ["female", "male"],
+      "focus": {
+        "type": "assimilation",
+        "minCount": 7
+      }
+    },
+    {
+      "id": "a-day-at-the-beach",
+      "title": "A Day at the Beach",
+      "titleJa": "海での一日",
+      "type": "monologue",
+      "level": "beginner",
+      "category": "beach",
+      "situation": "夏の休日に友人と海へ行った一日のモノローグ。電車での移動・海での泳ぎ・昼食・夕方の帰り道を平易な語彙で話す。音変化注釈は侵入 (intrusion) を中心に配置する: en-US 音声で実際に起きる母音連続の渡り音 (/w/: go out / do it / so I / blue and / to it / so easy / no other。/j/: see any / very easy / my uncle / the idea / Sunday I / tea and)。en-US で通常入らない intrusive /r/ や子音で始まる語の前には intrusion を付けない。レッスン全体で intrusion を最低 7 箇所含める。それ以外は自然な音変化で合計 8 箇所以上。",
+      "speakers": ["narrator"],
+      "focus": {
+        "type": "intrusion",
+        "minCount": 7
+      }
+    },
+    {
+      "id": "renting-a-bicycle",
+      "title": "Renting a Bicycle",
+      "titleJa": "自転車をレンタルする",
+      "type": "conversation",
+      "level": "beginner",
+      "category": "transport",
+      "situation": "観光地のレンタルサイクル店で店員と客が話す。料金・返却場所・時間・鍵・ヘルメットを具体的に決める。音変化注釈は弱形 (weak-form) のみを中心に配置する: 機能語が弱化してあいまい母音になるもの (to /tə/・for /fər/・and /ən/・can /kən/・of /əv/・at /ət/・from /frəm/・was /wəz/・have /həv/・that /ðət/・than /ðən/・a /ə/・an /ən/)。文は機能語を意識的に多く含める。レッスン全体で weak-form を最低 8 箇所含める。強勢が置かれる機能語 (文末の for や強調された can) には weak-form を付けない。それ以外は自然な音変化で合計 9 箇所以上。",
+      "speakers": ["female", "male"],
+      "focus": {
+        "type": "weak-form",
+        "minCount": 8
+      }
     }
   ]
 }

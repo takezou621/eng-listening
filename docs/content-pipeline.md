@@ -11,7 +11,7 @@ Text-to-Speech に置き換えている (GM 決定: Gemini TTS はアニメ側�
 ## 全体の流れ
 
 ```
-tools/content/lesson-plan.json       # 12 本計画 (id / type / level / category / situation / speakers)
+tools/content/lesson-plan.json       # 18 本計画 (id / type / level / category / situation / speakers / focus?)
         │  ⓪ generate_scripts.py     LLM (Gemini) で台本 JSON を生成 + バリデーション
         ▼
 tools/content/lessons/<id>.json      # 入力: 台本 (話者・英文・チャンク・直訳・リンキング注釈)
@@ -35,9 +35,10 @@ assets/lessons/<id>/                 # 出力: アプリが読む成果物 (コ�
 
 ## 台本の LLM 生成 (Issue #1, generate_scripts.py)
 
-12 本計画は `tools/content/lesson-plan.json` (v1.0: 会話 8 本 + モノローグ 4 本、
-初級 6 + 中級 6、シチュエーション重複なし)。cafe-ordering は既存ファイルが正なので
-再生成しない (`--force` を付けても常にスキップする)。
+18 本計画は `tools/content/lesson-plan.json` (v1.0: 会話 8 本 + モノローグ 4 本の 12 本、
+v1.2 #104 第 1 波: 希少音変化特化 3 本、v1.22 #104 第 2 波: 希少音変化特化 3 本の計 18 本、
+シチュエーション重複なし)。cafe-ordering は既存ファイルが正なので再生成しない
+(`--force` を付けても常にスキップする)。
 
 ```bash
 # 全レッスン (既存ファイルはスキップ)
@@ -54,7 +55,8 @@ GEMINI_API_KEY=... uv run --project tools/content python tools/content/generate_
   存在しないため、この環境でアニメ側が実際に使っている環境変数方式を再利用している。
 - **品質ルール (プロンプトで指示 + バリデーションで強制)**:
   - 英文は TOEIC 400〜750 レベル。「知っている単語なのに聞き取れない」音の変化を体験できる
-  - linking 注釈は 1 レッスン 6 箇所以上、1 行 1〜2 箇所まで
+  - linking 注釈は 1 レッスン 6 箇所以上、1 行 1〜2 箇所まで（同一行の重複 span は拒否）
+  - 計画に `focus: { type, minCount }` があるレッスンは、指定タイプの注釈を `minCount` 箇所以上含めること（`focus.type` / `minCount` の不正は `SystemExit`、件数不足時は再生成）
   - linking.span は text の部分文字列と完全一致
   - chunks は半角スペース 1 個で連結すると text と一致 (空白正規化のうえ検証)
   - translationJa は文単位の自然な日本語訳

@@ -1,0 +1,286 @@
+{
+ "id": "a-day-at-the-beach",
+ "title": "A Day at the Beach",
+ "titleJa": "海での一日",
+ "type": "monologue",
+ "level": "beginner",
+ "category": "beach",
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "lines": [
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "text": "Last Sunday I went to the sea with two friends.",
+   "translationJa": "先週の日曜、友達 2 人と海へ行きました。",
+   "chunks": [
+    "Last Sunday I went to the sea",
+    "with two friends."
+   ],
+   "linking": [
+    {
+     "span": "Sunday I",
+     "type": "intrusion",
+     "ipa": "/ˈsʌndeɪ‿j‿aɪ/",
+     "noteJa": "母音で終わる Sunday と母音で始まる I の間に軽い /j/ 音が挟まり、「サンデイアイ」ではなく「サンデイヤイ」のようにつながります。"
+    },
+    {
+     "span": "went to",
+     "type": "elision",
+     "ipa": "/wɛn tə/",
+     "noteJa": "went の語尾の /t/ が次の to の /t/ と重なって落ち、「ウェントゥー」ではなく「ウェントゥ」のように短く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "text": "We got on the train at nine and sat by the window.",
+   "translationJa": "9 時に電車に乗って、窓側の席に座りました。",
+   "chunks": [
+    "We got on the train at nine",
+    "and sat by the window."
+   ],
+   "linking": [
+    {
+     "span": "train at",
+     "type": "linking",
+     "ipa": "/treɪn‿æt/",
+     "noteJa": "train の語尾の /n/ が次の at につながって「トレイナット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "text": "The sea was blue and very calm that day.",
+   "translationJa": "その日の海は青くて、とても穏やかでした。",
+   "chunks": [
+    "The sea was blue",
+    "and very calm that day."
+   ],
+   "linking": [
+    {
+     "span": "blue and",
+     "type": "intrusion",
+     "ipa": "/bluː‿w‿ənd/",
+     "noteJa": "母音で終わる blue の後ろに円唇の /w/ が滑り込み、and とつながって「ブルーアンド」ではなく「ブルーワンド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "text": "I said, \"It's so easy to relax here!\"",
+   "translationJa": "私は「ここだと本当に気が楽だね」と言いました。",
+   "chunks": [
+    "I said,",
+    "\"It's so easy to relax here!\""
+   ],
+   "linking": [
+    {
+     "span": "so easy",
+     "type": "intrusion",
+     "ipa": "/soʊ‿w‿ˈiːzi/",
+     "noteJa": "so の母音 /oʊ/ の後ろに /w/ が挟まって easy につながり、「ソーイージー」ではなく「ソウウィージー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "text": "My friend Ken saw a small island far out in the water.",
+   "translationJa": "友達のケンが、沖に小さな島を見つけました。",
+   "chunks": [
+    "My friend Ken",
+    "saw a small island",
+    "far out in the water."
+   ],
+   "linking": [
+    {
+     "span": "small island",
+     "type": "linking",
+     "ipa": "/smɔːl‿ˈaɪlənd/",
+     "noteJa": "small の語尾の /l/ が次の island につながって「スモーライランド」のように聞こえます。"
+    },
+    {
+     "span": "out in",
+     "type": "flapping",
+     "ipa": "/ˈaʊɾɪn/",
+     "noteJa": "out の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「アウトイン」ではなく「アウリン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "text": "He said, \"Let's swim out to it and look around from there.\"",
+   "translationJa": "彼は「あそこまで泳いで、島から周りを見よう」と言いました。",
+   "chunks": [
+    "He said,",
+    "\"Let's swim out to it",
+    "and look around from there.\""
+   ],
+   "linking": [
+    {
+     "span": "to it",
+     "type": "intrusion",
+     "ipa": "/tuː‿w‿ɪt/",
+     "noteJa": "to の母音 /uː/ の後ろに /w/ が挟まって it につながり、「トゥーイット」ではなく「トゥーウィット」のように聞こえます。"
+    },
+    {
+     "span": "look around",
+     "type": "linking",
+     "ipa": "/lʊk‿əˈraʊnd/",
+     "noteJa": "look の語尾の /k/ が次の around につながって「ルッカラウンド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "text": "The water was warm, but the idea of sharks made me nervous.",
+   "translationJa": "海は暖かかったのですが、サメのことを考えると少し不安になりました。",
+   "chunks": [
+    "The water was warm,",
+    "but the idea of sharks",
+    "made me nervous."
+   ],
+   "linking": [
+    {
+     "span": "the idea",
+     "type": "intrusion",
+     "ipa": "/ði‿j‿aɪˈdiːə/",
+     "noteJa": "母音 /i/ で終わる the と母音で始まる idea の間に /j/ が挟まり、「ジ・アイディア」ではなく「ジヤイディア」のようにつながります。"
+    },
+    {
+     "span": "water",
+     "type": "flapping",
+     "ipa": "/ˈwɔɾər/",
+     "noteJa": "water の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「ウォーター」ではなく「ワーラー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "text": "We didn't see any, so we swam for a long time.",
+   "translationJa": "サメは見なかったので、私たちは長い時間泳ぎました。",
+   "chunks": [
+    "We didn't see any,",
+    "so we swam for a long time."
+   ],
+   "linking": [
+    {
+     "span": "see any,",
+     "type": "intrusion",
+     "ipa": "/siː‿j‿ˈɛni/",
+     "noteJa": "see の母音 /iː/ から any の母音へ移る際に /j/ が挟まり、「シーエニー」ではなく「シイエニー」のように聞こえます。"
+    },
+    {
+     "span": "for a",
+     "type": "linking",
+     "ipa": "/fər‿ə/",
+     "noteJa": "for の語尾の /r/ が次の a につながって「フォー ア」ではなく「フォラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "text": "After that we sat on the sand and ate the sandwiches we brought.",
+   "translationJa": "そのあと砂の上に座って、持ってきたサンドイッチを食べました。",
+   "chunks": [
+    "After that we sat on the sand",
+    "and ate the sandwiches we brought."
+   ],
+   "linking": [
+    {
+     "span": "sat on",
+     "type": "flapping",
+     "ipa": "/ˈsæɾɑn/",
+     "noteJa": "sat の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「サットオン」ではなく「サラン」のように聞こえます。"
+    },
+    {
+     "span": "and ate",
+     "type": "linking",
+     "ipa": "/ənd‿eɪt/",
+     "noteJa": "and の語尾の /d/ が次の ate の母音につながって「アンデイト」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "text": "I bought tea and chips at a small shop, and we shared everything.",
+   "translationJa": "小さな店でお茶とポテトチップスを買って、みんなで分けました。",
+   "chunks": [
+    "I bought tea and chips at a small shop,",
+    "and we shared everything."
+   ],
+   "linking": [
+    {
+     "span": "tea and",
+     "type": "intrusion",
+     "ipa": "/tiː‿j‿ənd/",
+     "noteJa": "tea の母音 /iː/ から and の母音へ移る際に /j/ が挟まり、「ティーアンド」ではなく「ティーヤンド」のように聞こえます。"
+    },
+    {
+     "span": "shared everything.",
+     "type": "linking",
+     "ipa": "/ʃɛrd‿ˈɛvriθɪŋ/",
+     "noteJa": "shared の語尾の /d/ が次の everything につながって「シェアデヴリシング」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "text": "On the way back, we talked about my uncle in Hawaii.",
+   "translationJa": "帰り道、私たちはハワイにいる叔父の話をしました。",
+   "chunks": [
+    "On the way back,",
+    "we talked about my uncle in Hawaii."
+   ],
+   "linking": [
+    {
+     "span": "my uncle",
+     "type": "intrusion",
+     "ipa": "/maɪ‿j‿ˈʌŋkəl/",
+     "noteJa": "my の母音 /aɪ/ から uncle の母音へ移る際に /j/ が挟まり、「マイアンクル」ではなく「マイヤンクル」のように聞こえます。"
+    },
+    {
+     "span": "talked about",
+     "type": "linking",
+     "ipa": "/tɔːkt‿əˈbaʊt/",
+     "noteJa": "talked の語尾の /t/ が次の about につながって「トークトアバウト」ではなく「トークタバウト」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "speaker": "narrator",
+   "text": "It was a very easy day, and I still think about the idea of going again.",
+   "translationJa": "とても気楽な一日で、今でもまた行きたいと思っています。",
+   "chunks": [
+    "It was a very easy day,",
+    "and I still think about the idea of going again."
+   ],
+   "linking": [
+    {
+     "span": "very easy",
+     "type": "intrusion",
+     "ipa": "/ˈvɛri‿j‿ˈiːzi/",
+     "noteJa": "very の終わりの母音 /i/ から easy の母音へ移る際に /j/ が挟まり、「ベリーイージー」ではなく「ベリィイージー」のようにつながります。"
+    },
+    {
+     "span": "the idea",
+     "type": "intrusion",
+     "ipa": "/ði‿j‿aɪˈdiːə/",
+     "noteJa": "母音 /i/ で終わる the と母音で始まる idea の間に /j/ が挟まり、「ジ・アイディア」ではなく「ジヤイディア」のようにつながります。"
+    }
+   ]
+  }
+ ]
+}

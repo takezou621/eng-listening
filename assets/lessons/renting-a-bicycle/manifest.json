@@ -1,0 +1,127 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "renting-a-bicycle",
+ "lines": {
+  "L01_male.wav": {
+   "index": 1,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Hi, I'd like to rent a bike for two hours.",
+   "chars": 42,
+   "durationSec": 2.724,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_female.wav": {
+   "index": 2,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Sure. We have city bikes, and that includes a helmet.",
+   "chars": 53,
+   "durationSec": 3.69,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_male.wav": {
+   "index": 3,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Do I have to pay for the helmet, or is it free?",
+   "chars": 47,
+   "durationSec": 2.857,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_female.wav": {
+   "index": 4,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "It's free, but you have to leave it at the counter.",
+   "chars": 51,
+   "durationSec": 3.19,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_male.wav": {
+   "index": 5,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Can I return it at the station near the park?",
+   "chars": 45,
+   "durationSec": 2.287,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_female.wav": {
+   "index": 6,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Yes, you can. Just bring it back by five and drop it at the same spot.",
+   "chars": 70,
+   "durationSec": 5.281,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_male.wav": {
+   "index": 7,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "What happens if I'm late and I can't bring it back in time?",
+   "chars": 59,
+   "durationSec": 3.287,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_female.wav": {
+   "index": 8,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "You can call us, and we will pick it up for two thousand yen.",
+   "chars": 61,
+   "durationSec": 3.959,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_male.wav": {
+   "index": 9,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "That's a bit expensive, but it's better than walking for an hour.",
+   "chars": 65,
+   "durationSec": 3.775,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_female.wav": {
+   "index": 10,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Do you want to add insurance? It's only three hundred yen and it covers rain and flat tires.",
+   "chars": 92,
+   "durationSec": 6.018,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_male.wav": {
+   "index": 11,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "No, thank you. I'll be careful and lock it every time.",
+   "chars": 54,
+   "durationSec": 3.439,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L12_female.wav": {
+   "index": 12,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Great. Here is your key, and enjoy your day!",
+   "chars": 44,
+   "durationSec": 3.275,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 683,
+  "lessonRequests": 12,
+  "monthChars": 1877,
+  "monthRequests": 34,
+  "monthlyStopChars": 900000
+ }
+}

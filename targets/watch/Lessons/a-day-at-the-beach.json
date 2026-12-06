@@ -1,0 +1,1147 @@
+{
+ "id": "a-day-at-the-beach",
+ "title": "A Day at the Beach",
+ "titleJa": "海での一日",
+ "type": "monologue",
+ "level": "beginner",
+ "category": "beach",
+ "audio": "audio.m4a",
+ "durationSec": 49.185,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-06T01:24:03Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 3.03,
+   "text": "Last Sunday I went to the sea with two friends.",
+   "translationJa": "先週の日曜、友達 2 人と海へ行きました。",
+   "chunks": [
+    {
+     "text": "Last Sunday I went to the sea",
+     "startSec": 0.0,
+     "endSec": 1.58
+    },
+    {
+     "text": "with two friends.",
+     "startSec": 1.58,
+     "endSec": 2.44
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.22
+    },
+    {
+     "text": "Sunday",
+     "startSec": 0.22,
+     "endSec": 0.62
+    },
+    {
+     "text": "I",
+     "startSec": 0.62,
+     "endSec": 0.92
+    },
+    {
+     "text": "went",
+     "startSec": 0.92,
+     "endSec": 1.12
+    },
+    {
+     "text": "to",
+     "startSec": 1.12,
+     "endSec": 1.26
+    },
+    {
+     "text": "the",
+     "startSec": 1.26,
+     "endSec": 1.36
+    },
+    {
+     "text": "sea",
+     "startSec": 1.36,
+     "endSec": 1.58
+    },
+    {
+     "text": "with",
+     "startSec": 1.58,
+     "endSec": 1.84
+    },
+    {
+     "text": "two",
+     "startSec": 1.84,
+     "endSec": 2.04
+    },
+    {
+     "text": "friends.",
+     "startSec": 2.04,
+     "endSec": 2.44
+    }
+   ],
+   "linking": [
+    {
+     "span": "Sunday I",
+     "type": "intrusion",
+     "ipa": "/ˈsʌndeɪ‿j‿aɪ/",
+     "noteJa": "母音で終わる Sunday と母音で始まる I の間に軽い /j/ 音が挟まり、「サンデイアイ」ではなく「サンデイヤイ」のようにつながります。"
+    },
+    {
+     "span": "went to",
+     "type": "elision",
+     "ipa": "/wɛn tə/",
+     "noteJa": "went の語尾の /t/ が次の to の /t/ と重なって落ち、「ウェントゥー」ではなく「ウェントゥ」のように短く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 3.53,
+   "endSec": 6.818,
+   "text": "We got on the train at nine and sat by the window.",
+   "translationJa": "9 時に電車に乗って、窓側の席に座りました。",
+   "chunks": [
+    {
+     "text": "We got on the train at nine",
+     "startSec": 3.53,
+     "endSec": 4.83
+    },
+    {
+     "text": "and sat by the window.",
+     "startSec": 4.83,
+     "endSec": 5.95
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 3.53,
+     "endSec": 3.63
+    },
+    {
+     "text": "got",
+     "startSec": 3.63,
+     "endSec": 3.81
+    },
+    {
+     "text": "on",
+     "startSec": 3.81,
+     "endSec": 3.99
+    },
+    {
+     "text": "the",
+     "startSec": 3.99,
+     "endSec": 4.11
+    },
+    {
+     "text": "train",
+     "startSec": 4.11,
+     "endSec": 4.37
+    },
+    {
+     "text": "at",
+     "startSec": 4.37,
+     "endSec": 4.59
+    },
+    {
+     "text": "nine",
+     "startSec": 4.59,
+     "endSec": 4.83
+    },
+    {
+     "text": "and",
+     "startSec": 4.83,
+     "endSec": 5.07
+    },
+    {
+     "text": "sat",
+     "startSec": 5.07,
+     "endSec": 5.31
+    },
+    {
+     "text": "by",
+     "startSec": 5.31,
+     "endSec": 5.55
+    },
+    {
+     "text": "the",
+     "startSec": 5.55,
+     "endSec": 5.67
+    },
+    {
+     "text": "window.",
+     "startSec": 5.67,
+     "endSec": 5.95
+    }
+   ],
+   "linking": [
+    {
+     "span": "train at",
+     "type": "linking",
+     "ipa": "/treɪn‿æt/",
+     "noteJa": "train の語尾の /n/ が次の at につながって「トレイナット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 7.318,
+   "endSec": 10.086,
+   "text": "The sea was blue and very calm that day.",
+   "translationJa": "その日の海は青くて、とても穏やかでした。",
+   "chunks": [
+    {
+     "text": "The sea was blue",
+     "startSec": 7.318,
+     "endSec": 8.178
+    },
+    {
+     "text": "and very calm that day.",
+     "startSec": 8.178,
+     "endSec": 9.578
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 7.318,
+     "endSec": 7.398
+    },
+    {
+     "text": "sea",
+     "startSec": 7.398,
+     "endSec": 7.618
+    },
+    {
+     "text": "was",
+     "startSec": 7.618,
+     "endSec": 7.838
+    },
+    {
+     "text": "blue",
+     "startSec": 7.838,
+     "endSec": 8.178
+    },
+    {
+     "text": "and",
+     "startSec": 8.178,
+     "endSec": 8.498
+    },
+    {
+     "text": "very",
+     "startSec": 8.498,
+     "endSec": 8.718
+    },
+    {
+     "text": "calm",
+     "startSec": 8.718,
+     "endSec": 9.078
+    },
+    {
+     "text": "that",
+     "startSec": 9.078,
+     "endSec": 9.338
+    },
+    {
+     "text": "day.",
+     "startSec": 9.338,
+     "endSec": 9.578
+    }
+   ],
+   "linking": [
+    {
+     "span": "blue and",
+     "type": "intrusion",
+     "ipa": "/bluː‿w‿ənd/",
+     "noteJa": "母音で終わる blue の後ろに円唇の /w/ が滑り込み、and とつながって「ブルーアンド」ではなく「ブルーワンド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 10.586,
+   "endSec": 13.155,
+   "text": "I said, \"It's so easy to relax here!\"",
+   "translationJa": "私は「ここだと本当に気が楽だね」と言いました。",
+   "chunks": [
+    {
+     "text": "I said,",
+     "startSec": 10.586,
+     "endSec": 11.026
+    },
+    {
+     "text": "\"It's so easy to relax here!\"",
+     "startSec": 11.206,
+     "endSec": 12.706
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 10.586,
+     "endSec": 10.686
+    },
+    {
+     "text": "said,",
+     "startSec": 10.686,
+     "endSec": 11.026
+    },
+    {
+     "text": "\"It's",
+     "startSec": 11.206,
+     "endSec": 11.386
+    },
+    {
+     "text": "so",
+     "startSec": 11.386,
+     "endSec": 11.566
+    },
+    {
+     "text": "easy",
+     "startSec": 11.566,
+     "endSec": 11.846
+    },
+    {
+     "text": "to",
+     "startSec": 11.846,
+     "endSec": 12.066
+    },
+    {
+     "text": "relax",
+     "startSec": 12.066,
+     "endSec": 12.286
+    },
+    {
+     "text": "here!\"",
+     "startSec": 12.286,
+     "endSec": 12.706
+    }
+   ],
+   "linking": [
+    {
+     "span": "so easy",
+     "type": "intrusion",
+     "ipa": "/soʊ‿w‿ˈiːzi/",
+     "noteJa": "so の母音 /oʊ/ の後ろに /w/ が挟まって easy につながり、「ソーイージー」ではなく「ソウウィージー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 13.655,
+   "endSec": 17.554,
+   "text": "My friend Ken saw a small island far out in the water.",
+   "translationJa": "友達のケンが、沖に小さな島を見つけました。",
+   "chunks": [
+    {
+     "text": "My friend Ken",
+     "startSec": 13.655,
+     "endSec": 14.395
+    },
+    {
+     "text": "saw a small island",
+     "startSec": 14.395,
+     "endSec": 15.595
+    },
+    {
+     "text": "far out in the water.",
+     "startSec": 15.595,
+     "endSec": 16.655
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 13.655,
+     "endSec": 13.775
+    },
+    {
+     "text": "friend",
+     "startSec": 13.775,
+     "endSec": 14.095
+    },
+    {
+     "text": "Ken",
+     "startSec": 14.095,
+     "endSec": 14.395
+    },
+    {
+     "text": "saw",
+     "startSec": 14.395,
+     "endSec": 14.735
+    },
+    {
+     "text": "a",
+     "startSec": 14.735,
+     "endSec": 14.915
+    },
+    {
+     "text": "small",
+     "startSec": 14.915,
+     "endSec": 15.195
+    },
+    {
+     "text": "island",
+     "startSec": 15.195,
+     "endSec": 15.595
+    },
+    {
+     "text": "far",
+     "startSec": 15.595,
+     "endSec": 15.935
+    },
+    {
+     "text": "out",
+     "startSec": 15.935,
+     "endSec": 16.195
+    },
+    {
+     "text": "in",
+     "startSec": 16.195,
+     "endSec": 16.295
+    },
+    {
+     "text": "the",
+     "startSec": 16.295,
+     "endSec": 16.375
+    },
+    {
+     "text": "water.",
+     "startSec": 16.375,
+     "endSec": 16.655
+    }
+   ],
+   "linking": [
+    {
+     "span": "small island",
+     "type": "linking",
+     "ipa": "/smɔːl‿ˈaɪlənd/",
+     "noteJa": "small の語尾の /l/ が次の island につながって「スモーライランド」のように聞こえます。"
+    },
+    {
+     "span": "out in",
+     "type": "flapping",
+     "ipa": "/ˈaʊɾɪn/",
+     "noteJa": "out の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「アウトイン」ではなく「アウリン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 18.054,
+   "endSec": 21.596,
+   "text": "He said, \"Let's swim out to it and look around from there.\"",
+   "translationJa": "彼は「あそこまで泳いで、島から周りを見よう」と言いました。",
+   "chunks": [
+    {
+     "text": "He said,",
+     "startSec": 18.054,
+     "endSec": 18.474
+    },
+    {
+     "text": "\"Let's swim out to it",
+     "startSec": 18.694,
+     "endSec": 19.694
+    },
+    {
+     "text": "and look around from there.\"",
+     "startSec": 19.694,
+     "endSec": 20.794
+    }
+   ],
+   "words": [
+    {
+     "text": "He",
+     "startSec": 18.054,
+     "endSec": 18.174
+    },
+    {
+     "text": "said,",
+     "startSec": 18.174,
+     "endSec": 18.474
+    },
+    {
+     "text": "\"Let's",
+     "startSec": 18.694,
+     "endSec": 18.974
+    },
+    {
+     "text": "swim",
+     "startSec": 18.974,
+     "endSec": 19.154
+    },
+    {
+     "text": "out",
+     "startSec": 19.154,
+     "endSec": 19.394
+    },
+    {
+     "text": "to",
+     "startSec": 19.394,
+     "endSec": 19.554
+    },
+    {
+     "text": "it",
+     "startSec": 19.554,
+     "endSec": 19.694
+    },
+    {
+     "text": "and",
+     "startSec": 19.694,
+     "endSec": 19.814
+    },
+    {
+     "text": "look",
+     "startSec": 19.814,
+     "endSec": 19.974
+    },
+    {
+     "text": "around",
+     "startSec": 19.974,
+     "endSec": 20.254
+    },
+    {
+     "text": "from",
+     "startSec": 20.254,
+     "endSec": 20.514
+    },
+    {
+     "text": "there.\"",
+     "startSec": 20.514,
+     "endSec": 20.794
+    }
+   ],
+   "linking": [
+    {
+     "span": "to it",
+     "type": "intrusion",
+     "ipa": "/tuː‿w‿ɪt/",
+     "noteJa": "to の母音 /uː/ の後ろに /w/ が挟まって it につながり、「トゥーイット」ではなく「トゥーウィット」のように聞こえます。"
+    },
+    {
+     "span": "look around",
+     "type": "linking",
+     "ipa": "/lʊk‿əˈraʊnd/",
+     "noteJa": "look の語尾の /k/ が次の around につながって「ルッカラウンド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 22.096,
+   "endSec": 26.377,
+   "text": "The water was warm, but the idea of sharks made me nervous.",
+   "translationJa": "海は暖かかったのですが、サメのことを考えると少し不安になりました。",
+   "chunks": [
+    {
+     "text": "The water was warm,",
+     "startSec": 22.096,
+     "endSec": 23.176
+    },
+    {
+     "text": "but the idea of sharks",
+     "startSec": 23.456,
+     "endSec": 24.416
+    },
+    {
+     "text": "made me nervous.",
+     "startSec": 24.416,
+     "endSec": 25.356
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 22.096,
+     "endSec": 22.176
+    },
+    {
+     "text": "water",
+     "startSec": 22.176,
+     "endSec": 22.416
+    },
+    {
+     "text": "was",
+     "startSec": 22.416,
+     "endSec": 22.716
+    },
+    {
+     "text": "warm,",
+     "startSec": 22.716,
+     "endSec": 23.176
+    },
+    {
+     "text": "but",
+     "startSec": 23.456,
+     "endSec": 23.536
+    },
+    {
+     "text": "the",
+     "startSec": 23.536,
+     "endSec": 23.656
+    },
+    {
+     "text": "idea",
+     "startSec": 23.656,
+     "endSec": 23.916
+    },
+    {
+     "text": "of",
+     "startSec": 23.916,
+     "endSec": 24.196
+    },
+    {
+     "text": "sharks",
+     "startSec": 24.196,
+     "endSec": 24.416
+    },
+    {
+     "text": "made",
+     "startSec": 24.416,
+     "endSec": 24.856
+    },
+    {
+     "text": "me",
+     "startSec": 24.856,
+     "endSec": 25.016
+    },
+    {
+     "text": "nervous.",
+     "startSec": 25.016,
+     "endSec": 25.356
+    }
+   ],
+   "linking": [
+    {
+     "span": "the idea",
+     "type": "intrusion",
+     "ipa": "/ði‿j‿aɪˈdiːə/",
+     "noteJa": "母音 /i/ で終わる the と母音で始まる idea の間に /j/ が挟まり、「ジ・アイディア」ではなく「ジヤイディア」のようにつながります。"
+    },
+    {
+     "span": "water",
+     "type": "flapping",
+     "ipa": "/ˈwɔɾər/",
+     "noteJa": "water の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「ウォーター」ではなく「ワーラー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 26.877,
+   "endSec": 30.433,
+   "text": "We didn't see any, so we swam for a long time.",
+   "translationJa": "サメは見なかったので、私たちは長い時間泳ぎました。",
+   "chunks": [
+    {
+     "text": "We didn't see any,",
+     "startSec": 26.877,
+     "endSec": 27.837
+    },
+    {
+     "text": "so we swam for a long time.",
+     "startSec": 28.077,
+     "endSec": 29.617
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 26.877,
+     "endSec": 26.977
+    },
+    {
+     "text": "didn't",
+     "startSec": 26.977,
+     "endSec": 27.277
+    },
+    {
+     "text": "see",
+     "startSec": 27.277,
+     "endSec": 27.477
+    },
+    {
+     "text": "any,",
+     "startSec": 27.477,
+     "endSec": 27.837
+    },
+    {
+     "text": "so",
+     "startSec": 28.077,
+     "endSec": 28.197
+    },
+    {
+     "text": "we",
+     "startSec": 28.197,
+     "endSec": 28.317
+    },
+    {
+     "text": "swam",
+     "startSec": 28.317,
+     "endSec": 28.677
+    },
+    {
+     "text": "for",
+     "startSec": 28.677,
+     "endSec": 28.877
+    },
+    {
+     "text": "a",
+     "startSec": 28.877,
+     "endSec": 29.017
+    },
+    {
+     "text": "long",
+     "startSec": 29.017,
+     "endSec": 29.217
+    },
+    {
+     "text": "time.",
+     "startSec": 29.217,
+     "endSec": 29.617
+    }
+   ],
+   "linking": [
+    {
+     "span": "see any,",
+     "type": "intrusion",
+     "ipa": "/siː‿j‿ˈɛni/",
+     "noteJa": "see の母音 /iː/ から any の母音へ移る際に /j/ が挟まり、「シーエニー」ではなく「シイエニー」のように聞こえます。"
+    },
+    {
+     "span": "for a",
+     "type": "linking",
+     "ipa": "/fər‿ə/",
+     "noteJa": "for の語尾の /r/ が次の a につながって「フォー ア」ではなく「フォラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 30.933,
+   "endSec": 34.836,
+   "text": "After that we sat on the sand and ate the sandwiches we brought.",
+   "translationJa": "そのあと砂の上に座って、持ってきたサンドイッチを食べました。",
+   "chunks": [
+    {
+     "text": "After that we sat on the sand",
+     "startSec": 30.933,
+     "endSec": 32.373
+    },
+    {
+     "text": "and ate the sandwiches we brought.",
+     "startSec": 32.373,
+     "endSec": 33.933
+    }
+   ],
+   "words": [
+    {
+     "text": "After",
+     "startSec": 30.933,
+     "endSec": 31.173
+    },
+    {
+     "text": "that",
+     "startSec": 31.173,
+     "endSec": 31.373
+    },
+    {
+     "text": "we",
+     "startSec": 31.373,
+     "endSec": 31.573
+    },
+    {
+     "text": "sat",
+     "startSec": 31.573,
+     "endSec": 31.793
+    },
+    {
+     "text": "on",
+     "startSec": 31.793,
+     "endSec": 31.993
+    },
+    {
+     "text": "the",
+     "startSec": 31.993,
+     "endSec": 32.113
+    },
+    {
+     "text": "sand",
+     "startSec": 32.113,
+     "endSec": 32.373
+    },
+    {
+     "text": "and",
+     "startSec": 32.373,
+     "endSec": 32.593
+    },
+    {
+     "text": "ate",
+     "startSec": 32.593,
+     "endSec": 32.753
+    },
+    {
+     "text": "the",
+     "startSec": 32.753,
+     "endSec": 32.933
+    },
+    {
+     "text": "sandwiches",
+     "startSec": 32.933,
+     "endSec": 33.213
+    },
+    {
+     "text": "we",
+     "startSec": 33.213,
+     "endSec": 33.693
+    },
+    {
+     "text": "brought.",
+     "startSec": 33.693,
+     "endSec": 33.933
+    }
+   ],
+   "linking": [
+    {
+     "span": "sat on",
+     "type": "flapping",
+     "ipa": "/ˈsæɾɑn/",
+     "noteJa": "sat の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「サットオン」ではなく「サラン」のように聞こえます。"
+    },
+    {
+     "span": "and ate",
+     "type": "linking",
+     "ipa": "/ənd‿eɪt/",
+     "noteJa": "and の語尾の /d/ が次の ate の母音につながって「アンデイト」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 35.336,
+   "endSec": 39.679,
+   "text": "I bought tea and chips at a small shop, and we shared everything.",
+   "translationJa": "小さな店でお茶とポテトチップスを買って、みんなで分けました。",
+   "chunks": [
+    {
+     "text": "I bought tea and chips at a small shop,",
+     "startSec": 35.336,
+     "endSec": 37.496
+    },
+    {
+     "text": "and we shared everything.",
+     "startSec": 37.796,
+     "endSec": 38.716
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 35.336,
+     "endSec": 35.436
+    },
+    {
+     "text": "bought",
+     "startSec": 35.436,
+     "endSec": 35.636
+    },
+    {
+     "text": "tea",
+     "startSec": 35.636,
+     "endSec": 35.936
+    },
+    {
+     "text": "and",
+     "startSec": 35.936,
+     "endSec": 36.176
+    },
+    {
+     "text": "chips",
+     "startSec": 36.176,
+     "endSec": 36.436
+    },
+    {
+     "text": "at",
+     "startSec": 36.436,
+     "endSec": 36.736
+    },
+    {
+     "text": "a",
+     "startSec": 36.736,
+     "endSec": 36.816
+    },
+    {
+     "text": "small",
+     "startSec": 36.816,
+     "endSec": 37.076
+    },
+    {
+     "text": "shop,",
+     "startSec": 37.076,
+     "endSec": 37.496
+    },
+    {
+     "text": "and",
+     "startSec": 37.796,
+     "endSec": 37.916
+    },
+    {
+     "text": "we",
+     "startSec": 37.916,
+     "endSec": 38.036
+    },
+    {
+     "text": "shared",
+     "startSec": 38.036,
+     "endSec": 38.296
+    },
+    {
+     "text": "everything.",
+     "startSec": 38.296,
+     "endSec": 38.716
+    }
+   ],
+   "linking": [
+    {
+     "span": "tea and",
+     "type": "intrusion",
+     "ipa": "/tiː‿j‿ənd/",
+     "noteJa": "tea の母音 /iː/ から and の母音へ移る際に /j/ が挟まり、「ティーアンド」ではなく「ティーヤンド」のように聞こえます。"
+    },
+    {
+     "span": "shared everything.",
+     "type": "linking",
+     "ipa": "/ʃɛrd‿ˈɛvriθɪŋ/",
+     "noteJa": "shared の語尾の /d/ が次の everything につながって「シェアデヴリシング」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 40.179,
+   "endSec": 43.916,
+   "text": "On the way back, we talked about my uncle in Hawaii.",
+   "translationJa": "帰り道、私たちはハワイにいる叔父の話をしました。",
+   "chunks": [
+    {
+     "text": "On the way back,",
+     "startSec": 40.179,
+     "endSec": 40.999
+    },
+    {
+     "text": "we talked about my uncle in Hawaii.",
+     "startSec": 41.239,
+     "endSec": 42.899
+    }
+   ],
+   "words": [
+    {
+     "text": "On",
+     "startSec": 40.179,
+     "endSec": 40.299
+    },
+    {
+     "text": "the",
+     "startSec": 40.299,
+     "endSec": 40.419
+    },
+    {
+     "text": "way",
+     "startSec": 40.419,
+     "endSec": 40.599
+    },
+    {
+     "text": "back,",
+     "startSec": 40.599,
+     "endSec": 40.999
+    },
+    {
+     "text": "we",
+     "startSec": 41.239,
+     "endSec": 41.359
+    },
+    {
+     "text": "talked",
+     "startSec": 41.359,
+     "endSec": 41.559
+    },
+    {
+     "text": "about",
+     "startSec": 41.559,
+     "endSec": 41.919
+    },
+    {
+     "text": "my",
+     "startSec": 41.919,
+     "endSec": 42.099
+    },
+    {
+     "text": "uncle",
+     "startSec": 42.099,
+     "endSec": 42.359
+    },
+    {
+     "text": "in",
+     "startSec": 42.359,
+     "endSec": 42.619
+    },
+    {
+     "text": "Hawaii.",
+     "startSec": 42.619,
+     "endSec": 42.899
+    }
+   ],
+   "linking": [
+    {
+     "span": "my uncle",
+     "type": "intrusion",
+     "ipa": "/maɪ‿j‿ˈʌŋkəl/",
+     "noteJa": "my の母音 /aɪ/ から uncle の母音へ移る際に /j/ が挟まり、「マイアンクル」ではなく「マイヤンクル」のように聞こえます。"
+    },
+    {
+     "span": "talked about",
+     "type": "linking",
+     "ipa": "/tɔːkt‿əˈbaʊt/",
+     "noteJa": "talked の語尾の /t/ が次の about につながって「トークトアバウト」ではなく「トークタバウト」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 44.416,
+   "endSec": 49.185,
+   "text": "It was a very easy day, and I still think about the idea of going again.",
+   "translationJa": "とても気楽な一日で、今でもまた行きたいと思っています。",
+   "chunks": [
+    {
+     "text": "It was a very easy day,",
+     "startSec": 44.416,
+     "endSec": 45.736
+    },
+    {
+     "text": "and I still think about the idea of going again.",
+     "startSec": 46.056,
+     "endSec": 48.296
+    }
+   ],
+   "words": [
+    {
+     "text": "It",
+     "startSec": 44.416,
+     "endSec": 44.516
+    },
+    {
+     "text": "was",
+     "startSec": 44.516,
+     "endSec": 44.656
+    },
+    {
+     "text": "a",
+     "startSec": 44.656,
+     "endSec": 44.796
+    },
+    {
+     "text": "very",
+     "startSec": 44.796,
+     "endSec": 45.076
+    },
+    {
+     "text": "easy",
+     "startSec": 45.076,
+     "endSec": 45.416
+    },
+    {
+     "text": "day,",
+     "startSec": 45.416,
+     "endSec": 45.736
+    },
+    {
+     "text": "and",
+     "startSec": 46.056,
+     "endSec": 46.136
+    },
+    {
+     "text": "I",
+     "startSec": 46.136,
+     "endSec": 46.256
+    },
+    {
+     "text": "still",
+     "startSec": 46.256,
+     "endSec": 46.476
+    },
+    {
+     "text": "think",
+     "startSec": 46.476,
+     "endSec": 46.796
+    },
+    {
+     "text": "about",
+     "startSec": 46.796,
+     "endSec": 47.076
+    },
+    {
+     "text": "the",
+     "startSec": 47.076,
+     "endSec": 47.216
+    },
+    {
+     "text": "idea",
+     "startSec": 47.216,
+     "endSec": 47.456
+    },
+    {
+     "text": "of",
+     "startSec": 47.456,
+     "endSec": 47.696
+    },
+    {
+     "text": "going",
+     "startSec": 47.696,
+     "endSec": 47.876
+    },
+    {
+     "text": "again.",
+     "startSec": 47.876,
+     "endSec": 48.296
+    }
+   ],
+   "linking": [
+    {
+     "span": "very easy",
+     "type": "intrusion",
+     "ipa": "/ˈvɛri‿j‿ˈiːzi/",
+     "noteJa": "very の終わりの母音 /i/ から easy の母音へ移る際に /j/ が挟まり、「ベリーイージー」ではなく「ベリィイージー」のようにつながります。"
+    },
+    {
+     "span": "the idea",
+     "type": "intrusion",
+     "ipa": "/ði‿j‿aɪˈdiːə/",
+     "noteJa": "母音 /i/ で終わる the と母音で始まる idea の間に /j/ が挟まり、「ジ・アイディア」ではなく「ジヤイディア」のようにつながります。"
+    }
+   ]
+  }
+ ]
+}
