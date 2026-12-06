@@ -1,0 +1,1100 @@
+{
+ "id": "at-the-bank",
+ "title": "At the Bank",
+ "titleJa": "銀行で口座を開く",
+ "type": "conversation",
+ "level": "intermediate",
+ "category": "bank",
+ "audio": "audio.m4a",
+ "durationSec": 45.154,
+ "speakerNames": {
+  "female": "Teller",
+  "male": "Customer"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-06T17:44:11Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "male",
+   "startSec": 0.0,
+   "endSec": 3.202,
+   "text": "Hi. I wanna open a new account. What do I need?",
+   "translationJa": "こんにちは。新しい口座を開きたいのですが。何が必要ですか。",
+   "chunks": [
+    {
+     "text": "Hi.",
+     "startSec": 0.0,
+     "endSec": 0.28
+    },
+    {
+     "text": "I wanna open a new account.",
+     "startSec": 0.54,
+     "endSec": 1.68
+    },
+    {
+     "text": "What do I need?",
+     "startSec": 2.26,
+     "endSec": 2.78
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi.",
+     "startSec": 0.0,
+     "endSec": 0.28
+    },
+    {
+     "text": "I",
+     "startSec": 0.54,
+     "endSec": 0.64
+    },
+    {
+     "text": "wanna",
+     "startSec": 0.64,
+     "endSec": 0.88
+    },
+    {
+     "text": "open",
+     "startSec": 0.88,
+     "endSec": 1.1
+    },
+    {
+     "text": "a",
+     "startSec": 1.1,
+     "endSec": 1.24
+    },
+    {
+     "text": "new",
+     "startSec": 1.24,
+     "endSec": 1.36
+    },
+    {
+     "text": "account.",
+     "startSec": 1.36,
+     "endSec": 1.68
+    },
+    {
+     "text": "What",
+     "startSec": 2.26,
+     "endSec": 2.36
+    },
+    {
+     "text": "do",
+     "startSec": 2.36,
+     "endSec": 2.48
+    },
+    {
+     "text": "I",
+     "startSec": 2.48,
+     "endSec": 2.6
+    },
+    {
+     "text": "need?",
+     "startSec": 2.6,
+     "endSec": 2.78
+    }
+   ],
+   "linking": [
+    {
+     "span": "wanna",
+     "type": "reduction",
+     "ipa": "/ˈwɑnə/",
+     "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
+    },
+    {
+     "span": "What do",
+     "type": "reduction",
+     "ipa": "/ˈwʌɾə/",
+     "noteJa": "What do が /wʌt du/ から /ˈwʌɾə/ に縮まり、「ホワット ドゥ」ではなく「ワッダ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "female",
+   "startSec": 3.702,
+   "endSec": 6.627,
+   "text": "You're gonna need your ID and something with your address.",
+   "translationJa": "身分証と、ご住所が書かれたものが必要になります。",
+   "chunks": [
+    {
+     "text": "You're gonna need your ID",
+     "startSec": 3.702,
+     "endSec": 4.642
+    },
+    {
+     "text": "and something with your address.",
+     "startSec": 4.642,
+     "endSec": 5.902
+    }
+   ],
+   "words": [
+    {
+     "text": "You're",
+     "startSec": 3.702,
+     "endSec": 3.842
+    },
+    {
+     "text": "gonna",
+     "startSec": 3.842,
+     "endSec": 4.082
+    },
+    {
+     "text": "need",
+     "startSec": 4.082,
+     "endSec": 4.222
+    },
+    {
+     "text": "your",
+     "startSec": 4.222,
+     "endSec": 4.382
+    },
+    {
+     "text": "ID",
+     "startSec": 4.382,
+     "endSec": 4.642
+    },
+    {
+     "text": "and",
+     "startSec": 4.642,
+     "endSec": 4.902
+    },
+    {
+     "text": "something",
+     "startSec": 4.902,
+     "endSec": 5.122
+    },
+    {
+     "text": "with",
+     "startSec": 5.122,
+     "endSec": 5.442
+    },
+    {
+     "text": "your",
+     "startSec": 5.442,
+     "endSec": 5.582
+    },
+    {
+     "text": "address.",
+     "startSec": 5.582,
+     "endSec": 5.902
+    }
+   ],
+   "linking": [
+    {
+     "span": "gonna",
+     "type": "reduction",
+     "ipa": "/ˈɡənə/",
+     "noteJa": "going to が /ˈɡoʊɪŋ tu/ から /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+    },
+    {
+     "span": "ID and",
+     "type": "linking",
+     "ipa": "/ˌaɪˈdiː ænd/",
+     "noteJa": "ID の語尾の母音 /iː/ が and の母音につながって、「アイディー アンド」が「アイディーアンド」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "startSec": 7.127,
+   "endSec": 10.702,
+   "text": "Okay. I gotta find my passport. It's kind of old.",
+   "translationJa": "わかりました。パスポートを探さないと。少し古いのですが。",
+   "chunks": [
+    {
+     "text": "Okay.",
+     "startSec": 7.127,
+     "endSec": 7.367
+    },
+    {
+     "text": "I gotta find my passport.",
+     "startSec": 7.767,
+     "endSec": 8.927
+    },
+    {
+     "text": "It's kind of old.",
+     "startSec": 9.547,
+     "endSec": 10.307
+    }
+   ],
+   "words": [
+    {
+     "text": "Okay.",
+     "startSec": 7.127,
+     "endSec": 7.367
+    },
+    {
+     "text": "I",
+     "startSec": 7.767,
+     "endSec": 7.867
+    },
+    {
+     "text": "gotta",
+     "startSec": 7.867,
+     "endSec": 8.047
+    },
+    {
+     "text": "find",
+     "startSec": 8.047,
+     "endSec": 8.327
+    },
+    {
+     "text": "my",
+     "startSec": 8.327,
+     "endSec": 8.467
+    },
+    {
+     "text": "passport.",
+     "startSec": 8.467,
+     "endSec": 8.927
+    },
+    {
+     "text": "It's",
+     "startSec": 9.547,
+     "endSec": 9.747
+    },
+    {
+     "text": "kind",
+     "startSec": 9.747,
+     "endSec": 9.887
+    },
+    {
+     "text": "of",
+     "startSec": 9.887,
+     "endSec": 10.067
+    },
+    {
+     "text": "old.",
+     "startSec": 10.067,
+     "endSec": 10.307
+    }
+   ],
+   "linking": [
+    {
+     "span": "gotta",
+     "type": "reduction",
+     "ipa": "/ˈɡɑɾə/",
+     "noteJa": "got to が /ɡɑt tu/ から /ˈɡɑɾə/ に縮まり、「ガット トゥ」ではなく「ガラ」のように聞こえます。"
+    },
+    {
+     "span": "kind of",
+     "type": "reduction",
+     "ipa": "/ˈkaɪndə/",
+     "noteJa": "kind of の of が /əv/ から /ə/ に弱って kind にくっつき、「カインド オブ」ではなく「カインダ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "startSec": 11.202,
+   "endSec": 15.067,
+   "text": "That's fine. A phone bill or a letter will work for the address.",
+   "translationJa": "それで構いません。ご住所の確認には、電話の請求書か手紙で対応できます。",
+   "chunks": [
+    {
+     "text": "That's fine.",
+     "startSec": 11.202,
+     "endSec": 11.822
+    },
+    {
+     "text": "A phone bill or a letter",
+     "startSec": 12.142,
+     "endSec": 13.262
+    },
+    {
+     "text": "will work for the address.",
+     "startSec": 13.262,
+     "endSec": 14.382
+    }
+   ],
+   "words": [
+    {
+     "text": "That's",
+     "startSec": 11.202,
+     "endSec": 11.522
+    },
+    {
+     "text": "fine.",
+     "startSec": 11.522,
+     "endSec": 11.822
+    },
+    {
+     "text": "A",
+     "startSec": 12.142,
+     "endSec": 12.322
+    },
+    {
+     "text": "phone",
+     "startSec": 12.322,
+     "endSec": 12.562
+    },
+    {
+     "text": "bill",
+     "startSec": 12.562,
+     "endSec": 12.802
+    },
+    {
+     "text": "or",
+     "startSec": 12.802,
+     "endSec": 12.982
+    },
+    {
+     "text": "a",
+     "startSec": 12.982,
+     "endSec": 13.062
+    },
+    {
+     "text": "letter",
+     "startSec": 13.062,
+     "endSec": 13.262
+    },
+    {
+     "text": "will",
+     "startSec": 13.262,
+     "endSec": 13.522
+    },
+    {
+     "text": "work",
+     "startSec": 13.522,
+     "endSec": 13.742
+    },
+    {
+     "text": "for",
+     "startSec": 13.742,
+     "endSec": 13.922
+    },
+    {
+     "text": "the",
+     "startSec": 13.922,
+     "endSec": 14.042
+    },
+    {
+     "text": "address.",
+     "startSec": 14.042,
+     "endSec": 14.382
+    }
+   ],
+   "linking": [
+    {
+     "span": "or a",
+     "type": "linking",
+     "ipa": "/ˈɔrə/",
+     "noteJa": "or の語尾の /r/ が a の母音につながって、「オア ア」ではなく「オラ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "startSec": 15.567,
+   "endSec": 18.587,
+   "text": "I have a lot of bills at home, but not with me.",
+   "translationJa": "請求書は家にたくさんあるんですが、今は持っていません。",
+   "chunks": [
+    {
+     "text": "I have a lot of bills at home,",
+     "startSec": 15.567,
+     "endSec": 16.847
+    },
+    {
+     "text": "but not with me.",
+     "startSec": 17.107,
+     "endSec": 17.767
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 15.567,
+     "endSec": 15.627
+    },
+    {
+     "text": "have",
+     "startSec": 15.627,
+     "endSec": 15.747
+    },
+    {
+     "text": "a",
+     "startSec": 15.747,
+     "endSec": 15.867
+    },
+    {
+     "text": "lot",
+     "startSec": 15.867,
+     "endSec": 16.047
+    },
+    {
+     "text": "of",
+     "startSec": 16.047,
+     "endSec": 16.147
+    },
+    {
+     "text": "bills",
+     "startSec": 16.147,
+     "endSec": 16.347
+    },
+    {
+     "text": "at",
+     "startSec": 16.347,
+     "endSec": 16.607
+    },
+    {
+     "text": "home,",
+     "startSec": 16.607,
+     "endSec": 16.847
+    },
+    {
+     "text": "but",
+     "startSec": 17.107,
+     "endSec": 17.187
+    },
+    {
+     "text": "not",
+     "startSec": 17.187,
+     "endSec": 17.387
+    },
+    {
+     "text": "with",
+     "startSec": 17.387,
+     "endSec": 17.567
+    },
+    {
+     "text": "me.",
+     "startSec": 17.567,
+     "endSec": 17.767
+    }
+   ],
+   "linking": [
+    {
+     "span": "have a",
+     "type": "linking",
+     "ipa": "/ˈhævə/",
+     "noteJa": "have の語尾の /v/ が a の母音につながって、「ハヴ ア」が「ハヴァ」のように聞こえます。"
+    },
+    {
+     "span": "lot of",
+     "type": "reduction",
+     "ipa": "/ˈlɑɾə/",
+     "noteJa": "lot of が /lɑt əv/ から /ˈlɑɾə/ に縮まり、「ロット オブ」ではなく「ララ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "startSec": 19.087,
+   "endSec": 22.998,
+   "text": "No problem. You can email a photo, or come back later.",
+   "translationJa": "問題ありません。写真をメールで送っていただくか、後でもう一度お越しください。",
+   "chunks": [
+    {
+     "text": "No problem.",
+     "startSec": 19.087,
+     "endSec": 19.727
+    },
+    {
+     "text": "You can email a photo,",
+     "startSec": 20.107,
+     "endSec": 21.147
+    },
+    {
+     "text": "or come back later.",
+     "startSec": 21.147,
+     "endSec": 22.427
+    }
+   ],
+   "words": [
+    {
+     "text": "No",
+     "startSec": 19.087,
+     "endSec": 19.267
+    },
+    {
+     "text": "problem.",
+     "startSec": 19.267,
+     "endSec": 19.727
+    },
+    {
+     "text": "You",
+     "startSec": 20.107,
+     "endSec": 20.267
+    },
+    {
+     "text": "can",
+     "startSec": 20.267,
+     "endSec": 20.407
+    },
+    {
+     "text": "email",
+     "startSec": 20.407,
+     "endSec": 20.627
+    },
+    {
+     "text": "a",
+     "startSec": 20.627,
+     "endSec": 20.887
+    },
+    {
+     "text": "photo,",
+     "startSec": 20.887,
+     "endSec": 21.147
+    },
+    {
+     "text": "or",
+     "startSec": 21.147,
+     "endSec": 21.647
+    },
+    {
+     "text": "come",
+     "startSec": 21.647,
+     "endSec": 21.827
+    },
+    {
+     "text": "back",
+     "startSec": 21.827,
+     "endSec": 22.067
+    },
+    {
+     "text": "later.",
+     "startSec": 22.067,
+     "endSec": 22.427
+    }
+   ],
+   "linking": [
+    {
+     "span": "You can",
+     "type": "weak-form",
+     "ipa": "/ju kən/",
+     "noteJa": "can が /kæn/ から /kən/ に弱り、「ユー キャン」ではなく「ユー カン」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "startSec": 23.498,
+   "endSec": 26.257,
+   "text": "Lemme see... I think I have one on my phone.",
+   "translationJa": "ええと……確かスマホの中に一枚あると思います。",
+   "chunks": [
+    {
+     "text": "Lemme see...",
+     "startSec": 23.498,
+     "endSec": 24.038
+    },
+    {
+     "text": "I think I have one",
+     "startSec": 24.418,
+     "endSec": 25.178
+    },
+    {
+     "text": "on my phone.",
+     "startSec": 25.178,
+     "endSec": 25.738
+    }
+   ],
+   "words": [
+    {
+     "text": "Lemme",
+     "startSec": 23.498,
+     "endSec": 23.778
+    },
+    {
+     "text": "see...",
+     "startSec": 23.778,
+     "endSec": 24.038
+    },
+    {
+     "text": "I",
+     "startSec": 24.418,
+     "endSec": 24.558
+    },
+    {
+     "text": "think",
+     "startSec": 24.558,
+     "endSec": 24.718
+    },
+    {
+     "text": "I",
+     "startSec": 24.718,
+     "endSec": 24.858
+    },
+    {
+     "text": "have",
+     "startSec": 24.858,
+     "endSec": 24.998
+    },
+    {
+     "text": "one",
+     "startSec": 24.998,
+     "endSec": 25.178
+    },
+    {
+     "text": "on",
+     "startSec": 25.178,
+     "endSec": 25.338
+    },
+    {
+     "text": "my",
+     "startSec": 25.338,
+     "endSec": 25.458
+    },
+    {
+     "text": "phone.",
+     "startSec": 25.458,
+     "endSec": 25.738
+    }
+   ],
+   "linking": [
+    {
+     "span": "Lemme",
+     "type": "reduction",
+     "ipa": "/ˈlɛmi/",
+     "noteJa": "let me が /lɛt mi/ から /ˈlɛmi/ に縮まり、「レット ミー」ではなく「レミー」のように聞こえます。"
+    },
+    {
+     "span": "have one",
+     "type": "linking",
+     "ipa": "/hæv wʌn/",
+     "noteJa": "have の語尾の /v/ が one の /w/ につながって、「ハヴ ワン」が「ハヴワン」と一息に聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "startSec": 26.757,
+   "endSec": 29.754,
+   "text": "Great. Can you show me the top part with your name?",
+   "translationJa": "では、お名前が書かれた上部を見せていただけますか。",
+   "chunks": [
+    {
+     "text": "Great.",
+     "startSec": 26.757,
+     "endSec": 27.057
+    },
+    {
+     "text": "Can you show me the top part",
+     "startSec": 27.497,
+     "endSec": 28.717
+    },
+    {
+     "text": "with your name?",
+     "startSec": 28.717,
+     "endSec": 29.197
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 26.757,
+     "endSec": 27.057
+    },
+    {
+     "text": "Can",
+     "startSec": 27.497,
+     "endSec": 27.657
+    },
+    {
+     "text": "you",
+     "startSec": 27.657,
+     "endSec": 27.777
+    },
+    {
+     "text": "show",
+     "startSec": 27.777,
+     "endSec": 27.997
+    },
+    {
+     "text": "me",
+     "startSec": 27.997,
+     "endSec": 28.137
+    },
+    {
+     "text": "the",
+     "startSec": 28.137,
+     "endSec": 28.237
+    },
+    {
+     "text": "top",
+     "startSec": 28.237,
+     "endSec": 28.417
+    },
+    {
+     "text": "part",
+     "startSec": 28.417,
+     "endSec": 28.717
+    },
+    {
+     "text": "with",
+     "startSec": 28.717,
+     "endSec": 28.877
+    },
+    {
+     "text": "your",
+     "startSec": 28.877,
+     "endSec": 29.017
+    },
+    {
+     "text": "name?",
+     "startSec": 29.017,
+     "endSec": 29.197
+    }
+   ],
+   "linking": [
+    {
+     "span": "Can you",
+     "type": "weak-form",
+     "ipa": "/kən ju/",
+     "noteJa": "Can が /kæn/ から /kən/ に弱り、「キャン ユー」ではなく「カン ユー」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "startSec": 30.254,
+   "endSec": 32.474,
+   "text": "Sure. Are you gonna make a copy of it?",
+   "translationJa": "はい。それをコピーするんですか。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 30.254,
+     "endSec": 30.514
+    },
+    {
+     "text": "Are you gonna make a copy of it?",
+     "startSec": 30.794,
+     "endSec": 32.054
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 30.254,
+     "endSec": 30.514
+    },
+    {
+     "text": "Are",
+     "startSec": 30.794,
+     "endSec": 30.914
+    },
+    {
+     "text": "you",
+     "startSec": 30.914,
+     "endSec": 31.034
+    },
+    {
+     "text": "gonna",
+     "startSec": 31.034,
+     "endSec": 31.174
+    },
+    {
+     "text": "make",
+     "startSec": 31.174,
+     "endSec": 31.374
+    },
+    {
+     "text": "a",
+     "startSec": 31.374,
+     "endSec": 31.454
+    },
+    {
+     "text": "copy",
+     "startSec": 31.454,
+     "endSec": 31.754
+    },
+    {
+     "text": "of",
+     "startSec": 31.754,
+     "endSec": 31.934
+    },
+    {
+     "text": "it?",
+     "startSec": 31.934,
+     "endSec": 32.054
+    }
+   ],
+   "linking": [
+    {
+     "span": "gonna",
+     "type": "reduction",
+     "ipa": "/ˈɡənə/",
+     "noteJa": "going to が /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "startSec": 32.974,
+   "endSec": 37.224,
+   "text": "Yes, we hafta match it with your ID. It won't take long.",
+   "translationJa": "はい。身分証と照合する必要があるんです。時間はかかりませんよ。",
+   "chunks": [
+    {
+     "text": "Yes, we hafta match it",
+     "startSec": 32.974,
+     "endSec": 34.654
+    },
+    {
+     "text": "with your ID.",
+     "startSec": 34.654,
+     "endSec": 35.234
+    },
+    {
+     "text": "It won't take long.",
+     "startSec": 35.234,
+     "endSec": 36.814
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 32.974,
+     "endSec": 33.254
+    },
+    {
+     "text": "we",
+     "startSec": 33.614,
+     "endSec": 33.794
+    },
+    {
+     "text": "hafta",
+     "startSec": 33.794,
+     "endSec": 34.214
+    },
+    {
+     "text": "match",
+     "startSec": 34.214,
+     "endSec": 34.414
+    },
+    {
+     "text": "it",
+     "startSec": 34.414,
+     "endSec": 34.654
+    },
+    {
+     "text": "with",
+     "startSec": 34.654,
+     "endSec": 34.794
+    },
+    {
+     "text": "your",
+     "startSec": 34.794,
+     "endSec": 34.954
+    },
+    {
+     "text": "ID.",
+     "startSec": 34.954,
+     "endSec": 35.234
+    },
+    {
+     "text": "It",
+     "startSec": 35.234,
+     "endSec": 35.974
+    },
+    {
+     "text": "won't",
+     "startSec": 35.974,
+     "endSec": 36.274
+    },
+    {
+     "text": "take",
+     "startSec": 36.274,
+     "endSec": 36.454
+    },
+    {
+     "text": "long.",
+     "startSec": 36.454,
+     "endSec": 36.814
+    }
+   ],
+   "linking": [
+    {
+     "span": "hafta",
+     "type": "reduction",
+     "ipa": "/ˈhæftə/",
+     "noteJa": "have to が /hæv tu/ から /ˈhæftə/ に縮まり (v が t の影響で f に近づく)、「ハヴ トゥ」ではなく「ハフタ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "male",
+   "startSec": 37.724,
+   "endSec": 41.055,
+   "text": "I dunno much about accounts. Is there a monthly fee?",
+   "translationJa": "口座についてあまり詳しくないんです。月額の手数料はありますか。",
+   "chunks": [
+    {
+     "text": "I dunno much about accounts.",
+     "startSec": 37.724,
+     "endSec": 38.864
+    },
+    {
+     "text": "Is there a monthly fee?",
+     "startSec": 39.604,
+     "endSec": 40.524
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 37.724,
+     "endSec": 37.784
+    },
+    {
+     "text": "dunno",
+     "startSec": 37.784,
+     "endSec": 38.084
+    },
+    {
+     "text": "much",
+     "startSec": 38.084,
+     "endSec": 38.284
+    },
+    {
+     "text": "about",
+     "startSec": 38.284,
+     "endSec": 38.524
+    },
+    {
+     "text": "accounts.",
+     "startSec": 38.524,
+     "endSec": 38.864
+    },
+    {
+     "text": "Is",
+     "startSec": 39.604,
+     "endSec": 39.704
+    },
+    {
+     "text": "there",
+     "startSec": 39.704,
+     "endSec": 39.844
+    },
+    {
+     "text": "a",
+     "startSec": 39.844,
+     "endSec": 39.944
+    },
+    {
+     "text": "monthly",
+     "startSec": 39.944,
+     "endSec": 40.124
+    },
+    {
+     "text": "fee?",
+     "startSec": 40.124,
+     "endSec": 40.524
+    }
+   ],
+   "linking": [
+    {
+     "span": "dunno",
+     "type": "reduction",
+     "ipa": "/dəˈnoʊ/",
+     "noteJa": "don't know が /doʊnt noʊ/ から /dəˈnoʊ/ に縮まり、「ドント ノウ」ではなく「ダノウ」のように聞こえます。"
+    },
+    {
+     "span": "there a",
+     "type": "linking",
+     "ipa": "/ðɛrə/",
+     "noteJa": "there の語尾の /r/ が a の母音につながって、「ゼア ア」が「ゼラ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "female",
+   "startSec": 41.555,
+   "endSec": 45.154,
+   "text": "No, this kind of account is free. You're all set.",
+   "translationJa": "いいえ、この種類の口座は無料です。手続きはこれで完了です。",
+   "chunks": [
+    {
+     "text": "No, this kind of account is free.",
+     "startSec": 41.555,
+     "endSec": 43.495
+    },
+    {
+     "text": "You're all set.",
+     "startSec": 43.955,
+     "endSec": 44.715
+    }
+   ],
+   "words": [
+    {
+     "text": "No,",
+     "startSec": 41.555,
+     "endSec": 41.815
+    },
+    {
+     "text": "this",
+     "startSec": 42.115,
+     "endSec": 42.295
+    },
+    {
+     "text": "kind",
+     "startSec": 42.295,
+     "endSec": 42.595
+    },
+    {
+     "text": "of",
+     "startSec": 42.595,
+     "endSec": 42.735
+    },
+    {
+     "text": "account",
+     "startSec": 42.735,
+     "endSec": 42.955
+    },
+    {
+     "text": "is",
+     "startSec": 42.955,
+     "endSec": 43.235
+    },
+    {
+     "text": "free.",
+     "startSec": 43.235,
+     "endSec": 43.495
+    },
+    {
+     "text": "You're",
+     "startSec": 43.955,
+     "endSec": 44.215
+    },
+    {
+     "text": "all",
+     "startSec": 44.215,
+     "endSec": 44.415
+    },
+    {
+     "text": "set.",
+     "startSec": 44.415,
+     "endSec": 44.715
+    }
+   ],
+   "linking": [
+    {
+     "span": "kind of",
+     "type": "reduction",
+     "ipa": "/ˈkaɪndə/",
+     "noteJa": "kind of の of が /ə/ に弱って kind にくっつき、「カインド オブ」ではなく「カインダ」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1277 @@
+{
+ "id": "taking-a-cooking-class",
+ "title": "Taking a Cooking Class",
+ "titleJa": "料理教室に通う",
+ "type": "monologue",
+ "level": "beginner",
+ "category": "cooking",
+ "audio": "audio.m4a",
+ "durationSec": 57.189,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-06T17:45:19Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 3.045,
+   "text": "Last year I joined a cooking class with my friend.",
+   "translationJa": "去年、友人と一緒に料理教室に通い始めました。",
+   "chunks": [
+    {
+     "text": "Last year",
+     "startSec": 0.0,
+     "endSec": 0.52
+    },
+    {
+     "text": "I joined a cooking class",
+     "startSec": 0.52,
+     "endSec": 1.76
+    },
+    {
+     "text": "with my friend.",
+     "startSec": 1.76,
+     "endSec": 2.54
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.22
+    },
+    {
+     "text": "year",
+     "startSec": 0.22,
+     "endSec": 0.52
+    },
+    {
+     "text": "I",
+     "startSec": 0.52,
+     "endSec": 0.74
+    },
+    {
+     "text": "joined",
+     "startSec": 0.74,
+     "endSec": 1.02
+    },
+    {
+     "text": "a",
+     "startSec": 1.02,
+     "endSec": 1.18
+    },
+    {
+     "text": "cooking",
+     "startSec": 1.18,
+     "endSec": 1.38
+    },
+    {
+     "text": "class",
+     "startSec": 1.38,
+     "endSec": 1.76
+    },
+    {
+     "text": "with",
+     "startSec": 1.76,
+     "endSec": 2.04
+    },
+    {
+     "text": "my",
+     "startSec": 2.04,
+     "endSec": 2.2
+    },
+    {
+     "text": "friend.",
+     "startSec": 2.2,
+     "endSec": 2.54
+    }
+   ],
+   "linking": [
+    {
+     "span": "Last year",
+     "type": "palatalization",
+     "ipa": "/læʃ jɪr/",
+     "noteJa": "last の語尾の /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ラスト イヤー」ではなく「ラッシュ イヤー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 3.545,
+   "endSec": 8.335,
+   "text": "On the first day, the teacher asked, \"So, would you like to start with soup?\"",
+   "translationJa": "初日に先生は「それでは、スープから始めますか」と尋ねました。",
+   "chunks": [
+    {
+     "text": "On the first day,",
+     "startSec": 3.545,
+     "endSec": 4.405
+    },
+    {
+     "text": "the teacher asked,",
+     "startSec": 4.625,
+     "endSec": 5.405
+    },
+    {
+     "text": "\"So, would you like",
+     "startSec": 5.785,
+     "endSec": 6.645
+    },
+    {
+     "text": "to start with soup?\"",
+     "startSec": 6.645,
+     "endSec": 7.465
+    }
+   ],
+   "words": [
+    {
+     "text": "On",
+     "startSec": 3.545,
+     "endSec": 3.665
+    },
+    {
+     "text": "the",
+     "startSec": 3.665,
+     "endSec": 3.765
+    },
+    {
+     "text": "first",
+     "startSec": 3.765,
+     "endSec": 4.045
+    },
+    {
+     "text": "day,",
+     "startSec": 4.045,
+     "endSec": 4.405
+    },
+    {
+     "text": "the",
+     "startSec": 4.625,
+     "endSec": 4.705
+    },
+    {
+     "text": "teacher",
+     "startSec": 4.705,
+     "endSec": 4.945
+    },
+    {
+     "text": "asked,",
+     "startSec": 4.945,
+     "endSec": 5.405
+    },
+    {
+     "text": "\"So,",
+     "startSec": 5.785,
+     "endSec": 5.985
+    },
+    {
+     "text": "would",
+     "startSec": 6.245,
+     "endSec": 6.365
+    },
+    {
+     "text": "you",
+     "startSec": 6.365,
+     "endSec": 6.485
+    },
+    {
+     "text": "like",
+     "startSec": 6.485,
+     "endSec": 6.645
+    },
+    {
+     "text": "to",
+     "startSec": 6.645,
+     "endSec": 6.785
+    },
+    {
+     "text": "start",
+     "startSec": 6.785,
+     "endSec": 7.025
+    },
+    {
+     "text": "with",
+     "startSec": 7.025,
+     "endSec": 7.225
+    },
+    {
+     "text": "soup?\"",
+     "startSec": 7.225,
+     "endSec": 7.465
+    }
+   ],
+   "linking": [
+    {
+     "span": "would you",
+     "type": "palatalization",
+     "ipa": "/ˈwʊdʒə/",
+     "noteJa": "would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウッジュー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 8.835,
+   "endSec": 14.264,
+   "text": "I was nervous, but she smiled and said, \"Don't worry. I won't let you fail.\"",
+   "translationJa": "緊張しましたが、先生は笑って「心配しないで。失敗させませんから」と言ってくれました。",
+   "chunks": [
+    {
+     "text": "I was nervous,",
+     "startSec": 8.835,
+     "endSec": 9.535
+    },
+    {
+     "text": "but she smiled and said,",
+     "startSec": 9.535,
+     "endSec": 11.035
+    },
+    {
+     "text": "\"Don't worry.",
+     "startSec": 11.295,
+     "endSec": 11.855
+    },
+    {
+     "text": "I won't let you fail.\"",
+     "startSec": 12.655,
+     "endSec": 14.075
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 8.835,
+     "endSec": 8.935
+    },
+    {
+     "text": "was",
+     "startSec": 8.935,
+     "endSec": 9.095
+    },
+    {
+     "text": "nervous,",
+     "startSec": 9.095,
+     "endSec": 9.535
+    },
+    {
+     "text": "but",
+     "startSec": 9.535,
+     "endSec": 9.915
+    },
+    {
+     "text": "she",
+     "startSec": 9.915,
+     "endSec": 10.095
+    },
+    {
+     "text": "smiled",
+     "startSec": 10.095,
+     "endSec": 10.435
+    },
+    {
+     "text": "and",
+     "startSec": 10.435,
+     "endSec": 10.755
+    },
+    {
+     "text": "said,",
+     "startSec": 10.755,
+     "endSec": 11.035
+    },
+    {
+     "text": "\"Don't",
+     "startSec": 11.295,
+     "endSec": 11.555
+    },
+    {
+     "text": "worry.",
+     "startSec": 11.555,
+     "endSec": 11.855
+    },
+    {
+     "text": "I",
+     "startSec": 12.655,
+     "endSec": 12.815
+    },
+    {
+     "text": "won't",
+     "startSec": 12.815,
+     "endSec": 13.155
+    },
+    {
+     "text": "let",
+     "startSec": 13.155,
+     "endSec": 13.295
+    },
+    {
+     "text": "you",
+     "startSec": 13.295,
+     "endSec": 13.435
+    },
+    {
+     "text": "fail.\"",
+     "startSec": 13.435,
+     "endSec": 14.075
+    }
+   ],
+   "linking": [
+    {
+     "span": "let you",
+     "type": "palatalization",
+     "ipa": "/ˈlɛtʃə/",
+     "noteJa": "let の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「レット ユー」ではなく「レッチュー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 14.764,
+   "endSec": 19.035,
+   "text": "First, we learned how to hold a knife and cut vegetables safely.",
+   "translationJa": "まず、包丁の持ち方と野菜の安全な切り方を学びました。",
+   "chunks": [
+    {
+     "text": "First, we learned",
+     "startSec": 14.764,
+     "endSec": 15.664
+    },
+    {
+     "text": "how to hold a knife",
+     "startSec": 15.664,
+     "endSec": 16.624
+    },
+    {
+     "text": "and cut vegetables safely.",
+     "startSec": 16.624,
+     "endSec": 18.044
+    }
+   ],
+   "words": [
+    {
+     "text": "First,",
+     "startSec": 14.764,
+     "endSec": 15.124
+    },
+    {
+     "text": "we",
+     "startSec": 15.324,
+     "endSec": 15.424
+    },
+    {
+     "text": "learned",
+     "startSec": 15.424,
+     "endSec": 15.664
+    },
+    {
+     "text": "how",
+     "startSec": 15.664,
+     "endSec": 15.924
+    },
+    {
+     "text": "to",
+     "startSec": 15.924,
+     "endSec": 16.024
+    },
+    {
+     "text": "hold",
+     "startSec": 16.024,
+     "endSec": 16.204
+    },
+    {
+     "text": "a",
+     "startSec": 16.204,
+     "endSec": 16.344
+    },
+    {
+     "text": "knife",
+     "startSec": 16.344,
+     "endSec": 16.624
+    },
+    {
+     "text": "and",
+     "startSec": 16.624,
+     "endSec": 16.924
+    },
+    {
+     "text": "cut",
+     "startSec": 16.924,
+     "endSec": 17.104
+    },
+    {
+     "text": "vegetables",
+     "startSec": 17.104,
+     "endSec": 17.524
+    },
+    {
+     "text": "safely.",
+     "startSec": 17.524,
+     "endSec": 18.044
+    }
+   ],
+   "linking": [
+    {
+     "span": "hold a",
+     "type": "linking",
+     "ipa": "/hoʊldə/",
+     "noteJa": "hold の語尾の /d/ が a の母音につながって、「ホウルド ア」が「ホウルダ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 19.535,
+   "endSec": 22.49,
+   "text": "She told us, \"Keep your fingers back as you cut.\"",
+   "translationJa": "先生は「切るときは、指を後ろに引いてくださいね」と言いました。",
+   "chunks": [
+    {
+     "text": "She told us,",
+     "startSec": 19.535,
+     "endSec": 20.155
+    },
+    {
+     "text": "\"Keep your fingers back",
+     "startSec": 20.375,
+     "endSec": 21.375
+    },
+    {
+     "text": "as you cut.\"",
+     "startSec": 21.375,
+     "endSec": 21.995
+    }
+   ],
+   "words": [
+    {
+     "text": "She",
+     "startSec": 19.535,
+     "endSec": 19.675
+    },
+    {
+     "text": "told",
+     "startSec": 19.675,
+     "endSec": 19.895
+    },
+    {
+     "text": "us,",
+     "startSec": 19.895,
+     "endSec": 20.155
+    },
+    {
+     "text": "\"Keep",
+     "startSec": 20.375,
+     "endSec": 20.535
+    },
+    {
+     "text": "your",
+     "startSec": 20.535,
+     "endSec": 20.715
+    },
+    {
+     "text": "fingers",
+     "startSec": 20.715,
+     "endSec": 21.015
+    },
+    {
+     "text": "back",
+     "startSec": 21.015,
+     "endSec": 21.375
+    },
+    {
+     "text": "as",
+     "startSec": 21.375,
+     "endSec": 21.615
+    },
+    {
+     "text": "you",
+     "startSec": 21.615,
+     "endSec": 21.755
+    },
+    {
+     "text": "cut.\"",
+     "startSec": 21.755,
+     "endSec": 21.995
+    }
+   ],
+   "linking": [
+    {
+     "span": "as you",
+     "type": "palatalization",
+     "ipa": "/æʒu/",
+     "noteJa": "as の語尾の /z/ が次の you の /j/ と混ざって /ʒ/ になり、「アズ ユー」ではなく「アジュー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 22.99,
+   "endSec": 27.028,
+   "text": "Then she came to me and asked, \"Hey, do you want some help?\"",
+   "translationJa": "それから先生は私のところへ来て、「手伝いましょうか」と聞いてくれました。",
+   "chunks": [
+    {
+     "text": "Then she came to me and asked,",
+     "startSec": 22.99,
+     "endSec": 24.45
+    },
+    {
+     "text": "\"Hey, do you want some help?\"",
+     "startSec": 24.81,
+     "endSec": 26.19
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 22.99,
+     "endSec": 23.19
+    },
+    {
+     "text": "she",
+     "startSec": 23.19,
+     "endSec": 23.41
+    },
+    {
+     "text": "came",
+     "startSec": 23.41,
+     "endSec": 23.61
+    },
+    {
+     "text": "to",
+     "startSec": 23.61,
+     "endSec": 23.79
+    },
+    {
+     "text": "me",
+     "startSec": 23.79,
+     "endSec": 23.93
+    },
+    {
+     "text": "and",
+     "startSec": 23.93,
+     "endSec": 24.11
+    },
+    {
+     "text": "asked,",
+     "startSec": 24.11,
+     "endSec": 24.45
+    },
+    {
+     "text": "\"Hey,",
+     "startSec": 24.81,
+     "endSec": 25.03
+    },
+    {
+     "text": "do",
+     "startSec": 25.37,
+     "endSec": 25.47
+    },
+    {
+     "text": "you",
+     "startSec": 25.47,
+     "endSec": 25.59
+    },
+    {
+     "text": "want",
+     "startSec": 25.59,
+     "endSec": 25.77
+    },
+    {
+     "text": "some",
+     "startSec": 25.77,
+     "endSec": 25.93
+    },
+    {
+     "text": "help?\"",
+     "startSec": 25.93,
+     "endSec": 26.19
+    }
+   ],
+   "linking": [
+    {
+     "span": "do you",
+     "type": "palatalization",
+     "ipa": "/dʒu/",
+     "noteJa": "do の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ドゥー ユー」ではなく「ジュー」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 27.528,
+   "endSec": 30.71,
+   "text": "I said, \"I don't know yet. I'm still slow.\"",
+   "translationJa": "私は「まだよくわかりません。まだ遅いんです」と答えました。",
+   "chunks": [
+    {
+     "text": "I said,",
+     "startSec": 27.528,
+     "endSec": 27.928
+    },
+    {
+     "text": "\"I don't know yet.",
+     "startSec": 28.148,
+     "endSec": 28.928
+    },
+    {
+     "text": "I'm still slow.\"",
+     "startSec": 29.388,
+     "endSec": 30.288
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 27.528,
+     "endSec": 27.628
+    },
+    {
+     "text": "said,",
+     "startSec": 27.628,
+     "endSec": 27.928
+    },
+    {
+     "text": "\"I",
+     "startSec": 28.148,
+     "endSec": 28.268
+    },
+    {
+     "text": "don't",
+     "startSec": 28.268,
+     "endSec": 28.548
+    },
+    {
+     "text": "know",
+     "startSec": 28.548,
+     "endSec": 28.688
+    },
+    {
+     "text": "yet.",
+     "startSec": 28.688,
+     "endSec": 28.928
+    },
+    {
+     "text": "I'm",
+     "startSec": 29.388,
+     "endSec": 29.568
+    },
+    {
+     "text": "still",
+     "startSec": 29.568,
+     "endSec": 29.828
+    },
+    {
+     "text": "slow.\"",
+     "startSec": 29.828,
+     "endSec": 30.288
+    }
+   ],
+   "linking": [
+    {
+     "span": "don't know",
+     "type": "elision",
+     "ipa": "/doʊn noʊ/",
+     "noteJa": "don't の語尾の /t/ が次の子音 /n/ の前で抜け落ち、「ドント ノウ」ではなく「ドウン ノウ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 31.21,
+   "endSec": 37.316,
+   "text": "She said, \"Don't worry. Everyone starts somewhere, so take your time this year and enjoy it.\"",
+   "translationJa": "先生は「心配しないで。誰でもどこかから始めるものだから、今年はゆっくり楽しんで」と言ってくれました。",
+   "chunks": [
+    {
+     "text": "She said,",
+     "startSec": 31.21,
+     "endSec": 31.71
+    },
+    {
+     "text": "\"Don't worry.",
+     "startSec": 31.91,
+     "endSec": 32.47
+    },
+    {
+     "text": "Everyone starts somewhere,",
+     "startSec": 32.47,
+     "endSec": 34.17
+    },
+    {
+     "text": "so take your time this year",
+     "startSec": 34.57,
+     "endSec": 35.81
+    },
+    {
+     "text": "and enjoy it.\"",
+     "startSec": 35.81,
+     "endSec": 36.57
+    }
+   ],
+   "words": [
+    {
+     "text": "She",
+     "startSec": 31.21,
+     "endSec": 31.37
+    },
+    {
+     "text": "said,",
+     "startSec": 31.37,
+     "endSec": 31.71
+    },
+    {
+     "text": "\"Don't",
+     "startSec": 31.91,
+     "endSec": 32.17
+    },
+    {
+     "text": "worry.",
+     "startSec": 32.17,
+     "endSec": 32.47
+    },
+    {
+     "text": "Everyone",
+     "startSec": 32.47,
+     "endSec": 33.35
+    },
+    {
+     "text": "starts",
+     "startSec": 33.35,
+     "endSec": 33.67
+    },
+    {
+     "text": "somewhere,",
+     "startSec": 33.67,
+     "endSec": 34.17
+    },
+    {
+     "text": "so",
+     "startSec": 34.57,
+     "endSec": 34.71
+    },
+    {
+     "text": "take",
+     "startSec": 34.71,
+     "endSec": 34.93
+    },
+    {
+     "text": "your",
+     "startSec": 34.93,
+     "endSec": 35.11
+    },
+    {
+     "text": "time",
+     "startSec": 35.11,
+     "endSec": 35.33
+    },
+    {
+     "text": "this",
+     "startSec": 35.33,
+     "endSec": 35.57
+    },
+    {
+     "text": "year",
+     "startSec": 35.57,
+     "endSec": 35.81
+    },
+    {
+     "text": "and",
+     "startSec": 35.81,
+     "endSec": 36.01
+    },
+    {
+     "text": "enjoy",
+     "startSec": 36.01,
+     "endSec": 36.23
+    },
+    {
+     "text": "it.\"",
+     "startSec": 36.23,
+     "endSec": 36.57
+    }
+   ],
+   "linking": [
+    {
+     "span": "this year",
+     "type": "palatalization",
+     "ipa": "/ðɪʃ jɪr/",
+     "noteJa": "this の語尾の /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ディス イヤー」ではなく「ディッシュ イヤー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 37.816,
+   "endSec": 42.164,
+   "text": "Her words made me feel better, and I went back every week after that.",
+   "translationJa": "その言葉で気持ちが楽になり、それからは毎週通うようになりました。",
+   "chunks": [
+    {
+     "text": "Her words made me feel better,",
+     "startSec": 37.816,
+     "endSec": 39.296
+    },
+    {
+     "text": "and I went back every week",
+     "startSec": 39.556,
+     "endSec": 40.736
+    },
+    {
+     "text": "after that.",
+     "startSec": 40.736,
+     "endSec": 41.356
+    }
+   ],
+   "words": [
+    {
+     "text": "Her",
+     "startSec": 37.816,
+     "endSec": 37.916
+    },
+    {
+     "text": "words",
+     "startSec": 37.916,
+     "endSec": 38.176
+    },
+    {
+     "text": "made",
+     "startSec": 38.176,
+     "endSec": 38.476
+    },
+    {
+     "text": "me",
+     "startSec": 38.476,
+     "endSec": 38.656
+    },
+    {
+     "text": "feel",
+     "startSec": 38.656,
+     "endSec": 38.916
+    },
+    {
+     "text": "better,",
+     "startSec": 38.916,
+     "endSec": 39.296
+    },
+    {
+     "text": "and",
+     "startSec": 39.556,
+     "endSec": 39.676
+    },
+    {
+     "text": "I",
+     "startSec": 39.676,
+     "endSec": 39.776
+    },
+    {
+     "text": "went",
+     "startSec": 39.776,
+     "endSec": 39.956
+    },
+    {
+     "text": "back",
+     "startSec": 39.956,
+     "endSec": 40.156
+    },
+    {
+     "text": "every",
+     "startSec": 40.156,
+     "endSec": 40.516
+    },
+    {
+     "text": "week",
+     "startSec": 40.516,
+     "endSec": 40.736
+    },
+    {
+     "text": "after",
+     "startSec": 40.736,
+     "endSec": 41.016
+    },
+    {
+     "text": "that.",
+     "startSec": 41.016,
+     "endSec": 41.356
+    }
+   ],
+   "linking": [
+    {
+     "span": "made me",
+     "type": "flapping",
+     "ipa": "/ˈmeɪɾ mi/",
+     "noteJa": "made の語尾の /d/ が母音に挟まれて日本語の「ラ」に近い音になり、「メイド ミー」ではなく「メイラ ミー」のように聞こえます。"
+    },
+    {
+     "span": "went back",
+     "type": "elision",
+     "ipa": "/wɛn bæk/",
+     "noteJa": "went の語尾の /t/ が次の子音 /b/ の前で抜け落ち、「ウェント バック」ではなく「ウェン バック」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 42.664,
+   "endSec": 47.769,
+   "text": "Now I can make a few dishes, and my family asks, \"So, did you make this?\"",
+   "translationJa": "今はいくつかの料理が作れるようになり、家族は「これ作ったの」と聞いてくれます。",
+   "chunks": [
+    {
+     "text": "Now I can make a few dishes,",
+     "startSec": 42.664,
+     "endSec": 44.024
+    },
+    {
+     "text": "and my family asks,",
+     "startSec": 44.024,
+     "endSec": 45.424
+    },
+    {
+     "text": "\"So, did you make this?\"",
+     "startSec": 45.804,
+     "endSec": 46.844
+    }
+   ],
+   "words": [
+    {
+     "text": "Now",
+     "startSec": 42.664,
+     "endSec": 42.804
+    },
+    {
+     "text": "I",
+     "startSec": 42.804,
+     "endSec": 42.984
+    },
+    {
+     "text": "can",
+     "startSec": 42.984,
+     "endSec": 43.124
+    },
+    {
+     "text": "make",
+     "startSec": 43.124,
+     "endSec": 43.324
+    },
+    {
+     "text": "a",
+     "startSec": 43.324,
+     "endSec": 43.484
+    },
+    {
+     "text": "few",
+     "startSec": 43.484,
+     "endSec": 43.664
+    },
+    {
+     "text": "dishes,",
+     "startSec": 43.664,
+     "endSec": 44.024
+    },
+    {
+     "text": "and",
+     "startSec": 44.024,
+     "endSec": 44.444
+    },
+    {
+     "text": "my",
+     "startSec": 44.444,
+     "endSec": 44.564
+    },
+    {
+     "text": "family",
+     "startSec": 44.564,
+     "endSec": 44.924
+    },
+    {
+     "text": "asks,",
+     "startSec": 44.924,
+     "endSec": 45.424
+    },
+    {
+     "text": "\"So,",
+     "startSec": 45.804,
+     "endSec": 45.984
+    },
+    {
+     "text": "did",
+     "startSec": 45.984,
+     "endSec": 46.324
+    },
+    {
+     "text": "you",
+     "startSec": 46.324,
+     "endSec": 46.464
+    },
+    {
+     "text": "make",
+     "startSec": 46.464,
+     "endSec": 46.624
+    },
+    {
+     "text": "this?\"",
+     "startSec": 46.624,
+     "endSec": 46.844
+    }
+   ],
+   "linking": [
+    {
+     "span": "family",
+     "type": "elision",
+     "ipa": "/ˈfæmli/",
+     "noteJa": "family の真ん中の母音が抜けて 3 音節から 2 音節になり、「ファミリー」ではなく「ファムリー」のように聞こえます。"
+    },
+    {
+     "span": "did you",
+     "type": "palatalization",
+     "ipa": "/ˈdɪdʒə/",
+     "noteJa": "did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジャ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 48.269,
+   "endSec": 52.619,
+   "text": "My friend and I are going to take a baking class next month together.",
+   "translationJa": "来月は友人と、お菓子の教室も受けるつもりです。",
+   "chunks": [
+    {
+     "text": "My friend and I",
+     "startSec": 48.269,
+     "endSec": 49.189
+    },
+    {
+     "text": "are going to take a baking class",
+     "startSec": 49.189,
+     "endSec": 50.629
+    },
+    {
+     "text": "next month together.",
+     "startSec": 50.629,
+     "endSec": 51.669
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 48.269,
+     "endSec": 48.389
+    },
+    {
+     "text": "friend",
+     "startSec": 48.389,
+     "endSec": 48.729
+    },
+    {
+     "text": "and",
+     "startSec": 48.729,
+     "endSec": 48.949
+    },
+    {
+     "text": "I",
+     "startSec": 48.949,
+     "endSec": 49.189
+    },
+    {
+     "text": "are",
+     "startSec": 49.189,
+     "endSec": 49.349
+    },
+    {
+     "text": "going",
+     "startSec": 49.349,
+     "endSec": 49.589
+    },
+    {
+     "text": "to",
+     "startSec": 49.589,
+     "endSec": 49.749
+    },
+    {
+     "text": "take",
+     "startSec": 49.749,
+     "endSec": 49.949
+    },
+    {
+     "text": "a",
+     "startSec": 49.949,
+     "endSec": 50.069
+    },
+    {
+     "text": "baking",
+     "startSec": 50.069,
+     "endSec": 50.269
+    },
+    {
+     "text": "class",
+     "startSec": 50.269,
+     "endSec": 50.629
+    },
+    {
+     "text": "next",
+     "startSec": 50.629,
+     "endSec": 50.969
+    },
+    {
+     "text": "month",
+     "startSec": 50.969,
+     "endSec": 51.289
+    },
+    {
+     "text": "together.",
+     "startSec": 51.289,
+     "endSec": 51.669
+    }
+   ],
+   "linking": [
+    {
+     "span": "going to",
+     "type": "reduction",
+     "ipa": "/ˈɡənə/",
+     "noteJa": "going to が /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+    },
+    {
+     "span": "next month",
+     "type": "elision",
+     "ipa": "/nɛks mʌnθ/",
+     "noteJa": "next の語尾の /t/ が次の子音 /m/ の前で抜け落ち、「ネクスト マンス」ではなく「ネクス マンス」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 53.119,
+   "endSec": 57.189,
+   "text": "If you get the chance, I bet you'll enjoy it as much as I did.",
+   "translationJa": "機会があれば、ぜひやってみてください。きっと私と同じくらい楽しめますよ。",
+   "chunks": [
+    {
+     "text": "If you get the chance,",
+     "startSec": 53.119,
+     "endSec": 54.059
+    },
+    {
+     "text": "I bet you'll enjoy it",
+     "startSec": 54.459,
+     "endSec": 55.519
+    },
+    {
+     "text": "as much as I did.",
+     "startSec": 55.519,
+     "endSec": 56.379
+    }
+   ],
+   "words": [
+    {
+     "text": "If",
+     "startSec": 53.119,
+     "endSec": 53.239
+    },
+    {
+     "text": "you",
+     "startSec": 53.239,
+     "endSec": 53.379
+    },
+    {
+     "text": "get",
+     "startSec": 53.379,
+     "endSec": 53.559
+    },
+    {
+     "text": "the",
+     "startSec": 53.559,
+     "endSec": 53.719
+    },
+    {
+     "text": "chance,",
+     "startSec": 53.719,
+     "endSec": 54.059
+    },
+    {
+     "text": "I",
+     "startSec": 54.459,
+     "endSec": 54.579
+    },
+    {
+     "text": "bet",
+     "startSec": 54.579,
+     "endSec": 54.759
+    },
+    {
+     "text": "you'll",
+     "startSec": 54.759,
+     "endSec": 55.039
+    },
+    {
+     "text": "enjoy",
+     "startSec": 55.039,
+     "endSec": 55.259
+    },
+    {
+     "text": "it",
+     "startSec": 55.259,
+     "endSec": 55.519
+    },
+    {
+     "text": "as",
+     "startSec": 55.519,
+     "endSec": 55.639
+    },
+    {
+     "text": "much",
+     "startSec": 55.639,
+     "endSec": 55.839
+    },
+    {
+     "text": "as",
+     "startSec": 55.839,
+     "endSec": 56.019
+    },
+    {
+     "text": "I",
+     "startSec": 56.019,
+     "endSec": 56.159
+    },
+    {
+     "text": "did.",
+     "startSec": 56.159,
+     "endSec": 56.379
+    }
+   ],
+   "linking": [
+    {
+     "span": "bet you'll",
+     "type": "palatalization",
+     "ipa": "/ˈbɛtʃəl/",
+     "noteJa": "bet の語尾の /t/ が次の you'll の /j/ と混ざって /tʃ/ になり、「ベット ユール」ではなく「ベッチャル」のように聞こえます。"
+    },
+    {
+     "span": "enjoy it",
+     "type": "intrusion",
+     "ipa": "/ɪnˈdʒɔɪ wɪt/",
+     "noteJa": "母音で終わる enjoy と母音で始まる it の間に /w/ が挟まれて聞こえ、「エンジョイ イット」が「エンジョイウィット」のようにつながります。"
+    }
+   ]
+  }
+ ]
+}
