@@ -38,7 +38,8 @@
 
 - **追加レッスンの音声・台本・アライメントの整合**: 新規 3 本とも `check_voice_consistency.py` GATE PASS (F0 偏差 ≤ 15% / 話速偏差 ≤ 25%)、`audit_word_timings.py` 新規 3 本とも 0 件、`configHash` は既存 15 本と同一 (`1b1725b9a69efe25`)。全 18 本の `assertValidLesson` および新規 3 本の全 61 注釈に対する `wordLinkMap` トークン境界一致・重複無し検証が PASS。`zsh tools/watch-assets/sync_watch_assets.sh` で Watch 同期 36 ファイル (= 18 レッスン × 2)。新規 3 本は既存プレイヤー画面をそのまま使用するため、ヘッドレス環境 (`docs/operations.md` §1.1) で新規レッスン個別の実画面スクリーンショット撮影は未実施だが、上記機械検証でデータ・表示照合の整合を確認済み。
 - **Watch ターゲット表示名の確認 (最終バイナリ)** および **最終バイナリ `NS*UsageDescription` 監査** (`docs/operations.md` §1.2): ビルド・アーカイブ生成後に実バイナリを監査し、結果を申請記録 PR へ記入する。
-- **Light/Dark (W7)・W8 設問・iPhone Duo**: UI レイアウト・テーマ配色・設問コンテンツ・画面構成の変更は無いため、v1.17〜v1.21 と同様に前版までの確認を踏襲 (ペイウォールのレッスン数表記は `LESSON_CATALOG.length` から自動反映)。
+- **Light/Dark (W7)・iPhone Duo**: UI レイアウト・テーマ配色・画面構成の変更は無いため、v1.17〜v1.21 と同様に前版までの確認を踏襲 (ペイウォールのレッスン数表記は `LESSON_CATALOG.length` から自動反映)。
+- **設問確認 (W8)**: 初回診断 16 問の変更は無し (前版踏襲)。新規 3 レッスンから生成されるミニクイズ (`src/features/learning/lessonQuiz.ts`) は全 34 文の候補問 (`seeing-a-doctor` 10 問 / `a-day-at-the-beach` 12 問 / `renting-a-bicycle` 12 問) を `buildLessonQuiz`・`lessonQuizOptions` で全件検査し、設問文 (`prompt`) への正解漏洩 0 件・選択肢重複 0 件・正解位置の固定なし (4 択分散) を確認済み。
 
 ## v1.21 (build 33) — 2026-12-05 (v1.20 承認記録と公開後計測開始の記録・本体画面変更なし)
 
