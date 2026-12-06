@@ -6,7 +6,7 @@
  "level": "beginner",
  "category": "cooking",
  "audio": "audio.m4a",
- "durationSec": 57.189,
+ "durationSec": 56.746,
  "speakerNames": {
   "narrator": "Narrator"
  },
@@ -17,7 +17,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-06T17:52:39Z",
+ "generatedAtUtc": "2026-12-06T17:57:16Z",
  "sentences": [
   {
    "index": 0,
@@ -100,7 +100,7 @@
      "span": "Last year",
      "type": "palatalization",
      "ipa": "/læʃ jɪr/",
-     "noteJa": "last の語尾の /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ラスト イヤー」ではなく「ラッシュ イヤー」のように聞こえます。"
+     "noteJa": "last の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ラスト イヤー」ではなく「ラッシュ イヤー」のように聞こえます。"
     }
    ]
   },
@@ -215,7 +215,7 @@
      "span": "would you",
      "type": "palatalization",
      "ipa": "/ˈwʊdʒə/",
-     "noteJa": "would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウッジュー」のように聞こえます。"
+     "noteJa": "would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウッジャ」のように聞こえます。"
     }
    ]
   },
@@ -330,7 +330,7 @@
      "span": "let you",
      "type": "palatalization",
      "ipa": "/ˈlɛtʃə/",
-     "noteJa": "let の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「レット ユー」ではなく「レッチュー」のように聞こえます。"
+     "noteJa": "let の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「レット ユー」ではなく「レッチャ」のように聞こえます。"
     }
    ]
   },
@@ -509,7 +509,7 @@
     {
      "span": "as you",
      "type": "palatalization",
-     "ipa": "/æʒu/",
+     "ipa": "/əʒu/",
      "noteJa": "as の語尾の /z/ が次の you の /j/ と混ざって /ʒ/ になり、「アズ ユー」ではなく「アジュー」のように聞こえます。"
     }
    ]
@@ -605,7 +605,7 @@
      "span": "do you",
      "type": "palatalization",
      "ipa": "/dʒu/",
-     "noteJa": "do の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ドゥー ユー」ではなく「ジュー」のように一息で聞こえます。"
+     "noteJa": "do の母音が弱く短くなり、語頭の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ドゥー ユー」ではなく「ジュー」のように一息で聞こえます。"
     }
    ]
   },
@@ -613,71 +613,71 @@
    "index": 6,
    "speaker": "narrator",
    "startSec": 27.528,
-   "endSec": 30.71,
-   "text": "I said, \"I don't know yet. I'm still slow.\"",
-   "translationJa": "私は「まだよくわかりません。まだ遅いんです」と答えました。",
+   "endSec": 30.28,
+   "text": "To be honest, I don't know what to do next.",
+   "translationJa": "正直、次にどうすればいいかまだわからないと答えました。",
    "chunks": [
     {
-     "text": "I said,",
+     "text": "To be honest,",
      "startSec": 27.528,
-     "endSec": 27.928
+     "endSec": 28.128
     },
     {
-     "text": "\"I don't know yet.",
-     "startSec": 28.148,
-     "endSec": 28.928
-    },
-    {
-     "text": "I'm still slow.\"",
-     "startSec": 29.388,
-     "endSec": 30.288
+     "text": "I don't know what to do next.",
+     "startSec": 28.488,
+     "endSec": 29.648
     }
    ],
    "words": [
     {
-     "text": "I",
+     "text": "To",
      "startSec": 27.528,
-     "endSec": 27.628
+     "endSec": 27.608
     },
     {
-     "text": "said,",
-     "startSec": 27.628,
-     "endSec": 27.928
+     "text": "be",
+     "startSec": 27.608,
+     "endSec": 27.748
     },
     {
-     "text": "\"I",
-     "startSec": 28.148,
-     "endSec": 28.268
+     "text": "honest,",
+     "startSec": 27.748,
+     "endSec": 28.128
+    },
+    {
+     "text": "I",
+     "startSec": 28.488,
+     "endSec": 28.568
     },
     {
      "text": "don't",
-     "startSec": 28.268,
-     "endSec": 28.548
+     "startSec": 28.568,
+     "endSec": 28.808
     },
     {
      "text": "know",
-     "startSec": 28.548,
-     "endSec": 28.688
+     "startSec": 28.808,
+     "endSec": 28.948
     },
     {
-     "text": "yet.",
-     "startSec": 28.688,
-     "endSec": 28.928
+     "text": "what",
+     "startSec": 28.948,
+     "endSec": 29.148
     },
     {
-     "text": "I'm",
+     "text": "to",
+     "startSec": 29.148,
+     "endSec": 29.268
+    },
+    {
+     "text": "do",
+     "startSec": 29.268,
+     "endSec": 29.388
+    },
+    {
+     "text": "next.",
      "startSec": 29.388,
-     "endSec": 29.568
-    },
-    {
-     "text": "still",
-     "startSec": 29.568,
-     "endSec": 29.828
-    },
-    {
-     "text": "slow.\"",
-     "startSec": 29.828,
-     "endSec": 30.288
+     "endSec": 29.648
     }
    ],
    "linking": [
@@ -692,117 +692,117 @@
   {
    "index": 7,
    "speaker": "narrator",
-   "startSec": 31.21,
-   "endSec": 37.316,
+   "startSec": 30.78,
+   "endSec": 36.885,
    "text": "She said, \"Don't worry. Everyone starts somewhere, so take your time this year and enjoy it.\"",
    "translationJa": "先生は「心配しないで。誰でもどこかから始めるものだから、今年はゆっくり楽しんで」と言ってくれました。",
    "chunks": [
     {
      "text": "She said,",
-     "startSec": 31.21,
-     "endSec": 31.71
+     "startSec": 30.78,
+     "endSec": 31.28
     },
     {
      "text": "\"Don't worry.",
-     "startSec": 31.91,
-     "endSec": 32.47
+     "startSec": 31.48,
+     "endSec": 32.04
     },
     {
      "text": "Everyone starts somewhere,",
-     "startSec": 32.47,
-     "endSec": 34.17
+     "startSec": 32.04,
+     "endSec": 33.74
     },
     {
      "text": "so take your time this year",
-     "startSec": 34.57,
-     "endSec": 35.81
+     "startSec": 34.14,
+     "endSec": 35.38
     },
     {
      "text": "and enjoy it.\"",
-     "startSec": 35.81,
-     "endSec": 36.57
+     "startSec": 35.38,
+     "endSec": 36.14
     }
    ],
    "words": [
     {
      "text": "She",
-     "startSec": 31.21,
-     "endSec": 31.37
+     "startSec": 30.78,
+     "endSec": 30.94
     },
     {
      "text": "said,",
-     "startSec": 31.37,
-     "endSec": 31.71
+     "startSec": 30.94,
+     "endSec": 31.28
     },
     {
      "text": "\"Don't",
-     "startSec": 31.91,
-     "endSec": 32.17
+     "startSec": 31.48,
+     "endSec": 31.74
     },
     {
      "text": "worry.",
-     "startSec": 32.17,
-     "endSec": 32.47
+     "startSec": 31.74,
+     "endSec": 32.04
     },
     {
      "text": "Everyone",
-     "startSec": 32.47,
-     "endSec": 33.35
+     "startSec": 32.04,
+     "endSec": 32.92
     },
     {
      "text": "starts",
-     "startSec": 33.35,
-     "endSec": 33.67
+     "startSec": 32.92,
+     "endSec": 33.24
     },
     {
      "text": "somewhere,",
-     "startSec": 33.67,
-     "endSec": 34.17
+     "startSec": 33.24,
+     "endSec": 33.74
     },
     {
      "text": "so",
-     "startSec": 34.57,
-     "endSec": 34.71
+     "startSec": 34.14,
+     "endSec": 34.28
     },
     {
      "text": "take",
-     "startSec": 34.71,
-     "endSec": 34.93
+     "startSec": 34.28,
+     "endSec": 34.5
     },
     {
      "text": "your",
-     "startSec": 34.93,
-     "endSec": 35.11
+     "startSec": 34.5,
+     "endSec": 34.68
     },
     {
      "text": "time",
-     "startSec": 35.11,
-     "endSec": 35.33
+     "startSec": 34.68,
+     "endSec": 34.9
     },
     {
      "text": "this",
-     "startSec": 35.33,
-     "endSec": 35.57
+     "startSec": 34.9,
+     "endSec": 35.14
     },
     {
      "text": "year",
-     "startSec": 35.57,
-     "endSec": 35.81
+     "startSec": 35.14,
+     "endSec": 35.38
     },
     {
      "text": "and",
-     "startSec": 35.81,
-     "endSec": 36.01
+     "startSec": 35.38,
+     "endSec": 35.58
     },
     {
      "text": "enjoy",
-     "startSec": 36.01,
-     "endSec": 36.23
+     "startSec": 35.58,
+     "endSec": 35.8
     },
     {
      "text": "it.\"",
-     "startSec": 36.23,
-     "endSec": 36.57
+     "startSec": 35.8,
+     "endSec": 36.14
     }
    ],
    "linking": [
@@ -817,97 +817,97 @@
   {
    "index": 8,
    "speaker": "narrator",
-   "startSec": 37.816,
-   "endSec": 42.164,
+   "startSec": 37.385,
+   "endSec": 41.733,
    "text": "Her words made me feel better, and I went back every week after that.",
    "translationJa": "その言葉で気持ちが楽になり、それからは毎週通うようになりました。",
    "chunks": [
     {
      "text": "Her words made me feel better,",
-     "startSec": 37.816,
-     "endSec": 39.296
+     "startSec": 37.385,
+     "endSec": 38.865
     },
     {
      "text": "and I went back every week",
-     "startSec": 39.556,
-     "endSec": 40.736
+     "startSec": 39.125,
+     "endSec": 40.305
     },
     {
      "text": "after that.",
-     "startSec": 40.736,
-     "endSec": 41.356
+     "startSec": 40.305,
+     "endSec": 40.925
     }
    ],
    "words": [
     {
      "text": "Her",
-     "startSec": 37.816,
-     "endSec": 37.916
+     "startSec": 37.385,
+     "endSec": 37.485
     },
     {
      "text": "words",
-     "startSec": 37.916,
-     "endSec": 38.176
+     "startSec": 37.485,
+     "endSec": 37.745
     },
     {
      "text": "made",
-     "startSec": 38.176,
-     "endSec": 38.476
+     "startSec": 37.745,
+     "endSec": 38.045
     },
     {
      "text": "me",
-     "startSec": 38.476,
-     "endSec": 38.656
+     "startSec": 38.045,
+     "endSec": 38.225
     },
     {
      "text": "feel",
-     "startSec": 38.656,
-     "endSec": 38.916
+     "startSec": 38.225,
+     "endSec": 38.485
     },
     {
      "text": "better,",
-     "startSec": 38.916,
-     "endSec": 39.296
+     "startSec": 38.485,
+     "endSec": 38.865
     },
     {
      "text": "and",
-     "startSec": 39.556,
-     "endSec": 39.676
+     "startSec": 39.125,
+     "endSec": 39.245
     },
     {
      "text": "I",
-     "startSec": 39.676,
-     "endSec": 39.776
+     "startSec": 39.245,
+     "endSec": 39.345
     },
     {
      "text": "went",
-     "startSec": 39.776,
-     "endSec": 39.956
+     "startSec": 39.345,
+     "endSec": 39.525
     },
     {
      "text": "back",
-     "startSec": 39.956,
-     "endSec": 40.156
+     "startSec": 39.525,
+     "endSec": 39.725
     },
     {
      "text": "every",
-     "startSec": 40.156,
-     "endSec": 40.516
+     "startSec": 39.725,
+     "endSec": 40.085
     },
     {
      "text": "week",
-     "startSec": 40.516,
-     "endSec": 40.736
+     "startSec": 40.085,
+     "endSec": 40.305
     },
     {
      "text": "after",
-     "startSec": 40.736,
-     "endSec": 41.016
+     "startSec": 40.305,
+     "endSec": 40.585
     },
     {
      "text": "that.",
-     "startSec": 41.016,
-     "endSec": 41.356
+     "startSec": 40.585,
+     "endSec": 40.925
     }
    ],
    "linking": [
@@ -922,107 +922,107 @@
   {
    "index": 9,
    "speaker": "narrator",
-   "startSec": 42.664,
-   "endSec": 47.769,
+   "startSec": 42.233,
+   "endSec": 47.338,
    "text": "Now I can make a few dishes, and my family asks, \"So, did you make this?\"",
    "translationJa": "今はいくつかの料理が作れるようになり、家族は「これ作ったの」と聞いてくれます。",
    "chunks": [
     {
      "text": "Now I can make a few dishes,",
-     "startSec": 42.664,
-     "endSec": 44.024
+     "startSec": 42.233,
+     "endSec": 43.593
     },
     {
      "text": "and my family asks,",
-     "startSec": 44.024,
-     "endSec": 45.424
+     "startSec": 43.593,
+     "endSec": 44.993
     },
     {
      "text": "\"So, did you make this?\"",
-     "startSec": 45.804,
-     "endSec": 46.844
+     "startSec": 45.373,
+     "endSec": 46.413
     }
    ],
    "words": [
     {
      "text": "Now",
-     "startSec": 42.664,
-     "endSec": 42.804
+     "startSec": 42.233,
+     "endSec": 42.373
     },
     {
      "text": "I",
-     "startSec": 42.804,
-     "endSec": 42.984
+     "startSec": 42.373,
+     "endSec": 42.553
     },
     {
      "text": "can",
-     "startSec": 42.984,
-     "endSec": 43.124
+     "startSec": 42.553,
+     "endSec": 42.693
     },
     {
      "text": "make",
-     "startSec": 43.124,
-     "endSec": 43.324
+     "startSec": 42.693,
+     "endSec": 42.893
     },
     {
      "text": "a",
-     "startSec": 43.324,
-     "endSec": 43.484
+     "startSec": 42.893,
+     "endSec": 43.053
     },
     {
      "text": "few",
-     "startSec": 43.484,
-     "endSec": 43.664
+     "startSec": 43.053,
+     "endSec": 43.233
     },
     {
      "text": "dishes,",
-     "startSec": 43.664,
-     "endSec": 44.024
+     "startSec": 43.233,
+     "endSec": 43.593
     },
     {
      "text": "and",
-     "startSec": 44.024,
-     "endSec": 44.444
+     "startSec": 43.593,
+     "endSec": 44.013
     },
     {
      "text": "my",
-     "startSec": 44.444,
-     "endSec": 44.564
+     "startSec": 44.013,
+     "endSec": 44.133
     },
     {
      "text": "family",
-     "startSec": 44.564,
-     "endSec": 44.924
+     "startSec": 44.133,
+     "endSec": 44.493
     },
     {
      "text": "asks,",
-     "startSec": 44.924,
-     "endSec": 45.424
+     "startSec": 44.493,
+     "endSec": 44.993
     },
     {
      "text": "\"So,",
-     "startSec": 45.804,
-     "endSec": 45.984
+     "startSec": 45.373,
+     "endSec": 45.553
     },
     {
      "text": "did",
-     "startSec": 45.984,
-     "endSec": 46.324
+     "startSec": 45.553,
+     "endSec": 45.893
     },
     {
      "text": "you",
-     "startSec": 46.324,
-     "endSec": 46.464
+     "startSec": 45.893,
+     "endSec": 46.033
     },
     {
      "text": "make",
-     "startSec": 46.464,
-     "endSec": 46.624
+     "startSec": 46.033,
+     "endSec": 46.193
     },
     {
      "text": "this?\"",
-     "startSec": 46.624,
-     "endSec": 46.844
+     "startSec": 46.193,
+     "endSec": 46.413
     }
    ],
    "linking": [
@@ -1043,97 +1043,97 @@
   {
    "index": 10,
    "speaker": "narrator",
-   "startSec": 48.269,
-   "endSec": 52.619,
-   "text": "My friend and I are going to take a baking class next month together.",
+   "startSec": 47.838,
+   "endSec": 52.176,
+   "text": "My friend and I are going to take a baking class together next month.",
    "translationJa": "来月は友人と、お菓子の教室も受けるつもりです。",
    "chunks": [
     {
      "text": "My friend and I",
-     "startSec": 48.269,
-     "endSec": 49.189
+     "startSec": 47.838,
+     "endSec": 48.758
     },
     {
      "text": "are going to take a baking class",
-     "startSec": 49.189,
-     "endSec": 50.629
+     "startSec": 48.758,
+     "endSec": 50.218
     },
     {
-     "text": "next month together.",
-     "startSec": 50.629,
-     "endSec": 51.669
+     "text": "together next month.",
+     "startSec": 50.218,
+     "endSec": 51.318
     }
    ],
    "words": [
     {
      "text": "My",
-     "startSec": 48.269,
-     "endSec": 48.389
+     "startSec": 47.838,
+     "endSec": 47.958
     },
     {
      "text": "friend",
-     "startSec": 48.389,
-     "endSec": 48.729
+     "startSec": 47.958,
+     "endSec": 48.298
     },
     {
      "text": "and",
-     "startSec": 48.729,
-     "endSec": 48.949
+     "startSec": 48.298,
+     "endSec": 48.518
     },
     {
      "text": "I",
-     "startSec": 48.949,
-     "endSec": 49.189
+     "startSec": 48.518,
+     "endSec": 48.758
     },
     {
      "text": "are",
-     "startSec": 49.189,
-     "endSec": 49.349
+     "startSec": 48.758,
+     "endSec": 48.918
     },
     {
      "text": "going",
-     "startSec": 49.349,
-     "endSec": 49.589
+     "startSec": 48.918,
+     "endSec": 49.138
     },
     {
      "text": "to",
-     "startSec": 49.589,
-     "endSec": 49.749
+     "startSec": 49.138,
+     "endSec": 49.318
     },
     {
      "text": "take",
-     "startSec": 49.749,
-     "endSec": 49.949
+     "startSec": 49.318,
+     "endSec": 49.518
     },
     {
      "text": "a",
-     "startSec": 49.949,
-     "endSec": 50.069
+     "startSec": 49.518,
+     "endSec": 49.638
     },
     {
      "text": "baking",
-     "startSec": 50.069,
-     "endSec": 50.269
+     "startSec": 49.638,
+     "endSec": 49.838
     },
     {
      "text": "class",
-     "startSec": 50.269,
-     "endSec": 50.629
+     "startSec": 49.838,
+     "endSec": 50.218
+    },
+    {
+     "text": "together",
+     "startSec": 50.218,
+     "endSec": 50.638
     },
     {
      "text": "next",
-     "startSec": 50.629,
-     "endSec": 50.969
+     "startSec": 50.638,
+     "endSec": 50.998
     },
     {
-     "text": "month",
-     "startSec": 50.969,
-     "endSec": 51.289
-    },
-    {
-     "text": "together.",
-     "startSec": 51.289,
-     "endSec": 51.669
+     "text": "month.",
+     "startSec": 50.998,
+     "endSec": 51.318
     }
    ],
    "linking": [
@@ -1154,102 +1154,102 @@
   {
    "index": 11,
    "speaker": "narrator",
-   "startSec": 53.119,
-   "endSec": 57.189,
+   "startSec": 52.676,
+   "endSec": 56.746,
    "text": "If you get the chance, I bet you'll enjoy it as much as I did.",
    "translationJa": "機会があれば、ぜひやってみてください。きっと私と同じくらい楽しめますよ。",
    "chunks": [
     {
      "text": "If you get the chance,",
-     "startSec": 53.119,
-     "endSec": 54.059
+     "startSec": 52.676,
+     "endSec": 53.616
     },
     {
      "text": "I bet you'll enjoy it",
-     "startSec": 54.459,
-     "endSec": 55.519
+     "startSec": 54.016,
+     "endSec": 55.076
     },
     {
      "text": "as much as I did.",
-     "startSec": 55.519,
-     "endSec": 56.379
+     "startSec": 55.076,
+     "endSec": 55.936
     }
    ],
    "words": [
     {
      "text": "If",
-     "startSec": 53.119,
-     "endSec": 53.239
+     "startSec": 52.676,
+     "endSec": 52.796
     },
     {
      "text": "you",
-     "startSec": 53.239,
-     "endSec": 53.379
+     "startSec": 52.796,
+     "endSec": 52.936
     },
     {
      "text": "get",
-     "startSec": 53.379,
-     "endSec": 53.559
+     "startSec": 52.936,
+     "endSec": 53.116
     },
     {
      "text": "the",
-     "startSec": 53.559,
-     "endSec": 53.719
+     "startSec": 53.116,
+     "endSec": 53.276
     },
     {
      "text": "chance,",
-     "startSec": 53.719,
-     "endSec": 54.059
+     "startSec": 53.276,
+     "endSec": 53.616
     },
     {
      "text": "I",
-     "startSec": 54.459,
-     "endSec": 54.579
+     "startSec": 54.016,
+     "endSec": 54.136
     },
     {
      "text": "bet",
-     "startSec": 54.579,
-     "endSec": 54.759
+     "startSec": 54.136,
+     "endSec": 54.316
     },
     {
      "text": "you'll",
-     "startSec": 54.759,
-     "endSec": 55.039
+     "startSec": 54.316,
+     "endSec": 54.596
     },
     {
      "text": "enjoy",
-     "startSec": 55.039,
-     "endSec": 55.259
+     "startSec": 54.596,
+     "endSec": 54.816
     },
     {
      "text": "it",
-     "startSec": 55.259,
-     "endSec": 55.519
+     "startSec": 54.816,
+     "endSec": 55.076
     },
     {
      "text": "as",
-     "startSec": 55.519,
-     "endSec": 55.639
+     "startSec": 55.076,
+     "endSec": 55.196
     },
     {
      "text": "much",
-     "startSec": 55.639,
-     "endSec": 55.839
+     "startSec": 55.196,
+     "endSec": 55.396
     },
     {
      "text": "as",
-     "startSec": 55.839,
-     "endSec": 56.019
+     "startSec": 55.396,
+     "endSec": 55.576
     },
     {
      "text": "I",
-     "startSec": 56.019,
-     "endSec": 56.159
+     "startSec": 55.576,
+     "endSec": 55.716
     },
     {
      "text": "did.",
-     "startSec": 56.159,
-     "endSec": 56.379
+     "startSec": 55.716,
+     "endSec": 55.936
     }
    ],
    "linking": [

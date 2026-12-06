@@ -32,7 +32,7 @@
 - **upload 経路**: 運用正本 (`docs/operations.md` §1) の正規経路は GitHub Actions (self-hosted ランナー) であり、同 §5 の既知の運用 (v1.9 以降の実績) によりランナーが利用できない場合のフォールバックとして §1.0.1 の Mac mini ローカル経路を第一候補とする。
 - **CI**: PR 向け GitHub Actions ワークフローは無し (App Store ワークフローのみ、self-hosted 専用・ホステッドへは切り替えない)。ローカル `npm run typecheck` / `npm run lint` / `npm run test` (38 件) PASS。
 - **PR**: 版上げ PR → マージ後にこの行を申請記録 PR で確定する。release-prep issue: #166。
-- What's New (1.23) = 「・新しいレッスンを3本追加（全21本）。「脱落」「縮約」「口蓋化」といった聞き取りにくい音変化を集中的に練習できます / ・Apple Watchでも新しいレッスンを再生できます」。
+- What's New (1.23) = 「・新しいレッスンを3本追加（全21本）。「脱落」「リダクション」「口蓋化」といった聞き取りにくい音変化を集中的に練習できます / ・Apple Watchでも新しいレッスンを再生できます」。
 - spec: `dist/appstore/release-1.23.json` (version 1.23 / build 35 / `AFTER_APPROVAL` / `phasedRelease: false`)。
 
 ### 提出前ゲートの結果

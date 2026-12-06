@@ -16,9 +16,9 @@ import plansJson from '@/assets/lessons/weekend-plans/lesson.json';
 import rainyJson from '@/assets/lessons/rainy-day-indoors/lesson.json';
 import restaurantJson from '@/assets/lessons/restaurant-order/lesson.json';
 import shoppingJson from '@/assets/lessons/shopping-clothes/lesson.json';
+import cookingJson from '@/assets/lessons/taking-a-cooking-class/lesson.json';
 import smallTalkJson from '@/assets/lessons/small-talk-coworker/lesson.json';
 import ticketJson from '@/assets/lessons/buying-a-train-ticket/lesson.json';
-import cookingJson from '@/assets/lessons/taking-a-cooking-class/lesson.json';
 import { assertValidLesson, type LessonData } from '@/features/lesson/types';
 
 /**
@@ -52,14 +52,14 @@ export const LESSON_CATALOG: CatalogEntry[] = [
   { id: 'weekend-plans', title: 'Making Weekend Plans', titleJa: '週末の計画を立てる', type: 'conversation', level: 'intermediate' },
   { id: 'seeing-a-doctor', title: 'Seeing a Doctor', titleJa: '診察を受ける', type: 'conversation', level: 'intermediate' },
   { id: 'renting-a-bicycle', title: 'Renting a Bicycle', titleJa: '自転車をレンタルする', type: 'conversation', level: 'beginner' },
+  { id: 'buying-a-train-ticket', title: 'Buying a Train Ticket', titleJa: '電車の切符を買う', type: 'conversation', level: 'beginner' },
+  { id: 'at-the-bank', title: 'At the Bank', titleJa: '銀行で口座を開く', type: 'conversation', level: 'intermediate' },
   { id: 'my-morning-routine', title: 'My Morning Routine', titleJa: '朝の習慣', type: 'monologue', level: 'beginner' },
   { id: 'weekend-in-kyoto', title: 'A Weekend Trip to Kyoto', titleJa: '週末の京都旅行', type: 'monologue', level: 'intermediate' },
   { id: 'introducing-my-hometown', title: 'Introducing My Hometown', titleJa: '故郷の紹介', type: 'monologue', level: 'intermediate' },
   { id: 'my-favorite-movie', title: 'My Favorite Movie', titleJa: '好きな映画', type: 'monologue', level: 'beginner' },
   { id: 'rainy-day-indoors', title: 'A Rainy Day Indoors', titleJa: '雨の日はおうち時間', type: 'monologue', level: 'intermediate' },
   { id: 'a-day-at-the-beach', title: 'A Day at the Beach', titleJa: '海での一日', type: 'monologue', level: 'beginner' },
-  { id: 'buying-a-train-ticket', title: 'Buying a Train Ticket', titleJa: '電車の切符を買う', type: 'conversation', level: 'beginner' },
-  { id: 'at-the-bank', title: 'At the Bank', titleJa: '銀行で口座を開く', type: 'conversation', level: 'intermediate' },
   { id: 'taking-a-cooking-class', title: 'Taking a Cooking Class', titleJa: '料理教室に通う', type: 'monologue', level: 'beginner' },
 ];
 

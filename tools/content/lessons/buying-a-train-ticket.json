@@ -93,19 +93,19 @@
      "span": "probably",
      "type": "elision",
      "ipa": "/ˈprɑbli/",
-     "noteJa": "probably の真ん中の母音が抜けて 3 音節から 2 音節になり、「プラバブリー」ではなく「プラブリー」のように聞こえます。"
+     "noteJa": "probably の真ん中の音節 /bə/ がまるごと抜けて 3 音節から 2 音節になり、「プラバブリー」ではなく「プラブリー」のように聞こえます。"
     }
    ]
   },
   {
    "index": 5,
    "speaker": "male",
-   "text": "Great. Can I just buy a ticket on that train?",
+   "text": "Great. Can I just buy a ticket for that train?",
    "translationJa": "よかった。その電車の切符を今ここで買えますか。",
    "chunks": [
     "Great.",
     "Can I just buy a ticket",
-    "on that train?"
+    "for that train?"
    ],
    "linking": [
     {
@@ -119,21 +119,14 @@
   {
    "index": 6,
    "speaker": "female",
-   "text": "Of course it's the same price. That'll be six dollars.",
+   "text": "Of course. It's the same price. That'll be six dollars.",
    "translationJa": "もちろんです。料金は同じです。6 ドルになります。",
    "chunks": [
-    "Of course",
-    "it's the same price.",
+    "Of course.",
+    "It's the same price.",
     "That'll be six dollars."
    ],
-   "linking": [
-    {
-     "span": "Of course",
-     "type": "weak-form",
-     "ipa": "/əv kɔrs/",
-     "noteJa": "文頭の Of でも強勢がないため /ɒv/ が /əv/ に弱り、「オブ コース」ではなく「アヴ コース」のように軽く聞こえます。"
-    }
-   ]
+   "linking": []
   },
   {
    "index": 7,
@@ -154,7 +147,7 @@
     {
      "span": "have any",
      "type": "linking",
-     "ipa": "/ˈhævəni/",
+     "ipa": "/hævˈɛni/",
      "noteJa": "have の語尾の /v/ が any の母音につながって、「ハヴ エニー」が「ハヴェニー」のように聞こえます。"
     }
    ]
@@ -189,16 +182,10 @@
    ],
    "linking": [
     {
-     "span": "Got it.",
-     "type": "flapping",
-     "ipa": "/ɡɑɾɪt/",
-     "noteJa": "Got の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「ゴット イット」ではなく「ガッリット」のように聞こえます。"
-    },
-    {
-     "span": "find it?",
+     "span": "platform is",
      "type": "linking",
-     "ipa": "/faɪndɪt/",
-     "noteJa": "find の語尾の /d/ が it の母音につながって、「ファインド イット」が「ファインディット」のように聞こえます。"
+     "ipa": "/ˈplætfɔrmɪz/",
+     "noteJa": "platform の語尾の /m/ が is の母音につながって、「プラットフォーム イズ」が「プラットフォーミズ」のように一息で聞こえます。"
     }
    ]
   },

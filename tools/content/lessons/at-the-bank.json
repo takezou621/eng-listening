@@ -53,9 +53,9 @@
     },
     {
      "span": "ID and",
-     "type": "linking",
-     "ipa": "/ˌaɪˈdiː ænd/",
-     "noteJa": "ID の語尾の母音 /iː/ が and の母音につながって、「アイディー アンド」が「アイディーアンド」のように一息で聞こえます。"
+     "type": "intrusion",
+     "ipa": "/ˌaɪˈdiː jənd/",
+     "noteJa": "母音で終わる ID と母音で始まる and の間に /j/ が挟まれて聞こえ、「アイディー アンド」が「アイディージャンド」のようにつながります。"
     }
    ]
   },
@@ -98,7 +98,7 @@
     {
      "span": "or a",
      "type": "linking",
-     "ipa": "/ˈɔrə/",
+     "ipa": "/ərə/",
      "noteJa": "or の語尾の /r/ が a の母音につながって、「オア ア」ではなく「オラ」のように一息で聞こえます。"
     }
    ]
@@ -164,10 +164,10 @@
      "noteJa": "let me が /lɛt mi/ から /ˈlɛmi/ に縮まり、「レット ミー」ではなく「レミー」のように聞こえます。"
     },
     {
-     "span": "have one",
+     "span": "one on",
      "type": "linking",
-     "ipa": "/hæv wʌn/",
-     "noteJa": "have の語尾の /v/ が one の /w/ につながって、「ハヴ ワン」が「ハヴワン」と一息に聞こえます。"
+     "ipa": "/wʌnɑn/",
+     "noteJa": "one の語尾の /n/ が on の母音につながって、「ワン オン」が「ワノン」のように一息で聞こえます。"
     }
    ]
   },
@@ -260,14 +260,7 @@
     "No, this kind of account is free.",
     "You're all set."
    ],
-   "linking": [
-    {
-     "span": "kind of",
-     "type": "reduction",
-     "ipa": "/ˈkaɪndə/",
-     "noteJa": "kind of の of が /ə/ に弱って kind にくっつき、「カインド オブ」ではなく「カインダ」のように聞こえます。"
-    }
-   ]
+   "linking": []
   }
  ]
 }

@@ -26,9 +26,9 @@ enum LessonLibrary {
         "cafe-ordering", "hotel-checkin", "asking-directions", "shopping-clothes",
         "restaurant-order", "phone-appointment", "at-the-airport", "small-talk-coworker",
         "gym-signup", "weekend-plans", "seeing-a-doctor", "renting-a-bicycle",
+        "buying-a-train-ticket", "at-the-bank",
         "my-morning-routine", "weekend-in-kyoto", "introducing-my-hometown", "my-favorite-movie",
-        "rainy-day-indoors", "a-day-at-the-beach",
-        "buying-a-train-ticket", "at-the-bank", "taking-a-cooking-class",
+        "rainy-day-indoors", "a-day-at-the-beach", "taking-a-cooking-class",
     ]
 
     static let all: [WatchLesson] = orderedIds.compactMap(load)

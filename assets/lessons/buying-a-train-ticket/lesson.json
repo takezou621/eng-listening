@@ -6,7 +6,7 @@
  "level": "beginner",
  "category": "station",
  "audio": "audio.m4a",
- "durationSec": 44.766,
+ "durationSec": 45.2,
  "speakerNames": {
   "female": "Agent",
   "male": "Traveler"
@@ -18,7 +18,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-06T17:52:29Z",
+ "generatedAtUtc": "2026-12-06T17:56:58Z",
  "sentences": [
   {
    "index": 0,
@@ -353,7 +353,7 @@
      "span": "probably",
      "type": "elision",
      "ipa": "/ˈprɑbli/",
-     "noteJa": "probably の真ん中の母音が抜けて 3 音節から 2 音節になり、「プラバブリー」ではなく「プラブリー」のように聞こえます。"
+     "noteJa": "probably の真ん中の音節 /bə/ がまるごと抜けて 3 音節から 2 音節になり、「プラバブリー」ではなく「プラブリー」のように聞こえます。"
     }
    ]
   },
@@ -361,8 +361,8 @@
    "index": 4,
    "speaker": "male",
    "startSec": 14.47,
-   "endSec": 17.147,
-   "text": "Great. Can I just buy a ticket on that train?",
+   "endSec": 17.163,
+   "text": "Great. Can I just buy a ticket for that train?",
    "translationJa": "よかった。その電車の切符を今ここで買えますか。",
    "chunks": [
     {
@@ -372,13 +372,13 @@
     },
     {
      "text": "Can I just buy a ticket",
-     "startSec": 15.11,
+     "startSec": 15.13,
      "endSec": 16.03
     },
     {
-     "text": "on that train?",
+     "text": "for that train?",
      "startSec": 16.03,
-     "endSec": 16.63
+     "endSec": 16.65
     }
    ],
    "words": [
@@ -389,17 +389,17 @@
     },
     {
      "text": "Can",
-     "startSec": 15.11,
+     "startSec": 15.13,
      "endSec": 15.21
     },
     {
      "text": "I",
      "startSec": 15.21,
-     "endSec": 15.33
+     "endSec": 15.31
     },
     {
      "text": "just",
-     "startSec": 15.33,
+     "startSec": 15.31,
      "endSec": 15.51
     },
     {
@@ -418,19 +418,19 @@
      "endSec": 16.03
     },
     {
-     "text": "on",
+     "text": "for",
      "startSec": 16.03,
-     "endSec": 16.25
+     "endSec": 16.27
     },
     {
      "text": "that",
-     "startSec": 16.25,
-     "endSec": 16.39
+     "startSec": 16.27,
+     "endSec": 16.41
     },
     {
      "text": "train?",
-     "startSec": 16.39,
-     "endSec": 16.63
+     "startSec": 16.41,
+     "endSec": 16.65
     }
    ],
    "linking": [
@@ -445,162 +445,155 @@
   {
    "index": 5,
    "speaker": "female",
-   "startSec": 17.647,
-   "endSec": 21.375,
-   "text": "Of course it's the same price. That'll be six dollars.",
+   "startSec": 17.663,
+   "endSec": 21.809,
+   "text": "Of course. It's the same price. That'll be six dollars.",
    "translationJa": "もちろんです。料金は同じです。6 ドルになります。",
    "chunks": [
     {
-     "text": "Of course",
-     "startSec": 17.647,
-     "endSec": 17.967
+     "text": "Of course.",
+     "startSec": 17.663,
+     "endSec": 18.023
     },
     {
-     "text": "it's the same price.",
-     "startSec": 17.967,
-     "endSec": 19.047
+     "text": "It's the same price.",
+     "startSec": 18.603,
+     "endSec": 19.623
     },
     {
      "text": "That'll be six dollars.",
-     "startSec": 19.727,
-     "endSec": 20.567
+     "startSec": 20.103,
+     "endSec": 21.003
     }
    ],
    "words": [
     {
      "text": "Of",
-     "startSec": 17.647,
-     "endSec": 17.787
+     "startSec": 17.663,
+     "endSec": 17.803
     },
     {
-     "text": "course",
-     "startSec": 17.787,
-     "endSec": 17.967
+     "text": "course.",
+     "startSec": 17.803,
+     "endSec": 18.023
     },
     {
-     "text": "it's",
-     "startSec": 17.967,
-     "endSec": 18.367
+     "text": "It's",
+     "startSec": 18.603,
+     "endSec": 18.883
     },
     {
      "text": "the",
-     "startSec": 18.367,
-     "endSec": 18.467
+     "startSec": 18.883,
+     "endSec": 18.983
     },
     {
      "text": "same",
-     "startSec": 18.467,
-     "endSec": 18.727
+     "startSec": 18.983,
+     "endSec": 19.263
     },
     {
      "text": "price.",
-     "startSec": 18.727,
-     "endSec": 19.047
+     "startSec": 19.263,
+     "endSec": 19.623
     },
     {
      "text": "That'll",
-     "startSec": 19.727,
-     "endSec": 20.027
+     "startSec": 20.103,
+     "endSec": 20.463
     },
     {
      "text": "be",
-     "startSec": 20.027,
-     "endSec": 20.167
+     "startSec": 20.463,
+     "endSec": 20.603
     },
     {
      "text": "six",
-     "startSec": 20.167,
-     "endSec": 20.276
+     "startSec": 20.603,
+     "endSec": 20.712
     },
     {
      "text": "dollars.",
-     "startSec": 20.276,
-     "endSec": 20.567
+     "startSec": 20.712,
+     "endSec": 21.003
     }
    ],
-   "linking": [
-    {
-     "span": "Of course",
-     "type": "weak-form",
-     "ipa": "/əv kɔrs/",
-     "noteJa": "文頭の Of でも強勢がないため /ɒv/ が /əv/ に弱り、「オブ コース」ではなく「アヴ コース」のように軽く聞こえます。"
-    }
-   ]
+   "linking": []
   },
   {
    "index": 6,
    "speaker": "male",
-   "startSec": 21.875,
-   "endSec": 24.7,
+   "startSec": 22.309,
+   "endSec": 25.134,
    "text": "Can I pay with a card? I don't have any cash.",
    "translationJa": "カードで払えますか。現金を持っていないんです。",
    "chunks": [
     {
      "text": "Can I pay with a card?",
-     "startSec": 21.875,
-     "endSec": 22.755
+     "startSec": 22.309,
+     "endSec": 23.189
     },
     {
      "text": "I don't have any cash.",
-     "startSec": 23.215,
-     "endSec": 24.075
+     "startSec": 23.189,
+     "endSec": 24.509
     }
    ],
    "words": [
     {
      "text": "Can",
-     "startSec": 21.875,
-     "endSec": 21.975
+     "startSec": 22.309,
+     "endSec": 22.409
     },
     {
      "text": "I",
-     "startSec": 21.975,
-     "endSec": 22.075
+     "startSec": 22.409,
+     "endSec": 22.509
     },
     {
      "text": "pay",
-     "startSec": 22.075,
-     "endSec": 22.235
+     "startSec": 22.509,
+     "endSec": 22.669
     },
     {
      "text": "with",
-     "startSec": 22.235,
-     "endSec": 22.395
+     "startSec": 22.669,
+     "endSec": 22.829
     },
     {
      "text": "a",
-     "startSec": 22.395,
-     "endSec": 22.475
+     "startSec": 22.829,
+     "endSec": 22.909
     },
     {
      "text": "card?",
-     "startSec": 22.475,
-     "endSec": 22.755
+     "startSec": 22.909,
+     "endSec": 23.189
     },
     {
      "text": "I",
-     "startSec": 23.215,
-     "endSec": 23.295
+     "startSec": 23.189,
+     "endSec": 23.729
     },
     {
      "text": "don't",
-     "startSec": 23.295,
-     "endSec": 23.515
+     "startSec": 23.729,
+     "endSec": 23.949
     },
     {
      "text": "have",
-     "startSec": 23.515,
-     "endSec": 23.615
+     "startSec": 23.949,
+     "endSec": 24.049
     },
     {
      "text": "any",
-     "startSec": 23.615,
-     "endSec": 23.755
+     "startSec": 24.049,
+     "endSec": 24.189
     },
     {
      "text": "cash.",
-     "startSec": 23.755,
-     "endSec": 24.075
+     "startSec": 24.189,
+     "endSec": 24.509
     }
    ],
    "linking": [
@@ -613,7 +606,7 @@
     {
      "span": "have any",
      "type": "linking",
-     "ipa": "/ˈhævəni/",
+     "ipa": "/hævˈɛni/",
      "noteJa": "have の語尾の /v/ が any の母音につながって、「ハヴ エニー」が「ハヴェニー」のように聞こえます。"
     }
    ]
@@ -621,67 +614,67 @@
   {
    "index": 7,
    "speaker": "female",
-   "startSec": 25.2,
-   "endSec": 28.996,
+   "startSec": 25.634,
+   "endSec": 29.431,
    "text": "Yes, we take cards. Just tap it right there.",
    "translationJa": "はい、カードは使えます。そちらに軽くタップしてください。",
    "chunks": [
     {
      "text": "Yes, we take cards.",
-     "startSec": 25.2,
-     "endSec": 26.62
+     "startSec": 25.634,
+     "endSec": 27.054
     },
     {
      "text": "Just tap it right there.",
-     "startSec": 26.62,
-     "endSec": 28.52
+     "startSec": 27.054,
+     "endSec": 28.954
     }
    ],
    "words": [
     {
      "text": "Yes,",
-     "startSec": 25.2,
-     "endSec": 25.48
+     "startSec": 25.634,
+     "endSec": 25.914
     },
     {
      "text": "we",
-     "startSec": 25.86,
-     "endSec": 26.04
+     "startSec": 26.294,
+     "endSec": 26.474
     },
     {
      "text": "take",
-     "startSec": 26.04,
-     "endSec": 26.28
+     "startSec": 26.474,
+     "endSec": 26.714
     },
     {
      "text": "cards.",
-     "startSec": 26.28,
-     "endSec": 26.62
+     "startSec": 26.714,
+     "endSec": 27.054
     },
     {
      "text": "Just",
-     "startSec": 26.62,
-     "endSec": 27.5
+     "startSec": 27.054,
+     "endSec": 27.934
     },
     {
      "text": "tap",
-     "startSec": 27.5,
-     "endSec": 27.78
+     "startSec": 27.934,
+     "endSec": 28.214
     },
     {
      "text": "it",
-     "startSec": 27.78,
-     "endSec": 27.98
+     "startSec": 28.214,
+     "endSec": 28.414
     },
     {
      "text": "right",
-     "startSec": 27.98,
-     "endSec": 28.18
+     "startSec": 28.414,
+     "endSec": 28.614
     },
     {
      "text": "there.",
-     "startSec": 28.18,
-     "endSec": 28.52
+     "startSec": 28.614,
+     "endSec": 28.954
     }
    ],
    "linking": [
@@ -696,183 +689,177 @@
   {
    "index": 8,
    "speaker": "male",
-   "startSec": 29.496,
-   "endSec": 32.751,
+   "startSec": 29.931,
+   "endSec": 33.186,
    "text": "Got it. Which platform is it, and how do I find it?",
    "translationJa": "わかりました。何番のホームですか。どうやって行けばいいですか。",
    "chunks": [
     {
      "text": "Got it.",
-     "startSec": 29.496,
-     "endSec": 29.836
+     "startSec": 29.931,
+     "endSec": 30.271
     },
     {
      "text": "Which platform is it,",
-     "startSec": 30.116,
-     "endSec": 31.216
+     "startSec": 30.551,
+     "endSec": 31.651
     },
     {
      "text": "and how do I find it?",
-     "startSec": 31.436,
-     "endSec": 32.356
+     "startSec": 31.871,
+     "endSec": 32.791
     }
    ],
    "words": [
     {
      "text": "Got",
-     "startSec": 29.496,
-     "endSec": 29.676
+     "startSec": 29.931,
+     "endSec": 30.111
     },
     {
      "text": "it.",
-     "startSec": 29.676,
-     "endSec": 29.836
+     "startSec": 30.111,
+     "endSec": 30.271
     },
     {
      "text": "Which",
-     "startSec": 30.116,
-     "endSec": 30.256
+     "startSec": 30.551,
+     "endSec": 30.691
     },
     {
      "text": "platform",
-     "startSec": 30.256,
-     "endSec": 30.696
+     "startSec": 30.691,
+     "endSec": 31.131
     },
     {
      "text": "is",
-     "startSec": 30.696,
-     "endSec": 31.056
+     "startSec": 31.131,
+     "endSec": 31.491
     },
     {
      "text": "it,",
-     "startSec": 31.056,
-     "endSec": 31.216
+     "startSec": 31.491,
+     "endSec": 31.651
     },
     {
      "text": "and",
-     "startSec": 31.436,
-     "endSec": 31.536
+     "startSec": 31.871,
+     "endSec": 31.971
     },
     {
      "text": "how",
-     "startSec": 31.536,
-     "endSec": 31.676
+     "startSec": 31.971,
+     "endSec": 32.111
     },
     {
      "text": "do",
-     "startSec": 31.676,
-     "endSec": 31.756
+     "startSec": 32.111,
+     "endSec": 32.191
     },
     {
      "text": "I",
-     "startSec": 31.756,
-     "endSec": 31.856
+     "startSec": 32.191,
+     "endSec": 32.291
     },
     {
      "text": "find",
-     "startSec": 31.856,
-     "endSec": 32.096
+     "startSec": 32.291,
+     "endSec": 32.531
     },
     {
      "text": "it?",
-     "startSec": 32.096,
-     "endSec": 32.356
+     "startSec": 32.531,
+     "endSec": 32.791
     }
    ],
    "linking": [
     {
-     "span": "Got it.",
-     "type": "flapping",
-     "ipa": "/ɡɑɾɪt/",
-     "noteJa": "Got の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「ゴット イット」ではなく「ガッリット」のように聞こえます。"
-    },
-    {
-     "span": "find it?",
+     "span": "platform is",
      "type": "linking",
-     "ipa": "/faɪndɪt/",
-     "noteJa": "find の語尾の /d/ が it の母音につながって、「ファインド イット」が「ファインディット」のように聞こえます。"
+     "ipa": "/ˈplætfɔrmɪz/",
+     "noteJa": "platform の語尾の /m/ が is の母音につながって、「プラットフォーム イズ」が「プラットフォーミズ」のように一息で聞こえます。"
     }
    ]
   },
   {
    "index": 9,
    "speaker": "female",
-   "startSec": 33.251,
-   "endSec": 37.17,
+   "startSec": 33.686,
+   "endSec": 37.604,
    "text": "Platform two. Just follow the signs and go down the stairs.",
    "translationJa": "2 番ホームです。案内表示に従って、階段を下りてください。",
    "chunks": [
     {
      "text": "Platform two.",
-     "startSec": 33.251,
-     "endSec": 34.051
+     "startSec": 33.686,
+     "endSec": 34.486
     },
     {
      "text": "Just follow the signs",
-     "startSec": 34.411,
-     "endSec": 35.391
+     "startSec": 34.846,
+     "endSec": 35.826
     },
     {
      "text": "and go down the stairs.",
-     "startSec": 35.391,
-     "endSec": 36.491
+     "startSec": 35.826,
+     "endSec": 36.926
     }
    ],
    "words": [
     {
      "text": "Platform",
-     "startSec": 33.251,
-     "endSec": 33.591
+     "startSec": 33.686,
+     "endSec": 34.026
     },
     {
      "text": "two.",
-     "startSec": 33.591,
-     "endSec": 34.051
+     "startSec": 34.026,
+     "endSec": 34.486
     },
     {
      "text": "Just",
-     "startSec": 34.411,
-     "endSec": 34.651
+     "startSec": 34.846,
+     "endSec": 35.086
     },
     {
      "text": "follow",
-     "startSec": 34.651,
-     "endSec": 34.951
+     "startSec": 35.086,
+     "endSec": 35.386
     },
     {
      "text": "the",
-     "startSec": 34.951,
-     "endSec": 35.191
+     "startSec": 35.386,
+     "endSec": 35.626
     },
     {
      "text": "signs",
-     "startSec": 35.191,
-     "endSec": 35.391
+     "startSec": 35.626,
+     "endSec": 35.826
     },
     {
      "text": "and",
-     "startSec": 35.391,
-     "endSec": 35.711
+     "startSec": 35.826,
+     "endSec": 36.146
     },
     {
      "text": "go",
-     "startSec": 35.711,
-     "endSec": 35.871
+     "startSec": 36.146,
+     "endSec": 36.306
     },
     {
      "text": "down",
-     "startSec": 35.871,
-     "endSec": 36.091
+     "startSec": 36.306,
+     "endSec": 36.526
     },
     {
      "text": "the",
-     "startSec": 36.091,
-     "endSec": 36.231
+     "startSec": 36.526,
+     "endSec": 36.666
     },
     {
      "text": "stairs.",
-     "startSec": 36.231,
-     "endSec": 36.491
+     "startSec": 36.666,
+     "endSec": 36.926
     }
    ],
    "linking": [
@@ -893,82 +880,82 @@
   {
    "index": 10,
    "speaker": "male",
-   "startSec": 37.67,
-   "endSec": 40.736,
+   "startSec": 38.104,
+   "endSec": 41.17,
    "text": "Thanks. Is there a different train if I miss that one?",
    "translationJa": "ありがとう。それに乗り遅れた場合は、別の電車はありますか。",
    "chunks": [
     {
      "text": "Thanks.",
-     "startSec": 37.67,
-     "endSec": 37.89
+     "startSec": 38.104,
+     "endSec": 38.324
     },
     {
      "text": "Is there a different train",
-     "startSec": 38.35,
-     "endSec": 39.31
+     "startSec": 38.784,
+     "endSec": 39.744
     },
     {
      "text": "if I miss that one?",
-     "startSec": 39.31,
-     "endSec": 40.27
+     "startSec": 39.744,
+     "endSec": 40.704
     }
    ],
    "words": [
     {
      "text": "Thanks.",
-     "startSec": 37.67,
-     "endSec": 37.89
+     "startSec": 38.104,
+     "endSec": 38.324
     },
     {
      "text": "Is",
-     "startSec": 38.35,
-     "endSec": 38.47
+     "startSec": 38.784,
+     "endSec": 38.904
     },
     {
      "text": "there",
-     "startSec": 38.47,
-     "endSec": 38.61
+     "startSec": 38.904,
+     "endSec": 39.044
     },
     {
      "text": "a",
-     "startSec": 38.61,
-     "endSec": 38.71
+     "startSec": 39.044,
+     "endSec": 39.144
     },
     {
      "text": "different",
-     "startSec": 38.71,
-     "endSec": 38.91
+     "startSec": 39.144,
+     "endSec": 39.344
     },
     {
      "text": "train",
-     "startSec": 38.91,
-     "endSec": 39.31
+     "startSec": 39.344,
+     "endSec": 39.744
     },
     {
      "text": "if",
-     "startSec": 39.31,
-     "endSec": 39.57
+     "startSec": 39.744,
+     "endSec": 40.004
     },
     {
      "text": "I",
-     "startSec": 39.57,
-     "endSec": 39.67
+     "startSec": 40.004,
+     "endSec": 40.104
     },
     {
      "text": "miss",
-     "startSec": 39.67,
-     "endSec": 39.83
+     "startSec": 40.104,
+     "endSec": 40.264
     },
     {
      "text": "that",
-     "startSec": 39.83,
-     "endSec": 40.07
+     "startSec": 40.264,
+     "endSec": 40.504
     },
     {
      "text": "one?",
-     "startSec": 40.07,
-     "endSec": 40.27
+     "startSec": 40.504,
+     "endSec": 40.704
     }
    ],
    "linking": [
@@ -989,72 +976,72 @@
   {
    "index": 11,
    "speaker": "female",
-   "startSec": 41.236,
-   "endSec": 44.766,
+   "startSec": 41.67,
+   "endSec": 45.2,
    "text": "Yes, but you must wait an hour. Don't miss it.",
    "translationJa": "ありますが、1 時間待つことになります。乗り遅れないでくださいね。",
    "chunks": [
     {
      "text": "Yes, but you must wait an hour.",
-     "startSec": 41.236,
-     "endSec": 43.116
+     "startSec": 41.67,
+     "endSec": 43.55
     },
     {
      "text": "Don't miss it.",
-     "startSec": 43.616,
-     "endSec": 44.476
+     "startSec": 44.05,
+     "endSec": 44.91
     }
    ],
    "words": [
     {
      "text": "Yes,",
-     "startSec": 41.236,
-     "endSec": 41.536
+     "startSec": 41.67,
+     "endSec": 41.97
     },
     {
      "text": "but",
-     "startSec": 41.876,
-     "endSec": 42.056
+     "startSec": 42.31,
+     "endSec": 42.49
     },
     {
      "text": "you",
-     "startSec": 42.056,
-     "endSec": 42.196
+     "startSec": 42.49,
+     "endSec": 42.63
     },
     {
      "text": "must",
-     "startSec": 42.196,
-     "endSec": 42.396
+     "startSec": 42.63,
+     "endSec": 42.83
     },
     {
      "text": "wait",
-     "startSec": 42.396,
-     "endSec": 42.676
+     "startSec": 42.83,
+     "endSec": 43.11
     },
     {
      "text": "an",
-     "startSec": 42.676,
-     "endSec": 42.856
+     "startSec": 43.11,
+     "endSec": 43.29
     },
     {
      "text": "hour.",
-     "startSec": 42.856,
-     "endSec": 43.116
+     "startSec": 43.29,
+     "endSec": 43.55
     },
     {
      "text": "Don't",
-     "startSec": 43.616,
-     "endSec": 43.976
+     "startSec": 44.05,
+     "endSec": 44.41
     },
     {
      "text": "miss",
-     "startSec": 43.976,
-     "endSec": 44.156
+     "startSec": 44.41,
+     "endSec": 44.59
     },
     {
      "text": "it.",
-     "startSec": 44.156,
-     "endSec": 44.476
+     "startSec": 44.59,
+     "endSec": 44.91
     }
    ],
    "linking": [

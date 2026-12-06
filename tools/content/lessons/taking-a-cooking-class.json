@@ -24,7 +24,7 @@
      "span": "Last year",
      "type": "palatalization",
      "ipa": "/læʃ jɪr/",
-     "noteJa": "last の語尾の /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ラスト イヤー」ではなく「ラッシュ イヤー」のように聞こえます。"
+     "noteJa": "last の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ラスト イヤー」ではなく「ラッシュ イヤー」のように聞こえます。"
     }
    ]
   },
@@ -44,7 +44,7 @@
      "span": "would you",
      "type": "palatalization",
      "ipa": "/ˈwʊdʒə/",
-     "noteJa": "would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウッジュー」のように聞こえます。"
+     "noteJa": "would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウッジャ」のように聞こえます。"
     }
    ]
   },
@@ -64,7 +64,7 @@
      "span": "let you",
      "type": "palatalization",
      "ipa": "/ˈlɛtʃə/",
-     "noteJa": "let の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「レット ユー」ではなく「レッチュー」のように聞こえます。"
+     "noteJa": "let の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「レット ユー」ではなく「レッチャ」のように聞こえます。"
     }
    ]
   },
@@ -101,7 +101,7 @@
     {
      "span": "as you",
      "type": "palatalization",
-     "ipa": "/æʒu/",
+     "ipa": "/əʒu/",
      "noteJa": "as の語尾の /z/ が次の you の /j/ と混ざって /ʒ/ になり、「アズ ユー」ではなく「アジュー」のように聞こえます。"
     }
    ]
@@ -120,19 +120,18 @@
      "span": "do you",
      "type": "palatalization",
      "ipa": "/dʒu/",
-     "noteJa": "do の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ドゥー ユー」ではなく「ジュー」のように一息で聞こえます。"
+     "noteJa": "do の母音が弱く短くなり、語頭の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ドゥー ユー」ではなく「ジュー」のように一息で聞こえます。"
     }
    ]
   },
   {
    "index": 7,
    "speaker": "narrator",
-   "text": "I said, \"I don't know yet. I'm still slow.\"",
-   "translationJa": "私は「まだよくわかりません。まだ遅いんです」と答えました。",
+   "text": "To be honest, I don't know what to do next.",
+   "translationJa": "正直、次にどうすればいいかまだわからないと答えました。",
    "chunks": [
-    "I said,",
-    "\"I don't know yet.",
-    "I'm still slow.\""
+    "To be honest,",
+    "I don't know what to do next."
    ],
    "linking": [
     {
@@ -211,12 +210,12 @@
   {
    "index": 11,
    "speaker": "narrator",
-   "text": "My friend and I are going to take a baking class next month together.",
+   "text": "My friend and I are going to take a baking class together next month.",
    "translationJa": "来月は友人と、お菓子の教室も受けるつもりです。",
    "chunks": [
     "My friend and I",
     "are going to take a baking class",
-    "next month together."
+    "together next month."
    ],
    "linking": [
     {

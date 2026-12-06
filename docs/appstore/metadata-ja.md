@@ -250,6 +250,6 @@ https://www.apple.com/legal/internet-services/itunes/dev/stdeula (Apple 標準 E
 ## What's New (1.23)
 
 ```text
-・新しいレッスンを3本追加（全21本）。「脱落」「縮約」「口蓋化」といった聞き取りにくい音変化を集中的に練習できます
+・新しいレッスンを3本追加（全21本）。「脱落」「リダクション」「口蓋化」といった聞き取りにくい音変化を集中的に練習できます
 ・Apple Watchでも新しいレッスンを再生できます
 ```
