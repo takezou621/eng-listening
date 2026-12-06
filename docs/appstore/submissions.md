@@ -4,8 +4,8 @@
 
 ## v1.23 (build 35) — 2026-12-07 (希少音変化レッスン拡充・第 3 波 #104 + v1.22 承認記録)
 
-- セッション開始: 2026-12-07 02:33 JST (02:33:33) / **審査提出 (WAITING_FOR_REVIEW 確認): 提出後の申請記録 PR で記入**
-  (所要 **提出後の申請記録 PR で記入**、目標期限 05:33:33 JST・3 時間ルール内)
+- セッション開始: 2026-12-07 02:33 JST (02:33:33) / **審査提出 (WAITING_FOR_REVIEW 確認): 03:25:21 JST** (submit 03:25:00–03:25:15)
+  (所要 **約 52 分**、厳密には 51 分 48 秒 — 目標期限 05:33:33 JST より大幅に前倒し・3 時間ルール内)
 - 内容テーマ: **希少音変化タイプ (脱落・リダクション・口蓋化) のレッスン拡充・第 3 波 (#104)** および **v1.22 (build 34) の承認記録転記**。
   - 新規レッスン 3 本 (`buying-a-train-ticket`: 脱落 9 件 / `at-the-bank`: リダクション 10 件 / `taking-a-cooking-class`: 口蓋化 8 件) を既存パイプライン (Google Cloud TTS Neural2 / `configHash = 1b1725b9a69efe25` 不変) で生成し、iPhone 登録表 (`src/features/lesson/registry.ts`) と Apple Watch 同梱資産 (`targets/watch/Lessons/` 42 ファイル、`targets/watch/LocalPlayback.swift` の `orderedIds`) を全 21 本へ更新した。台本は Gemini を使わずセッション内で執筆し、`generate_scripts.py` の `validate_script` (focus `{type, minCount}` を含む) で検証した。
   - 音変化タイプ別の母数 (前後):
@@ -22,23 +22,31 @@
 | 手順 | 経路 | 時刻 (JST) | 結果 |
 |---|---|---|---|
 | 実物確認 | iTunes Lookup (jp / us、`Cache-Control: no-cache` + キャッシュバスター付き) + ASC API (`apps/6837503600/appStoreVersions` + build / `reviewSubmissions` + items / `builds?filter[app]=6837503600&sort=-uploadedDate`) + `gh pr view 164` / `gh pr view 165` | 02:46–02:47 | v1.22 = READY_FOR_SALE / reviewSubmission COMPLETE・item APPROVED / Lookup jp・us とも 1.22 @ 2026-12-06T16:19:09Z (= `2026-12-07 01:19:09 JST`)。ASC 最大 build = 34 (VALID) → **1.23 / build 35** (詳細は v1.22 節「承認・公開」) |
-| upload | Mac mini ローカル `bash scripts/release/appstore-upload.sh --version 1.23 --build 35 --upload` (GUI セッション一時 LaunchAgent 経由、worktree `~/dev/el-v1.23-wt`、マージ後の `origin/main`) | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
-| VALID 確認 | ASC API (`builds?filter[app]=6837503600&filter[version]=35`) | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
-| 暗号申告 | ASC API PATCH (`builds/<build 35 の id>`) | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
-| apply | ローカル `asc-submit run` (`dist/appstore/release-1.23.json`) | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
-| submit | ローカル `asc-submit submit 6837503600 --version 1.23` | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
-| status | ASC API (`apps/6837503600/appStoreVersions?filter[versionString]=1.23` + build / `reviewSubmissions` + items) | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
+| upload | Mac mini ローカル `bash scripts/release/appstore-upload.sh --version 1.23 --build 35 --upload` (GUI セッション一時 LaunchAgent `com.kawai.el-upload-v123` 経由、worktree `~/dev/el-v1.23-wt`、マージ後の `origin/main` = `5876ad9`、クリーンな derived data から実行) | 03:12:57–03:20:20 (1 回で成功、7 分 23 秒) | **build 35** アップロード成功 (altool `No errors uploading archive`、build id `d9f9e1ad-26b6-4b9a-b15c-2edbc5d4e0b8`)。アーカイブ検証 OK (`version=1.23 build=35`)。`.ipa` 40,962,714 B (39.1 MB)。用途文字列ゲート `[4/7]`・アーカイブ再検査とも PASS |
+| VALID 確認 | ASC API (`builds?filter[app]=6837503600&filter[version]=35`) | 03:24:29 | **build 35 = VALID** (id `d9f9e1ad-26b6-4b9a-b15c-2edbc5d4e0b8`、`uploadedDate = 2026-12-06T10:21:28-08:00` = `2026-12-07 03:21:28 JST`)。アップロード完了 (03:20:20) から確認まで約 4 分 |
+| 暗号申告 | ASC API PATCH (`builds/d9f9e1ad-26b6-4b9a-b15c-2edbc5d4e0b8`) | 03:24:35 | build 35 は `usesNonExemptEncryption` **未設定** (null) → PATCH で `false` を設定し、GET 再取得で `false` を確認 (`docs/operations.md` §1.0.1 手順 7) |
+| apply | ローカル `asc-submit run` (run `20261207-032440-6cfc`、`dist/appstore/release-1.23.json`) | 03:24:40–03:24:55 | version `1.23` 作成 (`ba1db948-0c19-4f92-b0b8-17e931c97f61`、`PREPARE_FOR_SUBMISSION`、`createdDate = 2026-12-06T10:24:41-08:00` = `2026-12-07 03:24:41 JST`) + build 35 割当 + メタデータ (What's New ja / 説明 / キーワード / サブタイトル / 審査メモ / phased release) 反映 |
+| submit | ローカル `asc-submit submit 6837503600 --version 1.23` | 03:25:00–03:25:15 | **提出成功 (1 回目で通過)** (`version 1.23 submitted for review`)。`reviewSubmission` `9f2830a5-a15c-4cc1-a03a-f031d7ec210b` (`IOS`) = `WAITING_FOR_REVIEW` (`submittedDate = 2026-12-06T18:25:13.374Z` = `2026-12-07 03:25:13.374 JST`)、item は `appStoreVersion` 1 件 (`READY_FOR_REVIEW`)。サブスク (Premium Annual / Monthly) は IAP 変更なしのため提出対象外 (v1.4〜v1.22 と同じ) |
+| status | ASC API (`appStoreVersions?filter[versionString]=1.23` / `reviewSubmissions` + items / `appStoreVersionLocalizations`) | 03:25:21 | **version 1.23 = `WAITING_FOR_REVIEW`** / `appVersionState = WAITING_FOR_REVIEW` / `releaseType = AFTER_APPROVAL` / build = `35` (`VALID`・`usesNonExemptEncryption = false`) / What's New ja 一致を確認 |
 
-- **upload 経路**: 運用正本 (`docs/operations.md` §1) の正規経路は GitHub Actions (self-hosted ランナー) であり、同 §5 の既知の運用 (v1.9 以降の実績) によりランナーが利用できない場合のフォールバックとして §1.0.1 の Mac mini ローカル経路を第一候補とする。
+- **upload 経路**: 運用正本 (`docs/operations.md` §1) の正規経路は GitHub Actions (self-hosted ランナー) であり、同 §5 の既知の運用 (v1.9 以降の実績) によりランナーが利用できない場合のフォールバックとして §1.0.1 の Mac mini ローカル経路を実行し 1 回で成功。build 35 のコードはマージ後の `origin/main` (`5876ad9`) そのもの。`.env` の RevenueCat キーは設定済み (値は未記録)。
 - **CI**: PR 向け GitHub Actions ワークフローは無し (App Store ワークフローのみ、self-hosted 専用・ホステッドへは切り替えない)。ローカル `npm run typecheck` / `npm run lint` / `npm run test` (38 件) PASS。
-- **PR**: PR #167。レビュー指摘はすべて実コードで確認して対応: 起きない音変化の注釈を削除 (`another one` / `have one` は C+/w/ で連結しない、`made me` は d+m でフラップしない、L12 `kind of` は名詞用法+母音前で縮約しない)、`enjoy it` の渡り音を /w/ → /j/ に修正、`ID and` を /j/ 侵入に、句読点を含む span (`Got it.` / `find it?`) を文中の語組へ差し替え、`Last year` / `do you` の説明を音声学的に正確に、What's New の「縮約」をアプリ内表記「リダクション」に統一、iPhone カタログと Watch `orderedIds` の並びを揃え、review-notes の English 節内へ移動。release-prep issue: #166。
+- **PR**: PR #167 → squash マージ `5876ad9` (`mergedAt = 2026-12-06T18:12:31Z` = `2026-12-07 03:12:31 JST`)。GitGuardian: PASS / cubic: PASS / CodeRabbit: PASS (最終コミットは docs・注釈のみのため skipping)。レビュー指摘 15 スレッド (cubic 9 / CodeRabbit 6) はすべて実コードで確認して対応または見解を回答し、未解決スレッド 0 件、`mergeStateStatus = CLEAN` を確認してマージ。レビュー指摘はすべて実コードで確認して対応: 起きない音変化の注釈を削除 (`another one` / `have one` は C+/w/ で連結しない、`made me` は d+m でフラップしない、L12 `kind of` は名詞用法+母音前で縮約しない)、`enjoy it` の渡り音を /w/ → /j/ に修正、`ID and` を /j/ 侵入に、句読点を含む span (`Got it.` / `find it?`) を文中の語組へ差し替え、`Last year` / `do you` の説明を音声学的に正確に、What's New の「縮約」をアプリ内表記「リダクション」に統一、iPhone カタログと Watch `orderedIds` の並びを揃え、review-notes の English 節内へ移動。release-prep issue: #166。
 - What's New (1.23) = 「・新しいレッスンを3本追加（全21本）。「脱落」「リダクション」「口蓋化」といった聞き取りにくい音変化を集中的に練習できます / ・Apple Watchでも新しいレッスンを再生できます」。
-- spec: `dist/appstore/release-1.23.json` (version 1.23 / build 35 / `AFTER_APPROVAL` / `phasedRelease: false`)。
+- spec: `dist/appstore/release-1.23.json` (version 1.23 / build 35 / `AFTER_APPROVAL` / `phasedRelease: false`)。`asc-submit validate` で `no issues found` (review notes 2,782 文字 ≤ 4,000)。
 
 ### 提出前ゲートの結果
 
 - **追加レッスンの音声・台本・アライメントの整合**: 新規 3 本とも `check_voice_consistency.py` GATE PASS (F0 偏差 ≤ 15% / 話速偏差 ≤ 25%。`taking-a-cooking-class` の L08 は初回 2.2 wps で FAIL → 文を 8 語から 15 語に軽微調整 (注釈 `this year` を維持) して再生成し PASS)、`audit_word_timings.py` 新規 3 本とも 0 件 (全体 TOTAL 10 件は main の既存 10 件と同一・増分なし)、`configHash` は既存 18 本と同一 (`1b1725b9a69efe25`)。新規 3 本の全 48 注釈に対する `wordLinkMap` トークン境界一致・同一行重複なし検証が PASS。`zsh tools/watch-assets/sync_watch_assets.sh` で Watch 同期 42 ファイル (= 21 レッスン × 2)。新規 3 本は既存プレイヤー画面をそのまま使用する。
-- **Watch ターゲット表示名・同梱資産の確認 (最終バイナリ)** および **最終バイナリ `NS*UsageDescription` 監査** (`docs/operations.md` §1.2): ビルド・アーカイブ生成後に実バイナリを監査し、結果を申請記録 PR へ記入する。
+- **Watch ターゲット表示名・同梱資産の確認 (最終バイナリ)**: build 35 の `.ipa` 展開後の `app.app/Watch/watch.app/Info.plist` で `CFBundleDisplayName = ミミトレ` / `CFBundleIdentifier = com.takezou.englistening.watchkitapp` / version `1.23` / build `35`、および同梱音声 `.m4a` **21 本** (新規 3 本 `buying-a-train-ticket.m4a`・`at-the-bank.m4a`・`taking-a-cooking-class.m4a` を含む) を確認 (OK、`03:20:41 JST`)。
+- **最終バイナリ `NS*UsageDescription` 監査** (`docs/operations.md` §1.2、提出した build 35 の `.ipa` (`dist/appstore/app.ipa`、40,962,714 B) を展開し `Payload/` 配下の **全 71 個の `Info.plist`** を走査、`03:20:41 JST`):
+  - `app.app/Info.plist` `NSMicrophoneUsageDescription` =
+    「シャドーイング練習であなたの発音を録音し、この端末の中でお手本の音声と聞き比べるために使用します。録音した音声が外部に送信されることはありません。」
+    — 確定文を維持 (本版は新規権限を要求しない)
+  - `app.app/Info.plist` `NSLocalNetworkUsageDescription` = `"Expo Dev Launcher uses the local network to discover and connect to development servers running on your computer."`
+    — expo-dev-client の既定文 (v1.1〜v1.22 と同一条件、審査通過実績ありの既知の例外)
+  - 上記 2 件のみ。プラグイン初期文 (`Allow ... to access` / `App needs` / `$(…)`) は **0 件**。同梱 Watch バンドル (`app.app/Watch/watch.app`) は `NS*UsageDescription` 0 件。
+  - スクリプト内のアップロード前ゲート (`[4/7]` 生成直後の `Info.plist` とアーカイブ済み `.app` の再検査) も PASS。
 - **Light/Dark (W7)・iPhone Duo**: UI レイアウト・テーマ配色・画面構成の変更は無いため、v1.17〜v1.22 と同様に前版までの確認を踏襲 (ペイウォールのレッスン数表記は `LESSON_CATALOG.length` から自動反映)。
 - **設問確認 (W8)**: 初回診断 16 問の変更は無し (前版踏襲)。新規 3 レッスンから生成されるミニクイズ (`src/features/learning/lessonQuiz.ts`) は全 48 注釈の候補 (`buying-a-train-ticket` 16 / `at-the-bank` 17 / `taking-a-cooking-class` 15) を `sentenceToPrompt`・`buildLessonQuiz`・`lessonQuizOptions` で全件検査し、設問文 (`prompt`) への正解漏洩 0 件・選択肢重複 0 件・正解位置の固定なし (4 択分散) を確認済み。
 
