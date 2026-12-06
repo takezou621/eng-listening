@@ -166,10 +166,18 @@ def focus_rules(entry: dict) -> str:
     if not focus:
         return ""
     ftype = focus.get("type")
-    if ftype not in ALLOWED_LINKING_TYPES:
-        raise SystemExit(f"lesson-plan.json: focus.type が不正 ({ftype!r}) id={entry['id']}")
+    min_count = focus.get("minCount")
+    if (
+        ftype not in ALLOWED_LINKING_TYPES
+        or not isinstance(min_count, int)
+        or isinstance(min_count, bool)
+        or min_count < 1
+    ):
+        raise SystemExit(
+            f"lesson-plan.json: focus が不正 (type={ftype!r}, minCount={min_count!r}) id={entry['id']}"
+        )
     return (
-        f"- 音変化注釈の焦点: レッスン全体で type が {ftype} の注釈を必ず {focus['minCount']} 箇所以上含めること。"
+        f"- 音変化注釈の焦点: レッスン全体で type が {ftype} の注釈を必ず {min_count} 箇所以上含めること。"
         "現象が実際に起きる語の組にだけその type を付け、起きない語には付けない。\n"
     )
 
@@ -315,9 +323,14 @@ def validate_script(script: dict, entry: dict, voice_roles: set[str]) -> list[st
         line_links = ln.get("linking") or []
         if len(line_links) > 2:
             errors.append(f"行 {i}: linking が多すぎる ({len(line_links)} > 2)")
+        seen_spans: set[str] = set()
         for lk in line_links:
             total_linking += 1
             span = str(lk.get("span", ""))
+            if span in seen_spans:
+                errors.append(f"行 {i}: linking span が重複: {span!r}")
+            else:
+                seen_spans.add(span)
             if span not in text:
                 errors.append(f"行 {i}: linking span が text の部分文字列でない: {span!r}")
             if lk.get("type") not in ALLOWED_LINKING_TYPES:
@@ -337,13 +350,24 @@ def validate_script(script: dict, entry: dict, voice_roles: set[str]) -> list[st
     focus = entry.get("focus")
     if focus:
         ftype = focus.get("type")
-        if ftype not in ALLOWED_LINKING_TYPES:
-            errors.append(f"focus.type が不正: {ftype!r} (id={lesson_id})")
-        else:
-            min_count = int(focus["minCount"])
-            n_focus = sum(
-                1 for ln in lines for lk in (ln.get("linking") or []) if lk.get("type") == ftype
+        min_count = focus.get("minCount")
+        if (
+            ftype not in ALLOWED_LINKING_TYPES
+            or not isinstance(min_count, int)
+            or isinstance(min_count, bool)
+            or min_count < 1
+        ):
+            errors.append(
+                f"focus が不正: type={ftype!r}, minCount={min_count!r} (id={lesson_id})"
             )
+        else:
+            focus_keys = {
+                (idx, str(lk.get("span", "")))
+                for idx, ln in enumerate(lines, start=1)
+                for lk in (ln.get("linking") or [])
+                if lk.get("type") == ftype
+            }
+            n_focus = len(focus_keys)
             if n_focus < min_count:
                 errors.append(
                     f"focus タイプ {ftype} の注釈が不足: {n_focus} < {min_count} (id={lesson_id})"

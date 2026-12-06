@@ -7,10 +7,10 @@
 - 継続セッション開始: 2026-12-06 09:50 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 提出後の申請記録 PR で記入**
   (所要 **提出後の申請記録 PR で記入**)
 - 内容テーマ: **希少音変化タイプ (同化・侵入・弱形) のレッスン拡充・第 2 波 (#104)** および **v1.21 (build 33) の承認記録転記**。
-  - 新規レッスン 3 本 (`seeing-a-doctor`: 同化 8 件 / `a-day-at-the-beach`: 侵入 11 件 / `renting-a-bicycle`: 弱形 15 件) を既存パイプライン (Google Cloud TTS Neural2 / `configHash = 1b1725b9a69efe25` 不変) で生成し、iPhone 登録表 (`src/features/lesson/registry.ts`) と Apple Watch 同梱資産 (`targets/watch/Lessons/` 36 ファイル、`targets/watch/LocalPlayback.swift`) を全 18 本へ更新した。
+  - 新規レッスン 3 本 (`seeing-a-doctor`: 同化 8 件 / `a-day-at-the-beach`: 侵入 10 件 / `renting-a-bicycle`: 弱形 15 件) を既存パイプライン (Google Cloud TTS Neural2 / `configHash = 1b1725b9a69efe25` 不変) で生成し、iPhone 登録表 (`src/features/lesson/registry.ts`) と Apple Watch 同梱資産 (`targets/watch/Lessons/` 36 ファイル、`targets/watch/LocalPlayback.swift`) を全 18 本へ更新した。
   - 音変化タイプ別の母数 (前後):
     - `assimilation` (同化): **2 → 3 レッスン** / **7 → 15 注釈** (+8)
-    - `intrusion` (侵入): **3 → 4 レッスン** / **6 → 17 注釈** (+11)
+    - `intrusion` (侵入): **3 → 4 レッスン** / **6 → 16 注釈** (+10)
     - `weak-form` (弱形): **4 → 5 レッスン** / **9 → 24 注釈** (+15)
   - TTS 使用量 (`tools/content/usage/monthly-2026-12.json`): 2026-12 累計 **1,877 文字 / 34 リクエスト** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 0.21%)。`cafe-ordering` は既存ファイルを維持。
   - v1.21 (build 33) の承認・公開 (`2026-12-05T18:07:53Z` = `2026-12-06 03:07:53 JST`) を ASC API / iTunes Lookup で確認し、v1.21 節「承認・公開」へ転記した。
@@ -28,7 +28,7 @@
 | submit | ローカル `asc-submit submit 6837503600 --version 1.22` | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
 | status | ASC API (`apps/6837503600/appStoreVersions?filter[versionString]=1.22` + build / `reviewSubmissions` + items) | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
 
-- **upload 経路**: 運用正本 (`docs/operations.md` §1) の正規経路は GitHub Actions (self-hosted m1 ランナー) だが、同 §5 の既知の運用 (m1 ランナーの codesign 承認未整備に伴う v1.9 以降の実績) により、本版も §1.0.1 の Mac mini ローカル経路を第一候補として使用する。
+- **upload 経路**: 運用正本 (`docs/operations.md` §1) の正規経路は GitHub Actions (self-hosted m1 ランナー) であり、同 §5 の既知の運用 (m1 ランナーの codesign 承認未整備に伴う v1.9 以降の実績) によりランナーが利用できない場合のフォールバックとして §1.0.1 の Mac mini ローカル経路を使用する。
 - **CI**: PR 向け GitHub Actions ワークフローは無し (App Store ワークフローのみ、self-hosted 専用・ホステッドへは切り替えない)。ローカル `npm run typecheck` / `npm run lint` / `npm run test` (38 件) PASS。
 - **PR**: 版上げ PR → マージ後にこの行を申請記録 PR で確定する。
 - What's New (1.22) = 「・新しいレッスンを3本追加（全18本）。「同化」「侵入」「弱形」といった聞き取りにくい音変化を集中的に練習できます / ・Apple Watchでも新しいレッスンを再生できます」。
