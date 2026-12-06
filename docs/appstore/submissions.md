@@ -37,10 +37,10 @@
 
 ### 提出前ゲートの結果
 
-- **追加レッスンの音声・台本・アライメントの整合**: 新規 3 本とも `check_voice_consistency.py` GATE PASS (F0 偏差 ≤ 15% / 話速偏差 ≤ 25%。`taking-a-cooking-class` の L08 は初回 2.2 wps で FAIL → 文を 8 語から 15 語に軽微調整 (注釈 `this year` を維持) して再生成し PASS)、`audit_word_timings.py` 新規 3 本とも 0 件 (全体 TOTAL 10 件は main の既存 10 件と同一・増分なし)、`configHash` は既存 18 本と同一 (`1b1725b9a69efe25`)。新規 3 本の全 53 注釈に対する `wordLinkMap` トークン境界一致・同一行重複なし検証が PASS。`zsh tools/watch-assets/sync_watch_assets.sh` で Watch 同期 42 ファイル (= 21 レッスン × 2)。新規 3 本は既存プレイヤー画面をそのまま使用する。
+- **追加レッスンの音声・台本・アライメントの整合**: 新規 3 本とも `check_voice_consistency.py` GATE PASS (F0 偏差 ≤ 15% / 話速偏差 ≤ 25%。`taking-a-cooking-class` の L08 は初回 2.2 wps で FAIL → 文を 8 語から 15 語に軽微調整 (注釈 `this year` を維持) して再生成し PASS)、`audit_word_timings.py` 新規 3 本とも 0 件 (全体 TOTAL 10 件は main の既存 10 件と同一・増分なし)、`configHash` は既存 18 本と同一 (`1b1725b9a69efe25`)。新規 3 本の全 51 注釈に対する `wordLinkMap` トークン境界一致・同一行重複なし検証が PASS。`zsh tools/watch-assets/sync_watch_assets.sh` で Watch 同期 42 ファイル (= 21 レッスン × 2)。新規 3 本は既存プレイヤー画面をそのまま使用する。
 - **Watch ターゲット表示名・同梱資産の確認 (最終バイナリ)** および **最終バイナリ `NS*UsageDescription` 監査** (`docs/operations.md` §1.2): ビルド・アーカイブ生成後に実バイナリを監査し、結果を申請記録 PR へ記入する。
 - **Light/Dark (W7)・iPhone Duo**: UI レイアウト・テーマ配色・画面構成の変更は無いため、v1.17〜v1.22 と同様に前版までの確認を踏襲 (ペイウォールのレッスン数表記は `LESSON_CATALOG.length` から自動反映)。
-- **設問確認 (W8)**: 初回診断 16 問の変更は無し (前版踏襲)。新規 3 レッスンから生成されるミニクイズ (`src/features/learning/lessonQuiz.ts`) は全 53 注釈の候補 (`buying-a-train-ticket` 19 / `at-the-bank` 18 / `taking-a-cooking-class` 16) を `sentenceToPrompt`・`buildLessonQuiz`・`lessonQuizOptions` で全件検査し、設問文 (`prompt`) への正解漏洩 0 件・選択肢重複 0 件・正解位置の固定なし (4 択分散) を確認済み。
+- **設問確認 (W8)**: 初回診断 16 問の変更は無し (前版踏襲)。新規 3 レッスンから生成されるミニクイズ (`src/features/learning/lessonQuiz.ts`) は全 51 注釈の候補 (`buying-a-train-ticket` 18 / `at-the-bank` 18 / `taking-a-cooking-class` 15) を `sentenceToPrompt`・`buildLessonQuiz`・`lessonQuizOptions` で全件検査し、設問文 (`prompt`) への正解漏洩 0 件・選択肢重複 0 件・正解位置の固定なし (4 択分散) を確認済み。
 
 ## v1.22 (build 34) — 2026-12-06 (希少音変化レッスン拡充・第 2 波 #104 + v1.21 承認記録)
 
