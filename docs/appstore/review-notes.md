@@ -42,6 +42,6 @@ New in version 1.6: post-lesson mini listening quiz (up to 2 fill-in-the-blank i
 New in version 1.7: on-device resume prompt ("文 N から再開" / "先頭から") when returning to an unfinished lesson.
 
 New in version 1.22: three new pre-generated AI lessons (total 18) expand practice for assimilation, intrusion, and weak forms on iPhone and Apple Watch. All lessons remain free, with no changes to permissions, billing, or analytics.
----
 
 New in version 1.23: three new pre-generated AI lessons (total 21) expand practice for elision, reduction, and palatalization on iPhone and Apple Watch. All lessons remain free, with no changes to permissions, billing, or analytics.
+---
