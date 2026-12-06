@@ -1,0 +1,266 @@
+{
+ "id": "at-the-bank",
+ "title": "At the Bank",
+ "titleJa": "銀行で口座を開く",
+ "type": "conversation",
+ "level": "intermediate",
+ "category": "bank",
+ "speakerNames": {
+  "female": "Teller",
+  "male": "Customer"
+ },
+ "lines": [
+  {
+   "index": 1,
+   "speaker": "male",
+   "text": "Hi. I wanna open a new account. What do I need?",
+   "translationJa": "こんにちは。新しい口座を開きたいのですが。何が必要ですか。",
+   "chunks": [
+    "Hi.",
+    "I wanna open a new account.",
+    "What do I need?"
+   ],
+   "linking": [
+    {
+     "span": "wanna",
+     "type": "reduction",
+     "ipa": "/ˈwɑnə/",
+     "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
+    },
+    {
+     "span": "What do",
+     "type": "reduction",
+     "ipa": "/ˈwʌɾə/",
+     "noteJa": "What do が /wʌt du/ から /ˈwʌɾə/ に縮まり、「ホワット ドゥ」ではなく「ワッダ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "text": "You're gonna need your ID and something with your address.",
+   "translationJa": "身分証と、ご住所が書かれたものが必要になります。",
+   "chunks": [
+    "You're gonna need your ID",
+    "and something with your address."
+   ],
+   "linking": [
+    {
+     "span": "gonna",
+     "type": "reduction",
+     "ipa": "/ˈɡənə/",
+     "noteJa": "going to が /ˈɡoʊɪŋ tu/ から /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+    },
+    {
+     "span": "ID and",
+     "type": "intrusion",
+     "ipa": "/ˌaɪˈdiː jənd/",
+     "noteJa": "母音で終わる ID と母音で始まる and の間に /j/ が挟まれて聞こえ、「アイディー アンド」が「アイディーヤンド」のようにつながります。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "text": "Okay. I gotta find my passport. It's kind of old.",
+   "translationJa": "わかりました。パスポートを探さないと。少し古いのですが。",
+   "chunks": [
+    "Okay.",
+    "I gotta find my passport.",
+    "It's kind of old."
+   ],
+   "linking": [
+    {
+     "span": "gotta",
+     "type": "reduction",
+     "ipa": "/ˈɡɑɾə/",
+     "noteJa": "got to が /ɡɑt tu/ から /ˈɡɑɾə/ に縮まり、「ガット トゥ」ではなく「ガラ」のように聞こえます。"
+    },
+    {
+     "span": "kind of",
+     "type": "reduction",
+     "ipa": "/ˈkaɪndə/",
+     "noteJa": "kind of の of が /əv/ から /ə/ に弱って kind にくっつき、「カインド オブ」ではなく「カインダ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "text": "That's fine. A phone bill or a letter will work for the address.",
+   "translationJa": "それで構いません。ご住所の確認には、電話の請求書か手紙で対応できます。",
+   "chunks": [
+    "That's fine.",
+    "A phone bill or a letter",
+    "will work for the address."
+   ],
+   "linking": [
+    {
+     "span": "or a",
+     "type": "linking",
+     "ipa": "/ərə/",
+     "noteJa": "or が弱形 /ər/ になり、語尾の /r/ が a の母音につながって、「オー ア」ではなく「アラ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "text": "I have a lot of bills at home, but not with me.",
+   "translationJa": "請求書は家にたくさんあるんですが、今は持っていません。",
+   "chunks": [
+    "I have a lot of bills at home,",
+    "but not with me."
+   ],
+   "linking": [
+    {
+     "span": "have a",
+     "type": "linking",
+     "ipa": "/ˈhævə/",
+     "noteJa": "have の語尾の /v/ が a の母音につながって、「ハヴ ア」が「ハヴァ」のように聞こえます。"
+    },
+    {
+     "span": "lot of",
+     "type": "reduction",
+     "ipa": "/ˈlɑɾə/",
+     "noteJa": "lot of が /lɑt əv/ から /ˈlɑɾə/ に縮まり、「ロット オブ」ではなく「ララ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "text": "No problem. You can email a photo, or come back later.",
+   "translationJa": "問題ありません。写真をメールで送っていただくか、後でもう一度お越しください。",
+   "chunks": [
+    "No problem.",
+    "You can email a photo,",
+    "or come back later."
+   ],
+   "linking": [
+    {
+     "span": "You can",
+     "type": "weak-form",
+     "ipa": "/ju kən/",
+     "noteJa": "can が /kæn/ から /kən/ に弱り、「ユー キャン」ではなく「ユー カン」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "text": "Lemme see... I think I have one on my phone.",
+   "translationJa": "ええと……確かスマホの中に一枚あると思います。",
+   "chunks": [
+    "Lemme see...",
+    "I think I have one",
+    "on my phone."
+   ],
+   "linking": [
+    {
+     "span": "Lemme",
+     "type": "reduction",
+     "ipa": "/ˈlɛmi/",
+     "noteJa": "let me が /lɛt mi/ から /ˈlɛmi/ に縮まり、「レット ミー」ではなく「レミー」のように聞こえます。"
+    },
+    {
+     "span": "one on",
+     "type": "linking",
+     "ipa": "/wʌnɑn/",
+     "noteJa": "one の語尾の /n/ が on の母音につながって、「ワン オン」が「ワノン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "text": "Great. Can you show me the top part with your name?",
+   "translationJa": "では、お名前が書かれた上部を見せていただけますか。",
+   "chunks": [
+    "Great.",
+    "Can you show me the top part",
+    "with your name?"
+   ],
+   "linking": [
+    {
+     "span": "Can you",
+     "type": "weak-form",
+     "ipa": "/kən ju/",
+     "noteJa": "Can が /kæn/ から /kən/ に弱り、「キャン ユー」ではなく「カン ユー」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "text": "Sure. Are you gonna make a copy of it?",
+   "translationJa": "はい。それをコピーするんですか。",
+   "chunks": [
+    "Sure.",
+    "Are you gonna make a copy of it?"
+   ],
+   "linking": [
+    {
+     "span": "gonna",
+     "type": "reduction",
+     "ipa": "/ˈɡənə/",
+     "noteJa": "going to が /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "text": "Yes, we hafta match it with your ID. It won't take long.",
+   "translationJa": "はい。身分証と照合する必要があるんです。時間はかかりませんよ。",
+   "chunks": [
+    "Yes, we hafta match it",
+    "with your ID.",
+    "It won't take long."
+   ],
+   "linking": [
+    {
+     "span": "hafta",
+     "type": "reduction",
+     "ipa": "/ˈhæftə/",
+     "noteJa": "have to が /hæv tu/ から /ˈhæftə/ に縮まり (v が t の影響で f に近づく)、「ハヴ トゥ」ではなく「ハフタ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "male",
+   "text": "I dunno much about accounts. Is there a monthly fee?",
+   "translationJa": "口座についてあまり詳しくないんです。月額の手数料はありますか。",
+   "chunks": [
+    "I dunno much about accounts.",
+    "Is there a monthly fee?"
+   ],
+   "linking": [
+    {
+     "span": "dunno",
+     "type": "reduction",
+     "ipa": "/dəˈnoʊ/",
+     "noteJa": "don't know が /doʊnt noʊ/ から /dəˈnoʊ/ に縮まり、「ドント ノウ」ではなく「ダノウ」のように聞こえます。"
+    },
+    {
+     "span": "there a",
+     "type": "linking",
+     "ipa": "/ðɛrə/",
+     "noteJa": "there の語尾の /r/ が a の母音につながって、「ゼア ア」が「ゼラ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "speaker": "female",
+   "text": "No, this kind of account is free. You're all set.",
+   "translationJa": "いいえ、この種類の口座は無料です。手続きはこれで完了です。",
+   "chunks": [
+    "No, this kind of account is free.",
+    "You're all set."
+   ],
+   "linking": []
+  }
+ ]
+}

@@ -1,0 +1,261 @@
+{
+ "id": "buying-a-train-ticket",
+ "title": "Buying a Train Ticket",
+ "titleJa": "電車の切符を買う",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "station",
+ "speakerNames": {
+  "female": "Agent",
+  "male": "Traveler"
+ },
+ "lines": [
+  {
+   "index": 1,
+   "speaker": "male",
+   "text": "Hi. I'd like a ticket to the old town this morning.",
+   "translationJa": "こんにちは。今朝、旧市街への切符を一枚お願いします。",
+   "chunks": [
+    "Hi.",
+    "I'd like a ticket",
+    "to the old town",
+    "this morning."
+   ],
+   "linking": [
+    {
+     "span": "old town",
+     "type": "elision",
+     "ipa": "/oʊl taʊn/",
+     "noteJa": "old の語尾の /d/ が次の /t/ の前で抜け落ち、「オウルド タウン」ではなく「オウル タウン」に近く聞こえます。"
+    },
+    {
+     "span": "like a",
+     "type": "linking",
+     "ipa": "/laɪk ə/",
+     "noteJa": "like の語尾の子音 /k/ が次の a の母音につながって、「ライク ア」が「ライカ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "text": "Sure. The next train leaves at nine fifteen.",
+   "translationJa": "かしこまりました。次の電車は 9 時 15 分発です。",
+   "chunks": [
+    "Sure.",
+    "The next train",
+    "leaves at nine fifteen."
+   ],
+   "linking": [
+    {
+     "span": "next train",
+     "type": "elision",
+     "ipa": "/nɛks treɪn/",
+     "noteJa": "next の語尾の /t/ が次の /t/ と重なって抜け落ち、「ネクスト トレイン」ではなく「ネクス トレイン」のように聞こえます。"
+    },
+    {
+     "span": "leaves at",
+     "type": "linking",
+     "ipa": "/ˈliːvzət/",
+     "noteJa": "leaves の語尾の /z/ が at の母音につながって、「リーヴズ アット」が「リーヴザット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "text": "Is that the last train to get there before noon?",
+   "translationJa": "それは正午前にそこへ着ける最終の電車ですか。",
+   "chunks": [
+    "Is that the last train",
+    "to get there before noon?"
+   ],
+   "linking": [
+    {
+     "span": "last train",
+     "type": "elision",
+     "ipa": "/læs treɪn/",
+     "noteJa": "last の語尾の /t/ が次の /t/ の前で抜け落ち、「ラスト トレイン」ではなく「ラス トレイン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "text": "No, there's another one at ten. It's probably faster.",
+   "translationJa": "いいえ、10 時にもう一本あります。そちらのほうがたぶん速いですよ。",
+   "chunks": [
+    "No, there's another one at ten.",
+    "It's probably faster."
+   ],
+   "linking": [
+    {
+     "span": "probably",
+     "type": "elision",
+     "ipa": "/ˈprɑbli/",
+     "noteJa": "probably の真ん中の音節 /bə/ がまるごと抜けて 3 音節から 2 音節になり、「プラバブリー」ではなく「プラブリー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "text": "Great. Can I just buy a ticket for that train?",
+   "translationJa": "よかった。その電車の切符を今ここで買えますか。",
+   "chunks": [
+    "Great.",
+    "Can I just buy a ticket",
+    "for that train?"
+   ],
+   "linking": [
+    {
+     "span": "just buy",
+     "type": "elision",
+     "ipa": "/dʒəs baɪ/",
+     "noteJa": "just の語尾の /t/ が次の子音 /b/ の前で抜け落ち、「ジャスト バイ」ではなく「ジャス バイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "text": "Of course. It's the same price. That'll be six dollars.",
+   "translationJa": "もちろんです。料金は同じです。6 ドルになります。",
+   "chunks": [
+    "Of course.",
+    "It's the same price.",
+    "That'll be six dollars."
+   ],
+   "linking": []
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "text": "Can I pay with a card? I don't have any cash.",
+   "translationJa": "カードで払えますか。現金を持っていないんです。",
+   "chunks": [
+    "Can I pay with a card?",
+    "I don't have any cash."
+   ],
+   "linking": [
+    {
+     "span": "with a",
+     "type": "linking",
+     "ipa": "/wɪðə/",
+     "noteJa": "with の語尾の /ð/ が a の母音につながって、「ウィズ ア」が「ウィザ」のように一息で聞こえます。"
+    },
+    {
+     "span": "have any",
+     "type": "linking",
+     "ipa": "/hævˈɛni/",
+     "noteJa": "have の語尾の /v/ が any の母音につながって、「ハヴ エニー」が「ハヴェニー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "text": "Yes, we take cards. Just tap it right there.",
+   "translationJa": "はい、カードは使えます。そちらに軽くタップしてください。",
+   "chunks": [
+    "Yes, we take cards.",
+    "Just tap it right there."
+   ],
+   "linking": [
+    {
+     "span": "Just tap",
+     "type": "elision",
+     "ipa": "/dʒəs tæp/",
+     "noteJa": "just の語尾の /t/ が次の /t/ と重なって抜け落ち、「ジャスト タップ」ではなく「ジャス タップ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "text": "Got it. Which platform is it, and how do I find it?",
+   "translationJa": "わかりました。何番のホームですか。どうやって行けばいいですか。",
+   "chunks": [
+    "Got it.",
+    "Which platform is it,",
+    "and how do I find it?"
+   ],
+   "linking": [
+    {
+     "span": "platform is",
+     "type": "linking",
+     "ipa": "/ˈplætfɔrmɪz/",
+     "noteJa": "platform の語尾の /m/ が is の母音につながって、「プラットフォーム イズ」が「プラットフォーミズ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "text": "Platform two. Just follow the signs and go down the stairs.",
+   "translationJa": "2 番ホームです。案内表示に従って、階段を下りてください。",
+   "chunks": [
+    "Platform two.",
+    "Just follow the signs",
+    "and go down the stairs."
+   ],
+   "linking": [
+    {
+     "span": "Just follow",
+     "type": "elision",
+     "ipa": "/dʒəs ˈfɑloʊ/",
+     "noteJa": "just の語尾の /t/ が次の子音 /f/ の前で抜け落ち、「ジャスト フォロー」ではなく「ジャス フォロー」のように聞こえます。"
+    },
+    {
+     "span": "and go",
+     "type": "weak-form",
+     "ipa": "/ən ɡoʊ/",
+     "noteJa": "and が /ænd/ から /ən/ に弱り、「アンド ゴー」ではなく「アン ゴー」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "male",
+   "text": "Thanks. Is there a different train if I miss that one?",
+   "translationJa": "ありがとう。それに乗り遅れた場合は、別の電車はありますか。",
+   "chunks": [
+    "Thanks.",
+    "Is there a different train",
+    "if I miss that one?"
+   ],
+   "linking": [
+    {
+     "span": "different",
+     "type": "elision",
+     "ipa": "/ˈdɪfrənt/",
+     "noteJa": "different の真ん中の母音が抜けて 3 音節から 2 音節になり、「ディファレント」ではなく「ディフレント」のように聞こえます。"
+    },
+    {
+     "span": "there a",
+     "type": "linking",
+     "ipa": "/ðɛrə/",
+     "noteJa": "there の語尾の /r/ が a の母音につながって、「ゼア ア」が「ゼラ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "speaker": "female",
+   "text": "Yes, but you must wait an hour. Don't miss it.",
+   "translationJa": "ありますが、1 時間待つことになります。乗り遅れないでくださいね。",
+   "chunks": [
+    "Yes, but you must wait an hour.",
+    "Don't miss it."
+   ],
+   "linking": [
+    {
+     "span": "must wait",
+     "type": "elision",
+     "ipa": "/mʌs weɪt/",
+     "noteJa": "must の語尾の /t/ が次の子音 /w/ の前で抜け落ち、「マスト ウェイト」ではなく「マス ウェイト」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

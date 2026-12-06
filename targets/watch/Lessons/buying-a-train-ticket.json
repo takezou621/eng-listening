@@ -1,0 +1,1057 @@
+{
+ "id": "buying-a-train-ticket",
+ "title": "Buying a Train Ticket",
+ "titleJa": "電車の切符を買う",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "station",
+ "audio": "audio.m4a",
+ "durationSec": 45.2,
+ "speakerNames": {
+  "female": "Agent",
+  "male": "Traveler"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-06T17:56:58Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "male",
+   "startSec": 0.0,
+   "endSec": 2.991,
+   "text": "Hi. I'd like a ticket to the old town this morning.",
+   "translationJa": "こんにちは。今朝、旧市街への切符を一枚お願いします。",
+   "chunks": [
+    {
+     "text": "Hi.",
+     "startSec": 0.0,
+     "endSec": 0.3
+    },
+    {
+     "text": "I'd like a ticket",
+     "startSec": 0.56,
+     "endSec": 1.16
+    },
+    {
+     "text": "to the old town",
+     "startSec": 1.16,
+     "endSec": 1.92
+    },
+    {
+     "text": "this morning.",
+     "startSec": 1.92,
+     "endSec": 2.48
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi.",
+     "startSec": 0.0,
+     "endSec": 0.3
+    },
+    {
+     "text": "I'd",
+     "startSec": 0.56,
+     "endSec": 0.68
+    },
+    {
+     "text": "like",
+     "startSec": 0.68,
+     "endSec": 0.8
+    },
+    {
+     "text": "a",
+     "startSec": 0.8,
+     "endSec": 0.92
+    },
+    {
+     "text": "ticket",
+     "startSec": 0.92,
+     "endSec": 1.16
+    },
+    {
+     "text": "to",
+     "startSec": 1.16,
+     "endSec": 1.4
+    },
+    {
+     "text": "the",
+     "startSec": 1.4,
+     "endSec": 1.5
+    },
+    {
+     "text": "old",
+     "startSec": 1.5,
+     "endSec": 1.66
+    },
+    {
+     "text": "town",
+     "startSec": 1.66,
+     "endSec": 1.92
+    },
+    {
+     "text": "this",
+     "startSec": 1.92,
+     "endSec": 2.14
+    },
+    {
+     "text": "morning.",
+     "startSec": 2.14,
+     "endSec": 2.48
+    }
+   ],
+   "linking": [
+    {
+     "span": "old town",
+     "type": "elision",
+     "ipa": "/oʊl taʊn/",
+     "noteJa": "old の語尾の /d/ が次の /t/ の前で抜け落ち、「オウルド タウン」ではなく「オウル タウン」に近く聞こえます。"
+    },
+    {
+     "span": "like a",
+     "type": "linking",
+     "ipa": "/laɪk ə/",
+     "noteJa": "like の語尾の子音 /k/ が次の a の母音につながって、「ライク ア」が「ライカ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "female",
+   "startSec": 3.491,
+   "endSec": 6.649,
+   "text": "Sure. The next train leaves at nine fifteen.",
+   "translationJa": "かしこまりました。次の電車は 9 時 15 分発です。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 3.491,
+     "endSec": 3.771
+    },
+    {
+     "text": "The next train",
+     "startSec": 4.111,
+     "endSec": 4.831
+    },
+    {
+     "text": "leaves at nine fifteen.",
+     "startSec": 4.831,
+     "endSec": 6.051
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 3.491,
+     "endSec": 3.771
+    },
+    {
+     "text": "The",
+     "startSec": 4.111,
+     "endSec": 4.251
+    },
+    {
+     "text": "next",
+     "startSec": 4.251,
+     "endSec": 4.431
+    },
+    {
+     "text": "train",
+     "startSec": 4.431,
+     "endSec": 4.831
+    },
+    {
+     "text": "leaves",
+     "startSec": 4.831,
+     "endSec": 5.131
+    },
+    {
+     "text": "at",
+     "startSec": 5.131,
+     "endSec": 5.331
+    },
+    {
+     "text": "nine",
+     "startSec": 5.331,
+     "endSec": 5.571
+    },
+    {
+     "text": "fifteen.",
+     "startSec": 5.571,
+     "endSec": 6.051
+    }
+   ],
+   "linking": [
+    {
+     "span": "next train",
+     "type": "elision",
+     "ipa": "/nɛks treɪn/",
+     "noteJa": "next の語尾の /t/ が次の /t/ と重なって抜け落ち、「ネクスト トレイン」ではなく「ネクス トレイン」のように聞こえます。"
+    },
+    {
+     "span": "leaves at",
+     "type": "linking",
+     "ipa": "/ˈliːvzət/",
+     "noteJa": "leaves の語尾の /z/ が at の母音につながって、「リーヴズ アット」が「リーヴザット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "startSec": 7.149,
+   "endSec": 9.562,
+   "text": "Is that the last train to get there before noon?",
+   "translationJa": "それは正午前にそこへ着ける最終の電車ですか。",
+   "chunks": [
+    {
+     "text": "Is that the last train",
+     "startSec": 7.149,
+     "endSec": 8.029
+    },
+    {
+     "text": "to get there before noon?",
+     "startSec": 8.029,
+     "endSec": 9.049
+    }
+   ],
+   "words": [
+    {
+     "text": "Is",
+     "startSec": 7.149,
+     "endSec": 7.269
+    },
+    {
+     "text": "that",
+     "startSec": 7.269,
+     "endSec": 7.389
+    },
+    {
+     "text": "the",
+     "startSec": 7.389,
+     "endSec": 7.529
+    },
+    {
+     "text": "last",
+     "startSec": 7.529,
+     "endSec": 7.709
+    },
+    {
+     "text": "train",
+     "startSec": 7.709,
+     "endSec": 8.029
+    },
+    {
+     "text": "to",
+     "startSec": 8.029,
+     "endSec": 8.209
+    },
+    {
+     "text": "get",
+     "startSec": 8.209,
+     "endSec": 8.329
+    },
+    {
+     "text": "there",
+     "startSec": 8.329,
+     "endSec": 8.549
+    },
+    {
+     "text": "before",
+     "startSec": 8.549,
+     "endSec": 8.789
+    },
+    {
+     "text": "noon?",
+     "startSec": 8.789,
+     "endSec": 9.049
+    }
+   ],
+   "linking": [
+    {
+     "span": "last train",
+     "type": "elision",
+     "ipa": "/læs treɪn/",
+     "noteJa": "last の語尾の /t/ が次の /t/ の前で抜け落ち、「ラスト トレイン」ではなく「ラス トレイン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "startSec": 10.062,
+   "endSec": 13.97,
+   "text": "No, there's another one at ten. It's probably faster.",
+   "translationJa": "いいえ、10 時にもう一本あります。そちらのほうがたぶん速いですよ。",
+   "chunks": [
+    {
+     "text": "No, there's another one at ten.",
+     "startSec": 10.062,
+     "endSec": 11.862
+    },
+    {
+     "text": "It's probably faster.",
+     "startSec": 12.262,
+     "endSec": 13.302
+    }
+   ],
+   "words": [
+    {
+     "text": "No,",
+     "startSec": 10.062,
+     "endSec": 10.302
+    },
+    {
+     "text": "there's",
+     "startSec": 10.642,
+     "endSec": 10.922
+    },
+    {
+     "text": "another",
+     "startSec": 10.922,
+     "endSec": 11.142
+    },
+    {
+     "text": "one",
+     "startSec": 11.142,
+     "endSec": 11.422
+    },
+    {
+     "text": "at",
+     "startSec": 11.422,
+     "endSec": 11.582
+    },
+    {
+     "text": "ten.",
+     "startSec": 11.582,
+     "endSec": 11.862
+    },
+    {
+     "text": "It's",
+     "startSec": 12.262,
+     "endSec": 12.602
+    },
+    {
+     "text": "probably",
+     "startSec": 12.602,
+     "endSec": 12.922
+    },
+    {
+     "text": "faster.",
+     "startSec": 12.922,
+     "endSec": 13.302
+    }
+   ],
+   "linking": [
+    {
+     "span": "probably",
+     "type": "elision",
+     "ipa": "/ˈprɑbli/",
+     "noteJa": "probably の真ん中の音節 /bə/ がまるごと抜けて 3 音節から 2 音節になり、「プラバブリー」ではなく「プラブリー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "startSec": 14.47,
+   "endSec": 17.163,
+   "text": "Great. Can I just buy a ticket for that train?",
+   "translationJa": "よかった。その電車の切符を今ここで買えますか。",
+   "chunks": [
+    {
+     "text": "Great.",
+     "startSec": 14.47,
+     "endSec": 14.73
+    },
+    {
+     "text": "Can I just buy a ticket",
+     "startSec": 15.13,
+     "endSec": 16.03
+    },
+    {
+     "text": "for that train?",
+     "startSec": 16.03,
+     "endSec": 16.65
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 14.47,
+     "endSec": 14.73
+    },
+    {
+     "text": "Can",
+     "startSec": 15.13,
+     "endSec": 15.21
+    },
+    {
+     "text": "I",
+     "startSec": 15.21,
+     "endSec": 15.31
+    },
+    {
+     "text": "just",
+     "startSec": 15.31,
+     "endSec": 15.51
+    },
+    {
+     "text": "buy",
+     "startSec": 15.51,
+     "endSec": 15.71
+    },
+    {
+     "text": "a",
+     "startSec": 15.71,
+     "endSec": 15.83
+    },
+    {
+     "text": "ticket",
+     "startSec": 15.83,
+     "endSec": 16.03
+    },
+    {
+     "text": "for",
+     "startSec": 16.03,
+     "endSec": 16.27
+    },
+    {
+     "text": "that",
+     "startSec": 16.27,
+     "endSec": 16.41
+    },
+    {
+     "text": "train?",
+     "startSec": 16.41,
+     "endSec": 16.65
+    }
+   ],
+   "linking": [
+    {
+     "span": "just buy",
+     "type": "elision",
+     "ipa": "/dʒəs baɪ/",
+     "noteJa": "just の語尾の /t/ が次の子音 /b/ の前で抜け落ち、「ジャスト バイ」ではなく「ジャス バイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "startSec": 17.663,
+   "endSec": 21.809,
+   "text": "Of course. It's the same price. That'll be six dollars.",
+   "translationJa": "もちろんです。料金は同じです。6 ドルになります。",
+   "chunks": [
+    {
+     "text": "Of course.",
+     "startSec": 17.663,
+     "endSec": 18.023
+    },
+    {
+     "text": "It's the same price.",
+     "startSec": 18.603,
+     "endSec": 19.623
+    },
+    {
+     "text": "That'll be six dollars.",
+     "startSec": 20.103,
+     "endSec": 21.003
+    }
+   ],
+   "words": [
+    {
+     "text": "Of",
+     "startSec": 17.663,
+     "endSec": 17.803
+    },
+    {
+     "text": "course.",
+     "startSec": 17.803,
+     "endSec": 18.023
+    },
+    {
+     "text": "It's",
+     "startSec": 18.603,
+     "endSec": 18.883
+    },
+    {
+     "text": "the",
+     "startSec": 18.883,
+     "endSec": 18.983
+    },
+    {
+     "text": "same",
+     "startSec": 18.983,
+     "endSec": 19.263
+    },
+    {
+     "text": "price.",
+     "startSec": 19.263,
+     "endSec": 19.623
+    },
+    {
+     "text": "That'll",
+     "startSec": 20.103,
+     "endSec": 20.463
+    },
+    {
+     "text": "be",
+     "startSec": 20.463,
+     "endSec": 20.603
+    },
+    {
+     "text": "six",
+     "startSec": 20.603,
+     "endSec": 20.712
+    },
+    {
+     "text": "dollars.",
+     "startSec": 20.712,
+     "endSec": 21.003
+    }
+   ],
+   "linking": []
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "startSec": 22.309,
+   "endSec": 25.134,
+   "text": "Can I pay with a card? I don't have any cash.",
+   "translationJa": "カードで払えますか。現金を持っていないんです。",
+   "chunks": [
+    {
+     "text": "Can I pay with a card?",
+     "startSec": 22.309,
+     "endSec": 23.189
+    },
+    {
+     "text": "I don't have any cash.",
+     "startSec": 23.189,
+     "endSec": 24.509
+    }
+   ],
+   "words": [
+    {
+     "text": "Can",
+     "startSec": 22.309,
+     "endSec": 22.409
+    },
+    {
+     "text": "I",
+     "startSec": 22.409,
+     "endSec": 22.509
+    },
+    {
+     "text": "pay",
+     "startSec": 22.509,
+     "endSec": 22.669
+    },
+    {
+     "text": "with",
+     "startSec": 22.669,
+     "endSec": 22.829
+    },
+    {
+     "text": "a",
+     "startSec": 22.829,
+     "endSec": 22.909
+    },
+    {
+     "text": "card?",
+     "startSec": 22.909,
+     "endSec": 23.189
+    },
+    {
+     "text": "I",
+     "startSec": 23.189,
+     "endSec": 23.729
+    },
+    {
+     "text": "don't",
+     "startSec": 23.729,
+     "endSec": 23.949
+    },
+    {
+     "text": "have",
+     "startSec": 23.949,
+     "endSec": 24.049
+    },
+    {
+     "text": "any",
+     "startSec": 24.049,
+     "endSec": 24.189
+    },
+    {
+     "text": "cash.",
+     "startSec": 24.189,
+     "endSec": 24.509
+    }
+   ],
+   "linking": [
+    {
+     "span": "with a",
+     "type": "linking",
+     "ipa": "/wɪðə/",
+     "noteJa": "with の語尾の /ð/ が a の母音につながって、「ウィズ ア」が「ウィザ」のように一息で聞こえます。"
+    },
+    {
+     "span": "have any",
+     "type": "linking",
+     "ipa": "/hævˈɛni/",
+     "noteJa": "have の語尾の /v/ が any の母音につながって、「ハヴ エニー」が「ハヴェニー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "startSec": 25.634,
+   "endSec": 29.431,
+   "text": "Yes, we take cards. Just tap it right there.",
+   "translationJa": "はい、カードは使えます。そちらに軽くタップしてください。",
+   "chunks": [
+    {
+     "text": "Yes, we take cards.",
+     "startSec": 25.634,
+     "endSec": 27.054
+    },
+    {
+     "text": "Just tap it right there.",
+     "startSec": 27.054,
+     "endSec": 28.954
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 25.634,
+     "endSec": 25.914
+    },
+    {
+     "text": "we",
+     "startSec": 26.294,
+     "endSec": 26.474
+    },
+    {
+     "text": "take",
+     "startSec": 26.474,
+     "endSec": 26.714
+    },
+    {
+     "text": "cards.",
+     "startSec": 26.714,
+     "endSec": 27.054
+    },
+    {
+     "text": "Just",
+     "startSec": 27.054,
+     "endSec": 27.934
+    },
+    {
+     "text": "tap",
+     "startSec": 27.934,
+     "endSec": 28.214
+    },
+    {
+     "text": "it",
+     "startSec": 28.214,
+     "endSec": 28.414
+    },
+    {
+     "text": "right",
+     "startSec": 28.414,
+     "endSec": 28.614
+    },
+    {
+     "text": "there.",
+     "startSec": 28.614,
+     "endSec": 28.954
+    }
+   ],
+   "linking": [
+    {
+     "span": "Just tap",
+     "type": "elision",
+     "ipa": "/dʒəs tæp/",
+     "noteJa": "just の語尾の /t/ が次の /t/ と重なって抜け落ち、「ジャスト タップ」ではなく「ジャス タップ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "startSec": 29.931,
+   "endSec": 33.186,
+   "text": "Got it. Which platform is it, and how do I find it?",
+   "translationJa": "わかりました。何番のホームですか。どうやって行けばいいですか。",
+   "chunks": [
+    {
+     "text": "Got it.",
+     "startSec": 29.931,
+     "endSec": 30.271
+    },
+    {
+     "text": "Which platform is it,",
+     "startSec": 30.551,
+     "endSec": 31.651
+    },
+    {
+     "text": "and how do I find it?",
+     "startSec": 31.871,
+     "endSec": 32.791
+    }
+   ],
+   "words": [
+    {
+     "text": "Got",
+     "startSec": 29.931,
+     "endSec": 30.111
+    },
+    {
+     "text": "it.",
+     "startSec": 30.111,
+     "endSec": 30.271
+    },
+    {
+     "text": "Which",
+     "startSec": 30.551,
+     "endSec": 30.691
+    },
+    {
+     "text": "platform",
+     "startSec": 30.691,
+     "endSec": 31.131
+    },
+    {
+     "text": "is",
+     "startSec": 31.131,
+     "endSec": 31.491
+    },
+    {
+     "text": "it,",
+     "startSec": 31.491,
+     "endSec": 31.651
+    },
+    {
+     "text": "and",
+     "startSec": 31.871,
+     "endSec": 31.971
+    },
+    {
+     "text": "how",
+     "startSec": 31.971,
+     "endSec": 32.111
+    },
+    {
+     "text": "do",
+     "startSec": 32.111,
+     "endSec": 32.191
+    },
+    {
+     "text": "I",
+     "startSec": 32.191,
+     "endSec": 32.291
+    },
+    {
+     "text": "find",
+     "startSec": 32.291,
+     "endSec": 32.531
+    },
+    {
+     "text": "it?",
+     "startSec": 32.531,
+     "endSec": 32.791
+    }
+   ],
+   "linking": [
+    {
+     "span": "platform is",
+     "type": "linking",
+     "ipa": "/ˈplætfɔrmɪz/",
+     "noteJa": "platform の語尾の /m/ が is の母音につながって、「プラットフォーム イズ」が「プラットフォーミズ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "startSec": 33.686,
+   "endSec": 37.604,
+   "text": "Platform two. Just follow the signs and go down the stairs.",
+   "translationJa": "2 番ホームです。案内表示に従って、階段を下りてください。",
+   "chunks": [
+    {
+     "text": "Platform two.",
+     "startSec": 33.686,
+     "endSec": 34.486
+    },
+    {
+     "text": "Just follow the signs",
+     "startSec": 34.846,
+     "endSec": 35.826
+    },
+    {
+     "text": "and go down the stairs.",
+     "startSec": 35.826,
+     "endSec": 36.926
+    }
+   ],
+   "words": [
+    {
+     "text": "Platform",
+     "startSec": 33.686,
+     "endSec": 34.026
+    },
+    {
+     "text": "two.",
+     "startSec": 34.026,
+     "endSec": 34.486
+    },
+    {
+     "text": "Just",
+     "startSec": 34.846,
+     "endSec": 35.086
+    },
+    {
+     "text": "follow",
+     "startSec": 35.086,
+     "endSec": 35.386
+    },
+    {
+     "text": "the",
+     "startSec": 35.386,
+     "endSec": 35.626
+    },
+    {
+     "text": "signs",
+     "startSec": 35.626,
+     "endSec": 35.826
+    },
+    {
+     "text": "and",
+     "startSec": 35.826,
+     "endSec": 36.146
+    },
+    {
+     "text": "go",
+     "startSec": 36.146,
+     "endSec": 36.306
+    },
+    {
+     "text": "down",
+     "startSec": 36.306,
+     "endSec": 36.526
+    },
+    {
+     "text": "the",
+     "startSec": 36.526,
+     "endSec": 36.666
+    },
+    {
+     "text": "stairs.",
+     "startSec": 36.666,
+     "endSec": 36.926
+    }
+   ],
+   "linking": [
+    {
+     "span": "Just follow",
+     "type": "elision",
+     "ipa": "/dʒəs ˈfɑloʊ/",
+     "noteJa": "just の語尾の /t/ が次の子音 /f/ の前で抜け落ち、「ジャスト フォロー」ではなく「ジャス フォロー」のように聞こえます。"
+    },
+    {
+     "span": "and go",
+     "type": "weak-form",
+     "ipa": "/ən ɡoʊ/",
+     "noteJa": "and が /ænd/ から /ən/ に弱り、「アンド ゴー」ではなく「アン ゴー」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "male",
+   "startSec": 38.104,
+   "endSec": 41.17,
+   "text": "Thanks. Is there a different train if I miss that one?",
+   "translationJa": "ありがとう。それに乗り遅れた場合は、別の電車はありますか。",
+   "chunks": [
+    {
+     "text": "Thanks.",
+     "startSec": 38.104,
+     "endSec": 38.324
+    },
+    {
+     "text": "Is there a different train",
+     "startSec": 38.784,
+     "endSec": 39.744
+    },
+    {
+     "text": "if I miss that one?",
+     "startSec": 39.744,
+     "endSec": 40.704
+    }
+   ],
+   "words": [
+    {
+     "text": "Thanks.",
+     "startSec": 38.104,
+     "endSec": 38.324
+    },
+    {
+     "text": "Is",
+     "startSec": 38.784,
+     "endSec": 38.904
+    },
+    {
+     "text": "there",
+     "startSec": 38.904,
+     "endSec": 39.044
+    },
+    {
+     "text": "a",
+     "startSec": 39.044,
+     "endSec": 39.144
+    },
+    {
+     "text": "different",
+     "startSec": 39.144,
+     "endSec": 39.344
+    },
+    {
+     "text": "train",
+     "startSec": 39.344,
+     "endSec": 39.744
+    },
+    {
+     "text": "if",
+     "startSec": 39.744,
+     "endSec": 40.004
+    },
+    {
+     "text": "I",
+     "startSec": 40.004,
+     "endSec": 40.104
+    },
+    {
+     "text": "miss",
+     "startSec": 40.104,
+     "endSec": 40.264
+    },
+    {
+     "text": "that",
+     "startSec": 40.264,
+     "endSec": 40.504
+    },
+    {
+     "text": "one?",
+     "startSec": 40.504,
+     "endSec": 40.704
+    }
+   ],
+   "linking": [
+    {
+     "span": "different",
+     "type": "elision",
+     "ipa": "/ˈdɪfrənt/",
+     "noteJa": "different の真ん中の母音が抜けて 3 音節から 2 音節になり、「ディファレント」ではなく「ディフレント」のように聞こえます。"
+    },
+    {
+     "span": "there a",
+     "type": "linking",
+     "ipa": "/ðɛrə/",
+     "noteJa": "there の語尾の /r/ が a の母音につながって、「ゼア ア」が「ゼラ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "female",
+   "startSec": 41.67,
+   "endSec": 45.2,
+   "text": "Yes, but you must wait an hour. Don't miss it.",
+   "translationJa": "ありますが、1 時間待つことになります。乗り遅れないでくださいね。",
+   "chunks": [
+    {
+     "text": "Yes, but you must wait an hour.",
+     "startSec": 41.67,
+     "endSec": 43.55
+    },
+    {
+     "text": "Don't miss it.",
+     "startSec": 44.05,
+     "endSec": 44.91
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 41.67,
+     "endSec": 41.97
+    },
+    {
+     "text": "but",
+     "startSec": 42.31,
+     "endSec": 42.49
+    },
+    {
+     "text": "you",
+     "startSec": 42.49,
+     "endSec": 42.63
+    },
+    {
+     "text": "must",
+     "startSec": 42.63,
+     "endSec": 42.83
+    },
+    {
+     "text": "wait",
+     "startSec": 42.83,
+     "endSec": 43.11
+    },
+    {
+     "text": "an",
+     "startSec": 43.11,
+     "endSec": 43.29
+    },
+    {
+     "text": "hour.",
+     "startSec": 43.29,
+     "endSec": 43.55
+    },
+    {
+     "text": "Don't",
+     "startSec": 44.05,
+     "endSec": 44.41
+    },
+    {
+     "text": "miss",
+     "startSec": 44.41,
+     "endSec": 44.59
+    },
+    {
+     "text": "it.",
+     "startSec": 44.59,
+     "endSec": 44.91
+    }
+   ],
+   "linking": [
+    {
+     "span": "must wait",
+     "type": "elision",
+     "ipa": "/mʌs weɪt/",
+     "noteJa": "must の語尾の /t/ が次の子音 /w/ の前で抜け落ち、「マスト ウェイト」ではなく「マス ウェイト」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}
