@@ -6,14 +6,14 @@
 
 - セッション開始: 2026-12-07 02:33 JST (02:33:33) / **審査提出 (WAITING_FOR_REVIEW 確認): 提出後の申請記録 PR で記入**
   (所要 **提出後の申請記録 PR で記入**、目標期限 05:33:33 JST・3 時間ルール内)
-- 内容テーマ: **希少音変化タイプ (脱落・縮約・口蓋化) のレッスン拡充・第 3 波 (#104)** および **v1.22 (build 34) の承認記録転記**。
-  - 新規レッスン 3 本 (`buying-a-train-ticket`: 脱落 9 件 / `at-the-bank`: 縮約 11 件 / `taking-a-cooking-class`: 口蓋化 8 件) を既存パイプライン (Google Cloud TTS Neural2 / `configHash = 1b1725b9a69efe25` 不変) で生成し、iPhone 登録表 (`src/features/lesson/registry.ts`) と Apple Watch 同梱資産 (`targets/watch/Lessons/` 42 ファイル、`targets/watch/LocalPlayback.swift` の `orderedIds`) を全 21 本へ更新した。台本は Gemini を使わずセッション内で執筆し、`generate_scripts.py` の `validate_script` (focus `{type, minCount}` を含む) で検証した。
+- 内容テーマ: **希少音変化タイプ (脱落・リダクション・口蓋化) のレッスン拡充・第 3 波 (#104)** および **v1.22 (build 34) の承認記録転記**。
+  - 新規レッスン 3 本 (`buying-a-train-ticket`: 脱落 9 件 / `at-the-bank`: リダクション 10 件 / `taking-a-cooking-class`: 口蓋化 8 件) を既存パイプライン (Google Cloud TTS Neural2 / `configHash = 1b1725b9a69efe25` 不変) で生成し、iPhone 登録表 (`src/features/lesson/registry.ts`) と Apple Watch 同梱資産 (`targets/watch/Lessons/` 42 ファイル、`targets/watch/LocalPlayback.swift` の `orderedIds`) を全 21 本へ更新した。台本は Gemini を使わずセッション内で執筆し、`generate_scripts.py` の `validate_script` (focus `{type, minCount}` を含む) で検証した。
   - 音変化タイプ別の母数 (前後):
     - `elision` (脱落): **8 → 10 レッスン** / **9 → 22 注釈** (+13: 新規 3 本の合計 — `buying-a-train-ticket` 9 + `taking-a-cooking-class` 4)
-    - `reduction` (縮約): **10 → 12 レッスン** / **11 → 23 注釈** (+12: 新規 3 本の合計 — `at-the-bank` 11 + `taking-a-cooking-class` 1)
+    - `reduction` (リダクション): **10 → 12 レッスン** / **11 → 22 注釈** (+11: 新規 3 本の合計 — `at-the-bank` 10 + `taking-a-cooking-class` 1)
     - `palatalization` (口蓋化): **7 → 8 レッスン** / **11 → 19 注釈** (+8: 新規 8)
     - 焦点特化レッスン (focus 付き) は 3 タイプとも **0 → 1 本**。
-  - TTS 使用量 (`tools/content/usage/monthly-2026-12.json`): 2026-12 累計 **1,877 → 3,926 文字 / 34 → 71 リクエスト** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 0.44%)。内訳は新規 3 本 2,049 文字 (1 行のみ話速ゲート FAIL → 文を軽微調整して再生成 93 文字を含む)。`cafe-ordering` は既存ファイルを維持。
+  - TTS 使用量 (`tools/content/usage/monthly-2026-12.json`): 2026-12 累計 **1,877 → 4,139 文字 / 34 → 75 リクエスト** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 0.46%)。内訳は新規 3 本の初回生成 1,956 文字 + レビュー対応・話速ゲート調整による再生成 4 行 306 文字。`cafe-ordering` は既存ファイルを維持。
   - v1.22 (build 34) の承認・公開 (`2026-12-06T16:19:09Z` = `2026-12-07 01:19:09 JST`) を ASC API / iTunes Lookup で確認し、v1.22 節「承認・公開」へ転記した。
   - アプリバージョンを `src/config/appConfig.json` で `1.22 → 1.23` に更新。権限・課金・計測イベント・ペイウォールの変更は無し。
 
@@ -31,16 +31,16 @@
 
 - **upload 経路**: 運用正本 (`docs/operations.md` §1) の正規経路は GitHub Actions (self-hosted ランナー) であり、同 §5 の既知の運用 (v1.9 以降の実績) によりランナーが利用できない場合のフォールバックとして §1.0.1 の Mac mini ローカル経路を第一候補とする。
 - **CI**: PR 向け GitHub Actions ワークフローは無し (App Store ワークフローのみ、self-hosted 専用・ホステッドへは切り替えない)。ローカル `npm run typecheck` / `npm run lint` / `npm run test` (38 件) PASS。
-- **PR**: 版上げ PR → マージ後にこの行を申請記録 PR で確定する。release-prep issue: #166。
+- **PR**: PR #167。レビュー指摘はすべて実コードで確認して対応: 起きない音変化の注釈を削除 (`another one` / `have one` は C+/w/ で連結しない、`made me` は d+m でフラップしない、L12 `kind of` は名詞用法+母音前で縮約しない)、`enjoy it` の渡り音を /w/ → /j/ に修正、`ID and` を /j/ 侵入に、句読点を含む span (`Got it.` / `find it?`) を文中の語組へ差し替え、`Last year` / `do you` の説明を音声学的に正確に、What's New の「縮約」をアプリ内表記「リダクション」に統一、iPhone カタログと Watch `orderedIds` の並びを揃え、review-notes の English 節内へ移動。release-prep issue: #166。
 - What's New (1.23) = 「・新しいレッスンを3本追加（全21本）。「脱落」「リダクション」「口蓋化」といった聞き取りにくい音変化を集中的に練習できます / ・Apple Watchでも新しいレッスンを再生できます」。
 - spec: `dist/appstore/release-1.23.json` (version 1.23 / build 35 / `AFTER_APPROVAL` / `phasedRelease: false`)。
 
 ### 提出前ゲートの結果
 
-- **追加レッスンの音声・台本・アライメントの整合**: 新規 3 本とも `check_voice_consistency.py` GATE PASS (F0 偏差 ≤ 15% / 話速偏差 ≤ 25%。`taking-a-cooking-class` の L08 は初回 2.2 wps で FAIL → 文を 8 語から 15 語に軽微調整 (注釈 `this year` を維持) して再生成し PASS)、`audit_word_timings.py` 新規 3 本とも 0 件 (全体 TOTAL 10 件は main の既存 10 件と同一・増分なし)、`configHash` は既存 18 本と同一 (`1b1725b9a69efe25`)。新規 3 本の全 51 注釈に対する `wordLinkMap` トークン境界一致・同一行重複なし検証が PASS。`zsh tools/watch-assets/sync_watch_assets.sh` で Watch 同期 42 ファイル (= 21 レッスン × 2)。新規 3 本は既存プレイヤー画面をそのまま使用する。
+- **追加レッスンの音声・台本・アライメントの整合**: 新規 3 本とも `check_voice_consistency.py` GATE PASS (F0 偏差 ≤ 15% / 話速偏差 ≤ 25%。`taking-a-cooking-class` の L08 は初回 2.2 wps で FAIL → 文を 8 語から 15 語に軽微調整 (注釈 `this year` を維持) して再生成し PASS)、`audit_word_timings.py` 新規 3 本とも 0 件 (全体 TOTAL 10 件は main の既存 10 件と同一・増分なし)、`configHash` は既存 18 本と同一 (`1b1725b9a69efe25`)。新規 3 本の全 48 注釈に対する `wordLinkMap` トークン境界一致・同一行重複なし検証が PASS。`zsh tools/watch-assets/sync_watch_assets.sh` で Watch 同期 42 ファイル (= 21 レッスン × 2)。新規 3 本は既存プレイヤー画面をそのまま使用する。
 - **Watch ターゲット表示名・同梱資産の確認 (最終バイナリ)** および **最終バイナリ `NS*UsageDescription` 監査** (`docs/operations.md` §1.2): ビルド・アーカイブ生成後に実バイナリを監査し、結果を申請記録 PR へ記入する。
 - **Light/Dark (W7)・iPhone Duo**: UI レイアウト・テーマ配色・画面構成の変更は無いため、v1.17〜v1.22 と同様に前版までの確認を踏襲 (ペイウォールのレッスン数表記は `LESSON_CATALOG.length` から自動反映)。
-- **設問確認 (W8)**: 初回診断 16 問の変更は無し (前版踏襲)。新規 3 レッスンから生成されるミニクイズ (`src/features/learning/lessonQuiz.ts`) は全 51 注釈の候補 (`buying-a-train-ticket` 18 / `at-the-bank` 18 / `taking-a-cooking-class` 15) を `sentenceToPrompt`・`buildLessonQuiz`・`lessonQuizOptions` で全件検査し、設問文 (`prompt`) への正解漏洩 0 件・選択肢重複 0 件・正解位置の固定なし (4 択分散) を確認済み。
+- **設問確認 (W8)**: 初回診断 16 問の変更は無し (前版踏襲)。新規 3 レッスンから生成されるミニクイズ (`src/features/learning/lessonQuiz.ts`) は全 48 注釈の候補 (`buying-a-train-ticket` 16 / `at-the-bank` 17 / `taking-a-cooking-class` 15) を `sentenceToPrompt`・`buildLessonQuiz`・`lessonQuizOptions` で全件検査し、設問文 (`prompt`) への正解漏洩 0 件・選択肢重複 0 件・正解位置の固定なし (4 択分散) を確認済み。
 
 ## v1.22 (build 34) — 2026-12-06 (希少音変化レッスン拡充・第 2 波 #104 + v1.21 承認記録)
 
