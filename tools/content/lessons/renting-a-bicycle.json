@@ -1,0 +1,306 @@
+{
+ "id": "renting-a-bicycle",
+ "title": "Renting a Bicycle",
+ "titleJa": "自転車をレンタルする",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "transport",
+ "speakerNames": {
+  "female": "Clerk",
+  "male": "Guest"
+ },
+ "lines": [
+  {
+   "index": 1,
+   "speaker": "male",
+   "text": "Hi, I'd like to rent a bike for two hours.",
+   "translationJa": "こんにちは。自転車を 2 時間借りたいのですが。",
+   "chunks": [
+    "Hi,",
+    "I'd like to rent a bike",
+    "for two hours."
+   ],
+   "linking": [
+    {
+     "span": "to",
+     "type": "weak-form",
+     "ipa": "/tə/",
+     "noteJa": "不定詞の to は弱形になり、「トゥー」ではなく「タ」に近い短い音で発音されます。"
+    },
+    {
+     "span": "rent a",
+     "type": "linking",
+     "ipa": "/rɛnt‿ə/",
+     "noteJa": "rent の語尾の /t/ が次の a につながって「レンタ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "text": "Sure. We have city bikes, and that includes a helmet.",
+   "translationJa": "はい。シティサイクルがあります。ヘルメットも含まれます。",
+   "chunks": [
+    "Sure.",
+    "We have city bikes,",
+    "and that includes a helmet."
+   ],
+   "linking": [
+    {
+     "span": "and",
+     "type": "weak-form",
+     "ipa": "/ən/",
+     "noteJa": "and は弱形になり、/d/ が落ちて「アンド」ではなく「アン」のように軽く聞こえます。"
+    },
+    {
+     "span": "includes a",
+     "type": "linking",
+     "ipa": "/ɪnˈkluːdz‿ə/",
+     "noteJa": "includes の語尾の /z/ が次の a につながって「インクルードザ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "text": "Do I have to pay for the helmet, or is it free?",
+   "translationJa": "ヘルメットは有料ですか、それとも無料ですか。",
+   "chunks": [
+    "Do I have to pay",
+    "for the helmet,",
+    "or is it free?"
+   ],
+   "linking": [
+    {
+     "span": "for",
+     "type": "weak-form",
+     "ipa": "/fər/",
+     "noteJa": "前置詞の for は弱形になり、「フォー」ではなく「ファ」のように短く発音されます。"
+    },
+    {
+     "span": "is it",
+     "type": "linking",
+     "ipa": "/ɪz‿ɪt/",
+     "noteJa": "is の /z/ が次の it につながり、「イズ イット」ではなく「イジット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "text": "It's free, but you have to leave it at the counter.",
+   "translationJa": "無料です。ただ、カウンターに置いていただきます。",
+   "chunks": [
+    "It's free,",
+    "but you have to leave it at the counter."
+   ],
+   "linking": [
+    {
+     "span": "to",
+     "type": "weak-form",
+     "ipa": "/tə/",
+     "noteJa": "have to の to は弱形になり、「トゥー」ではなく「タ」に近い音になります。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "text": "Can I return it at the station near the park?",
+   "translationJa": "公園の近くの駅で返せますか。",
+   "chunks": [
+    "Can I return it",
+    "at the station near the park?"
+   ],
+   "linking": [
+    {
+     "span": "at the",
+     "type": "weak-form",
+     "ipa": "/ət ðə/",
+     "noteJa": "at は弱形になり /æ/ が /ə/ に変わって、「アット ザ」ではなく「アッザ」のように軽く聞こえます。"
+    },
+    {
+     "span": "return it",
+     "type": "linking",
+     "ipa": "/rɪˈtɜrn‿ɪt/",
+     "noteJa": "return の語尾の /n/ が次の it につながって「リターンイット」ではなく「リターニット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "text": "Yes, you can. Just bring it back by five and drop it at the same spot.",
+   "translationJa": "はい、できます。5 時までに同じ場所に返してください。",
+   "chunks": [
+    "Yes, you can.",
+    "Just bring it back by five",
+    "and drop it at the same spot."
+   ],
+   "linking": [
+    {
+     "span": "and drop",
+     "type": "weak-form",
+     "ipa": "/ən drɑp/",
+     "noteJa": "and は子音の前で弱形になり、「アンド」ではなく「アン」のように聞こえます。"
+    },
+    {
+     "span": "drop it",
+     "type": "linking",
+     "ipa": "/drɑp‿ɪt/",
+     "noteJa": "drop の語尾の /p/ が次の it につながって「ドロップイット」ではなく「ドロッピット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "text": "What happens if I'm late and I can't bring it back in time?",
+   "translationJa": "遅れて時間までに返せなかったらどうなりますか。",
+   "chunks": [
+    "What happens",
+    "if I'm late",
+    "and I can't bring it back in time?"
+   ],
+   "linking": [
+    {
+     "span": "and I",
+     "type": "weak-form",
+     "ipa": "/ən‿aɪ/",
+     "noteJa": "and は弱形になり、/d/ が落ちて次の I につながり、「アンドアイ」ではなく「アナイ」のように聞こえます。"
+    },
+    {
+     "span": "happens if",
+     "type": "linking",
+     "ipa": "/ˈhæpənz‿ɪf/",
+     "noteJa": "happens の語尾の /z/ が次の if につながって「ハップンズ イフ」ではなく「ハップンズィフ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "text": "You can call us, and we will pick it up for two thousand yen.",
+   "translationJa": "電話をいただければ、2,000 円で引き取りに伺います。",
+   "chunks": [
+    "You can call us,",
+    "and we will pick it up",
+    "for two thousand yen."
+   ],
+   "linking": [
+    {
+     "span": "can",
+     "type": "weak-form",
+     "ipa": "/kən/",
+     "noteJa": "助動詞の can は弱形になり、「キャン」ではなく「クン」のように軽く聞こえます。"
+    },
+    {
+     "span": "and we",
+     "type": "weak-form",
+     "ipa": "/ən wi/",
+     "noteJa": "and は弱形になり、/d/ が落ちて「アンドゥイー」ではなく「アンウィー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "text": "That's a bit expensive, but it's better than walking for an hour.",
+   "translationJa": "それは少し高いですね。でも 1 時間歩くよりましです。",
+   "chunks": [
+    "That's a bit expensive,",
+    "but it's better",
+    "than walking for an hour."
+   ],
+   "linking": [
+    {
+     "span": "than",
+     "type": "weak-form",
+     "ipa": "/ðən/",
+     "noteJa": "接続詞の than は弱形になり、母音が /æ/ から /ə/ に変わって「ザーン」のようにはっきりではなく「ザン」と軽く短く聞こえます。"
+    },
+    {
+     "span": "for an",
+     "type": "weak-form",
+     "ipa": "/fər‿ən/",
+     "noteJa": "for も an も弱形になり、つながって「フォアン」ではなく「ファラン」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "text": "Do you want to add insurance? It's only three hundred yen and it covers rain and flat tires.",
+   "translationJa": "保険を付けますか。300 円で、雨の日やパンクにも対応します。",
+   "chunks": [
+    "Do you want to add insurance?",
+    "It's only three hundred yen",
+    "and it covers rain and flat tires."
+   ],
+   "linking": [
+    {
+     "span": "to",
+     "type": "weak-form",
+     "ipa": "/tə/",
+     "noteJa": "want to の to は弱形になり、「トゥー」ではなく「タ」に近い短い音になります。"
+    },
+    {
+     "span": "and it",
+     "type": "weak-form",
+     "ipa": "/ən‿ɪt/",
+     "noteJa": "and は弱形になり、/d/ が落ちて it につながり、「アンドイット」ではなく「アニット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "male",
+   "text": "No, thank you. I'll be careful and lock it every time.",
+   "translationJa": "いいえ、結構です。気をつけて、毎回鍵をかけます。",
+   "chunks": [
+    "No, thank you.",
+    "I'll be careful",
+    "and lock it every time."
+   ],
+   "linking": [
+    {
+     "span": "and lock",
+     "type": "weak-form",
+     "ipa": "/ən lɑk/",
+     "noteJa": "and は子音の前で弱形になり、「アンド」ではなく「アン」のように聞こえます。"
+    },
+    {
+     "span": "lock it",
+     "type": "linking",
+     "ipa": "/lɑk‿ɪt/",
+     "noteJa": "lock の語尾の /k/ が次の it につながって「ロック イット」ではなく「ロキット」に近く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "speaker": "female",
+   "text": "Great. Here is your key, and enjoy your day!",
+   "translationJa": "かしこまりました。こちらが鍵です。良い一日を!",
+   "chunks": [
+    "Great.",
+    "Here is your key,",
+    "and enjoy your day!"
+   ],
+   "linking": [
+    {
+     "span": "Here is",
+     "type": "linking",
+     "ipa": "/hɪr‿ɪz/",
+     "noteJa": "here の語尾の /r/ が次の is につながって「ヒアイズ」ではなく「ヒアリズ」のように聞こえます。"
+    },
+    {
+     "span": "and enjoy",
+     "type": "weak-form",
+     "ipa": "/ən ɪnˈdʒɔɪ/",
+     "noteJa": "and は母音の前で弱形になり、「アンド」ではなく「アン」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

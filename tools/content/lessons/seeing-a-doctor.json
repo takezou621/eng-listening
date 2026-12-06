@@ -1,0 +1,240 @@
+{
+ "id": "seeing-a-doctor",
+ "title": "Seeing a Doctor",
+ "titleJa": "診察を受ける",
+ "type": "conversation",
+ "level": "intermediate",
+ "category": "medical",
+ "speakerNames": {
+  "female": "Dr. Lee",
+  "male": "Tom"
+ },
+ "lines": [
+  {
+   "index": 1,
+   "speaker": "female",
+   "text": "Good morning. What brings you in today?",
+   "translationJa": "おはようございます。今日はどうなさったんですか。",
+   "chunks": [
+    "Good morning.",
+    "What brings you in today?"
+   ],
+   "linking": [
+    {
+     "span": "Good morning",
+     "type": "assimilation",
+     "ipa": "/ɡʊb ˈmɔrnɪŋ/",
+     "noteJa": "good の語尾の /d/ が次の /m/ (両唇音) に引きずられて /b/ に変わり、「グッブモーニング」のように聞こえます。"
+    },
+    {
+     "span": "What brings",
+     "type": "assimilation",
+     "ipa": "/wʌp brɪŋz/",
+     "noteJa": "what の語尾の /t/ が次の両唇音 /b/ に同化して /p/ に変わり、「ワットブリングス」ではなく「ワップブリングス」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "text": "I've had a bad pain in my stomach since Monday.",
+   "translationJa": "月曜日から胃にひどい痛みが続いています。",
+   "chunks": [
+    "I've had a bad pain",
+    "in my stomach",
+    "since Monday."
+   ],
+   "linking": [
+    {
+     "span": "bad pain",
+     "type": "assimilation",
+     "ipa": "/bæb peɪn/",
+     "noteJa": "bad の語尾の /d/ が次の /p/ の影響で両唇音の /b/ になり、「バブペイン」のように聞こえます。"
+    },
+    {
+     "span": "in my",
+     "type": "assimilation",
+     "ipa": "/ɪm maɪ/",
+     "noteJa": "in の語尾の /n/ が次の /m/ に合わせて /m/ に変わり、「インマイ」ではなく「イムマイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "text": "I see. Does it hurt when I press on your stomach?",
+   "translationJa": "そうですね。お腹を押さえたときに痛みますか。",
+   "chunks": [
+    "I see.",
+    "Does it hurt",
+    "when I press on your stomach?"
+   ],
+   "linking": [
+    {
+     "span": "press on",
+     "type": "linking",
+     "ipa": "/prɛs‿ɑn/",
+     "noteJa": "press の語尾の /s/ が次の on につながって「プレッソン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "text": "Yes, it hurts right there. I took two pills, but they didn't help.",
+   "translationJa": "はい、そこが痛いです。薬を飲みましたが、効きませんでした。",
+   "chunks": [
+    "Yes, it hurts right there.",
+    "I took two pills,",
+    "but they didn't help."
+   ],
+   "linking": [
+    {
+     "span": "but they",
+     "type": "elision",
+     "ipa": "/bʌ ðeɪ/",
+     "noteJa": "but の語尾の /t/ が歯音 /ð/ の前で落ち、「バッゼイ」ではなく「バゼイ」のように聞こえます。"
+    },
+    {
+     "span": "didn't help",
+     "type": "elision",
+     "ipa": "/ˈdɪdn hɛlp/",
+     "noteJa": "didn't の語尾の /t/ が次の /h/ の前で落ち、「ディドゥントヘルプ」ではなく「ディドゥンヘルプ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "text": "I can give you some medicine for it. It works well for stomach pain.",
+   "translationJa": "お薬をお出しします。胃の痛みにはよく効きます。",
+   "chunks": [
+    "I can give you some medicine for it.",
+    "It works well for stomach pain."
+   ],
+   "linking": [
+    {
+     "span": "can give",
+     "type": "assimilation",
+     "ipa": "/kəŋ ɡɪv/",
+     "noteJa": "can の語尾の /n/ が次の軟口蓋音 /g/ に合わせて /ŋ/ に変わり、「キャンギブ」ではなく「カンギヴ」に近く鼻に抜けるように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "text": "How many times a day should I take it?",
+   "translationJa": "1 日に何回飲めばいいですか。",
+   "chunks": [
+    "How many times a day",
+    "should I take it?"
+   ],
+   "linking": [
+    {
+     "span": "times a",
+     "type": "linking",
+     "ipa": "/taɪmz‿ə/",
+     "noteJa": "times の語尾の /z/ が次の a につながって「タイムザ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "text": "Take one pill after each meal, so three pills a day.",
+   "translationJa": "毎食後に 1 錠、つまり 1 日に 3 錠です。",
+   "chunks": [
+    "Take one pill after each meal,",
+    "so three pills a day."
+   ],
+   "linking": [
+    {
+     "span": "one pill",
+     "type": "assimilation",
+     "ipa": "/wʌm pɪl/",
+     "noteJa": "one の語尾の /n/ が次の /p/ (両唇音) に合わせて /m/ に変わり、「ワンピル」ではなく「ワムピル」のように聞こえます。"
+    },
+    {
+     "span": "pills a",
+     "type": "linking",
+     "ipa": "/pɪlz‿ə/",
+     "noteJa": "pills の語尾の /z/ が次の a とつながって「ピルザ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "text": "Should I come back in ten days if it still hurts?",
+   "translationJa": "まだ痛かったら、10 日後にまた来たほうがいいですか。",
+   "chunks": [
+    "Should I come back in ten days",
+    "if it still hurts?"
+   ],
+   "linking": [
+    {
+     "span": "Should I",
+     "type": "linking",
+     "ipa": "/ʃʊd‿aɪ/",
+     "noteJa": "should の語尾の /d/ が次の I につながって「シュダイ」のように聞こえます。"
+    },
+    {
+     "span": "if it",
+     "type": "linking",
+     "ipa": "/ɪf‿ɪt/",
+     "noteJa": "if の語尾の /f/ が次の it につながって「イフィット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "text": "Yes, please book an appointment in ten days. And call us sooner if the pain gets worse.",
+   "translationJa": "はい、10 日後に予約を取ってください。痛みが強くなったら、早めに電話してください。",
+   "chunks": [
+    "Yes, please book an appointment in ten days.",
+    "And call us sooner",
+    "if the pain gets worse."
+   ],
+   "linking": [
+    {
+     "span": "call us",
+     "type": "linking",
+     "ipa": "/kɔːl‿ʌs/",
+     "noteJa": "call の語尾の /l/ が次の us につながって「コーラス」のように聞こえます。"
+    },
+    {
+     "span": "pain gets",
+     "type": "assimilation",
+     "ipa": "/peɪŋ ɡɛts/",
+     "noteJa": "pain の語尾の /n/ が次の軟口蓋音 /ɡ/ に同化して /ŋ/ に変わり、「ペインゲッツ」ではなく鼻に抜ける「ペイングゲッツ」に近く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "male",
+   "text": "Thank you, Doctor. That sounds like a good plan to me.",
+   "translationJa": "ありがとうございます、先生。いい計画だと思います。",
+   "chunks": [
+    "Thank you, Doctor.",
+    "That sounds like a good plan to me."
+   ],
+   "linking": [
+    {
+     "span": "like a",
+     "type": "linking",
+     "ipa": "/laɪk‿ə/",
+     "noteJa": "like の語尾の /k/ が次の a につながって「ライカ」のように聞こえます。"
+    },
+    {
+     "span": "good plan",
+     "type": "assimilation",
+     "ipa": "/ɡʊb plæn/",
+     "noteJa": "good の語尾の /d/ が次の /p/ の影響で /b/ になり、「グッドプラン」ではなく「グッブプラン」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

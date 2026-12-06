@@ -1,0 +1,956 @@
+{
+ "id": "seeing-a-doctor",
+ "title": "Seeing a Doctor",
+ "titleJa": "診察を受ける",
+ "type": "conversation",
+ "level": "intermediate",
+ "category": "medical",
+ "audio": "audio.m4a",
+ "durationSec": 39.058,
+ "speakerNames": {
+  "female": "Dr. Lee",
+  "male": "Tom"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-06T00:56:21Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "female",
+   "startSec": 0.0,
+   "endSec": 2.57,
+   "text": "Good morning. What brings you in today?",
+   "translationJa": "おはようございます。今日はどうなさったんですか。",
+   "chunks": [
+    {
+     "text": "Good morning.",
+     "startSec": 0.0,
+     "endSec": 0.54
+    },
+    {
+     "text": "What brings you in today?",
+     "startSec": 0.9,
+     "endSec": 2.06
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 0.0,
+     "endSec": 0.18
+    },
+    {
+     "text": "morning.",
+     "startSec": 0.18,
+     "endSec": 0.54
+    },
+    {
+     "text": "What",
+     "startSec": 0.9,
+     "endSec": 1.1
+    },
+    {
+     "text": "brings",
+     "startSec": 1.1,
+     "endSec": 1.34
+    },
+    {
+     "text": "you",
+     "startSec": 1.34,
+     "endSec": 1.6
+    },
+    {
+     "text": "in",
+     "startSec": 1.6,
+     "endSec": 1.74
+    },
+    {
+     "text": "today?",
+     "startSec": 1.74,
+     "endSec": 2.06
+    }
+   ],
+   "linking": [
+    {
+     "span": "Good morning",
+     "type": "assimilation",
+     "ipa": "/ɡʊb ˈmɔrnɪŋ/",
+     "noteJa": "good の語尾の /d/ が次の /m/ (両唇音) に引きずられて /b/ に変わり、「グッブモーニング」のように聞こえます。"
+    },
+    {
+     "span": "What brings",
+     "type": "assimilation",
+     "ipa": "/wʌp brɪŋz/",
+     "noteJa": "what の語尾の /t/ が次の両唇音 /b/ に同化して /p/ に変わり、「ワットブリングス」ではなく「ワップブリングス」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "male",
+   "startSec": 3.07,
+   "endSec": 5.839,
+   "text": "I've had a bad pain in my stomach since Monday.",
+   "translationJa": "月曜日から胃にひどい痛みが続いています。",
+   "chunks": [
+    {
+     "text": "I've had a bad pain",
+     "startSec": 3.07,
+     "endSec": 3.87
+    },
+    {
+     "text": "in my stomach",
+     "startSec": 3.87,
+     "endSec": 4.45
+    },
+    {
+     "text": "since Monday.",
+     "startSec": 4.45,
+     "endSec": 5.27
+    }
+   ],
+   "words": [
+    {
+     "text": "I've",
+     "startSec": 3.07,
+     "endSec": 3.21
+    },
+    {
+     "text": "had",
+     "startSec": 3.21,
+     "endSec": 3.29
+    },
+    {
+     "text": "a",
+     "startSec": 3.29,
+     "endSec": 3.39
+    },
+    {
+     "text": "bad",
+     "startSec": 3.39,
+     "endSec": 3.59
+    },
+    {
+     "text": "pain",
+     "startSec": 3.59,
+     "endSec": 3.87
+    },
+    {
+     "text": "in",
+     "startSec": 3.87,
+     "endSec": 4.05
+    },
+    {
+     "text": "my",
+     "startSec": 4.05,
+     "endSec": 4.17
+    },
+    {
+     "text": "stomach",
+     "startSec": 4.17,
+     "endSec": 4.45
+    },
+    {
+     "text": "since",
+     "startSec": 4.45,
+     "endSec": 4.85
+    },
+    {
+     "text": "Monday.",
+     "startSec": 4.85,
+     "endSec": 5.27
+    }
+   ],
+   "linking": [
+    {
+     "span": "bad pain",
+     "type": "assimilation",
+     "ipa": "/bæb peɪn/",
+     "noteJa": "bad の語尾の /d/ が次の /p/ の影響で両唇音の /b/ になり、「バブペイン」のように聞こえます。"
+    },
+    {
+     "span": "in my",
+     "type": "assimilation",
+     "ipa": "/ɪm maɪ/",
+     "noteJa": "in の語尾の /n/ が次の /m/ に合わせて /m/ に変わり、「インマイ」ではなく「イムマイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "startSec": 6.339,
+   "endSec": 9.449,
+   "text": "I see. Does it hurt when I press on your stomach?",
+   "translationJa": "そうですね。お腹を押さえたときに痛みますか。",
+   "chunks": [
+    {
+     "text": "I see.",
+     "startSec": 6.339,
+     "endSec": 6.739
+    },
+    {
+     "text": "Does it hurt",
+     "startSec": 7.159,
+     "endSec": 7.619
+    },
+    {
+     "text": "when I press on your stomach?",
+     "startSec": 7.619,
+     "endSec": 8.819
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 6.339,
+     "endSec": 6.459
+    },
+    {
+     "text": "see.",
+     "startSec": 6.459,
+     "endSec": 6.739
+    },
+    {
+     "text": "Does",
+     "startSec": 7.159,
+     "endSec": 7.299
+    },
+    {
+     "text": "it",
+     "startSec": 7.299,
+     "endSec": 7.439
+    },
+    {
+     "text": "hurt",
+     "startSec": 7.439,
+     "endSec": 7.619
+    },
+    {
+     "text": "when",
+     "startSec": 7.619,
+     "endSec": 7.859
+    },
+    {
+     "text": "I",
+     "startSec": 7.859,
+     "endSec": 7.979
+    },
+    {
+     "text": "press",
+     "startSec": 7.979,
+     "endSec": 8.199
+    },
+    {
+     "text": "on",
+     "startSec": 8.199,
+     "endSec": 8.419
+    },
+    {
+     "text": "your",
+     "startSec": 8.419,
+     "endSec": 8.519
+    },
+    {
+     "text": "stomach?",
+     "startSec": 8.519,
+     "endSec": 8.819
+    }
+   ],
+   "linking": [
+    {
+     "span": "press on",
+     "type": "linking",
+     "ipa": "/prɛs‿ɑn/",
+     "noteJa": "press の語尾の /s/ が次の on につながって「プレッソン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "startSec": 9.949,
+   "endSec": 14.103,
+   "text": "Yes, it hurts right there. I took two pills, but they didn't help.",
+   "translationJa": "はい、そこが痛いです。薬を飲みましたが、効きませんでした。",
+   "chunks": [
+    {
+     "text": "Yes, it hurts right there.",
+     "startSec": 9.949,
+     "endSec": 11.269
+    },
+    {
+     "text": "I took two pills,",
+     "startSec": 11.709,
+     "endSec": 12.609
+    },
+    {
+     "text": "but they didn't help.",
+     "startSec": 12.909,
+     "endSec": 13.589
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 9.949,
+     "endSec": 10.169
+    },
+    {
+     "text": "it",
+     "startSec": 10.409,
+     "endSec": 10.509
+    },
+    {
+     "text": "hurts",
+     "startSec": 10.509,
+     "endSec": 10.689
+    },
+    {
+     "text": "right",
+     "startSec": 10.689,
+     "endSec": 10.989
+    },
+    {
+     "text": "there.",
+     "startSec": 10.989,
+     "endSec": 11.269
+    },
+    {
+     "text": "I",
+     "startSec": 11.709,
+     "endSec": 11.809
+    },
+    {
+     "text": "took",
+     "startSec": 11.809,
+     "endSec": 11.989
+    },
+    {
+     "text": "two",
+     "startSec": 11.989,
+     "endSec": 12.209
+    },
+    {
+     "text": "pills,",
+     "startSec": 12.209,
+     "endSec": 12.609
+    },
+    {
+     "text": "but",
+     "startSec": 12.909,
+     "endSec": 12.989
+    },
+    {
+     "text": "they",
+     "startSec": 12.989,
+     "endSec": 13.109
+    },
+    {
+     "text": "didn't",
+     "startSec": 13.109,
+     "endSec": 13.369
+    },
+    {
+     "text": "help.",
+     "startSec": 13.369,
+     "endSec": 13.589
+    }
+   ],
+   "linking": [
+    {
+     "span": "but they",
+     "type": "elision",
+     "ipa": "/bʌ ðeɪ/",
+     "noteJa": "but の語尾の /t/ が歯音 /ð/ の前で落ち、「バッゼイ」ではなく「バゼイ」のように聞こえます。"
+    },
+    {
+     "span": "didn't help",
+     "type": "elision",
+     "ipa": "/ˈdɪdn hɛlp/",
+     "noteJa": "didn't の語尾の /t/ が次の /h/ の前で落ち、「ディドゥントヘルプ」ではなく「ディドゥンヘルプ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "startSec": 14.603,
+   "endSec": 18.706,
+   "text": "I can give you some medicine for it. It works well for stomach pain.",
+   "translationJa": "お薬をお出しします。胃の痛みにはよく効きます。",
+   "chunks": [
+    {
+     "text": "I can give you some medicine for it.",
+     "startSec": 14.603,
+     "endSec": 16.203
+    },
+    {
+     "text": "It works well for stomach pain.",
+     "startSec": 16.663,
+     "endSec": 18.103
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 14.603,
+     "endSec": 14.683
+    },
+    {
+     "text": "can",
+     "startSec": 14.683,
+     "endSec": 14.843
+    },
+    {
+     "text": "give",
+     "startSec": 14.843,
+     "endSec": 15.023
+    },
+    {
+     "text": "you",
+     "startSec": 15.023,
+     "endSec": 15.183
+    },
+    {
+     "text": "some",
+     "startSec": 15.183,
+     "endSec": 15.323
+    },
+    {
+     "text": "medicine",
+     "startSec": 15.323,
+     "endSec": 15.583
+    },
+    {
+     "text": "for",
+     "startSec": 15.583,
+     "endSec": 16.003
+    },
+    {
+     "text": "it.",
+     "startSec": 16.003,
+     "endSec": 16.203
+    },
+    {
+     "text": "It",
+     "startSec": 16.663,
+     "endSec": 16.763
+    },
+    {
+     "text": "works",
+     "startSec": 16.763,
+     "endSec": 16.943
+    },
+    {
+     "text": "well",
+     "startSec": 16.943,
+     "endSec": 17.243
+    },
+    {
+     "text": "for",
+     "startSec": 17.243,
+     "endSec": 17.483
+    },
+    {
+     "text": "stomach",
+     "startSec": 17.483,
+     "endSec": 17.763
+    },
+    {
+     "text": "pain.",
+     "startSec": 17.763,
+     "endSec": 18.103
+    }
+   ],
+   "linking": [
+    {
+     "span": "can give",
+     "type": "assimilation",
+     "ipa": "/kəŋ ɡɪv/",
+     "noteJa": "can の語尾の /n/ が次の軟口蓋音 /g/ に合わせて /ŋ/ に変わり、「キャンギブ」ではなく「カンギヴ」に近く鼻に抜けるように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "startSec": 19.206,
+   "endSec": 21.221,
+   "text": "How many times a day should I take it?",
+   "translationJa": "1 日に何回飲めばいいですか。",
+   "chunks": [
+    {
+     "text": "How many times a day",
+     "startSec": 19.206,
+     "endSec": 20.066
+    },
+    {
+     "text": "should I take it?",
+     "startSec": 20.066,
+     "endSec": 20.786
+    }
+   ],
+   "words": [
+    {
+     "text": "How",
+     "startSec": 19.206,
+     "endSec": 19.326
+    },
+    {
+     "text": "many",
+     "startSec": 19.326,
+     "endSec": 19.426
+    },
+    {
+     "text": "times",
+     "startSec": 19.426,
+     "endSec": 19.746
+    },
+    {
+     "text": "a",
+     "startSec": 19.746,
+     "endSec": 19.926
+    },
+    {
+     "text": "day",
+     "startSec": 19.926,
+     "endSec": 20.066
+    },
+    {
+     "text": "should",
+     "startSec": 20.066,
+     "endSec": 20.286
+    },
+    {
+     "text": "I",
+     "startSec": 20.286,
+     "endSec": 20.406
+    },
+    {
+     "text": "take",
+     "startSec": 20.406,
+     "endSec": 20.586
+    },
+    {
+     "text": "it?",
+     "startSec": 20.586,
+     "endSec": 20.786
+    }
+   ],
+   "linking": [
+    {
+     "span": "times a",
+     "type": "linking",
+     "ipa": "/taɪmz‿ə/",
+     "noteJa": "times の語尾の /z/ が次の a につながって「タイムザ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "startSec": 21.721,
+   "endSec": 25.705,
+   "text": "Take one pill after each meal, so three pills a day.",
+   "translationJa": "毎食後に 1 錠、つまり 1 日に 3 錠です。",
+   "chunks": [
+    {
+     "text": "Take one pill after each meal,",
+     "startSec": 21.721,
+     "endSec": 23.341
+    },
+    {
+     "text": "so three pills a day.",
+     "startSec": 23.721,
+     "endSec": 24.841
+    }
+   ],
+   "words": [
+    {
+     "text": "Take",
+     "startSec": 21.721,
+     "endSec": 21.921
+    },
+    {
+     "text": "one",
+     "startSec": 21.921,
+     "endSec": 22.161
+    },
+    {
+     "text": "pill",
+     "startSec": 22.161,
+     "endSec": 22.421
+    },
+    {
+     "text": "after",
+     "startSec": 22.421,
+     "endSec": 22.781
+    },
+    {
+     "text": "each",
+     "startSec": 22.781,
+     "endSec": 23.041
+    },
+    {
+     "text": "meal,",
+     "startSec": 23.041,
+     "endSec": 23.341
+    },
+    {
+     "text": "so",
+     "startSec": 23.721,
+     "endSec": 23.881
+    },
+    {
+     "text": "three",
+     "startSec": 23.881,
+     "endSec": 24.161
+    },
+    {
+     "text": "pills",
+     "startSec": 24.161,
+     "endSec": 24.441
+    },
+    {
+     "text": "a",
+     "startSec": 24.441,
+     "endSec": 24.661
+    },
+    {
+     "text": "day.",
+     "startSec": 24.661,
+     "endSec": 24.841
+    }
+   ],
+   "linking": [
+    {
+     "span": "one pill",
+     "type": "assimilation",
+     "ipa": "/wʌm pɪl/",
+     "noteJa": "one の語尾の /n/ が次の /p/ (両唇音) に合わせて /m/ に変わり、「ワンピル」ではなく「ワムピル」のように聞こえます。"
+    },
+    {
+     "span": "pills a",
+     "type": "linking",
+     "ipa": "/pɪlz‿ə/",
+     "noteJa": "pills の語尾の /z/ が次の a とつながって「ピルザ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "startSec": 26.205,
+   "endSec": 28.902,
+   "text": "Should I come back in ten days if it still hurts?",
+   "translationJa": "まだ痛かったら、10 日後にまた来たほうがいいですか。",
+   "chunks": [
+    {
+     "text": "Should I come back in ten days",
+     "startSec": 26.205,
+     "endSec": 27.445
+    },
+    {
+     "text": "if it still hurts?",
+     "startSec": 27.445,
+     "endSec": 28.285
+    }
+   ],
+   "words": [
+    {
+     "text": "Should",
+     "startSec": 26.205,
+     "endSec": 26.345
+    },
+    {
+     "text": "I",
+     "startSec": 26.345,
+     "endSec": 26.465
+    },
+    {
+     "text": "come",
+     "startSec": 26.465,
+     "endSec": 26.605
+    },
+    {
+     "text": "back",
+     "startSec": 26.605,
+     "endSec": 26.785
+    },
+    {
+     "text": "in",
+     "startSec": 26.785,
+     "endSec": 26.945
+    },
+    {
+     "text": "ten",
+     "startSec": 26.945,
+     "endSec": 27.145
+    },
+    {
+     "text": "days",
+     "startSec": 27.145,
+     "endSec": 27.445
+    },
+    {
+     "text": "if",
+     "startSec": 27.445,
+     "endSec": 27.685
+    },
+    {
+     "text": "it",
+     "startSec": 27.685,
+     "endSec": 27.765
+    },
+    {
+     "text": "still",
+     "startSec": 27.765,
+     "endSec": 28.005
+    },
+    {
+     "text": "hurts?",
+     "startSec": 28.005,
+     "endSec": 28.285
+    }
+   ],
+   "linking": [
+    {
+     "span": "Should I",
+     "type": "linking",
+     "ipa": "/ʃʊd‿aɪ/",
+     "noteJa": "should の語尾の /d/ が次の I につながって「シュダイ」のように聞こえます。"
+    },
+    {
+     "span": "if it",
+     "type": "linking",
+     "ipa": "/ɪf‿ɪt/",
+     "noteJa": "if の語尾の /f/ が次の it につながって「イフィット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "startSec": 29.402,
+   "endSec": 35.276,
+   "text": "Yes, please book an appointment in ten days. And call us sooner if the pain gets worse.",
+   "translationJa": "はい、10 日後に予約を取ってください。痛みが強くなったら、早めに電話してください。",
+   "chunks": [
+    {
+     "text": "Yes, please book an appointment in ten days.",
+     "startSec": 29.402,
+     "endSec": 32.022
+    },
+    {
+     "text": "And call us sooner",
+     "startSec": 32.642,
+     "endSec": 33.402
+    },
+    {
+     "text": "if the pain gets worse.",
+     "startSec": 33.402,
+     "endSec": 34.622
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 29.402,
+     "endSec": 29.662
+    },
+    {
+     "text": "please",
+     "startSec": 30.062,
+     "endSec": 30.322
+    },
+    {
+     "text": "book",
+     "startSec": 30.322,
+     "endSec": 30.582
+    },
+    {
+     "text": "an",
+     "startSec": 30.582,
+     "endSec": 30.742
+    },
+    {
+     "text": "appointment",
+     "startSec": 30.742,
+     "endSec": 30.902
+    },
+    {
+     "text": "in",
+     "startSec": 30.902,
+     "endSec": 31.462
+    },
+    {
+     "text": "ten",
+     "startSec": 31.462,
+     "endSec": 31.682
+    },
+    {
+     "text": "days.",
+     "startSec": 31.682,
+     "endSec": 32.022
+    },
+    {
+     "text": "And",
+     "startSec": 32.642,
+     "endSec": 32.762
+    },
+    {
+     "text": "call",
+     "startSec": 32.762,
+     "endSec": 32.982
+    },
+    {
+     "text": "us",
+     "startSec": 32.982,
+     "endSec": 33.162
+    },
+    {
+     "text": "sooner",
+     "startSec": 33.162,
+     "endSec": 33.402
+    },
+    {
+     "text": "if",
+     "startSec": 33.402,
+     "endSec": 33.722
+    },
+    {
+     "text": "the",
+     "startSec": 33.722,
+     "endSec": 33.822
+    },
+    {
+     "text": "pain",
+     "startSec": 33.822,
+     "endSec": 34.002
+    },
+    {
+     "text": "gets",
+     "startSec": 34.002,
+     "endSec": 34.282
+    },
+    {
+     "text": "worse.",
+     "startSec": 34.282,
+     "endSec": 34.622
+    }
+   ],
+   "linking": [
+    {
+     "span": "call us",
+     "type": "linking",
+     "ipa": "/kɔːl‿ʌs/",
+     "noteJa": "call の語尾の /l/ が次の us につながって「コーラス」のように聞こえます。"
+    },
+    {
+     "span": "pain gets",
+     "type": "assimilation",
+     "ipa": "/peɪŋ ɡɛts/",
+     "noteJa": "pain の語尾の /n/ が次の軟口蓋音 /ɡ/ に同化して /ŋ/ に変わり、「ペインゲッツ」ではなく鼻に抜ける「ペイングゲッツ」に近く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "startSec": 35.776,
+   "endSec": 39.058,
+   "text": "Thank you, Doctor. That sounds like a good plan to me.",
+   "translationJa": "ありがとうございます、先生。いい計画だと思います。",
+   "chunks": [
+    {
+     "text": "Thank you, Doctor.",
+     "startSec": 35.776,
+     "endSec": 36.636
+    },
+    {
+     "text": "That sounds like a good plan to me.",
+     "startSec": 37.056,
+     "endSec": 38.556
+    }
+   ],
+   "words": [
+    {
+     "text": "Thank",
+     "startSec": 35.776,
+     "endSec": 35.916
+    },
+    {
+     "text": "you,",
+     "startSec": 35.916,
+     "endSec": 36.096
+    },
+    {
+     "text": "Doctor.",
+     "startSec": 36.296,
+     "endSec": 36.636
+    },
+    {
+     "text": "That",
+     "startSec": 37.056,
+     "endSec": 37.156
+    },
+    {
+     "text": "sounds",
+     "startSec": 37.156,
+     "endSec": 37.356
+    },
+    {
+     "text": "like",
+     "startSec": 37.356,
+     "endSec": 37.676
+    },
+    {
+     "text": "a",
+     "startSec": 37.676,
+     "endSec": 37.776
+    },
+    {
+     "text": "good",
+     "startSec": 37.776,
+     "endSec": 37.956
+    },
+    {
+     "text": "plan",
+     "startSec": 37.956,
+     "endSec": 38.176
+    },
+    {
+     "text": "to",
+     "startSec": 38.176,
+     "endSec": 38.416
+    },
+    {
+     "text": "me.",
+     "startSec": 38.416,
+     "endSec": 38.556
+    }
+   ],
+   "linking": [
+    {
+     "span": "like a",
+     "type": "linking",
+     "ipa": "/laɪk‿ə/",
+     "noteJa": "like の語尾の /k/ が次の a につながって「ライカ」のように聞こえます。"
+    },
+    {
+     "span": "good plan",
+     "type": "assimilation",
+     "ipa": "/ɡʊb plæn/",
+     "noteJa": "good の語尾の /d/ が次の /p/ の影響で /b/ になり、「グッドプラン」ではなく「グッブプラン」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

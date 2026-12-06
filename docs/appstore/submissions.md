@@ -2,6 +2,44 @@
 
 ミミトレ (App ID 6837503600) の審査提出記録。run ID・時刻・ゲート結果を残す。
 
+## v1.22 (build 34) — 2026-12-06 (希少音変化レッスン拡充・第 2 波 #104 + v1.21 承認記録)
+
+- 継続セッション開始: 2026-12-06 09:50 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 提出後の申請記録 PR で記入**
+  (所要 **提出後の申請記録 PR で記入**)
+- 内容テーマ: **希少音変化タイプ (同化・侵入・弱形) のレッスン拡充・第 2 波 (#104)** および **v1.21 (build 33) の承認記録転記**。
+  - 新規レッスン 3 本 (`seeing-a-doctor`: 同化 8 件 / `a-day-at-the-beach`: 侵入 11 件 / `renting-a-bicycle`: 弱形 15 件) を既存パイプライン (Google Cloud TTS Neural2 / `configHash = 1b1725b9a69efe25` 不変) で生成し、iPhone 登録表 (`src/features/lesson/registry.ts`) と Apple Watch 同梱資産 (`targets/watch/Lessons/` 36 ファイル、`targets/watch/LocalPlayback.swift`) を全 18 本へ更新した。
+  - 音変化タイプ別の母数 (前後):
+    - `assimilation` (同化): **2 → 3 レッスン** / **7 → 15 注釈** (+8)
+    - `intrusion` (侵入): **3 → 4 レッスン** / **6 → 17 注釈** (+11)
+    - `weak-form` (弱形): **4 → 5 レッスン** / **9 → 24 注釈** (+15)
+  - TTS 使用量 (`tools/content/usage/monthly-2026-12.json`): 2026-12 累計 **1,877 文字 / 34 リクエスト** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 0.21%)。`cafe-ordering` は既存ファイルを維持。
+  - v1.21 (build 33) の承認・公開 (`2026-12-05T18:07:53Z` = `2026-12-06 03:07:53 JST`) を ASC API / iTunes Lookup で確認し、v1.21 節「承認・公開」へ転記した。
+  - アプリバージョンを `src/config/appConfig.json` で `1.21 → 1.22` に更新。権限・課金・計測イベント・ペイウォールの変更は無し。
+
+### 経路の記録
+
+| 手順 | 経路 | 時刻 (JST) | 結果 |
+|---|---|---|---|
+| 実物確認 | iTunes Lookup (jp / us、`Cache-Control: no-cache` + キャッシュバスター付き) + ASC API (`apps/6837503600/appStoreVersions` + build / `reviewSubmissions` + items / `builds?filter[app]=6837503600&sort=-uploadedDate`) + `gh pr view 160` / `gh pr view 161` | 09:53–09:55 | v1.21 = READY_FOR_SALE / reviewSubmission COMPLETE・item APPROVED / Lookup jp・us とも 1.21 @ 2026-12-05T18:07:53Z (= `2026-12-06 03:07:53 JST`)。ASC 最大 build = 33 (VALID) → **1.22 / build 34** (詳細は v1.21 節「承認・公開」) |
+| upload | Mac mini ローカル `bash scripts/release/appstore-upload.sh --version 1.22 --build 34 --upload` (GUI セッション一時 LaunchAgent 経由、マージ後の `origin/main`) | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
+| VALID 確認 | ASC API (`builds?filter[app]=6837503600&filter[version]=34`) | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
+| 暗号申告 | ASC API PATCH (`builds/<build 34 の id>`) | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
+| apply | ローカル `asc-submit run` (`dist/appstore/release-1.22.json`) | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
+| submit | ローカル `asc-submit submit 6837503600 --version 1.22` | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
+| status | ASC API (`apps/6837503600/appStoreVersions?filter[versionString]=1.22` + build / `reviewSubmissions` + items) | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
+
+- **upload 経路**: 運用正本 (`docs/operations.md` §1) の正規経路は GitHub Actions (self-hosted m1 ランナー) だが、同 §5 の既知の運用 (m1 ランナーの codesign 承認未整備に伴う v1.9 以降の実績) により、本版も §1.0.1 の Mac mini ローカル経路を第一候補として使用する。
+- **CI**: PR 向け GitHub Actions ワークフローは無し (App Store ワークフローのみ、self-hosted 専用・ホステッドへは切り替えない)。ローカル `npm run typecheck` / `npm run lint` / `npm run test` (38 件) PASS。
+- **PR**: 版上げ PR → マージ後にこの行を申請記録 PR で確定する。
+- What's New (1.22) = 「・新しいレッスンを3本追加（全18本）。「同化」「侵入」「弱形」といった聞き取りにくい音変化を集中的に練習できます / ・Apple Watchでも新しいレッスンを再生できます」。
+- spec: `dist/appstore/release-1.22.json` (version 1.22 / build 34 / `AFTER_APPROVAL` / `phasedRelease: false`)。`asc-submit validate` で `no issues found`。
+
+### 提出前ゲートの結果
+
+- **追加レッスンの音声・台本・アライメントの整合**: 新規 3 本とも `check_voice_consistency.py` GATE PASS (F0 偏差 ≤ 15% / 話速偏差 ≤ 25%)、`audit_word_timings.py` 新規 3 本とも 0 件、`configHash` は既存 15 本と同一 (`1b1725b9a69efe25`)。`zsh tools/watch-assets/sync_watch_assets.sh` で Watch 同期 36 ファイル (= 18 レッスン × 2)。
+- **Watch ターゲット表示名の確認 (最終バイナリ)** および **最終バイナリ `NS*UsageDescription` 監査** (`docs/operations.md` §1.2): ビルド・アーカイブ生成後に実バイナリを監査し、結果を申請記録 PR へ記入する。
+- Light/Dark (W7)・W8 設問・iPhone Duo: UI レイアウト・設問コンテンツ・画面構成の変更は無いため前版までの確認を踏襲 (ペイウォールのレッスン数表記は `LESSON_CATALOG.length` から自動反映)。
+
 ## v1.21 (build 33) — 2026-12-05 (v1.20 承認記録と公開後計測開始の記録・本体画面変更なし)
 
 - セッション開始: 2026-12-05 14:31 JST (14:31:04) / **審査提出 (WAITING_FOR_REVIEW 確認): 14:58:05 JST** (submit 14:57:38–14:57:51)
@@ -48,6 +86,22 @@
   - 上記 2 件のみ。プラグイン初期文 (`Allow ... to access` / `App needs` / `$(…)`) は **0 件**。同梱 Watch バンドル (`app.app/Watch/watch.app`) は `NS*UsageDescription` 0 件。
   - 監査はアップロード **後**の同一 `.ipa` (`dist/appstore/app.ipa`、37,249,730 B) に対して実施。アップロード前のゲートはスクリプト内の `[4/7]` (生成直後の Info.plist) とアーカイブ再検査 (アーカイブ済み .app) が PASS。
 - Light/Dark (W7)・W8 設問・iPhone Duo: 対象画面の変更なし (設定画面のバージョン表示のみ) のため v1.17 / v1.18 / v1.19 / v1.20 の確認を踏襲。
+
+### 承認・公開 (2026-12-06 09:53 JST 確認)
+
+| 項目 | 値 | 取得元・時刻 |
+|---|---|---|
+| ASC 版状態 | **v1.21 = READY_FOR_SALE** (version `fd50131f-4713-4051-93ef-583e4ed6c1a1`、createdDate `2026-12-04T21:57:14-08:00` = `2026-12-05 14:57:14 JST`) / `appVersionState = READY_FOR_DISTRIBUTION` / `releaseType = AFTER_APPROVAL` | ASC API (`apps/6837503600/appStoreVersions` + build) / 09:55 JST |
+| reviewSubmission | `29b2e0ff-6bde-4d6f-8a36-728057a3451d` (IOS)、submittedDate `2026-12-05T05:57:49.57Z` (= `2026-12-05 14:57:49.570 JST`)、state = **COMPLETE**、item 1 件 (`appStoreVersion`) = **APPROVED** | ASC API (`reviewSubmissions/29b2e0ff-...` + `/items`) / 09:55 JST |
+| 公開日時 | **2026-12-05T18:07:53Z (= 2026-12-06 03:07:53 JST)** / version 1.21 | iTunes Lookup (`id=6837503600`、country=jp / us、`Cache-Control: no-cache` + キャッシュバスター付き)。**2 つとも 1.21 で一致** / 09:53 JST |
+| build | **33** (`VALID`、`usesNonExemptEncryption = false`、id `bc875114-bd7b-4121-95b2-ad1106bb6d0c`、uploadedDate `2026-12-04T21:53:42-08:00` = `2026-12-05 14:53:42 JST`)。ASC の本アプリの最大 build | ASC API (`builds?filter[app]=6837503600&sort=-uploadedDate`) / 09:55 JST |
+| 申請記録 PR | **PR #161 マージ済み** (`aaf6ae2`、mergedAt `2026-12-05T06:04:28Z` = `2026-12-05 15:04:28 JST`、`docs(appstore): v1.21 (build 33) 申請記録を追記`)。版上げ PR #160 マージ済み (`1cd1857`、mergedAt `2026-12-05T05:45:20Z` = `2026-12-05 14:45:20 JST`) | `gh pr view 160` / `gh pr view 161` / 09:54 JST |
+| 所要 | 提出 `2026-12-05 14:57:49 JST` (`submittedDate`) → 公開 `2026-12-06 03:07:53 JST` = **約 12 時間 10 分** (秒単位で 12 時間 10 分 4 秒、ミリ秒込み (`14:57:49.570 JST` 起点) で 12 時間 10 分 3.430 秒。前版 v1.20 は約 9 時間 18 分) | `submittedDate` (ASC API) と公開日時 (Lookup) から算出 |
+| レビュー・評価 | `averageUserRating` 0 / `userRatingCount` 0 | iTunes Lookup (`country=jp`) / 09:53 JST |
+
+### 公開後計測開始の記録
+
+- **判定結論は出さない** (公開当日のため実測なし)。v1.21 公開日時 **2026-12-05T18:07:53Z (= 2026-12-06 03:07:53 JST)** を基準点として記録する。v1.21 は docs のみの版であり、本体画面・挙動・課金・計測イベントの変更は無い。
 
 ## v1.20 (build 32) — 2026-12-05 (v1.19 承認記録と公開後計測開始の記録・本体画面変更なし)
 

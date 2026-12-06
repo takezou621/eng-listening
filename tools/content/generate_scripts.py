@@ -160,6 +160,20 @@ def response_schema() -> dict:
     }
 
 
+def focus_rules(entry: dict) -> str:
+    """計画の focus (type / minCount) をプロンプトの硬い制約として渡す。"""
+    focus = entry.get("focus")
+    if not focus:
+        return ""
+    ftype = focus.get("type")
+    if ftype not in ALLOWED_LINKING_TYPES:
+        raise SystemExit(f"lesson-plan.json: focus.type が不正 ({ftype!r}) id={entry['id']}")
+    return (
+        f"- 音変化注釈の焦点: レッスン全体で type が {ftype} の注釈を必ず {focus['minCount']} 箇所以上含めること。"
+        "現象が実際に起きる語の組にだけその type を付け、起きない語には付けない。\n"
+    )
+
+
 def build_prompt(entry: dict) -> str:
     line_min, line_max = (8, 12) if entry["type"] == "conversation" else (10, 14)
     return (
@@ -174,6 +188,7 @@ def build_prompt(entry: dict) -> str:
         + f"- category: {entry['category']}\n"
         + f"- situation: {entry['situation']}\n"
         + f"- speakers (使ってよい役割): {', '.join(entry['speakers'])}\n"
+        + focus_rules(entry)
         + f"- title/titleJa は次のものをそのまま使う: title=\"{entry['title']}\", "
         + f"titleJa=\"{entry['titleJa']}\"\n"
         + "\nOutput JSON only, following the schema."
@@ -317,6 +332,22 @@ def validate_script(script: dict, entry: dict, voice_roles: set[str]) -> list[st
 
     if total_linking < 6:
         errors.append(f"linking 注釈が不足: {total_linking} < 6")
+
+    # 計画の focus (type / minCount): 焦点タイプの注釈が minCount 未満なら再生成させる
+    focus = entry.get("focus")
+    if focus:
+        ftype = focus.get("type")
+        if ftype not in ALLOWED_LINKING_TYPES:
+            errors.append(f"focus.type が不正: {ftype!r} (id={lesson_id})")
+        else:
+            min_count = int(focus["minCount"])
+            n_focus = sum(
+                1 for ln in lines for lk in (ln.get("linking") or []) if lk.get("type") == ftype
+            )
+            if n_focus < min_count:
+                errors.append(
+                    f"focus タイプ {ftype} の注釈が不足: {n_focus} < {min_count} (id={lesson_id})"
+                )
 
     return errors
 
