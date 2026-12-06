@@ -36,9 +36,9 @@
 
 ### 提出前ゲートの結果
 
-- **追加レッスンの音声・台本・アライメントの整合**: 新規 3 本とも `check_voice_consistency.py` GATE PASS (F0 偏差 ≤ 15% / 話速偏差 ≤ 25%)、`audit_word_timings.py` 新規 3 本とも 0 件、`configHash` は既存 15 本と同一 (`1b1725b9a69efe25`)。`zsh tools/watch-assets/sync_watch_assets.sh` で Watch 同期 36 ファイル (= 18 レッスン × 2)。
+- **追加レッスンの音声・台本・アライメントの整合**: 新規 3 本とも `check_voice_consistency.py` GATE PASS (F0 偏差 ≤ 15% / 話速偏差 ≤ 25%)、`audit_word_timings.py` 新規 3 本とも 0 件、`configHash` は既存 15 本と同一 (`1b1725b9a69efe25`)。全 18 本の `assertValidLesson` および新規 3 本の全 61 注釈に対する `wordLinkMap` トークン境界一致・重複無し検証が PASS。`zsh tools/watch-assets/sync_watch_assets.sh` で Watch 同期 36 ファイル (= 18 レッスン × 2)。
 - **Watch ターゲット表示名の確認 (最終バイナリ)** および **最終バイナリ `NS*UsageDescription` 監査** (`docs/operations.md` §1.2): ビルド・アーカイブ生成後に実バイナリを監査し、結果を申請記録 PR へ記入する。
-- Light/Dark (W7)・W8 設問・iPhone Duo: UI レイアウト・設問コンテンツ・画面構成の変更は無いため前版までの確認を踏襲 (ペイウォールのレッスン数表記は `LESSON_CATALOG.length` から自動反映)。
+- Light/Dark (W7)・W8 設問・iPhone Duo・実機/シミュレータ確認: UI レイアウト・設問コンテンツ・画面構成の変更は無いため前版までの確認を踏襲 (ペイウォールのレッスン数表記は `LESSON_CATALOG.length` から自動反映)。本作業環境の Mac mini はヘッドレスのため GUI シミュレータのスクリーンショット撮影は不可 (`docs/operations.md` §1.1)。新規 3 本は既存プレイヤー/画面構造をそのまま利用するため、スキーマ・`wordLinkMap` 表示照合・音声一貫性・単語アライメント・Watch 同期の機械検証で代替確認した。
 
 ## v1.21 (build 33) — 2026-12-05 (v1.20 承認記録と公開後計測開始の記録・本体画面変更なし)
 

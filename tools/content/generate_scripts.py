@@ -162,9 +162,11 @@ def response_schema() -> dict:
 
 def focus_rules(entry: dict) -> str:
     """計画の focus (type / minCount) をプロンプトの硬い制約として渡す。"""
-    focus = entry.get("focus")
-    if not focus:
+    if "focus" not in entry or entry["focus"] is None:
         return ""
+    focus = entry["focus"]
+    if not isinstance(focus, dict):
+        raise SystemExit(f"lesson-plan.json: focus が不正 ({focus!r}) id={entry['id']}")
     ftype = focus.get("type")
     min_count = focus.get("minCount")
     if (
@@ -347,8 +349,11 @@ def validate_script(script: dict, entry: dict, voice_roles: set[str]) -> list[st
         errors.append(f"linking 注釈が不足: {total_linking} < 6")
 
     # 計画の focus (type / minCount): 焦点タイプの注釈が minCount 未満なら再生成させる
-    focus = entry.get("focus")
-    if focus:
+    if "focus" in entry and entry["focus"] is not None:
+        focus = entry["focus"]
+        if not isinstance(focus, dict):
+            errors.append(f"focus が不正: {focus!r} (id={lesson_id})")
+            return errors
         ftype = focus.get("type")
         min_count = focus.get("minCount")
         if (
