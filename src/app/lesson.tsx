@@ -86,6 +86,7 @@ import {
   getShadowingCounts,
 } from '@/features/player/shadowingStore';
 import { isModelFlowActive, type ModelFlowState } from '@/features/player/completionFlow';
+import { resolveResumeAction } from '@/features/player/lessonResumeCore';
 import { shouldStopModelSegment, shouldWaitForAudioEnd } from '@/features/player/modelSegmentStop';
 import { formatTime } from '@/features/player/shared';
 import {
@@ -1025,7 +1026,9 @@ function LessonPlayerScreen({
       // 初回判定の外で呼ぶ (同日の重複は markLessonCompleted 側で除外される)
       markLessonCompleted(lesson.id);
       // 完了したレッスンに再開位置は不要なので消す (ホームで再開ダイアログを出さない)
-      clearLessonResumePosition(lesson.id);
+      if (resolveResumeAction('finish', completedRef.current) === 'clear') {
+        clearLessonResumePosition(lesson.id);
+      }
       if (!lessonCompletedFiredRef.current) {
         lessonCompletedFiredRef.current = true;
         recordMasteryLessonCompleted(
@@ -1371,8 +1374,12 @@ function LessonPlayerScreen({
   // 再開位置は文が進むたびに保存する (アンマウント時にアプリが殺されても失わないようにする)。
   // 完了後は保存しない (完了処理で clear される)。
   useEffect(() => {
-    if (completedRef.current) return;
-    saveLessonResumePosition(lesson.id, effectivePos);
+    const action = resolveResumeAction('sentence-change', completedRef.current, effectivePos);
+    if (action === 'save') {
+      saveLessonResumePosition(lesson.id, effectivePos);
+    } else if (action === 'clear') {
+      clearLessonResumePosition(lesson.id);
+    }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [effectivePos]);
 
@@ -1387,9 +1394,11 @@ function LessonPlayerScreen({
         ratio < 0.25 ? '0-25' : ratio < 0.5 ? '25-50' : ratio < 0.75 ? '50-75' : '75-99';
       logEvent('lesson_abandoned', { lessonId: lesson.id, progressBucket });
       // 未完了のまま離脱したら、最終再生文位置を保存してホームから再開できるようにする
-      if (effectivePosRef.current >= 1) {
+      // (文 0 / 不正値は「再開位置なし」なので消す)
+      const action = resolveResumeAction('leave', false, effectivePosRef.current);
+      if (action === 'save') {
         saveLessonResumePosition(lesson.id, effectivePosRef.current);
-      } else {
+      } else if (action === 'clear') {
         clearLessonResumePosition(lesson.id);
       }
     };
