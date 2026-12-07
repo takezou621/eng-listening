@@ -2,6 +2,14 @@
 
 ミミトレ (App ID 6837503600) の審査提出記録。run ID・時刻・ゲート結果を残す。
 
+## v1.24 (build 36) — 2026-12-08 (#97 前半「続きから再開」導線のテスト固定 + v1.23 承認記録)
+
+- セッション開始: 2026-12-07 23:51 JST (23:51:42) / **審査提出 (WAITING_FOR_REVIEW 確認): （提出後に追記）**
+- 内容テーマ: **レッスン中断位置の永続化と「続きから再開」導線 (#97 前半) をテストで固定する** および **v1.23 (build 35) の承認記録転記**。
+  - 前提の確認: #97 前半の実装本体 (レッスンごとの最終再生文位置の端末内永続化 `lesson-resume-data.json`、ホーム 3 箇所 (今日の1本 / レッスンカード / カリキュラム) からの「文 N から再開 / 先頭から」選択、レッスン完了時のクリア) は **v1.7 / PR #125 (2026-11-27 マージ) で既に出荷済み**。実施プロンプトの「現状は文インデックス永続化を持たない」は古い情報だった。本版は実装の重複ではなく、**再開挙動を固定するテストが 0 本だった** ことを受け、expo に依存しない純ロジック (`src/features/player/lessonResumeCore.ts`) を切り出して `node --test` で固定した (挙動・文言・計測イベントの変更は無し)。
+  - v1.23 (build 35) の承認・公開 (`2026-12-07T14:41:49Z` = `2026-12-07 23:41:49 JST`) を ASC API / iTunes Lookup で確認し、v1.23 節「承認・公開」へ転記した。
+  - アプリバージョンを `src/config/appConfig.json` で `1.23 → 1.24` に更新。権限・課金・計測イベント・ペイウォール・画面構成の変更は無し。
+
 ## v1.23 (build 35) — 2026-12-07 (希少音変化レッスン拡充・第 3 波 #104 + v1.22 承認記録)
 
 - セッション開始: 2026-12-07 02:33 JST (02:33:33) / **審査提出 (WAITING_FOR_REVIEW 確認): 03:25:21 JST** (submit 03:25:00–03:25:15)
@@ -49,6 +57,22 @@
   - スクリプト内のアップロード前ゲート (`[4/7]` 生成直後の `Info.plist` とアーカイブ済み `.app` の再検査) も PASS。
 - **Light/Dark (W7)・iPhone Duo**: UI レイアウト・テーマ配色・画面構成の変更は無いため、v1.17〜v1.22 と同様に前版までの確認を踏襲 (ペイウォールのレッスン数表記は `LESSON_CATALOG.length` から自動反映)。
 - **設問確認 (W8)**: 初回診断 16 問の変更は無し (前版踏襲)。新規 3 レッスンから生成されるミニクイズ (`src/features/learning/lessonQuiz.ts`) は全 48 注釈の候補 (`buying-a-train-ticket` 16 / `at-the-bank` 17 / `taking-a-cooking-class` 15) を `sentenceToPrompt`・`buildLessonQuiz`・`lessonQuizOptions` で全件検査し、設問文 (`prompt`) への正解漏洩 0 件・選択肢重複 0 件・正解位置の固定なし (4 択分散) を確認済み。
+
+### 承認・公開 (2026-12-07 23:56 JST 確認)
+
+| 項目 | 値 | 取得元・時刻 |
+|---|---|---|
+| ASC 版状態 | **v1.23 = READY_FOR_SALE** (version `ba1db948-0c19-4f92-b0b8-17e931c97f61`、createdDate `2026-12-06T10:24:41-08:00` = `2026-12-07 03:24:41 JST`) / `appVersionState = READY_FOR_DISTRIBUTION` / `releaseType = AFTER_APPROVAL` | ASC API (`apps/6837503600/appStoreVersions?filter[versionString]=1.23`) / 23:56 JST |
+| reviewSubmission | `9f2830a5-a15c-4cc1-a03a-f031d7ec210b` (IOS)、submittedDate `2026-12-06T18:25:13.374Z` (= `2026-12-07 03:25:13.374 JST`)、state = **COMPLETE**、item 1 件 = **APPROVED** | ASC API (`reviewSubmissions/9f2830a5-...` + `/items`) / 23:56 JST |
+| 公開日時 | **2026-12-07T14:41:49Z (= 2026-12-07 23:41:49 JST)** / version 1.23 | iTunes Lookup (`id=6837503600`、country=jp / us、`Cache-Control: no-cache` + キャッシュバスター付き)。**2 つとも 1.23 で一致** / 23:53–23:56 JST |
+| build | **35** (`VALID`、`usesNonExemptEncryption = false`、id `d9f9e1ad-26b6-4b9a-b15c-2edbc5d4e0b8`、uploadedDate `2026-12-06T10:21:28-08:00` = `2026-12-07 03:21:28 JST`)。ASC の本アプリの最大 build | ASC API (`builds?filter[app]=6837503600&sort=-uploadedDate`) / 23:56 JST |
+| 申請記録 PR | **PR #168 マージ済み** (`da282d5`、mergedAt `2026-12-06T18:31:11Z` = `2026-12-07 03:31:11 JST`、`docs(appstore): v1.23 (build 35) 申請記録を追記`)。版上げ PR #167 マージ済み (`5876ad9`、mergedAt `2026-12-06T18:12:31Z` = `2026-12-07 03:12:31 JST`) | `gh pr view 167` / `gh pr view 168` / 23:56 JST |
+| 所要 | 提出 `2026-12-07 03:25:13 JST` (`submittedDate`) → 公開 `2026-12-07 23:41:49 JST` = **約 20 時間 17 分** (前版 v1.22 は約 14 時間 30 分) | `submittedDate` (ASC API) と公開日時 (Lookup) から算出 |
+| レビュー・評価 | `averageUserRating` 0 / `userRatingCount` 0 | iTunes Lookup (`country=jp`) / 23:56 JST |
+
+### 公開後計測開始の記録
+
+- **判定結論は出さない** (公開当日のため実測なし)。v1.23 公開日時 **2026-12-07T14:41:49Z (= 2026-12-07 23:41:49 JST)** を基準点として記録する。v1.23 は新規レッスン 3 本追加の版であり、課金・計測イベント・権限の変更は無い。
 
 ## v1.22 (build 34) — 2026-12-06 (希少音変化レッスン拡充・第 2 波 #104 + v1.21 承認記録)
 

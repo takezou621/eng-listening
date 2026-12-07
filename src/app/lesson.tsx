@@ -86,6 +86,7 @@ import {
   getShadowingCounts,
 } from '@/features/player/shadowingStore';
 import { isModelFlowActive, type ModelFlowState } from '@/features/player/completionFlow';
+import { resumePositionOnLeave } from '@/features/player/lessonResumeCore';
 import { shouldStopModelSegment, shouldWaitForAudioEnd } from '@/features/player/modelSegmentStop';
 import { formatTime } from '@/features/player/shared';
 import {
@@ -1387,8 +1388,10 @@ function LessonPlayerScreen({
         ratio < 0.25 ? '0-25' : ratio < 0.5 ? '25-50' : ratio < 0.75 ? '50-75' : '75-99';
       logEvent('lesson_abandoned', { lessonId: lesson.id, progressBucket });
       // 未完了のまま離脱したら、最終再生文位置を保存してホームから再開できるようにする
-      if (effectivePosRef.current >= 1) {
-        saveLessonResumePosition(lesson.id, effectivePosRef.current);
+      // (文 0 / 不正値は「再開位置なし」なので消す)
+      const resumePos = resumePositionOnLeave(effectivePosRef.current);
+      if (resumePos !== null) {
+        saveLessonResumePosition(lesson.id, resumePos);
       } else {
         clearLessonResumePosition(lesson.id);
       }
