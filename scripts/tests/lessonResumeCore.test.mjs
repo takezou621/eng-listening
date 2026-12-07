@@ -151,12 +151,17 @@ test('未完了時の文進行・離脱: 文 1 以上なら保存、文 0 / 不�
   }
 });
 
-test('lesson.tsx は 3 契約機とも resolveResumeAction の結果で保存 / クリアしている (完了時クリアの呼び出しを外すと落ちる)', () => {
+test('lesson.tsx は 3 契機とも resolveResumeAction の結果で保存 / クリアしている (完了時クリアの呼び出しを外すと落ちる)', () => {
   const src = readFileSync(new URL('../../src/app/lesson.tsx', import.meta.url), 'utf8');
   const finishBlock = src.slice(src.indexOf('if (status.didJustFinish) {'), src.indexOf('if (!lessonCompletedFiredRef.current)'));
   assert.match(finishBlock, /resolveResumeAction\('finish', [^)]*\) === 'clear'\) \{\s*clearLessonResumePosition\(lesson\.id\);/);
-  assert.match(src, /resolveResumeAction\('sentence-change', [^)]*\)/);
-  assert.match(src, /resolveResumeAction\('leave', [^)]*\)/);
+  // 文進行・離脱も、結果に応じて保存 / クリアを分岐している
+  for (const trigger of ['sentence-change', 'leave']) {
+    const call = src.indexOf(`resolveResumeAction('${trigger}'`);
+    const block = src.slice(call, src.indexOf('};', call));
+    assert.ok(call > 0, trigger);
+    assert.match(block, /if \(action === 'save'\) \{\s*saveLessonResumePosition\(lesson\.id, [^)]*\);\s*\} else if \(action === 'clear'\) \{\s*clearLessonResumePosition\(lesson\.id\);/, trigger);
+  }
   // 従来どおり、完了判定より前に保存・クリアを直接呼ぶ残骸は無い
   assert.doesNotMatch(src, /saveLessonResumePosition\(lesson\.id, resumePos\)/);
 });

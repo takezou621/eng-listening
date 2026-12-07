@@ -104,10 +104,9 @@ export type ResumeTrigger =
   | 'sentence-change' // 再生位置が文を進めた (再生中)
   | 'leave' // 未完了のままレッスン画面を離れた
   | 'finish'; // 音声が最後まで再生された (レッスン完了)
-const RESUME_TRIGGERS: readonly ResumeTrigger[] = ['sentence-change', 'leave', 'finish'];
 
 /**
- * 契約機ごとの再開位置の扱い (lesson.tsx はこの結果に従って保存 / クリアする)。
+ * 契機ごとの再開位置の扱い (lesson.tsx はこの結果に従って保存 / クリアする)。
  * - finish: 完了したレッスンに再開位置は不要なので必ず消す (ホームで再開ダイアログを出さない)
  * - sentence-change / leave: 未完了なら最終再生文位置を保存する。文 0 (先頭) は「再開位置なし」
  *   なので消す。完了済み (クイズの「もう一度聞く」等での再再生) は触らない
@@ -120,11 +119,6 @@ export function resolveResumeAction(
   if (trigger === 'finish') return 'clear';
   if (completed) return 'none';
   return resumePositionOnLeave(pos) === null ? 'clear' : 'save';
-}
-
-/** 有効な契機かどうか (lesson.tsx の 3 呼び出し箇所が網羅されているかの確認に使う) */
-export function isResumeTrigger(value: unknown): value is ResumeTrigger {
-  return (RESUME_TRIGGERS as readonly unknown[]).includes(value);
 }
 
 /** ホームからレッスンを開くときの再開選択ダイアログのボタン (Alert 互換の形) */
