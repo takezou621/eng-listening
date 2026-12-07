@@ -4,11 +4,48 @@
 
 ## v1.24 (build 36) — 2026-12-08 (#97 前半「続きから再開」導線のテスト固定 + v1.23 承認記録)
 
-- セッション開始: 2026-12-07 23:51 JST (23:51:42) / **審査提出 (WAITING_FOR_REVIEW 確認): （提出後に追記）**
+- セッション開始: 2026-12-07 23:51 JST (23:51:42) / **審査提出 (WAITING_FOR_REVIEW 確認): 2026-12-08 01:44:34 JST** (submit 01:44:05–01:44:20)
+  (所要 **約 1 時間 53 分**、厳密には 1 時間 52 分 52 秒 — 目標期限 02:51:42 JST より約 1 時間前倒し・3 時間ルール内)
 - 内容テーマ: **レッスン中断位置の永続化と「続きから再開」導線 (#97 前半) をテストで固定する** および **v1.23 (build 35) の承認記録転記**。
   - 前提の確認: #97 前半の実装本体 (レッスンごとの最終再生文位置の端末内永続化 `lesson-resume-data.json`、ホーム 3 箇所 (今日の1本 / レッスンカード / カリキュラム) からの「文 N から再開 / 先頭から」選択、レッスン完了時のクリア) は **v1.7 / PR #125 (2026-11-27 マージ) で既に出荷済み**。実施プロンプトの「現状は文インデックス永続化を持たない」は古い情報だった。本版は実装の重複ではなく、**再開挙動を固定するテストが 0 本だった** ことを受け、expo に依存しない純ロジック (`src/features/player/lessonResumeCore.ts`) を切り出して `node --test` で固定した (挙動・文言・計測イベントの変更は無し)。
   - v1.23 (build 35) の承認・公開 (`2026-12-07T14:41:49Z` = `2026-12-07 23:41:49 JST`) を ASC API / iTunes Lookup で確認し、v1.23 節「承認・公開」へ転記した。
   - アプリバージョンを `src/config/appConfig.json` で `1.23 → 1.24` に更新。権限・課金・計測イベント・ペイウォール・画面構成の変更は無し。
+  - テスト件数: `npm run test` **38 → 67 件** (新規 `scripts/tests/lessonResumeCore.test.mjs` 29 件)。固定した内容: 保存した文位置から再開 (ダイアログ → `?sentence=N+1`) / 完了時クリア後はダイアログなし / 「先頭から」は `sentence` 無し / キャンセルは遷移なし / 保存データ無し時の従来挙動 (直接遷移・計測なし) / 文 0・不正値・不正 JSON の除外 / 上限 50 件 / 読み込み前削除の反映 / 同値再保存の参照不変 / 最小再開位置の境界 / 計測 → ダイアログ → 計測 → 遷移の発火順 / `lesson.tsx` の 3 契機 (文進行・離脱・完了) が `resolveResumeAction` の結果で保存・クリアしていること (ソース検査。完了時クリアを外すと落ちる)。
+  - 実装上の変更は純ロジックの切り出しのみ (`lessonResumeStore.ts` → `lessonResumeCore.ts`、`lesson.tsx` の 3 箇所の分岐を `resolveResumeAction` に委譲)。公開 API・ダイアログ文言・ボタン順・計測イベント名とパラメータは v1.7 から同一 (独立に 2 回の差分レビューで前後等価を確認)。
+
+### 経路の記録
+
+| 手順 | 経路 | 時刻 (JST) | 結果 |
+|---|---|---|---|
+| 実物確認 | iTunes Lookup (jp / us、`Cache-Control: no-cache` + キャッシュバスター付き) + ASC API (`apps/6837503600/appStoreVersions` + `reviewSubmissions` + items / `builds?filter[app]=6837503600&sort=-uploadedDate`) + `gh pr view 167` / `gh pr view 168` | 23:53–23:56 | v1.23 = READY_FOR_SALE / reviewSubmission COMPLETE・item APPROVED / Lookup jp・us とも 1.23 @ 2026-12-07T14:41:49Z (= `2026-12-07 23:41:49 JST`)。ASC 最大 build = 35 (VALID) → **1.24 / build 36** (詳細は v1.23 節「承認・公開」) |
+| release-prep issue | #169 (スコープ・受け入れ条件・前提のずれ (#97 前半は v1.7 で出荷済み) を転記) | 23:55 | 作成 → PR #170 マージでクローズ |
+| PR | PR #170 (実装: omp / glm-5.4 で純ロジック切り出しとテストを起草し、Orchestrator が差分確認・検証・レビュー対応) → **squash マージ `440bd3b`** (`mergedAt = 2026-12-07T15:49:22Z` = `2026-12-08 00:49:22 JST`) | 00:20–00:49 | GitGuardian: PASS / cubic: PASS (最終コミット、指摘 3 スレッドすべて対応) / CodeRabbit: 初回 1 件 (公開型の `onEvent`。対応済み) → 2 回目以降は無料レビュー枠の上限で skipping。独立レビュー (Gemini Neon) 2 回: 挙動等価・マージ可。未解決スレッド 0 件、`mergeStateStatus = CLEAN` を確認してマージ |
+| upload | Mac mini ローカル `bash scripts/release/appstore-upload.sh --version 1.24 --build 36 --upload` (GUI セッション一時 LaunchAgent `com.kawai.el-upload-v124` 経由、worktree `~/dev/el-v1.24-wt`、マージ後の `origin/main` = `440bd3b`、クリーンな derived data から実行) | 00:49:33–00:58:24 (1 回で成功、8 分 51 秒) | **build 36** アップロード成功 (altool `UPLOAD SUCCEEDED with no errors`、Delivery UUID `47e84206-a6cc-4ae5-88e4-110b698322a0`)。アーカイブ検証 OK (`version=1.24 build=36`)。`.ipa` 40,963,918 B (39.1 MB)。用途文字列ゲート `[4/7]`・アーカイブ再検査とも PASS |
+| VALID 確認 | ASC API (`builds?filter[app]=6837503600&filter[version]=36`) | 01:43:31 | **build 36 = VALID** (id `47e84206-a6cc-4ae5-88e4-110b698322a0`、`uploadedDate = 2026-12-07T08:07:06-08:00` = `2026-12-08 01:07:06 JST`)。アップロード完了 (00:58:24) から ASC への登録まで約 9 分、登録から VALID まで約 36 分 (v1.22 / v1.23 はアップロード完了から 4 分以内だったが、Apple 側の処理待ち。`preReleaseVersions` に 1.24 が作成済みであることを 01:14 に確認し、Apple のシステム状況に障害が無いことを確認のうえ待機) |
+| 暗号申告 | ASC API PATCH (`builds/47e84206-a6cc-4ae5-88e4-110b698322a0`) | 01:43:41 | build 36 は `usesNonExemptEncryption` **未設定** (null) → PATCH で `false` を設定し、GET 再取得で `false` を確認 (`docs/operations.md` §1.0.1 手順 7) |
+| apply | ローカル `asc-submit run` (run `20261208-014345-d5f6`、`dist/appstore/release-1.24.json`) | 01:43:45–01:44:01 | version `1.24` 作成 (`3dfc369e-725a-4d8c-aa53-300ca46bbac1`、`PREPARE_FOR_SUBMISSION`、`createdDate = 2026-12-07T08:43:46-08:00` = `2026-12-08 01:43:46 JST`) + build 36 割当 + メタデータ (What's New ja / 説明 / キーワード / サブタイトル / 審査メモ / phased release) 反映 |
+| submit | ローカル `asc-submit submit 6837503600 --version 1.24` | 01:44:05–01:44:20 | **提出成功 (1 回目で通過)** (`version 1.24 submitted for review`)。`reviewSubmission` `fd3dc52e-402e-46c1-9cb9-bcec1cb32f32` (`IOS`) = `WAITING_FOR_REVIEW` (`submittedDate = 2026-12-07T16:44:17.949Z` = `2026-12-08 01:44:17.949 JST`)、item は `appStoreVersion` 1 件 (`READY_FOR_REVIEW`)。サブスク (Premium Annual / Monthly) は IAP 変更なしのため提出対象外 (v1.4〜v1.23 と同じ) |
+| status | ASC API (`appStoreVersions/3dfc369e-...` + build / `reviewSubmissions` + items / `appStoreVersionLocalizations`) | 01:44:34 | **version 1.24 = `WAITING_FOR_REVIEW`** / `appVersionState = WAITING_FOR_REVIEW` / `releaseType = AFTER_APPROVAL` / build = `36` (`VALID`・`usesNonExemptEncryption = false`) / What's New ja 一致を確認 |
+
+- **upload 経路**: 運用正本 (`docs/operations.md` §1) の正規経路は GitHub Actions (self-hosted m1 ランナー) であり、同 §5 の既知の運用 (m1 ランナーの codesign 承認未整備に伴う v1.9 以降の実績) によりランナーが利用できない場合のフォールバックとして §1.0.1 の Mac mini ローカル経路を実行し 1 回で成功。build 36 のコードはマージ後の `origin/main` (`440bd3b`) そのもの。`.env` の RevenueCat キーは設定済み (値は未記録)。LaunchAgent の起動シェルは `/bin/bash` + 明示 PATH (nvm の node / Homebrew)。
+- **CI**: PR 向け GitHub Actions ワークフローは無し (App Store ワークフローのみ、self-hosted 専用・ホステッドへは切り替えない)。ローカル `npm run typecheck` / `npm run lint` (error 0 / warning 0) / `npm run test` (67 件) PASS。
+- What's New (1.24) = 「・新しい機能や画面の変更はありません」(ユーザー向けの機能追加・画面変更が無いため、v1.21 と同じ「機能追加を示唆しない」文面)。
+- spec: `dist/appstore/release-1.24.json` (version 1.24 / build 36 / `AFTER_APPROVAL` / `phasedRelease: false`)。`asc-submit validate` で `no issues found` (review notes 2,782 文字 ≤ 4,000)。
+
+### 提出前ゲートの結果
+
+- **再開導線の挙動固定 (本版の主目的)**: 67 件 PASS。`lessonResumeCore.ts` は expo / React 非依存で Node の型ストリッピングで直接 import できる形にし、純ロジックの全分岐 (パース・マージ・保存・クリア・上限・選択フロー・契機ごとの操作) を固定。`lesson.tsx` の 3 契機が `resolveResumeAction` の結果どおりに保存 / クリアしていることをソース検査で固定 (完了時クリアの呼び出しを外すと落ちることを確認済み)。
+- **最終バイナリ `NS*UsageDescription` 監査** (`docs/operations.md` §1.2、提出した build 36 の `.ipa` (`dist/appstore/app.ipa`、40,963,918 B) を展開し `Payload/` 配下の **全 71 個の `Info.plist`** を走査、`00:58:44 JST`):
+  - `app.app/Info.plist` `NSMicrophoneUsageDescription` =
+    「シャドーイング練習であなたの発音を録音し、この端末の中でお手本の音声と聞き比べるために使用します。録音した音声が外部に送信されることはありません。」
+    — 確定文を維持 (本版は新規権限を要求しない)
+  - `app.app/Info.plist` `NSLocalNetworkUsageDescription` = `"Expo Dev Launcher uses the local network to discover and connect to development servers running on your computer."`
+    — expo-dev-client の既定文 (v1.1〜v1.23 と同一条件、審査通過実績ありの既知の例外)
+  - 上記 2 件のみ。プラグイン初期文 (`Allow ... to access` / `App needs` / `$(…)`) は **0 件**。同梱 Watch バンドル (`app.app/Watch/watch.app`) は `NS*UsageDescription` 0 件。
+  - スクリプト内のアップロード前ゲート (`[4/7]` 生成直後の `Info.plist` とアーカイブ済み `.app` の再検査) も PASS。
+- **Watch ターゲット表示名・同梱資産の確認 (最終バイナリ)**: `app.app/Watch/watch.app/Info.plist` で `CFBundleDisplayName = ミミトレ` / `CFBundleIdentifier = com.takezou.englistening.watchkitapp` / version `1.24` / build `36`、同梱音声 `.m4a` **21 本** (v1.23 と同一) を確認。
+- **Light/Dark (W7)・iPhone Duo**: UI レイアウト・テーマ配色・画面構成・文言の変更は無いため、v1.23 と同様に前版までの確認を踏襲。
+- **設問確認 (W8)**: レッスン・診断設問の変更は無し (前版踏襲)。
 
 ## v1.23 (build 35) — 2026-12-07 (希少音変化レッスン拡充・第 3 波 #104 + v1.22 承認記録)
 
