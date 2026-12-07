@@ -1,6 +1,6 @@
 # 計測マップ: イベント ↔ 発火箇所 ↔ KPI 対応表
 
-最終更新: 2026-12-02（v1.14: 2026-11 月次シート第 2 段を `docs/evidence/monthly/2026-11.md` に反映、D-13 に再確認結果を追記。v1.13: 2026-11 月次シート第 1 段を `docs/evidence/monthly/2026-11.md` に新設、D-13 に再確認結果を追記。v1.12: D-13 に再確認結果を追記。v1.8: v1.1〜v1.7 の学習ループ計測の棚卸し・突合。アプリの挙動・イベントの追加・削除・改名はしていない）
+最終更新: 2026-12-08（v1.24: `lesson_resume_*` の発火箇所を `lessonResumeCore.ts` へ更新 (純ロジック切り出しに伴う参照修正のみ。イベントの追加・削除・改名は無し)。v1.14: 2026-11 月次シート第 2 段を `docs/evidence/monthly/2026-11.md` に反映、D-13 に再確認結果を追記。v1.13: 2026-11 月次シート第 1 段を `docs/evidence/monthly/2026-11.md` に新設、D-13 に再確認結果を追記。v1.12: D-13 に再確認結果を追記。v1.8: v1.1〜v1.7 の学習ループ計測の棚卸し・突合。アプリの挙動・イベントの追加・削除・改名はしていない）
 
 `docs/metrics.md` がイベント定義の正であり、本書はその **実コードとの突合結果** と **KPI の集計定義** をまとめた参照表です。イベントの定義を変えるときは `docs/metrics.md` を先に更新し、本書の対応表も同じ PR で更新します。
 
@@ -41,8 +41,8 @@
 | `lesson_started` | `src/app/lesson.tsx:405` | レッスン画面のマウントごと (再開・続きからも含む。入口の区別なし → D-8) | `lesson_id` | K1 補助 |
 | `lesson_completed` | `src/app/lesson.tsx:980` | 最終文の再生完了時 (セッションごとに 1 回) | `lesson_id`, `seconds` (今回のセッションの累計再生秒を四捨五入) | **K1**、North Star |
 | `lesson_abandoned` | `src/app/lesson.tsx:1216` | 未完了のままレッスン画面をアンマウントしたとき | `lesson_id`, `progress_bucket` (`0-25` / `25-50` / `50-75` / `75-99`) | **K1**、離脱箇所 |
-| `lesson_resume_offered` | `src/features/player/lessonResumeStore.ts:196` | 保存された再開位置があるレッスンをホームから開き、ダイアログを表示したとき | `lesson_id`, `sentence_index` (1 始点) | **K2** 分母 |
-| `lesson_resume_chosen` | `src/features/player/lessonResumeStore.ts:198` | ダイアログで「文 N から再開」/「先頭から」を選んだとき | `lesson_id`, `sentence_index`, `choice` (`resume` / `restart`) | **K2** 分子 |
+| `lesson_resume_offered` | `src/features/player/lessonResumeCore.ts:213` | 保存された再開位置があるレッスンをホームから開き、ダイアログを表示したとき | `lesson_id`, `sentence_index` (1 始点) | **K2** 分母 |
+| `lesson_resume_chosen` | `src/features/player/lessonResumeCore.ts:209` | ダイアログで「文 N から再開」/「先頭から」を選んだとき | `lesson_id`, `sentence_index`, `choice` (`resume` / `restart`) | **K2** 分子 |
 | `lesson_mode_changed` | `src/app/lesson.tsx:848` | モードを切り替えたとき (同じモードへの再タップは除く) | `lesson_id`, `mode` (`listen` / `read` / `speak` / `script`) | 機能利用 |
 | `playback_control` | `src/app/lesson.tsx:621` (speed), `:632` (replay), `:800` `:815` `:827` (jump = 文送り・文戻し), `:862` `:878` (ab_repeat) | 各再生操作ごと | `lesson_id`, `action` | 機能利用 |
 | `linking_note_opened` | `src/app/lesson.tsx:1399`, `:1675`, `:1873` | 音変化解説 (リンキングノート) を開いたとき | `lesson_id`, `sound_change_type` | 差別化機能の利用 |

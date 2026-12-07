@@ -3,6 +3,7 @@
 // ※ .ts を直接 import するため Node 22.18+ / 23.6+ (型ストリッピング既定有効) が必要
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import {
   MAX_RESUME_ENTRIES,
   applyResumeClear,
@@ -13,6 +14,7 @@ import {
   parseResume,
   resolveLessonPath,
   resumePositionOnLeave,
+  resolveResumeAction,
 } from '../../src/features/player/lessonResumeCore.ts';
 
 /** openLessonWithResume を記録するスタブで実行する。pushed / alerts / events は呼ばれた順 */
@@ -20,14 +22,24 @@ function runOpen(resumeAt) {
   const pushed = [];
   const alerts = [];
   const events = [];
+  const trace = [];
   openLessonWithResume({
     lessonId: 'L',
     resumeAt,
-    push: (path) => pushed.push(path),
-    alert: (title, message, buttons, options) => alerts.push({ title, message, buttons, options }),
-    onEvent: (name, params) => events.push({ name, params }),
+    push: (path) => {
+      trace.push('push');
+      pushed.push(path);
+    },
+    alert: (title, message, buttons, options) => {
+      trace.push('alert');
+      alerts.push({ title, message, buttons, options });
+    },
+    onEvent: (name, params) => {
+      trace.push(`event:${name}`);
+      events.push({ name, params });
+    },
   });
-  return { pushed, alerts, events };
+  return { pushed, alerts, events, trace };
 }
 
 const offered = (sentenceIndex) => ({
@@ -45,7 +57,7 @@ test('保存した文位置から再開: ダイアログを 1 回出し、「文
   const saved = applyResumeSave({}, 'L', 5);
   assert.deepEqual(saved.data, { L: 5 });
 
-  const { pushed, alerts, events } = runOpen(saved.data.L);
+  const { pushed, alerts, events, trace } = runOpen(saved.data.L);
   assert.equal(alerts.length, 1);
   assert.ok(alerts[0].message.includes('文 6'));
   // 選択するまでは遷移しない
@@ -58,6 +70,8 @@ test('保存した文位置から再開: ダイアログを 1 回出し、「文
   assert.deepEqual(pushed, ['/lesson?lesson=L&sentence=6']);
   // offered → chosen(resume) の順で届く
   assert.deepEqual(events, [offered(6), chosen(6, 'resume')]);
+  // 計測 → ダイアログ表示、選択の計測 → 遷移、の前後関係 (片方だけが送られない順序入れ替えを検出する)
+  assert.deepEqual(trace, ['event:lesson_resume_offered', 'alert', 'event:lesson_resume_chosen', 'push']);
 });
 
 test('ダイアログの文言・ボタンの順序と style は固定 (キャンセル → 先頭から → 文 N から再開)', () => {
@@ -108,6 +122,7 @@ test('onEvent を注入しなくても遷移は同じ (計測はストアが注�
 
 test('完了時クリア: 保存 → クリアで登録が消え、次はダイアログなしで直接開く (計測も無し)', () => {
   const saved = applyResumeSave({}, 'L', 5);
+  assert.equal(resolveResumeAction('finish', false, 5), 'clear');
   const cleared = applyResumeClear(saved.data, 'L');
   assert.equal(cleared.changed, true);
   assert.deepEqual(cleared.data, {});
@@ -116,6 +131,45 @@ test('完了時クリア: 保存 → クリアで登録が消え、次はダイ�
   assert.deepEqual(pushed, ['/lesson?lesson=L']);
   assert.equal(alerts.length, 0);
   assert.deepEqual(events, []);
+});
+
+test('完了後の再再生・文進行では再開位置に触らない (クリア済みのまま、保存も復活もしない)', () => {
+  assert.equal(resolveResumeAction('sentence-change', true, 7), 'none');
+  assert.equal(resolveResumeAction('leave', true, 7), 'none');
+  // 完了済みでも音声終端に再到達したら (didJustFinish) 消す方に倒す
+  assert.equal(resolveResumeAction('finish', true, 7), 'clear');
+});
+
+test('未完了時の文進行・離脱: 文 1 以上なら保存、文 0 / 不正値ならクリア', () => {
+  for (const trigger of ['sentence-change', 'leave']) {
+    assert.equal(resolveResumeAction(trigger, false, 1), 'save', trigger);
+    assert.equal(resolveResumeAction(trigger, false, 12), 'save', trigger);
+    assert.equal(resolveResumeAction(trigger, false), 'clear', trigger); // 既定 pos = 0
+    for (const pos of [0, -1, NaN, Infinity]) {
+      assert.equal(resolveResumeAction(trigger, false, pos), 'clear', `${trigger} ${String(pos)}`);
+    }
+  }
+});
+
+test('lesson.tsx は 3 契約機とも resolveResumeAction の結果で保存 / クリアしている (完了時クリアの呼び出しを外すと落ちる)', () => {
+  const src = readFileSync(new URL('../../src/app/lesson.tsx', import.meta.url), 'utf8');
+  const finishBlock = src.slice(src.indexOf('if (status.didJustFinish) {'), src.indexOf('if (!lessonCompletedFiredRef.current)'));
+  assert.match(finishBlock, /resolveResumeAction\('finish', [^)]*\) === 'clear'\) \{\s*clearLessonResumePosition\(lesson\.id\);/);
+  assert.match(src, /resolveResumeAction\('sentence-change', [^)]*\)/);
+  assert.match(src, /resolveResumeAction\('leave', [^)]*\)/);
+  // 従来どおり、完了判定より前に保存・クリアを直接呼ぶ残骸は無い
+  assert.doesNotMatch(src, /saveLessonResumePosition\(lesson\.id, resumePos\)/);
+});
+
+test('最小の再開位置 (文 2 = resumeAt 1) でもダイアログを出す (境界: 0 だけが「再開位置なし」)', () => {
+  const at1 = runOpen(1);
+  assert.equal(at1.alerts.length, 1);
+  assert.ok(at1.alerts[0].message.includes('文 2'));
+  at1.alerts[0].buttons.find((b) => b.text === '文 2 から再開').onPress();
+  assert.deepEqual(at1.pushed, ['/lesson?lesson=L&sentence=2']);
+  const at0 = runOpen(0);
+  assert.equal(at0.alerts.length, 0);
+  assert.deepEqual(at0.pushed, ['/lesson?lesson=L']);
 });
 
 test('保存データ無し (null / 0 / 負値): ダイアログなしで従来どおり直接遷移する', () => {
@@ -249,7 +303,7 @@ test('parseResume: オブジェクト以外 (配列・null・数値・文字列)
 test('parseResume: 文 0 / 負 / 非有限 / 数値以外 / 空キーを除外し、小数は切り捨てる', () => {
   // 1e999 は JSON.parse で Infinity になる (非有限値の除外を確認)
   assert.deepEqual(
-    parseResume('{"": 3, "zero": 0, "neg": -2, "str": "5", "inf": 1e999, "nil": null, "ok": 2.9, "one": 1}'),
+    parseResume('{"": 3, "zero": 0, "frac": 0.9, "neg": -2, "str": "5", "inf": 1e999, "nil": null, "ok": 2.9, "one": 1}'),
     { ok: 2, one: 1 }
   );
 });

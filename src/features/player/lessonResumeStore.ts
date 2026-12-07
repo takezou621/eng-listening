@@ -9,12 +9,14 @@ import {
   normalizeResumeIndex,
   openLessonWithResume as openLessonWithResumeCore,
   parseResume,
-  type OpenLessonWithResumeParams,
+  type OpenLessonWithResumeParams as CoreOpenLessonWithResumeParams,
   type ResumeData,
 } from './lessonResumeCore';
 
-// ダイアログの形と導線パラメータの型は core の定義と同じものを公開する (利用側の import 元を変えない)
-export type { OpenLessonWithResumeParams, ResumeAlertButton } from './lessonResumeCore';
+// ダイアログの形と導線パラメータの型は core の定義と同じものを公開する (利用側の import 元を変えない)。
+// onEvent はこのストアが logEvent を注入するため、公開型からは除く (呼び出し側が渡しても無視される)
+export type OpenLessonWithResumeParams = Omit<CoreOpenLessonWithResumeParams, 'onEvent'>;
+export type { ResumeAlertButton } from './lessonResumeCore';
 
 /**
  * レッスン再開位置の永続化ストア (Issue #97 前半)。
