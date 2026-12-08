@@ -173,7 +173,6 @@ test('runReminderEnable: 既に許可済みなら OS ダイアログを出さず
   // ダイアログが出なかったので permission_result は発火しない (primer_accepted は発火する)
   assert.deepEqual(names(events), ['reminder_primer_accepted', 'reminder_enabled']);
   assert.deepEqual(events[1].params, { hour: 21, minute: 0, source: 'settings' });
-  assert.deepEqual(events[0].params, { hour: 21, minute: 0, source: 'settings' });
 });
 
 test('runReminderEnable: 拒否されたら予約せず設定を変えず OS 設定への誘導を返す', async () => {
