@@ -126,11 +126,14 @@ function ReminderSheetBody() {
       </View>
 
       <ReminderPrimer />
-      <ReminderTimePicker
-        time={draft}
-        onTimeChange={handleTimeChange}
-        disabled={busy || (!enabled && !pending) || denied}
-      />
+      {/* 時刻ピッカーは ON (または ON にする途中) のときだけ見せる (段階開示 P2) */}
+      {enabled || pending ? (
+        <ReminderTimePicker
+          time={draft}
+          onTimeChange={handleTimeChange}
+          disabled={busy || denied}
+        />
+      ) : null}
 
       {pending && !denied ? (
         <Pressable
