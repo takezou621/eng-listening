@@ -8,6 +8,7 @@ import { StatusBar } from 'expo-status-bar';
 import { useEffect, useMemo } from 'react';
 import { useColorScheme } from 'react-native';
 
+import { loadReminderSettingsAsync } from '@/features/reminder/reminderStore';
 import { initCrashReporting } from '@/features/analytics/crash';
 import { ScreenViewTracker } from '@/features/analytics/ScreenViewTracker';
 import { WatchLibrarySync } from '@/features/watch/WatchLibrarySync';
@@ -20,6 +21,8 @@ export default function RootLayout() {
   // JS グローバルエラーハンドラの差し込み (初回マウント時に一度だけ)
   useEffect(() => {
     initCrashReporting();
+    // リマインド通知の予約を保存済み設定と一致させる (起動時に一度だけ)
+    void loadReminderSettingsAsync();
   }, []);
 
   const scheme = useColorScheme();

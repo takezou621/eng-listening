@@ -2,6 +2,18 @@
 
 ミミトレ (App ID 6837503600) の審査提出記録。run ID・時刻・ゲート結果を残す。
 
+## v1.25 (build 37) — 2026-12-08 (学習リマインダー通知 #92 + v1.24 承認記録)
+
+- セッション開始: 2026-12-08 15:51 JST (15:51:20) / 審査提出: (申請記録 PR で追記)
+- 内容テーマ: **学習リマインダー通知 — 時刻指定の端末内ローカル通知 (#92)** (release-prep #172) および **v1.24 (build 36) の承認記録転記**。
+  - 端末内ローカル通知のみ (expo-notifications 58.1.11)。リモートプッシュのトークン取得・外部サーバー送信は行わない。App Privacy・課金・法務申告の変更は無し。新規の `NS*UsageDescription` は追加していない (ローカル通知では不要)。
+  - 配置: 設定タブの「毎日の学習リマインダー」行 (シートで ON/OFF・時刻ピッカー) と、初回オンボーディングの診断結果のあとの専用最終ステップ。再診断と検証用 deep link は従来どおり直接ライブラリへ進む。
+  - 許可フロー: ソフトプライマー (「選んだ時刻に、この端末内で学習のお知らせを受け取れます」) を先に表示し、「通知を許可して設定する」を押したときに初めて OS の許可ダイアログが出る。プライマーを経ずにダイアログを出す経路はコード上に存在しない (テストで固定)。拒否時は設定を変えず「iOS の設定を開く ›」の誘導を示す。
+  - 予約の追随: ON → 全取消のうえ毎日の時刻で予約 / OFF → 全取消 / 時刻変更 → 旧予約を取消してから再予約。起動時に保存済み設定どおりへ再同期する。
+  - 計測: `docs/metrics.md` に `reminder_*` 6 イベントを事前定義してから実装 (37 → 43 行)。
+  - テスト: `npm run test` 67 → **86 件** (新規 `scripts/tests/reminderCore.test.mjs` 19 件)。
+  - アプリバージョンを `1.24 → 1.25` に更新。
+
 ## v1.24 (build 36) — 2026-12-08 (#97 前半「続きから再開」導線のテスト固定 + v1.23 承認記録)
 
 - セッション開始: 2026-12-07 23:51 JST (23:51:42) / **審査提出 (WAITING_FOR_REVIEW 確認): 2026-12-08 01:44:34 JST** (submit 01:44:05–01:44:20)
@@ -12,6 +24,15 @@
   - アプリバージョンを `src/config/appConfig.json` で `1.23 → 1.24` に更新。権限・課金・計測イベント・ペイウォール・画面構成の変更は無し。
   - テスト件数: `npm run test` **38 → 67 件** (新規 `scripts/tests/lessonResumeCore.test.mjs` 29 件)。固定した内容: 保存した文位置から再開 (ダイアログ → `?sentence=N+1`) / 完了時クリア後はダイアログなし / 「先頭から」は `sentence` 無し / キャンセルは遷移なし / 保存データ無し時の従来挙動 (直接遷移・計測なし) / 文 0・不正値・不正 JSON の除外 / 上限 50 件 / 読み込み前削除の反映 / 同値再保存の参照不変 / 最小再開位置の境界 / 計測 → ダイアログ → 計測 → 遷移の発火順 / `lesson.tsx` の 3 契機 (文進行・離脱・完了) が `resolveResumeAction` の結果で保存・クリアしていること (ソース検査。完了時クリアを外すと落ちる)。
   - 実装上の変更は純ロジックの切り出しのみ (`lessonResumeStore.ts` → `lessonResumeCore.ts`、`lesson.tsx` の 3 箇所の分岐を `resolveResumeAction` に委譲)。公開 API・ダイアログ文言・ボタン順・計測イベント名とパラメータは v1.7 から同一 (独立に 2 回の差分レビューで前後等価を確認)。
+
+### 承認・公開 (2026-12-08 16:05 JST 確認)
+
+| 項目 | 値 | 取得元・時刻 |
+|---|---|---|
+| ASC 版状態 | **v1.24 = READY_FOR_SALE** (version `3dfc369e-725a-4d8c-aa53-300ca46bbac1`、createdDate `2026-12-07T08:43:46-08:00` = `2026-12-08 01:43:46 JST`) / `appVersionState = READY_FOR_DISTRIBUTION` | ASC API (`apps/6837503600/appStoreVersions?filter[versionString]=1.24`) / 16:04–16:05 JST |
+| reviewSubmission | `fd3dc52e-402e-46c1-9cb9-bcec1cb32f32` (IOS)、submittedDate `2026-12-07T16:44:17.949Z` (= `2026-12-08 01:44:17.949 JST`)、state = **COMPLETE**、item 1 件 = **APPROVED** | ASC API (`reviewSubmissions?filter[state]=COMPLETE` + `/items`) / 16:05 JST |
+| 公開日時 | **2026-12-08T06:35:05Z (= 2026-12-08 15:35:05 JST)** / version 1.24 | iTunes Lookup (`id=6837503600`、country=jp / us、`Cache-Control: no-cache` + キャッシュバスター付き)。**2 つとも 1.24 で一致** / 15:51・16:05 JST |
+| build | **36** (`VALID`、`usesNonExemptEncryption = false`、id `47e84206-a6cc-4ae5-88e4-110b698322a0`、uploadedDate `2026-12-07T08:07:06-08:00` = `2026-12-08 01:07:06 JST`)。ASC の本アプリの最大 build → 次は **build 37** | ASC API (`builds?filter[app]=6837503600&sort=-uploadedDate`) / 16:04 JST |
 
 ### 経路の記録
 

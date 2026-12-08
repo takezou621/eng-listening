@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Pressable, StyleSheet, View } from 'react-native';
 import { SEEK_TOLERANCE_MILLIS } from '@/config/appConfig';
 import { useLocalSearchParams, useRouter } from 'expo-router';
@@ -37,6 +37,13 @@ import { getLessonList } from '@/features/lesson/registry';
 import { useUserData } from '@/features/library/userStore';
 import { logEvent } from '@/features/analytics/analyticsStore';
 import { setGa4UserProperties } from '@/features/analytics/ga4';
+import {
+  ReminderDeniedGuide,
+  ReminderPrimer,
+  ReminderTimePicker,
+} from '@/features/reminder/components/ReminderControls';
+import { useReminderActions, useReminderPermissionStatus } from '@/features/reminder/reminderStore';
+import { DEFAULT_REMINDER_TIME, type ReminderTime } from '@/features/reminder/reminderCore';
 import { useTheme } from '@/theme/AppThemeProvider';
 
 /**
@@ -45,7 +52,7 @@ import { useTheme } from '@/theme/AppThemeProvider';
  * タイプ別正答率の可視化・前回比較 (再診断)・おすすめレッスン提示・苦手自動登録を行う。
  */
 
-type Phase = 'intro' | 'question' | 'feedback' | 'result';
+type Phase = 'intro' | 'question' | 'feedback' | 'result' | 'reminder';
 
 const PREVIEW_PREVIOUS_ATTEMPT: Pick<
   DiagnosticAttempt,
@@ -137,6 +144,10 @@ function OnboardingScreen({
     completeOnboarding();
     router.replace('/(tabs)');
   };
+
+  // 初回オンボーディングは診断結果のあとにリマインダーの最終ステップを挟む (Issue #92)。
+  // 再診断と検証用 deep link (?step=result / ?step=questions) は従来どおり直接ライブラリへ進む
+  const goToReminderStep = !isRediagnosis && stepParam === undefined;
 
   const skip = () => {
     logEvent('onboarding_skipped');
@@ -264,7 +275,7 @@ function OnboardingScreen({
       stepParam === 'result' && compareParam === '1'
         ? PREVIEW_PREVIOUS_ATTEMPT
         : latestPreviousAttempt;
-    const commitDiagnosticResult = (recommendedLessonId: string | null) => {
+    const commitDiagnosticResult = (recommendedLessonId: string | null, lessonToOpen?: string) => {
       // 検証用 deep link (?step=result) の架空の結果は分析ログ・履歴・苦手フレーズへ記録しない
       if (stepParam !== 'result') {
         const missedItems = results
@@ -322,7 +333,15 @@ function OnboardingScreen({
         }
         setGa4UserProperties({ diagnostic_level: level });
       }
-      finish();
+      if (lessonToOpen) {
+        // レッスンへ直接進む導線はオンボーディングを完了させてから遷移する
+        finish();
+        router.push(`/lesson?lesson=${lessonToOpen}`);
+      } else if (goToReminderStep) {
+        setPhase('reminder');
+      } else {
+        finish();
+      }
     };
     return (
       <ResultScreen
@@ -331,6 +350,10 @@ function OnboardingScreen({
         onFinish={commitDiagnosticResult}
       />
     );
+  }
+
+  if (phase === 'reminder') {
+    return <ReminderStep onDone={finish} />;
   }
 
   return (
@@ -654,6 +677,94 @@ function QuestionPhase({
 
 // ---------------------------------------------------------------------------
 
+/**
+ * オンボーディング最終ステップ: 毎日の学習リマインダー (Issue #92)。
+ * ソフトプライマー (説明) と時刻ピッカーを先に見せ、プライマリボタンを押したときに
+ * 初めて OS の許可ダイアログが出る。拒否されている場合は OS の設定への誘導を示す。
+ * 設定したら (または断ったら) ライブラリへ進む。
+ */
+function ReminderStep({ onDone }: { onDone: () => void }) {
+  const { colors } = useTheme();
+  const { enable, openOsSettings } = useReminderActions();
+  const { status, refresh: refreshPermission } = useReminderPermissionStatus();
+  const [draft, setDraft] = useState<ReminderTime>(DEFAULT_REMINDER_TIME);
+  const [busy, setBusy] = useState(false);
+  // 同一フレームの連打にも効くよう ref も併用する
+  const busyRef = useRef(false);
+  const [failed, setFailed] = useState(false);
+
+  const confirm = async () => {
+    if (busyRef.current) return;
+    busyRef.current = true;
+    setBusy(true);
+    setFailed(false);
+    let outcome: Awaited<ReturnType<typeof enable>>;
+    try {
+      outcome = await enable(draft, 'onboarding');
+    } finally {
+      busyRef.current = false;
+      setBusy(false);
+      refreshPermission();
+    }
+    if (outcome.step === 'scheduled') {
+      onDone();
+    } else if (outcome.step === 'guide_to_os_settings') {
+      // status ('denied') にもとづく OS 設定への案内で示す
+    } else {
+      setFailed(true);
+    }
+  };
+
+  const primaryLabel = status === 'granted' ? 'この時刻で設定する' : '通知を許可して設定する';
+
+  return (
+    <Screen>
+      <ThemedText variant="title">毎日の学習リマインダー</ThemedText>
+      <View style={styles.subtitle}>
+        <ReminderPrimer />
+      </View>
+      <ReminderTimePicker time={draft} onTimeChange={setDraft} disabled={busy} />
+
+      {status === 'denied' ? (
+        <ReminderDeniedGuide onOpenOsSettings={() => void openOsSettings('onboarding')} />
+      ) : (
+        <Pressable
+          style={[styles.primaryButton, { backgroundColor: colors.primary }]}
+          accessibilityRole="button"
+          accessibilityState={{ disabled: busy, busy }}
+          disabled={busy}
+          onPress={() => void confirm()}
+        >
+          <ThemedText style={{ color: colors.primaryText, fontWeight: '700' }}>
+            {busy ? '設定中…' : primaryLabel}
+          </ThemedText>
+        </Pressable>
+      )}
+
+      {failed ? (
+        <ThemedText variant="caption" color="muted" style={styles.gap}>
+          お知らせを設定できませんでした。あとで設定タブから設定できます。
+        </ThemedText>
+      ) : null}
+
+      <Pressable
+        onPress={onDone}
+        hitSlop={{ top: 8, bottom: 8, left: 8, right: 8 }}
+        accessibilityRole="button"
+        accessibilityState={{ disabled: busy, busy }}
+        disabled={busy}
+        style={styles.skipButton}
+      >
+        <ThemedText variant="caption" color="muted">
+          今は設定しないでライブラリへ
+        </ThemedText>
+      </Pressable>
+    </Screen>
+  );
+}
+
+// ---------------------------------------------------------------------------
+
 function ResultScreen({
   results,
   previousAttempt,
@@ -661,10 +772,9 @@ function ResultScreen({
 }: {
   results: DiagnosticResult[];
   previousAttempt: Pick<DiagnosticAttempt, 'score' | 'total' | 'accuracyPercent' | 'byType'> | null;
-  onFinish: (recommendedLessonId: string | null) => void;
+  onFinish: (recommendedLessonId: string | null, lessonToOpen?: string) => void;
 }) {
   const { scheme, colors } = useTheme();
-  const router = useRouter();
   const missed = countMissedTypes(results);
   const totalCount = Math.max(results.length, 1);
   const correctCount = results.filter((r) => r.correct).length;
@@ -685,8 +795,7 @@ function ResultScreen({
 
   const openCurriculumLesson = (lessonId: string) => {
     logEvent('curriculum_viewed', { from: 'result' });
-    onFinish(primaryLessonId);
-    router.push(`/lesson?lesson=${lessonId}`);
+    onFinish(primaryLessonId, lessonId);
   };
 
   return (

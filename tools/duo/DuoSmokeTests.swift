@@ -44,7 +44,7 @@ final class DuoSmokeTests: XCTestCase {
         attachScreenshot("duo-library")
 
         // Today's pick card is one combined accessibility element.
-        let card = app.otherElements.matching(NSPredicate(format: "label CONTAINS %@", "今日の1本")).firstMatch
+        let card = app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS %@", "今日の1本")).firstMatch
         XCTAssertTrue(card.waitForExistence(timeout: 10), "ライブラリにおすすめカードが出るべき")
 
         for name in ["ホーム", "苦手フレーズ", "進捗", "設定"] {
@@ -65,9 +65,9 @@ final class DuoSmokeTests: XCTestCase {
         let progressTitle = app.staticTexts["進捗"]
         let tabResponded = progressTitle.waitForExistence(timeout: 6)
         NSLog("DUO-EVIDENCE tabTapResponded=%@", tabResponded ? "YES" : "NO")
-        if tabResponded {
-            app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "ホーム")).firstMatch.tap()
-        }
+        // タップが遅れて効くことがあるため、結果にかかわらずホームへ戻してからカードを待つ
+        app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "ホーム")).firstMatch.tap()
+        XCTAssertTrue(card.waitForExistence(timeout: 10), "ホームにおすすめカードが戻るべき")
 
         // Record frames as evidence for the sensor-bar / safe-area analysis.
         let tabBar = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "ホーム")).firstMatch
@@ -75,6 +75,69 @@ final class DuoSmokeTests: XCTestCase {
               rectStr(app.windows.firstMatch.frame),
               rectStr(card.frame),
               rectStr(tabBar.frame))
+    }
+
+    // v1.25 (#92): 設定タブのリマインダーシートとオンボーディング最終ステップが Duo で表示できること。
+    // OS の許可ダイアログは出さない (プライマリーボタンは押さない)。
+    func testReminderOnDuo() throws {
+        // 1) 初回起動ならオンボーディングを最後まで進め、リマインダー最終ステップを確認する
+        let intro = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "診断をはじめる")).firstMatch
+        var checkedStep = false
+        if intro.waitForExistence(timeout: 10) {
+            intro.tap()
+            for _ in 0..<8 {
+                let play = app.buttons.matching(NSPredicate(format: "label CONTAINS %@", "音声を再生")).firstMatch
+                XCTAssertTrue(play.waitForExistence(timeout: 10), "再生ボタンがあるべき")
+            let excluded = ["再生", "スキップ", "次の", "結果", "戻る"]
+            let choices = app.buttons.allElementsBoundByIndex.filter { button in
+                !excluded.contains { word in button.label.localizedCaseInsensitiveContains(word) }
+            }
+                let choice = choices.first
+                XCTAssertNotNil(choice, "選択肢があるべき")
+                choice?.tap()
+                let next = app.buttons.matching(NSPredicate(format: "label CONTAINS %@ OR label CONTAINS %@", "次の問題へ", "結果を見る")).firstMatch
+                XCTAssertTrue(next.waitForExistence(timeout: 5))
+                next.tap()
+            }
+            let toLibrary = app.buttons["ライブラリへ進む"]
+            XCTAssertTrue(toLibrary.waitForExistence(timeout: 15), "結果画面が出るべき")
+            toLibrary.tap()
+            let stepTitle = app.staticTexts["毎日の学習リマインダー"]
+            XCTAssertTrue(stepTitle.waitForExistence(timeout: 15), "リマインダー最終ステップが出るべき")
+            let stepPrimary = app.buttons["通知を許可して設定する"]
+            XCTAssertTrue(stepPrimary.exists, "ステップにプライマリーボタンがあるべき")
+            attachScreenshot("duo-reminder-step")
+            NSLog("DUO-EVIDENCE reminderStep window=%@ primary=%@ skip=%@",
+                  rectStr(app.windows.firstMatch.frame),
+                  rectStr(stepPrimary.frame),
+                  rectStr(app.buttons["今は設定しないでライブラリへ"].frame))
+            XCTAssertLessThanOrEqual(stepPrimary.frame.maxX, app.windows.firstMatch.frame.width - 84 + 1,
+                                     "プライマリーボタン右端が右セーフエリア (84pt) の内側にあるべき")
+            app.buttons["今は設定しないでライブラリへ"].tap()
+            checkedStep = true
+        }
+
+        // 2) 設定タブのリマインダーシート (OS の許可ダイアログは出さない)
+        waitForLibrary()
+        app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "設定")).firstMatch.tap()
+        let row = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "毎日の学習リマインダー")).firstMatch
+        XCTAssertTrue(row.waitForExistence(timeout: 10), "設定にリマインダー行があるべき")
+        row.tap()
+        let toggle = app.switches["毎日の学習リマインダー"]
+        XCTAssertTrue(toggle.waitForExistence(timeout: 10), "シートにスイッチがあるべき")
+        XCTAssertFalse(app.buttons["通知を許可して設定する"].exists, "プライマーの前に OS 許可ボタンは無いべき")
+        attachScreenshot("duo-reminder-sheet-off")
+        toggle.tap()
+        let primary = app.buttons["通知を許可して設定する"]
+        XCTAssertTrue(primary.waitForExistence(timeout: 5), "スイッチを ON にするとプライマリーボタンが出るべき")
+        attachScreenshot("duo-reminder-sheet-pending")
+        NSLog("DUO-EVIDENCE reminderSheet window=%@ primary=%@ chip=%@ stepChecked=%d",
+              rectStr(app.windows.firstMatch.frame),
+              rectStr(primary.frame),
+              rectStr(app.buttons["20 時"].frame),
+              checkedStep ? 1 : 0)
+        XCTAssertLessThanOrEqual(primary.frame.maxX, app.windows.firstMatch.frame.width - 84 + 1,
+                                 "プライマリーボタン右端が右セーフエリア (84pt) の内側にあるべき")
     }
 
     @available(iOS 16.4, *)
