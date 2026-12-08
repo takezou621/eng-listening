@@ -31,8 +31,13 @@ export function ReminderTimePicker({
       <ThemedText variant="caption" color="muted">
         時刻
       </ThemedText>
-      {/* 時は 24 個を折り返し表示する (横スクロールにすると選択中の時が画面外に隠れるため) */}
-      <View style={styles.hourGrid}>
+      {/* 時は 1 行の横スクロール。選択中の時 (既定 20 時) が初期表示の中央付近に来るよう初期位置をずらす */}
+      <ScrollView
+        horizontal
+        showsHorizontalScrollIndicator={false}
+        contentContainerStyle={styles.chipRow}
+        contentOffset={{ x: HOUR_CHIP_STEP * Math.max(time.hour - 2, 0), y: 0 }}
+      >
         {REMINDER_HOUR_OPTIONS.map((hour) => (
           <Chip
             key={hour}
@@ -43,7 +48,7 @@ export function ReminderTimePicker({
             onPress={() => onTimeChange({ hour, minute: time.minute })}
           />
         ))}
-      </View>
+      </ScrollView>
       <ScrollView
         horizontal
         showsHorizontalScrollIndicator={false}
@@ -98,6 +103,9 @@ export function ReminderDeniedGuide({ onOpenOsSettings }: { onOpenOsSettings: ()
   );
 }
 
+/** 時チップ 1 個の幅 (約 63pt) + gap 8 */
+const HOUR_CHIP_STEP = 71;
+
 const styles = StyleSheet.create({
   pickerCard: {
     borderRadius: 12,
@@ -111,11 +119,8 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     gap: 8,
   },
-  hourGrid: {
-    flexDirection: 'row',
-    flexWrap: 'wrap',
-    gap: 8,
-  },
+  /** 時チップ 1 個の幅 (約 63pt) + gap 8 */
+  hourChipStep: 71,
   noticeCard: {
     borderRadius: 12,
     borderWidth: 1,
