@@ -4,7 +4,8 @@
 
 ## v1.25 (build 37) — 2026-12-08 (学習リマインダー通知 #92 + v1.24 承認記録)
 
-- セッション開始: 2026-12-08 15:51 JST (15:51:20) / 審査提出: (申請記録 PR で追記)
+- セッション開始: 2026-12-08 15:51 JST (15:51:20) / **審査提出 (WAITING_FOR_REVIEW 確認): 2026-12-08 18:08:26 JST** (submit 18:08:00–18:08:12)
+  (所要 **約 2 時間 17 分** — 目標期限 18:51:20 JST より約 43 分前倒し・3 時間ルール内)
 - 内容テーマ: **学習リマインダー通知 — 時刻指定の端末内ローカル通知 (#92)** (release-prep #172) および **v1.24 (build 36) の承認記録転記**。
   - 端末内ローカル通知のみ (expo-notifications 58.1.11)。リモートプッシュのトークン取得・外部サーバー送信は行わない。App Privacy・課金・法務申告の変更は無し。新規の `NS*UsageDescription` は追加していない (ローカル通知では不要)。
   - 配置: 設定タブの「毎日の学習リマインダー」行 (シートで ON/OFF・時刻ピッカー) と、初回オンボーディングの診断結果のあとの専用最終ステップ。再診断と検証用 deep link は従来どおり直接ライブラリへ進む。
@@ -13,6 +14,39 @@
   - 計測: `docs/metrics.md` に `reminder_*` 6 イベントを事前定義してから実装 (37 → 43 行)。
   - テスト: `npm run test` 67 → **86 件** (新規 `scripts/tests/reminderCore.test.mjs` 19 件)。
   - アプリバージョンを `1.24 → 1.25` に更新。
+  - 実施上の記録: 実装は omp を予定していたが、`ZAI_API_KEY` が未設定で omp が起動不可 (「Set an API key environment variable」で停止) だったため DSH 本体で実施した。独立レビュー (Gemini Neon) を 6 回実施し、毎回の指摘 (レッスン直行時のオンボーディング完了漏れ、起動時再同期、直列化、許可状態の再取得、遅延 require、DAILY トリガー、連打ガード、拒否時の UI 整合、Duo の右セーフエリアなど) を実コードで検証して修正した。
+
+### 経路の記録
+
+| 手順 | 経路 | 時刻 (JST) | 結果 |
+|---|---|---|---|
+| 実物確認 | iTunes Lookup (jp / us、`Cache-Control: no-cache` + キャッシュバスター付き) + ASC API (`apps/6837503600/appStoreVersions` + `reviewSubmissions` + items / `builds?filter[app]=6837503600&sort=-uploadedDate`) | 15:51・16:03–16:05 | v1.24 = READY_FOR_SALE / reviewSubmission COMPLETE・item APPROVED / Lookup jp・us とも 1.24 @ 2026-12-08T06:35:05Z (= `2026-12-08 15:35:05 JST`)。ASC 最大 build = 36 (VALID) → **1.25 / build 37** (詳細は v1.24 節「承認・公開」) |
+| release-prep issue | #172 (スコープ・受け入れ条件・omp 起動不可の記録を転記) | 15:57 | 作成 → PR #173 マージでクローズ |
+| PR | PR #173 (実装 + テスト 19 件 + 台帳 + Duo XCUITest 追加) → **squash マージ `4fb287f`** | 16:20–17:48 | GitGuardian: PASS / cubic: PASS (最終コミット。指摘スレッドはすべて対応または理由を添えて resolve) / CodeRabbit: 無料レビュー枠の上限で skipping。独立レビュー (Gemini Neon) 6 回: 最終「マージ可」。未解決スレッド 0 件、`mergeStateStatus = CLEAN` を確認してマージ |
+| Duo XCUITest | `tools/duo/DuoSmokeTests.swift` (既存 2 件 + 新規 `testReminderOnDuo`: 初回オンボーディング → リマインダー最終ステップ → 設定シート)。`simctl uninstall` で初期状態から実行 | 17:04–17:25 | 3 テスト PASS。`DUO-EVIDENCE`: 最終ステップのプライマリ `(16, 505, 350, 50.3)` / シートのプライマリ `(16, 585.7, 350, 50.3)` / `20 時` チップ `x=82` / ホーム卡片 `(16, 72, 350, 192.3)` — 右端はいずれも **366pt** (466 − 84 − 16) 以内 |
+| upload | Mac mini ローカル `bash scripts/release/appstore-upload.sh --version 1.25 --build 37 --upload` (GUI セッション一時 LaunchAgent `com.kawai.el-upload-v125` 経由、worktree `~/dev/el-v1.25-wt`、ブランチ HEAD `692e379` = マージ内容とアプリコード同一。マージ後の `origin/main` (`4fb287f`) との差分は後続の docs 2 ファイル (リリース計画・計測定義の文言) のみ。クリーンな derived data から実行) | 17:29:24–18:02:36 (1 回で成功、33 分 12 秒。expo-notifications の新規 Pod と全コンパイルで前版 (9 分) より長い) | **build 37** アップロード成功 (altool `No errors uploading archive`)。アーカイブ検証 OK (`version=1.25 build=37`)。`.ipa` 41,278,096 B (39.4 MB)。用途文字列ゲート `[4/7]`・アーカイブ再検査とも PASS |
+| VALID 確認 | ASC API (`builds?filter[app]=6837503600&filter[version]=37`) | 18:07:10 | **build 37 = VALID** (id `c7eac544-3733-43e0-a98e-325f91ae84e2`、`uploadedDate = 2026-12-08T01:04:03-08:00` = `2026-12-08 18:04:03 JST`)。アップロード完了から約 5 分 |
+| 暗号申告 | ASC API PATCH (`builds/c7eac544-…`) | 18:07:14 | build 37 は `usesNonExemptEncryption` 未設定 → PATCH で `false` を設定し、応答で `false` を確認 (`docs/operations.md` §1.0.1 手順 7) |
+| apply | ローカル `asc-submit run` (run `20261208-180722-737e`、`dist/appstore/release-1.25.json`) | 18:07:22–18:07:40 | version `1.25` 作成 (`9e25b7b2-d59e-4217-87c4-51fd098be778`、`PREPARE_FOR_SUBMISSION`、`createdDate = 2026-12-08T01:07:24-08:00` = `2026-12-08 18:07:24 JST`) + build 37 割当 + メタデータ (What's New ja / 説明 / キーワード / サブタイトル / 審査メモ / phased release) 反映 |
+| submit | ローカル `asc-submit submit 6837503600 --version 1.25` | 18:08:00–18:08:12 | **提出成功 (1 回目で通過)** (`version 1.25 submitted for review`)。`reviewSubmission` `5e474e8c-0e72-4185-8875-e0ef3fb54159` (`IOS`) = `WAITING_FOR_REVIEW` (`submittedDate = 2026-12-08T09:08:10.419Z` = `2026-12-08 18:08:10.419 JST`)、item は `appStoreVersion` 1 件 (`READY_FOR_REVIEW`)。サブスク (Premium Annual / Monthly) は IAP 変更なしのため提出対象外 |
+| status | ASC API (`apps/6837503600/appStoreVersions?filter[versionString]=1.25` + build / `reviewSubmissions` + items / `appStoreVersionLocalizations`) | 18:08:26 | **version 1.25 = `WAITING_FOR_REVIEW`** / `appVersionState = WAITING_FOR_REVIEW` / `releaseType = AFTER_APPROVAL` / build = `37` (`VALID`・`usesNonExemptEncryption = false`) / What's New ja 一致を確認 |
+
+- **upload 経路**: 運用正本 (`docs/operations.md` §1) の正規経路は GitHub Actions (self-hosted m1 ランナー) だが、§5 の既知の運用 (m1 ランナーの codesign 承認未整備) により §1.0.1 の Mac mini ローカル経路を実行し 1 回で成功。`.env` の RevenueCat キーは設定済み (値は未記録)。
+- **CI**: PR 向け GitHub Actions ワークフローは無し (App Store ワークフローのみ、self-hosted 専用・ホステッドへは切り替えない)。ローカル `npm run typecheck` / `npm run lint` (error 0 / warning 0) / `npm run test` (88 件) PASS。マージをブロックする required check は cubic のみで PASS。
+- What's New (1.25) = 「・毎日の学習リマインダーを追加しました。設定で時刻を決めると、その時刻に今日の学習をお知らせします / ・診断のあとに、リマインダーを設定できるようにしました」
+- spec: `dist/appstore/release-1.25.json` (version 1.25 / build 37 / `AFTER_APPROVAL` / `phasedRelease: false`)。`asc-submit validate` で `no issues found`。
+
+### 提出前ゲートの結果
+
+- **リマインダーの挙動固定 (本版の主目的)**: 88 件 PASS (`scripts/tests/reminderCore.test.mjs` 21 件)。プライマー未了では通知 API を一切呼ばない / 未許可 → プライマー了 → OS ダイアログ → 許可 → 予約の順と計測の発火順 / 既許可ならダイアログなし / 拒否・既拒否では予約せず誘導 / API 例外で投げない / OFF → 全取消、時刻変更 → 取消 → 再予約、再予約失敗時は旧時刻を復元 / `requestPermissionsAsync` の呼び出し元が `runReminderEnable` 内の 1 箇所のみ (ソース検査)。
+- **最終バイナリ `NS*UsageDescription` 監査** (`docs/operations.md` §1.2、提出した build 37 の `.ipa` (`dist/appstore/app.ipa`、41,278,096 B) を展開し `Payload/` 配下の **全 73 個の `Info.plist`** を走査、`18:02:49 JST`):
+  - `app.app/Info.plist` `NSMicrophoneUsageDescription` = 「シャドーイング練習であなたの発音を録音し、この端末の中でお手本の音声と聞き比べるために使用します。録音した音声が外部に送信されることはありません。」— 確定文を維持
+  - `app.app/Info.plist` `NSLocalNetworkUsageDescription` = `"Expo Dev Launcher uses the local network to discover and connect to development servers running on your computer."` — expo-dev-client の既定文 (v1.1〜v1.24 と同一条件、審査通過実績ありの既知の例外)
+  - 上記 2 件のみ。ローカル通知は `NS*UsageDescription` を要求しないため新規の用途文字列は無し。プラグイン初期文 (`Allow ... to access` / `App needs` / `$(…)`) は **0 件**。同梱 Watch バンドルは `NS*UsageDescription` 0 件。スクリプト内のゲート (`[4/7]` とアーカイブ済み `.app` の再検査) も PASS。
+- **Watch ターゲット (最終バイナリ)**: `CFBundleDisplayName = ミミトレ` / version `1.25` / build `37`、同梱音声 `.m4a` 21 本 (v1.24 と同一)。
+- **iPhone Duo セーフエリア (§1.1)**: 上記のとおり 3 テスト PASS、右端 ≤ 366pt。証跡は `docs/ui/reminder/` (最終ステップ / シート OFF / シート ON 途中の 3 枚)。
+- **Light/Dark (W7)**: 本版はシミュレータがヘッドレスのため XCUITest の添付画像 (ライト) で新規画面 3 枚を確認した。**ダークモードの実画面キャプチャは未実施** (配色は既存 `ThemedText` / `Chip` / `BottomSheet` のテーマ色のみを使い、独自色は追加していない)。公開前の実機確認時にダークも併せて確認する項目として残す。
+- **設問確認 (W8)**: レッスン・診断設問の変更は無し (前版踏襲)。
 
 ## v1.24 (build 36) — 2026-12-08 (#97 前半「続きから再開」導線のテスト固定 + v1.23 承認記録)
 
