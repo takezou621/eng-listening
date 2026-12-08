@@ -265,7 +265,7 @@ export async function updateReminderAsync(deps: {
   await loadAsync();
   const outcome = await enqueue(async () => {
     // 予約を伴う変更は、OS 側で許可が剥奪されていないかを先に確認する
-    if (deps.next?.enabled && (await reminderGateway.getPermissionStatusAsync()) !== 'granted') {
+    if (deps.next?.enabled && (await getReminderPermissionStatusAsync()) !== 'granted') {
       return false;
     }
     return (await applyChange(deps.next, deps.source, (event) => emit(event.name, event.params))).ok;
@@ -292,6 +292,8 @@ export function useReminderPermissionStatus(): ReminderPermissionStatus {
     const refresh = () => {
       void getReminderPermissionStatusAsync().then((s) => {
         if (alive) setStatus(s);
+        // 設定アプリで許可を戻してきた場合は、ON の設定に予約を追従させる
+        if (s === 'granted' && cached.enabled) void enqueue(syncScheduleAsync);
       });
     };
     refresh();

@@ -80,6 +80,43 @@ final class DuoSmokeTests: XCTestCase {
     // v1.25 (#92): 設定タブのリマインダーシートとオンボーディング最終ステップが Duo で表示できること。
     // OS の許可ダイアログは出さない (プライマリーボタンは押さない)。
     func testReminderOnDuo() throws {
+        // 1) 初回起動ならオンボーディングを最後まで進め、リマインダー最終ステップを確認する
+        let intro = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "診断をはじめる")).firstMatch
+        var checkedStep = false
+        if intro.waitForExistence(timeout: 10) {
+            intro.tap()
+            for _ in 0..<8 {
+                let play = app.buttons.matching(NSPredicate(format: "label CONTAINS %@", "音声を再生")).firstMatch
+                XCTAssertTrue(play.waitForExistence(timeout: 10), "再生ボタンがあるべき")
+                let choices = app.buttons.allElementsBoundByIndex.filter {
+                    !["再生", "スキップ", "次の", "結果", "戻る"].contains { word in $0.label.localizedCaseInsensitiveContains(word) }
+                }
+                let choice = choices.first
+                XCTAssertNotNil(choice, "選択肢があるべき")
+                choice?.tap()
+                let next = app.buttons.matching(NSPredicate(format: "label CONTAINS %@ OR label CONTAINS %@", "次の問題へ", "結果を見る")).firstMatch
+                XCTAssertTrue(next.waitForExistence(timeout: 5))
+                next.tap()
+            }
+            let toLibrary = app.buttons["ライブラリへ進む"]
+            XCTAssertTrue(toLibrary.waitForExistence(timeout: 15), "結果画面が出るべき")
+            toLibrary.tap()
+            let stepTitle = app.staticTexts["毎日の学習リマインダー"]
+            XCTAssertTrue(stepTitle.waitForExistence(timeout: 15), "リマインダー最終ステップが出るべき")
+            let stepPrimary = app.buttons["通知を許可して設定する"]
+            XCTAssertTrue(stepPrimary.exists, "ステップにプライマリーボタンがあるべき")
+            attachScreenshot("duo-reminder-step")
+            NSLog("DUO-EVIDENCE reminderStep window=%@ primary=%@ skip=%@",
+                  rectStr(app.windows.firstMatch.frame),
+                  rectStr(stepPrimary.frame),
+                  rectStr(app.buttons["今は設定しないでライブラリへ"].frame))
+            XCTAssertLessThanOrEqual(stepPrimary.frame.maxX, app.windows.firstMatch.frame.width - 84 + 1,
+                                     "プライマリーボタン右端が右セーフエリア (84pt) の内側にあるべき")
+            app.buttons["今は設定しないでライブラリへ"].tap()
+            checkedStep = true
+        }
+
+        // 2) 設定タブのリマインダーシート (OS の許可ダイアログは出さない)
         waitForLibrary()
         app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "設定")).firstMatch.tap()
         let row = app.buttons["毎日の学習リマインダー"]
@@ -87,52 +124,19 @@ final class DuoSmokeTests: XCTestCase {
         row.tap()
         let toggle = app.switches["毎日の学習リマインダー"]
         XCTAssertTrue(toggle.waitForExistence(timeout: 10), "シートにスイッチがあるべき")
-        XCTAssertFalse(app.buttons["通知を許可して設定する"].exists, "プライマー前に OS 许可ボタンは無いべき")
+        XCTAssertFalse(app.buttons["通知を許可して設定する"].exists, "プライマーの前に OS 許可ボタンは無いべき")
         attachScreenshot("duo-reminder-sheet-off")
         toggle.tap()
         let primary = app.buttons["通知を許可して設定する"]
-        XCTAssertTrue(primary.waitForExistence(timeout: 5), "スイッチを ON にするとプライマーボタンが出るべき")
+        XCTAssertTrue(primary.waitForExistence(timeout: 5), "スイッチを ON にするとプライマリーボタンが出るべき")
         attachScreenshot("duo-reminder-sheet-pending")
-        NSLog("DUO-EVIDENCE reminder window=%@ primary=%@ chip=%@",
+        NSLog("DUO-EVIDENCE reminderSheet window=%@ primary=%@ chip=%@ stepChecked=%d",
               rectStr(app.windows.firstMatch.frame),
               rectStr(primary.frame),
-              rectStr(app.buttons["20 時"].frame))
+              rectStr(app.buttons["20 時"].frame),
+              checkedStep ? 1 : 0)
         XCTAssertLessThanOrEqual(primary.frame.maxX, app.windows.firstMatch.frame.width - 84 + 1,
                                  "プライマリーボタン右端が右セーフエリア (84pt) の内側にあるべき")
-
-        // オンボーディング最終ステップ (診断を最後まで答える)
-        app.buttons["閉じる"].tap()
-        app.terminate()
-        app.launch()
-        let intro = app.buttons["診断をはじめる (8 問)"]
-        if !intro.waitForExistence(timeout: 10) { throw XCTSkip("既にオンボーディング済み") }
-        intro.tap()
-        for _ in 0..<8 {
-            let play = app.buttons.matching(NSPredicate(format: "label CONTAINS %@", "音声を再生")).firstMatch
-            XCTAssertTrue(play.waitForExistence(timeout: 10), "再生ボタンがあるべき")
-            let choices = app.buttons.allElementsBoundByIndex.filter {
-                !["再生", "スキップ", "次の", "結果", "戻る"].contains { word in $0.label.localizedCaseInsensitiveContains(word) }
-            }
-            let choice = choices.first
-            XCTAssertNotNil(choice, "選択肢があるべき")
-            choice?.tap()
-            let next = app.buttons.matching(NSPredicate(format: "label CONTAINS %@ OR label CONTAINS %@", "次の問題へ", "結果を見る")).firstMatch
-            XCTAssertTrue(next.waitForExistence(timeout: 5))
-            next.tap()
-        }
-        let toLibrary = app.buttons["ライブラリへ進む"]
-        XCTAssertTrue(toLibrary.waitForExistence(timeout: 15), "結果画面が出るべき")
-        toLibrary.tap()
-        let stepTitle = app.staticTexts["毎日の学習リマインダー"]
-        XCTAssertTrue(stepTitle.waitForExistence(timeout: 15), "リマインダー最終ステップが出るべき")
-        XCTAssertTrue(app.buttons["通知を許可して設定する"].exists, "ステップにプライマリーボタンがあるべき")
-        attachScreenshot("duo-reminder-step")
-        NSLog("DUO-EVIDENCE reminderStep primary=%@ skip=%@",
-              rectStr(app.buttons["通知を許可して設定する"].frame),
-              rectStr(app.buttons["今は設定しないでライブラリへ"].frame))
-        app.buttons["今は設定しないでライブラリへ"].tap()
-        XCTAssertTrue(app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "ホーム")).firstMatch.waitForExistence(timeout: 15),
-                      "ライブラリへ進むべき")
     }
 
     @available(iOS 16.4, *)

@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Pressable, StyleSheet, View } from 'react-native';
 import { SEEK_TOLERANCE_MILLIS } from '@/config/appConfig';
 import { useLocalSearchParams, useRouter } from 'expo-router';
@@ -689,16 +689,20 @@ function ReminderStep({ onDone }: { onDone: () => void }) {
   const status = useReminderPermissionStatus();
   const [draft, setDraft] = useState<ReminderTime>(DEFAULT_REMINDER_TIME);
   const [busy, setBusy] = useState(false);
+  // 同一フレームの連打にも効くよう ref も併用する
+  const busyRef = useRef(false);
   const [failed, setFailed] = useState(false);
 
   const confirm = async () => {
-    if (busy) return;
+    if (busyRef.current) return;
+    busyRef.current = true;
     setBusy(true);
     setFailed(false);
     let outcome: Awaited<ReturnType<typeof enable>>;
     try {
       outcome = await enable(draft, 'onboarding');
     } finally {
+      busyRef.current = false;
       setBusy(false);
     }
     if (outcome.step === 'scheduled') {

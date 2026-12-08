@@ -74,7 +74,7 @@ function ReminderSheetBody() {
   const handleToggle = (value: boolean) => {
     if (busyRef.current) return;
     if (value) {
-      if (!enabled) setPending(true);
+      if (!enabled && !denied) setPending(true);
       return;
     }
     setPending(false);
@@ -100,8 +100,9 @@ function ReminderSheetBody() {
     }
   };
 
-  // OS 側で拒否されている場合は ON のままでも案内を出す (時刻変更は予約できないため)
-  const denied = !pending && status === 'denied';
+  // OS 側で拒否されている場合は ON のままでも案内を出す (時刻変更は予約できないため)。
+  // 未 ON のときはスイッチを入れても案内だけ示す (ダイアログは出ない)
+  const denied = status === 'denied';
   const primaryLabel = status === 'granted' ? 'この時刻で設定する' : '通知を許可して設定する';
 
   return (
@@ -121,7 +122,7 @@ function ReminderSheetBody() {
       <ReminderTimePicker
         time={draft}
         onTimeChange={handleTimeChange}
-        disabled={busy || (!enabled && !pending) || denied}
+        disabled={busy || (!enabled && !pending) || (!enabled && denied)}
       />
 
       {pending && !denied ? (
