@@ -84,17 +84,17 @@ export function ReminderDeniedGuide({ onOpenOsSettings }: { onOpenOsSettings: ()
   return (
     <View style={[styles.noticeCard, { backgroundColor: colors.surface, borderColor: colors.border }]}>
       <ThemedText variant="caption" color="muted">
-        通知が許可されていません。iOS の設定で「通知」を許可すると使えます。
+        通知が許可されていません。端末の設定で「通知」を許可すると使えます。
       </ThemedText>
       <Pressable
         onPress={onOpenOsSettings}
         hitSlop={{ top: 8, bottom: 8, left: 8, right: 8 }}
         accessibilityRole="button"
-        accessibilityLabel="iOSの設定を開く"
+        accessibilityLabel="設定アプリを開く"
         style={styles.link}
       >
         <ThemedText color="primary" style={styles.linkText}>
-          iOS の設定を開く ›
+          設定アプリを開く ›
         </ThemedText>
       </Pressable>
     </View>

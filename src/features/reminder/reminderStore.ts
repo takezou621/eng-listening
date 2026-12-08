@@ -248,6 +248,7 @@ export async function enableReminderAsync(deps: {
       time: deps.time,
       source: deps.source,
       emit: (event) => emit(event.name, event.params),
+      onError: (e) => recordError(e, 'reminder_status_failed'),
     });
     if (outcome.step === 'scheduled') setCached(outcome.settings);
     else if (outcome.step === 'error')

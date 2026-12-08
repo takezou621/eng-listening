@@ -59,7 +59,7 @@ v1 で実装した 9 イベントに、計測計画 v2 と v1.1〜v1.7・v1.25 �
 | `lesson_quiz_answered` | `lesson_id`, `question_index`, `correct`, `sound_change_type`, `was_weak` | 検索練習 (空欄選択) の正答動向。`was_weak` は出題文が事前に苦手フレーズ登録済みだったか |
 | `lesson_quiz_skipped` | `lesson_id`, `answered_count` | クイズを中断して完了画面へ進めた割合 (導線の負担になりすぎていないか) |
 | `screen_view` | `screen_name`（home/phrases/progress/settings/lesson/onboarding/paywall/legal） | 画面遷移・滞在の把握（自動収集と併用） |
-| `reminder_primer_accepted` | `source`（onboarding/settings） | ソフトプライマー (「設定した時刻にお知らせします」) の説明を読んだうえで、通知の設定へ進んだ回数。未許可で OS の許可ダイアログを出す直前にだけ発火する (既許可・既拒否では発火しない)。OS の許可ダイアログはこのあとにしか出ない (#92) |
+| `reminder_primer_accepted` | `source`（onboarding/settings） | ソフトプライマー (「設定した時刻にお知らせします」) の説明を読んだうえで、通知の設定へ進んだ回数 (許可状態にかかわらず毎回発火)。OS の許可ダイアログはこのあとにしか出ない (#92) |
 | `reminder_permission_result` | `result`（granted/denied） | 通知許諾率。`granted ÷ (granted + denied)`。既に許可済みでダイアログが出なかった場合は発火しない |
 | `reminder_enabled` | `hour`, `minute`, `source`（onboarding/settings） | リマインダーを ON にした回数。設定率 = `reminder_enabled` を 1 回以上出したユーザー ÷ 初回起動ユーザー |
 | `reminder_time_changed` | `hour`, `minute`, `source`（onboarding/settings） | ON のまま時刻だけ変えた回数 (通知の再登録とセット) |

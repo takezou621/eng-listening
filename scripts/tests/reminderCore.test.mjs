@@ -170,8 +170,9 @@ test('runReminderEnable: 既に許可済みなら OS ダイアログを出さず
     gateway.calls.map((c) => c.op),
     ['getStatus', 'cancelAll', 'schedule']
   );
-  // ダイアログが出なかったので primer_accepted / permission_result は発火しない
-  assert.deepEqual(names(events), ['reminder_enabled']);
+  // ダイアログが出なかったので permission_result は発火しない (primer_accepted は発火する)
+  assert.deepEqual(names(events), ['reminder_primer_accepted', 'reminder_enabled']);
+  assert.deepEqual(events[1].params, { hour: 21, minute: 0, source: 'settings' });
   assert.deepEqual(events[0].params, { hour: 21, minute: 0, source: 'settings' });
 });
 
@@ -214,7 +215,7 @@ test('runReminderEnable: 既に拒否済みならダイアログも出さず誘�
     gateway.calls.map((c) => c.op),
     ['getStatus']
   );
-  assert.deepEqual(events, []);
+  assert.deepEqual(events, [{ name: 'reminder_primer_accepted', params: { source: 'settings' } }]);
 });
 
 test('runReminderEnable: API が例外を出しても投げず error を返す (クラッシュしない)', async () => {
@@ -235,8 +236,9 @@ test('runReminderEnable: API が例外を出しても投げず error を返す (
   }
 });
 
-test('runReminderEnable: 許可状態の取得が失敗したら未許可として扱いダイアログへ進む', async () => {
+test('runReminderEnable: 許可状態の取得が失敗したら未許可として扱いダイアログへ進み、失敗は onError へ渡す', async () => {
   const gateway = makeGateway({ fail: 'getStatus', requestResult: 'granted' });
+  const errors = [];
   const outcome = await runReminderEnable({
     gateway,
     primerAccepted: true,
@@ -245,7 +247,9 @@ test('runReminderEnable: 許可状態の取得が失敗したら未許可とし�
     time: { hour: 8, minute: 30 },
     source: 'settings',
     emit: () => {},
+    onError: (e) => errors.push(e),
   });
+  assert.equal(errors.length, 1);
   assert.equal(outcome.step, 'scheduled');
   assert.deepEqual(
     gateway.calls.map((c) => c.op),
@@ -451,7 +455,7 @@ test('配線: 設定タブとオンボーディング最終ステップにリマ
   assert.match(onboarding, /if \(goToReminderStep\) \{\s*setPhase\('reminder'\);/);
   const controls = read('src/features/reminder/components/ReminderControls.tsx');
   assert.match(controls, /ReminderDeniedGuide/);
-  assert.match(controls, /iOS の設定を開く/);
+  assert.match(controls, /設定アプリを開く/);
   const store = read('src/features/reminder/reminderStore.ts');
   // 通知は端末内ローカルのみ (リモートプッシュのトークンは取得しない)
   assert.match(store, /SchedulableTriggerInputTypes\.DAILY/);

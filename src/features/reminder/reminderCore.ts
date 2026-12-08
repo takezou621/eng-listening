@@ -197,6 +197,8 @@ export interface ReminderEnableDeps {
   time: ReminderTime;
   source: ReminderSource;
   emit: ReminderEventSink;
+  /** 許可状態の取得に失敗したとき (ダイアログは未許可として続行する)。記録は呼び出し側が担う */
+  onError?: (error: unknown) => void;
 }
 
 export type ReminderEnableOutcome =
@@ -220,17 +222,18 @@ export async function runReminderEnable(deps: ReminderEnableDeps): Promise<Remin
   if (!deps.primerAccepted) {
     return { step: 'show_primer', settings: current };
   }
+  deps.emit({ name: 'reminder_primer_accepted', params: { source: deps.source } });
 
   // 2. 現在の許可状態を確認し、未許可のときだけ OS のダイアログを出す
   let status: ReminderPermissionStatus;
   try {
     status = await gateway.getPermissionStatusAsync();
-  } catch {
+  } catch (e) {
+    deps.onError?.(e);
     status = 'undetermined';
   }
   const step = nextPermissionStep(true, status);
   if (step === 'request_permission') {
-    deps.emit({ name: 'reminder_primer_accepted', params: { source: deps.source } });
     try {
       status = await gateway.requestPermissionAsync();
     } catch {

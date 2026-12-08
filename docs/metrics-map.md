@@ -93,7 +93,7 @@
 
 | イベント | 発火箇所 | 発火タイミング | パラメータ | KPI |
 |---|---|---|---|---|
-| `reminder_primer_accepted` | `src/features/reminder/reminderCore.ts` (`runReminderEnable`) | ソフトプライマーの説明を経て通知の設定へ進み、未許可のため OS の許可ダイアログを出す直前 (既許可・既拒否では発火しない) | `source` | K8 母数 |
+| `reminder_primer_accepted` | `src/features/reminder/reminderCore.ts` (`runReminderEnable`) | ソフトプライマーの説明を経て通知の設定へ進んだとき (許可状態にかかわらず毎回。OS の許可ダイアログが出る場合はその直前) | `source` | K8 母数 |
 | `reminder_permission_result` | `src/features/reminder/reminderCore.ts` (`runReminderEnable`) | OS の許可ダイアログの結果が返ったとき (granted / denied)。既許可時は発火しない | `result` | **K9** |
 | `reminder_enabled` | `src/features/reminder/reminderCore.ts` (`runReminderEnable`) | リマインダーを ON にして通知の予約が完了したとき | `hour`, `minute`, `source` | **K8** |
 | `reminder_time_changed` | `src/features/reminder/reminderCore.ts` (`runReminderChange`) | ON のまま時刻を変えて再予約したとき | `hour`, `minute`, `source` | K8 補助 |
@@ -141,7 +141,7 @@
 | K5 | ペイウォール CVR | `purchase_completed` (`product_id` ≠ `restored`) ÷ `paywall_viewed`。単位は **ユーザー単位** (期間内にペイウォールを見たユーザー数を分母に、そのうち購入完了イベントを持つユーザー数を分子にする GA4 のユーザー数指標)。イベント数の比は同じユーザーの複数回閲覧で過小評価になる | プランは `product_id` で判定する (`com.takezou.englistening.premium.monthly` = 月額、`…premium.annual` = 年額)。中間に `paywall_plan_selected`、`purchase_started`。**`from` 別はユーザー単位では分離できない** (`purchase_completed` に `from` が無いため。D-12)。`from` 別は `paywall_viewed` → `purchase_started` の **セッション単位** の比較に留める。`paywall_plan_selected` はユーザーがタップしたときだけ発火し、既定の年額のまま購入した場合は出ない。収益は `purchase_completed` の `value` 合計。トライアル開始と有料購入は区別できない (`trial_started` 未実装) |
 | K6 | D1 / D7 継続 | GA4 の継続レポート (初回起動日 `first_open` を起点に 1 日後・7 日後にイベントのあるユーザーの割合) | アプリ独自イベントは使わない (GA4 の自動収集が正)。`diagnostic_level`・`lessons_completed_bucket`・`premium_status` で分割する |
 | K7 | Aha 到達率 | **初回起動ユーザーのコホート** (初回起動日ごと) のうち、`onboarding_completed` を持つユーザーの割合。GA4 では探索で `app_first_open` を持つユーザーを軸に `onboarding_completed` の有無で分ける | `docs/metrics.md` §6 の目標 60%。スキップ率も同じコホート基準 (`onboarding_skipped` を持つユーザー ÷ コホート)。同じ期間のイベント数の比は、期間前に初回起動したユーザーが分子だけに入り 100% を超え得るため使わない |
-| K8 | リマインダー設定率 | `reminder_enabled` を持つユーザー数 ÷ `app_first_open` のユーザー数 (期間は初回起動日でコホート化) | v1.25 で新設。`source` 別 (onboarding / settings) はユーザー単位で分離できないためイベント数の比で見る。`hour` の分布で選ばれやすい時刻を把握 |
+| K8 | リマインダー設定率 | **同一の初回起動コホート内で** `reminder_enabled` を持つユーザー数 ÷ `app_first_open` のユーザー数 (分子・分母とも初回起動日で絞る) | v1.25 で新設。`source` 別 (onboarding / settings) はユーザー単位で分離できないためイベント数の比で見る。`hour` の分布で選ばれやすい時刻を把握 |
 | K9 | 通知許諾率 | `reminder_permission_result` (`result` = `granted`) ÷ `reminder_permission_result` (全体) | v1.25 で新設。許可済みでダイアログが出なかった場合は分子にも分母にも入らない。`reminder_os_settings_tapped` は拒否後の再許可の試行 |
 | — | North Star | 週に 3 回以上 `lesson_completed` したユーザー数 | `docs/metrics.md` §6 の定義どおり |
 
