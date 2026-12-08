@@ -37,6 +37,13 @@ import { getLessonList } from '@/features/lesson/registry';
 import { useUserData } from '@/features/library/userStore';
 import { logEvent } from '@/features/analytics/analyticsStore';
 import { setGa4UserProperties } from '@/features/analytics/ga4';
+import {
+  ReminderDeniedGuide,
+  ReminderPrimer,
+  ReminderTimePicker,
+} from '@/features/reminder/components/ReminderControls';
+import { getReminderPermissionStatusAsync, useReminderActions } from '@/features/reminder/reminderStore';
+import { DEFAULT_REMINDER_TIME, type ReminderTime } from '@/features/reminder/reminderCore';
 import { useTheme } from '@/theme/AppThemeProvider';
 
 /**
@@ -45,7 +52,7 @@ import { useTheme } from '@/theme/AppThemeProvider';
  * タイプ別正答率の可視化・前回比較 (再診断)・おすすめレッスン提示・苦手自動登録を行う。
  */
 
-type Phase = 'intro' | 'question' | 'feedback' | 'result';
+type Phase = 'intro' | 'question' | 'feedback' | 'result' | 'reminder';
 
 const PREVIEW_PREVIOUS_ATTEMPT: Pick<
   DiagnosticAttempt,
@@ -137,6 +144,10 @@ function OnboardingScreen({
     completeOnboarding();
     router.replace('/(tabs)');
   };
+
+  // 初回オンボーディングは診断結果のあとにリマインダーの最終ステップを挟む (Issue #92)。
+  // 再診断と検証用 deep link (?step=result) は従来どおり直接ライブラリへ進む
+  const goToReminderStep = !isRediagnosis && stepParam !== 'result';
 
   const skip = () => {
     logEvent('onboarding_skipped');
@@ -322,7 +333,11 @@ function OnboardingScreen({
         }
         setGa4UserProperties({ diagnostic_level: level });
       }
-      finish();
+      if (goToReminderStep) {
+        setPhase('reminder');
+      } else {
+        finish();
+      }
     };
     return (
       <ResultScreen
@@ -331,6 +346,10 @@ function OnboardingScreen({
         onFinish={commitDiagnosticResult}
       />
     );
+  }
+
+  if (phase === 'reminder') {
+    return <ReminderStep onDone={finish} />;
   }
 
   return (
@@ -646,6 +665,89 @@ function QuestionPhase({
       >
         <ThemedText variant="caption" color="muted">
           スキップしてライブラリへ
+        </ThemedText>
+      </Pressable>
+    </Screen>
+  );
+}
+
+// ---------------------------------------------------------------------------
+
+/**
+ * オンボーディング最終ステップ: 毎日の学習リマインダー (Issue #92)。
+ * ソフトプライマー (説明) と時刻ピッカーを先に見せ、プライマリボタンを押したときに
+ * 初めて OS の許可ダイアログが出る。拒否されている場合は OS の設定への誘導を示す。
+ * 設定したら (または断ったら) ライブラリへ進む。
+ */
+function ReminderStep({ onDone }: { onDone: () => void }) {
+  const { colors } = useTheme();
+  const { enable, openOsSettings } = useReminderActions();
+  const [draft, setDraft] = useState<ReminderTime>(DEFAULT_REMINDER_TIME);
+  const [status, setStatus] = useState<'undetermined' | 'granted' | 'denied'>('undetermined');
+  const [busy, setBusy] = useState(false);
+  const [failed, setFailed] = useState(false);
+
+  useEffect(() => {
+    void getReminderPermissionStatusAsync().then(setStatus);
+  }, []);
+
+  const confirm = async () => {
+    if (busy) return;
+    setBusy(true);
+    setFailed(false);
+    const outcome = await enable(draft, 'onboarding');
+    setBusy(false);
+    if (outcome.step === 'scheduled') {
+      onDone();
+    } else if (outcome.step === 'guide_to_os_settings') {
+      setStatus('denied');
+    } else {
+      setFailed(true);
+    }
+  };
+
+  const primaryLabel =
+    status === 'granted' ? 'この時刻で設定する' : '通知を許可して設定する';
+
+  return (
+    <Screen>
+      <ThemedText variant="title">毎日の学習リマインダー</ThemedText>
+      <ThemedText variant="caption" color="muted" style={styles.subtitle}>
+        続ける習慣がつきやすいよう、決めた時刻にお知らせします。
+      </ThemedText>
+
+      <ReminderPrimer />
+      <ReminderTimePicker time={draft} onTimeChange={setDraft} disabled={busy} />
+
+      {status === 'denied' ? (
+        <ReminderDeniedGuide onOpenOsSettings={() => void openOsSettings('onboarding')} />
+      ) : (
+        <Pressable
+          style={[styles.primaryButton, { backgroundColor: colors.primary }]}
+          accessibilityRole="button"
+          disabled={busy}
+          onPress={() => void confirm()}
+        >
+          <ThemedText style={{ color: colors.primaryText, fontWeight: '700' }}>
+            {busy ? '設定中…' : primaryLabel}
+          </ThemedText>
+        </Pressable>
+      )}
+
+      {failed ? (
+        <ThemedText variant="caption" color="muted" style={styles.gap}>
+          お知らせを設定できませんでした。あとで設定タブから設定できます。
+        </ThemedText>
+      ) : null}
+
+      <Pressable
+        onPress={onDone}
+        hitSlop={{ top: 8, bottom: 8, left: 8, right: 8 }}
+        accessibilityRole="button"
+        style={styles.skipButton}
+      >
+        <ThemedText variant="caption" color="muted">
+          今は設定しないでライブラリへ
         </ThemedText>
       </Pressable>
     </Screen>

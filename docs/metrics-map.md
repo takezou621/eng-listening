@@ -1,6 +1,6 @@
 # 計測マップ: イベント ↔ 発火箇所 ↔ KPI 対応表
 
-最終更新: 2026-12-08（v1.24: `lesson_resume_*` の発火箇所を `lessonResumeCore.ts` へ更新 (純ロジック切り出しに伴う参照修正のみ。イベントの追加・削除・改名は無し)。v1.14: 2026-11 月次シート第 2 段を `docs/evidence/monthly/2026-11.md` に反映、D-13 に再確認結果を追記。v1.13: 2026-11 月次シート第 1 段を `docs/evidence/monthly/2026-11.md` に新設、D-13 に再確認結果を追記。v1.12: D-13 に再確認結果を追記。v1.8: v1.1〜v1.7 の学習ループ計測の棚卸し・突合。アプリの挙動・イベントの追加・削除・改名はしていない）
+最終更新: 2026-12-08（v1.25: `reminder_*` 6 イベントを追加 (§2.6b・K8 / K9)。v1.24: `lesson_resume_*` の発火箇所を `lessonResumeCore.ts` へ更新 (純ロジック切り出しに伴う参照修正のみ。イベントの追加・削除・改名は無し)。v1.14: 2026-11 月次シート第 2 段を `docs/evidence/monthly/2026-11.md` に反映、D-13 に再確認結果を追記。v1.13: 2026-11 月次シート第 1 段を `docs/evidence/monthly/2026-11.md` に新設、D-13 に再確認結果を追記。v1.12: D-13 に再確認結果を追記。v1.8: v1.1〜v1.7 の学習ループ計測の棚卸し・突合。アプリの挙動・イベントの追加・削除・改名はしていない）
 
 `docs/metrics.md` がイベント定義の正であり、本書はその **実コードとの突合結果** と **KPI の集計定義** をまとめた参照表です。イベントの定義を変えるときは `docs/metrics.md` を先に更新し、本書の対応表も同じ PR で更新します。
 
@@ -89,6 +89,19 @@
 |---|---|---|---|---|
 | `watch_session_synced` | `src/features/progress/progressStore.ts:364` | iPhone が Watch の学習セッションを取り込んだとき | `sessions_count` | 連携利用 |
 
+### 2.6b リマインダー (v1.25)
+
+| イベント | 発火箇所 | 発火タイミング | パラメータ | KPI |
+|---|---|---|---|---|
+| `reminder_primer_accepted` | `src/features/reminder/reminderCore.ts` (`runReminderEnable`) | ソフトプライマーの説明を経て通知の設定へ進んだとき (許可ダイアログの直前。毎回発火) | `source` | K8 母数 |
+| `reminder_permission_result` | `src/features/reminder/reminderCore.ts` (`runReminderEnable`) | OS の許可ダイアログの結果が返ったとき (granted / denied)。既許可時は発火しない | `result` | **K9** |
+| `reminder_enabled` | `src/features/reminder/reminderCore.ts` (`runReminderEnable`) | リマインダーを ON にして通知の予約が完了したとき | `hour`, `minute`, `source` | **K8** |
+| `reminder_time_changed` | `src/features/reminder/reminderCore.ts` (`runReminderChange`) | ON のまま時刻を変えて再予約したとき | `hour`, `minute`, `source` | K8 補助 |
+| `reminder_disabled` | `src/features/reminder/reminderCore.ts` (`runReminderChange`) | リマインダーを OFF にして予約を全取消したとき | `source` | K8 補助 |
+| `reminder_os_settings_tapped` | `src/features/reminder/reminderStore.ts` (`openReminderOsSettingsAsync`) | 許可拒否後に iOS の設定アプリを開く導線を押したとき | `source` | K9 補助 |
+
+純ロジックの発火順は `scripts/tests/reminderCore.test.mjs` で固定されている (プライマー → 許可結果 → 設定完了の順。プライマーを経ない許可要求は存在しない)。
+
 ### 2.7 ユーザープロパティ
 
 | プロパティ | 設定箇所 | 値 |
@@ -111,6 +124,7 @@
 | v1.6 | レッスン完了直後のミニ聞き分けクイズ (#103 / #123) | `lesson_quiz_shown` / `lesson_quiz_answered` / `lesson_quiz_skipped` | **K4 クイズ正答率**、スキップ率、`was_weak` 別の差 |
 | v1.7 | レッスン中断位置の永続化と「続きから再開」導線 (#97 前半 / #125) | `lesson_resume_offered` / `lesson_resume_chosen` | **K2 再開利用率** |
 | v1.8 | 計測定義と実装の棚卸し・突合 (本書。挙動変更なし) | なし | — |
+| v1.25 | 学習リマインダー通知 (時刻指定の端末内ローカル通知、#92 / PR #173) | `reminder_primer_accepted` / `reminder_permission_result` / `reminder_enabled` / `reminder_time_changed` / `reminder_disabled` / `reminder_os_settings_tapped` | **K8 リマインダー設定率**、**K9 通知許諾率**、K1 完走率と K6 D1/D7 の設定者 / 未設定者の差 |
 
 **#97 は前半のみ完了**。後半の「聞くだけ／ハンズフリー連続再生モード」は未実装 (#97 は OPEN のまま)。後半を実装する際はバックグラウンド再生の実機確認と、連続再生の開始・終了を計るイベントの新規定義 (`docs/metrics.md` を先に更新) が必要。
 
@@ -127,6 +141,8 @@
 | K5 | ペイウォール CVR | `purchase_completed` (`product_id` ≠ `restored`) ÷ `paywall_viewed`。単位は **ユーザー単位** (期間内にペイウォールを見たユーザー数を分母に、そのうち購入完了イベントを持つユーザー数を分子にする GA4 のユーザー数指標)。イベント数の比は同じユーザーの複数回閲覧で過小評価になる | プランは `product_id` で判定する (`com.takezou.englistening.premium.monthly` = 月額、`…premium.annual` = 年額)。中間に `paywall_plan_selected`、`purchase_started`。**`from` 別はユーザー単位では分離できない** (`purchase_completed` に `from` が無いため。D-12)。`from` 別は `paywall_viewed` → `purchase_started` の **セッション単位** の比較に留める。`paywall_plan_selected` はユーザーがタップしたときだけ発火し、既定の年額のまま購入した場合は出ない。収益は `purchase_completed` の `value` 合計。トライアル開始と有料購入は区別できない (`trial_started` 未実装) |
 | K6 | D1 / D7 継続 | GA4 の継続レポート (初回起動日 `first_open` を起点に 1 日後・7 日後にイベントのあるユーザーの割合) | アプリ独自イベントは使わない (GA4 の自動収集が正)。`diagnostic_level`・`lessons_completed_bucket`・`premium_status` で分割する |
 | K7 | Aha 到達率 | **初回起動ユーザーのコホート** (初回起動日ごと) のうち、`onboarding_completed` を持つユーザーの割合。GA4 では探索で `app_first_open` を持つユーザーを軸に `onboarding_completed` の有無で分ける | `docs/metrics.md` §6 の目標 60%。スキップ率も同じコホート基準 (`onboarding_skipped` を持つユーザー ÷ コホート)。同じ期間のイベント数の比は、期間前に初回起動したユーザーが分子だけに入り 100% を超え得るため使わない |
+| K8 | リマインダー設定率 | `reminder_enabled` を持つユーザー数 ÷ `app_first_open` のユーザー数 (期間は初回起動日でコホート化) | v1.25 で新設。`source` 別 (onboarding / settings) はユーザー単位で分離できないためイベント数の比で見る。`hour` の分布で選ばれやすい時刻を把握 |
+| K9 | 通知許諾率 | `reminder_permission_result` (`result` = `granted`) ÷ `reminder_permission_result` (全体) | v1.25 で新設。許可済みでダイアログが出なかった場合は分子にも分母にも入らない。`reminder_os_settings_tapped` は拒否後の再許可の試行 |
 | — | North Star | 週に 3 回以上 `lesson_completed` したユーザー数 | `docs/metrics.md` §6 の定義どおり |
 
 ## 5. 乖離・留意点一覧 (次版候補)

@@ -1,0 +1,116 @@
+import { ScrollView, StyleSheet, View } from 'react-native';
+
+import { Chip } from '@/components/Chip';
+import { ThemedText } from '@/components/ThemedText';
+import { useTheme } from '@/theme/AppThemeProvider';
+import {
+  REMINDER_HOUR_OPTIONS,
+  REMINDER_MINUTE_OPTIONS,
+  formatReminderTime,
+  type ReminderTime,
+} from '../reminderCore';
+
+/**
+ * リマインダー共通の入力部 (設定タブのシートとオンボーディング最終ステップで共用)。
+ * ソフトプライマー (説明 1 文) と時刻ピッカー (時 0–23 / 分 15 分刻み) からなる。
+ * ここには OS の許可ダイアログを直接出すボタンは置かない (ボタンは呼び出し側)。
+ */
+export function ReminderTimePicker({
+  time,
+  onTimeChange,
+  disabled = false,
+}: {
+  time: ReminderTime;
+  onTimeChange: (time: ReminderTime) => void;
+  disabled?: boolean;
+}) {
+  const { colors } = useTheme();
+
+  return (
+    <View style={[styles.pickerCard, { backgroundColor: colors.secondarySurface, borderColor: colors.border }]}>
+      <ThemedText variant="caption" color="muted">
+        時刻
+      </ThemedText>
+      <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.chipRow}>
+        {REMINDER_HOUR_OPTIONS.map((hour) => (
+          <Chip
+            key={hour}
+            label={`${hour} 時`}
+            variant="outlined"
+            active={time.hour === hour}
+            disabled={disabled}
+            onPress={() => onTimeChange({ hour, minute: time.minute })}
+          />
+        ))}
+      </ScrollView>
+      <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.chipRow}>
+        {REMINDER_MINUTE_OPTIONS.map((minute) => (
+          <Chip
+            key={minute}
+            label={`${String(minute).padStart(2, '0')} 分`}
+            variant="outlined"
+            active={time.minute === minute}
+            disabled={disabled}
+            onPress={() => onTimeChange({ hour: time.hour, minute })}
+          />
+        ))}
+      </ScrollView>
+      <ThemedText variant="caption" color="muted">
+        毎日 {formatReminderTime(time)} にお知らせ
+      </ThemedText>
+    </View>
+  );
+}
+
+export function ReminderPrimer() {
+  return (
+    <ThemedText variant="caption" color="muted">
+      選んだ時刻に、この端末内で学習のお知らせを受け取れます。
+    </ThemedText>
+  );
+}
+
+/** 許可拒否時の案内。OS の設定アプリへ誘導する (ここを押してもクラッシュしない) */
+export function ReminderDeniedGuide({ onOpenOsSettings }: { onOpenOsSettings: () => void }) {
+  const { colors } = useTheme();
+  return (
+    <View style={[styles.noticeCard, { backgroundColor: colors.surface, borderColor: colors.border }]}>
+      <ThemedText variant="caption" color="muted">
+        通知が許可されていません。iOS の設定で「通知」を許可すると使えます。
+      </ThemedText>
+      <ThemedText
+        color="primary"
+        accessibilityRole="button"
+        accessibilityLabel="iOSの設定を開く"
+        onPress={onOpenOsSettings}
+        style={styles.link}
+      >
+        iOS の設定を開く ›
+      </ThemedText>
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({
+  pickerCard: {
+    borderRadius: 12,
+    borderWidth: 1,
+    padding: 12,
+    gap: 8,
+    marginTop: 12,
+  },
+  chipRow: {
+    flexDirection: 'row',
+  },
+  noticeCard: {
+    borderRadius: 12,
+    borderWidth: 1,
+    padding: 12,
+    gap: 4,
+    marginTop: 12,
+  },
+  link: {
+    fontWeight: '700',
+    marginTop: 4,
+  },
+});

@@ -1,6 +1,6 @@
 # ミミトレ 計測設計
 
-最終更新: 2026-11-28（v1.8: イベント ↔ 発火箇所 ↔ KPI の対応表を `docs/metrics-map.md` に新設。v1.7: `lesson_resume_*` を追加。計測計画 v2: イベント拡充・ユーザープロパティ・Crashlytics）
+最終更新: 2026-12-08（v1.25: 学習リマインダー通知 (`reminder_*` 6 種) を追加。v1.8: イベント ↔ 発火箇所 ↔ KPI の対応表を `docs/metrics-map.md` に新設。v1.7: `lesson_resume_*` を追加。計測計画 v2: イベント拡充・ユーザープロパティ・Crashlytics）
 
 事業の最重要目的は「リリース」ではなく、インストールしたユーザーが使い続け、課金につながることです。その判断に使う指標と、アプリが記録するイベントを定義します。本書が計測の正であり、イベント名・意味を変更するときは本書を先に更新します。
 
@@ -16,7 +16,7 @@
 
 ## 2. 記録イベント（計測計画 v2）
 
-v1 で実装した 9 イベントに、計測計画 v2 と v1.1〜v1.7 の各版でイベントを追加し、現在 **37 行・38 種**（`logEvent` で記録する 37 種 + GA4 にだけ送る `screen_view`）です。パラメータは GA4 送信時の名前（snake_case）で記載します。
+v1 で実装した 9 イベントに、計測計画 v2 と v1.1〜v1.7 の各版でイベントを追加し、現在 **43 行・44 種**（`logEvent` で記録する 43 種 + GA4 にだけ送る `screen_view`）です。パラメータは GA4 送信時の名前（snake_case）で記載します。
 
 各イベントの実コードの発火箇所、版ごとのテーマとの対応、KPI の集計定義は **`docs/metrics-map.md`** を参照してください。イベントを追加・変更するときは本書と `docs/metrics-map.md` を同じ PR で更新します。
 
@@ -59,8 +59,16 @@ v1 で実装した 9 イベントに、計測計画 v2 と v1.1〜v1.7 の各版
 | `lesson_quiz_answered` | `lesson_id`, `question_index`, `correct`, `sound_change_type`, `was_weak` | 検索練習 (空欄選択) の正答動向。`was_weak` は出題文が事前に苦手フレーズ登録済みだったか |
 | `lesson_quiz_skipped` | `lesson_id`, `answered_count` | クイズを中断して完了画面へ進めた割合 (導線の負担になりすぎていないか) |
 | `screen_view` | `screen_name`（home/phrases/progress/settings/lesson/onboarding/paywall/legal） | 画面遷移・滞在の把握（自動収集と併用） |
+| `reminder_primer_accepted` | `source`（onboarding/settings） | ソフトプライマー (「設定した時刻にお知らせします」) の説明を読んだうえで、通知の設定へ進んだ回数。OS の許可ダイアログはこのあとにしか出ない (#92) |
+| `reminder_permission_result` | `result`（granted/denied） | 通知許諾率。`granted ÷ (granted + denied)`。既に許可済みでダイアログが出なかった場合は発火しない |
+| `reminder_enabled` | `hour`, `minute`, `source`（onboarding/settings） | リマインダーを ON にした回数。設定率 = `reminder_enabled` を 1 回以上出したユーザー ÷ 初回起動ユーザー |
+| `reminder_time_changed` | `hour`, `minute`, `source`（onboarding/settings） | ON のまま時刻だけ変えた回数 (通知の再登録とセット) |
+| `reminder_disabled` | `source`（onboarding/settings） | リマインダーを OFF にした回数 (通知の全取消とセット) |
+| `reminder_os_settings_tapped` | `source`（onboarding/settings） | 許可拒否後に iOS の設定アプリへの誘導を押した回数 |
 
 クイズ (`lesson_quiz_*`) はレッスン最終文の再生完了後・完了画面の前に最大 2 問を出す。正誤は苦手フレーズの復習スケジュール (`weak_phrase_reviewed` と同じ間隔反復) と音変化タイプ別習熟度にも反映されるため、クイズ経由で苦手フレーズが追加・昇段した場合は `weak_phrase_added` / `weak_phrase_graduated` も併発する。`sound_change_type` は出題した空欄の音変化タイプ。
+
+リマインダー (`reminder_*`) は端末内ローカル通知のみで、通知の予定時刻 (`hour` / `minute`) 以外の情報は外部に送信しない。プッシュトークンの収集は行わない。`source` はオンボーディング最終ステップ (onboarding) か設定タブ (settings) のどちらで操作したか。設定率と許諾率は D1 / D7 継続率への影響判定に使い、基準値と判定日は `docs/appstore/release-plan-1.25.md` に記す。
 
 `weak_phrase_playlist_finished` の `played_count` は、モデル音声を文末まで聞いた、または録音を完了したフレーズの件数（「次へ」で読み飛ばした分は含まない）。`completed` は最後のフレーズまで到達したときに `true`、途中で閉じたときに `false`。
 

@@ -2,11 +2,14 @@ import { useEffect, useState } from 'react';
 import { AppState, Linking, Pressable, StyleSheet, View } from 'react-native';
 
 import { DailyGoalSheet } from '@/components/DailyGoalSheet';
+import { ReminderSheet } from '@/components/ReminderSheet';
 import { Screen } from '@/components/Screen';
 import { ThemedText } from '@/components/ThemedText';
 import { APP_CONFIG } from '@/config/appConfig';
 import { useRouter } from 'expo-router';
 import { logEvent } from '@/features/analytics/analyticsStore';
+import { formatReminderTime, isReminderEnabled } from '@/features/reminder/reminderCore';
+import { loadReminderSettingsAsync, useReminderSettings } from '@/features/reminder/reminderStore';
 import {
   initBillingAsync,
   restorePurchasesAsync,
@@ -82,14 +85,17 @@ export default function SettingsScreen() {
   const { dailyGoalMinutes, setDailyGoalMinutes } = useUserData();
   const diagnosticHistory = useDiagnosticHistory();
   const progressDays = useProgressData();
+  const reminder = useReminderSettings();
   const [nowMs, setNowMs] = useState(() => Date.now());
   const [goalSheetVisible, setGoalSheetVisible] = useState(false);
+  const [reminderSheetVisible, setReminderSheetVisible] = useState(false);
   const [restoring, setRestoring] = useState(false);
   const [restoreMessage, setRestoreMessage] = useState('');
 
   useEffect(() => {
     void initBillingAsync();
     void loadDiagnosticHistoryAsync();
+    void loadReminderSettingsAsync();
     const sub = AppState.addEventListener('change', (state) => {
       if (state === 'active') setNowMs(Date.now());
     });
@@ -168,6 +174,11 @@ export default function SettingsScreen() {
           onPress={() => setGoalSheetVisible(true)}
         />
         <LinkRow
+          label="毎日の学習リマインダー"
+          value={isReminderEnabled(reminder) ? `毎日 ${formatReminderTime(reminder)}` : 'OFF'}
+          onPress={() => setReminderSheetVisible(true)}
+        />
+        <LinkRow
           label="聞き取り診断をもう一度行う"
           value={diagnosticRowValue}
           onPress={() => router.push('/onboarding?mode=rediagnosis')}
@@ -224,6 +235,7 @@ export default function SettingsScreen() {
         onSelectGoal={setDailyGoalMinutes}
         onClose={() => setGoalSheetVisible(false)}
       />
+      <ReminderSheet visible={reminderSheetVisible} onClose={() => setReminderSheetVisible(false)} />
     </Screen>
   );
 }

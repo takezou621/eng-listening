@@ -55,7 +55,13 @@ export type AnalyticsEventType =
   | 'weak_phrase_reviewed'
   | 'weak_phrase_graduated'
   | 'weak_phrase_playlist_started'
-  | 'weak_phrase_playlist_finished';
+  | 'weak_phrase_playlist_finished'
+  | 'reminder_primer_accepted'
+  | 'reminder_permission_result'
+  | 'reminder_enabled'
+  | 'reminder_time_changed'
+  | 'reminder_disabled'
+  | 'reminder_os_settings_tapped';
 
 export interface AnalyticsEvent {
   /** 端末内連番 (1 起算) */
