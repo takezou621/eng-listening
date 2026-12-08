@@ -42,7 +42,7 @@ import {
   ReminderPrimer,
   ReminderTimePicker,
 } from '@/features/reminder/components/ReminderControls';
-import { getReminderPermissionStatusAsync, useReminderActions } from '@/features/reminder/reminderStore';
+import { useReminderActions, useReminderPermissionStatus } from '@/features/reminder/reminderStore';
 import { DEFAULT_REMINDER_TIME, type ReminderTime } from '@/features/reminder/reminderCore';
 import { useTheme } from '@/theme/AppThemeProvider';
 
@@ -275,7 +275,7 @@ function OnboardingScreen({
       stepParam === 'result' && compareParam === '1'
         ? PREVIEW_PREVIOUS_ATTEMPT
         : latestPreviousAttempt;
-    const commitDiagnosticResult = (recommendedLessonId: string | null) => {
+    const commitDiagnosticResult = (recommendedLessonId: string | null, lessonToOpen?: string) => {
       // 検証用 deep link (?step=result) の架空の結果は分析ログ・履歴・苦手フレーズへ記録しない
       if (stepParam !== 'result') {
         const missedItems = results
@@ -333,7 +333,11 @@ function OnboardingScreen({
         }
         setGa4UserProperties({ diagnostic_level: level });
       }
-      if (goToReminderStep) {
+      if (lessonToOpen) {
+        // レッスンへ直接進む導線はオンボーディングを完了させてから遷移する
+        finish();
+        router.push(`/lesson?lesson=${lessonToOpen}`);
+      } else if (goToReminderStep) {
         setPhase('reminder');
       } else {
         finish();
@@ -682,14 +686,10 @@ function QuestionPhase({
 function ReminderStep({ onDone }: { onDone: () => void }) {
   const { colors } = useTheme();
   const { enable, openOsSettings } = useReminderActions();
+  const status = useReminderPermissionStatus();
   const [draft, setDraft] = useState<ReminderTime>(DEFAULT_REMINDER_TIME);
-  const [status, setStatus] = useState<'undetermined' | 'granted' | 'denied'>('undetermined');
   const [busy, setBusy] = useState(false);
   const [failed, setFailed] = useState(false);
-
-  useEffect(() => {
-    void getReminderPermissionStatusAsync().then(setStatus);
-  }, []);
 
   const confirm = async () => {
     if (busy) return;
@@ -700,23 +700,20 @@ function ReminderStep({ onDone }: { onDone: () => void }) {
     if (outcome.step === 'scheduled') {
       onDone();
     } else if (outcome.step === 'guide_to_os_settings') {
-      setStatus('denied');
+      // status ('denied') にもとづく OS 設定への案内で示す
     } else {
       setFailed(true);
     }
   };
 
-  const primaryLabel =
-    status === 'granted' ? 'この時刻で設定する' : '通知を許可して設定する';
+  const primaryLabel = status === 'granted' ? 'この時刻で設定する' : '通知を許可して設定する';
 
   return (
     <Screen>
       <ThemedText variant="title">毎日の学習リマインダー</ThemedText>
-      <ThemedText variant="caption" color="muted" style={styles.subtitle}>
-        続ける習慣がつきやすいよう、決めた時刻にお知らせします。
-      </ThemedText>
-
-      <ReminderPrimer />
+      <View style={styles.subtitle}>
+        <ReminderPrimer />
+      </View>
       <ReminderTimePicker time={draft} onTimeChange={setDraft} disabled={busy} />
 
       {status === 'denied' ? (
@@ -725,6 +722,7 @@ function ReminderStep({ onDone }: { onDone: () => void }) {
         <Pressable
           style={[styles.primaryButton, { backgroundColor: colors.primary }]}
           accessibilityRole="button"
+          accessibilityState={{ disabled: busy, busy }}
           disabled={busy}
           onPress={() => void confirm()}
         >
@@ -763,10 +761,9 @@ function ResultScreen({
 }: {
   results: DiagnosticResult[];
   previousAttempt: Pick<DiagnosticAttempt, 'score' | 'total' | 'accuracyPercent' | 'byType'> | null;
-  onFinish: (recommendedLessonId: string | null) => void;
+  onFinish: (recommendedLessonId: string | null, lessonToOpen?: string) => void;
 }) {
   const { scheme, colors } = useTheme();
-  const router = useRouter();
   const missed = countMissedTypes(results);
   const totalCount = Math.max(results.length, 1);
   const correctCount = results.filter((r) => r.correct).length;
@@ -787,8 +784,7 @@ function ResultScreen({
 
   const openCurriculumLesson = (lessonId: string) => {
     logEvent('curriculum_viewed', { from: 'result' });
-    onFinish(primaryLessonId);
-    router.push(`/lesson?lesson=${lessonId}`);
+    onFinish(primaryLessonId, lessonId);
   };
 
   return (

@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import { Pressable, StyleSheet, Switch, View } from 'react-native';
 
 import { BottomSheet } from '@/components/BottomSheet';
@@ -10,12 +10,11 @@ import {
   ReminderTimePicker,
 } from '@/features/reminder/components/ReminderControls';
 import {
-  getReminderPermissionStatusAsync,
   useReminderActions,
+  useReminderPermissionStatus,
   useReminderSettings,
 } from '@/features/reminder/reminderStore';
 import {
-  type ReminderPermissionStatus,
   type ReminderTime,
 } from '@/features/reminder/reminderCore';
 
@@ -28,12 +27,12 @@ export function ReminderSheet({ visible, onClose }: { visible: boolean; onClose:
   // 中身は開いている間だけマウントする (= 開くたびに保存済み設定と許可状態を読み直す)
   return (
     <BottomSheet visible={visible} title="毎日の学習リマインダー" onClose={onClose}>
-      {visible ? <ReminderSheetBody onClose={onClose} /> : null}
+      {visible ? <ReminderSheetBody /> : null}
     </BottomSheet>
   );
 }
 
-function ReminderSheetBody({ onClose }: { onClose: () => void }) {
+function ReminderSheetBody() {
   const { colors } = useTheme();
   const settings = useReminderSettings();
   const { enable, update, openOsSettings } = useReminderActions();
@@ -41,59 +40,60 @@ function ReminderSheetBody({ onClose }: { onClose: () => void }) {
     hour: settings.hour,
     minute: settings.minute,
   }));
-  const [status, setStatus] = useState<ReminderPermissionStatus>('undetermined');
+  const status = useReminderPermissionStatus();
   const [pending, setPending] = useState(false);
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState('');
 
-  useEffect(() => {
-    void getReminderPermissionStatusAsync().then(setStatus);
-  }, []);
-
   const enabled = settings.enabled;
 
-  const confirmEnable = async () => {
+  const run = async (task: () => Promise<void>) => {
     if (busy) return;
     setBusy(true);
     setMessage('');
-    const outcome = await enable(draft, 'settings');
+    await task();
     setBusy(false);
-    if (outcome.step === 'scheduled') {
-      setPending(false);
-      setStatus('granted');
-      setMessage('お知らせを設定しました。');
-      return;
-    }
-    if (outcome.step === 'guide_to_os_settings') {
-      setPending(false);
-      setStatus('denied');
-      return;
-    }
-    setPending(false);
-    setMessage('お知らせを設定できませんでした。時間をおいて再度お試しください。');
   };
 
-  const handleToggle = async (value: boolean) => {
+  const confirmEnable = () =>
+    run(async () => {
+      const outcome = await enable(draft, 'settings');
+      setPending(false);
+      if (outcome.step === 'scheduled') setMessage('お知らせを設定しました。');
+      else if (outcome.step === 'error')
+        setMessage('お知らせを設定できませんでした。時間をおいて再度お試しください。');
+      // guide_to_os_settings は status ('denied') にもとづく案内で示す
+    });
+
+  const handleToggle = (value: boolean) => {
     if (value) {
       if (!enabled) setPending(true);
       return;
     }
     setPending(false);
     if (enabled) {
-      const ok = await update(null, 'settings');
-      setMessage(ok ? 'お知らせを止めました。' : '変更できませんでした。再度お試しください。');
+      void run(async () => {
+        const ok = await update(null, 'settings');
+        setMessage(ok ? 'お知らせを止めました。' : '変更できませんでした。再度お試しください。');
+      });
     }
   };
 
-  const handleTimeChange = async (time: ReminderTime) => {
+  const handleTimeChange = (time: ReminderTime) => {
     setDraft(time);
     if (enabled) {
-      const ok = await update({ enabled: true, ...time }, 'settings');
-      if (!ok) setMessage('時刻を変更できませんでした。再度お試しください。');
+      void run(async () => {
+        const ok = await update({ enabled: true, ...time }, 'settings');
+        if (!ok) {
+          setDraft({ hour: settings.hour, minute: settings.minute });
+          setMessage('時刻を変更できませんでした。再度お試しください。');
+        }
+      });
     }
   };
 
   const denied = !enabled && !pending && status === 'denied';
+  const primaryLabel = status === 'granted' ? 'この時刻で設定する' : '通知を許可して設定する';
 
   return (
     <>
@@ -101,7 +101,7 @@ function ReminderSheetBody({ onClose }: { onClose: () => void }) {
         <ThemedText>お知らせする</ThemedText>
         <Switch
           value={enabled || pending}
-          onValueChange={(value) => void handleToggle(value)}
+          onValueChange={handleToggle}
           disabled={busy}
           accessibilityLabel="毎日の学習リマインダー"
           trackColor={{ true: colors.primary, false: colors.border }}
@@ -111,7 +111,7 @@ function ReminderSheetBody({ onClose }: { onClose: () => void }) {
       <ReminderPrimer />
       <ReminderTimePicker
         time={draft}
-        onTimeChange={(time) => void handleTimeChange(time)}
+        onTimeChange={handleTimeChange}
         disabled={!enabled && !pending}
       />
 
@@ -119,11 +119,12 @@ function ReminderSheetBody({ onClose }: { onClose: () => void }) {
         <Pressable
           style={[styles.primaryButton, { backgroundColor: colors.primary }]}
           accessibilityRole="button"
+          accessibilityState={{ disabled: busy, busy }}
           disabled={busy}
           onPress={() => void confirmEnable()}
         >
           <ThemedText style={{ color: colors.primaryText, fontWeight: '700' }}>
-            {busy ? '設定中…' : '通知を許可して設定する'}
+            {busy ? '設定中…' : primaryLabel}
           </ThemedText>
         </Pressable>
       ) : null}

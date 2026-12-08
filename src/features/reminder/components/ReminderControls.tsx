@@ -1,4 +1,4 @@
-import { ScrollView, StyleSheet, View } from 'react-native';
+import { Pressable, ScrollView, StyleSheet, View } from 'react-native';
 
 import { Chip } from '@/components/Chip';
 import { ThemedText } from '@/components/ThemedText';
@@ -31,7 +31,11 @@ export function ReminderTimePicker({
       <ThemedText variant="caption" color="muted">
         時刻
       </ThemedText>
-      <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.chipRow}>
+      <ScrollView
+        horizontal
+        showsHorizontalScrollIndicator={false}
+        contentContainerStyle={styles.chipRow}
+      >
         {REMINDER_HOUR_OPTIONS.map((hour) => (
           <Chip
             key={hour}
@@ -43,7 +47,11 @@ export function ReminderTimePicker({
           />
         ))}
       </ScrollView>
-      <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.chipRow}>
+      <ScrollView
+        horizontal
+        showsHorizontalScrollIndicator={false}
+        contentContainerStyle={styles.chipRow}
+      >
         {REMINDER_MINUTE_OPTIONS.map((minute) => (
           <Chip
             key={minute}
@@ -78,15 +86,17 @@ export function ReminderDeniedGuide({ onOpenOsSettings }: { onOpenOsSettings: ()
       <ThemedText variant="caption" color="muted">
         通知が許可されていません。iOS の設定で「通知」を許可すると使えます。
       </ThemedText>
-      <ThemedText
-        color="primary"
+      <Pressable
+        onPress={onOpenOsSettings}
+        hitSlop={{ top: 8, bottom: 8, left: 8, right: 8 }}
         accessibilityRole="button"
         accessibilityLabel="iOSの設定を開く"
-        onPress={onOpenOsSettings}
         style={styles.link}
       >
-        iOS の設定を開く ›
-      </ThemedText>
+        <ThemedText color="primary" style={styles.linkText}>
+          iOS の設定を開く ›
+        </ThemedText>
+      </Pressable>
     </View>
   );
 }
@@ -101,6 +111,8 @@ const styles = StyleSheet.create({
   },
   chipRow: {
     flexDirection: 'row',
+    alignItems: 'center',
+    gap: 8,
   },
   noticeCard: {
     borderRadius: 12,
@@ -110,7 +122,10 @@ const styles = StyleSheet.create({
     marginTop: 12,
   },
   link: {
+    alignSelf: 'flex-start',
+    paddingVertical: 4,
+  },
+  linkText: {
     fontWeight: '700',
-    marginTop: 4,
   },
 });

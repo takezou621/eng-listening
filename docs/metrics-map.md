@@ -12,9 +12,9 @@
 
 | 観点 | 結果 |
 |---|---|
-| 定義のみで未実装のイベント | **0 件**（§2 の全 37 行に発火箇所がある） |
+| 定義のみで未実装のイベント | **0 件**（§2 の全 43 行に発火箇所がある。v1.25 の `reminder_*` 6 行を含む） |
 | 実装のみで未定義のイベント | **0 件**（`logEvent` に渡す全イベント名が `AnalyticsEventType` 型と §2 にある） |
-| `AnalyticsEventType` 型 (37 種) と §2 の整合 | 一致。`screen_view` は型に含まれない（§5 の D-1） |
+| `AnalyticsEventType` 型 (43 種) と §2 の整合 | 一致。`screen_view` は型に含まれない（§5 の D-1） |
 | パラメータの過不足 | 定義に無い値が送られているもの 2 件（D-3・D-4）、定義どおりだが集計時に注意が要るもの 3 件（D-5〜D-7） |
 | KPI を識別できない点 | 4 件（D-8〜D-10・D-12）。今版ではコードを変えず、次版候補として記録 |
 
@@ -93,7 +93,7 @@
 
 | イベント | 発火箇所 | 発火タイミング | パラメータ | KPI |
 |---|---|---|---|---|
-| `reminder_primer_accepted` | `src/features/reminder/reminderCore.ts` (`runReminderEnable`) | ソフトプライマーの説明を経て通知の設定へ進んだとき (許可ダイアログの直前。毎回発火) | `source` | K8 母数 |
+| `reminder_primer_accepted` | `src/features/reminder/reminderCore.ts` (`runReminderEnable`) | ソフトプライマーの説明を経て通知の設定へ進み、未許可のため OS の許可ダイアログを出す直前 (既許可・既拒否では発火しない) | `source` | K8 母数 |
 | `reminder_permission_result` | `src/features/reminder/reminderCore.ts` (`runReminderEnable`) | OS の許可ダイアログの結果が返ったとき (granted / denied)。既許可時は発火しない | `result` | **K9** |
 | `reminder_enabled` | `src/features/reminder/reminderCore.ts` (`runReminderEnable`) | リマインダーを ON にして通知の予約が完了したとき | `hour`, `minute`, `source` | **K8** |
 | `reminder_time_changed` | `src/features/reminder/reminderCore.ts` (`runReminderChange`) | ON のまま時刻を変えて再予約したとき | `hour`, `minute`, `source` | K8 補助 |

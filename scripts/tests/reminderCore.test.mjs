@@ -395,6 +395,13 @@ test('配線: 設定タブとオンボーディング最終ステップにリマ
   assert.match(settings, /<ReminderSheet /);
   const onboarding = read('src/app/onboarding.tsx');
   assert.match(onboarding, /type Phase = [^\n]*'reminder'/);
+  // レッスンへ直接進む導線はオンボーディングを完了 (finish) してから遷移する
+  assert.match(onboarding, /if \(lessonToOpen\) \{\s*\/\/[^\n]*\n\s*finish\(\);\n\s*router\.push\(/);
+  assert.doesNotMatch(onboarding, /onFinish\(primaryLessonId\);\n\s*router\.push/);
+  // レイアウトの初回マウントで予約の再同期を読み込む
+  assert.match(read('src/app/_layout.tsx'), /void loadReminderSettingsAsync\(\)/);
+  // OS の設定から戻ったときに許可状態を読み直す
+  assert.match(read('src/features/reminder/reminderStore.ts'), /AppState\.addEventListener\('change'/);
   assert.match(onboarding, /<ReminderStep onDone=\{finish\} \/>/);
   // 再診断と deep link 検証は従来どおり直接完了
   assert.match(onboarding, /const goToReminderStep = !isRediagnosis && stepParam !== 'result'/);
@@ -404,7 +411,8 @@ test('配線: 設定タブとオンボーディング最終ステップにリマ
   assert.match(controls, /iOS の設定を開く/);
   const store = read('src/features/reminder/reminderStore.ts');
   // 通知は端末内ローカルのみ (リモートプッシュのトークンは取得しない)
-  assert.match(store, /repeats: true/);
+  assert.match(store, /SchedulableTriggerInputTypes\.DAILY/);
+  assert.doesNotMatch(store, /SchedulableTriggerInputTypes\.CALENDAR/);
   assert.doesNotMatch(store, /getDevicePushTokenAsync|getExpoPushTokenAsync|registerForPushNotifications/);
   assert.match(store, /Linking\.openSettings\(\)/);
 });
