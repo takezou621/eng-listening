@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, View } from 'react-native';
 
 import { Chip } from '@/components/Chip';
@@ -25,6 +26,11 @@ export function ReminderTimePicker({
   disabled?: boolean;
 }) {
   const { colors } = useTheme();
+  // 初期表示位置はマウント時の選択時刻から 1 回だけ決める (タップのたびにスクロールが飛ばないように)
+  const [initialOffset] = useState(() => ({
+    x: HOUR_CHIP_STEP * Math.max(time.hour - 2, 0),
+    y: 0,
+  }));
 
   return (
     <View style={[styles.pickerCard, { backgroundColor: colors.secondarySurface, borderColor: colors.border }]}>
@@ -36,7 +42,7 @@ export function ReminderTimePicker({
         horizontal
         showsHorizontalScrollIndicator={false}
         contentContainerStyle={styles.chipRow}
-        contentOffset={{ x: HOUR_CHIP_STEP * Math.max(time.hour - 2, 0), y: 0 }}
+        contentOffset={initialOffset}
       >
         {REMINDER_HOUR_OPTIONS.map((hour) => (
           <Chip
@@ -119,8 +125,6 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     gap: 8,
   },
-  /** 時チップ 1 個の幅 (約 63pt) + gap 8 */
-  hourChipStep: 71,
   noticeCard: {
     borderRadius: 12,
     borderWidth: 1,
