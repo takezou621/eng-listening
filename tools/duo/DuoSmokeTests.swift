@@ -65,9 +65,9 @@ final class DuoSmokeTests: XCTestCase {
         let progressTitle = app.staticTexts["進捗"]
         let tabResponded = progressTitle.waitForExistence(timeout: 6)
         NSLog("DUO-EVIDENCE tabTapResponded=%@", tabResponded ? "YES" : "NO")
-        if tabResponded {
-            app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "ホーム")).firstMatch.tap()
-        }
+        // タップが遅れて効くことがあるため、結果にかかわらずホームへ戻してからカードを待つ
+        app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "ホーム")).firstMatch.tap()
+        XCTAssertTrue(card.waitForExistence(timeout: 10), "ホームにおすすめカードが戻るべき")
 
         // Record frames as evidence for the sensor-bar / safe-area analysis.
         let tabBar = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "ホーム")).firstMatch
