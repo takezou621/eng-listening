@@ -146,8 +146,8 @@ function OnboardingScreen({
   };
 
   // 初回オンボーディングは診断結果のあとにリマインダーの最終ステップを挟む (Issue #92)。
-  // 再診断と検証用 deep link (?step=result) は従来どおり直接ライブラリへ進む
-  const goToReminderStep = !isRediagnosis && stepParam !== 'result';
+  // 再診断と検証用 deep link (?step=result / ?step=questions) は従来どおり直接ライブラリへ進む
+  const goToReminderStep = !isRediagnosis && stepParam === undefined;
 
   const skip = () => {
     logEvent('onboarding_skipped');
@@ -742,6 +742,8 @@ function ReminderStep({ onDone }: { onDone: () => void }) {
         onPress={onDone}
         hitSlop={{ top: 8, bottom: 8, left: 8, right: 8 }}
         accessibilityRole="button"
+        accessibilityState={{ disabled: busy, busy }}
+        disabled={busy}
         style={styles.skipButton}
       >
         <ThemedText variant="caption" color="muted">

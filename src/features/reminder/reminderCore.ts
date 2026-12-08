@@ -280,6 +280,16 @@ export async function runReminderChange(deps: ReminderChangeDeps): Promise<Remin
   try {
     await applyOps(deps.gateway, ops);
   } catch {
+    // 取消しのあとの再予約に失敗したら、旧時刻の予約を復元して「ON なのに通知が無い」状態を避ける
+    if (next && deps.scheduledTime && timeEquals(deps.current, deps.scheduledTime)) {
+      try {
+        await applyOps(deps.gateway, [
+          { type: 'schedule', identifier: REMINDER_IDENTIFIER, time: deps.scheduledTime },
+        ]);
+      } catch {
+        // 復元も失敗した場合は設定を前のまま保つ (次回起動時の再同期で予約を作り直す)
+      }
+    }
     return { ok: false, settings: deps.current, ops: [] };
   }
   for (const event of resolveChangeEvents(deps.current, next, deps.source)) deps.emit(event);

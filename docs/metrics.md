@@ -68,7 +68,7 @@ v1 で実装した 9 イベントに、計測計画 v2 と v1.1〜v1.7 の各版
 
 クイズ (`lesson_quiz_*`) はレッスン最終文の再生完了後・完了画面の前に最大 2 問を出す。正誤は苦手フレーズの復習スケジュール (`weak_phrase_reviewed` と同じ間隔反復) と音変化タイプ別習熟度にも反映されるため、クイズ経由で苦手フレーズが追加・昇段した場合は `weak_phrase_added` / `weak_phrase_graduated` も併発する。`sound_change_type` は出題した空欄の音変化タイプ。
 
-リマインダー (`reminder_*`) は端末内ローカル通知のみで、通知の予定時刻 (`hour` / `minute`) 以外の情報は外部に送信しない。プッシュトークンの収集は行わない。`source` はオンボーディング最終ステップ (onboarding) か設定タブ (settings) のどちらで操作したか。設定率と許諾率は D1 / D7 継続率への影響判定に使い、基準値と判定日は `docs/appstore/release-plan-1.25.md` に記す。
+リマインダーの通知本体は端末内ローカル通知のみで、プッシュトークンの収集や通知のための外部送信は行わない。他のイベントと同じく `reminder_*` の計測イベント (`source` / `result` / `hour` / `minute`) は GA4 へ送られる。`source` はオンボーディング最終ステップ (onboarding) か設定タブ (settings) のどちらで操作したか。設定率と許諾率は D1 / D7 継続率への影響判定に使い、基準値と判定日は `docs/appstore/release-plan-1.25.md` に記す。
 
 `weak_phrase_playlist_finished` の `played_count` は、モデル音声を文末まで聞いた、または録音を完了したフレーズの件数（「次へ」で読み飛ばした分は含まない）。`completed` は最後のフレーズまで到達したときに `true`、途中で閉じたときに `false`。
 

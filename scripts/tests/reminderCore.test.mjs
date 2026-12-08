@@ -362,6 +362,50 @@ test('runReminderChange: 予約・取消が失敗したら設定を前のまま�
   }
 });
 
+test('runReminderChange: 時刻変更の再予約に失敗したら旧時刻の予約を復元して ok:false', async () => {
+  const gateway = makeGateway();
+  let attempts = 0;
+  const original = gateway.scheduleDailyNotificationAsync;
+  gateway.scheduleDailyNotificationAsync = async (id, time) => {
+    attempts += 1;
+    gateway.calls.push({ op: 'schedule', identifier: id, time: { ...time } });
+    if (attempts === 1) throw new Error('boom');
+    return id;
+  };
+  const outcome = await runReminderChange({
+    gateway,
+    current: { enabled: true, hour: 20, minute: 0 },
+    scheduledTime: { hour: 20, minute: 0 },
+    next: { enabled: true, hour: 7, minute: 0 },
+    source: 'settings',
+    emit: () => {},
+  });
+  assert.equal(outcome.ok, false);
+  assert.deepEqual(outcome.settings, { enabled: true, hour: 20, minute: 0 });
+  assert.equal(JSON.stringify(ops(gateway.calls)), JSON.stringify([
+    { op: 'cancelAll' },
+    { op: 'schedule', identifier: REMINDER_IDENTIFIER, time: { hour: 7, minute: 0 } },
+    { op: 'schedule', identifier: REMINDER_IDENTIFIER, time: { hour: 20, minute: 0 } },
+  ]));
+});
+
+test('runReminderChange: 予約済みでない失敗では復元の予約を試みない', async () => {
+  const gateway = makeGateway({ fail: 'schedule' });
+  const outcome = await runReminderChange({
+    gateway,
+    current: { enabled: false, hour: 20, minute: 0 },
+    scheduledTime: null,
+    next: { enabled: true, hour: 20, minute: 0 },
+    source: 'settings',
+    emit: () => {},
+  });
+  assert.equal(outcome.ok, false);
+  assert.deepEqual(
+    gateway.calls.filter((c) => c.op === 'schedule').length,
+    1
+  );
+});
+
 // --- 画面配線のソース検査 -----------------------------------------------------
 
 const read = (path) => readFileSync(new URL(`../../${path}`, import.meta.url), 'utf8');
@@ -404,7 +448,7 @@ test('配線: 設定タブとオンボーディング最終ステップにリマ
   assert.match(read('src/features/reminder/reminderStore.ts'), /AppState\.addEventListener\('change'/);
   assert.match(onboarding, /<ReminderStep onDone=\{finish\} \/>/);
   // 再診断と deep link 検証は従来どおり直接完了
-  assert.match(onboarding, /const goToReminderStep = !isRediagnosis && stepParam !== 'result'/);
+  assert.match(onboarding, /const goToReminderStep = !isRediagnosis && stepParam === undefined/);
   assert.match(onboarding, /if \(goToReminderStep\) \{\s*setPhase\('reminder'\);/);
   const controls = read('src/features/reminder/components/ReminderControls.tsx');
   assert.match(controls, /ReminderDeniedGuide/);
