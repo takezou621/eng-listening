@@ -61,7 +61,7 @@ v1 で実装した 9 イベントに、計測計画 v2 と v1.1〜v1.7・v1.25 �
 | `screen_view` | `screen_name`（home/phrases/progress/settings/lesson/onboarding/paywall/legal） | 画面遷移・滞在の把握（自動収集と併用） |
 | `reminder_primer_accepted` | `source`（onboarding/settings） | ソフトプライマー (「設定した時刻にお知らせします」) の説明を読んだうえで、通知の設定へ進んだ回数 (許可状態にかかわらず毎回発火)。OS の許可ダイアログはこのあとにしか出ない (#92) |
 | `reminder_permission_result` | `result`（granted/denied） | 通知許諾率。`granted ÷ (granted + denied)`。既に許可済みでダイアログが出なかった場合は発火しない |
-| `reminder_enabled` | `hour`, `minute`, `source`（onboarding/settings） | リマインダーを ON にした回数。設定率 = `reminder_enabled` を 1 回以上出したユーザー ÷ 初回起動ユーザー |
+| `reminder_enabled` | `hour`, `minute`, `source`（onboarding/settings） | リマインダーを ON にした回数。設定率 = `reminder_enabled` を 1 回以上出したユーザー ÷ 初回起動ユーザー (分子・分母とも **v1.25 公開後に初回起動したコホート** に限定。公開前に初回起動した既存ユーザーは入れない) |
 | `reminder_time_changed` | `hour`, `minute`, `source`（onboarding/settings） | ON のまま時刻だけ変えた回数 (通知の再登録とセット) |
 | `reminder_disabled` | `source`（onboarding/settings） | リマインダーを OFF にした回数 (通知の全取消とセット) |
 | `reminder_os_settings_tapped` | `source`（onboarding/settings） | 許可拒否後に iOS の設定アプリへの誘導を押した回数 |
