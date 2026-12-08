@@ -46,8 +46,8 @@ export const DEFAULT_REMINDER_TIME: ReminderTime = { hour: 20, minute: 0 };
 
 /** 時刻ピッカーで選べる分 (15 分刻み) */
 export const REMINDER_MINUTE_OPTIONS = [0, 15, 30, 45] as const;
-/** 時刻ピッカーで選べる時 (朝 6 時 → 翌 5 時の順。既定の 20 時が初期表示に入る) */
-export const REMINDER_HOUR_OPTIONS = Array.from({ length: 24 }, (_, i) => (i + 6) % 24);
+/** 時刻ピッカーで選べる時 (0–23) */
+export const REMINDER_HOUR_OPTIONS = Array.from({ length: 24 }, (_, i) => i);
 
 /** 時刻を 2 桁表記に正規化する (不正値は 0 に丸める) */
 export function normalizeTime(hour: unknown, minute: unknown): ReminderTime {

@@ -31,11 +31,8 @@ export function ReminderTimePicker({
       <ThemedText variant="caption" color="muted">
         時刻
       </ThemedText>
-      <ScrollView
-        horizontal
-        showsHorizontalScrollIndicator={false}
-        contentContainerStyle={styles.chipRow}
-      >
+      {/* 時は 24 個を折り返し表示する (横スクロールにすると選択中の時が画面外に隠れるため) */}
+      <View style={styles.hourGrid}>
         {REMINDER_HOUR_OPTIONS.map((hour) => (
           <Chip
             key={hour}
@@ -46,7 +43,7 @@ export function ReminderTimePicker({
             onPress={() => onTimeChange({ hour, minute: time.minute })}
           />
         ))}
-      </ScrollView>
+      </View>
       <ScrollView
         horizontal
         showsHorizontalScrollIndicator={false}
@@ -112,6 +109,11 @@ const styles = StyleSheet.create({
   chipRow: {
     flexDirection: 'row',
     alignItems: 'center',
+    gap: 8,
+  },
+  hourGrid: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
     gap: 8,
   },
   noticeCard: {
