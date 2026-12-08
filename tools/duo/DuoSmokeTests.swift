@@ -88,9 +88,10 @@ final class DuoSmokeTests: XCTestCase {
             for _ in 0..<8 {
                 let play = app.buttons.matching(NSPredicate(format: "label CONTAINS %@", "音声を再生")).firstMatch
                 XCTAssertTrue(play.waitForExistence(timeout: 10), "再生ボタンがあるべき")
-                let choices = app.buttons.allElementsBoundByIndex.filter {
-                    !["再生", "スキップ", "次の", "結果", "戻る"].contains { word in $0.label.localizedCaseInsensitiveContains(word) }
-                }
+            let excluded = ["再生", "スキップ", "次の", "結果", "戻る"]
+            let choices = app.buttons.allElementsBoundByIndex.filter { button in
+                !excluded.contains { word in button.label.localizedCaseInsensitiveContains(word) }
+            }
                 let choice = choices.first
                 XCTAssertNotNil(choice, "選択肢があるべき")
                 choice?.tap()
