@@ -112,9 +112,9 @@ function ReminderSheetBody() {
       <View style={[styles.toggleRow, { borderBottomColor: colors.border }]}>
         <ThemedText>お知らせする</ThemedText>
         <Switch
-          value={enabled || pending}
+          value={enabled || (pending && !denied)}
           onValueChange={handleToggle}
-          disabled={busy}
+          disabled={busy || (!enabled && denied)}
           accessibilityLabel="毎日の学習リマインダー"
           trackColor={{ true: colors.primary, false: colors.border }}
         />
@@ -124,7 +124,7 @@ function ReminderSheetBody() {
       <ReminderTimePicker
         time={draft}
         onTimeChange={handleTimeChange}
-        disabled={busy || (!enabled && !pending) || (!enabled && denied)}
+        disabled={busy || (!enabled && !pending) || denied}
       />
 
       {pending && !denied ? (
