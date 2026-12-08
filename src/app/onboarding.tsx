@@ -686,7 +686,7 @@ function QuestionPhase({
 function ReminderStep({ onDone }: { onDone: () => void }) {
   const { colors } = useTheme();
   const { enable, openOsSettings } = useReminderActions();
-  const status = useReminderPermissionStatus();
+  const { status, refresh: refreshPermission } = useReminderPermissionStatus();
   const [draft, setDraft] = useState<ReminderTime>(DEFAULT_REMINDER_TIME);
   const [busy, setBusy] = useState(false);
   // 同一フレームの連打にも効くよう ref も併用する
@@ -704,6 +704,7 @@ function ReminderStep({ onDone }: { onDone: () => void }) {
     } finally {
       busyRef.current = false;
       setBusy(false);
+      refreshPermission();
     }
     if (outcome.step === 'scheduled') {
       onDone();

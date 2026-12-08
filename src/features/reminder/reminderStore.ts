@@ -1,5 +1,5 @@
 import { Paths, File } from 'expo-file-system';
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { AppState, Linking } from 'react-native';
 
 import { logEvent } from '../analytics/analyticsStore';
@@ -284,28 +284,37 @@ export async function openReminderOsSettingsAsync(source: ReminderSource): Promi
   }
 }
 
-/** フック: 画面表示用の許可状態。OS の設定から戻ったとき (active) に読み直す */
-export function useReminderPermissionStatus(): ReminderPermissionStatus {
+/**
+ * フック: 画面表示用の許可状態と読み直し関数。
+ * OS の設定から戻ったとき (active) に自動で読み直す。許可ダイアログの結果をすぐ画面へ
+ * 反映したいときは返り値の refresh を呼ぶ。
+ */
+export function useReminderPermissionStatus(): {
+  status: ReminderPermissionStatus;
+  refresh: () => void;
+} {
   const [status, setStatus] = useState<ReminderPermissionStatus>('undetermined');
+  const refreshRef = useRef<() => void>(() => {});
   useEffect(() => {
     let alive = true;
-    const refresh = () => {
+    refreshRef.current = () => {
       void getReminderPermissionStatusAsync().then((s) => {
         if (alive) setStatus(s);
         // 設定アプリで許可を戻してきた場合は、ON の設定に予約を追従させる
         if (s === 'granted' && cached.enabled) void enqueue(syncScheduleAsync);
       });
     };
-    refresh();
+    refreshRef.current();
     const sub = AppState.addEventListener('change', (state) => {
-      if (state === 'active') refresh();
+      if (state === 'active') refreshRef.current();
     });
     return () => {
       alive = false;
       sub.remove();
     };
   }, []);
-  return status;
+  const refresh = useCallback(() => refreshRef.current(), []);
+  return { status, refresh };
 }
 
 /** フック: 画面から使いやすい形にまとめたもの */

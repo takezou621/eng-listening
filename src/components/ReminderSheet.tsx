@@ -39,7 +39,7 @@ function ReminderSheetBody() {
   // 未編集の間は保存済みの時刻をそのまま表示する (読み込み完了にも追従する)
   const [editedTime, setEditedTime] = useState<ReminderTime | null>(null);
   const draft: ReminderTime = editedTime ?? { hour: settings.hour, minute: settings.minute };
-  const status = useReminderPermissionStatus();
+  const { status, refresh: refreshPermission } = useReminderPermissionStatus();
   const [pending, setPending] = useState(false);
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState('');
@@ -65,6 +65,8 @@ function ReminderSheetBody() {
     run(async () => {
       const outcome = await enable(draft, 'settings');
       setPending(false);
+      // ダイアログの結果をすぐ案内へ反映する (拒否なら「設定アプリを開く」を出す)
+      refreshPermission();
       if (outcome.step === 'scheduled') setMessage('お知らせを設定しました。');
       else if (outcome.step === 'error')
         setMessage('お知らせを設定できませんでした。時間をおいて再度お試しください。');
