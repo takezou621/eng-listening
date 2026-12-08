@@ -140,9 +140,7 @@ function loadAsync(): Promise<void> {
       canPersist = true;
     } catch (e) {
       recordError(e, 'reminder_load_failed');
-      loadPromise = null;
-      // 読み込みに失敗したときも予約の残留だけは防ぐ
-      await enqueue(syncScheduleAsync);
+      // 設定内容が不明なまま予約は触らない (一時的な I/O エラーで有効な予約を消さない)
       return;
     }
     isLoaded = true;
@@ -153,6 +151,12 @@ function loadAsync(): Promise<void> {
     await enqueue(syncScheduleAsync);
   })();
   loadPromise = pending;
+  if (!isLoaded) {
+    // 読み込みに失敗したときは再試行可能にする (失敗済みの Promise を残さない)
+    void pending.finally(() => {
+      if (loadPromise === pending && !isLoaded) loadPromise = null;
+    });
+  }
   return pending;
 }
 
@@ -177,7 +181,8 @@ async function syncScheduleAsync(): Promise<void> {
       await reminderGateway.cancelAllScheduledNotificationsAsync();
       return;
     }
-    await applyChange(saved, 'settings', () => {});
+    const outcome = await applyChange(saved, 'settings', () => {});
+    if (!outcome.ok) recordError(new Error('reminder sync failed'), 'reminder_sync_failed');
   } catch (e) {
     recordError(e, 'reminder_sync_failed');
   }
@@ -234,8 +239,8 @@ export async function enableReminderAsync(deps: {
   source: ReminderSource;
 }): Promise<ReminderEnableOutcome> {
   await loadAsync();
-  const outcome = await enqueue(() =>
-    runReminderEnable({
+  return enqueue(async () => {
+    const outcome = await runReminderEnable({
       gateway: reminderGateway,
       primerAccepted: true,
       current: { ...cached },
@@ -243,11 +248,12 @@ export async function enableReminderAsync(deps: {
       time: deps.time,
       source: deps.source,
       emit: (event) => emit(event.name, event.params),
-    })
-  );
-  if (outcome.step === 'scheduled') setCached(outcome.settings);
-  else if (outcome.step === 'error') recordError(new Error('reminder enable failed'), 'reminder_enable_failed');
-  return outcome;
+    });
+    if (outcome.step === 'scheduled') setCached(outcome.settings);
+    else if (outcome.step === 'error')
+      recordError(new Error('reminder enable failed'), 'reminder_enable_failed');
+    return outcome;
+  });
 }
 
 /** 時刻変更 (ON のまま) と OFF を反映する。失敗したら false を返し設定は前のまま */
@@ -256,9 +262,15 @@ export async function updateReminderAsync(deps: {
   source: ReminderSource;
 }): Promise<boolean> {
   await loadAsync();
-  const outcome = await enqueue(() => applyChange(deps.next, deps.source, (event) => emit(event.name, event.params)));
-  if (!outcome.ok) recordError(new Error('reminder update failed'), 'reminder_update_failed');
-  return outcome.ok;
+  const outcome = await enqueue(async () => {
+    // 予約を伴う変更は、OS 側で許可が剥奪されていないかを先に確認する
+    if (deps.next?.enabled && (await reminderGateway.getPermissionStatusAsync()) !== 'granted') {
+      return false;
+    }
+    return (await applyChange(deps.next, deps.source, (event) => emit(event.name, event.params))).ok;
+  });
+  if (!outcome) recordError(new Error('reminder update failed'), 'reminder_update_failed');
+  return outcome;
 }
 
 /** 許可拒否時に OS の設定アプリへ誘導する (開けなくても落とさない) */

@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { Pressable, StyleSheet, Switch, View } from 'react-native';
 
 import { BottomSheet } from '@/components/BottomSheet';
@@ -36,10 +36,9 @@ function ReminderSheetBody() {
   const { colors } = useTheme();
   const settings = useReminderSettings();
   const { enable, update, openOsSettings } = useReminderActions();
-  const [draft, setDraft] = useState<ReminderTime>(() => ({
-    hour: settings.hour,
-    minute: settings.minute,
-  }));
+  // 未編集の間は保存済みの時刻をそのまま表示する (読み込み完了にも追従する)
+  const [editedTime, setEditedTime] = useState<ReminderTime | null>(null);
+  const draft: ReminderTime = editedTime ?? { hour: settings.hour, minute: settings.minute };
   const status = useReminderPermissionStatus();
   const [pending, setPending] = useState(false);
   const [busy, setBusy] = useState(false);
@@ -47,12 +46,19 @@ function ReminderSheetBody() {
 
   const enabled = settings.enabled;
 
+  // 同一フレームの連打にも効くよう ref も併用する
+  const busyRef = useRef(false);
   const run = async (task: () => Promise<void>) => {
-    if (busy) return;
+    if (busyRef.current) return;
+    busyRef.current = true;
     setBusy(true);
     setMessage('');
-    await task();
-    setBusy(false);
+    try {
+      await task();
+    } finally {
+      busyRef.current = false;
+      setBusy(false);
+    }
   };
 
   const confirmEnable = () =>
@@ -66,6 +72,7 @@ function ReminderSheetBody() {
     });
 
   const handleToggle = (value: boolean) => {
+    if (busyRef.current) return;
     if (value) {
       if (!enabled) setPending(true);
       return;
@@ -80,19 +87,21 @@ function ReminderSheetBody() {
   };
 
   const handleTimeChange = (time: ReminderTime) => {
-    setDraft(time);
+    if (busyRef.current) return;
+    setEditedTime(time);
     if (enabled) {
       void run(async () => {
         const ok = await update({ enabled: true, ...time }, 'settings');
         if (!ok) {
-          setDraft({ hour: settings.hour, minute: settings.minute });
+          setEditedTime(null);
           setMessage('時刻を変更できませんでした。再度お試しください。');
         }
       });
     }
   };
 
-  const denied = !enabled && !pending && status === 'denied';
+  // OS 側で拒否されている場合は ON のままでも案内を出す (時刻変更は予約できないため)
+  const denied = !pending && status === 'denied';
   const primaryLabel = status === 'granted' ? 'この時刻で設定する' : '通知を許可して設定する';
 
   return (
@@ -112,10 +121,10 @@ function ReminderSheetBody() {
       <ReminderTimePicker
         time={draft}
         onTimeChange={handleTimeChange}
-        disabled={!enabled && !pending}
+        disabled={busy || (!enabled && !pending) || denied}
       />
 
-      {pending ? (
+      {pending && !denied ? (
         <Pressable
           style={[styles.primaryButton, { backgroundColor: colors.primary }]}
           accessibilityRole="button"

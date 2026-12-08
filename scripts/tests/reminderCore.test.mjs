@@ -365,7 +365,6 @@ test('runReminderChange: 予約・取消が失敗したら設定を前のまま�
 test('runReminderChange: 時刻変更の再予約に失敗したら旧時刻の予約を復元して ok:false', async () => {
   const gateway = makeGateway();
   let attempts = 0;
-  const original = gateway.scheduleDailyNotificationAsync;
   gateway.scheduleDailyNotificationAsync = async (id, time) => {
     attempts += 1;
     gateway.calls.push({ op: 'schedule', identifier: id, time: { ...time } });

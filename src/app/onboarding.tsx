@@ -695,8 +695,12 @@ function ReminderStep({ onDone }: { onDone: () => void }) {
     if (busy) return;
     setBusy(true);
     setFailed(false);
-    const outcome = await enable(draft, 'onboarding');
-    setBusy(false);
+    let outcome: Awaited<ReturnType<typeof enable>>;
+    try {
+      outcome = await enable(draft, 'onboarding');
+    } finally {
+      setBusy(false);
+    }
     if (outcome.step === 'scheduled') {
       onDone();
     } else if (outcome.step === 'guide_to_os_settings') {
