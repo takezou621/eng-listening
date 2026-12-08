@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react';
 import { Pressable, StyleSheet, Switch, View } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { BottomSheet } from '@/components/BottomSheet';
 import { ThemedText } from '@/components/ThemedText';
@@ -34,6 +35,7 @@ export function ReminderSheet({ visible, onClose }: { visible: boolean; onClose:
 
 function ReminderSheetBody() {
   const { colors } = useTheme();
+  const insets = useSafeAreaInsets();
   const settings = useReminderSettings();
   const { enable, update, openOsSettings } = useReminderActions();
   // 未編集の間は保存済みの時刻をそのまま表示する (読み込み完了にも追従する)
@@ -107,8 +109,11 @@ function ReminderSheetBody() {
   const denied = status === 'denied';
   const primaryLabel = status === 'granted' ? 'この時刻で設定する' : '通知を許可して設定する';
 
+  // BottomSheet は横のセーフエリアを効かせないため、ここで右側 (Duo のセンサーバー等) を空ける
+  const sideInsets = { paddingLeft: insets.left, paddingRight: insets.right };
+
   return (
-    <>
+    <View style={sideInsets}>
       <View style={[styles.toggleRow, { borderBottomColor: colors.border }]}>
         <ThemedText>お知らせする</ThemedText>
         <Switch
@@ -148,7 +153,7 @@ function ReminderSheetBody() {
           {message}
         </ThemedText>
       ) : null}
-    </>
+    </View>
   );
 }
 
