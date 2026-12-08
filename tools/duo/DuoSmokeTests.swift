@@ -44,7 +44,7 @@ final class DuoSmokeTests: XCTestCase {
         attachScreenshot("duo-library")
 
         // Today's pick card is one combined accessibility element.
-        let card = app.otherElements.matching(NSPredicate(format: "label CONTAINS %@", "今日の1本")).firstMatch
+        let card = app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS %@", "今日の1本")).firstMatch
         XCTAssertTrue(card.waitForExistence(timeout: 10), "ライブラリにおすすめカードが出るべき")
 
         for name in ["ホーム", "苦手フレーズ", "進捗", "設定"] {
@@ -120,7 +120,7 @@ final class DuoSmokeTests: XCTestCase {
         // 2) 設定タブのリマインダーシート (OS の許可ダイアログは出さない)
         waitForLibrary()
         app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "設定")).firstMatch.tap()
-        let row = app.buttons["毎日の学習リマインダー"]
+        let row = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "毎日の学習リマインダー")).firstMatch
         XCTAssertTrue(row.waitForExistence(timeout: 10), "設定にリマインダー行があるべき")
         row.tap()
         let toggle = app.switches["毎日の学習リマインダー"]
