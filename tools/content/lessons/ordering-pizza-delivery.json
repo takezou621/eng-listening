@@ -206,11 +206,11 @@
   {
    "index": 10,
    "speaker": "female",
-   "text": "Can I get your address and phone number, please?",
-   "translationJa": "ご住所とお電話番号をお願いできますか。",
+   "text": "Can I get your address, please?",
+   "translationJa": "ご住所をお願いできますか。",
    "chunks": [
-    "Can I get your address",
-    "and phone number, please?"
+    "Can I get your address,",
+    "please?"
    ],
    "linking": [
     {
@@ -259,10 +259,10 @@
    ],
    "linking": [
     {
-     "span": "Got it.",
-     "type": "flapping",
-     "ipa": "/ɡɑ‿ɾɪt/",
-     "noteJa": "Got の語尾の /t/ が次の it の母音に挟まれて日本語の「ラ」に近い音になり、「ゴットイット」ではなく「ガリット」のように聞こえます。"
+     "span": "arrive in",
+     "type": "linking",
+     "ipa": "/əˈraɪv‿ɪn/",
+     "noteJa": "arrive の語尾の /v/ が次の in の母音につながって、「アライヴ イン」が「アライヴィン」のように一息で聞こえます。"
     },
     {
      "span": "going to",
