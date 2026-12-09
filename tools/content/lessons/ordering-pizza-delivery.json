@@ -1,0 +1,276 @@
+{
+ "id": "ordering-pizza-delivery",
+ "title": "Ordering Pizza Delivery",
+ "titleJa": "ピザの出前を注文する",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "food-delivery",
+ "speakerNames": {
+  "female": "Pizza Shop Staff",
+  "male": "Kevin"
+ },
+ "lines": [
+  {
+   "index": 1,
+   "speaker": "male",
+   "text": "Hello, I want to order a pizza for delivery tonight, please.",
+   "translationJa": "もしもし、今夜ピザを出前で注文したいんですが。",
+   "chunks": [
+    "Hello,",
+    "I want to order a pizza",
+    "for delivery tonight, please."
+   ],
+   "linking": [
+    {
+     "span": "want to",
+     "type": "reduction",
+     "ipa": "/ˈwɑnə/",
+     "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "text": "Sure. What kind of pizza would you like to order today?",
+   "translationJa": "かしこまりました。どんなピザになさいますか。",
+   "chunks": [
+    "Sure.",
+    "What kind of pizza",
+    "would you like to order today?"
+   ],
+   "linking": [
+    {
+     "span": "kind of",
+     "type": "reduction",
+     "ipa": "/ˈkaɪndə/",
+     "noteJa": "kind of の of が /əv/ から /ə/ に弱って kind にくっつき、「カインド オブ」ではなく「カインダ」のように聞こえます。"
+    },
+    {
+     "span": "to order",
+     "type": "weak-form",
+     "ipa": "/tə ˈɔrdər/",
+     "noteJa": "to が弱形になって /tə/ になり、「トゥ オーダー」ではなく「タ オーダー」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "text": "I'd like a large pepperoni with extra cheese, and some fries too.",
+   "translationJa": "L サイズのペパロニに追加チーズを入れて、それとポテトもください。",
+   "chunks": [
+    "I'd like a large pepperoni",
+    "with extra cheese,",
+    "and some fries too."
+   ],
+   "linking": [
+    {
+     "span": "and some",
+     "type": "weak-form",
+     "ipa": "/ən sʌm/",
+     "noteJa": "and が /ænd/ から /ən/ に弱り、「アンド サム」ではなく「アン サム」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "text": "I'm sorry, but we're out of fries. Would you like a salad instead?",
+   "translationJa": "申し訳ありません、ポテトは売り切れです。代わりにサラダはいかがですか。",
+   "chunks": [
+    "I'm sorry, but we're out of fries.",
+    "Would you like a salad instead?"
+   ],
+   "linking": [
+    {
+     "span": "out of",
+     "type": "reduction",
+     "ipa": "/ˈaʊɾə/",
+     "noteJa": "out of が /aʊt əv/ から /ˈaʊɾə/ に縮まり、「アウト オブ」ではなく「アウラ」のように聞こえます。"
+    },
+    {
+     "span": "Would you",
+     "type": "palatalization",
+     "ipa": "/ˈwʊdʒə/",
+     "noteJa": "would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウッジャ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "text": "No, thanks. What do you have for drinks? I'd like something cold.",
+   "translationJa": "いいえ、結構です。飲み物は何がありますか。冷たいものが欲しいんです。",
+   "chunks": [
+    "No, thanks.",
+    "What do you have for drinks?",
+    "I'd like something cold."
+   ],
+   "linking": [
+    {
+     "span": "What do you",
+     "type": "reduction",
+     "ipa": "/ˈwʌɾəjə/",
+     "noteJa": "What do you が /wʌt du ju/ から /ˈwʌɾəjə/ に縮まり、「ホワット ドゥー ユー」ではなく「ワッダヤ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "text": "We have soda, lemonade, and water to drink. A large soda is three dollars.",
+   "translationJa": "ソーダ、レモネード、水などの飲み物がございます。L サイズのソーダは 3 ドルです。",
+   "chunks": [
+    "We have soda, lemonade, and water to drink.",
+    "A large soda is three dollars."
+   ],
+   "linking": [
+    {
+     "span": "and water",
+     "type": "weak-form",
+     "ipa": "/ən ˈwɔtər/",
+     "noteJa": "and が /ænd/ から /ən/ に弱り、「アンド ウォーター」ではなく「アン ウォーター」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "text": "Okay. I'm sort of thirsty, so I'll take a large soda too.",
+   "translationJa": "そうですね、のどが少し渇いているので、L サイズのソーダもお願いします。",
+   "chunks": [
+    "Okay.",
+    "I'm sort of thirsty,",
+    "so I'll take a large soda too."
+   ],
+   "linking": [
+    {
+     "span": "sort of",
+     "type": "reduction",
+     "ipa": "/ˈsɔrɾə/",
+     "noteJa": "sort of が /sɔrt əv/ から /ˈsɔrɾə/ に縮まり、「ソート オブ」ではなく「ソーラ」のように聞こえます。"
+    },
+    {
+     "span": "take a",
+     "type": "linking",
+     "ipa": "/teɪk‿ə/",
+     "noteJa": "take の語尾の /k/ が a の母音につながって、「テイク ア」が「テイカ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "text": "Sure. We have a lot of orders tonight, so it will take about fifty minutes.",
+   "translationJa": "かしこまりました。今夜は注文が多いので、50 分ほどお時間をいただきます。",
+   "chunks": [
+    "Sure.",
+    "We have a lot of orders tonight,",
+    "so it will take about fifty minutes."
+   ],
+   "linking": [
+    {
+     "span": "a lot of",
+     "type": "reduction",
+     "ipa": "/ə ˈlɑɾə/",
+     "noteJa": "a lot of が /ə lɑt əv/ から /ə ˈlɑɾə/ に縮まり、「ア ロット オブ」ではなく「ア ララ」のように聞こえます。"
+    },
+    {
+     "span": "so it",
+     "type": "intrusion",
+     "ipa": "/soʊ‿w‿ɪt/",
+     "noteJa": "so の母音 /oʊ/ の後ろに /w/ が挟まって it につながり、「ソー イット」ではなく「ソウウィット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "text": "That's fine. I've got to finish some homework, so fifty minutes is perfect.",
+   "translationJa": "それで大丈夫です。宿題を終わらせないといけないので、50 分はちょうどいいです。",
+   "chunks": [
+    "That's fine.",
+    "I've got to finish some homework,",
+    "so fifty minutes is perfect."
+   ],
+   "linking": [
+    {
+     "span": "got to",
+     "type": "reduction",
+     "ipa": "/ˈɡɑɾə/",
+     "noteJa": "got to が /ɡɑt tu/ から /ˈɡɑɾə/ に縮まり、「ガット トゥ」ではなく「ガラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "text": "Can I get your address and phone number, please?",
+   "translationJa": "ご住所とお電話番号をお願いできますか。",
+   "chunks": [
+    "Can I get your address",
+    "and phone number, please?"
+   ],
+   "linking": [
+    {
+     "span": "Can I",
+     "type": "weak-form",
+     "ipa": "/kən‿aɪ/",
+     "noteJa": "can が /kæn/ から /kən/ に弱り、「キャン アイ」ではなく「カン アイ」のように軽く聞こえます。"
+    },
+    {
+     "span": "get your",
+     "type": "palatalization",
+     "ipa": "/ɡɛtʃər/",
+     "noteJa": "get の語尾の /t/ が次の your の /j/ と混ざって /tʃ/ になり、「ゲット ヨア」ではなく「ゲッチャー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "male",
+   "text": "Sure. It's the blue house on Maple Street, across from the park.",
+   "translationJa": "わかりました。メープル通りの、公園の向かいにある青い家です。",
+   "chunks": [
+    "Sure.",
+    "It's the blue house on Maple Street,",
+    "across from the park."
+   ],
+   "linking": [
+    {
+     "span": "house on",
+     "type": "linking",
+     "ipa": "/haʊs‿ɑn/",
+     "noteJa": "house の語尾の /s/ が次の on の母音につながって、「ハウス オン」が「ハウソン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "speaker": "female",
+   "text": "Got it. Your pizza and soda are going to arrive in about fifty minutes.",
+   "translationJa": "承りました。ピザとソーダは 50 分ほどでお届けします。",
+   "chunks": [
+    "Got it.",
+    "Your pizza and soda",
+    "are going to arrive",
+    "in about fifty minutes."
+   ],
+   "linking": [
+    {
+     "span": "Got it.",
+     "type": "flapping",
+     "ipa": "/ɡɑ‿ɾɪt/",
+     "noteJa": "Got の語尾の /t/ が次の it の母音に挟まれて日本語の「ラ」に近い音になり、「ゴットイット」ではなく「ガリット」のように聞こえます。"
+    },
+    {
+     "span": "going to",
+     "type": "reduction",
+     "ipa": "/ˈɡənə/",
+     "noteJa": "going to が /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

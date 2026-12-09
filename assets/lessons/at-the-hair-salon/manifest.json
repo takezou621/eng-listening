@@ -1,0 +1,127 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "at-the-hair-salon",
+ "lines": {
+  "L01_female.wav": {
+   "index": 1,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Hi, I have an appointment at two for a cut and color.",
+   "chars": 53,
+   "durationSec": 4.075,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_male.wav": {
+   "index": 2,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Hi, Sophie. What would you like me to do with your hair today?",
+   "chars": 62,
+   "durationSec": 3.366,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_female.wav": {
+   "index": 3,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Could you cut it to my shoulders and add some soft layers around my face?",
+   "chars": 73,
+   "durationSec": 4.227,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_male.wav": {
+   "index": 4,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Sure. Did you bring a photo of the style you want?",
+   "chars": 50,
+   "durationSec": 2.829,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_female.wav": {
+   "index": 5,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Yes, I saved a picture of a soft bob on my phone.",
+   "chars": 49,
+   "durationSec": 4.057,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_male.wav": {
+   "index": 6,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "That's cute. I'll keep it natural and take off about four inches.",
+   "chars": 65,
+   "durationSec": 3.811,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_female.wav": {
+   "index": 7,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Perfect. Next year I'm getting married, so I want to grow it out slowly.",
+   "chars": 72,
+   "durationSec": 4.904,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_male.wav": {
+   "index": 8,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Oh, congratulations on your engagement! I'll pick a soft color for the big day.",
+   "chars": 79,
+   "durationSec": 4.844,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_female.wav": {
+   "index": 9,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Thanks. By the way, I'd love some suggestions for a good shampoo for dry hair.",
+   "chars": 78,
+   "durationSec": 5.525,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_male.wav": {
+   "index": 10,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Yes, we sell one for dry hair. Please put your glasses in this small tray.",
+   "chars": 74,
+   "durationSec": 4.533,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_female.wav": {
+   "index": 11,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Sure. Does your shop open on Sundays? My brother needs a haircut too.",
+   "chars": 69,
+   "durationSec": 4.866,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L12_male.wav": {
+   "index": 12,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Yes, it does. I'll book your next visit before you head out today.",
+   "chars": 66,
+   "durationSec": 3.927,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 790,
+  "lessonRequests": 12,
+  "monthChars": 8690,
+  "monthRequests": 148,
+  "monthlyStopChars": 900000
+ }
+}

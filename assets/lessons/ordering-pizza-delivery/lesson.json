@@ -1,0 +1,1210 @@
+{
+ "id": "ordering-pizza-delivery",
+ "title": "Ordering Pizza Delivery",
+ "titleJa": "ピザの出前を注文する",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "food-delivery",
+ "audio": "audio.m4a",
+ "durationSec": 56.3,
+ "speakerNames": {
+  "female": "Pizza Shop Staff",
+  "male": "Kevin"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-09T21:26:03Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "male",
+   "startSec": 0.0,
+   "endSec": 3.882,
+   "text": "Hello, I want to order a pizza for delivery tonight, please.",
+   "translationJa": "もしもし、今夜ピザを出前で注文したいんですが。",
+   "chunks": [
+    {
+     "text": "Hello,",
+     "startSec": 0.0,
+     "endSec": 0.26
+    },
+    {
+     "text": "I want to order a pizza",
+     "startSec": 0.62,
+     "endSec": 1.48
+    },
+    {
+     "text": "for delivery tonight, please.",
+     "startSec": 1.48,
+     "endSec": 2.88
+    }
+   ],
+   "words": [
+    {
+     "text": "Hello,",
+     "startSec": 0.0,
+     "endSec": 0.26
+    },
+    {
+     "text": "I",
+     "startSec": 0.62,
+     "endSec": 0.72
+    },
+    {
+     "text": "want",
+     "startSec": 0.72,
+     "endSec": 0.86
+    },
+    {
+     "text": "to",
+     "startSec": 0.86,
+     "endSec": 0.98
+    },
+    {
+     "text": "order",
+     "startSec": 0.98,
+     "endSec": 1.16
+    },
+    {
+     "text": "a",
+     "startSec": 1.16,
+     "endSec": 1.3
+    },
+    {
+     "text": "pizza",
+     "startSec": 1.3,
+     "endSec": 1.48
+    },
+    {
+     "text": "for",
+     "startSec": 1.48,
+     "endSec": 1.78
+    },
+    {
+     "text": "delivery",
+     "startSec": 1.78,
+     "endSec": 2.04
+    },
+    {
+     "text": "tonight,",
+     "startSec": 2.04,
+     "endSec": 2.46
+    },
+    {
+     "text": "please.",
+     "startSec": 2.72,
+     "endSec": 2.88
+    }
+   ],
+   "linking": [
+    {
+     "span": "want to",
+     "type": "reduction",
+     "ipa": "/ˈwɑnə/",
+     "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "female",
+   "startSec": 4.382,
+   "endSec": 7.632,
+   "text": "Sure. What kind of pizza would you like to order today?",
+   "translationJa": "かしこまりました。どんなピザになさいますか。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 4.382,
+     "endSec": 4.662
+    },
+    {
+     "text": "What kind of pizza",
+     "startSec": 5.002,
+     "endSec": 5.822
+    },
+    {
+     "text": "would you like to order today?",
+     "startSec": 5.822,
+     "endSec": 7.102
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 4.382,
+     "endSec": 4.662
+    },
+    {
+     "text": "What",
+     "startSec": 5.002,
+     "endSec": 5.202
+    },
+    {
+     "text": "kind",
+     "startSec": 5.202,
+     "endSec": 5.442
+    },
+    {
+     "text": "of",
+     "startSec": 5.442,
+     "endSec": 5.602
+    },
+    {
+     "text": "pizza",
+     "startSec": 5.602,
+     "endSec": 5.822
+    },
+    {
+     "text": "would",
+     "startSec": 5.822,
+     "endSec": 6.162
+    },
+    {
+     "text": "you",
+     "startSec": 6.162,
+     "endSec": 6.262
+    },
+    {
+     "text": "like",
+     "startSec": 6.262,
+     "endSec": 6.382
+    },
+    {
+     "text": "to",
+     "startSec": 6.382,
+     "endSec": 6.542
+    },
+    {
+     "text": "order",
+     "startSec": 6.542,
+     "endSec": 6.722
+    },
+    {
+     "text": "today?",
+     "startSec": 6.722,
+     "endSec": 7.102
+    }
+   ],
+   "linking": [
+    {
+     "span": "kind of",
+     "type": "reduction",
+     "ipa": "/ˈkaɪndə/",
+     "noteJa": "kind of の of が /əv/ から /ə/ に弱って kind にくっつき、「カインド オブ」ではなく「カインダ」のように聞こえます。"
+    },
+    {
+     "span": "to order",
+     "type": "weak-form",
+     "ipa": "/tə ˈɔrdər/",
+     "noteJa": "to が弱形になって /tə/ になり、「トゥ オーダー」ではなく「タ オーダー」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "startSec": 8.132,
+   "endSec": 12.344,
+   "text": "I'd like a large pepperoni with extra cheese, and some fries too.",
+   "translationJa": "L サイズのペパロニに追加チーズを入れて、それとポテトもください。",
+   "chunks": [
+    {
+     "text": "I'd like a large pepperoni",
+     "startSec": 8.132,
+     "endSec": 9.352
+    },
+    {
+     "text": "with extra cheese,",
+     "startSec": 9.352,
+     "endSec": 10.252
+    },
+    {
+     "text": "and some fries too.",
+     "startSec": 10.252,
+     "endSec": 11.432
+    }
+   ],
+   "words": [
+    {
+     "text": "I'd",
+     "startSec": 8.132,
+     "endSec": 8.232
+    },
+    {
+     "text": "like",
+     "startSec": 8.232,
+     "endSec": 8.352
+    },
+    {
+     "text": "a",
+     "startSec": 8.352,
+     "endSec": 8.492
+    },
+    {
+     "text": "large",
+     "startSec": 8.492,
+     "endSec": 8.732
+    },
+    {
+     "text": "pepperoni",
+     "startSec": 8.732,
+     "endSec": 9.352
+    },
+    {
+     "text": "with",
+     "startSec": 9.352,
+     "endSec": 9.552
+    },
+    {
+     "text": "extra",
+     "startSec": 9.552,
+     "endSec": 9.712
+    },
+    {
+     "text": "cheese,",
+     "startSec": 9.712,
+     "endSec": 10.252
+    },
+    {
+     "text": "and",
+     "startSec": 10.252,
+     "endSec": 10.632
+    },
+    {
+     "text": "some",
+     "startSec": 10.632,
+     "endSec": 10.812
+    },
+    {
+     "text": "fries",
+     "startSec": 10.812,
+     "endSec": 11.072
+    },
+    {
+     "text": "too.",
+     "startSec": 11.072,
+     "endSec": 11.432
+    }
+   ],
+   "linking": [
+    {
+     "span": "and some",
+     "type": "weak-form",
+     "ipa": "/ən sʌm/",
+     "noteJa": "and が /ænd/ から /ən/ に弱り、「アンド サム」ではなく「アン サム」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "startSec": 12.844,
+   "endSec": 17.023,
+   "text": "I'm sorry, but we're out of fries. Would you like a salad instead?",
+   "translationJa": "申し訳ありません、ポテトは売り切れです。代わりにサラダはいかがですか。",
+   "chunks": [
+    {
+     "text": "I'm sorry, but we're out of fries.",
+     "startSec": 12.844,
+     "endSec": 14.504
+    },
+    {
+     "text": "Would you like a salad instead?",
+     "startSec": 15.224,
+     "endSec": 16.424
+    }
+   ],
+   "words": [
+    {
+     "text": "I'm",
+     "startSec": 12.844,
+     "endSec": 13.024
+    },
+    {
+     "text": "sorry,",
+     "startSec": 13.024,
+     "endSec": 13.364
+    },
+    {
+     "text": "but",
+     "startSec": 13.664,
+     "endSec": 13.804
+    },
+    {
+     "text": "we're",
+     "startSec": 13.804,
+     "endSec": 14.004
+    },
+    {
+     "text": "out",
+     "startSec": 14.004,
+     "endSec": 14.144
+    },
+    {
+     "text": "of",
+     "startSec": 14.144,
+     "endSec": 14.244
+    },
+    {
+     "text": "fries.",
+     "startSec": 14.244,
+     "endSec": 14.504
+    },
+    {
+     "text": "Would",
+     "startSec": 15.224,
+     "endSec": 15.304
+    },
+    {
+     "text": "you",
+     "startSec": 15.304,
+     "endSec": 15.424
+    },
+    {
+     "text": "like",
+     "startSec": 15.424,
+     "endSec": 15.584
+    },
+    {
+     "text": "a",
+     "startSec": 15.584,
+     "endSec": 15.724
+    },
+    {
+     "text": "salad",
+     "startSec": 15.724,
+     "endSec": 16.024
+    },
+    {
+     "text": "instead?",
+     "startSec": 16.024,
+     "endSec": 16.424
+    }
+   ],
+   "linking": [
+    {
+     "span": "out of",
+     "type": "reduction",
+     "ipa": "/ˈaʊɾə/",
+     "noteJa": "out of が /aʊt əv/ から /ˈaʊɾə/ に縮まり、「アウト オブ」ではなく「アウラ」のように聞こえます。"
+    },
+    {
+     "span": "Would you",
+     "type": "palatalization",
+     "ipa": "/ˈwʊdʒə/",
+     "noteJa": "would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウッジャ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "startSec": 17.523,
+   "endSec": 21.593,
+   "text": "No, thanks. What do you have for drinks? I'd like something cold.",
+   "translationJa": "いいえ、結構です。飲み物は何がありますか。冷たいものが欲しいんです。",
+   "chunks": [
+    {
+     "text": "No, thanks.",
+     "startSec": 17.523,
+     "endSec": 18.263
+    },
+    {
+     "text": "What do you have for drinks?",
+     "startSec": 18.703,
+     "endSec": 19.583
+    },
+    {
+     "text": "I'd like something cold.",
+     "startSec": 20.203,
+     "endSec": 21.143
+    }
+   ],
+   "words": [
+    {
+     "text": "No,",
+     "startSec": 17.523,
+     "endSec": 17.703
+    },
+    {
+     "text": "thanks.",
+     "startSec": 17.983,
+     "endSec": 18.263
+    },
+    {
+     "text": "What",
+     "startSec": 18.703,
+     "endSec": 18.803
+    },
+    {
+     "text": "do",
+     "startSec": 18.803,
+     "endSec": 18.923
+    },
+    {
+     "text": "you",
+     "startSec": 18.923,
+     "endSec": 19.023
+    },
+    {
+     "text": "have",
+     "startSec": 19.023,
+     "endSec": 19.163
+    },
+    {
+     "text": "for",
+     "startSec": 19.163,
+     "endSec": 19.323
+    },
+    {
+     "text": "drinks?",
+     "startSec": 19.323,
+     "endSec": 19.583
+    },
+    {
+     "text": "I'd",
+     "startSec": 20.203,
+     "endSec": 20.343
+    },
+    {
+     "text": "like",
+     "startSec": 20.343,
+     "endSec": 20.443
+    },
+    {
+     "text": "something",
+     "startSec": 20.443,
+     "endSec": 20.763
+    },
+    {
+     "text": "cold.",
+     "startSec": 20.763,
+     "endSec": 21.143
+    }
+   ],
+   "linking": [
+    {
+     "span": "What do you",
+     "type": "reduction",
+     "ipa": "/ˈwʌɾəjə/",
+     "noteJa": "What do you が /wʌt du ju/ から /ˈwʌɾəjə/ に縮まり、「ホワット ドゥー ユー」ではなく「ワッダヤ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "startSec": 22.093,
+   "endSec": 27.655,
+   "text": "We have soda, lemonade, and water to drink. A large soda is three dollars.",
+   "translationJa": "ソーダ、レモネード、水などの飲み物がございます。L サイズのソーダは 3 ドルです。",
+   "chunks": [
+    {
+     "text": "We have soda, lemonade, and water to drink.",
+     "startSec": 22.093,
+     "endSec": 24.793
+    },
+    {
+     "text": "A large soda is three dollars.",
+     "startSec": 24.793,
+     "endSec": 26.733
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 22.093,
+     "endSec": 22.213
+    },
+    {
+     "text": "have",
+     "startSec": 22.213,
+     "endSec": 22.413
+    },
+    {
+     "text": "soda,",
+     "startSec": 22.413,
+     "endSec": 22.693
+    },
+    {
+     "text": "lemonade,",
+     "startSec": 23.153,
+     "endSec": 23.693
+    },
+    {
+     "text": "and",
+     "startSec": 23.933,
+     "endSec": 24.053
+    },
+    {
+     "text": "water",
+     "startSec": 24.053,
+     "endSec": 24.253
+    },
+    {
+     "text": "to",
+     "startSec": 24.253,
+     "endSec": 24.553
+    },
+    {
+     "text": "drink.",
+     "startSec": 24.553,
+     "endSec": 24.793
+    },
+    {
+     "text": "A",
+     "startSec": 24.793,
+     "endSec": 25.473
+    },
+    {
+     "text": "large",
+     "startSec": 25.473,
+     "endSec": 25.713
+    },
+    {
+     "text": "soda",
+     "startSec": 25.713,
+     "endSec": 26.053
+    },
+    {
+     "text": "is",
+     "startSec": 26.053,
+     "endSec": 26.393
+    },
+    {
+     "text": "three",
+     "startSec": 26.393,
+     "endSec": 26.524
+    },
+    {
+     "text": "dollars.",
+     "startSec": 26.524,
+     "endSec": 26.733
+    }
+   ],
+   "linking": [
+    {
+     "span": "and water",
+     "type": "weak-form",
+     "ipa": "/ən ˈwɔtər/",
+     "noteJa": "and が /ænd/ から /ən/ に弱り、「アンド ウォーター」ではなく「アン ウォーター」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "startSec": 28.155,
+   "endSec": 32.374,
+   "text": "Okay. I'm sort of thirsty, so I'll take a large soda too.",
+   "translationJa": "そうですね、のどが少し渇いているので、L サイズのソーダもお願いします。",
+   "chunks": [
+    {
+     "text": "Okay.",
+     "startSec": 28.155,
+     "endSec": 28.395
+    },
+    {
+     "text": "I'm sort of thirsty,",
+     "startSec": 28.795,
+     "endSec": 29.555
+    },
+    {
+     "text": "so I'll take a large soda too.",
+     "startSec": 30.035,
+     "endSec": 31.475
+    }
+   ],
+   "words": [
+    {
+     "text": "Okay.",
+     "startSec": 28.155,
+     "endSec": 28.395
+    },
+    {
+     "text": "I'm",
+     "startSec": 28.795,
+     "endSec": 28.935
+    },
+    {
+     "text": "sort",
+     "startSec": 28.935,
+     "endSec": 29.135
+    },
+    {
+     "text": "of",
+     "startSec": 29.135,
+     "endSec": 29.275
+    },
+    {
+     "text": "thirsty,",
+     "startSec": 29.275,
+     "endSec": 29.555
+    },
+    {
+     "text": "so",
+     "startSec": 30.035,
+     "endSec": 30.135
+    },
+    {
+     "text": "I'll",
+     "startSec": 30.135,
+     "endSec": 30.235
+    },
+    {
+     "text": "take",
+     "startSec": 30.235,
+     "endSec": 30.415
+    },
+    {
+     "text": "a",
+     "startSec": 30.415,
+     "endSec": 30.515
+    },
+    {
+     "text": "large",
+     "startSec": 30.515,
+     "endSec": 30.755
+    },
+    {
+     "text": "soda",
+     "startSec": 30.755,
+     "endSec": 31.055
+    },
+    {
+     "text": "too.",
+     "startSec": 31.055,
+     "endSec": 31.475
+    }
+   ],
+   "linking": [
+    {
+     "span": "sort of",
+     "type": "reduction",
+     "ipa": "/ˈsɔrɾə/",
+     "noteJa": "sort of が /sɔrt əv/ から /ˈsɔrɾə/ に縮まり、「ソート オブ」ではなく「ソーラ」のように聞こえます。"
+    },
+    {
+     "span": "take a",
+     "type": "linking",
+     "ipa": "/teɪk‿ə/",
+     "noteJa": "take の語尾の /k/ が a の母音につながって、「テイク ア」が「テイカ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "startSec": 32.874,
+   "endSec": 37.943,
+   "text": "Sure. We have a lot of orders tonight, so it will take about fifty minutes.",
+   "translationJa": "かしこまりました。今夜は注文が多いので、50 分ほどお時間をいただきます。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 32.874,
+     "endSec": 33.154
+    },
+    {
+     "text": "We have a lot of orders tonight,",
+     "startSec": 33.474,
+     "endSec": 34.874
+    },
+    {
+     "text": "so it will take about fifty minutes.",
+     "startSec": 35.314,
+     "endSec": 36.914
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 32.874,
+     "endSec": 33.154
+    },
+    {
+     "text": "We",
+     "startSec": 33.474,
+     "endSec": 33.654
+    },
+    {
+     "text": "have",
+     "startSec": 33.654,
+     "endSec": 33.854
+    },
+    {
+     "text": "a",
+     "startSec": 33.854,
+     "endSec": 33.934
+    },
+    {
+     "text": "lot",
+     "startSec": 33.934,
+     "endSec": 34.114
+    },
+    {
+     "text": "of",
+     "startSec": 34.114,
+     "endSec": 34.254
+    },
+    {
+     "text": "orders",
+     "startSec": 34.254,
+     "endSec": 34.474
+    },
+    {
+     "text": "tonight,",
+     "startSec": 34.474,
+     "endSec": 34.874
+    },
+    {
+     "text": "so",
+     "startSec": 35.314,
+     "endSec": 35.454
+    },
+    {
+     "text": "it",
+     "startSec": 35.454,
+     "endSec": 35.534
+    },
+    {
+     "text": "will",
+     "startSec": 35.534,
+     "endSec": 35.674
+    },
+    {
+     "text": "take",
+     "startSec": 35.674,
+     "endSec": 35.874
+    },
+    {
+     "text": "about",
+     "startSec": 35.874,
+     "endSec": 36.154
+    },
+    {
+     "text": "fifty",
+     "startSec": 36.154,
+     "endSec": 36.514
+    },
+    {
+     "text": "minutes.",
+     "startSec": 36.514,
+     "endSec": 36.914
+    }
+   ],
+   "linking": [
+    {
+     "span": "a lot of",
+     "type": "reduction",
+     "ipa": "/ə ˈlɑɾə/",
+     "noteJa": "a lot of が /ə lɑt əv/ から /ə ˈlɑɾə/ に縮まり、「ア ロット オブ」ではなく「ア ララ」のように聞こえます。"
+    },
+    {
+     "span": "so it",
+     "type": "intrusion",
+     "ipa": "/soʊ‿w‿ɪt/",
+     "noteJa": "so の母音 /oʊ/ の後ろに /w/ が挟まって it につながり、「ソー イット」ではなく「ソウウィット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "startSec": 38.443,
+   "endSec": 42.97,
+   "text": "That's fine. I've got to finish some homework, so fifty minutes is perfect.",
+   "translationJa": "それで大丈夫です。宿題を終わらせないといけないので、50 分はちょうどいいです。",
+   "chunks": [
+    {
+     "text": "That's fine.",
+     "startSec": 38.443,
+     "endSec": 38.983
+    },
+    {
+     "text": "I've got to finish some homework,",
+     "startSec": 39.263,
+     "endSec": 40.543
+    },
+    {
+     "text": "so fifty minutes is perfect.",
+     "startSec": 40.803,
+     "endSec": 42.063
+    }
+   ],
+   "words": [
+    {
+     "text": "That's",
+     "startSec": 38.443,
+     "endSec": 38.663
+    },
+    {
+     "text": "fine.",
+     "startSec": 38.663,
+     "endSec": 38.983
+    },
+    {
+     "text": "I've",
+     "startSec": 39.263,
+     "endSec": 39.443
+    },
+    {
+     "text": "got",
+     "startSec": 39.443,
+     "endSec": 39.563
+    },
+    {
+     "text": "to",
+     "startSec": 39.563,
+     "endSec": 39.703
+    },
+    {
+     "text": "finish",
+     "startSec": 39.703,
+     "endSec": 39.883
+    },
+    {
+     "text": "some",
+     "startSec": 39.883,
+     "endSec": 40.163
+    },
+    {
+     "text": "homework,",
+     "startSec": 40.163,
+     "endSec": 40.543
+    },
+    {
+     "text": "so",
+     "startSec": 40.803,
+     "endSec": 40.923
+    },
+    {
+     "text": "fifty",
+     "startSec": 40.923,
+     "endSec": 41.183
+    },
+    {
+     "text": "minutes",
+     "startSec": 41.183,
+     "endSec": 41.483
+    },
+    {
+     "text": "is",
+     "startSec": 41.483,
+     "endSec": 41.703
+    },
+    {
+     "text": "perfect.",
+     "startSec": 41.703,
+     "endSec": 42.063
+    }
+   ],
+   "linking": [
+    {
+     "span": "got to",
+     "type": "reduction",
+     "ipa": "/ˈɡɑɾə/",
+     "noteJa": "got to が /ɡɑt tu/ から /ˈɡɑɾə/ に縮まり、「ガット トゥ」ではなく「ガラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "startSec": 43.47,
+   "endSec": 46.354,
+   "text": "Can I get your address and phone number, please?",
+   "translationJa": "ご住所とお電話番号をお願いできますか。",
+   "chunks": [
+    {
+     "text": "Can I get your address",
+     "startSec": 43.47,
+     "endSec": 44.35
+    },
+    {
+     "text": "and phone number, please?",
+     "startSec": 44.35,
+     "endSec": 45.67
+    }
+   ],
+   "words": [
+    {
+     "text": "Can",
+     "startSec": 43.47,
+     "endSec": 43.61
+    },
+    {
+     "text": "I",
+     "startSec": 43.61,
+     "endSec": 43.71
+    },
+    {
+     "text": "get",
+     "startSec": 43.71,
+     "endSec": 43.87
+    },
+    {
+     "text": "your",
+     "startSec": 43.87,
+     "endSec": 44.03
+    },
+    {
+     "text": "address",
+     "startSec": 44.03,
+     "endSec": 44.35
+    },
+    {
+     "text": "and",
+     "startSec": 44.35,
+     "endSec": 44.67
+    },
+    {
+     "text": "phone",
+     "startSec": 44.67,
+     "endSec": 44.87
+    },
+    {
+     "text": "number,",
+     "startSec": 44.87,
+     "endSec": 45.19
+    },
+    {
+     "text": "please?",
+     "startSec": 45.45,
+     "endSec": 45.67
+    }
+   ],
+   "linking": [
+    {
+     "span": "Can I",
+     "type": "weak-form",
+     "ipa": "/kən‿aɪ/",
+     "noteJa": "can が /kæn/ から /kən/ に弱り、「キャン アイ」ではなく「カン アイ」のように軽く聞こえます。"
+    },
+    {
+     "span": "get your",
+     "type": "palatalization",
+     "ipa": "/ɡɛtʃər/",
+     "noteJa": "get の語尾の /t/ が次の your の /j/ と混ざって /tʃ/ になり、「ゲット ヨア」ではなく「ゲッチャー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "male",
+   "startSec": 46.854,
+   "endSec": 51.044,
+   "text": "Sure. It's the blue house on Maple Street, across from the park.",
+   "translationJa": "わかりました。メープル通りの、公園の向かいにある青い家です。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 46.854,
+     "endSec": 47.094
+    },
+    {
+     "text": "It's the blue house on Maple Street,",
+     "startSec": 47.434,
+     "endSec": 49.034
+    },
+    {
+     "text": "across from the park.",
+     "startSec": 49.314,
+     "endSec": 50.094
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 46.854,
+     "endSec": 47.094
+    },
+    {
+     "text": "It's",
+     "startSec": 47.434,
+     "endSec": 47.594
+    },
+    {
+     "text": "the",
+     "startSec": 47.594,
+     "endSec": 47.714
+    },
+    {
+     "text": "blue",
+     "startSec": 47.714,
+     "endSec": 47.894
+    },
+    {
+     "text": "house",
+     "startSec": 47.894,
+     "endSec": 48.154
+    },
+    {
+     "text": "on",
+     "startSec": 48.154,
+     "endSec": 48.414
+    },
+    {
+     "text": "Maple",
+     "startSec": 48.414,
+     "endSec": 48.594
+    },
+    {
+     "text": "Street,",
+     "startSec": 48.594,
+     "endSec": 49.034
+    },
+    {
+     "text": "across",
+     "startSec": 49.314,
+     "endSec": 49.494
+    },
+    {
+     "text": "from",
+     "startSec": 49.494,
+     "endSec": 49.794
+    },
+    {
+     "text": "the",
+     "startSec": 49.794,
+     "endSec": 49.894
+    },
+    {
+     "text": "park.",
+     "startSec": 49.894,
+     "endSec": 50.094
+    }
+   ],
+   "linking": [
+    {
+     "span": "house on",
+     "type": "linking",
+     "ipa": "/haʊs‿ɑn/",
+     "noteJa": "house の語尾の /s/ が次の on の母音につながって、「ハウス オン」が「ハウソン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "female",
+   "startSec": 51.544,
+   "endSec": 56.3,
+   "text": "Got it. Your pizza and soda are going to arrive in about fifty minutes.",
+   "translationJa": "承りました。ピザとソーダは 50 分ほどでお届けします。",
+   "chunks": [
+    {
+     "text": "Got it.",
+     "startSec": 51.544,
+     "endSec": 51.964
+    },
+    {
+     "text": "Your pizza and soda",
+     "startSec": 52.264,
+     "endSec": 53.284
+    },
+    {
+     "text": "are going to arrive",
+     "startSec": 53.284,
+     "endSec": 54.124
+    },
+    {
+     "text": "in about fifty minutes.",
+     "startSec": 54.124,
+     "endSec": 55.244
+    }
+   ],
+   "words": [
+    {
+     "text": "Got",
+     "startSec": 51.544,
+     "endSec": 51.764
+    },
+    {
+     "text": "it.",
+     "startSec": 51.764,
+     "endSec": 51.964
+    },
+    {
+     "text": "Your",
+     "startSec": 52.264,
+     "endSec": 52.444
+    },
+    {
+     "text": "pizza",
+     "startSec": 52.444,
+     "endSec": 52.724
+    },
+    {
+     "text": "and",
+     "startSec": 52.724,
+     "endSec": 53.064
+    },
+    {
+     "text": "soda",
+     "startSec": 53.064,
+     "endSec": 53.284
+    },
+    {
+     "text": "are",
+     "startSec": 53.284,
+     "endSec": 53.564
+    },
+    {
+     "text": "going",
+     "startSec": 53.564,
+     "endSec": 53.764
+    },
+    {
+     "text": "to",
+     "startSec": 53.764,
+     "endSec": 53.904
+    },
+    {
+     "text": "arrive",
+     "startSec": 53.904,
+     "endSec": 54.124
+    },
+    {
+     "text": "in",
+     "startSec": 54.124,
+     "endSec": 54.344
+    },
+    {
+     "text": "about",
+     "startSec": 54.344,
+     "endSec": 54.504
+    },
+    {
+     "text": "fifty",
+     "startSec": 54.504,
+     "endSec": 54.884
+    },
+    {
+     "text": "minutes.",
+     "startSec": 54.884,
+     "endSec": 55.244
+    }
+   ],
+   "linking": [
+    {
+     "span": "Got it.",
+     "type": "flapping",
+     "ipa": "/ɡɑ‿ɾɪt/",
+     "noteJa": "Got の語尾の /t/ が次の it の母音に挟まれて日本語の「ラ」に近い音になり、「ゴットイット」ではなく「ガリット」のように聞こえます。"
+    },
+    {
+     "span": "going to",
+     "type": "reduction",
+     "ipa": "/ˈɡənə/",
+     "noteJa": "going to が /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

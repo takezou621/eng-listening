@@ -1,0 +1,1288 @@
+{
+ "id": "my-first-part-time-job",
+ "title": "My First Part-Time Job",
+ "titleJa": "はじめてのアルバイト",
+ "type": "monologue",
+ "level": "beginner",
+ "category": "part-time-job",
+ "audio": "audio.m4a",
+ "durationSec": 59.82,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-09T21:25:36Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 4.752,
+   "text": "Last year I got my first part-time job at a small bookstore in my town.",
+   "translationJa": "去年、町の小さな本屋で、はじめてのアルバイトを始めました。",
+   "chunks": [
+    {
+     "text": "Last year I got my first part-time job",
+     "startSec": 0.0,
+     "endSec": 2.2
+    },
+    {
+     "text": "at a small bookstore in my town.",
+     "startSec": 2.2,
+     "endSec": 3.88
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.22
+    },
+    {
+     "text": "year",
+     "startSec": 0.22,
+     "endSec": 0.52
+    },
+    {
+     "text": "I",
+     "startSec": 0.52,
+     "endSec": 0.76
+    },
+    {
+     "text": "got",
+     "startSec": 0.76,
+     "endSec": 0.92
+    },
+    {
+     "text": "my",
+     "startSec": 0.92,
+     "endSec": 1.12
+    },
+    {
+     "text": "first",
+     "startSec": 1.12,
+     "endSec": 1.4
+    },
+    {
+     "text": "part-time",
+     "startSec": 1.4,
+     "endSec": 1.94
+    },
+    {
+     "text": "job",
+     "startSec": 1.94,
+     "endSec": 2.2
+    },
+    {
+     "text": "at",
+     "startSec": 2.2,
+     "endSec": 2.42
+    },
+    {
+     "text": "a",
+     "startSec": 2.42,
+     "endSec": 2.5
+    },
+    {
+     "text": "small",
+     "startSec": 2.5,
+     "endSec": 2.76
+    },
+    {
+     "text": "bookstore",
+     "startSec": 2.76,
+     "endSec": 3.14
+    },
+    {
+     "text": "in",
+     "startSec": 3.14,
+     "endSec": 3.46
+    },
+    {
+     "text": "my",
+     "startSec": 3.46,
+     "endSec": 3.58
+    },
+    {
+     "text": "town.",
+     "startSec": 3.58,
+     "endSec": 3.88
+    }
+   ],
+   "linking": [
+    {
+     "span": "Last year",
+     "type": "palatalization",
+     "ipa": "/læʃ jɪr/",
+     "noteJa": "last の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ラスト イヤー」ではなく「ラッシュ イヤー」のように聞こえます。"
+    },
+    {
+     "span": "job at",
+     "type": "linking",
+     "ipa": "/dʒɑb‿æt/",
+     "noteJa": "job の語尾の /b/ が次の at の母音につながって、「ジョブ アット」が「ジョバット」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 5.252,
+   "endSec": 9.925,
+   "text": "On my first day I was nervous, but the owner gave me a warm smile.",
+   "translationJa": "初日は緊張していましたが、オーナーが温かく微笑んでくれました。",
+   "chunks": [
+    {
+     "text": "On my first day I was nervous,",
+     "startSec": 5.252,
+     "endSec": 6.932
+    },
+    {
+     "text": "but the owner gave me a warm smile.",
+     "startSec": 7.292,
+     "endSec": 8.932
+    }
+   ],
+   "words": [
+    {
+     "text": "On",
+     "startSec": 5.252,
+     "endSec": 5.372
+    },
+    {
+     "text": "my",
+     "startSec": 5.372,
+     "endSec": 5.492
+    },
+    {
+     "text": "first",
+     "startSec": 5.492,
+     "endSec": 5.812
+    },
+    {
+     "text": "day",
+     "startSec": 5.812,
+     "endSec": 6.112
+    },
+    {
+     "text": "I",
+     "startSec": 6.112,
+     "endSec": 6.312
+    },
+    {
+     "text": "was",
+     "startSec": 6.312,
+     "endSec": 6.452
+    },
+    {
+     "text": "nervous,",
+     "startSec": 6.452,
+     "endSec": 6.932
+    },
+    {
+     "text": "but",
+     "startSec": 7.292,
+     "endSec": 7.372
+    },
+    {
+     "text": "the",
+     "startSec": 7.372,
+     "endSec": 7.492
+    },
+    {
+     "text": "owner",
+     "startSec": 7.492,
+     "endSec": 7.692
+    },
+    {
+     "text": "gave",
+     "startSec": 7.692,
+     "endSec": 8.032
+    },
+    {
+     "text": "me",
+     "startSec": 8.032,
+     "endSec": 8.232
+    },
+    {
+     "text": "a",
+     "startSec": 8.232,
+     "endSec": 8.332
+    },
+    {
+     "text": "warm",
+     "startSec": 8.332,
+     "endSec": 8.532
+    },
+    {
+     "text": "smile.",
+     "startSec": 8.532,
+     "endSec": 8.932
+    }
+   ],
+   "linking": [
+    {
+     "span": "first day",
+     "type": "elision",
+     "ipa": "/fɜrs deɪ/",
+     "noteJa": "first の語尾の /t/ が次の子音 /d/ の前で抜け落ち、「ファースト デイ」ではなく「ファース デイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 10.425,
+   "endSec": 14.372,
+   "text": "She asked, \"So, would you like to look around the store first?\"",
+   "translationJa": "彼女は「それじゃ、まず店内を見て回りますか」と聞いてくれました。",
+   "chunks": [
+    {
+     "text": "She asked,",
+     "startSec": 10.425,
+     "endSec": 10.925
+    },
+    {
+     "text": "\"So, would you like",
+     "startSec": 11.205,
+     "endSec": 12.105
+    },
+    {
+     "text": "to look around the store first?\"",
+     "startSec": 12.105,
+     "endSec": 13.445
+    }
+   ],
+   "words": [
+    {
+     "text": "She",
+     "startSec": 10.425,
+     "endSec": 10.585
+    },
+    {
+     "text": "asked,",
+     "startSec": 10.585,
+     "endSec": 10.925
+    },
+    {
+     "text": "\"So,",
+     "startSec": 11.205,
+     "endSec": 11.425
+    },
+    {
+     "text": "would",
+     "startSec": 11.705,
+     "endSec": 11.825
+    },
+    {
+     "text": "you",
+     "startSec": 11.825,
+     "endSec": 11.945
+    },
+    {
+     "text": "like",
+     "startSec": 11.945,
+     "endSec": 12.105
+    },
+    {
+     "text": "to",
+     "startSec": 12.105,
+     "endSec": 12.245
+    },
+    {
+     "text": "look",
+     "startSec": 12.245,
+     "endSec": 12.405
+    },
+    {
+     "text": "around",
+     "startSec": 12.405,
+     "endSec": 12.665
+    },
+    {
+     "text": "the",
+     "startSec": 12.665,
+     "endSec": 12.845
+    },
+    {
+     "text": "store",
+     "startSec": 12.845,
+     "endSec": 13.065
+    },
+    {
+     "text": "first?\"",
+     "startSec": 13.065,
+     "endSec": 13.445
+    }
+   ],
+   "linking": [
+    {
+     "span": "would you",
+     "type": "palatalization",
+     "ipa": "/ˈwʊdʒə/",
+     "noteJa": "would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウッジャ」のように聞こえます。"
+    },
+    {
+     "span": "look around",
+     "type": "linking",
+     "ipa": "/lʊk‿əˈraʊnd/",
+     "noteJa": "look の語尾の /k/ が次の around の母音につながって、「ルック アラウンド」が「ルッカラウンド」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 14.872,
+   "endSec": 19.277,
+   "text": "She showed me the back room and said, \"Please put your bag on this shelf.\"",
+   "translationJa": "彼女はバックルームを見せて、「カバンはこの棚に置いてください」と言いました。",
+   "chunks": [
+    {
+     "text": "She showed me the back room and said,",
+     "startSec": 14.872,
+     "endSec": 16.572
+    },
+    {
+     "text": "\"Please put your bag",
+     "startSec": 16.852,
+     "endSec": 17.632
+    },
+    {
+     "text": "on this shelf.\"",
+     "startSec": 17.632,
+     "endSec": 18.312
+    }
+   ],
+   "words": [
+    {
+     "text": "She",
+     "startSec": 14.872,
+     "endSec": 15.032
+    },
+    {
+     "text": "showed",
+     "startSec": 15.032,
+     "endSec": 15.272
+    },
+    {
+     "text": "me",
+     "startSec": 15.272,
+     "endSec": 15.452
+    },
+    {
+     "text": "the",
+     "startSec": 15.452,
+     "endSec": 15.592
+    },
+    {
+     "text": "back",
+     "startSec": 15.592,
+     "endSec": 15.832
+    },
+    {
+     "text": "room",
+     "startSec": 15.832,
+     "endSec": 16.072
+    },
+    {
+     "text": "and",
+     "startSec": 16.072,
+     "endSec": 16.272
+    },
+    {
+     "text": "said,",
+     "startSec": 16.272,
+     "endSec": 16.572
+    },
+    {
+     "text": "\"Please",
+     "startSec": 16.852,
+     "endSec": 17.012
+    },
+    {
+     "text": "put",
+     "startSec": 17.012,
+     "endSec": 17.252
+    },
+    {
+     "text": "your",
+     "startSec": 17.252,
+     "endSec": 17.412
+    },
+    {
+     "text": "bag",
+     "startSec": 17.412,
+     "endSec": 17.632
+    },
+    {
+     "text": "on",
+     "startSec": 17.632,
+     "endSec": 17.872
+    },
+    {
+     "text": "this",
+     "startSec": 17.872,
+     "endSec": 18.012
+    },
+    {
+     "text": "shelf.\"",
+     "startSec": 18.012,
+     "endSec": 18.312
+    }
+   ],
+   "linking": [
+    {
+     "span": "put your",
+     "type": "palatalization",
+     "ipa": "/pʊtʃər/",
+     "noteJa": "put の語尾の /t/ が次の your の /j/ と混ざって /tʃ/ になり、「プット ヨア」ではなく「プッチャー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 19.777,
+   "endSec": 24.157,
+   "text": "I didn't know how to use the cash register, so I asked her for help.",
+   "translationJa": "レジの使い方がわからなかったので、彼女に助けを求めました。",
+   "chunks": [
+    {
+     "text": "I didn't know how to use the cash register,",
+     "startSec": 19.777,
+     "endSec": 21.737
+    },
+    {
+     "text": "so I asked her for help.",
+     "startSec": 22.137,
+     "endSec": 23.317
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 19.777,
+     "endSec": 19.857
+    },
+    {
+     "text": "didn't",
+     "startSec": 19.857,
+     "endSec": 20.157
+    },
+    {
+     "text": "know",
+     "startSec": 20.157,
+     "endSec": 20.337
+    },
+    {
+     "text": "how",
+     "startSec": 20.337,
+     "endSec": 20.537
+    },
+    {
+     "text": "to",
+     "startSec": 20.537,
+     "endSec": 20.657
+    },
+    {
+     "text": "use",
+     "startSec": 20.657,
+     "endSec": 20.837
+    },
+    {
+     "text": "the",
+     "startSec": 20.837,
+     "endSec": 21.037
+    },
+    {
+     "text": "cash",
+     "startSec": 21.037,
+     "endSec": 21.237
+    },
+    {
+     "text": "register,",
+     "startSec": 21.237,
+     "endSec": 21.737
+    },
+    {
+     "text": "so",
+     "startSec": 22.137,
+     "endSec": 22.237
+    },
+    {
+     "text": "I",
+     "startSec": 22.237,
+     "endSec": 22.377
+    },
+    {
+     "text": "asked",
+     "startSec": 22.377,
+     "endSec": 22.657
+    },
+    {
+     "text": "her",
+     "startSec": 22.657,
+     "endSec": 22.857
+    },
+    {
+     "text": "for",
+     "startSec": 22.857,
+     "endSec": 23.017
+    },
+    {
+     "text": "help.",
+     "startSec": 23.017,
+     "endSec": 23.317
+    }
+   ],
+   "linking": [
+    {
+     "span": "so I",
+     "type": "intrusion",
+     "ipa": "/soʊ‿w‿aɪ/",
+     "noteJa": "so の母音 /oʊ/ の後ろに /w/ が挟まって I につながり、「ソー アイ」ではなく「ソウワイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 24.657,
+   "endSec": 29.296,
+   "text": "She smiled and said, \"Don't worry. I'll stay here and let you practice.\"",
+   "translationJa": "彼女は笑って「心配しないで。ここにいて、練習させますから」と言ってくれました。",
+   "chunks": [
+    {
+     "text": "She smiled and said,",
+     "startSec": 24.657,
+     "endSec": 25.777
+    },
+    {
+     "text": "\"Don't worry.",
+     "startSec": 26.017,
+     "endSec": 26.577
+    },
+    {
+     "text": "I'll stay here",
+     "startSec": 27.057,
+     "endSec": 27.797
+    },
+    {
+     "text": "and let you practice.\"",
+     "startSec": 27.797,
+     "endSec": 28.617
+    }
+   ],
+   "words": [
+    {
+     "text": "She",
+     "startSec": 24.657,
+     "endSec": 24.817
+    },
+    {
+     "text": "smiled",
+     "startSec": 24.817,
+     "endSec": 25.177
+    },
+    {
+     "text": "and",
+     "startSec": 25.177,
+     "endSec": 25.497
+    },
+    {
+     "text": "said,",
+     "startSec": 25.497,
+     "endSec": 25.777
+    },
+    {
+     "text": "\"Don't",
+     "startSec": 26.017,
+     "endSec": 26.257
+    },
+    {
+     "text": "worry.",
+     "startSec": 26.257,
+     "endSec": 26.577
+    },
+    {
+     "text": "I'll",
+     "startSec": 27.057,
+     "endSec": 27.277
+    },
+    {
+     "text": "stay",
+     "startSec": 27.277,
+     "endSec": 27.497
+    },
+    {
+     "text": "here",
+     "startSec": 27.497,
+     "endSec": 27.797
+    },
+    {
+     "text": "and",
+     "startSec": 27.797,
+     "endSec": 27.997
+    },
+    {
+     "text": "let",
+     "startSec": 27.997,
+     "endSec": 28.137
+    },
+    {
+     "text": "you",
+     "startSec": 28.137,
+     "endSec": 28.257
+    },
+    {
+     "text": "practice.\"",
+     "startSec": 28.257,
+     "endSec": 28.617
+    }
+   ],
+   "linking": [
+    {
+     "span": "let you",
+     "type": "palatalization",
+     "ipa": "/ˈlɛtʃə/",
+     "noteJa": "let の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「レット ユー」ではなく「レッチャ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 29.796,
+   "endSec": 35.373,
+   "text": "Soon my first customer came in, and I tried, \"Hi, did you find everything today?\"",
+   "translationJa": "まもなく最初のお客様が来て、私は「こんにちは、お探しのものは見つかりましたか」と言ってみました。",
+   "chunks": [
+    {
+     "text": "Soon my first customer came in,",
+     "startSec": 29.796,
+     "endSec": 31.656
+    },
+    {
+     "text": "and I tried,",
+     "startSec": 31.656,
+     "endSec": 32.416
+    },
+    {
+     "text": "\"Hi, did you find everything today?\"",
+     "startSec": 32.736,
+     "endSec": 34.556
+    }
+   ],
+   "words": [
+    {
+     "text": "Soon",
+     "startSec": 29.796,
+     "endSec": 30.036
+    },
+    {
+     "text": "my",
+     "startSec": 30.036,
+     "endSec": 30.256
+    },
+    {
+     "text": "first",
+     "startSec": 30.256,
+     "endSec": 30.536
+    },
+    {
+     "text": "customer",
+     "startSec": 30.536,
+     "endSec": 30.996
+    },
+    {
+     "text": "came",
+     "startSec": 30.996,
+     "endSec": 31.356
+    },
+    {
+     "text": "in,",
+     "startSec": 31.356,
+     "endSec": 31.656
+    },
+    {
+     "text": "and",
+     "startSec": 31.656,
+     "endSec": 31.956
+    },
+    {
+     "text": "I",
+     "startSec": 31.956,
+     "endSec": 32.096
+    },
+    {
+     "text": "tried,",
+     "startSec": 32.096,
+     "endSec": 32.416
+    },
+    {
+     "text": "\"Hi,",
+     "startSec": 32.736,
+     "endSec": 32.956
+    },
+    {
+     "text": "did",
+     "startSec": 32.956,
+     "endSec": 33.416
+    },
+    {
+     "text": "you",
+     "startSec": 33.416,
+     "endSec": 33.536
+    },
+    {
+     "text": "find",
+     "startSec": 33.536,
+     "endSec": 33.756
+    },
+    {
+     "text": "everything",
+     "startSec": 33.756,
+     "endSec": 34.076
+    },
+    {
+     "text": "today?\"",
+     "startSec": 34.076,
+     "endSec": 34.556
+    }
+   ],
+   "linking": [
+    {
+     "span": "did you",
+     "type": "palatalization",
+     "ipa": "/ˈdɪdʒə/",
+     "noteJa": "did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジャ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 35.873,
+   "endSec": 40.908,
+   "text": "I made a few mistakes at first, but I eventually learned to use the register.",
+   "translationJa": "最初はいくつか失敗しましたが、だんだんレジを使えるようになりました。",
+   "chunks": [
+    {
+     "text": "I made a few mistakes at first,",
+     "startSec": 35.873,
+     "endSec": 37.533
+    },
+    {
+     "text": "but I eventually learned",
+     "startSec": 37.933,
+     "endSec": 39.013
+    },
+    {
+     "text": "to use the register.",
+     "startSec": 39.013,
+     "endSec": 39.873
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 35.873,
+     "endSec": 35.973
+    },
+    {
+     "text": "made",
+     "startSec": 35.973,
+     "endSec": 36.133
+    },
+    {
+     "text": "a",
+     "startSec": 36.133,
+     "endSec": 36.293
+    },
+    {
+     "text": "few",
+     "startSec": 36.293,
+     "endSec": 36.513
+    },
+    {
+     "text": "mistakes",
+     "startSec": 36.513,
+     "endSec": 36.893
+    },
+    {
+     "text": "at",
+     "startSec": 36.893,
+     "endSec": 37.213
+    },
+    {
+     "text": "first,",
+     "startSec": 37.213,
+     "endSec": 37.533
+    },
+    {
+     "text": "but",
+     "startSec": 37.933,
+     "endSec": 38.033
+    },
+    {
+     "text": "I",
+     "startSec": 38.033,
+     "endSec": 38.173
+    },
+    {
+     "text": "eventually",
+     "startSec": 38.173,
+     "endSec": 38.493
+    },
+    {
+     "text": "learned",
+     "startSec": 38.493,
+     "endSec": 39.013
+    },
+    {
+     "text": "to",
+     "startSec": 39.013,
+     "endSec": 39.233
+    },
+    {
+     "text": "use",
+     "startSec": 39.233,
+     "endSec": 39.393
+    },
+    {
+     "text": "the",
+     "startSec": 39.393,
+     "endSec": 39.553
+    },
+    {
+     "text": "register.",
+     "startSec": 39.553,
+     "endSec": 39.873
+    }
+   ],
+   "linking": [
+    {
+     "span": "mistakes at",
+     "type": "linking",
+     "ipa": "/mɪsˈteɪkz‿æt/",
+     "noteJa": "mistakes の語尾の /z/ が次の at の母音につながって、「ミステイクス アット」が「ミステイクザット」のように一息で聞こえます。"
+    },
+    {
+     "span": "eventually",
+     "type": "palatalization",
+     "ipa": "/ɪˈvɛntʃuəli/",
+     "noteJa": "eventually の t が、その次の u の /j/ と混ざって /tʃ/ になり、「イヴェントゥアリー」ではなく「イヴェンチュアリー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 41.408,
+   "endSec": 45.763,
+   "text": "One regular customer even said, \"I miss you on your days off.\"",
+   "translationJa": "ある常連のお客様は「あなたが休みの日は寂しいです」とまで言ってくれました。",
+   "chunks": [
+    {
+     "text": "One regular customer even said,",
+     "startSec": 41.408,
+     "endSec": 43.168
+    },
+    {
+     "text": "\"I miss you",
+     "startSec": 43.508,
+     "endSec": 44.028
+    },
+    {
+     "text": "on your days off.\"",
+     "startSec": 44.028,
+     "endSec": 44.828
+    }
+   ],
+   "words": [
+    {
+     "text": "One",
+     "startSec": 41.408,
+     "endSec": 41.608
+    },
+    {
+     "text": "regular",
+     "startSec": 41.608,
+     "endSec": 41.968
+    },
+    {
+     "text": "customer",
+     "startSec": 41.968,
+     "endSec": 42.408
+    },
+    {
+     "text": "even",
+     "startSec": 42.408,
+     "endSec": 42.808
+    },
+    {
+     "text": "said,",
+     "startSec": 42.808,
+     "endSec": 43.168
+    },
+    {
+     "text": "\"I",
+     "startSec": 43.508,
+     "endSec": 43.628
+    },
+    {
+     "text": "miss",
+     "startSec": 43.628,
+     "endSec": 43.808
+    },
+    {
+     "text": "you",
+     "startSec": 43.808,
+     "endSec": 44.028
+    },
+    {
+     "text": "on",
+     "startSec": 44.028,
+     "endSec": 44.208
+    },
+    {
+     "text": "your",
+     "startSec": 44.208,
+     "endSec": 44.328
+    },
+    {
+     "text": "days",
+     "startSec": 44.328,
+     "endSec": 44.508
+    },
+    {
+     "text": "off.\"",
+     "startSec": 44.508,
+     "endSec": 44.828
+    }
+   ],
+   "linking": [
+    {
+     "span": "miss you",
+     "type": "palatalization",
+     "ipa": "/mɪʃu/",
+     "noteJa": "miss の語尾の /s/ が次の you の /j/ と混ざって /ʃ/ になり、「ミス ユー」ではなく「ミッシュ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 46.263,
+   "endSec": 50.413,
+   "text": "My parents said congratulations when I showed them my first paycheck.",
+   "translationJa": "初めての給料を見せたとき、両親は「おめでとう」と言ってくれました。",
+   "chunks": [
+    {
+     "text": "My parents said congratulations",
+     "startSec": 46.263,
+     "endSec": 47.763
+    },
+    {
+     "text": "when I showed them my first paycheck.",
+     "startSec": 47.763,
+     "endSec": 49.683
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 46.263,
+     "endSec": 46.383
+    },
+    {
+     "text": "parents",
+     "startSec": 46.383,
+     "endSec": 46.743
+    },
+    {
+     "text": "said",
+     "startSec": 46.743,
+     "endSec": 47.063
+    },
+    {
+     "text": "congratulations",
+     "startSec": 47.063,
+     "endSec": 47.763
+    },
+    {
+     "text": "when",
+     "startSec": 47.763,
+     "endSec": 48.323
+    },
+    {
+     "text": "I",
+     "startSec": 48.323,
+     "endSec": 48.463
+    },
+    {
+     "text": "showed",
+     "startSec": 48.463,
+     "endSec": 48.683
+    },
+    {
+     "text": "them",
+     "startSec": 48.683,
+     "endSec": 48.883
+    },
+    {
+     "text": "my",
+     "startSec": 48.883,
+     "endSec": 49.063
+    },
+    {
+     "text": "first",
+     "startSec": 49.063,
+     "endSec": 49.343
+    },
+    {
+     "text": "paycheck.",
+     "startSec": 49.343,
+     "endSec": 49.683
+    }
+   ],
+   "linking": [
+    {
+     "span": "congratulations",
+     "type": "palatalization",
+     "ipa": "/kənˌɡrætʃəˈleɪʃənz/",
+     "noteJa": "congratulations の真ん中の t が、その次の u の /j/ と混ざって /tʃ/ になり、「コングラトゥレーションズ」ではなく「コングラチュレーションズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 50.913,
+   "endSec": 54.906,
+   "text": "This year I want to save my pay for a new laptop for school.",
+   "translationJa": "今年はその給料を貯めて、学校で使う新しいノートパソコンを買いたいと思っています。",
+   "chunks": [
+    {
+     "text": "This year I want to save my pay",
+     "startSec": 50.913,
+     "endSec": 52.553
+    },
+    {
+     "text": "for a new laptop for school.",
+     "startSec": 52.553,
+     "endSec": 53.993
+    }
+   ],
+   "words": [
+    {
+     "text": "This",
+     "startSec": 50.913,
+     "endSec": 51.133
+    },
+    {
+     "text": "year",
+     "startSec": 51.133,
+     "endSec": 51.353
+    },
+    {
+     "text": "I",
+     "startSec": 51.353,
+     "endSec": 51.553
+    },
+    {
+     "text": "want",
+     "startSec": 51.553,
+     "endSec": 51.733
+    },
+    {
+     "text": "to",
+     "startSec": 51.733,
+     "endSec": 51.873
+    },
+    {
+     "text": "save",
+     "startSec": 51.873,
+     "endSec": 52.073
+    },
+    {
+     "text": "my",
+     "startSec": 52.073,
+     "endSec": 52.293
+    },
+    {
+     "text": "pay",
+     "startSec": 52.293,
+     "endSec": 52.553
+    },
+    {
+     "text": "for",
+     "startSec": 52.553,
+     "endSec": 52.833
+    },
+    {
+     "text": "a",
+     "startSec": 52.833,
+     "endSec": 52.933
+    },
+    {
+     "text": "new",
+     "startSec": 52.933,
+     "endSec": 53.093
+    },
+    {
+     "text": "laptop",
+     "startSec": 53.093,
+     "endSec": 53.433
+    },
+    {
+     "text": "for",
+     "startSec": 53.433,
+     "endSec": 53.733
+    },
+    {
+     "text": "school.",
+     "startSec": 53.733,
+     "endSec": 53.993
+    }
+   ],
+   "linking": [
+    {
+     "span": "This year",
+     "type": "palatalization",
+     "ipa": "/ðɪʃ jɪr/",
+     "noteJa": "this の語尾の /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ディス イヤー」ではなく「ディッシュ イヤー」のように聞こえます。"
+    },
+    {
+     "span": "want to",
+     "type": "reduction",
+     "ipa": "/ˈwɑnə/",
+     "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 55.406,
+   "endSec": 59.82,
+   "text": "Thanks to this job, I started to think about my future in a new way.",
+   "translationJa": "このアルバイトのおかげで、自分の将来について新しい考え方を持つようになりました。",
+   "chunks": [
+    {
+     "text": "Thanks to this job,",
+     "startSec": 55.406,
+     "endSec": 56.346
+    },
+    {
+     "text": "I started to think about my future",
+     "startSec": 56.626,
+     "endSec": 58.166
+    },
+    {
+     "text": "in a new way.",
+     "startSec": 58.166,
+     "endSec": 58.986
+    }
+   ],
+   "words": [
+    {
+     "text": "Thanks",
+     "startSec": 55.406,
+     "endSec": 55.566
+    },
+    {
+     "text": "to",
+     "startSec": 55.566,
+     "endSec": 55.806
+    },
+    {
+     "text": "this",
+     "startSec": 55.806,
+     "endSec": 55.926
+    },
+    {
+     "text": "job,",
+     "startSec": 55.926,
+     "endSec": 56.346
+    },
+    {
+     "text": "I",
+     "startSec": 56.626,
+     "endSec": 56.726
+    },
+    {
+     "text": "started",
+     "startSec": 56.726,
+     "endSec": 57.026
+    },
+    {
+     "text": "to",
+     "startSec": 57.026,
+     "endSec": 57.226
+    },
+    {
+     "text": "think",
+     "startSec": 57.226,
+     "endSec": 57.426
+    },
+    {
+     "text": "about",
+     "startSec": 57.426,
+     "endSec": 57.666
+    },
+    {
+     "text": "my",
+     "startSec": 57.666,
+     "endSec": 57.846
+    },
+    {
+     "text": "future",
+     "startSec": 57.846,
+     "endSec": 58.166
+    },
+    {
+     "text": "in",
+     "startSec": 58.166,
+     "endSec": 58.506
+    },
+    {
+     "text": "a",
+     "startSec": 58.506,
+     "endSec": 58.586
+    },
+    {
+     "text": "new",
+     "startSec": 58.586,
+     "endSec": 58.726
+    },
+    {
+     "text": "way.",
+     "startSec": 58.726,
+     "endSec": 58.986
+    }
+   ],
+   "linking": [
+    {
+     "span": "future",
+     "type": "palatalization",
+     "ipa": "/ˈfjuːtʃər/",
+     "noteJa": "future の t が、その次の u の /j/ と混ざって /tʃ/ になり、「フュートゥアー」ではなく「フューチャー」のように聞こえます。"
+    },
+    {
+     "span": "in a",
+     "type": "linking",
+     "ipa": "/ɪn‿ə/",
+     "noteJa": "in の語尾の /n/ が次の a の母音につながって、「イン ア」が「イナ」のように一息で聞こえます。"
+    }
+   ]
+  }
+ ]
+}
