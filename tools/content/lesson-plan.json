@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "noteJa": "v1.0 の 12 本計画 (GM 決定: 会話 8 本 + モノローグ 4 本、初級 6 + 中級 6)。シチュエーションは重複しない。行数の目安: 会話 8〜12 行、モノローグ 10〜14 行。speakerNames と lines は LLM 生成 (generate_scripts.py) が決めるため、ここには書かない。v1.2 (#104): 希少音変化タイプ (同化・侵入・弱形) に焦点を当てた 3 本を追加 (situation にタイプ別の注釈方針を記載)。 v1.22 (#104 第 2 波): 同タイプを焦点とする 3 本 (seeing-a-doctor 同化 / a-day-at-the-beach 侵入 / renting-a-bicycle 弱形) を追加。 v1.23 (#104 第 3 波): さらに薄い 3 種を焦点とする 3 本 (buying-a-train-ticket 脱落 / at-the-bank 縮約 / taking-a-cooking-class 口蓋化) を追加。各レッスンの focus {type, minCount} は generate_scripts.py の validate_script が強制する (不足時は再生成)。",
+  "noteJa": "v1.0 の 12 本計画 (GM 決定: 会話 8 本 + モノローグ 4 本、初級 6 + 中級 6)。シチュエーションは重複しない。行数の目安: 会話 8〜12 行、モノローグ 10〜14 行。speakerNames と lines は LLM 生成 (generate_scripts.py) が決めるため、ここには書かない。v1.2 (#104): 希少音変化タイプ (同化・侵入・弱形) に焦点を当てた 3 本を追加 (situation にタイプ別の注釈方針を記載)。 v1.22 (#104 第 2 波): 同タイプを焦点とする 3 本 (seeing-a-doctor 同化 / a-day-at-the-beach 侵入 / renting-a-bicycle 弱形) を追加。 v1.23 (#104 第 3 波): さらに薄い 3 種を焦点とする 3 本 (buying-a-train-ticket 脱落 / at-the-bank 縮約 / taking-a-cooking-class 口蓋化) を追加。各レッスンの focus {type, minCount} は generate_scripts.py の validate_script が強制する (不足時は再生成)。 v1.26 (#104 第 4 波): assimilation の分散解消を中心に 4 本 (at-the-pharmacy / mailing-a-package / my-first-camping-trip 同化、a-day-at-the-museum 侵入) を追加。",
   "lessons": [
     {
       "id": "cafe-ordering",
@@ -241,6 +241,62 @@
       ],
       "focus": {
         "type": "palatalization",
+        "minCount": 7
+      }
+    },
+    {
+      "id": "at-the-pharmacy",
+      "title": "At the Pharmacy",
+      "titleJa": "薬局で薬を買う",
+      "type": "conversation",
+      "level": "beginner",
+      "category": "pharmacy",
+      "situation": "薬局のカウンターで薬剤師と客が話す。風邪の症状を伝え、市販薬を選び、飲み方と注意点を具体的に確認する。音変化注釈は同化 (assimilation) のみを中心に配置する: 語尾の子音が次の語頭の子音に合わせて調音位置が変わるもの (n→m: green pack / can pay / one more。n→ŋ: one cup / in case / can get。d→b: good morning / bad pain / should be / good plan。t→p は本レッスンでは扱わない)。同化が起きない語の組 (in the morning / basic plan など) には assimilation を付けない。レッスン全体で assimilation を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 10 箇所以上にする。",
+      "speakers": ["female", "male"],
+      "focus": {
+        "type": "assimilation",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "mailing-a-package",
+      "title": "Mailing a Package",
+      "titleJa": "郵便局で荷物を送る",
+      "type": "conversation",
+      "level": "intermediate",
+      "category": "post-office",
+      "situation": "郵便局の窓口で係員と客が話す。荷物の重さ・送料・追跡番号・書類の記入・受取日を具体的に確認する。音変化注釈は同化 (assimilation) のみを中心に配置する: 語尾の子音が次の語頭の子音に合わせて調音位置が変わるもの (n→m: and print / can my / on Monday。n→ŋ: in Canada / can get / in case / can call。d→b: good price / would be。t→p: put my)。同化が起きない語の組 (in the morning / basic plan など) には assimilation を付けない。レッスン全体で assimilation を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 10 箇所以上にする。",
+      "speakers": ["female", "male"],
+      "focus": {
+        "type": "assimilation",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "my-first-camping-trip",
+      "title": "My First Camping Trip",
+      "titleJa": "はじめてのキャンプ",
+      "type": "monologue",
+      "level": "beginner",
+      "category": "camping",
+      "situation": "友人と初めてキャンプに行った週末の経験を、準備・現地までの移動・テント設営・夜ごはんをまじえて平易な語彙で話すモノローグ。音変化注釈は同化 (assimilation) のみを中心に配置する: 語尾の子音が次の語頭の子音に合わせて調音位置が変わるもの (n→m: ten minutes / ten pieces / green patch。n→ŋ: in case / one cup / sun come。d→b: good place / good plan / would be)。同化が起きない語の組 (in the morning / basic plan など) には assimilation を付けない。レッスン全体で assimilation を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 10 箇所以上にする。",
+      "speakers": ["narrator"],
+      "focus": {
+        "type": "assimilation",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "a-day-at-the-museum",
+      "title": "A Day at the Museum",
+      "titleJa": "美術館での一日",
+      "type": "monologue",
+      "level": "beginner",
+      "category": "museum",
+      "situation": "日曜日に美術館へ行った一日のモノローグ。電車での移動・チケットの購入・好きな作品・カフェでの休憩・お土産を平易な語彙で話す。音変化注釈は侵入 (intrusion) を中心に配置する: en-US 音声で実際に起きる母音連続の渡り音 (/w/: go out / do it / so I / to it / so easy / no other。/j/: see any / very easy / my uncle / the idea / tea and / toy is)。en-US で通常入らない intrusive /r/ や子音で始まる語の前には intrusion を付けない。レッスン全体で intrusion を最低 7 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 10 箇所以上にする。",
+      "speakers": ["narrator"],
+      "focus": {
+        "type": "intrusion",
         "minCount": 7
       }
     }

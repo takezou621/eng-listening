@@ -1,0 +1,127 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "at-the-pharmacy",
+ "lines": {
+  "L01_female.wav": {
+   "index": 1,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Good morning. How can I help you today?",
+   "chars": 39,
+   "durationSec": 2.624,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_male.wav": {
+   "index": 2,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "I have a bad pain in my throat, and I can't sleep well at night.",
+   "chars": 64,
+   "durationSec": 3.898,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_female.wav": {
+   "index": 3,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "That sounds hard. Do you have a fever or a cough as well?",
+   "chars": 57,
+   "durationSec": 3.585,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_male.wav": {
+   "index": 4,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "I had a fever last night, but it is much better this morning.",
+   "chars": 61,
+   "durationSec": 3.604,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_female.wav": {
+   "index": 5,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Then this white box should be good for you. It works well for a sore throat.",
+   "chars": 76,
+   "durationSec": 4.566,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_male.wav": {
+   "index": 6,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Great. How many tablets should I take at one time?",
+   "chars": 50,
+   "durationSec": 3.0,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_female.wav": {
+   "index": 7,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Take two tablets with one cup of water, three times a day after meals.",
+   "chars": 70,
+   "durationSec": 4.869,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_male.wav": {
+   "index": 8,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Got it. Can you give me something for my headache too?",
+   "chars": 54,
+   "durationSec": 2.864,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_female.wav": {
+   "index": 9,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Sure. This green pack should help, and you can pay at the register over there.",
+   "chars": 78,
+   "durationSec": 4.967,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_male.wav": {
+   "index": 10,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Perfect. I will take one more box in case my wife needs it too.",
+   "chars": 63,
+   "durationSec": 4.375,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_female.wav": {
+   "index": 11,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "That is a good plan. You should be fine in three or four days.",
+   "chars": 62,
+   "durationSec": 4.079,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L12_male.wav": {
+   "index": 12,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Thank you for your help. I hope I can get better soon.",
+   "chars": 54,
+   "durationSec": 3.06,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 0,
+  "lessonRequests": 0,
+  "monthChars": 7270,
+  "monthRequests": 125,
+  "monthlyStopChars": 900000
+ }
+}

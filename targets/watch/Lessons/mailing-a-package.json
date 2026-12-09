@@ -1,0 +1,1088 @@
+{
+ "id": "mailing-a-package",
+ "title": "Mailing a Package",
+ "titleJa": "郵便局で荷物を送る",
+ "type": "conversation",
+ "level": "intermediate",
+ "category": "post-office",
+ "audio": "audio.m4a",
+ "durationSec": 43.957,
+ "speakerNames": {
+  "female": "Clerk",
+  "male": "Daniel"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-09T03:01:53Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "female",
+   "startSec": 0.0,
+   "endSec": 2.661,
+   "text": "Hi there. What would you like to send today?",
+   "translationJa": "こんにちは。本日は何をお送りになりますか。",
+   "chunks": [
+    {
+     "text": "Hi there.",
+     "startSec": 0.0,
+     "endSec": 0.48
+    },
+    {
+     "text": "What would you like",
+     "startSec": 0.8,
+     "endSec": 1.44
+    },
+    {
+     "text": "to send today?",
+     "startSec": 1.44,
+     "endSec": 2.14
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi",
+     "startSec": 0.0,
+     "endSec": 0.2
+    },
+    {
+     "text": "there.",
+     "startSec": 0.2,
+     "endSec": 0.48
+    },
+    {
+     "text": "What",
+     "startSec": 0.8,
+     "endSec": 1.02
+    },
+    {
+     "text": "would",
+     "startSec": 1.02,
+     "endSec": 1.18
+    },
+    {
+     "text": "you",
+     "startSec": 1.18,
+     "endSec": 1.3
+    },
+    {
+     "text": "like",
+     "startSec": 1.3,
+     "endSec": 1.44
+    },
+    {
+     "text": "to",
+     "startSec": 1.44,
+     "endSec": 1.6
+    },
+    {
+     "text": "send",
+     "startSec": 1.6,
+     "endSec": 1.8
+    },
+    {
+     "text": "today?",
+     "startSec": 1.8,
+     "endSec": 2.14
+    }
+   ],
+   "linking": [
+    {
+     "span": "like to",
+     "type": "weak-form",
+     "ipa": "/laɪk tə/",
+     "noteJa": "to が弱形になって /tə/ になり、「ライクトゥー」ではなく「ライクタ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "male",
+   "startSec": 3.161,
+   "endSec": 6.019,
+   "text": "I'd like to send this box to my parents in Canada.",
+   "translationJa": "この箱をカナダにいる両親に送りたいんです。",
+   "chunks": [
+    {
+     "text": "I'd like to send",
+     "startSec": 3.161,
+     "endSec": 3.701
+    },
+    {
+     "text": "this box",
+     "startSec": 3.701,
+     "endSec": 4.161
+    },
+    {
+     "text": "to my parents in Canada.",
+     "startSec": 4.161,
+     "endSec": 5.421
+    }
+   ],
+   "words": [
+    {
+     "text": "I'd",
+     "startSec": 3.161,
+     "endSec": 3.261
+    },
+    {
+     "text": "like",
+     "startSec": 3.261,
+     "endSec": 3.381
+    },
+    {
+     "text": "to",
+     "startSec": 3.381,
+     "endSec": 3.521
+    },
+    {
+     "text": "send",
+     "startSec": 3.521,
+     "endSec": 3.701
+    },
+    {
+     "text": "this",
+     "startSec": 3.701,
+     "endSec": 3.901
+    },
+    {
+     "text": "box",
+     "startSec": 3.901,
+     "endSec": 4.161
+    },
+    {
+     "text": "to",
+     "startSec": 4.161,
+     "endSec": 4.441
+    },
+    {
+     "text": "my",
+     "startSec": 4.441,
+     "endSec": 4.541
+    },
+    {
+     "text": "parents",
+     "startSec": 4.541,
+     "endSec": 4.881
+    },
+    {
+     "text": "in",
+     "startSec": 4.881,
+     "endSec": 5.081
+    },
+    {
+     "text": "Canada.",
+     "startSec": 5.081,
+     "endSec": 5.421
+    }
+   ],
+   "linking": [
+    {
+     "span": "send this",
+     "type": "elision",
+     "ipa": "/sɛn ðɪs/",
+     "noteJa": "send の語尾の /d/ が歯音 /ð/ の前で落ち、「センドディス」ではなく「センディス」のように聞こえます。"
+    },
+    {
+     "span": "in Canada.",
+     "type": "assimilation",
+     "ipa": "/ɪŋ ˈkænədə/",
+     "noteJa": "in の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「インキャナダ」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "startSec": 6.519,
+   "endSec": 10.847,
+   "text": "Let me weigh it. It's four pounds so shipping would be twelve dollars.",
+   "translationJa": "重さを量りますね。4 ポンドなので、送料は 12 ドルになります。",
+   "chunks": [
+    {
+     "text": "Let me weigh it.",
+     "startSec": 6.519,
+     "endSec": 7.379
+    },
+    {
+     "text": "It's four pounds",
+     "startSec": 7.599,
+     "endSec": 8.419
+    },
+    {
+     "text": "so shipping would be",
+     "startSec": 8.419,
+     "endSec": 9.479
+    },
+    {
+     "text": "twelve dollars.",
+     "startSec": 9.479,
+     "endSec": 9.919
+    }
+   ],
+   "words": [
+    {
+     "text": "Let",
+     "startSec": 6.519,
+     "endSec": 6.679
+    },
+    {
+     "text": "me",
+     "startSec": 6.679,
+     "endSec": 6.839
+    },
+    {
+     "text": "weigh",
+     "startSec": 6.839,
+     "endSec": 7.099
+    },
+    {
+     "text": "it.",
+     "startSec": 7.099,
+     "endSec": 7.379
+    },
+    {
+     "text": "It's",
+     "startSec": 7.599,
+     "endSec": 7.879
+    },
+    {
+     "text": "four",
+     "startSec": 7.879,
+     "endSec": 8.039
+    },
+    {
+     "text": "pounds",
+     "startSec": 8.039,
+     "endSec": 8.419
+    },
+    {
+     "text": "so",
+     "startSec": 8.419,
+     "endSec": 8.759
+    },
+    {
+     "text": "shipping",
+     "startSec": 8.759,
+     "endSec": 9.059
+    },
+    {
+     "text": "would",
+     "startSec": 9.059,
+     "endSec": 9.339
+    },
+    {
+     "text": "be",
+     "startSec": 9.339,
+     "endSec": 9.479
+    },
+    {
+     "text": "twelve",
+     "startSec": 9.479,
+     "endSec": 9.668
+    },
+    {
+     "text": "dollars.",
+     "startSec": 9.668,
+     "endSec": 9.919
+    }
+   ],
+   "linking": [
+    {
+     "span": "weigh it.",
+     "type": "intrusion",
+     "ipa": "/weɪ‿j‿ɪt/",
+     "noteJa": "母音で終わる weigh の後ろに軽い /j/ が滑り込み、it とつながって「ウェイ イット」ではなく「ウェイィット」のように聞こえます。"
+    },
+    {
+     "span": "would be",
+     "type": "assimilation",
+     "ipa": "/wʊb bi/",
+     "noteJa": "would の語尾の /d/ が次の両唇音 /b/ に引きずられて /b/ になり、「ウッドビー」ではなく「ウッビー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "startSec": 11.347,
+   "endSec": 14.522,
+   "text": "That's a good price. Can I track the package online?",
+   "translationJa": "それはお手頃ですね。荷物をオンラインで追跡できますか。",
+   "chunks": [
+    {
+     "text": "That's a good price.",
+     "startSec": 11.347,
+     "endSec": 12.227
+    },
+    {
+     "text": "Can I track the package",
+     "startSec": 12.687,
+     "endSec": 13.567
+    },
+    {
+     "text": "online?",
+     "startSec": 13.567,
+     "endSec": 13.847
+    }
+   ],
+   "words": [
+    {
+     "text": "That's",
+     "startSec": 11.347,
+     "endSec": 11.587
+    },
+    {
+     "text": "a",
+     "startSec": 11.587,
+     "endSec": 11.647
+    },
+    {
+     "text": "good",
+     "startSec": 11.647,
+     "endSec": 11.807
+    },
+    {
+     "text": "price.",
+     "startSec": 11.807,
+     "endSec": 12.227
+    },
+    {
+     "text": "Can",
+     "startSec": 12.687,
+     "endSec": 12.767
+    },
+    {
+     "text": "I",
+     "startSec": 12.767,
+     "endSec": 12.867
+    },
+    {
+     "text": "track",
+     "startSec": 12.867,
+     "endSec": 13.027
+    },
+    {
+     "text": "the",
+     "startSec": 13.027,
+     "endSec": 13.247
+    },
+    {
+     "text": "package",
+     "startSec": 13.247,
+     "endSec": 13.567
+    },
+    {
+     "text": "online?",
+     "startSec": 13.567,
+     "endSec": 13.847
+    }
+   ],
+   "linking": [
+    {
+     "span": "That's a",
+     "type": "linking",
+     "ipa": "/ðæts‿ə/",
+     "noteJa": "That's の語尾の /s/ が弱形の a (/ə/) につながって、「ザッツ ア」ではなく「ザッツァ」のように聞こえます。"
+    },
+    {
+     "span": "good price.",
+     "type": "assimilation",
+     "ipa": "/ɡʊb praɪs/",
+     "noteJa": "good の語尾の /d/ が次の /p/ の影響で両唇音の /b/ になり、「グッドプライス」ではなく「グッブプライス」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "startSec": 15.022,
+   "endSec": 19.618,
+   "text": "Yes, you can get a tracking number, but you need to fill out this form.",
+   "translationJa": "はい、追跡番号は発行できますが、この用紙にご記入いただく必要があります。",
+   "chunks": [
+    {
+     "text": "Yes, you can get a tracking number,",
+     "startSec": 15.022,
+     "endSec": 16.962
+    },
+    {
+     "text": "but you need to",
+     "startSec": 17.302,
+     "endSec": 17.862
+    },
+    {
+     "text": "fill out this form.",
+     "startSec": 17.862,
+     "endSec": 18.722
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 15.022,
+     "endSec": 15.282
+    },
+    {
+     "text": "you",
+     "startSec": 15.682,
+     "endSec": 15.862
+    },
+    {
+     "text": "can",
+     "startSec": 15.862,
+     "endSec": 16.002
+    },
+    {
+     "text": "get",
+     "startSec": 16.002,
+     "endSec": 16.142
+    },
+    {
+     "text": "a",
+     "startSec": 16.142,
+     "endSec": 16.242
+    },
+    {
+     "text": "tracking",
+     "startSec": 16.242,
+     "endSec": 16.482
+    },
+    {
+     "text": "number,",
+     "startSec": 16.482,
+     "endSec": 16.962
+    },
+    {
+     "text": "but",
+     "startSec": 17.302,
+     "endSec": 17.402
+    },
+    {
+     "text": "you",
+     "startSec": 17.402,
+     "endSec": 17.542
+    },
+    {
+     "text": "need",
+     "startSec": 17.542,
+     "endSec": 17.702
+    },
+    {
+     "text": "to",
+     "startSec": 17.702,
+     "endSec": 17.862
+    },
+    {
+     "text": "fill",
+     "startSec": 17.862,
+     "endSec": 18.002
+    },
+    {
+     "text": "out",
+     "startSec": 18.002,
+     "endSec": 18.202
+    },
+    {
+     "text": "this",
+     "startSec": 18.202,
+     "endSec": 18.422
+    },
+    {
+     "text": "form.",
+     "startSec": 18.422,
+     "endSec": 18.722
+    }
+   ],
+   "linking": [
+    {
+     "span": "can get",
+     "type": "assimilation",
+     "ipa": "/kəŋ ɡɛt/",
+     "noteJa": "can の語尾の /n/ が次の軟口蓋音 /ɡ/ に合わせて /ŋ/ に変わり、「カンゲット」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+    },
+    {
+     "span": "fill out",
+     "type": "linking",
+     "ipa": "/fɪl‿aʊt/",
+     "noteJa": "fill の語尾の /l/ が次の out につながって、「フィル アウト」ではなく「フィラウト」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "startSec": 20.118,
+   "endSec": 23.958,
+   "text": "Sure. Should I put my name and address in this box at the top?",
+   "translationJa": "わかりました。上のこの枠に名前と住所を書けばいいですか。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 20.118,
+     "endSec": 20.378
+    },
+    {
+     "text": "Should I put my name and address",
+     "startSec": 20.698,
+     "endSec": 21.938
+    },
+    {
+     "text": "in this box at the top?",
+     "startSec": 21.938,
+     "endSec": 23.118
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 20.118,
+     "endSec": 20.378
+    },
+    {
+     "text": "Should",
+     "startSec": 20.698,
+     "endSec": 20.838
+    },
+    {
+     "text": "I",
+     "startSec": 20.838,
+     "endSec": 20.958
+    },
+    {
+     "text": "put",
+     "startSec": 20.958,
+     "endSec": 21.098
+    },
+    {
+     "text": "my",
+     "startSec": 21.098,
+     "endSec": 21.258
+    },
+    {
+     "text": "name",
+     "startSec": 21.258,
+     "endSec": 21.458
+    },
+    {
+     "text": "and",
+     "startSec": 21.458,
+     "endSec": 21.698
+    },
+    {
+     "text": "address",
+     "startSec": 21.698,
+     "endSec": 21.938
+    },
+    {
+     "text": "in",
+     "startSec": 21.938,
+     "endSec": 22.218
+    },
+    {
+     "text": "this",
+     "startSec": 22.218,
+     "endSec": 22.358
+    },
+    {
+     "text": "box",
+     "startSec": 22.358,
+     "endSec": 22.578
+    },
+    {
+     "text": "at",
+     "startSec": 22.578,
+     "endSec": 22.798
+    },
+    {
+     "text": "the",
+     "startSec": 22.798,
+     "endSec": 22.878
+    },
+    {
+     "text": "top?",
+     "startSec": 22.878,
+     "endSec": 23.118
+    }
+   ],
+   "linking": [
+    {
+     "span": "put my",
+     "type": "assimilation",
+     "ipa": "/pʊp maɪ/",
+     "noteJa": "put の語尾の /t/ が次の両唇音 /m/ に引きずられて /p/ に変わり、「プットマイ」ではなく「プップマイ」のように聞こえます。"
+    },
+    {
+     "span": "and address",
+     "type": "weak-form",
+     "ipa": "/ən ˈædrɛs/",
+     "noteJa": "and が弱形になり /ən/ と発音されて、「アンド アドレス」ではなく「アンアドレス」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "startSec": 24.458,
+   "endSec": 29.321,
+   "text": "Please write it in English, and print your name clearly so it is easy to read.",
+   "translationJa": "英語でご記入のうえ、読みやすいように名前はブロック体 (活字体) でお書きください。",
+   "chunks": [
+    {
+     "text": "Please write it in English,",
+     "startSec": 24.458,
+     "endSec": 25.558
+    },
+    {
+     "text": "and print your name clearly",
+     "startSec": 25.898,
+     "endSec": 26.998
+    },
+    {
+     "text": "so it is easy to read.",
+     "startSec": 26.998,
+     "endSec": 28.418
+    }
+   ],
+   "words": [
+    {
+     "text": "Please",
+     "startSec": 24.458,
+     "endSec": 24.658
+    },
+    {
+     "text": "write",
+     "startSec": 24.658,
+     "endSec": 24.878
+    },
+    {
+     "text": "it",
+     "startSec": 24.878,
+     "endSec": 25.058
+    },
+    {
+     "text": "in",
+     "startSec": 25.058,
+     "endSec": 25.178
+    },
+    {
+     "text": "English,",
+     "startSec": 25.178,
+     "endSec": 25.558
+    },
+    {
+     "text": "and",
+     "startSec": 25.898,
+     "endSec": 26.058
+    },
+    {
+     "text": "print",
+     "startSec": 26.058,
+     "endSec": 26.258
+    },
+    {
+     "text": "your",
+     "startSec": 26.258,
+     "endSec": 26.458
+    },
+    {
+     "text": "name",
+     "startSec": 26.458,
+     "endSec": 26.638
+    },
+    {
+     "text": "clearly",
+     "startSec": 26.638,
+     "endSec": 26.998
+    },
+    {
+     "text": "so",
+     "startSec": 26.998,
+     "endSec": 27.498
+    },
+    {
+     "text": "it",
+     "startSec": 27.498,
+     "endSec": 27.638
+    },
+    {
+     "text": "is",
+     "startSec": 27.638,
+     "endSec": 27.758
+    },
+    {
+     "text": "easy",
+     "startSec": 27.758,
+     "endSec": 27.958
+    },
+    {
+     "text": "to",
+     "startSec": 27.958,
+     "endSec": 28.238
+    },
+    {
+     "text": "read.",
+     "startSec": 28.238,
+     "endSec": 28.418
+    }
+   ],
+   "linking": [
+    {
+     "span": "and print",
+     "type": "assimilation",
+     "ipa": "/əm prɪnt/",
+     "noteJa": "and の語尾の /d/ が落ち、残った /n/ が次の両唇音 /p/ に合わせて /m/ に変わり、「アンドプリント」ではなく「アムプリント」のように聞こえます。"
+    },
+    {
+     "span": "so it",
+     "type": "intrusion",
+     "ipa": "/soʊ‿w‿ɪt/",
+     "noteJa": "so の母音 /oʊ/ の後ろに /w/ が滑り込んで it につながり、「ソー イット」ではなく「ソウウィット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "startSec": 29.821,
+   "endSec": 34.245,
+   "text": "Got it. When can my parents expect it, and where can I check the status?",
+   "translationJa": "わかりました。いつ頃届きますか。それと、どこで配達状況を確認できますか。",
+   "chunks": [
+    {
+     "text": "Got it.",
+     "startSec": 29.821,
+     "endSec": 30.181
+    },
+    {
+     "text": "When can my parents expect it,",
+     "startSec": 30.441,
+     "endSec": 31.861
+    },
+    {
+     "text": "and where can I check the status?",
+     "startSec": 31.861,
+     "endSec": 33.221
+    }
+   ],
+   "words": [
+    {
+     "text": "Got",
+     "startSec": 29.821,
+     "endSec": 30.021
+    },
+    {
+     "text": "it.",
+     "startSec": 30.021,
+     "endSec": 30.181
+    },
+    {
+     "text": "When",
+     "startSec": 30.441,
+     "endSec": 30.561
+    },
+    {
+     "text": "can",
+     "startSec": 30.561,
+     "endSec": 30.741
+    },
+    {
+     "text": "my",
+     "startSec": 30.741,
+     "endSec": 30.881
+    },
+    {
+     "text": "parents",
+     "startSec": 30.881,
+     "endSec": 31.181
+    },
+    {
+     "text": "expect",
+     "startSec": 31.181,
+     "endSec": 31.481
+    },
+    {
+     "text": "it,",
+     "startSec": 31.481,
+     "endSec": 31.861
+    },
+    {
+     "text": "and",
+     "startSec": 31.861,
+     "endSec": 32.181
+    },
+    {
+     "text": "where",
+     "startSec": 32.181,
+     "endSec": 32.321
+    },
+    {
+     "text": "can",
+     "startSec": 32.321,
+     "endSec": 32.481
+    },
+    {
+     "text": "I",
+     "startSec": 32.481,
+     "endSec": 32.601
+    },
+    {
+     "text": "check",
+     "startSec": 32.601,
+     "endSec": 32.761
+    },
+    {
+     "text": "the",
+     "startSec": 32.761,
+     "endSec": 32.921
+    },
+    {
+     "text": "status?",
+     "startSec": 32.921,
+     "endSec": 33.221
+    }
+   ],
+   "linking": [
+    {
+     "span": "Got it.",
+     "type": "flapping",
+     "ipa": "/ɡɑɾ‿ɪt/",
+     "noteJa": "母音にはさまれた Got の /t/ が日本語の「ラ」に近いはじき音 /ɾ/ になり、「ゴットイット」ではなく「ガリット」のように聞こえます。"
+    },
+    {
+     "span": "can my",
+     "type": "assimilation",
+     "ipa": "/kəm maɪ/",
+     "noteJa": "can の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「キャンマイ」ではなく「カムマイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "startSec": 34.745,
+   "endSec": 39.321,
+   "text": "It should be there by Friday. You can check online with that number anytime.",
+   "translationJa": "金曜日には届くはずです。その番号でいつでもオンラインから確認できます。",
+   "chunks": [
+    {
+     "text": "It should be there by Friday.",
+     "startSec": 34.745,
+     "endSec": 36.045
+    },
+    {
+     "text": "You can check online",
+     "startSec": 36.585,
+     "endSec": 37.365
+    },
+    {
+     "text": "with that number anytime.",
+     "startSec": 37.365,
+     "endSec": 38.645
+    }
+   ],
+   "words": [
+    {
+     "text": "It",
+     "startSec": 34.745,
+     "endSec": 34.865
+    },
+    {
+     "text": "should",
+     "startSec": 34.865,
+     "endSec": 35.045
+    },
+    {
+     "text": "be",
+     "startSec": 35.045,
+     "endSec": 35.225
+    },
+    {
+     "text": "there",
+     "startSec": 35.225,
+     "endSec": 35.405
+    },
+    {
+     "text": "by",
+     "startSec": 35.405,
+     "endSec": 35.585
+    },
+    {
+     "text": "Friday.",
+     "startSec": 35.585,
+     "endSec": 36.045
+    },
+    {
+     "text": "You",
+     "startSec": 36.585,
+     "endSec": 36.705
+    },
+    {
+     "text": "can",
+     "startSec": 36.705,
+     "endSec": 36.845
+    },
+    {
+     "text": "check",
+     "startSec": 36.845,
+     "endSec": 37.045
+    },
+    {
+     "text": "online",
+     "startSec": 37.045,
+     "endSec": 37.365
+    },
+    {
+     "text": "with",
+     "startSec": 37.365,
+     "endSec": 37.725
+    },
+    {
+     "text": "that",
+     "startSec": 37.725,
+     "endSec": 37.905
+    },
+    {
+     "text": "number",
+     "startSec": 37.905,
+     "endSec": 38.185
+    },
+    {
+     "text": "anytime.",
+     "startSec": 38.185,
+     "endSec": 38.645
+    }
+   ],
+   "linking": [
+    {
+     "span": "should be",
+     "type": "assimilation",
+     "ipa": "/ʃʊb bi/",
+     "noteJa": "should の語尾の /d/ が次の両唇音 /b/ の影響で /b/ になり、「シュッドビー」ではなく「シュッビー」のように聞こえます。"
+    },
+    {
+     "span": "check online",
+     "type": "linking",
+     "ipa": "/tʃɛk‿ˈɑnlaɪn/",
+     "noteJa": "check の語尾の /k/ が次の online につながって、「チェック オンライン」ではなく「チェッコンライン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "startSec": 39.821,
+   "endSec": 43.957,
+   "text": "Great. Then I can call my parents on Monday to see if it arrived.",
+   "translationJa": "わかりました。では月曜日に両親へ電話して、届いたか確認します。",
+   "chunks": [
+    {
+     "text": "Great.",
+     "startSec": 39.821,
+     "endSec": 40.081
+    },
+    {
+     "text": "Then I can call my parents on Monday",
+     "startSec": 40.461,
+     "endSec": 41.941
+    },
+    {
+     "text": "to see if it arrived.",
+     "startSec": 41.941,
+     "endSec": 43.001
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 39.821,
+     "endSec": 40.081
+    },
+    {
+     "text": "Then",
+     "startSec": 40.461,
+     "endSec": 40.561
+    },
+    {
+     "text": "I",
+     "startSec": 40.561,
+     "endSec": 40.661
+    },
+    {
+     "text": "can",
+     "startSec": 40.661,
+     "endSec": 40.781
+    },
+    {
+     "text": "call",
+     "startSec": 40.781,
+     "endSec": 41.001
+    },
+    {
+     "text": "my",
+     "startSec": 41.001,
+     "endSec": 41.181
+    },
+    {
+     "text": "parents",
+     "startSec": 41.181,
+     "endSec": 41.501
+    },
+    {
+     "text": "on",
+     "startSec": 41.501,
+     "endSec": 41.741
+    },
+    {
+     "text": "Monday",
+     "startSec": 41.741,
+     "endSec": 41.941
+    },
+    {
+     "text": "to",
+     "startSec": 41.941,
+     "endSec": 42.321
+    },
+    {
+     "text": "see",
+     "startSec": 42.321,
+     "endSec": 42.501
+    },
+    {
+     "text": "if",
+     "startSec": 42.501,
+     "endSec": 42.641
+    },
+    {
+     "text": "it",
+     "startSec": 42.641,
+     "endSec": 42.721
+    },
+    {
+     "text": "arrived.",
+     "startSec": 42.721,
+     "endSec": 43.001
+    }
+   ],
+   "linking": [
+    {
+     "span": "can call",
+     "type": "assimilation",
+     "ipa": "/kəŋ kɔl/",
+     "noteJa": "can の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「カンコール」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+    },
+    {
+     "span": "on Monday",
+     "type": "assimilation",
+     "ipa": "/ɑm ˈmʌndeɪ/",
+     "noteJa": "on の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「オンマンデー」ではなく「オムマンデー」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

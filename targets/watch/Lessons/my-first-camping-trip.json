@@ -1,0 +1,1410 @@
+{
+ "id": "my-first-camping-trip",
+ "title": "My First Camping Trip",
+ "titleJa": "はじめてのキャンプ",
+ "type": "monologue",
+ "level": "beginner",
+ "category": "camping",
+ "audio": "audio.m4a",
+ "durationSec": 64.108,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-09T03:02:00Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 4.071,
+   "text": "Last month I went on my first camping trip with my friend Emma.",
+   "translationJa": "先月、初めてのキャンプに友人のエマと行きました。",
+   "chunks": [
+    {
+     "text": "Last month I went on my first camping trip",
+     "startSec": 0.0,
+     "endSec": 2.28
+    },
+    {
+     "text": "with my friend Emma.",
+     "startSec": 2.28,
+     "endSec": 3.18
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.22
+    },
+    {
+     "text": "month",
+     "startSec": 0.22,
+     "endSec": 0.52
+    },
+    {
+     "text": "I",
+     "startSec": 0.52,
+     "endSec": 0.76
+    },
+    {
+     "text": "went",
+     "startSec": 0.76,
+     "endSec": 0.96
+    },
+    {
+     "text": "on",
+     "startSec": 0.96,
+     "endSec": 1.12
+    },
+    {
+     "text": "my",
+     "startSec": 1.12,
+     "endSec": 1.3
+    },
+    {
+     "text": "first",
+     "startSec": 1.3,
+     "endSec": 1.56
+    },
+    {
+     "text": "camping",
+     "startSec": 1.56,
+     "endSec": 1.9
+    },
+    {
+     "text": "trip",
+     "startSec": 1.9,
+     "endSec": 2.28
+    },
+    {
+     "text": "with",
+     "startSec": 2.28,
+     "endSec": 2.5
+    },
+    {
+     "text": "my",
+     "startSec": 2.5,
+     "endSec": 2.66
+    },
+    {
+     "text": "friend",
+     "startSec": 2.66,
+     "endSec": 2.96
+    },
+    {
+     "text": "Emma.",
+     "startSec": 2.96,
+     "endSec": 3.18
+    }
+   ],
+   "linking": [
+    {
+     "span": "friend Emma.",
+     "type": "linking",
+     "ipa": "/frɛnd‿ˈɛmə/",
+     "noteJa": "friend の語尾の /d/ が次の Emma の母音につながって「フレンデマ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 4.571,
+   "endSec": 7.637,
+   "text": "We packed the car in ten minutes and left at nine.",
+   "translationJa": "私たちは 10 分で車に荷物を積んで、9 時に出発しました。",
+   "chunks": [
+    {
+     "text": "We packed the car",
+     "startSec": 4.571,
+     "endSec": 5.371
+    },
+    {
+     "text": "in ten minutes",
+     "startSec": 5.371,
+     "endSec": 6.111
+    },
+    {
+     "text": "and left at nine.",
+     "startSec": 6.111,
+     "endSec": 7.131
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 4.571,
+     "endSec": 4.671
+    },
+    {
+     "text": "packed",
+     "startSec": 4.671,
+     "endSec": 4.871
+    },
+    {
+     "text": "the",
+     "startSec": 4.871,
+     "endSec": 5.131
+    },
+    {
+     "text": "car",
+     "startSec": 5.131,
+     "endSec": 5.371
+    },
+    {
+     "text": "in",
+     "startSec": 5.371,
+     "endSec": 5.631
+    },
+    {
+     "text": "ten",
+     "startSec": 5.631,
+     "endSec": 5.831
+    },
+    {
+     "text": "minutes",
+     "startSec": 5.831,
+     "endSec": 6.111
+    },
+    {
+     "text": "and",
+     "startSec": 6.111,
+     "endSec": 6.411
+    },
+    {
+     "text": "left",
+     "startSec": 6.411,
+     "endSec": 6.631
+    },
+    {
+     "text": "at",
+     "startSec": 6.631,
+     "endSec": 6.851
+    },
+    {
+     "text": "nine.",
+     "startSec": 6.851,
+     "endSec": 7.131
+    }
+   ],
+   "linking": [
+    {
+     "span": "ten minutes",
+     "type": "assimilation",
+     "ipa": "/tɛm ˈmɪnɪts/",
+     "noteJa": "ten の語尾の /n/ が次の /m/ (両唇音) に引きずられて /m/ に変わり、「テンミニッツ」ではなく「テムミニッツ」のように聞こえます。"
+    },
+    {
+     "span": "and left",
+     "type": "weak-form",
+     "ipa": "/ən lɛft/",
+     "noteJa": "and が弱化して /ən/ になり、「アンドレフト」ではなく「アンレフト」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 8.137,
+   "endSec": 11.766,
+   "text": "Emma said it would take an hour, but the road was busy.",
+   "translationJa": "エマは 1 時間くらいと言っていましたが、道は混んでいました。",
+   "chunks": [
+    {
+     "text": "Emma said it would take an hour,",
+     "startSec": 8.137,
+     "endSec": 9.577
+    },
+    {
+     "text": "but the road was busy.",
+     "startSec": 9.857,
+     "endSec": 10.857
+    }
+   ],
+   "words": [
+    {
+     "text": "Emma",
+     "startSec": 8.137,
+     "endSec": 8.257
+    },
+    {
+     "text": "said",
+     "startSec": 8.257,
+     "endSec": 8.657
+    },
+    {
+     "text": "it",
+     "startSec": 8.657,
+     "endSec": 8.777
+    },
+    {
+     "text": "would",
+     "startSec": 8.777,
+     "endSec": 8.917
+    },
+    {
+     "text": "take",
+     "startSec": 8.917,
+     "endSec": 9.137
+    },
+    {
+     "text": "an",
+     "startSec": 9.137,
+     "endSec": 9.277
+    },
+    {
+     "text": "hour,",
+     "startSec": 9.277,
+     "endSec": 9.577
+    },
+    {
+     "text": "but",
+     "startSec": 9.857,
+     "endSec": 9.977
+    },
+    {
+     "text": "the",
+     "startSec": 9.977,
+     "endSec": 10.077
+    },
+    {
+     "text": "road",
+     "startSec": 10.077,
+     "endSec": 10.297
+    },
+    {
+     "text": "was",
+     "startSec": 10.297,
+     "endSec": 10.517
+    },
+    {
+     "text": "busy.",
+     "startSec": 10.517,
+     "endSec": 10.857
+    }
+   ],
+   "linking": [
+    {
+     "span": "said it",
+     "type": "flapping",
+     "ipa": "/sɛ‿ɾɪt/",
+     "noteJa": "said の語尾の /d/ が母音に挟まれて日本語の「ラ」に近い音になり、「セドイット」ではなく「セリット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 12.266,
+   "endSec": 16.417,
+   "text": "The campsite was a good place, close to a small blue lake.",
+   "translationJa": "キャンプ場は小さな青い湖の近くにある、いい場所でした。",
+   "chunks": [
+    {
+     "text": "The campsite was a good place,",
+     "startSec": 12.266,
+     "endSec": 13.806
+    },
+    {
+     "text": "close to a small blue lake.",
+     "startSec": 14.166,
+     "endSec": 15.526
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 12.266,
+     "endSec": 12.346
+    },
+    {
+     "text": "campsite",
+     "startSec": 12.346,
+     "endSec": 12.906
+    },
+    {
+     "text": "was",
+     "startSec": 12.906,
+     "endSec": 13.126
+    },
+    {
+     "text": "a",
+     "startSec": 13.126,
+     "endSec": 13.266
+    },
+    {
+     "text": "good",
+     "startSec": 13.266,
+     "endSec": 13.446
+    },
+    {
+     "text": "place,",
+     "startSec": 13.446,
+     "endSec": 13.806
+    },
+    {
+     "text": "close",
+     "startSec": 14.166,
+     "endSec": 14.386
+    },
+    {
+     "text": "to",
+     "startSec": 14.386,
+     "endSec": 14.606
+    },
+    {
+     "text": "a",
+     "startSec": 14.606,
+     "endSec": 14.706
+    },
+    {
+     "text": "small",
+     "startSec": 14.706,
+     "endSec": 14.966
+    },
+    {
+     "text": "blue",
+     "startSec": 14.966,
+     "endSec": 15.226
+    },
+    {
+     "text": "lake.",
+     "startSec": 15.226,
+     "endSec": 15.526
+    }
+   ],
+   "linking": [
+    {
+     "span": "good place,",
+     "type": "assimilation",
+     "ipa": "/ɡʊb pleɪs/",
+     "noteJa": "good の語尾の /d/ が次の両唇音 /p/ の影響で /b/ になり、「グッドプレイス」ではなく「グッブプレイス」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 16.917,
+   "endSec": 21.189,
+   "text": "We brought a big tent in case it rained, and that was a good plan.",
+   "translationJa": "雨が降った場合に備えて大きなテントを持って行きましたが、それはいい考えでした。",
+   "chunks": [
+    {
+     "text": "We brought a big tent",
+     "startSec": 16.917,
+     "endSec": 17.897
+    },
+    {
+     "text": "in case it rained,",
+     "startSec": 17.897,
+     "endSec": 18.997
+    },
+    {
+     "text": "and that was a good plan.",
+     "startSec": 19.217,
+     "endSec": 20.257
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 16.917,
+     "endSec": 17.017
+    },
+    {
+     "text": "brought",
+     "startSec": 17.017,
+     "endSec": 17.237
+    },
+    {
+     "text": "a",
+     "startSec": 17.237,
+     "endSec": 17.397
+    },
+    {
+     "text": "big",
+     "startSec": 17.397,
+     "endSec": 17.637
+    },
+    {
+     "text": "tent",
+     "startSec": 17.637,
+     "endSec": 17.897
+    },
+    {
+     "text": "in",
+     "startSec": 17.897,
+     "endSec": 18.177
+    },
+    {
+     "text": "case",
+     "startSec": 18.177,
+     "endSec": 18.397
+    },
+    {
+     "text": "it",
+     "startSec": 18.397,
+     "endSec": 18.617
+    },
+    {
+     "text": "rained,",
+     "startSec": 18.617,
+     "endSec": 18.997
+    },
+    {
+     "text": "and",
+     "startSec": 19.217,
+     "endSec": 19.317
+    },
+    {
+     "text": "that",
+     "startSec": 19.317,
+     "endSec": 19.497
+    },
+    {
+     "text": "was",
+     "startSec": 19.497,
+     "endSec": 19.657
+    },
+    {
+     "text": "a",
+     "startSec": 19.657,
+     "endSec": 19.797
+    },
+    {
+     "text": "good",
+     "startSec": 19.797,
+     "endSec": 19.957
+    },
+    {
+     "text": "plan.",
+     "startSec": 19.957,
+     "endSec": 20.257
+    }
+   ],
+   "linking": [
+    {
+     "span": "in case",
+     "type": "assimilation",
+     "ipa": "/ɪŋ keɪs/",
+     "noteJa": "in の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「インケース」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+    },
+    {
+     "span": "good plan.",
+     "type": "assimilation",
+     "ipa": "/ɡʊb plæn/",
+     "noteJa": "good の語尾の /d/ が次の両唇音 /p/ の影響で /b/ になり、「グッドプラン」ではなく「グッブプラン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 21.689,
+   "endSec": 25.976,
+   "text": "First we put the tent up on a flat, green patch of grass.",
+   "translationJa": "まず平らで緑の芝生の上にテントを立てました。",
+   "chunks": [
+    {
+     "text": "First we put the tent up",
+     "startSec": 21.689,
+     "endSec": 23.029
+    },
+    {
+     "text": "on a flat, green patch of grass.",
+     "startSec": 23.029,
+     "endSec": 24.929
+    }
+   ],
+   "words": [
+    {
+     "text": "First",
+     "startSec": 21.689,
+     "endSec": 21.969
+    },
+    {
+     "text": "we",
+     "startSec": 21.969,
+     "endSec": 22.189
+    },
+    {
+     "text": "put",
+     "startSec": 22.189,
+     "endSec": 22.409
+    },
+    {
+     "text": "the",
+     "startSec": 22.409,
+     "endSec": 22.549
+    },
+    {
+     "text": "tent",
+     "startSec": 22.549,
+     "endSec": 22.749
+    },
+    {
+     "text": "up",
+     "startSec": 22.749,
+     "endSec": 23.029
+    },
+    {
+     "text": "on",
+     "startSec": 23.029,
+     "endSec": 23.229
+    },
+    {
+     "text": "a",
+     "startSec": 23.229,
+     "endSec": 23.309
+    },
+    {
+     "text": "flat,",
+     "startSec": 23.309,
+     "endSec": 23.589
+    },
+    {
+     "text": "green",
+     "startSec": 23.849,
+     "endSec": 24.049
+    },
+    {
+     "text": "patch",
+     "startSec": 24.049,
+     "endSec": 24.409
+    },
+    {
+     "text": "of",
+     "startSec": 24.409,
+     "endSec": 24.629
+    },
+    {
+     "text": "grass.",
+     "startSec": 24.629,
+     "endSec": 24.929
+    }
+   ],
+   "linking": [
+    {
+     "span": "green patch",
+     "type": "assimilation",
+     "ipa": "/ɡrim pætʃ/",
+     "noteJa": "green の語尾の /n/ が次の両唇音 /p/ に引きずられて /m/ に変わり、「グリーンパッチ」ではなく「グリームパッチ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 26.476,
+   "endSec": 30.763,
+   "text": "It was harder than we thought, but then Emma found a video on her phone.",
+   "translationJa": "思ったより大変でしたが、エマが携帯で動画を見つけてくれました。",
+   "chunks": [
+    {
+     "text": "It was harder than we thought,",
+     "startSec": 26.476,
+     "endSec": 27.716
+    },
+    {
+     "text": "but then Emma found a video on her phone.",
+     "startSec": 28.036,
+     "endSec": 29.876
+    }
+   ],
+   "words": [
+    {
+     "text": "It",
+     "startSec": 26.476,
+     "endSec": 26.576
+    },
+    {
+     "text": "was",
+     "startSec": 26.576,
+     "endSec": 26.716
+    },
+    {
+     "text": "harder",
+     "startSec": 26.716,
+     "endSec": 26.996
+    },
+    {
+     "text": "than",
+     "startSec": 26.996,
+     "endSec": 27.276
+    },
+    {
+     "text": "we",
+     "startSec": 27.276,
+     "endSec": 27.396
+    },
+    {
+     "text": "thought,",
+     "startSec": 27.396,
+     "endSec": 27.716
+    },
+    {
+     "text": "but",
+     "startSec": 28.036,
+     "endSec": 28.136
+    },
+    {
+     "text": "then",
+     "startSec": 28.136,
+     "endSec": 28.296
+    },
+    {
+     "text": "Emma",
+     "startSec": 28.296,
+     "endSec": 28.476
+    },
+    {
+     "text": "found",
+     "startSec": 28.476,
+     "endSec": 28.856
+    },
+    {
+     "text": "a",
+     "startSec": 28.856,
+     "endSec": 28.976
+    },
+    {
+     "text": "video",
+     "startSec": 28.976,
+     "endSec": 29.256
+    },
+    {
+     "text": "on",
+     "startSec": 29.256,
+     "endSec": 29.496
+    },
+    {
+     "text": "her",
+     "startSec": 29.496,
+     "endSec": 29.616
+    },
+    {
+     "text": "phone.",
+     "startSec": 29.616,
+     "endSec": 29.876
+    }
+   ],
+   "linking": [
+    {
+     "span": "then Emma",
+     "type": "linking",
+     "ipa": "/ðɛn‿ˈɛmə/",
+     "noteJa": "then の語尾の /n/ が次の Emma の母音につながって「ゼン エマ」ではなく「ゼネマ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 31.263,
+   "endSec": 34.934,
+   "text": "We could follow it on the small screen, step by step.",
+   "translationJa": "小さな画面でその手順を一つずつ追うことができました。",
+   "chunks": [
+    {
+     "text": "We could follow it",
+     "startSec": 31.263,
+     "endSec": 32.063
+    },
+    {
+     "text": "on the small screen,",
+     "startSec": 32.063,
+     "endSec": 32.943
+    },
+    {
+     "text": "step by step.",
+     "startSec": 33.323,
+     "endSec": 34.083
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 31.263,
+     "endSec": 31.363
+    },
+    {
+     "text": "could",
+     "startSec": 31.363,
+     "endSec": 31.523
+    },
+    {
+     "text": "follow",
+     "startSec": 31.523,
+     "endSec": 31.743
+    },
+    {
+     "text": "it",
+     "startSec": 31.743,
+     "endSec": 32.063
+    },
+    {
+     "text": "on",
+     "startSec": 32.063,
+     "endSec": 32.163
+    },
+    {
+     "text": "the",
+     "startSec": 32.163,
+     "endSec": 32.283
+    },
+    {
+     "text": "small",
+     "startSec": 32.283,
+     "endSec": 32.523
+    },
+    {
+     "text": "screen,",
+     "startSec": 32.523,
+     "endSec": 32.943
+    },
+    {
+     "text": "step",
+     "startSec": 33.323,
+     "endSec": 33.523
+    },
+    {
+     "text": "by",
+     "startSec": 33.523,
+     "endSec": 33.763
+    },
+    {
+     "text": "step.",
+     "startSec": 33.763,
+     "endSec": 34.083
+    }
+   ],
+   "linking": [
+    {
+     "span": "follow it",
+     "type": "intrusion",
+     "ipa": "/ˈfɑloʊ‿w‿ɪt/",
+     "noteJa": "母音で終わる follow の後ろに円唇の /w/ が滑り込み、it とつながって「フォロー イット」ではなく「フォロウィット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 35.434,
+   "endSec": 39.33,
+   "text": "One cup of hot soup later, the tent was finally up.",
+   "translationJa": "温かいスープを 1 杯飲んだころには、テントがようやく立ちました。",
+   "chunks": [
+    {
+     "text": "One cup of hot soup later,",
+     "startSec": 35.434,
+     "endSec": 36.834
+    },
+    {
+     "text": "the tent was finally up.",
+     "startSec": 36.834,
+     "endSec": 38.494
+    }
+   ],
+   "words": [
+    {
+     "text": "One",
+     "startSec": 35.434,
+     "endSec": 35.614
+    },
+    {
+     "text": "cup",
+     "startSec": 35.614,
+     "endSec": 35.874
+    },
+    {
+     "text": "of",
+     "startSec": 35.874,
+     "endSec": 36.054
+    },
+    {
+     "text": "hot",
+     "startSec": 36.054,
+     "endSec": 36.274
+    },
+    {
+     "text": "soup",
+     "startSec": 36.274,
+     "endSec": 36.494
+    },
+    {
+     "text": "later,",
+     "startSec": 36.494,
+     "endSec": 36.834
+    },
+    {
+     "text": "the",
+     "startSec": 36.834,
+     "endSec": 37.294
+    },
+    {
+     "text": "tent",
+     "startSec": 37.294,
+     "endSec": 37.514
+    },
+    {
+     "text": "was",
+     "startSec": 37.514,
+     "endSec": 37.774
+    },
+    {
+     "text": "finally",
+     "startSec": 37.774,
+     "endSec": 38.154
+    },
+    {
+     "text": "up.",
+     "startSec": 38.154,
+     "endSec": 38.494
+    }
+   ],
+   "linking": [
+    {
+     "span": "One cup",
+     "type": "assimilation",
+     "ipa": "/wʌŋ kʌp/",
+     "noteJa": "One の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「ワンカップ」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 39.83,
+   "endSec": 44.714,
+   "text": "We cooked ten pieces of chicken and some corn, and everything tasted great.",
+   "translationJa": "鶏肉を 10 切れとトウモロコシを焼きましたが、どれもとてもおいしかったです。",
+   "chunks": [
+    {
+     "text": "We cooked ten pieces of chicken",
+     "startSec": 39.83,
+     "endSec": 41.31
+    },
+    {
+     "text": "and some corn,",
+     "startSec": 41.31,
+     "endSec": 42.13
+    },
+    {
+     "text": "and everything tasted great.",
+     "startSec": 42.13,
+     "endSec": 43.83
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 39.83,
+     "endSec": 39.93
+    },
+    {
+     "text": "cooked",
+     "startSec": 39.93,
+     "endSec": 40.15
+    },
+    {
+     "text": "ten",
+     "startSec": 40.15,
+     "endSec": 40.51
+    },
+    {
+     "text": "pieces",
+     "startSec": 40.51,
+     "endSec": 40.79
+    },
+    {
+     "text": "of",
+     "startSec": 40.79,
+     "endSec": 41.07
+    },
+    {
+     "text": "chicken",
+     "startSec": 41.07,
+     "endSec": 41.31
+    },
+    {
+     "text": "and",
+     "startSec": 41.31,
+     "endSec": 41.61
+    },
+    {
+     "text": "some",
+     "startSec": 41.61,
+     "endSec": 41.77
+    },
+    {
+     "text": "corn,",
+     "startSec": 41.77,
+     "endSec": 42.13
+    },
+    {
+     "text": "and",
+     "startSec": 42.13,
+     "endSec": 42.57
+    },
+    {
+     "text": "everything",
+     "startSec": 42.57,
+     "endSec": 42.91
+    },
+    {
+     "text": "tasted",
+     "startSec": 42.91,
+     "endSec": 43.39
+    },
+    {
+     "text": "great.",
+     "startSec": 43.39,
+     "endSec": 43.83
+    }
+   ],
+   "linking": [
+    {
+     "span": "ten pieces",
+     "type": "assimilation",
+     "ipa": "/tɛm ˈpisɪz/",
+     "noteJa": "ten の語尾の /n/ が次の両唇音 /p/ に引きずられて /m/ に変わり、「テンピーシズ」ではなく「テムピーシズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 45.214,
+   "endSec": 49.663,
+   "text": "It got cold at night, so we sat by the fire and drank warm tea.",
+   "translationJa": "夜は冷え込んだので、焚き火のそばに座って温かいお茶を飲みました。",
+   "chunks": [
+    {
+     "text": "It got cold at night,",
+     "startSec": 45.214,
+     "endSec": 46.274
+    },
+    {
+     "text": "so we sat by the fire",
+     "startSec": 46.554,
+     "endSec": 47.634
+    },
+    {
+     "text": "and drank warm tea.",
+     "startSec": 47.634,
+     "endSec": 48.774
+    }
+   ],
+   "words": [
+    {
+     "text": "It",
+     "startSec": 45.214,
+     "endSec": 45.294
+    },
+    {
+     "text": "got",
+     "startSec": 45.294,
+     "endSec": 45.474
+    },
+    {
+     "text": "cold",
+     "startSec": 45.474,
+     "endSec": 45.794
+    },
+    {
+     "text": "at",
+     "startSec": 45.794,
+     "endSec": 45.994
+    },
+    {
+     "text": "night,",
+     "startSec": 45.994,
+     "endSec": 46.274
+    },
+    {
+     "text": "so",
+     "startSec": 46.554,
+     "endSec": 46.674
+    },
+    {
+     "text": "we",
+     "startSec": 46.674,
+     "endSec": 46.794
+    },
+    {
+     "text": "sat",
+     "startSec": 46.794,
+     "endSec": 46.994
+    },
+    {
+     "text": "by",
+     "startSec": 46.994,
+     "endSec": 47.234
+    },
+    {
+     "text": "the",
+     "startSec": 47.234,
+     "endSec": 47.374
+    },
+    {
+     "text": "fire",
+     "startSec": 47.374,
+     "endSec": 47.634
+    },
+    {
+     "text": "and",
+     "startSec": 47.634,
+     "endSec": 47.894
+    },
+    {
+     "text": "drank",
+     "startSec": 47.894,
+     "endSec": 48.114
+    },
+    {
+     "text": "warm",
+     "startSec": 48.114,
+     "endSec": 48.474
+    },
+    {
+     "text": "tea.",
+     "startSec": 48.474,
+     "endSec": 48.774
+    }
+   ],
+   "linking": [
+    {
+     "span": "and drank",
+     "type": "weak-form",
+     "ipa": "/ən dræŋk/",
+     "noteJa": "and が弱化して /ən/ になり、「アンドドランク」ではなく「アンドランク」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 50.163,
+   "endSec": 54.194,
+   "text": "The next morning we got up at six and watched the sun come up.",
+   "translationJa": "翌朝は 6 時に起きて、日の出を見ました。",
+   "chunks": [
+    {
+     "text": "The next morning we got up at six",
+     "startSec": 50.163,
+     "endSec": 51.883
+    },
+    {
+     "text": "and watched the sun come up.",
+     "startSec": 51.883,
+     "endSec": 53.383
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 50.163,
+     "endSec": 50.243
+    },
+    {
+     "text": "next",
+     "startSec": 50.243,
+     "endSec": 50.423
+    },
+    {
+     "text": "morning",
+     "startSec": 50.423,
+     "endSec": 50.843
+    },
+    {
+     "text": "we",
+     "startSec": 50.843,
+     "endSec": 51.123
+    },
+    {
+     "text": "got",
+     "startSec": 51.123,
+     "endSec": 51.323
+    },
+    {
+     "text": "up",
+     "startSec": 51.323,
+     "endSec": 51.503
+    },
+    {
+     "text": "at",
+     "startSec": 51.503,
+     "endSec": 51.643
+    },
+    {
+     "text": "six",
+     "startSec": 51.643,
+     "endSec": 51.883
+    },
+    {
+     "text": "and",
+     "startSec": 51.883,
+     "endSec": 52.203
+    },
+    {
+     "text": "watched",
+     "startSec": 52.203,
+     "endSec": 52.403
+    },
+    {
+     "text": "the",
+     "startSec": 52.403,
+     "endSec": 52.703
+    },
+    {
+     "text": "sun",
+     "startSec": 52.703,
+     "endSec": 52.903
+    },
+    {
+     "text": "come",
+     "startSec": 52.903,
+     "endSec": 53.143
+    },
+    {
+     "text": "up.",
+     "startSec": 53.143,
+     "endSec": 53.383
+    }
+   ],
+   "linking": [
+    {
+     "span": "sun come",
+     "type": "assimilation",
+     "ipa": "/sʌŋ kʌm/",
+     "noteJa": "sun の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「サンカム」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "speaker": "narrator",
+   "startSec": 54.694,
+   "endSec": 59.481,
+   "text": "We ate a quick breakfast, packed the car, and drove home before lunch.",
+   "translationJa": "簡単な朝食を食べて車に荷物を積み、昼前には家に帰りました。",
+   "chunks": [
+    {
+     "text": "We ate a quick breakfast,",
+     "startSec": 54.694,
+     "endSec": 55.874
+    },
+    {
+     "text": "packed the car,",
+     "startSec": 56.214,
+     "endSec": 56.854
+    },
+    {
+     "text": "and drove home before lunch.",
+     "startSec": 57.194,
+     "endSec": 58.634
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 54.694,
+     "endSec": 54.814
+    },
+    {
+     "text": "ate",
+     "startSec": 54.814,
+     "endSec": 55.014
+    },
+    {
+     "text": "a",
+     "startSec": 55.014,
+     "endSec": 55.134
+    },
+    {
+     "text": "quick",
+     "startSec": 55.134,
+     "endSec": 55.374
+    },
+    {
+     "text": "breakfast,",
+     "startSec": 55.374,
+     "endSec": 55.874
+    },
+    {
+     "text": "packed",
+     "startSec": 56.214,
+     "endSec": 56.374
+    },
+    {
+     "text": "the",
+     "startSec": 56.374,
+     "endSec": 56.594
+    },
+    {
+     "text": "car,",
+     "startSec": 56.594,
+     "endSec": 56.854
+    },
+    {
+     "text": "and",
+     "startSec": 57.194,
+     "endSec": 57.294
+    },
+    {
+     "text": "drove",
+     "startSec": 57.294,
+     "endSec": 57.514
+    },
+    {
+     "text": "home",
+     "startSec": 57.514,
+     "endSec": 57.794
+    },
+    {
+     "text": "before",
+     "startSec": 57.794,
+     "endSec": 58.174
+    },
+    {
+     "text": "lunch.",
+     "startSec": 58.174,
+     "endSec": 58.634
+    }
+   ],
+   "linking": [
+    {
+     "span": "ate a",
+     "type": "flapping",
+     "ipa": "/eɪ‿ɾə/",
+     "noteJa": "ate の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「エイトア」ではなく「エイラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "speaker": "narrator",
+   "startSec": 59.981,
+   "endSec": 64.108,
+   "text": "It was a lot of work, but I would be happy to go again next year.",
+   "translationJa": "大変でしたが、来年もまたぜひ行きたいです。",
+   "chunks": [
+    {
+     "text": "It was a lot of work,",
+     "startSec": 59.981,
+     "endSec": 61.001
+    },
+    {
+     "text": "but I would be happy",
+     "startSec": 61.261,
+     "endSec": 61.961
+    },
+    {
+     "text": "to go again next year.",
+     "startSec": 61.961,
+     "endSec": 63.261
+    }
+   ],
+   "words": [
+    {
+     "text": "It",
+     "startSec": 59.981,
+     "endSec": 60.061
+    },
+    {
+     "text": "was",
+     "startSec": 60.061,
+     "endSec": 60.221
+    },
+    {
+     "text": "a",
+     "startSec": 60.221,
+     "endSec": 60.361
+    },
+    {
+     "text": "lot",
+     "startSec": 60.361,
+     "endSec": 60.541
+    },
+    {
+     "text": "of",
+     "startSec": 60.541,
+     "endSec": 60.701
+    },
+    {
+     "text": "work,",
+     "startSec": 60.701,
+     "endSec": 61.001
+    },
+    {
+     "text": "but",
+     "startSec": 61.261,
+     "endSec": 61.361
+    },
+    {
+     "text": "I",
+     "startSec": 61.361,
+     "endSec": 61.481
+    },
+    {
+     "text": "would",
+     "startSec": 61.481,
+     "endSec": 61.621
+    },
+    {
+     "text": "be",
+     "startSec": 61.621,
+     "endSec": 61.761
+    },
+    {
+     "text": "happy",
+     "startSec": 61.761,
+     "endSec": 61.961
+    },
+    {
+     "text": "to",
+     "startSec": 61.961,
+     "endSec": 62.221
+    },
+    {
+     "text": "go",
+     "startSec": 62.221,
+     "endSec": 62.381
+    },
+    {
+     "text": "again",
+     "startSec": 62.381,
+     "endSec": 62.541
+    },
+    {
+     "text": "next",
+     "startSec": 62.541,
+     "endSec": 62.981
+    },
+    {
+     "text": "year.",
+     "startSec": 62.981,
+     "endSec": 63.261
+    }
+   ],
+   "linking": [
+    {
+     "span": "would be",
+     "type": "assimilation",
+     "ipa": "/wʊb bi/",
+     "noteJa": "would の語尾の /d/ が次の両唇音 /b/ の影響で /b/ になり、「ウッドビー」ではなく「ウッビー」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

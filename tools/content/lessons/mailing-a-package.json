@@ -1,0 +1,259 @@
+{
+ "id": "mailing-a-package",
+ "title": "Mailing a Package",
+ "titleJa": "郵便局で荷物を送る",
+ "type": "conversation",
+ "level": "intermediate",
+ "category": "post-office",
+ "speakerNames": {
+  "female": "Clerk",
+  "male": "Daniel"
+ },
+ "lines": [
+  {
+   "index": 1,
+   "speaker": "female",
+   "text": "Hi there. What would you like to send today?",
+   "translationJa": "こんにちは。本日は何をお送りになりますか。",
+   "chunks": [
+    "Hi there.",
+    "What would you like",
+    "to send today?"
+   ],
+   "linking": [
+    {
+     "span": "like to",
+     "type": "weak-form",
+     "ipa": "/laɪk tə/",
+     "noteJa": "to が弱形になって /tə/ になり、「ライクトゥー」ではなく「ライクタ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "text": "I'd like to send this box to my parents in Canada.",
+   "translationJa": "この箱をカナダにいる両親に送りたいんです。",
+   "chunks": [
+    "I'd like to send",
+    "this box",
+    "to my parents in Canada."
+   ],
+   "linking": [
+    {
+     "span": "send this",
+     "type": "elision",
+     "ipa": "/sɛn ðɪs/",
+     "noteJa": "send の語尾の /d/ が歯音 /ð/ の前で落ち、「センドディス」ではなく「センディス」のように聞こえます。"
+    },
+    {
+     "span": "in Canada.",
+     "type": "assimilation",
+     "ipa": "/ɪŋ ˈkænədə/",
+     "noteJa": "in の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「インキャナダ」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "text": "Let me weigh it. It's four pounds so shipping would be twelve dollars.",
+   "translationJa": "重さを量りますね。4 ポンドなので、送料は 12 ドルになります。",
+   "chunks": [
+    "Let me weigh it.",
+    "It's four pounds",
+    "so shipping would be",
+    "twelve dollars."
+   ],
+   "linking": [
+    {
+     "span": "weigh it.",
+     "type": "intrusion",
+     "ipa": "/weɪ‿j‿ɪt/",
+     "noteJa": "母音で終わる weigh の後ろに軽い /j/ が滑り込み、it とつながって「ウェイ イット」ではなく「ウェイィット」のように聞こえます。"
+    },
+    {
+     "span": "would be",
+     "type": "assimilation",
+     "ipa": "/wʊb bi/",
+     "noteJa": "would の語尾の /d/ が次の両唇音 /b/ に引きずられて /b/ になり、「ウッドビー」ではなく「ウッビー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "text": "That's a good price. Can I track the package online?",
+   "translationJa": "それはお手頃ですね。荷物をオンラインで追跡できますか。",
+   "chunks": [
+    "That's a good price.",
+    "Can I track the package",
+    "online?"
+   ],
+   "linking": [
+    {
+     "span": "That's a",
+     "type": "linking",
+     "ipa": "/ðæts‿ə/",
+     "noteJa": "That's の語尾の /s/ が弱形の a (/ə/) につながって、「ザッツ ア」ではなく「ザッツァ」のように聞こえます。"
+    },
+    {
+     "span": "good price.",
+     "type": "assimilation",
+     "ipa": "/ɡʊb praɪs/",
+     "noteJa": "good の語尾の /d/ が次の /p/ の影響で両唇音の /b/ になり、「グッドプライス」ではなく「グッブプライス」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "text": "Yes, you can get a tracking number, but you need to fill out this form.",
+   "translationJa": "はい、追跡番号は発行できますが、この用紙にご記入いただく必要があります。",
+   "chunks": [
+    "Yes, you can get a tracking number,",
+    "but you need to",
+    "fill out this form."
+   ],
+   "linking": [
+    {
+     "span": "can get",
+     "type": "assimilation",
+     "ipa": "/kəŋ ɡɛt/",
+     "noteJa": "can の語尾の /n/ が次の軟口蓋音 /ɡ/ に合わせて /ŋ/ に変わり、「カンゲット」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+    },
+    {
+     "span": "fill out",
+     "type": "linking",
+     "ipa": "/fɪl‿aʊt/",
+     "noteJa": "fill の語尾の /l/ が次の out につながって、「フィル アウト」ではなく「フィラウト」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "text": "Sure. Should I put my name and address in this box at the top?",
+   "translationJa": "わかりました。上のこの枠に名前と住所を書けばいいですか。",
+   "chunks": [
+    "Sure.",
+    "Should I put my name and address",
+    "in this box at the top?"
+   ],
+   "linking": [
+    {
+     "span": "put my",
+     "type": "assimilation",
+     "ipa": "/pʊp maɪ/",
+     "noteJa": "put の語尾の /t/ が次の両唇音 /m/ に引きずられて /p/ に変わり、「プットマイ」ではなく「プップマイ」のように聞こえます。"
+    },
+    {
+     "span": "and address",
+     "type": "weak-form",
+     "ipa": "/ən ˈædrɛs/",
+     "noteJa": "and が弱形になり /ən/ と発音されて、「アンド アドレス」ではなく「アンアドレス」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "text": "Please write it in English, and print your name clearly so it is easy to read.",
+   "translationJa": "英語でご記入のうえ、読みやすいように名前はブロック体 (活字体) でお書きください。",
+   "chunks": [
+    "Please write it in English,",
+    "and print your name clearly",
+    "so it is easy to read."
+   ],
+   "linking": [
+    {
+     "span": "and print",
+     "type": "assimilation",
+     "ipa": "/əm prɪnt/",
+     "noteJa": "and の語尾の /d/ が落ち、残った /n/ が次の両唇音 /p/ に合わせて /m/ に変わり、「アンドプリント」ではなく「アムプリント」のように聞こえます。"
+    },
+    {
+     "span": "so it",
+     "type": "intrusion",
+     "ipa": "/soʊ‿w‿ɪt/",
+     "noteJa": "so の母音 /oʊ/ の後ろに /w/ が滑り込んで it につながり、「ソー イット」ではなく「ソウウィット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "text": "Got it. When can my parents expect it, and where can I check the status?",
+   "translationJa": "わかりました。いつ頃届きますか。それと、どこで配達状況を確認できますか。",
+   "chunks": [
+    "Got it.",
+    "When can my parents expect it,",
+    "and where can I check the status?"
+   ],
+   "linking": [
+    {
+     "span": "Got it.",
+     "type": "flapping",
+     "ipa": "/ɡɑɾ‿ɪt/",
+     "noteJa": "母音にはさまれた Got の /t/ が日本語の「ラ」に近いはじき音 /ɾ/ になり、「ゴットイット」ではなく「ガリット」のように聞こえます。"
+    },
+    {
+     "span": "can my",
+     "type": "assimilation",
+     "ipa": "/kəm maɪ/",
+     "noteJa": "can の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「キャンマイ」ではなく「カムマイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "text": "It should be there by Friday. You can check online with that number anytime.",
+   "translationJa": "金曜日には届くはずです。その番号でいつでもオンラインから確認できます。",
+   "chunks": [
+    "It should be there by Friday.",
+    "You can check online",
+    "with that number anytime."
+   ],
+   "linking": [
+    {
+     "span": "should be",
+     "type": "assimilation",
+     "ipa": "/ʃʊb bi/",
+     "noteJa": "should の語尾の /d/ が次の両唇音 /b/ の影響で /b/ になり、「シュッドビー」ではなく「シュッビー」のように聞こえます。"
+    },
+    {
+     "span": "check online",
+     "type": "linking",
+     "ipa": "/tʃɛk‿ˈɑnlaɪn/",
+     "noteJa": "check の語尾の /k/ が次の online につながって、「チェック オンライン」ではなく「チェッコンライン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "male",
+   "text": "Great. Then I can call my parents on Monday to see if it arrived.",
+   "translationJa": "わかりました。では月曜日に両親へ電話して、届いたか確認します。",
+   "chunks": [
+    "Great.",
+    "Then I can call my parents on Monday",
+    "to see if it arrived."
+   ],
+   "linking": [
+    {
+     "span": "can call",
+     "type": "assimilation",
+     "ipa": "/kəŋ kɔl/",
+     "noteJa": "can の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「カンコール」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+    },
+    {
+     "span": "on Monday",
+     "type": "assimilation",
+     "ipa": "/ɑm ˈmʌndeɪ/",
+     "noteJa": "on の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「オンマンデー」ではなく「オムマンデー」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}
