@@ -1,0 +1,109 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "mailing-a-package",
+ "lines": {
+  "L01_female.wav": {
+   "index": 1,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Hi there. What would you like to send today?",
+   "chars": 44,
+   "durationSec": 2.661,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_male.wav": {
+   "index": 2,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "I'd like to send this box to my parents in Canada.",
+   "chars": 50,
+   "durationSec": 2.858,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_female.wav": {
+   "index": 3,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Let me weigh it. It's four pounds so shipping would be twelve dollars.",
+   "chars": 70,
+   "durationSec": 4.329,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_male.wav": {
+   "index": 4,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "That's a good price. Can I track the package online?",
+   "chars": 52,
+   "durationSec": 3.175,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_female.wav": {
+   "index": 5,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Yes, you can get a tracking number, but you need to fill out this form.",
+   "chars": 71,
+   "durationSec": 4.597,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_male.wav": {
+   "index": 6,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Sure. Should I put my name and address in this box at the top?",
+   "chars": 62,
+   "durationSec": 3.84,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_female.wav": {
+   "index": 7,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Please write it in English, and print your name in case the label gets wet.",
+   "chars": 75,
+   "durationSec": 4.545,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_male.wav": {
+   "index": 8,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Got it. When can my parents expect it, and where can I check the status?",
+   "chars": 72,
+   "durationSec": 4.424,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_female.wav": {
+   "index": 9,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "It would be there by Friday. You can check online with that number anytime.",
+   "chars": 75,
+   "durationSec": 4.535,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_male.wav": {
+   "index": 10,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Great. Then I can call my parents on Monday to see if it arrived.",
+   "chars": 65,
+   "durationSec": 4.136,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 636,
+  "lessonRequests": 10,
+  "monthChars": 5503,
+  "monthRequests": 97,
+  "monthlyStopChars": 900000
+ }
+}

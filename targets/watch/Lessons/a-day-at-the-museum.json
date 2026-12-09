@@ -1,0 +1,1348 @@
+{
+ "id": "a-day-at-the-museum",
+ "title": "A Day at the Museum",
+ "titleJa": "美術館での一日",
+ "type": "monologue",
+ "level": "beginner",
+ "category": "museum",
+ "audio": "audio.m4a",
+ "durationSec": 55.439,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-09T02:12:51Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 3.917,
+   "text": "Last Sunday I got up early and took the train to the museum.",
+   "translationJa": "先週の日曜、早く起きて電車で美術館へ行きました。",
+   "chunks": [
+    {
+     "text": "Last Sunday I got up early",
+     "startSec": 0.0,
+     "endSec": 1.52
+    },
+    {
+     "text": "and took the train to the museum.",
+     "startSec": 1.52,
+     "endSec": 2.88
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.2
+    },
+    {
+     "text": "Sunday",
+     "startSec": 0.2,
+     "endSec": 0.6
+    },
+    {
+     "text": "I",
+     "startSec": 0.6,
+     "endSec": 0.9
+    },
+    {
+     "text": "got",
+     "startSec": 0.9,
+     "endSec": 1.1
+    },
+    {
+     "text": "up",
+     "startSec": 1.1,
+     "endSec": 1.28
+    },
+    {
+     "text": "early",
+     "startSec": 1.28,
+     "endSec": 1.52
+    },
+    {
+     "text": "and",
+     "startSec": 1.52,
+     "endSec": 1.82
+    },
+    {
+     "text": "took",
+     "startSec": 1.82,
+     "endSec": 2.0
+    },
+    {
+     "text": "the",
+     "startSec": 2.0,
+     "endSec": 2.16
+    },
+    {
+     "text": "train",
+     "startSec": 2.16,
+     "endSec": 2.38
+    },
+    {
+     "text": "to",
+     "startSec": 2.38,
+     "endSec": 2.6
+    },
+    {
+     "text": "the",
+     "startSec": 2.6,
+     "endSec": 2.68
+    },
+    {
+     "text": "museum.",
+     "startSec": 2.68,
+     "endSec": 2.88
+    }
+   ],
+   "linking": [
+    {
+     "span": "Sunday I",
+     "type": "intrusion",
+     "ipa": "/ˈsʌndeɪ‿j‿aɪ/",
+     "noteJa": "母音で終わる Sunday と母音で始まる I の間に軽い /j/ が挟まり、「サンデイアイ」ではなく「サンデイヤイ」のようにつながります。"
+    },
+    {
+     "span": "up early",
+     "type": "linking",
+     "ipa": "/ʌp‿ˈɜrli/",
+     "noteJa": "up の語尾の /p/ が次の early につながって、「アップ アーリー」ではなく「アッパーリー」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 4.417,
+   "endSec": 8.691,
+   "text": "The museum was so big that I did not know where to go at first.",
+   "translationJa": "美術館はとても大きくて、最初はどこへ行けばいいか分かりませんでした。",
+   "chunks": [
+    {
+     "text": "The museum was so big",
+     "startSec": 4.417,
+     "endSec": 5.777
+    },
+    {
+     "text": "that I did not know",
+     "startSec": 5.777,
+     "endSec": 6.697
+    },
+    {
+     "text": "where to go at first.",
+     "startSec": 6.697,
+     "endSec": 7.717
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 4.417,
+     "endSec": 4.497
+    },
+    {
+     "text": "museum",
+     "startSec": 4.497,
+     "endSec": 4.777
+    },
+    {
+     "text": "was",
+     "startSec": 4.777,
+     "endSec": 5.197
+    },
+    {
+     "text": "so",
+     "startSec": 5.197,
+     "endSec": 5.457
+    },
+    {
+     "text": "big",
+     "startSec": 5.457,
+     "endSec": 5.777
+    },
+    {
+     "text": "that",
+     "startSec": 5.777,
+     "endSec": 6.017
+    },
+    {
+     "text": "I",
+     "startSec": 6.017,
+     "endSec": 6.137
+    },
+    {
+     "text": "did",
+     "startSec": 6.137,
+     "endSec": 6.277
+    },
+    {
+     "text": "not",
+     "startSec": 6.277,
+     "endSec": 6.457
+    },
+    {
+     "text": "know",
+     "startSec": 6.457,
+     "endSec": 6.697
+    },
+    {
+     "text": "where",
+     "startSec": 6.697,
+     "endSec": 6.977
+    },
+    {
+     "text": "to",
+     "startSec": 6.977,
+     "endSec": 7.137
+    },
+    {
+     "text": "go",
+     "startSec": 7.137,
+     "endSec": 7.297
+    },
+    {
+     "text": "at",
+     "startSec": 7.297,
+     "endSec": 7.437
+    },
+    {
+     "text": "first.",
+     "startSec": 7.437,
+     "endSec": 7.717
+    }
+   ],
+   "linking": [
+    {
+     "span": "go at",
+     "type": "intrusion",
+     "ipa": "/ɡoʊ‿w‿æt/",
+     "noteJa": "go の母音 /oʊ/ の後ろに /w/ が滑り込んで at につながり、「ゴー アット」ではなく「ゴウワット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 9.191,
+   "endSec": 13.882,
+   "text": "I bought a ticket, and the man at the desk said, \"Go up to the second floor.\"",
+   "translationJa": "チケットを買うと、受付の男性が「2 階へ上がってください」と言いました。",
+   "chunks": [
+    {
+     "text": "I bought a ticket,",
+     "startSec": 9.191,
+     "endSec": 9.991
+    },
+    {
+     "text": "and the man at the desk said,",
+     "startSec": 9.991,
+     "endSec": 11.431
+    },
+    {
+     "text": "\"Go up to the second floor.\"",
+     "startSec": 11.731,
+     "endSec": 13.011
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 9.191,
+     "endSec": 9.271
+    },
+    {
+     "text": "bought",
+     "startSec": 9.271,
+     "endSec": 9.491
+    },
+    {
+     "text": "a",
+     "startSec": 9.491,
+     "endSec": 9.651
+    },
+    {
+     "text": "ticket,",
+     "startSec": 9.651,
+     "endSec": 9.991
+    },
+    {
+     "text": "and",
+     "startSec": 9.991,
+     "endSec": 10.251
+    },
+    {
+     "text": "the",
+     "startSec": 10.251,
+     "endSec": 10.371
+    },
+    {
+     "text": "man",
+     "startSec": 10.371,
+     "endSec": 10.591
+    },
+    {
+     "text": "at",
+     "startSec": 10.591,
+     "endSec": 10.731
+    },
+    {
+     "text": "the",
+     "startSec": 10.731,
+     "endSec": 10.831
+    },
+    {
+     "text": "desk",
+     "startSec": 10.831,
+     "endSec": 11.031
+    },
+    {
+     "text": "said,",
+     "startSec": 11.031,
+     "endSec": 11.431
+    },
+    {
+     "text": "\"Go",
+     "startSec": 11.731,
+     "endSec": 11.871
+    },
+    {
+     "text": "up",
+     "startSec": 11.871,
+     "endSec": 12.051
+    },
+    {
+     "text": "to",
+     "startSec": 12.051,
+     "endSec": 12.251
+    },
+    {
+     "text": "the",
+     "startSec": 12.251,
+     "endSec": 12.331
+    },
+    {
+     "text": "second",
+     "startSec": 12.331,
+     "endSec": 12.631
+    },
+    {
+     "text": "floor.\"",
+     "startSec": 12.631,
+     "endSec": 13.011
+    }
+   ],
+   "linking": [
+    {
+     "span": "bought a",
+     "type": "linking",
+     "ipa": "/bɔt‿ə/",
+     "noteJa": "bought の語尾の /t/ が次の a につながって、「ボート ア」ではなく「ボータ」のように聞こえます。"
+    },
+    {
+     "span": "Go up",
+     "type": "intrusion",
+     "ipa": "/ɡoʊ‿w‿ʌp/",
+     "noteJa": "go の丸い母音 /oʊ/ から up の母音へ移る際に /w/ が挟まり、「ゴーアップ」ではなく「ゴウワップ」のようにつながります。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 14.382,
+   "endSec": 18.639,
+   "text": "There was no other person in the first room, so I walked slowly.",
+   "translationJa": "最初の部屋にはほかに誰もいなかったので、ゆっくり歩きました。",
+   "chunks": [
+    {
+     "text": "There was no other person",
+     "startSec": 14.382,
+     "endSec": 15.562
+    },
+    {
+     "text": "in the first room,",
+     "startSec": 15.562,
+     "endSec": 16.462
+    },
+    {
+     "text": "so I walked slowly.",
+     "startSec": 16.742,
+     "endSec": 17.682
+    }
+   ],
+   "words": [
+    {
+     "text": "There",
+     "startSec": 14.382,
+     "endSec": 14.522
+    },
+    {
+     "text": "was",
+     "startSec": 14.522,
+     "endSec": 14.662
+    },
+    {
+     "text": "no",
+     "startSec": 14.662,
+     "endSec": 14.922
+    },
+    {
+     "text": "other",
+     "startSec": 14.922,
+     "endSec": 15.182
+    },
+    {
+     "text": "person",
+     "startSec": 15.182,
+     "endSec": 15.562
+    },
+    {
+     "text": "in",
+     "startSec": 15.562,
+     "endSec": 15.762
+    },
+    {
+     "text": "the",
+     "startSec": 15.762,
+     "endSec": 15.862
+    },
+    {
+     "text": "first",
+     "startSec": 15.862,
+     "endSec": 16.062
+    },
+    {
+     "text": "room,",
+     "startSec": 16.062,
+     "endSec": 16.462
+    },
+    {
+     "text": "so",
+     "startSec": 16.742,
+     "endSec": 16.882
+    },
+    {
+     "text": "I",
+     "startSec": 16.882,
+     "endSec": 17.022
+    },
+    {
+     "text": "walked",
+     "startSec": 17.022,
+     "endSec": 17.242
+    },
+    {
+     "text": "slowly.",
+     "startSec": 17.242,
+     "endSec": 17.682
+    }
+   ],
+   "linking": [
+    {
+     "span": "no other",
+     "type": "intrusion",
+     "ipa": "/noʊ‿w‿ˈʌðər/",
+     "noteJa": "no の母音 /oʊ/ の後ろに /w/ が挟まって other につながり、「ノーアザー」ではなく「ノウワザー」のように聞こえます。"
+    },
+    {
+     "span": "walked slowly",
+     "type": "elision",
+     "ipa": "/wɔks ˈsloʊli/",
+     "noteJa": "walked の語尾の /t/ が次の子音 /s/ の前で落ち、「ウォークト スロウリー」ではなく「ウォークスロウリー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 19.139,
+   "endSec": 23.318,
+   "text": "I stood in front of a big painting of the sea for a long time.",
+   "translationJa": "海を描いた大きな絵の前に、長い時間立っていました。",
+   "chunks": [
+    {
+     "text": "I stood in front of",
+     "startSec": 19.139,
+     "endSec": 20.159
+    },
+    {
+     "text": "a big painting of the sea",
+     "startSec": 20.159,
+     "endSec": 21.419
+    },
+    {
+     "text": "for a long time.",
+     "startSec": 21.419,
+     "endSec": 22.499
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 19.139,
+     "endSec": 19.239
+    },
+    {
+     "text": "stood",
+     "startSec": 19.239,
+     "endSec": 19.499
+    },
+    {
+     "text": "in",
+     "startSec": 19.499,
+     "endSec": 19.699
+    },
+    {
+     "text": "front",
+     "startSec": 19.699,
+     "endSec": 19.939
+    },
+    {
+     "text": "of",
+     "startSec": 19.939,
+     "endSec": 20.159
+    },
+    {
+     "text": "a",
+     "startSec": 20.159,
+     "endSec": 20.259
+    },
+    {
+     "text": "big",
+     "startSec": 20.259,
+     "endSec": 20.479
+    },
+    {
+     "text": "painting",
+     "startSec": 20.479,
+     "endSec": 20.859
+    },
+    {
+     "text": "of",
+     "startSec": 20.859,
+     "endSec": 21.099
+    },
+    {
+     "text": "the",
+     "startSec": 21.099,
+     "endSec": 21.199
+    },
+    {
+     "text": "sea",
+     "startSec": 21.199,
+     "endSec": 21.419
+    },
+    {
+     "text": "for",
+     "startSec": 21.419,
+     "endSec": 21.719
+    },
+    {
+     "text": "a",
+     "startSec": 21.719,
+     "endSec": 21.839
+    },
+    {
+     "text": "long",
+     "startSec": 21.839,
+     "endSec": 22.079
+    },
+    {
+     "text": "time.",
+     "startSec": 22.079,
+     "endSec": 22.499
+    }
+   ],
+   "linking": [
+    {
+     "span": "front of",
+     "type": "linking",
+     "ipa": "/frʌnt‿əv/",
+     "noteJa": "front の語尾の /t/ が次の of につながって、「フロント オブ」ではなく「フラントヴ」のように聞こえます。"
+    },
+    {
+     "span": "painting of",
+     "type": "linking",
+     "ipa": "/ˈpeɪnɪŋ‿əv/",
+     "noteJa": "painting の語尾の /ŋ/ が次の of につながって、「ペインティング オブ」ではなく「ペインティンゴヴ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 23.818,
+   "endSec": 27.264,
+   "text": "I wanted to stay at that spot and look at it all day.",
+   "translationJa": "そこに一日中立って、ずっと絵を見ていたい気持ちでした。",
+   "chunks": [
+    {
+     "text": "I wanted to stay at that spot",
+     "startSec": 23.818,
+     "endSec": 25.198
+    },
+    {
+     "text": "and look at it all day.",
+     "startSec": 25.198,
+     "endSec": 26.398
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 23.818,
+     "endSec": 23.898
+    },
+    {
+     "text": "wanted",
+     "startSec": 23.898,
+     "endSec": 24.158
+    },
+    {
+     "text": "to",
+     "startSec": 24.158,
+     "endSec": 24.358
+    },
+    {
+     "text": "stay",
+     "startSec": 24.358,
+     "endSec": 24.578
+    },
+    {
+     "text": "at",
+     "startSec": 24.578,
+     "endSec": 24.738
+    },
+    {
+     "text": "that",
+     "startSec": 24.738,
+     "endSec": 24.898
+    },
+    {
+     "text": "spot",
+     "startSec": 24.898,
+     "endSec": 25.198
+    },
+    {
+     "text": "and",
+     "startSec": 25.198,
+     "endSec": 25.498
+    },
+    {
+     "text": "look",
+     "startSec": 25.498,
+     "endSec": 25.698
+    },
+    {
+     "text": "at",
+     "startSec": 25.698,
+     "endSec": 25.858
+    },
+    {
+     "text": "it",
+     "startSec": 25.858,
+     "endSec": 25.978
+    },
+    {
+     "text": "all",
+     "startSec": 25.978,
+     "endSec": 26.138
+    },
+    {
+     "text": "day.",
+     "startSec": 26.138,
+     "endSec": 26.398
+    }
+   ],
+   "linking": [
+    {
+     "span": "stay at",
+     "type": "intrusion",
+     "ipa": "/steɪ‿j‿æt/",
+     "noteJa": "stay の母音 /eɪ/ から at の母音へ移る際に /j/ が挟まり、「ステイ アット」ではなく「ステイヤット」のようにつながります。"
+    },
+    {
+     "span": "look at",
+     "type": "linking",
+     "ipa": "/lʊk‿æt/",
+     "noteJa": "look の語尾の /k/ が次の at につながって、「ルック アット」ではなく「ルッカット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 27.764,
+   "endSec": 32.318,
+   "text": "After an hour my feet hurt, so I went out to the cafe for a rest.",
+   "translationJa": "1 時間ほどで足が疲れたので、休憩にカフェへ出ました。",
+   "chunks": [
+    {
+     "text": "After an hour my feet hurt,",
+     "startSec": 27.764,
+     "endSec": 29.224
+    },
+    {
+     "text": "so I went out to the cafe",
+     "startSec": 29.524,
+     "endSec": 30.624
+    },
+    {
+     "text": "for a rest.",
+     "startSec": 30.624,
+     "endSec": 31.384
+    }
+   ],
+   "words": [
+    {
+     "text": "After",
+     "startSec": 27.764,
+     "endSec": 28.044
+    },
+    {
+     "text": "an",
+     "startSec": 28.044,
+     "endSec": 28.164
+    },
+    {
+     "text": "hour",
+     "startSec": 28.164,
+     "endSec": 28.344
+    },
+    {
+     "text": "my",
+     "startSec": 28.344,
+     "endSec": 28.604
+    },
+    {
+     "text": "feet",
+     "startSec": 28.604,
+     "endSec": 28.844
+    },
+    {
+     "text": "hurt,",
+     "startSec": 28.844,
+     "endSec": 29.224
+    },
+    {
+     "text": "so",
+     "startSec": 29.524,
+     "endSec": 29.644
+    },
+    {
+     "text": "I",
+     "startSec": 29.644,
+     "endSec": 29.784
+    },
+    {
+     "text": "went",
+     "startSec": 29.784,
+     "endSec": 29.944
+    },
+    {
+     "text": "out",
+     "startSec": 29.944,
+     "endSec": 30.164
+    },
+    {
+     "text": "to",
+     "startSec": 30.164,
+     "endSec": 30.284
+    },
+    {
+     "text": "the",
+     "startSec": 30.284,
+     "endSec": 30.364
+    },
+    {
+     "text": "cafe",
+     "startSec": 30.364,
+     "endSec": 30.624
+    },
+    {
+     "text": "for",
+     "startSec": 30.624,
+     "endSec": 31.024
+    },
+    {
+     "text": "a",
+     "startSec": 31.024,
+     "endSec": 31.144
+    },
+    {
+     "text": "rest.",
+     "startSec": 31.144,
+     "endSec": 31.384
+    }
+   ],
+   "linking": [
+    {
+     "span": "so I",
+     "type": "intrusion",
+     "ipa": "/soʊ‿w‿aɪ/",
+     "noteJa": "so の母音 /oʊ/ の後ろに /w/ が挟まって I につながり、「ソー アイ」ではなく「ソウワイ」のように聞こえます。"
+    },
+    {
+     "span": "went out",
+     "type": "linking",
+     "ipa": "/wɛnt‿aʊt/",
+     "noteJa": "went の語尾の /t/ が次の out につながって、「ウェント アウト」ではなく「ウェンタウト」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 32.818,
+   "endSec": 36.532,
+   "text": "I ordered tea and a small cake and sat by the window.",
+   "translationJa": "紅茶と小さなケーキを注文して、窓側の席に座りました。",
+   "chunks": [
+    {
+     "text": "I ordered tea and a small cake",
+     "startSec": 32.818,
+     "endSec": 34.478
+    },
+    {
+     "text": "and sat by the window.",
+     "startSec": 34.478,
+     "endSec": 35.638
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 32.818,
+     "endSec": 32.918
+    },
+    {
+     "text": "ordered",
+     "startSec": 32.918,
+     "endSec": 33.178
+    },
+    {
+     "text": "tea",
+     "startSec": 33.178,
+     "endSec": 33.538
+    },
+    {
+     "text": "and",
+     "startSec": 33.538,
+     "endSec": 33.798
+    },
+    {
+     "text": "a",
+     "startSec": 33.798,
+     "endSec": 33.918
+    },
+    {
+     "text": "small",
+     "startSec": 33.918,
+     "endSec": 34.178
+    },
+    {
+     "text": "cake",
+     "startSec": 34.178,
+     "endSec": 34.478
+    },
+    {
+     "text": "and",
+     "startSec": 34.478,
+     "endSec": 34.758
+    },
+    {
+     "text": "sat",
+     "startSec": 34.758,
+     "endSec": 34.998
+    },
+    {
+     "text": "by",
+     "startSec": 34.998,
+     "endSec": 35.258
+    },
+    {
+     "text": "the",
+     "startSec": 35.258,
+     "endSec": 35.358
+    },
+    {
+     "text": "window.",
+     "startSec": 35.358,
+     "endSec": 35.638
+    }
+   ],
+   "linking": [
+    {
+     "span": "tea and",
+     "type": "intrusion",
+     "ipa": "/tiː‿j‿ənd/",
+     "noteJa": "tea の母音 /iː/ から and の母音へ移る際に /j/ が挟まり、「ティー アンド」ではなく「ティーヤンド」のように聞こえます。"
+    },
+    {
+     "span": "cake and",
+     "type": "linking",
+     "ipa": "/keɪk‿ənd/",
+     "noteJa": "cake の語尾の /k/ が次の and につながって、「ケイク アンド」ではなく「ケイカンド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 37.032,
+   "endSec": 41.441,
+   "text": "The cafe was quiet, so I rested and did not hurry to go out.",
+   "translationJa": "カフェは静かだったので、急がずにゆっくり休みました。",
+   "chunks": [
+    {
+     "text": "The cafe was quiet,",
+     "startSec": 37.032,
+     "endSec": 38.252
+    },
+    {
+     "text": "so I rested",
+     "startSec": 38.472,
+     "endSec": 39.052
+    },
+    {
+     "text": "and did not hurry to go out.",
+     "startSec": 39.052,
+     "endSec": 40.612
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 37.032,
+     "endSec": 37.112
+    },
+    {
+     "text": "cafe",
+     "startSec": 37.112,
+     "endSec": 37.332
+    },
+    {
+     "text": "was",
+     "startSec": 37.332,
+     "endSec": 37.732
+    },
+    {
+     "text": "quiet,",
+     "startSec": 37.732,
+     "endSec": 38.252
+    },
+    {
+     "text": "so",
+     "startSec": 38.472,
+     "endSec": 38.632
+    },
+    {
+     "text": "I",
+     "startSec": 38.632,
+     "endSec": 38.772
+    },
+    {
+     "text": "rested",
+     "startSec": 38.772,
+     "endSec": 39.052
+    },
+    {
+     "text": "and",
+     "startSec": 39.052,
+     "endSec": 39.392
+    },
+    {
+     "text": "did",
+     "startSec": 39.392,
+     "endSec": 39.532
+    },
+    {
+     "text": "not",
+     "startSec": 39.532,
+     "endSec": 39.732
+    },
+    {
+     "text": "hurry",
+     "startSec": 39.732,
+     "endSec": 39.972
+    },
+    {
+     "text": "to",
+     "startSec": 39.972,
+     "endSec": 40.192
+    },
+    {
+     "text": "go",
+     "startSec": 40.192,
+     "endSec": 40.372
+    },
+    {
+     "text": "out.",
+     "startSec": 40.372,
+     "endSec": 40.612
+    }
+   ],
+   "linking": [
+    {
+     "span": "go out",
+     "type": "intrusion",
+     "ipa": "/ɡoʊ‿w‿aʊt/",
+     "noteJa": "go の母音 /oʊ/ の後ろに /w/ が滑り込んで out につながり、「ゴー アウト」ではなく「ゴウワウト」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 41.941,
+   "endSec": 46.247,
+   "text": "After the cafe I went back inside to see it all one more time.",
+   "translationJa": "カフェのあと、もう一度全部見ようと館内へ戻りました。",
+   "chunks": [
+    {
+     "text": "After the cafe",
+     "startSec": 41.941,
+     "endSec": 42.621
+    },
+    {
+     "text": "I went back inside",
+     "startSec": 42.621,
+     "endSec": 43.781
+    },
+    {
+     "text": "to see it all one more time.",
+     "startSec": 43.781,
+     "endSec": 45.441
+    }
+   ],
+   "words": [
+    {
+     "text": "After",
+     "startSec": 41.941,
+     "endSec": 42.201
+    },
+    {
+     "text": "the",
+     "startSec": 42.201,
+     "endSec": 42.341
+    },
+    {
+     "text": "cafe",
+     "startSec": 42.341,
+     "endSec": 42.621
+    },
+    {
+     "text": "I",
+     "startSec": 42.621,
+     "endSec": 42.981
+    },
+    {
+     "text": "went",
+     "startSec": 42.981,
+     "endSec": 43.181
+    },
+    {
+     "text": "back",
+     "startSec": 43.181,
+     "endSec": 43.381
+    },
+    {
+     "text": "inside",
+     "startSec": 43.381,
+     "endSec": 43.781
+    },
+    {
+     "text": "to",
+     "startSec": 43.781,
+     "endSec": 44.101
+    },
+    {
+     "text": "see",
+     "startSec": 44.101,
+     "endSec": 44.281
+    },
+    {
+     "text": "it",
+     "startSec": 44.281,
+     "endSec": 44.421
+    },
+    {
+     "text": "all",
+     "startSec": 44.421,
+     "endSec": 44.621
+    },
+    {
+     "text": "one",
+     "startSec": 44.621,
+     "endSec": 44.881
+    },
+    {
+     "text": "more",
+     "startSec": 44.881,
+     "endSec": 45.061
+    },
+    {
+     "text": "time.",
+     "startSec": 45.061,
+     "endSec": 45.441
+    }
+   ],
+   "linking": [
+    {
+     "span": "back inside",
+     "type": "linking",
+     "ipa": "/bæk‿ɪnˈsaɪd/",
+     "noteJa": "back の語尾の /k/ が次の inside につながって、「バック インサイド」ではなく「バッキンサイド」のように聞こえます。"
+    },
+    {
+     "span": "see it",
+     "type": "intrusion",
+     "ipa": "/si‿j‿ɪt/",
+     "noteJa": "see の母音 /iː/ から it の母音へ移る際に /j/ が挟まり、「シー イット」ではなく「シィイット」のようにつながります。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 46.747,
+   "endSec": 50.652,
+   "text": "At the shop I bought a small book and some cards for my uncle.",
+   "translationJa": "ミュージアムショップで小さな本と、叔父へのお土産のカードを買いました。",
+   "chunks": [
+    {
+     "text": "At the shop",
+     "startSec": 46.747,
+     "endSec": 47.167
+    },
+    {
+     "text": "I bought a small book",
+     "startSec": 47.167,
+     "endSec": 48.407
+    },
+    {
+     "text": "and some cards for my uncle.",
+     "startSec": 48.407,
+     "endSec": 49.807
+    }
+   ],
+   "words": [
+    {
+     "text": "At",
+     "startSec": 46.747,
+     "endSec": 46.847
+    },
+    {
+     "text": "the",
+     "startSec": 46.847,
+     "endSec": 46.947
+    },
+    {
+     "text": "shop",
+     "startSec": 46.947,
+     "endSec": 47.167
+    },
+    {
+     "text": "I",
+     "startSec": 47.167,
+     "endSec": 47.427
+    },
+    {
+     "text": "bought",
+     "startSec": 47.427,
+     "endSec": 47.607
+    },
+    {
+     "text": "a",
+     "startSec": 47.607,
+     "endSec": 47.767
+    },
+    {
+     "text": "small",
+     "startSec": 47.767,
+     "endSec": 48.047
+    },
+    {
+     "text": "book",
+     "startSec": 48.047,
+     "endSec": 48.407
+    },
+    {
+     "text": "and",
+     "startSec": 48.407,
+     "endSec": 48.627
+    },
+    {
+     "text": "some",
+     "startSec": 48.627,
+     "endSec": 48.787
+    },
+    {
+     "text": "cards",
+     "startSec": 48.787,
+     "endSec": 49.067
+    },
+    {
+     "text": "for",
+     "startSec": 49.067,
+     "endSec": 49.347
+    },
+    {
+     "text": "my",
+     "startSec": 49.347,
+     "endSec": 49.507
+    },
+    {
+     "text": "uncle.",
+     "startSec": 49.507,
+     "endSec": 49.807
+    }
+   ],
+   "linking": [
+    {
+     "span": "book and",
+     "type": "linking",
+     "ipa": "/bʊk‿ənd/",
+     "noteJa": "book の語尾の /k/ が次の and につながって、「ブック アンド」ではなく「ブッカンド」のように聞こえます。"
+    },
+    {
+     "span": "my uncle",
+     "type": "intrusion",
+     "ipa": "/maɪ‿j‿ˈʌŋkəl/",
+     "noteJa": "my の母音 /aɪ/ から uncle の母音へ移る際に /j/ が挟まり、「マイ アンクル」ではなく「マイヤンクル」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 51.152,
+   "endSec": 55.439,
+   "text": "On the train home I thought about the trip, and I knew I would go again.",
+   "translationJa": "帰りの電車の中で一日のことを思い返し、また来たいと思いました。",
+   "chunks": [
+    {
+     "text": "On the train home",
+     "startSec": 51.152,
+     "endSec": 51.912
+    },
+    {
+     "text": "I thought about the trip,",
+     "startSec": 51.912,
+     "endSec": 52.992
+    },
+    {
+     "text": "and I knew I would go again.",
+     "startSec": 53.352,
+     "endSec": 54.572
+    }
+   ],
+   "words": [
+    {
+     "text": "On",
+     "startSec": 51.152,
+     "endSec": 51.272
+    },
+    {
+     "text": "the",
+     "startSec": 51.272,
+     "endSec": 51.392
+    },
+    {
+     "text": "train",
+     "startSec": 51.392,
+     "endSec": 51.632
+    },
+    {
+     "text": "home",
+     "startSec": 51.632,
+     "endSec": 51.912
+    },
+    {
+     "text": "I",
+     "startSec": 51.912,
+     "endSec": 52.112
+    },
+    {
+     "text": "thought",
+     "startSec": 52.112,
+     "endSec": 52.312
+    },
+    {
+     "text": "about",
+     "startSec": 52.312,
+     "endSec": 52.572
+    },
+    {
+     "text": "the",
+     "startSec": 52.572,
+     "endSec": 52.732
+    },
+    {
+     "text": "trip,",
+     "startSec": 52.732,
+     "endSec": 52.992
+    },
+    {
+     "text": "and",
+     "startSec": 53.352,
+     "endSec": 53.452
+    },
+    {
+     "text": "I",
+     "startSec": 53.452,
+     "endSec": 53.552
+    },
+    {
+     "text": "knew",
+     "startSec": 53.552,
+     "endSec": 53.712
+    },
+    {
+     "text": "I",
+     "startSec": 53.712,
+     "endSec": 53.872
+    },
+    {
+     "text": "would",
+     "startSec": 53.872,
+     "endSec": 54.032
+    },
+    {
+     "text": "go",
+     "startSec": 54.032,
+     "endSec": 54.212
+    },
+    {
+     "text": "again.",
+     "startSec": 54.212,
+     "endSec": 54.572
+    }
+   ],
+   "linking": [
+    {
+     "span": "thought about",
+     "type": "linking",
+     "ipa": "/θɔt‿əˈbaʊt/",
+     "noteJa": "thought の語尾の /t/ が次の about につながって、「ソート アバウト」ではなく「ソータバウト」のように聞こえます。"
+    },
+    {
+     "span": "go again",
+     "type": "intrusion",
+     "ipa": "/ɡoʊ‿w‿əˈɡɛn/",
+     "noteJa": "go の母音 /oʊ/ の後ろに /w/ が滑り込んで again につながり、「ゴー アゲイン」ではなく「ゴウワゲイン」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

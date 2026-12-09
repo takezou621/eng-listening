@@ -1,0 +1,299 @@
+{
+ "id": "at-the-pharmacy",
+ "title": "At the Pharmacy",
+ "titleJa": "薬局で薬を買う",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "pharmacy",
+ "speakerNames": {
+  "female": "Pharmacist",
+  "male": "Ken"
+ },
+ "lines": [
+  {
+   "index": 1,
+   "speaker": "female",
+   "text": "Good morning. How can I help you today?",
+   "chunks": [
+    "Good morning.",
+    "How can I help you today?"
+   ],
+   "translationJa": "おはようございます。今日はどうなさいましたか。",
+   "linking": [
+    {
+     "span": "Good morning",
+     "type": "assimilation",
+     "ipa": "/ɡʊb ˈmɔrnɪŋ/",
+     "noteJa": "good の語尾の /d/ が次の /m/ (両唇音) に引きずられて /b/ に変わり、「グッドモーニング」ではなく「グッブモーニング」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "text": "I have a bad pain in my throat, and I can't sleep well at night.",
+   "chunks": [
+    "I have a bad pain in my throat,",
+    "and I can't sleep well at night."
+   ],
+   "translationJa": "喉がひどく痛くて、夜もよく眠れないんです。",
+   "linking": [
+    {
+     "span": "bad pain",
+     "type": "assimilation",
+     "ipa": "/bæb peɪn/",
+     "noteJa": "bad の語尾の /d/ が次の /p/ (両唇音) の影響で /b/ になり、「バッドペイン」ではなく「バブペイン」のように聞こえます。"
+    },
+    {
+     "span": "and I",
+     "type": "weak-form",
+     "ipa": "/ən‿aɪ/",
+     "noteJa": "and が弱形になって /ən/ になり、次の I とつながって「アンドアイ」ではなく「ァンナイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "text": "That sounds hard. Do you have a fever or a cough as well?",
+   "chunks": [
+    "That sounds hard.",
+    "Do you have a fever",
+    "or a cough as well?"
+   ],
+   "translationJa": "つらいですね。熱はありますか。それとも咳も出ていますか。",
+   "linking": [
+    {
+     "span": "have a",
+     "type": "linking",
+     "ipa": "/hæv‿ə/",
+     "noteJa": "have の語尾の /v/ が次の a につながって、「ハブ ア」ではなく「ハヴァ」のように一息で聞こえます。"
+    },
+    {
+     "span": "or a",
+     "type": "linking",
+     "ipa": "/ɔr‿ə/",
+     "noteJa": "or の語尾の /r/ が次の a につながって、「オア ア」ではなく「オーラ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "text": "I had a fever last night, but it is much better this morning.",
+   "chunks": [
+    "I had a fever last night,",
+    "but it is much better this morning."
+   ],
+   "translationJa": "昨晩は熱がありましたが、今朝はだいぶ良くなりました。",
+   "linking": [
+    {
+     "span": "last night",
+     "type": "elision",
+     "ipa": "/læs naɪt/",
+     "noteJa": "last の語尾の /t/ が次の子音 /n/ の前で落ち、「ラストナイト」ではなく「ラスナイト」のように聞こえます。"
+    },
+    {
+     "span": "it is",
+     "type": "linking",
+     "ipa": "/ɪt‿ɪz/",
+     "noteJa": "it の語尾の /t/ が次の is につながって、「イット イズ」ではなく「ィティズ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "text": "Then this white box should be good for you. It works well for a sore throat.",
+   "chunks": [
+    "Then this white box",
+    "should be good for you.",
+    "It works well for a sore throat."
+   ],
+   "translationJa": "それなら、この白い箱のお薬がよいでしょう。喉の痛みによく効きます。",
+   "linking": [
+    {
+     "span": "should be",
+     "type": "assimilation",
+     "ipa": "/ʃʊb bi/",
+     "noteJa": "should の語尾の /d/ が次の /b/ (両唇音) の影響で /b/ になり、「シュッドビー」ではなく「シュッビー」のように聞こえます。"
+    },
+    {
+     "span": "for a",
+     "type": "weak-form",
+     "ipa": "/fər‿ə/",
+     "noteJa": "for が弱形の /fər/ になり、次の a とつながって「フォー ア」ではなく「ファラ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "text": "Great. How many tablets should I take at one time?",
+   "chunks": [
+    "Great.",
+    "How many tablets",
+    "should I take at one time?"
+   ],
+   "translationJa": "いいですね。一度に何錠飲めばいいですか。",
+   "linking": [
+    {
+     "span": "How many",
+     "type": "flapping",
+     "ipa": "/haʊ ˈmɛɾi/",
+     "noteJa": "many の母音に挟まれた /t/ が日本語の「ラ」に近いはじき音 /ɾ/ になり、「メニー」ではなく「メリー」のように聞こえます。"
+    },
+    {
+     "span": "take at",
+     "type": "linking",
+     "ipa": "/teɪk‿æt/",
+     "noteJa": "take の語尾の /k/ が次の at につながって、「テイク アット」ではなく「テイカット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "text": "Take two tablets with one cup of water, three times a day after meals.",
+   "chunks": [
+    "Take two tablets",
+    "with one cup of water,",
+    "three times a day after meals."
+   ],
+   "translationJa": "水 1 杯で 2 錠、1 日 3 回食後に飲んでください。",
+   "linking": [
+    {
+     "span": "one cup",
+     "type": "assimilation",
+     "ipa": "/wʌŋ kʌp/",
+     "noteJa": "one の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「ワンカップ」の「ン」が、舌を奥につけた鼻に抜ける音になります。"
+    },
+    {
+     "span": "times a",
+     "type": "linking",
+     "ipa": "/taɪmz‿ə/",
+     "noteJa": "times の語尾の /z/ が次の a につながって、「タイムズ ア」ではなく「タイムザ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "text": "Got it. Can you give me something for my headache too?",
+   "chunks": [
+    "Got it.",
+    "Can you give me something",
+    "for my headache too?"
+   ],
+   "translationJa": "わかりました。頭痛にも効く薬ももらえますか。",
+   "linking": [
+    {
+     "span": "Got it",
+     "type": "flapping",
+     "ipa": "/ɡɑ‿ɾɪt/",
+     "noteJa": "Got の語尾の /t/ が次の it の母音に挟まれて日本語の「ラ」に近い音になり、「ゴットイット」ではなく「ガリット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "text": "Sure. This green pack should help, and you can pay at the register over there.",
+   "chunks": [
+    "Sure.",
+    "This green pack should help,",
+    "and you can pay",
+    "at the register over there."
+   ],
+   "translationJa": "いいですよ。この緑のパックが効きます。お支払いはあちらのレジでどうぞ。",
+   "linking": [
+    {
+     "span": "green pack",
+     "type": "assimilation",
+     "ipa": "/ɡrim pæk/",
+     "noteJa": "green の語尾の /n/ が次の両唇音 /p/ に引きずられて /m/ に変わり、「グリーンパック」ではなく「グリームパック」のように聞こえます。"
+    },
+    {
+     "span": "can pay",
+     "type": "assimilation",
+     "ipa": "/kəm peɪ/",
+     "noteJa": "can の語尾の /n/ が次の /p/ の影響で /m/ に変わり、「キャン ペイ」ではなく「カムペイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "male",
+   "text": "Perfect. I will take one more box in case my wife needs it too.",
+   "chunks": [
+    "Perfect.",
+    "I will take one more box",
+    "in case my wife needs it too."
+   ],
+   "translationJa": "それじゃ、妻も必要になったときのために、もう 1 箱買っていきます。",
+   "linking": [
+    {
+     "span": "one more",
+     "type": "assimilation",
+     "ipa": "/wʌm mɔr/",
+     "noteJa": "one の語尾の /n/ が次の /m/ (両唇音) に合わせて /m/ に変わり、「ワン モア」ではなく「ワムモア」のように聞こえます。"
+    },
+    {
+     "span": "in case",
+     "type": "assimilation",
+     "ipa": "/ɪŋ keɪs/",
+     "noteJa": "in の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「イン ケイス」の「ン」が鼻に抜けるように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "female",
+   "text": "That is a good plan. You should be fine in three or four days.",
+   "chunks": [
+    "That is a good plan.",
+    "You should be fine",
+    "in three or four days."
+   ],
+   "translationJa": "いい考えですね。3 日か 4 日で良くなるはずですよ。",
+   "linking": [
+    {
+     "span": "good plan",
+     "type": "assimilation",
+     "ipa": "/ɡʊb plæn/",
+     "noteJa": "good の語尾の /d/ が次の /p/ の影響で /b/ になり、「グッドプラン」ではなく「グッブプラン」のように聞こえます。"
+    },
+    {
+     "span": "fine in",
+     "type": "linking",
+     "ipa": "/faɪn‿ɪn/",
+     "noteJa": "fine の語尾の /n/ が次の in につながって、「ファイン イン」ではなく「ファイニン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "speaker": "male",
+   "text": "Thank you for your help. I hope I can get better soon.",
+   "chunks": [
+    "Thank you for your help.",
+    "I hope I can get better soon."
+   ],
+   "translationJa": "ありがとう、助かりました。早く良くなるといいな。",
+   "linking": [
+    {
+     "span": "Thank you",
+     "type": "palatalization",
+     "ipa": "/θæŋktʃu/",
+     "noteJa": "thank の /k/ と you の /j/ が混ざって「チェ」の音になり、「サンキュー」よりも「サンキチュー」に近く聞こえます。"
+    },
+    {
+     "span": "can get",
+     "type": "assimilation",
+     "ipa": "/kəŋ ɡɛt/",
+     "noteJa": "can の語尾の /n/ が次の軟口蓋音 /ɡ/ に合わせて /ŋ/ に変わり、「キャン ゲット」ではなく鼻に抜ける「カンゲット」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

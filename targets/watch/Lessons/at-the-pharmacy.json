@@ -1,0 +1,1264 @@
+{
+ "id": "at-the-pharmacy",
+ "title": "At the Pharmacy",
+ "titleJa": "薬局で薬を買う",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "pharmacy",
+ "audio": "audio.m4a",
+ "durationSec": 50.991,
+ "speakerNames": {
+  "female": "Pharmacist",
+  "male": "Ken"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-09T02:12:33Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "female",
+   "startSec": 0.0,
+   "endSec": 2.624,
+   "text": "Good morning. How can I help you today?",
+   "translationJa": "おはようございます。今日はどうなさいましたか。",
+   "chunks": [
+    {
+     "text": "Good morning.",
+     "startSec": 0.0,
+     "endSec": 0.54
+    },
+    {
+     "text": "How can I help you today?",
+     "startSec": 0.9,
+     "endSec": 2.1
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 0.0,
+     "endSec": 0.16
+    },
+    {
+     "text": "morning.",
+     "startSec": 0.16,
+     "endSec": 0.54
+    },
+    {
+     "text": "How",
+     "startSec": 0.9,
+     "endSec": 1.14
+    },
+    {
+     "text": "can",
+     "startSec": 1.14,
+     "endSec": 1.3
+    },
+    {
+     "text": "I",
+     "startSec": 1.3,
+     "endSec": 1.42
+    },
+    {
+     "text": "help",
+     "startSec": 1.42,
+     "endSec": 1.62
+    },
+    {
+     "text": "you",
+     "startSec": 1.62,
+     "endSec": 1.82
+    },
+    {
+     "text": "today?",
+     "startSec": 1.82,
+     "endSec": 2.1
+    }
+   ],
+   "linking": [
+    {
+     "span": "Good morning",
+     "type": "assimilation",
+     "ipa": "/ɡʊb ˈmɔrnɪŋ/",
+     "noteJa": "good の語尾の /d/ が次の /m/ (両唇音) に引きずられて /b/ に変わり、「グッドモーニング」ではなく「グッブモーニング」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "male",
+   "startSec": 3.124,
+   "endSec": 7.022,
+   "text": "I have a bad pain in my throat, and I can't sleep well at night.",
+   "translationJa": "喉がひどく痛くて、夜もよく眠れないんです。",
+   "chunks": [
+    {
+     "text": "I have a bad pain in my throat,",
+     "startSec": 3.124,
+     "endSec": 4.544
+    },
+    {
+     "text": "and I can't sleep well at night.",
+     "startSec": 4.864,
+     "endSec": 6.164
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 3.124,
+     "endSec": 3.184
+    },
+    {
+     "text": "have",
+     "startSec": 3.184,
+     "endSec": 3.304
+    },
+    {
+     "text": "a",
+     "startSec": 3.304,
+     "endSec": 3.404
+    },
+    {
+     "text": "bad",
+     "startSec": 3.404,
+     "endSec": 3.624
+    },
+    {
+     "text": "pain",
+     "startSec": 3.624,
+     "endSec": 3.864
+    },
+    {
+     "text": "in",
+     "startSec": 3.864,
+     "endSec": 4.064
+    },
+    {
+     "text": "my",
+     "startSec": 4.064,
+     "endSec": 4.184
+    },
+    {
+     "text": "throat,",
+     "startSec": 4.184,
+     "endSec": 4.544
+    },
+    {
+     "text": "and",
+     "startSec": 4.864,
+     "endSec": 4.964
+    },
+    {
+     "text": "I",
+     "startSec": 4.964,
+     "endSec": 5.024
+    },
+    {
+     "text": "can't",
+     "startSec": 5.024,
+     "endSec": 5.364
+    },
+    {
+     "text": "sleep",
+     "startSec": 5.364,
+     "endSec": 5.564
+    },
+    {
+     "text": "well",
+     "startSec": 5.564,
+     "endSec": 5.784
+    },
+    {
+     "text": "at",
+     "startSec": 5.784,
+     "endSec": 5.944
+    },
+    {
+     "text": "night.",
+     "startSec": 5.944,
+     "endSec": 6.164
+    }
+   ],
+   "linking": [
+    {
+     "span": "bad pain",
+     "type": "assimilation",
+     "ipa": "/bæb peɪn/",
+     "noteJa": "bad の語尾の /d/ が次の /p/ (両唇音) の影響で /b/ になり、「バッドペイン」ではなく「バブペイン」のように聞こえます。"
+    },
+    {
+     "span": "and I",
+     "type": "weak-form",
+     "ipa": "/ən‿aɪ/",
+     "noteJa": "and が弱形になって /ən/ になり、次の I とつながって「アンドアイ」ではなく「ァンナイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "startSec": 7.522,
+   "endSec": 11.107,
+   "text": "That sounds hard. Do you have a fever or a cough as well?",
+   "translationJa": "つらいですね。熱はありますか。それとも咳も出ていますか。",
+   "chunks": [
+    {
+     "text": "That sounds hard.",
+     "startSec": 7.522,
+     "endSec": 8.402
+    },
+    {
+     "text": "Do you have a fever",
+     "startSec": 8.742,
+     "endSec": 9.502
+    },
+    {
+     "text": "or a cough as well?",
+     "startSec": 9.502,
+     "endSec": 10.562
+    }
+   ],
+   "words": [
+    {
+     "text": "That",
+     "startSec": 7.522,
+     "endSec": 7.702
+    },
+    {
+     "text": "sounds",
+     "startSec": 7.702,
+     "endSec": 7.922
+    },
+    {
+     "text": "hard.",
+     "startSec": 7.922,
+     "endSec": 8.402
+    },
+    {
+     "text": "Do",
+     "startSec": 8.742,
+     "endSec": 8.882
+    },
+    {
+     "text": "you",
+     "startSec": 8.882,
+     "endSec": 8.982
+    },
+    {
+     "text": "have",
+     "startSec": 8.982,
+     "endSec": 9.162
+    },
+    {
+     "text": "a",
+     "startSec": 9.162,
+     "endSec": 9.242
+    },
+    {
+     "text": "fever",
+     "startSec": 9.242,
+     "endSec": 9.502
+    },
+    {
+     "text": "or",
+     "startSec": 9.502,
+     "endSec": 9.802
+    },
+    {
+     "text": "a",
+     "startSec": 9.802,
+     "endSec": 9.922
+    },
+    {
+     "text": "cough",
+     "startSec": 9.922,
+     "endSec": 10.122
+    },
+    {
+     "text": "as",
+     "startSec": 10.122,
+     "endSec": 10.362
+    },
+    {
+     "text": "well?",
+     "startSec": 10.362,
+     "endSec": 10.562
+    }
+   ],
+   "linking": [
+    {
+     "span": "have a",
+     "type": "linking",
+     "ipa": "/hæv‿ə/",
+     "noteJa": "have の語尾の /v/ が次の a につながって、「ハブ ア」ではなく「ハヴァ」のように一息で聞こえます。"
+    },
+    {
+     "span": "or a",
+     "type": "linking",
+     "ipa": "/ɔr‿ə/",
+     "noteJa": "or の語尾の /r/ が次の a につながって、「オア ア」ではなく「オーラ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "startSec": 11.607,
+   "endSec": 15.211,
+   "text": "I had a fever last night, but it is much better this morning.",
+   "translationJa": "昨晩は熱がありましたが、今朝はだいぶ良くなりました。",
+   "chunks": [
+    {
+     "text": "I had a fever last night,",
+     "startSec": 11.607,
+     "endSec": 12.827
+    },
+    {
+     "text": "but it is much better this morning.",
+     "startSec": 13.047,
+     "endSec": 14.367
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 11.607,
+     "endSec": 11.667
+    },
+    {
+     "text": "had",
+     "startSec": 11.667,
+     "endSec": 11.807
+    },
+    {
+     "text": "a",
+     "startSec": 11.807,
+     "endSec": 11.907
+    },
+    {
+     "text": "fever",
+     "startSec": 11.907,
+     "endSec": 12.107
+    },
+    {
+     "text": "last",
+     "startSec": 12.107,
+     "endSec": 12.447
+    },
+    {
+     "text": "night,",
+     "startSec": 12.447,
+     "endSec": 12.827
+    },
+    {
+     "text": "but",
+     "startSec": 13.047,
+     "endSec": 13.127
+    },
+    {
+     "text": "it",
+     "startSec": 13.127,
+     "endSec": 13.207
+    },
+    {
+     "text": "is",
+     "startSec": 13.207,
+     "endSec": 13.307
+    },
+    {
+     "text": "much",
+     "startSec": 13.307,
+     "endSec": 13.507
+    },
+    {
+     "text": "better",
+     "startSec": 13.507,
+     "endSec": 13.787
+    },
+    {
+     "text": "this",
+     "startSec": 13.787,
+     "endSec": 14.007
+    },
+    {
+     "text": "morning.",
+     "startSec": 14.007,
+     "endSec": 14.367
+    }
+   ],
+   "linking": [
+    {
+     "span": "last night",
+     "type": "elision",
+     "ipa": "/læs naɪt/",
+     "noteJa": "last の語尾の /t/ が次の子音 /n/ の前で落ち、「ラストナイト」ではなく「ラスナイト」のように聞こえます。"
+    },
+    {
+     "span": "it is",
+     "type": "linking",
+     "ipa": "/ɪt‿ɪz/",
+     "noteJa": "it の語尾の /t/ が次の is につながって、「イット イズ」ではなく「ィティズ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "startSec": 15.711,
+   "endSec": 20.277,
+   "text": "Then this white box should be good for you. It works well for a sore throat.",
+   "translationJa": "それなら、この白い箱のお薬がよいでしょう。喉の痛みによく効きます。",
+   "chunks": [
+    {
+     "text": "Then this white box",
+     "startSec": 15.711,
+     "endSec": 16.571
+    },
+    {
+     "text": "should be good for you.",
+     "startSec": 16.571,
+     "endSec": 17.691
+    },
+    {
+     "text": "It works well for a sore throat.",
+     "startSec": 18.071,
+     "endSec": 19.671
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 15.711,
+     "endSec": 15.891
+    },
+    {
+     "text": "this",
+     "startSec": 15.891,
+     "endSec": 16.031
+    },
+    {
+     "text": "white",
+     "startSec": 16.031,
+     "endSec": 16.291
+    },
+    {
+     "text": "box",
+     "startSec": 16.291,
+     "endSec": 16.571
+    },
+    {
+     "text": "should",
+     "startSec": 16.571,
+     "endSec": 16.931
+    },
+    {
+     "text": "be",
+     "startSec": 16.931,
+     "endSec": 17.071
+    },
+    {
+     "text": "good",
+     "startSec": 17.071,
+     "endSec": 17.271
+    },
+    {
+     "text": "for",
+     "startSec": 17.271,
+     "endSec": 17.451
+    },
+    {
+     "text": "you.",
+     "startSec": 17.451,
+     "endSec": 17.691
+    },
+    {
+     "text": "It",
+     "startSec": 18.071,
+     "endSec": 18.231
+    },
+    {
+     "text": "works",
+     "startSec": 18.231,
+     "endSec": 18.411
+    },
+    {
+     "text": "well",
+     "startSec": 18.411,
+     "endSec": 18.711
+    },
+    {
+     "text": "for",
+     "startSec": 18.711,
+     "endSec": 18.971
+    },
+    {
+     "text": "a",
+     "startSec": 18.971,
+     "endSec": 19.051
+    },
+    {
+     "text": "sore",
+     "startSec": 19.051,
+     "endSec": 19.291
+    },
+    {
+     "text": "throat.",
+     "startSec": 19.291,
+     "endSec": 19.671
+    }
+   ],
+   "linking": [
+    {
+     "span": "should be",
+     "type": "assimilation",
+     "ipa": "/ʃʊb bi/",
+     "noteJa": "should の語尾の /d/ が次の /b/ (両唇音) の影響で /b/ になり、「シュッドビー」ではなく「シュッビー」のように聞こえます。"
+    },
+    {
+     "span": "for a",
+     "type": "weak-form",
+     "ipa": "/fər‿ə/",
+     "noteJa": "for が弱形の /fər/ になり、次の a とつながって「フォー ア」ではなく「ファラ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "startSec": 20.777,
+   "endSec": 23.777,
+   "text": "Great. How many tablets should I take at one time?",
+   "translationJa": "いいですね。一度に何錠飲めばいいですか。",
+   "chunks": [
+    {
+     "text": "Great.",
+     "startSec": 20.777,
+     "endSec": 21.057
+    },
+    {
+     "text": "How many tablets",
+     "startSec": 21.417,
+     "endSec": 22.057
+    },
+    {
+     "text": "should I take at one time?",
+     "startSec": 22.057,
+     "endSec": 23.317
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 20.777,
+     "endSec": 21.057
+    },
+    {
+     "text": "How",
+     "startSec": 21.417,
+     "endSec": 21.537
+    },
+    {
+     "text": "many",
+     "startSec": 21.537,
+     "endSec": 21.677
+    },
+    {
+     "text": "tablets",
+     "startSec": 21.677,
+     "endSec": 22.057
+    },
+    {
+     "text": "should",
+     "startSec": 22.057,
+     "endSec": 22.357
+    },
+    {
+     "text": "I",
+     "startSec": 22.357,
+     "endSec": 22.477
+    },
+    {
+     "text": "take",
+     "startSec": 22.477,
+     "endSec": 22.657
+    },
+    {
+     "text": "at",
+     "startSec": 22.657,
+     "endSec": 22.817
+    },
+    {
+     "text": "one",
+     "startSec": 22.817,
+     "endSec": 22.977
+    },
+    {
+     "text": "time?",
+     "startSec": 22.977,
+     "endSec": 23.317
+    }
+   ],
+   "linking": [
+    {
+     "span": "How many",
+     "type": "flapping",
+     "ipa": "/haʊ ˈmɛɾi/",
+     "noteJa": "many の母音に挟まれた /t/ が日本語の「ラ」に近いはじき音 /ɾ/ になり、「メニー」ではなく「メリー」のように聞こえます。"
+    },
+    {
+     "span": "take at",
+     "type": "linking",
+     "ipa": "/teɪk‿æt/",
+     "noteJa": "take の語尾の /k/ が次の at につながって、「テイク アット」ではなく「テイカット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "startSec": 24.277,
+   "endSec": 29.146,
+   "text": "Take two tablets with one cup of water, three times a day after meals.",
+   "translationJa": "水 1 杯で 2 錠、1 日 3 回食後に飲んでください。",
+   "chunks": [
+    {
+     "text": "Take two tablets",
+     "startSec": 24.277,
+     "endSec": 25.117
+    },
+    {
+     "text": "with one cup of water,",
+     "startSec": 25.117,
+     "endSec": 26.357
+    },
+    {
+     "text": "three times a day after meals.",
+     "startSec": 26.737,
+     "endSec": 28.117
+    }
+   ],
+   "words": [
+    {
+     "text": "Take",
+     "startSec": 24.277,
+     "endSec": 24.477
+    },
+    {
+     "text": "two",
+     "startSec": 24.477,
+     "endSec": 24.697
+    },
+    {
+     "text": "tablets",
+     "startSec": 24.697,
+     "endSec": 25.117
+    },
+    {
+     "text": "with",
+     "startSec": 25.117,
+     "endSec": 25.437
+    },
+    {
+     "text": "one",
+     "startSec": 25.437,
+     "endSec": 25.657
+    },
+    {
+     "text": "cup",
+     "startSec": 25.657,
+     "endSec": 25.917
+    },
+    {
+     "text": "of",
+     "startSec": 25.917,
+     "endSec": 26.057
+    },
+    {
+     "text": "water,",
+     "startSec": 26.057,
+     "endSec": 26.357
+    },
+    {
+     "text": "three",
+     "startSec": 26.737,
+     "endSec": 26.917
+    },
+    {
+     "text": "times",
+     "startSec": 26.917,
+     "endSec": 27.217
+    },
+    {
+     "text": "a",
+     "startSec": 27.217,
+     "endSec": 27.397
+    },
+    {
+     "text": "day",
+     "startSec": 27.397,
+     "endSec": 27.537
+    },
+    {
+     "text": "after",
+     "startSec": 27.537,
+     "endSec": 27.837
+    },
+    {
+     "text": "meals.",
+     "startSec": 27.837,
+     "endSec": 28.117
+    }
+   ],
+   "linking": [
+    {
+     "span": "one cup",
+     "type": "assimilation",
+     "ipa": "/wʌŋ kʌp/",
+     "noteJa": "one の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「ワンカップ」の「ン」が、舌を奥につけた鼻に抜ける音になります。"
+    },
+    {
+     "span": "times a",
+     "type": "linking",
+     "ipa": "/taɪmz‿ə/",
+     "noteJa": "times の語尾の /z/ が次の a につながって、「タイムズ ア」ではなく「タイムザ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "startSec": 29.646,
+   "endSec": 32.51,
+   "text": "Got it. Can you give me something for my headache too?",
+   "translationJa": "わかりました。頭痛にも効く薬ももらえますか。",
+   "chunks": [
+    {
+     "text": "Got it.",
+     "startSec": 29.646,
+     "endSec": 30.006
+    },
+    {
+     "text": "Can you give me something",
+     "startSec": 30.286,
+     "endSec": 31.006
+    },
+    {
+     "text": "for my headache too?",
+     "startSec": 31.006,
+     "endSec": 31.986
+    }
+   ],
+   "words": [
+    {
+     "text": "Got",
+     "startSec": 29.646,
+     "endSec": 29.846
+    },
+    {
+     "text": "it.",
+     "startSec": 29.846,
+     "endSec": 30.006
+    },
+    {
+     "text": "Can",
+     "startSec": 30.286,
+     "endSec": 30.386
+    },
+    {
+     "text": "you",
+     "startSec": 30.386,
+     "endSec": 30.486
+    },
+    {
+     "text": "give",
+     "startSec": 30.486,
+     "endSec": 30.666
+    },
+    {
+     "text": "me",
+     "startSec": 30.666,
+     "endSec": 30.786
+    },
+    {
+     "text": "something",
+     "startSec": 30.786,
+     "endSec": 31.006
+    },
+    {
+     "text": "for",
+     "startSec": 31.006,
+     "endSec": 31.246
+    },
+    {
+     "text": "my",
+     "startSec": 31.246,
+     "endSec": 31.366
+    },
+    {
+     "text": "headache",
+     "startSec": 31.366,
+     "endSec": 31.626
+    },
+    {
+     "text": "too?",
+     "startSec": 31.626,
+     "endSec": 31.986
+    }
+   ],
+   "linking": [
+    {
+     "span": "Got it",
+     "type": "flapping",
+     "ipa": "/ɡɑ‿ɾɪt/",
+     "noteJa": "Got の語尾の /t/ が次の it の母音に挟まれて日本語の「ラ」に近い音になり、「ゴットイット」ではなく「ガリット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "startSec": 33.01,
+   "endSec": 37.977,
+   "text": "Sure. This green pack should help, and you can pay at the register over there.",
+   "translationJa": "いいですよ。この緑のパックが効きます。お支払いはあちらのレジでどうぞ。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 33.01,
+     "endSec": 33.29
+    },
+    {
+     "text": "This green pack should help,",
+     "startSec": 33.65,
+     "endSec": 34.97
+    },
+    {
+     "text": "and you can pay",
+     "startSec": 35.31,
+     "endSec": 35.89
+    },
+    {
+     "text": "at the register over there.",
+     "startSec": 35.89,
+     "endSec": 37.15
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 33.01,
+     "endSec": 33.29
+    },
+    {
+     "text": "This",
+     "startSec": 33.65,
+     "endSec": 33.81
+    },
+    {
+     "text": "green",
+     "startSec": 33.81,
+     "endSec": 34.11
+    },
+    {
+     "text": "pack",
+     "startSec": 34.11,
+     "endSec": 34.39
+    },
+    {
+     "text": "should",
+     "startSec": 34.39,
+     "endSec": 34.69
+    },
+    {
+     "text": "help,",
+     "startSec": 34.69,
+     "endSec": 34.97
+    },
+    {
+     "text": "and",
+     "startSec": 35.31,
+     "endSec": 35.43
+    },
+    {
+     "text": "you",
+     "startSec": 35.43,
+     "endSec": 35.53
+    },
+    {
+     "text": "can",
+     "startSec": 35.53,
+     "endSec": 35.67
+    },
+    {
+     "text": "pay",
+     "startSec": 35.67,
+     "endSec": 35.89
+    },
+    {
+     "text": "at",
+     "startSec": 35.89,
+     "endSec": 36.03
+    },
+    {
+     "text": "the",
+     "startSec": 36.03,
+     "endSec": 36.13
+    },
+    {
+     "text": "register",
+     "startSec": 36.13,
+     "endSec": 36.43
+    },
+    {
+     "text": "over",
+     "startSec": 36.43,
+     "endSec": 36.87
+    },
+    {
+     "text": "there.",
+     "startSec": 36.87,
+     "endSec": 37.15
+    }
+   ],
+   "linking": [
+    {
+     "span": "green pack",
+     "type": "assimilation",
+     "ipa": "/ɡrim pæk/",
+     "noteJa": "green の語尾の /n/ が次の両唇音 /p/ に引きずられて /m/ に変わり、「グリーンパック」ではなく「グリームパック」のように聞こえます。"
+    },
+    {
+     "span": "can pay",
+     "type": "assimilation",
+     "ipa": "/kəm peɪ/",
+     "noteJa": "can の語尾の /n/ が次の /p/ の影響で /m/ に変わり、「キャン ペイ」ではなく「カムペイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "startSec": 38.477,
+   "endSec": 42.851,
+   "text": "Perfect. I will take one more box in case my wife needs it too.",
+   "translationJa": "それじゃ、妻も必要になったときのために、もう 1 箱買っていきます。",
+   "chunks": [
+    {
+     "text": "Perfect.",
+     "startSec": 38.477,
+     "endSec": 38.777
+    },
+    {
+     "text": "I will take one more box",
+     "startSec": 39.157,
+     "endSec": 40.317
+    },
+    {
+     "text": "in case my wife needs it too.",
+     "startSec": 40.317,
+     "endSec": 41.997
+    }
+   ],
+   "words": [
+    {
+     "text": "Perfect.",
+     "startSec": 38.477,
+     "endSec": 38.777
+    },
+    {
+     "text": "I",
+     "startSec": 39.157,
+     "endSec": 39.257
+    },
+    {
+     "text": "will",
+     "startSec": 39.257,
+     "endSec": 39.377
+    },
+    {
+     "text": "take",
+     "startSec": 39.377,
+     "endSec": 39.557
+    },
+    {
+     "text": "one",
+     "startSec": 39.557,
+     "endSec": 39.837
+    },
+    {
+     "text": "more",
+     "startSec": 39.837,
+     "endSec": 40.037
+    },
+    {
+     "text": "box",
+     "startSec": 40.037,
+     "endSec": 40.317
+    },
+    {
+     "text": "in",
+     "startSec": 40.317,
+     "endSec": 40.617
+    },
+    {
+     "text": "case",
+     "startSec": 40.617,
+     "endSec": 40.817
+    },
+    {
+     "text": "my",
+     "startSec": 40.817,
+     "endSec": 41.057
+    },
+    {
+     "text": "wife",
+     "startSec": 41.057,
+     "endSec": 41.277
+    },
+    {
+     "text": "needs",
+     "startSec": 41.277,
+     "endSec": 41.517
+    },
+    {
+     "text": "it",
+     "startSec": 41.517,
+     "endSec": 41.717
+    },
+    {
+     "text": "too.",
+     "startSec": 41.717,
+     "endSec": 41.997
+    }
+   ],
+   "linking": [
+    {
+     "span": "one more",
+     "type": "assimilation",
+     "ipa": "/wʌm mɔr/",
+     "noteJa": "one の語尾の /n/ が次の /m/ (両唇音) に合わせて /m/ に変わり、「ワン モア」ではなく「ワムモア」のように聞こえます。"
+    },
+    {
+     "span": "in case",
+     "type": "assimilation",
+     "ipa": "/ɪŋ keɪs/",
+     "noteJa": "in の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「イン ケイス」の「ン」が鼻に抜けるように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "startSec": 43.351,
+   "endSec": 47.43,
+   "text": "That is a good plan. You should be fine in three or four days.",
+   "translationJa": "いい考えですね。3 日か 4 日で良くなるはずですよ。",
+   "chunks": [
+    {
+     "text": "That is a good plan.",
+     "startSec": 43.351,
+     "endSec": 44.371
+    },
+    {
+     "text": "You should be fine",
+     "startSec": 44.931,
+     "endSec": 45.631
+    },
+    {
+     "text": "in three or four days.",
+     "startSec": 45.631,
+     "endSec": 46.791
+    }
+   ],
+   "words": [
+    {
+     "text": "That",
+     "startSec": 43.351,
+     "endSec": 43.531
+    },
+    {
+     "text": "is",
+     "startSec": 43.531,
+     "endSec": 43.671
+    },
+    {
+     "text": "a",
+     "startSec": 43.671,
+     "endSec": 43.811
+    },
+    {
+     "text": "good",
+     "startSec": 43.811,
+     "endSec": 43.971
+    },
+    {
+     "text": "plan.",
+     "startSec": 43.971,
+     "endSec": 44.371
+    },
+    {
+     "text": "You",
+     "startSec": 44.931,
+     "endSec": 45.031
+    },
+    {
+     "text": "should",
+     "startSec": 45.031,
+     "endSec": 45.231
+    },
+    {
+     "text": "be",
+     "startSec": 45.231,
+     "endSec": 45.371
+    },
+    {
+     "text": "fine",
+     "startSec": 45.371,
+     "endSec": 45.631
+    },
+    {
+     "text": "in",
+     "startSec": 45.631,
+     "endSec": 45.851
+    },
+    {
+     "text": "three",
+     "startSec": 45.851,
+     "endSec": 46.131
+    },
+    {
+     "text": "or",
+     "startSec": 46.131,
+     "endSec": 46.291
+    },
+    {
+     "text": "four",
+     "startSec": 46.291,
+     "endSec": 46.531
+    },
+    {
+     "text": "days.",
+     "startSec": 46.531,
+     "endSec": 46.791
+    }
+   ],
+   "linking": [
+    {
+     "span": "good plan",
+     "type": "assimilation",
+     "ipa": "/ɡʊb plæn/",
+     "noteJa": "good の語尾の /d/ が次の /p/ の影響で /b/ になり、「グッドプラン」ではなく「グッブプラン」のように聞こえます。"
+    },
+    {
+     "span": "fine in",
+     "type": "linking",
+     "ipa": "/faɪn‿ɪn/",
+     "noteJa": "fine の語尾の /n/ が次の in につながって、「ファイン イン」ではなく「ファイニン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "male",
+   "startSec": 47.93,
+   "endSec": 50.991,
+   "text": "Thank you for your help. I hope I can get better soon.",
+   "translationJa": "ありがとう、助かりました。早く良くなるといいな。",
+   "chunks": [
+    {
+     "text": "Thank you for your help.",
+     "startSec": 47.93,
+     "endSec": 48.79
+    },
+    {
+     "text": "I hope I can get better soon.",
+     "startSec": 49.23,
+     "endSec": 50.47
+    }
+   ],
+   "words": [
+    {
+     "text": "Thank",
+     "startSec": 47.93,
+     "endSec": 48.05
+    },
+    {
+     "text": "you",
+     "startSec": 48.05,
+     "endSec": 48.21
+    },
+    {
+     "text": "for",
+     "startSec": 48.21,
+     "endSec": 48.35
+    },
+    {
+     "text": "your",
+     "startSec": 48.35,
+     "endSec": 48.47
+    },
+    {
+     "text": "help.",
+     "startSec": 48.47,
+     "endSec": 48.79
+    },
+    {
+     "text": "I",
+     "startSec": 49.23,
+     "endSec": 49.31
+    },
+    {
+     "text": "hope",
+     "startSec": 49.31,
+     "endSec": 49.45
+    },
+    {
+     "text": "I",
+     "startSec": 49.45,
+     "endSec": 49.59
+    },
+    {
+     "text": "can",
+     "startSec": 49.59,
+     "endSec": 49.71
+    },
+    {
+     "text": "get",
+     "startSec": 49.71,
+     "endSec": 49.85
+    },
+    {
+     "text": "better",
+     "startSec": 49.85,
+     "endSec": 50.09
+    },
+    {
+     "text": "soon.",
+     "startSec": 50.09,
+     "endSec": 50.47
+    }
+   ],
+   "linking": [
+    {
+     "span": "Thank you",
+     "type": "palatalization",
+     "ipa": "/θæŋktʃu/",
+     "noteJa": "thank の /k/ と you の /j/ が混ざって「チェ」の音になり、「サンキュー」よりも「サンキチュー」に近く聞こえます。"
+    },
+    {
+     "span": "can get",
+     "type": "assimilation",
+     "ipa": "/kəŋ ɡɛt/",
+     "noteJa": "can の語尾の /n/ が次の軟口蓋音 /ɡ/ に合わせて /ŋ/ に変わり、「キャン ゲット」ではなく鼻に抜ける「カンゲット」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

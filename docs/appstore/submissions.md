@@ -2,6 +2,52 @@
 
 ミミトレ (App ID 6837503600) の審査提出記録。run ID・時刻・ゲート結果を残す。
 
+## v1.26 (build 38) — 2026-12-09 (希少音変化レッスン拡充・第 4 波 #104 assimilation 分散 + v1.25 承認記録)
+
+- セッション開始: 2026-12-09 11:02 JST (11:02:01) / **審査提出 (WAITING_FOR_REVIEW 確認): 提出後の申請記録 PR で記入**
+  (所要 **提出後の申請記録 PR で記入**、目標期限 14:02:01 JST・3 時間ルール内)
+- 内容テーマ: **希少音変化タイプのレッスン拡充・第 4 波 (#104) — assimilation (同化) の分散解消を中心に intrusion (侵入) を補強** および **v1.25 (build 37) の承認記録転記** (release-prep #175)。
+  - 根拠 (2026-12-09 実測・本版前の全 21 レッスン / 218 文 / 注釈 263 件): assimilation は **3 本・15 件** (cafe-ordering 2 / gym-signup 5 / seeing-a-doctor 8) で 8 種中最薄、intrusion は **6 本・18 件**で次点。
+  - 新規レッスン 4 本を既存パイプライン (Google Cloud TTS Neural2 / `configHash = 1b1725b9a69efe25` 不変) で生成し、iPhone 登録表 (`src/features/lesson/registry.ts`) と Apple Watch 同梱資産 (`targets/watch/Lessons/` 50 ファイル、`targets/watch/LocalPlayback.swift` の `orderedIds`) を全 25 本へ更新した。台本は Gemini を使わずセッション内で執筆し、`generate_scripts.py` の `validate_script` (focus `{type, minCount}` を含む) で検証した。
+    - `at-the-pharmacy` (会話・初級・薬局): 同化 10 件 (注釈計 22)
+    - `mailing-a-package` (会話・中級・郵便局): 同化 11 件 (注釈計 19)
+    - `my-first-camping-trip` (モノローグ・初級・キャンプ): 同化 9 件 (注釈計 16)
+    - `a-day-at-the-museum` (モノローグ・初級・美術館): 侵入 11 件 (注釈計 22)
+  - 音変化タイプ別の母数 (前後・全レッスン 21 → 25 本 / 218 → 266 文 / 注釈 263 → 342 件):
+    - `assimilation` (同化): **3 → 6 レッスン** / **15 → 45 注釈** (+30: 新規 4 本の合計)。焦点特化レッスン (focus 付き) は **1 → 4 本** (seeing-a-doctor に 3 本追加)。
+    - `intrusion` (侵入): **6 → 8 レッスン** / **18 → 30 注釈** (+12: `a-day-at-the-museum` 11 + `my-first-camping-trip` 1)。焦点特化レッスンは **1 → 2 本**。
+    - 参考: palatalization 8 → 9 本 / 19 → 20 件、elision 10 → 13 本 / 22 → 25 件、weak-form 7 → 10 本 / 27 → 32 件、flapping 13 → 16 本 / 30 → 35 件、linking 21 → 25 本 / 110 → 133 件、reduction 12 本 / 22 件 (変更なし)。
+  - TTS 使用量 (`tools/content/usage/monthly-2026-12.json`): 2026-12 累計 **4,139 → 7,116 文字 / 75 → 123 リクエスト** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 0.79%)。内訳は新規 4 本の初回生成 2,977 文字 (`at-the-pharmacy` 728 / `mailing-a-package` 636 / `my-first-camping-trip` 860 / `a-day-at-the-museum` 753)。再生成は無し。`cafe-ordering` は既存ファイルを維持。
+  - v1.25 (build 37) の承認・公開 (`2026-12-08T20:49:26Z` = `2026-12-09 05:49:26 JST`) を ASC API / iTunes Lookup で確認し、v1.25 節「承認・公開」へ転記した。
+  - アプリバージョンを `src/config/appConfig.json` で `1.25 → 1.26` に更新。アプリ本体コード・権限・課金・計測イベント・画面構成の変更は無し (新規レッスンは既存プレイヤー画面をそのまま使用)。ストアの説明文・プロモーションテキスト・レビューノートは変更していない (非ゴール)。What's New (ja) のみ追加。
+
+### 経路の記録
+
+| 手順 | 経路 | 時刻 (JST) | 結果 |
+|---|---|---|---|
+| 実物確認 | iTunes Lookup (jp / us、`Cache-Control: no-cache` + キャッシュバスター付き) + ASC API (`apps/6837503600/appStoreVersions` + build / `reviewSubmissions` + items / `builds?filter[app]=6837503600`) | 11:05–11:16 | v1.25 = READY_FOR_SALE / reviewSubmission COMPLETE・item APPROVED / Lookup jp・us とも 1.25 @ 2026-12-08T20:49:26Z (= `2026-12-09 05:49:26 JST`)。ASC 最大 build = 37 (VALID) → **1.26 / build 38** (詳細は v1.25 節「承認・公開」) |
+| release-prep issue | #175 (スコープ・受け入れ条件・非ゴールを転記) | 11:09 | 作成 |
+| PR | 提出後の申請記録 PR で記入 | | |
+| upload | Mac mini ローカル `bash scripts/release/appstore-upload.sh --version 1.26 --build 38 --upload` (GUI セッション一時 LaunchAgent 経由、worktree `~/dev/el-v1.26-wt`、マージ後の `origin/main`) | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
+| VALID 確認 | ASC API (`builds?filter[app]=6837503600&filter[version]=38`) | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
+| 暗号申告 | ASC API PATCH (`builds/<build 38 の id>`) | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
+| apply | ローカル `asc-submit run` (`dist/appstore/release-1.26.json`) | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
+| submit | ローカル `asc-submit submit 6837503600 --version 1.26` | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
+| status | ASC API (`apps/6837503600/appStoreVersions?filter[versionString]=1.26` + build / `reviewSubmissions` + items) | 提出後の申請記録 PR で記入 | 提出後の申請記録 PR で記入 |
+
+- **実施上の記録**: 実装は omp を予定していたが、`ZAI_API_KEY` が未設定で omp が起動不可 (「No default model selected … Set an API key environment variable」で exit 1) だったため、DSH 本体で実施した。
+- **upload 経路**: 運用正本 (`docs/operations.md` §1) の正規経路は GitHub Actions (self-hosted ランナー) であり、同 §5 の既知の運用 (v1.9 以降の実績) によりランナーが利用できない場合のフォールバックとして §1.0.1 の Mac mini ローカル経路を第一候補とする。
+- **CI**: PR 向け GitHub Actions ワークフローは無し (App Store ワークフローのみ、self-hosted 専用・ホステッドへは切り替えない)。ローカル `npm run typecheck` / `npm run lint` / `npm run test` (88 件) PASS。
+- What's New (1.26) = 「・新しいレッスンを4本追加（全25本）。「同化」「侵入」といった聞き取りにくい音変化を集中的に練習できます / ・Apple Watchでも新しいレッスンを再生できます」。
+- spec: `dist/appstore/release-1.26.json` (version 1.26 / build 38 / `AFTER_APPROVAL` / `phasedRelease: false`)。
+
+### 提出前ゲートの結果
+
+- **追加レッスンの音声・台本・アライメントの整合**: 新規 4 本とも `check_voice_consistency.py` GATE PASS (F0 偏差 ≤ 15% / 話速偏差 ≤ 25%。話速の中央値は 3.24〜3.51 w/s、再生成なしで初回 PASS)、`audit_word_timings.py` 新規 4 本とも 0 件 (全体 TOTAL 10 件は main の既存 10 件と同一・増分なし)、`configHash` は既存 21 本と同一 (`1b1725b9a69efe25`)。新規 4 本の全 79 注釈は `sentenceToPrompt` で全件 null なし (span が単語境界で一致・設問文に正解が残らない)。`zsh tools/watch-assets/sync_watch_assets.sh` で Watch 同期 50 ファイル (= 25 レッスン × 2)。iPhone カタログと Watch `orderedIds` の並びは同一。
+- **Watch ターゲット表示名・同梱資産の確認 (最終バイナリ)** および **最終バイナリ `NS*UsageDescription` 監査** (`docs/operations.md` §1.2): ビルド・アーカイブ生成後に実バイナリを監査し、結果を申請記録 PR へ記入する。
+- **Light/Dark (W7)・iPhone Duo**: UI レイアウト・テーマ配色・画面構成の変更は無いため、v1.23 と同様に前版までの確認を踏襲 (ペイウォールのレッスン数表記は `LESSON_CATALOG.length` から自動反映)。
+- **設問確認 (W8)**: 初期診断 16 問の変更は無し (前版踏襲)。新規 4 レッスンから生成されるミニクイズ (`src/features/learning/lessonQuiz.ts`) は全 79 注釈の候補を `sentenceToPrompt`・`buildLessonQuiz`・`lessonQuizOptions` で全件検査し、設問文 (`prompt`) への正解漏洩 0 件・選択肢重複 0 件・正解位置の固定なし (4 択分散) を確認済み。
+
 ## v1.25 (build 37) — 2026-12-08 (学習リマインダー通知 #92 + v1.24 承認記録)
 
 - セッション開始: 2026-12-08 15:51 JST (15:51:20) / **審査提出 (WAITING_FOR_REVIEW 確認): 2026-12-08 18:08:26 JST** (submit 18:08:00–18:08:12)
@@ -47,6 +93,22 @@
 - **iPhone Duo セーフエリア (§1.1)**: 上記のとおり 3 テスト PASS、右端 ≤ 366pt。証跡は `docs/ui/reminder/` (最終ステップ / シート OFF / シート ON 途中の 3 枚)。
 - **Light/Dark (W7)**: 新規画面 3 枚 (リマインダー最終ステップ / シート OFF / シート ON 途中) を iPhone Duo シミュレータで **ライト (`17:16`) とダーク (`simctl ui … appearance dark`、`18:27`) の両モード** で XCUITest の添付画像として撮影し、文字コントラストと視認性を確認した (証跡: `docs/ui/reminder/*-duo.png` / `*-duo-dark.png`)。配色は既存 `ThemedText` / `Chip` / `BottomSheet` / テーマ色のみで、独自色は追加していない。ダークは提出 (18:08) 後の補足確認で、提出した build 37 と同じコードに対して実施した。 **ゲート逸脱の記録: `docs/operations.md` の W7 は提出前に両モードを確認することを要求しているが、本版はダークの確認が提出後 (18:27) となり、提出前ゲートとしては未達だった。** 提出前のライトモード確認と XCUITest 3 テストの PASS は済んでいたが、これをもって W7 達成とは扱わない。ダーク確認の結果は問題なし (文字視認性・コントラストに不具合なし) で、公開後の修正は不要。以後は新規画面のダーク撮影を Duo XCUITest の手順に含め、提出前に両モードを完了する。
 - **設問確認 (W8)**: レッスン・診断設問の変更は無し (前版踏襲)。
+
+### 承認・公開 (2026-12-09 11:16 JST 確認)
+
+| 項目 | 値 | 取得元・時刻 |
+|---|---|---|
+| ASC 版状態 | **v1.25 = READY_FOR_SALE** (version `9e25b7b2-d59e-4217-87c4-51fd098be778`、createdDate `2026-12-08T01:07:24-08:00` = `2026-12-08 18:07:24 JST`) / `appVersionState = READY_FOR_DISTRIBUTION` / `releaseType = AFTER_APPROVAL` | ASC API (`apps/6837503600/appStoreVersions?filter[versionString]=1.25`) / 11:12 JST |
+| reviewSubmission | `5e474e8c-0e72-4185-8875-e0ef3fb54159` (IOS)、submittedDate `2026-12-08T09:08:10.419Z` (= `2026-12-08 18:08:10.419 JST`)、state = **COMPLETE**、item 1 件 = **APPROVED** | ASC API (`reviewSubmissions/5e474e8c-...` + `/items`) / 11:15 JST |
+| 公開日時 | **2026-12-08T20:49:26Z (= 2026-12-09 05:49:26 JST)** / version 1.25 | iTunes Lookup (`id=6837503600`、country=jp / us、`Cache-Control: no-cache` + キャッシュバスター付き)。**2 つとも 1.25 で一致** / 11:11 JST |
+| build | **37** (`VALID`、`usesNonExemptEncryption = false`、id `c7eac544-3733-43e0-a98e-325f91ae84e2`、uploadedDate `2026-12-08T01:04:03-08:00` = `2026-12-08 18:04:03 JST`)。ASC の本アプリの最大 build → 次は **build 38** | ASC API (`builds?filter[app]=6837503600&filter[version]=37`) / 11:15 JST |
+| 申請記録 PR | **PR #174 マージ済み** (`f00292a`、mergedAt `2026-12-09T02:15:07Z` = `2026-12-09 11:15:07 JST`、`docs(appstore): v1.25 (build 37) 申請記録を追記`)。版上げ PR #173 マージ済み (`4fb287f`、mergedAt `2026-12-08T08:48:23Z` = `2026-12-08 17:48:23 JST`)。PR #174 は前回セッションで未マージのまま残っており (W7 のダーク証跡が提出後である点を指摘する未解決スレッド 1 件)、本セッションで「ゲート逸脱の記録」として提出前ゲート未達だった旨を v1.25 節へ明記のうえスレッドを解決してマージした | `gh pr view 173` / `gh pr view 174` / 11:11–11:16 JST |
+| 所要 | 提出 `2026-12-08 18:08:10 JST` (`submittedDate`) → 公開 `2026-12-09 05:49:26 JST` = **約 11 時間 41 分** (前版 v1.24 は約 13 時間 50 分) | `submittedDate` (ASC API) と公開日時 (Lookup) から算出 |
+| レビュー・評価 | `averageUserRating` 0 / `userRatingCount` 0 | iTunes Lookup (`country=jp`) / 11:11 JST |
+
+### 公開後計測開始の記録
+
+- **判定結論は出さない** (公開当日のため実測なし)。v1.25 公開日時 **2026-12-08T20:49:26Z (= 2026-12-09 05:49:26 JST)** を基準点として記録する。判定は `docs/appstore/release-plan-1.25.md` のとおり公開日の 24 日以降 (2 週間の計測窓 + 14 日目コホートの D7 確定待ち)。
 
 ## v1.24 (build 36) — 2026-12-08 (#97 前半「続きから再開」導線のテスト固定 + v1.23 承認記録)
 

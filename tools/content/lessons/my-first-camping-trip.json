@@ -1,0 +1,284 @@
+{
+ "id": "my-first-camping-trip",
+ "title": "My First Camping Trip",
+ "titleJa": "はじめてのキャンプ",
+ "type": "monologue",
+ "level": "beginner",
+ "category": "camping",
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "lines": [
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "text": "Last month I went on my first camping trip with my friend Emma.",
+   "translationJa": "先月、初めてのキャンプに友人のエマと行きました。",
+   "chunks": [
+    "Last month I went on my first camping trip",
+    "with my friend Emma."
+   ],
+   "linking": [
+    {
+     "span": "friend Emma",
+     "type": "linking",
+     "ipa": "/frɛnd‿ˈɛmə/",
+     "noteJa": "friend の語尾の /d/ が次の Emma の母音につながって「フレンデマ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "text": "We packed the car in ten minutes and left at nine.",
+   "translationJa": "私たちは 10 分で車に荷物を積んで、9 時に出発しました。",
+   "chunks": [
+    "We packed the car",
+    "in ten minutes",
+    "and left at nine."
+   ],
+   "linking": [
+    {
+     "span": "ten minutes",
+     "type": "assimilation",
+     "ipa": "/tɛm ˈmɪnɪts/",
+     "noteJa": "ten の語尾の /n/ が次の /m/ (両唇音) に引きずられて /m/ に変わり、「テンミニッツ」ではなく「テムミニッツ」のように聞こえます。"
+    },
+    {
+     "span": "and left",
+     "type": "weak-form",
+     "ipa": "/ən lɛft/",
+     "noteJa": "and が弱化して /ən/ になり、「アンドレフト」ではなく「アンレフト」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "text": "Emma said it would take an hour, but the road was busy.",
+   "translationJa": "エマは 1 時間くらいと言っていましたが、道は混んでいました。",
+   "chunks": [
+    "Emma said it would take an hour,",
+    "but the road was busy."
+   ],
+   "linking": [
+    {
+     "span": "said it",
+     "type": "flapping",
+     "ipa": "/sɛ‿ɾɪt/",
+     "noteJa": "said の語尾の /d/ が母音に挟まれて日本語の「ラ」に近い音になり、「セドイット」ではなく「セリット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "text": "The campsite was a good place, close to a small blue lake.",
+   "translationJa": "キャンプ場は小さな青い湖の近くにある、いい場所でした。",
+   "chunks": [
+    "The campsite was a good place,",
+    "close to a small blue lake."
+   ],
+   "linking": [
+    {
+     "span": "good place",
+     "type": "assimilation",
+     "ipa": "/ɡʊb pleɪs/",
+     "noteJa": "good の語尾の /d/ が次の両唇音 /p/ の影響で /b/ になり、「グッドプレイス」ではなく「グッブプレイス」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "text": "We brought a big tent in case it rained, and that was a good plan.",
+   "translationJa": "雨が降った場合に備えて大きなテントを持って行きましたが、それはいい考えでした。",
+   "chunks": [
+    "We brought a big tent",
+    "in case it rained,",
+    "and that was a good plan."
+   ],
+   "linking": [
+    {
+     "span": "in case",
+     "type": "assimilation",
+     "ipa": "/ɪŋ keɪs/",
+     "noteJa": "in の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「インケース」ではなく「イングケース」に近く鼻に抜けるように聞こえます。"
+    },
+    {
+     "span": "good plan",
+     "type": "assimilation",
+     "ipa": "/ɡʊb plæn/",
+     "noteJa": "good の語尾の /d/ が次の両唇音 /p/ の影響で /b/ になり、「グッドプラン」ではなく「グッブプラン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "text": "First we put the tent up on a flat, green patch of grass.",
+   "translationJa": "まず平らで緑の芝生の上にテントを立てました。",
+   "chunks": [
+    "First we put the tent up",
+    "on a flat, green patch of grass."
+   ],
+   "linking": [
+    {
+     "span": "green patch",
+     "type": "assimilation",
+     "ipa": "/ɡrim pætʃ/",
+     "noteJa": "green の語尾の /n/ が次の両唇音 /p/ に引きずられて /m/ に変わり、「グリーンパッチ」ではなく「グリームパッチ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "text": "It was harder than we thought, but then Emma found a video on her phone.",
+   "translationJa": "思ったより大変でしたが、エマが携帯で動画を見つけてくれました。",
+   "chunks": [
+    "It was harder than we thought,",
+    "but then Emma found a video on her phone."
+   ],
+   "linking": [
+    {
+     "span": "then Emma",
+     "type": "linking",
+     "ipa": "/ðɛn‿ˈɛmə/",
+     "noteJa": "then の語尾の /n/ が次の Emma の母音につながって「センエマ」ではなく「セネマ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "text": "We could follow it on the small screen, step by step.",
+   "translationJa": "小さな画面でその手順を一つずつ追うことができました。",
+   "chunks": [
+    "We could follow it",
+    "on the small screen,",
+    "step by step."
+   ],
+   "linking": [
+    {
+     "span": "follow it",
+     "type": "intrusion",
+     "ipa": "/ˈfɑloʊ‿wɪt/",
+     "noteJa": "母音で終わる follow の後ろに円唇の /w/ が滑り込み、it とつながって「フォロウイット」ではなく「フォロウィット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "text": "One cup of hot soup later, the tent was finally up.",
+   "translationJa": "温かいスープを 1 杯飲んだころには、テントがようやく立ちました。",
+   "chunks": [
+    "One cup of hot soup later,",
+    "the tent was finally up."
+   ],
+   "linking": [
+    {
+     "span": "One cup",
+     "type": "assimilation",
+     "ipa": "/wʌŋ kʌp/",
+     "noteJa": "One の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「ワンカップ」ではなく「ワンガップ」に近く鼻に抜けるように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "text": "We cooked ten pieces of chicken and some corn, and everything tasted great.",
+   "translationJa": "鶏肉を 10 切れとトウモロコシを焼きましたが、どれもとてもおいしかったです。",
+   "chunks": [
+    "We cooked ten pieces of chicken",
+    "and some corn,",
+    "and everything tasted great."
+   ],
+   "linking": [
+    {
+     "span": "ten pieces",
+     "type": "assimilation",
+     "ipa": "/tɛm ˈpisɪz/",
+     "noteJa": "ten の語尾の /n/ が次の両唇音 /p/ に引きずられて /m/ に変わり、「テンピーシズ」ではなく「テムピーシズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "text": "It got cold at night, so we sat by the fire and drank warm tea.",
+   "translationJa": "夜は冷え込んだので、焚き火のそばに座って温かいお茶を飲みました。",
+   "chunks": [
+    "It got cold at night,",
+    "so we sat by the fire",
+    "and drank warm tea."
+   ],
+   "linking": [
+    {
+     "span": "and drank",
+     "type": "weak-form",
+     "ipa": "/ən dræŋk/",
+     "noteJa": "and が弱化して /ən/ になり、「アンドドランク」ではなく「アンドランク」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "speaker": "narrator",
+   "text": "The next morning we got up at six and watched the sun come up.",
+   "translationJa": "翌朝は 6 時に起きて、日の出を見ました。",
+   "chunks": [
+    "The next morning we got up at six",
+    "and watched the sun come up."
+   ],
+   "linking": [
+    {
+     "span": "sun come",
+     "type": "assimilation",
+     "ipa": "/sʌŋ kʌm/",
+     "noteJa": "sun の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「サンカム」ではなく「サンガム」に近く鼻に抜けるように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "speaker": "narrator",
+   "text": "We ate a quick breakfast, packed the car, and drove home before lunch.",
+   "translationJa": "簡単な朝食を食べて車に荷物を積み、昼前には家に帰りました。",
+   "chunks": [
+    "We ate a quick breakfast,",
+    "packed the car,",
+    "and drove home before lunch."
+   ],
+   "linking": [
+    {
+     "span": "ate a",
+     "type": "flapping",
+     "ipa": "/eɪ‿ɾə/",
+     "noteJa": "ate の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「エイトア」ではなく「エイラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "speaker": "narrator",
+   "text": "It was a lot of work, but I would be happy to go again next year.",
+   "translationJa": "大変でしたが、来年もまたぜひ行きたいです。",
+   "chunks": [
+    "It was a lot of work,",
+    "but I would be happy",
+    "to go again next year."
+   ],
+   "linking": [
+    {
+     "span": "would be",
+     "type": "assimilation",
+     "ipa": "/wʊb bi/",
+     "noteJa": "would の語尾の /d/ が次の両唇音 /b/ の影響で /b/ になり、「ウッドビー」ではなく「ウッビー」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}
