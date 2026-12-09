@@ -6,7 +6,7 @@
  "level": "intermediate",
  "category": "post-office",
  "audio": "audio.m4a",
- "durationSec": 43.599,
+ "durationSec": 43.957,
  "speakerNames": {
   "female": "Clerk",
   "male": "Daniel"
@@ -18,7 +18,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-09T02:31:32Z",
+ "generatedAtUtc": "2026-12-09T02:36:34Z",
  "sentences": [
   {
    "index": 0,
@@ -94,9 +94,9 @@
    "linking": [
     {
      "span": "like to",
-     "type": "linking",
-     "ipa": "/laɪk‿tə/",
-     "noteJa": "like の語尾の /k/ が弱形の to (/tə/) につながって、「ライクトゥー」ではなく「ライクタ」のように軽く聞こえます。"
+     "type": "weak-form",
+     "ipa": "/laɪk tə/",
+     "noteJa": "to が弱形になって /tə/ になり、「ライクトゥー」ではなく「ライクタ」のように軽く聞こえます。"
     }
    ]
   },
@@ -192,7 +192,7 @@
      "span": "in Canada",
      "type": "assimilation",
      "ipa": "/ɪŋ ˈkænədə/",
-     "noteJa": "in の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「インキャナダ」ではなく鼻に抜ける「イングキャナダ」に近く聞こえます。"
+     "noteJa": "in の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「イングキャナダ」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
     }
    ]
   },
@@ -295,9 +295,9 @@
    "linking": [
     {
      "span": "weigh it",
-     "type": "linking",
-     "ipa": "/weɪ‿ɪt/",
-     "noteJa": "weigh の語尾の母音と it がつながって、「ウェイ イット」ではなく「ウェイット」のように一息で聞こえます。"
+     "type": "intrusion",
+     "ipa": "/weɪ‿j‿ɪt/",
+     "noteJa": "母音で終わる weigh の後ろに軽い /j/ が滑り込み、it とつながって「ウェイ イット」ではなく「ウェイヤイット」のように聞こえます。"
     },
     {
      "span": "would be",
@@ -504,7 +504,7 @@
      "span": "can get",
      "type": "assimilation",
      "ipa": "/kəŋ ɡɛt/",
-     "noteJa": "can の語尾の /n/ が次の軟口蓋音 /ɡ/ に合わせて /ŋ/ に変わり、「キャンゲット」ではなく鼻に抜ける「カンゲット」に近く聞こえます。"
+     "noteJa": "can の語尾の /n/ が次の軟口蓋音 /ɡ/ に合わせて /ŋ/ に変わり、「カンゲット」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
     },
     {
      "span": "fill out",
@@ -629,24 +629,24 @@
    "index": 6,
    "speaker": "female",
    "startSec": 24.458,
-   "endSec": 29.003,
-   "text": "Please write it in English, and print your name in case the label gets wet.",
-   "translationJa": "英語でご記入のうえ、ラベルが濡れた場合に備えて名前は楷書で書いてください。",
+   "endSec": 29.321,
+   "text": "Please write it in English, and print your name clearly so it is easy to read.",
+   "translationJa": "英語でご記入のうえ、読みやすいように名前はブロック体 (活字体) でお書きください。",
    "chunks": [
     {
      "text": "Please write it in English,",
      "startSec": 24.458,
-     "endSec": 25.518
+     "endSec": 25.558
     },
     {
-     "text": "and print your name",
-     "startSec": 25.878,
-     "endSec": 26.658
+     "text": "and print your name clearly",
+     "startSec": 25.898,
+     "endSec": 26.998
     },
     {
-     "text": "in case the label gets wet.",
-     "startSec": 26.658,
-     "endSec": 28.118
+     "text": "so it is easy to read.",
+     "startSec": 26.998,
+     "endSec": 28.418
     }
    ],
    "words": [
@@ -658,72 +658,77 @@
     {
      "text": "write",
      "startSec": 24.658,
-     "endSec": 24.858
+     "endSec": 24.878
     },
     {
      "text": "it",
-     "startSec": 24.858,
-     "endSec": 25.038
+     "startSec": 24.878,
+     "endSec": 25.058
     },
     {
      "text": "in",
-     "startSec": 25.038,
-     "endSec": 25.158
+     "startSec": 25.058,
+     "endSec": 25.178
     },
     {
      "text": "English,",
-     "startSec": 25.158,
-     "endSec": 25.518
+     "startSec": 25.178,
+     "endSec": 25.558
     },
     {
      "text": "and",
-     "startSec": 25.878,
-     "endSec": 26.038
+     "startSec": 25.898,
+     "endSec": 26.058
     },
     {
      "text": "print",
-     "startSec": 26.038,
+     "startSec": 26.058,
      "endSec": 26.258
     },
     {
      "text": "your",
      "startSec": 26.258,
-     "endSec": 26.438
+     "endSec": 26.458
     },
     {
      "text": "name",
-     "startSec": 26.438,
-     "endSec": 26.658
+     "startSec": 26.458,
+     "endSec": 26.638
     },
     {
-     "text": "in",
-     "startSec": 26.658,
-     "endSec": 26.818
+     "text": "clearly",
+     "startSec": 26.638,
+     "endSec": 26.998
     },
     {
-     "text": "case",
-     "startSec": 26.818,
-     "endSec": 27.038
+     "text": "so",
+     "startSec": 26.998,
+     "endSec": 27.498
     },
     {
-     "text": "the",
-     "startSec": 27.038,
-     "endSec": 27.278
+     "text": "it",
+     "startSec": 27.498,
+     "endSec": 27.638
     },
     {
-     "text": "label",
-     "startSec": 27.278,
-     "endSec": 27.478
+     "text": "is",
+     "startSec": 27.638,
+     "endSec": 27.758
     },
     {
-     "text": "gets",
-     "startSec": 27.478,
-     "endSec": 27.818
+     "text": "easy",
+     "startSec": 27.758,
+     "endSec": 27.958
     },
     {
-     "text": "wet.",
-     "startSec": 27.818,
-     "endSec": 28.118
+     "text": "to",
+     "startSec": 27.958,
+     "endSec": 28.238
+    },
+    {
+     "text": "read.",
+     "startSec": 28.238,
+     "endSec": 28.418
     }
    ],
    "linking": [
@@ -731,115 +736,115 @@
      "span": "and print",
      "type": "assimilation",
      "ipa": "/əm prɪnt/",
-     "noteJa": "and の語尾の /n/ が次の両唇音 /p/ に合わせて /m/ に変わり、「アンドプリント」ではなく「アムプリント」のように聞こえます。"
+     "noteJa": "and の語尾の /d/ が落ち、残った /n/ が次の両唇音 /p/ に合わせて /m/ に変わり、「アンドプリント」ではなく「アムプリント」のように聞こえます。"
     },
     {
-     "span": "in case",
-     "type": "assimilation",
-     "ipa": "/ɪŋ keɪs/",
-     "noteJa": "in の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「インケース」ではなく鼻に抜ける「イングケース」に近く聞こえます。"
+     "span": "clearly so",
+     "type": "intrusion",
+     "ipa": "/ˈklɪrli‿j‿soʊ/",
+     "noteJa": "母音で終わる clearly の後ろに軽い /j/ が滑り込み、so とつながって、「クリアーリー ソー」ではなく「クリアーリーヤソー」のように聞こえます。"
     }
    ]
   },
   {
    "index": 7,
    "speaker": "male",
-   "startSec": 29.503,
-   "endSec": 33.927,
+   "startSec": 29.821,
+   "endSec": 34.245,
    "text": "Got it. When can my parents expect it, and where can I check the status?",
    "translationJa": "わかりました。いつ頃届きますか。それと、どこで配達状況を確認できますか。",
    "chunks": [
     {
      "text": "Got it.",
-     "startSec": 29.503,
-     "endSec": 29.863
+     "startSec": 29.821,
+     "endSec": 30.181
     },
     {
      "text": "When can my parents expect it,",
-     "startSec": 30.123,
-     "endSec": 31.543
+     "startSec": 30.441,
+     "endSec": 31.861
     },
     {
      "text": "and where can I check the status?",
-     "startSec": 31.543,
-     "endSec": 32.903
+     "startSec": 31.861,
+     "endSec": 33.221
     }
    ],
    "words": [
     {
      "text": "Got",
-     "startSec": 29.503,
-     "endSec": 29.703
+     "startSec": 29.821,
+     "endSec": 30.021
     },
     {
      "text": "it.",
-     "startSec": 29.703,
-     "endSec": 29.863
+     "startSec": 30.021,
+     "endSec": 30.181
     },
     {
      "text": "When",
-     "startSec": 30.123,
-     "endSec": 30.243
+     "startSec": 30.441,
+     "endSec": 30.561
     },
     {
      "text": "can",
-     "startSec": 30.243,
-     "endSec": 30.423
+     "startSec": 30.561,
+     "endSec": 30.741
     },
     {
      "text": "my",
-     "startSec": 30.423,
-     "endSec": 30.563
+     "startSec": 30.741,
+     "endSec": 30.881
     },
     {
      "text": "parents",
-     "startSec": 30.563,
-     "endSec": 30.863
+     "startSec": 30.881,
+     "endSec": 31.181
     },
     {
      "text": "expect",
-     "startSec": 30.863,
-     "endSec": 31.163
+     "startSec": 31.181,
+     "endSec": 31.481
     },
     {
      "text": "it,",
-     "startSec": 31.163,
-     "endSec": 31.543
+     "startSec": 31.481,
+     "endSec": 31.861
     },
     {
      "text": "and",
-     "startSec": 31.543,
-     "endSec": 31.863
+     "startSec": 31.861,
+     "endSec": 32.181
     },
     {
      "text": "where",
-     "startSec": 31.863,
-     "endSec": 32.003
+     "startSec": 32.181,
+     "endSec": 32.321
     },
     {
      "text": "can",
-     "startSec": 32.003,
-     "endSec": 32.163
+     "startSec": 32.321,
+     "endSec": 32.481
     },
     {
      "text": "I",
-     "startSec": 32.163,
-     "endSec": 32.283
+     "startSec": 32.481,
+     "endSec": 32.601
     },
     {
      "text": "check",
-     "startSec": 32.283,
-     "endSec": 32.443
+     "startSec": 32.601,
+     "endSec": 32.761
     },
     {
      "text": "the",
-     "startSec": 32.443,
-     "endSec": 32.603
+     "startSec": 32.761,
+     "endSec": 32.921
     },
     {
      "text": "status?",
-     "startSec": 32.603,
-     "endSec": 32.903
+     "startSec": 32.921,
+     "endSec": 33.221
     }
    ],
    "linking": [
@@ -860,105 +865,105 @@
   {
    "index": 8,
    "speaker": "female",
-   "startSec": 34.427,
-   "endSec": 38.963,
-   "text": "It would be there by Friday. You can check online with that number anytime.",
-   "translationJa": "金曜日までには届きますよ。その番号でいつでもオンラインから確認できます。",
+   "startSec": 34.745,
+   "endSec": 39.321,
+   "text": "It should be there by Friday. You can check online with that number anytime.",
+   "translationJa": "金曜日には届くはずです。その番号でいつでもオンラインから確認できます。",
    "chunks": [
     {
-     "text": "It would be there by Friday.",
-     "startSec": 34.427,
-     "endSec": 35.687
+     "text": "It should be there by Friday.",
+     "startSec": 34.745,
+     "endSec": 36.045
     },
     {
      "text": "You can check online",
-     "startSec": 36.227,
-     "endSec": 37.027
+     "startSec": 36.585,
+     "endSec": 37.365
     },
     {
      "text": "with that number anytime.",
-     "startSec": 37.027,
-     "endSec": 38.267
+     "startSec": 37.365,
+     "endSec": 38.645
     }
    ],
    "words": [
     {
      "text": "It",
-     "startSec": 34.427,
-     "endSec": 34.547
+     "startSec": 34.745,
+     "endSec": 34.865
     },
     {
-     "text": "would",
-     "startSec": 34.547,
-     "endSec": 34.667
+     "text": "should",
+     "startSec": 34.865,
+     "endSec": 35.045
     },
     {
      "text": "be",
-     "startSec": 34.667,
-     "endSec": 34.847
+     "startSec": 35.045,
+     "endSec": 35.225
     },
     {
      "text": "there",
-     "startSec": 34.847,
-     "endSec": 35.047
+     "startSec": 35.225,
+     "endSec": 35.405
     },
     {
      "text": "by",
-     "startSec": 35.047,
-     "endSec": 35.207
+     "startSec": 35.405,
+     "endSec": 35.585
     },
     {
      "text": "Friday.",
-     "startSec": 35.207,
-     "endSec": 35.687
+     "startSec": 35.585,
+     "endSec": 36.045
     },
     {
      "text": "You",
-     "startSec": 36.227,
-     "endSec": 36.347
+     "startSec": 36.585,
+     "endSec": 36.705
     },
     {
      "text": "can",
-     "startSec": 36.347,
-     "endSec": 36.487
+     "startSec": 36.705,
+     "endSec": 36.845
     },
     {
      "text": "check",
-     "startSec": 36.487,
-     "endSec": 36.687
+     "startSec": 36.845,
+     "endSec": 37.045
     },
     {
      "text": "online",
-     "startSec": 36.687,
-     "endSec": 37.027
+     "startSec": 37.045,
+     "endSec": 37.365
     },
     {
      "text": "with",
-     "startSec": 37.027,
-     "endSec": 37.347
+     "startSec": 37.365,
+     "endSec": 37.725
     },
     {
      "text": "that",
-     "startSec": 37.347,
-     "endSec": 37.547
+     "startSec": 37.725,
+     "endSec": 37.905
     },
     {
      "text": "number",
-     "startSec": 37.547,
-     "endSec": 37.827
+     "startSec": 37.905,
+     "endSec": 38.185
     },
     {
      "text": "anytime.",
-     "startSec": 37.827,
-     "endSec": 38.267
+     "startSec": 38.185,
+     "endSec": 38.645
     }
    ],
    "linking": [
     {
-     "span": "would be",
+     "span": "should be",
      "type": "assimilation",
-     "ipa": "/wʊb bi/",
-     "noteJa": "would の語尾の /d/ が次の /b/ に引きずられて /b/ になり、「ウッドビー」ではなく「ウッビー」のように聞こえます。"
+     "ipa": "/ʃʊb bi/",
+     "noteJa": "should の語尾の /d/ が次の両唇音 /b/ の影響で /b/ になり、「シュッドビー」ではなく「シュッビー」のように聞こえます。"
     },
     {
      "span": "check online",
@@ -971,97 +976,97 @@
   {
    "index": 9,
    "speaker": "male",
-   "startSec": 39.463,
-   "endSec": 43.599,
+   "startSec": 39.821,
+   "endSec": 43.957,
    "text": "Great. Then I can call my parents on Monday to see if it arrived.",
    "translationJa": "わかりました。では月曜日に両親へ電話して、届いたか確認します。",
    "chunks": [
     {
      "text": "Great.",
-     "startSec": 39.463,
-     "endSec": 39.723
+     "startSec": 39.821,
+     "endSec": 40.081
     },
     {
      "text": "Then I can call my parents on Monday",
-     "startSec": 40.103,
-     "endSec": 41.583
+     "startSec": 40.461,
+     "endSec": 41.941
     },
     {
      "text": "to see if it arrived.",
-     "startSec": 41.583,
-     "endSec": 42.643
+     "startSec": 41.941,
+     "endSec": 43.001
     }
    ],
    "words": [
     {
      "text": "Great.",
-     "startSec": 39.463,
-     "endSec": 39.723
+     "startSec": 39.821,
+     "endSec": 40.081
     },
     {
      "text": "Then",
-     "startSec": 40.103,
-     "endSec": 40.203
+     "startSec": 40.461,
+     "endSec": 40.561
     },
     {
      "text": "I",
-     "startSec": 40.203,
-     "endSec": 40.303
+     "startSec": 40.561,
+     "endSec": 40.661
     },
     {
      "text": "can",
-     "startSec": 40.303,
-     "endSec": 40.423
+     "startSec": 40.661,
+     "endSec": 40.781
     },
     {
      "text": "call",
-     "startSec": 40.423,
-     "endSec": 40.643
+     "startSec": 40.781,
+     "endSec": 41.001
     },
     {
      "text": "my",
-     "startSec": 40.643,
-     "endSec": 40.823
+     "startSec": 41.001,
+     "endSec": 41.181
     },
     {
      "text": "parents",
-     "startSec": 40.823,
-     "endSec": 41.143
+     "startSec": 41.181,
+     "endSec": 41.501
     },
     {
      "text": "on",
-     "startSec": 41.143,
-     "endSec": 41.383
+     "startSec": 41.501,
+     "endSec": 41.741
     },
     {
      "text": "Monday",
-     "startSec": 41.383,
-     "endSec": 41.583
+     "startSec": 41.741,
+     "endSec": 41.941
     },
     {
      "text": "to",
-     "startSec": 41.583,
-     "endSec": 41.963
+     "startSec": 41.941,
+     "endSec": 42.321
     },
     {
      "text": "see",
-     "startSec": 41.963,
-     "endSec": 42.143
+     "startSec": 42.321,
+     "endSec": 42.501
     },
     {
      "text": "if",
-     "startSec": 42.143,
-     "endSec": 42.283
+     "startSec": 42.501,
+     "endSec": 42.641
     },
     {
      "text": "it",
-     "startSec": 42.283,
-     "endSec": 42.363
+     "startSec": 42.641,
+     "endSec": 42.721
     },
     {
      "text": "arrived.",
-     "startSec": 42.363,
-     "endSec": 42.643
+     "startSec": 42.721,
+     "endSec": 43.001
     }
    ],
    "linking": [
@@ -1069,7 +1074,7 @@
      "span": "can call",
      "type": "assimilation",
      "ipa": "/kəŋ kɔl/",
-     "noteJa": "can の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「キャンコール」ではなく鼻に抜ける「カンコール」に近く聞こえます。"
+     "noteJa": "can の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「カンコール」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
     },
     {
      "span": "on Monday",

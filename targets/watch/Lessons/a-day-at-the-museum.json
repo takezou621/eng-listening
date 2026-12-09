@@ -17,7 +17,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-09T02:12:51Z",
+ "generatedAtUtc": "2026-12-09T02:36:52Z",
  "sentences": [
   {
    "index": 0,
@@ -344,9 +344,9 @@
    "linking": [
     {
      "span": "bought a",
-     "type": "linking",
-     "ipa": "/bɔt‿ə/",
-     "noteJa": "bought の語尾の /t/ が次の a につながって、「ボート ア」ではなく「ボータ」のように聞こえます。"
+     "type": "flapping",
+     "ipa": "/bɔ‿ɾə/",
+     "noteJa": "bought の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「ボート ア」ではなく「ボーラ」のように一息で聞こえます。"
     },
     {
      "span": "Go up",
@@ -457,7 +457,7 @@
     {
      "span": "walked slowly",
      "type": "elision",
-     "ipa": "/wɔks ˈsloʊli/",
+     "ipa": "/wɔk ˈsloʊli/",
      "noteJa": "walked の語尾の /t/ が次の子音 /s/ の前で落ち、「ウォークト スロウリー」ではなく「ウォークスロウリー」のように聞こえます。"
     }
    ]
@@ -793,10 +793,10 @@
      "noteJa": "so の母音 /oʊ/ の後ろに /w/ が挟まって I につながり、「ソー アイ」ではなく「ソウワイ」のように聞こえます。"
     },
     {
-     "span": "went out",
-     "type": "linking",
-     "ipa": "/wɛnt‿aʊt/",
-     "noteJa": "went の語尾の /t/ が次の out につながって、「ウェント アウト」ではなく「ウェンタウト」のように聞こえます。"
+     "span": "for a",
+     "type": "weak-form",
+     "ipa": "/fər‿ə/",
+     "noteJa": "for が弱形の /fər/ になり、次の a とつながって「フォー ア」ではなく「ファラ」のように軽く聞こえます。"
     }
    ]
   },
@@ -1107,8 +1107,8 @@
     {
      "span": "see it",
      "type": "intrusion",
-     "ipa": "/si‿j‿ɪt/",
-     "noteJa": "see の母音 /iː/ から it の母音へ移る際に /j/ が挟まり、「シー イット」ではなく「シィイット」のようにつながります。"
+     "ipa": "/siː‿j‿ɪt/",
+     "noteJa": "see の母音 /iː/ から it の母音へ移る際に /j/ が挟まり、「シー イット」ではなく「シーヤイット」のようにつながります。"
     }
    ]
   },
@@ -1229,7 +1229,7 @@
    "startSec": 51.152,
    "endSec": 55.439,
    "text": "On the train home I thought about the trip, and I knew I would go again.",
-   "translationJa": "帰りの電車の中で一日のことを思い返し、また来たいと思いました。",
+   "translationJa": "帰りの電車でこの一日のことを振り返り、きっとまた来ようと思いました。",
    "chunks": [
     {
      "text": "On the train home",
@@ -1332,9 +1332,9 @@
    "linking": [
     {
      "span": "thought about",
-     "type": "linking",
-     "ipa": "/θɔt‿əˈbaʊt/",
-     "noteJa": "thought の語尾の /t/ が次の about につながって、「ソート アバウト」ではなく「ソータバウト」のように聞こえます。"
+     "type": "flapping",
+     "ipa": "/θɔ‿ɾəˈbaʊt/",
+     "noteJa": "thought の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「ソート アバウト」ではなく「ソーラバウト」のように一息で聞こえます。"
     },
     {
      "span": "go again",

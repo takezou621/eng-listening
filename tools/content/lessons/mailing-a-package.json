@@ -23,9 +23,9 @@
    "linking": [
     {
      "span": "like to",
-     "type": "linking",
-     "ipa": "/laɪk‿tə/",
-     "noteJa": "like の語尾の /k/ が弱形の to (/tə/) につながって、「ライクトゥー」ではなく「ライクタ」のように軽く聞こえます。"
+     "type": "weak-form",
+     "ipa": "/laɪk tə/",
+     "noteJa": "to が弱形になって /tə/ になり、「ライクトゥー」ではなく「ライクタ」のように軽く聞こえます。"
     }
    ]
   },
@@ -50,7 +50,7 @@
      "span": "in Canada",
      "type": "assimilation",
      "ipa": "/ɪŋ ˈkænədə/",
-     "noteJa": "in の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「インキャナダ」ではなく鼻に抜ける「イングキャナダ」に近く聞こえます。"
+     "noteJa": "in の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「イングキャナダ」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
     }
    ]
   },
@@ -68,9 +68,9 @@
    "linking": [
     {
      "span": "weigh it",
-     "type": "linking",
-     "ipa": "/weɪ‿ɪt/",
-     "noteJa": "weigh の語尾の母音と it がつながって、「ウェイ イット」ではなく「ウェイット」のように一息で聞こえます。"
+     "type": "intrusion",
+     "ipa": "/weɪ‿j‿ɪt/",
+     "noteJa": "母音で終わる weigh の後ろに軽い /j/ が滑り込み、it とつながって「ウェイ イット」ではなく「ウェイヤイット」のように聞こえます。"
     },
     {
      "span": "would be",
@@ -120,7 +120,7 @@
      "span": "can get",
      "type": "assimilation",
      "ipa": "/kəŋ ɡɛt/",
-     "noteJa": "can の語尾の /n/ が次の軟口蓋音 /ɡ/ に合わせて /ŋ/ に変わり、「キャンゲット」ではなく鼻に抜ける「カンゲット」に近く聞こえます。"
+     "noteJa": "can の語尾の /n/ が次の軟口蓋音 /ɡ/ に合わせて /ŋ/ に変わり、「カンゲット」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
     },
     {
      "span": "fill out",
@@ -158,25 +158,25 @@
   {
    "index": 7,
    "speaker": "female",
-   "text": "Please write it in English, and print your name in case the label gets wet.",
-   "translationJa": "英語でご記入のうえ、ラベルが濡れた場合に備えて名前は楷書で書いてください。",
+   "text": "Please write it in English, and print your name clearly so it is easy to read.",
+   "translationJa": "英語でご記入のうえ、読みやすいように名前はブロック体 (活字体) でお書きください。",
    "chunks": [
     "Please write it in English,",
-    "and print your name",
-    "in case the label gets wet."
+    "and print your name clearly",
+    "so it is easy to read."
    ],
    "linking": [
     {
      "span": "and print",
      "type": "assimilation",
      "ipa": "/əm prɪnt/",
-     "noteJa": "and の語尾の /n/ が次の両唇音 /p/ に合わせて /m/ に変わり、「アンドプリント」ではなく「アムプリント」のように聞こえます。"
+     "noteJa": "and の語尾の /d/ が落ち、残った /n/ が次の両唇音 /p/ に合わせて /m/ に変わり、「アンドプリント」ではなく「アムプリント」のように聞こえます。"
     },
     {
-     "span": "in case",
-     "type": "assimilation",
-     "ipa": "/ɪŋ keɪs/",
-     "noteJa": "in の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「インケース」ではなく鼻に抜ける「イングケース」に近く聞こえます。"
+     "span": "clearly so",
+     "type": "intrusion",
+     "ipa": "/ˈklɪrli‿j‿soʊ/",
+     "noteJa": "母音で終わる clearly の後ろに軽い /j/ が滑り込み、so とつながって、「クリアーリー ソー」ではなく「クリアーリーヤソー」のように聞こえます。"
     }
    ]
   },
@@ -208,19 +208,19 @@
   {
    "index": 9,
    "speaker": "female",
-   "text": "It would be there by Friday. You can check online with that number anytime.",
-   "translationJa": "金曜日までには届きますよ。その番号でいつでもオンラインから確認できます。",
+   "text": "It should be there by Friday. You can check online with that number anytime.",
+   "translationJa": "金曜日には届くはずです。その番号でいつでもオンラインから確認できます。",
    "chunks": [
-    "It would be there by Friday.",
+    "It should be there by Friday.",
     "You can check online",
     "with that number anytime."
    ],
    "linking": [
     {
-     "span": "would be",
+     "span": "should be",
      "type": "assimilation",
-     "ipa": "/wʊb bi/",
-     "noteJa": "would の語尾の /d/ が次の /b/ に引きずられて /b/ になり、「ウッドビー」ではなく「ウッビー」のように聞こえます。"
+     "ipa": "/ʃʊb bi/",
+     "noteJa": "should の語尾の /d/ が次の両唇音 /b/ の影響で /b/ になり、「シュッドビー」ではなく「シュッビー」のように聞こえます。"
     },
     {
      "span": "check online",
@@ -245,7 +245,7 @@
      "span": "can call",
      "type": "assimilation",
      "ipa": "/kəŋ kɔl/",
-     "noteJa": "can の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「キャンコール」ではなく鼻に抜ける「カンコール」に近く聞こえます。"
+     "noteJa": "can の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「カンコール」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
     },
     {
      "span": "on Monday",

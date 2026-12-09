@@ -18,7 +18,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-09T02:31:27Z",
+ "generatedAtUtc": "2026-12-09T02:36:40Z",
  "sentences": [
   {
    "index": 0,
@@ -86,7 +86,7 @@
      "span": "Good morning",
      "type": "assimilation",
      "ipa": "/ɡʊb ˈmɔrnɪŋ/",
-     "noteJa": "good の語尾の /d/ が次の /m/ (両唇音) に引きずられて /b/ に変わり、「グッドモーニング」ではなく「グッブモーニング」のように聞こえます。"
+     "noteJa": "Good の語尾の /n/ が次の軟口蓋音 /k/ (または /ɡ/) に合わせて /ŋ/ に変わり、「グッブモーニング」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
     }
    ]
   },
@@ -207,7 +207,7 @@
    "startSec": 7.522,
    "endSec": 11.107,
    "text": "That sounds hard. Do you have a fever or a cough as well?",
-   "translationJa": "つらいですね。熱はありますか。それとも咳も出ていますか。",
+   "translationJa": "それはおつらいですね。熱や咳もありますか。",
    "chunks": [
     {
      "text": "That sounds hard.",
@@ -402,9 +402,9 @@
     },
     {
      "span": "it is",
-     "type": "linking",
-     "ipa": "/ɪt‿ɪz/",
-     "noteJa": "it の語尾の /t/ が次の is につながって、「イット イズ」ではなく「ィティズ」のように一息で聞こえます。"
+     "type": "flapping",
+     "ipa": "/ɪ‿ɾɪz/",
+     "noteJa": "it の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「イット イズ」ではなく「イリズ」のように一息で聞こえます。"
     }
    ]
   },
@@ -715,7 +715,7 @@
      "span": "one cup",
      "type": "assimilation",
      "ipa": "/wʌŋ kʌp/",
-     "noteJa": "one の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「ワンカップ」の「ン」が、舌を奥につけた鼻に抜ける音になります。"
+     "noteJa": "one の語尾の /n/ が次の軟口蓋音 /k/ (または /ɡ/) に合わせて /ŋ/ に変わり、「ン」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
     },
     {
      "span": "times a",
@@ -1043,7 +1043,7 @@
      "span": "in case",
      "type": "assimilation",
      "ipa": "/ɪŋ keɪs/",
-     "noteJa": "in の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「イン ケイス」の「ン」が鼻に抜けるように聞こえます。"
+     "noteJa": "in の語尾の /n/ が次の軟口蓋音 /k/ (または /ɡ/) に合わせて /ŋ/ に変わり、「ン」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
     }
    ]
   },
@@ -1242,15 +1242,15 @@
    "linking": [
     {
      "span": "Thank you",
-     "type": "palatalization",
-     "ipa": "/θæŋktʃu/",
-     "noteJa": "thank の /k/ と you の /j/ が混ざって「チェ」の音になり、「サンキュー」よりも「サンキチュー」に近く聞こえます。"
+     "type": "linking",
+     "ipa": "/θæŋk‿ju/",
+     "noteJa": "thank の語尾の /k/ が次の you につながって、「サンク ユー」ではなく「サンキュー」と一語のように聞こえます。"
     },
     {
      "span": "can get",
      "type": "assimilation",
      "ipa": "/kəŋ ɡɛt/",
-     "noteJa": "can の語尾の /n/ が次の軟口蓋音 /ɡ/ に合わせて /ŋ/ に変わり、「キャン ゲット」ではなく鼻に抜ける「カンゲット」のように聞こえます。"
+     "noteJa": "can の語尾の /n/ が次の軟口蓋音 /ɡ/ に合わせて /ŋ/ に変わり、「カンゲット」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
     }
    ]
   }

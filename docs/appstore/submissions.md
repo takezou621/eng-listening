@@ -10,14 +10,14 @@
   - 根拠 (2026-12-09 実測・本版前の全 21 レッスン / 218 文 / 注釈 263 件): assimilation は **3 本・15 件** (cafe-ordering 2 / gym-signup 5 / seeing-a-doctor 8) で 8 種中最薄、intrusion は **6 本・18 件**で次点。
   - 新規レッスン 4 本を既存パイプライン (Google Cloud TTS Neural2 / `configHash = 1b1725b9a69efe25` 不変) で生成し、iPhone 登録表 (`src/features/lesson/registry.ts`) と Apple Watch 同梱資産 (`targets/watch/Lessons/` 50 ファイル、`targets/watch/LocalPlayback.swift` の `orderedIds`) を全 25 本へ更新した。台本は Gemini を使わずセッション内で執筆し、`generate_scripts.py` の `validate_script` (focus `{type, minCount}` を含む) で検証した。
     - `at-the-pharmacy` (会話・初級・薬局): 同化 10 件 (注釈計 21)
-    - `mailing-a-package` (会話・中級・郵便局): 同化 11 件 (注釈計 19)
+    - `mailing-a-package` (会話・中級・郵便局): 同化 10 件 (注釈計 19)
     - `my-first-camping-trip` (モノローグ・初級・キャンプ): 同化 9 件 (注釈計 16)
     - `a-day-at-the-museum` (モノローグ・初級・美術館): 侵入 11 件 (注釈計 22)
   - 音変化タイプ別の母数 (前後・全レッスン 21 → 25 本 / 218 → 266 文 / 注釈 263 → 341 件):
-    - `assimilation` (同化): **3 → 6 レッスン** / **15 → 45 注釈** (+30: 新規 4 本の合計)。焦点特化レッスン (focus 付き) は **1 → 4 本** (seeing-a-doctor に 3 本追加)。
-    - `intrusion` (侵入): **6 → 8 レッスン** / **18 → 30 注釈** (+12: `a-day-at-the-museum` 11 + `my-first-camping-trip` 1)。焦点特化レッスンは **1 → 2 本**。
-    - 参考: palatalization 8 → 9 本 / 19 → 20 件、elision 10 → 13 本 / 22 → 25 件、weak-form 7 → 10 本 / 27 → 32 件、flapping 13 → 16 本 / 30 → 35 件、linking 21 → 25 本 / 110 → 133 件、reduction 12 本 / 22 件 (変更なし)。
-  - TTS 使用量 (`tools/content/usage/monthly-2026-12.json`): 2026-12 累計 **4,139 → 7,116 文字 / 75 → 123 リクエスト** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 0.79%)。内訳は新規 4 本の初回生成 2,977 文字 (`at-the-pharmacy` 728 / `mailing-a-package` 636 / `my-first-camping-trip` 860 / `a-day-at-the-museum` 753)。再生成は無し。`cafe-ordering` は既存ファイルを維持。
+    - `assimilation` (同化): **3 → 6 レッスン** / **15 → 44 注釈** (+29: 新規 4 本の合計 — `at-the-pharmacy` 10 + `mailing-a-package` 10 + `my-first-camping-trip` 9)。焦点特化レッスン (focus 付き) は **1 → 4 本** (seeing-a-doctor に加えて 3 本)。
+    - `intrusion` (侵入): **6 → 9 レッスン** / **18 → 32 注釈** (+14: `a-day-at-the-museum` 11 + `mailing-a-package` 2 + `my-first-camping-trip` 1)。焦点特化レッスンは **1 → 2 本** (`a-day-at-the-museum` を追加)。
+    - 参考: palatalization 8 本 / 19 件 (変更なし)、elision 10 → 13 本 / 22 → 25 件、weak-form 7 → 11 本 / 27 → 34 件、flapping 13 → 17 本 / 30 → 37 件、linking 21 → 25 本 / 110 → 128 件、reduction 12 本 / 22 件 (変更なし)。
+  - TTS 使用量 (`tools/content/usage/monthly-2026-12.json`): 2026-12 累計 **4,139 → 7,270 文字 / 75 → 125 リクエスト** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 0.81%)。内訳は新規 4 本の初回生成 2,977 文字 + レビュー対応による再生成 2 行 154 文字 (`at-the-pharmacy` 728 / `mailing-a-package` 790 / `my-first-camping-trip` 860 / `a-day-at-the-museum` 753)。`cafe-ordering` は既存ファイルを維持。
   - v1.25 (build 37) の承認・公開 (`2026-12-08T20:49:26Z` = `2026-12-09 05:49:26 JST`) を ASC API / iTunes Lookup で確認し、v1.25 節「承認・公開」へ転記した。
   - アプリバージョンを `src/config/appConfig.json` で `1.25 → 1.26` に更新。アプリ本体コード・権限・課金・計測イベント・画面構成の変更は無し (新規レッスンは既存プレイヤー画面をそのまま使用)。ストアの説明文・プロモーションテキスト・レビューノートは変更していない (非ゴール)。What's New (ja) のみ追加。
 
@@ -43,7 +43,7 @@
 
 ### 提出前ゲートの結果
 
-- **追加レッスンの音声・台本・アライメントの整合**: 新規 4 本とも `check_voice_consistency.py` GATE PASS (F0 偏差 ≤ 15% / 話速偏差 ≤ 25%。話速の中央値は 3.24〜3.51 w/s、再生成なしで初回 PASS)、`audit_word_timings.py` 新規 4 本とも 0 件 (全体 TOTAL 10 件は main の既存 10 件と同一・増分なし)、`configHash` は既存 21 本と同一 (`1b1725b9a69efe25`)。新規 4 本の全 78 注釈は `sentenceToPrompt` で全件 null なし (span が単語境界で一致・設問文に正解が残らない)。`zsh tools/watch-assets/sync_watch_assets.sh` で Watch 同期 50 ファイル (= 25 レッスン × 2)。iPhone カタログと Watch `orderedIds` の並びは同一。
+- **追加レッスンの音声・台本・アライメントの整合**: 新規 4 本とも `check_voice_consistency.py` GATE PASS (F0 偏差 ≤ 15% / 話速偏差 ≤ 25%。話速の中央値は 3.24〜3.51 w/s。初回生成で全行 PASS、レビュー対応で `mailing-a-package` の 2 行 (L07 / L09) を文修正のうえ再生成して PASS)、`audit_word_timings.py` 新規 4 本とも 0 件 (全体 TOTAL 10 件は main の既存 10 件と同一・増分なし)、`configHash` は既存 21 本と同一 (`1b1725b9a69efe25`)。新規 4 本の全 78 注釈は `sentenceToPrompt` で全件 null なし (span が単語境界で一致・設問文に正解が残らない)。`zsh tools/watch-assets/sync_watch_assets.sh` で Watch 同期 50 ファイル (= 25 レッスン × 2)。iPhone カタログと Watch `orderedIds` の並びは同一。
 - **Watch ターゲット表示名・同梱資産の確認 (最終バイナリ)** および **最終バイナリ `NS*UsageDescription` 監査** (`docs/operations.md` §1.2): ビルド・アーカイブ生成後に実バイナリを監査し、結果を申請記録 PR へ記入する。
 - **Light/Dark (W7)・iPhone Duo**: UI レイアウト・テーマ配色・画面構成の変更は無いため、v1.23 と同様に前版までの確認を踏襲 (ペイウォールのレッスン数表記は `LESSON_CATALOG.length` から自動反映)。
 - **設問確認 (W8)**: 初期診断 16 問の変更は無し (前版踏襲)。新規 4 レッスンから生成されるミニクイズ (`src/features/learning/lessonQuiz.ts`) は全 78 注釈の候補を `sentenceToPrompt`・`buildLessonQuiz`・`lessonQuizOptions` で全件検査し、設問文 (`prompt`) への正解漏洩 0 件・選択肢重複 0 件・正解位置の固定なし (4 択分散) を確認済み。
