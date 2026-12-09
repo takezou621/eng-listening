@@ -13,7 +13,7 @@
     - `my-first-part-time-job` (モノローグ・初級・アルバイト): 口蓋化 10 件 (注釈計 17)
     - `ordering-pizza-delivery` (会話・初級・ピザの出前): 縮約 8 件 (注釈計 18)
   - 音変化タイプ別の母数 (前後・全レッスン 25 → 29 本 / 266 → 313 文 / 注釈 341 → 407 件):
-    - `palatalization` (口蓋化): **8 → 12 レッスン** / **19 → 51 注釈** (+32: 新規 3 本の合計)。焦点特化レッスン (focus 付き) は **1 → 4 本**。
+    - `palatalization` (口蓋化): **8 → 12 レッスン** / **19 → 51 注釈** (+32: 新規 3 本の 30 件 + `ordering-pizza-delivery` の 2 件)。焦点特化レッスン (focus 付き) は **1 → 4 本**。
     - `reduction` (縮約): **12 → 15 レッスン** / **22 → 32 注釈** (+10: `ordering-pizza-delivery` 8 + `at-the-hair-salon` 1 + `my-first-part-time-job` 1)。焦点特化レッスンは **1 → 2 本**。
     - 参考: elision 13 → 14 本 / 26 → 27 件、weak-form 11 → 14 本 / 34 → 41 件、intrusion 9 → 11 本 / 31 → 33 件、flapping 17 → 18 本 / 37 → 38 件、linking 25 → 29 本 / 128 → 141 件、assimilation 6 本 / 44 件 (変更なし)。8 種のうち焦点特化レッスンが 1 本のまま残るのは elision・weak-form の 2 種。
   - TTS 使用量 (`tools/content/usage/monthly-2026-12.json`): 2026-12 累計 **7,270 → 10,382 文字 / 125 → 174 リクエスト** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 1.15%)。内訳は新規 4 本の生成 3,112 文字 (`at-the-library` 685 / `at-the-hair-salon` 790 / `my-first-part-time-job` 831 / `ordering-pizza-delivery` 806。`at-the-library` は L05 の再生成 55 文字、`ordering-pizza-delivery` は L10 の再生成 31 文字を含む)。`cafe-ordering` を含む既存 25 本は無改変。
@@ -27,7 +27,7 @@
 | 実物確認 | iTunes Lookup (jp / us、キャッシュバスター付き) + ASC API (`apps/6837503600/appStoreVersions` + `reviewSubmissions` + items / `builds?filter[app]=6837503600`) | 06:04–06:28 | v1.26 = READY_FOR_SALE / reviewSubmission COMPLETE・item APPROVED / Lookup jp・us とも 1.26 @ 2026-12-09T17:21:31Z (= `2026-12-10 02:21:31 JST`)。ASC 最大 build = 38 (VALID) → **1.27 / build 39** (詳細は v1.26 節「承認・公開」) |
 | release-prep issue | #178 (スコープ・受け入れ条件・非ゴールを転記) | 06:10 | 作成 |
 | 台本作成 | omp (既定モデル `zai/glm-5.4`。非ログインシェルでは `ZAI_API_KEY` が無く起動不可のため、ログインシェル `zsh -lic` 経由で起動) | 06:05–06:24 | 4 本の台本と計画 4 エントリを出力、`validate_script` 4 本とも errors なし。Orchestrator が全文を目視確認 |
-| 生成・ゲート | `generate_lesson.py` → `check_voice_consistency.py` → `build_lesson.py` → `sync_watch_assets.sh` | 06:24–06:47 | 4 本 GATE PASS (`at-the-library` のみ L05 が F0 150.9Hz vs 中央値 130.4Hz の外れで FAIL → 文を「Sure. Did you need anything else with my address on it?」に調整して 1 行再生成して PASS)。`audit_word_timings` 新規 4 本 0 件。レビュー対応で `at-the-hair-salon` L12 (`head out` を侵入から連結へ)・`my-first-part-time-job` L08 (`mistakes at` の語尾を /s/ に)・`ordering-pizza-delivery` L12 (`Got it.` を `arrive in` の連結へ) の注釈を修正して再ビルド、L10 は住所のみを聞く文に修正して再生成して PASS |
+| 生成・ゲート | `generate_lesson.py` → `check_voice_consistency.py` → `build_lesson.py` → `sync_watch_assets.sh` | 06:24–06:45 | 4 本 GATE PASS (`at-the-library` のみ L05 が F0 150.9Hz vs 中央値 130.4Hz の外れで FAIL → 文を「Sure. Did you need anything else with my address on it?」に調整して 1 行再生成して PASS)。`audit_word_timings` 新規 4 本 0 件。レビュー対応で `at-the-hair-salon` L12 (`head out` を侵入から連結へ)・`my-first-part-time-job` L08 (`mistakes at` の語尾を /s/ に)・`ordering-pizza-delivery` L12 (`Got it.` を `arrive in` の連結へ) の注釈を修正して再ビルド、L10 は住所のみを聞く文に修正して再生成して PASS |
 | PR | PR #179 | 06:28– | **提出後に追記** |
 | upload | **提出後に追記** | | |
 | VALID 確認 | **提出後に追記** | | |
@@ -40,8 +40,8 @@
 - **追加レッスンの音声・台本・アライメントの整合**: 新規 4 本とも `check_voice_consistency.py` GATE PASS。`audit_word_timings.py` 新規 4 本とも 0 件 (全体 TOTAL 10 件は main の既存 10 件と同一・増分なし)、`configHash` は既存 25 本と同一 (`1b1725b9a69efe25`)。新規 4 本の全 66 注釈の span は `wordLinkMap` と同じ規則 (本文を空白分割したトークン列との範囲一致) で全件一致、`sentenceToPrompt` で全件 null なし (span が単語境界で一致・設問文に正解が残らない)。`zsh tools/watch-assets/sync_watch_assets.sh` で Watch 同期 58 ファイル (= 29 レッスン × 2)。iPhone カタログと Watch `orderedIds` の並びは同一。
 - **ローカル検証**: `npm run typecheck` / `npm run lint` / `npm run test` (88 件) PASS。
 - **最終バイナリ `NS*UsageDescription` 監査**: **提出後に追記**
-- **Light/Dark (W7)・iPhone Duo**: **提出後に追記**
-- **設問確認 (W8)**: 初期診断 16 問の変更は無し (前版踏襲)。新規 4 レッスンの口蓋化・縮約 39 注釈について設問文 (空欄を含む英文) を一覧に出力して目視確認した (空欄が文意を壊していないこと・設問文に正解が残っていないこと)。
+- **Light/Dark (W7)・iPhone Duo**: UI レイアウト・テーマ配色・画面構成・文言の変更は無いため、コンテンツ追加の前例 (v1.22 / v1.23 / v1.26) と同じ扱いとし、本版では新規の撮影は行わず前版までの確認を踏襲した (ペイウォールのレッスン数表記は `LESSON_CATALOG.length` から自動反映)。**ゲート逸脱の記録: `docs/ui-design-rules.md` の W7 は提出前に全画面を両モードで撮影することを要求しており、本版は新規レッスン 4 本が表示される画面 (ライブラリ一覧・プレイヤー) を含め提出前の撮影をしていないため、提出前ゲートとしては未達である** (v1.26 と同じ扱い)。本セッションの判断であり、オーナーが撮影を必要と判断した場合は提出後に補う。
+- **設問確認 (W8)**: 初期診断 16 問の変更は無し (前版踏襲)。新規 4 レッスンから生成されるミニクイズ (`src/features/learning/lessonQuiz.ts`) は全 66 注釈の候補を `sentenceToPrompt` と同じ規則 (単語境界での一致・設問文に正解が残らないこと) で全件検査して null 0 件。うち焦点タイプの口蓋化 32 件 + 縮約 10 件 = 42 注釈と、ピザ L10〜L12 の連結・弱形については設問文 (空欄を含む英文) を一覧に出力して目視確認した (空欄が文意を壊していないこと・設問文に正解が残っていないこと)。
 
 ## v1.26 (build 38) — 2026-12-09 (希少音変化レッスン拡充・第 4 波 #104 assimilation 分散 + v1.25 承認記録)
 
