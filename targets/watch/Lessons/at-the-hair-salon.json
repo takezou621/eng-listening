@@ -1,0 +1,1274 @@
+{
+ "id": "at-the-hair-salon",
+ "title": "At the Hair Salon",
+ "titleJa": "美容院で髪を切ってもらう",
+ "type": "conversation",
+ "level": "intermediate",
+ "category": "hair-salon",
+ "audio": "audio.m4a",
+ "durationSec": 56.464,
+ "speakerNames": {
+  "female": "Sophie",
+  "male": "Stylist"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-09T21:38:52Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "female",
+   "startSec": 0.0,
+   "endSec": 4.075,
+   "text": "Hi, I have an appointment at two for a cut and color.",
+   "translationJa": "こんにちは。2 時のカットとカラーの予約で来ました。",
+   "chunks": [
+    {
+     "text": "Hi,",
+     "startSec": 0.0,
+     "endSec": 0.34
+    },
+    {
+     "text": "I have an appointment at two",
+     "startSec": 0.62,
+     "endSec": 2.02
+    },
+    {
+     "text": "for a cut and color.",
+     "startSec": 2.02,
+     "endSec": 3.2
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi,",
+     "startSec": 0.0,
+     "endSec": 0.34
+    },
+    {
+     "text": "I",
+     "startSec": 0.62,
+     "endSec": 0.78
+    },
+    {
+     "text": "have",
+     "startSec": 0.78,
+     "endSec": 0.96
+    },
+    {
+     "text": "an",
+     "startSec": 0.96,
+     "endSec": 1.08
+    },
+    {
+     "text": "appointment",
+     "startSec": 1.08,
+     "endSec": 1.4
+    },
+    {
+     "text": "at",
+     "startSec": 1.4,
+     "endSec": 1.78
+    },
+    {
+     "text": "two",
+     "startSec": 1.78,
+     "endSec": 2.02
+    },
+    {
+     "text": "for",
+     "startSec": 2.02,
+     "endSec": 2.3
+    },
+    {
+     "text": "a",
+     "startSec": 2.3,
+     "endSec": 2.4
+    },
+    {
+     "text": "cut",
+     "startSec": 2.4,
+     "endSec": 2.6
+    },
+    {
+     "text": "and",
+     "startSec": 2.6,
+     "endSec": 2.84
+    },
+    {
+     "text": "color.",
+     "startSec": 2.84,
+     "endSec": 3.2
+    }
+   ],
+   "linking": [
+    {
+     "span": "have an",
+     "type": "linking",
+     "ipa": "/hæv‿ən/",
+     "noteJa": "have の語尾の /v/ が an の母音につながって、「ハヴ アン」が「ハヴァン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "male",
+   "startSec": 4.575,
+   "endSec": 7.941,
+   "text": "Hi, Sophie. What would you like me to do with your hair today?",
+   "translationJa": "こんにちは、ソフィーさん。今日は髪をどのようにしましょうか。",
+   "chunks": [
+    {
+     "text": "Hi, Sophie.",
+     "startSec": 4.575,
+     "endSec": 5.415
+    },
+    {
+     "text": "What would you like me to do",
+     "startSec": 5.855,
+     "endSec": 6.735
+    },
+    {
+     "text": "with your hair today?",
+     "startSec": 6.735,
+     "endSec": 7.415
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi,",
+     "startSec": 4.575,
+     "endSec": 4.855
+    },
+    {
+     "text": "Sophie.",
+     "startSec": 5.055,
+     "endSec": 5.415
+    },
+    {
+     "text": "What",
+     "startSec": 5.855,
+     "endSec": 5.955
+    },
+    {
+     "text": "would",
+     "startSec": 5.955,
+     "endSec": 6.075
+    },
+    {
+     "text": "you",
+     "startSec": 6.075,
+     "endSec": 6.175
+    },
+    {
+     "text": "like",
+     "startSec": 6.175,
+     "endSec": 6.355
+    },
+    {
+     "text": "me",
+     "startSec": 6.355,
+     "endSec": 6.495
+    },
+    {
+     "text": "to",
+     "startSec": 6.495,
+     "endSec": 6.615
+    },
+    {
+     "text": "do",
+     "startSec": 6.615,
+     "endSec": 6.735
+    },
+    {
+     "text": "with",
+     "startSec": 6.735,
+     "endSec": 6.855
+    },
+    {
+     "text": "your",
+     "startSec": 6.855,
+     "endSec": 6.975
+    },
+    {
+     "text": "hair",
+     "startSec": 6.975,
+     "endSec": 7.115
+    },
+    {
+     "text": "today?",
+     "startSec": 7.115,
+     "endSec": 7.415
+    }
+   ],
+   "linking": [
+    {
+     "span": "would you",
+     "type": "palatalization",
+     "ipa": "/ˈwʊdʒə/",
+     "noteJa": "would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウッジャ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "startSec": 8.441,
+   "endSec": 12.668,
+   "text": "Could you cut it to my shoulders and add some soft layers around my face?",
+   "translationJa": "肩くらいの長さに切って、顔のまわりにやわらかいレイヤーを入れてもらえますか。",
+   "chunks": [
+    {
+     "text": "Could you cut it to my shoulders",
+     "startSec": 8.441,
+     "endSec": 9.601
+    },
+    {
+     "text": "and add some soft layers",
+     "startSec": 9.601,
+     "endSec": 10.821
+    },
+    {
+     "text": "around my face?",
+     "startSec": 10.821,
+     "endSec": 11.661
+    }
+   ],
+   "words": [
+    {
+     "text": "Could",
+     "startSec": 8.441,
+     "endSec": 8.581
+    },
+    {
+     "text": "you",
+     "startSec": 8.581,
+     "endSec": 8.701
+    },
+    {
+     "text": "cut",
+     "startSec": 8.701,
+     "endSec": 8.901
+    },
+    {
+     "text": "it",
+     "startSec": 8.901,
+     "endSec": 9.021
+    },
+    {
+     "text": "to",
+     "startSec": 9.021,
+     "endSec": 9.141
+    },
+    {
+     "text": "my",
+     "startSec": 9.141,
+     "endSec": 9.261
+    },
+    {
+     "text": "shoulders",
+     "startSec": 9.261,
+     "endSec": 9.601
+    },
+    {
+     "text": "and",
+     "startSec": 9.601,
+     "endSec": 9.901
+    },
+    {
+     "text": "add",
+     "startSec": 9.901,
+     "endSec": 10.041
+    },
+    {
+     "text": "some",
+     "startSec": 10.041,
+     "endSec": 10.241
+    },
+    {
+     "text": "soft",
+     "startSec": 10.241,
+     "endSec": 10.521
+    },
+    {
+     "text": "layers",
+     "startSec": 10.521,
+     "endSec": 10.821
+    },
+    {
+     "text": "around",
+     "startSec": 10.821,
+     "endSec": 11.241
+    },
+    {
+     "text": "my",
+     "startSec": 11.241,
+     "endSec": 11.401
+    },
+    {
+     "text": "face?",
+     "startSec": 11.401,
+     "endSec": 11.661
+    }
+   ],
+   "linking": [
+    {
+     "span": "Could you",
+     "type": "palatalization",
+     "ipa": "/ˈkʊdʒə/",
+     "noteJa": "Could の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「クッド ユー」ではなく「クッジャ」のように聞こえます。"
+    },
+    {
+     "span": "cut it",
+     "type": "flapping",
+     "ipa": "/kʌ‿ɾɪt/",
+     "noteJa": "cut の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「カット イット」ではなく「カリット」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "startSec": 13.168,
+   "endSec": 15.996,
+   "text": "Sure. Did you bring a photo of the style you want?",
+   "translationJa": "いいですよ。ご希望のスタイルの写真はお持ちですか。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 13.168,
+     "endSec": 13.408
+    },
+    {
+     "text": "Did you bring a photo",
+     "startSec": 13.728,
+     "endSec": 14.508
+    },
+    {
+     "text": "of the style you want?",
+     "startSec": 14.508,
+     "endSec": 15.508
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 13.168,
+     "endSec": 13.408
+    },
+    {
+     "text": "Did",
+     "startSec": 13.728,
+     "endSec": 13.868
+    },
+    {
+     "text": "you",
+     "startSec": 13.868,
+     "endSec": 13.988
+    },
+    {
+     "text": "bring",
+     "startSec": 13.988,
+     "endSec": 14.148
+    },
+    {
+     "text": "a",
+     "startSec": 14.148,
+     "endSec": 14.268
+    },
+    {
+     "text": "photo",
+     "startSec": 14.268,
+     "endSec": 14.508
+    },
+    {
+     "text": "of",
+     "startSec": 14.508,
+     "endSec": 14.748
+    },
+    {
+     "text": "the",
+     "startSec": 14.748,
+     "endSec": 14.848
+    },
+    {
+     "text": "style",
+     "startSec": 14.848,
+     "endSec": 15.068
+    },
+    {
+     "text": "you",
+     "startSec": 15.068,
+     "endSec": 15.308
+    },
+    {
+     "text": "want?",
+     "startSec": 15.308,
+     "endSec": 15.508
+    }
+   ],
+   "linking": [
+    {
+     "span": "Did you",
+     "type": "palatalization",
+     "ipa": "/ˈdɪdʒə/",
+     "noteJa": "Did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジャ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "startSec": 16.496,
+   "endSec": 20.553,
+   "text": "Yes, I saved a picture of a soft bob on my phone.",
+   "translationJa": "はい、やわらかいボブの写真をスマホに保存してあります。",
+   "chunks": [
+    {
+     "text": "Yes,",
+     "startSec": 16.496,
+     "endSec": 16.756
+    },
+    {
+     "text": "I saved a picture of a soft bob",
+     "startSec": 17.176,
+     "endSec": 18.956
+    },
+    {
+     "text": "on my phone.",
+     "startSec": 18.956,
+     "endSec": 19.676
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 16.496,
+     "endSec": 16.756
+    },
+    {
+     "text": "I",
+     "startSec": 17.176,
+     "endSec": 17.356
+    },
+    {
+     "text": "saved",
+     "startSec": 17.356,
+     "endSec": 17.656
+    },
+    {
+     "text": "a",
+     "startSec": 17.656,
+     "endSec": 17.816
+    },
+    {
+     "text": "picture",
+     "startSec": 17.816,
+     "endSec": 18.116
+    },
+    {
+     "text": "of",
+     "startSec": 18.116,
+     "endSec": 18.336
+    },
+    {
+     "text": "a",
+     "startSec": 18.336,
+     "endSec": 18.396
+    },
+    {
+     "text": "soft",
+     "startSec": 18.396,
+     "endSec": 18.656
+    },
+    {
+     "text": "bob",
+     "startSec": 18.656,
+     "endSec": 18.956
+    },
+    {
+     "text": "on",
+     "startSec": 18.956,
+     "endSec": 19.236
+    },
+    {
+     "text": "my",
+     "startSec": 19.236,
+     "endSec": 19.376
+    },
+    {
+     "text": "phone.",
+     "startSec": 19.376,
+     "endSec": 19.676
+    }
+   ],
+   "linking": [
+    {
+     "span": "saved a",
+     "type": "linking",
+     "ipa": "/seɪvd‿ə/",
+     "noteJa": "saved の語尾の /d/ が a の母音につながって、「セイヴド ア」が「セイヴダ」のように一息で聞こえます。"
+    },
+    {
+     "span": "picture",
+     "type": "palatalization",
+     "ipa": "/ˈpɪktʃər/",
+     "noteJa": "picture の t が、その次の u の /j/ と混ざって /tʃ/ になり、「ピクトゥアー」ではなく「ピクチャー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "startSec": 21.053,
+   "endSec": 24.864,
+   "text": "That's cute. I'll keep it natural and take off about four inches.",
+   "translationJa": "かわいいですね。自然な感じに仕上げて、4 インチほど切ります。",
+   "chunks": [
+    {
+     "text": "That's cute.",
+     "startSec": 21.053,
+     "endSec": 21.553
+    },
+    {
+     "text": "I'll keep it natural",
+     "startSec": 21.953,
+     "endSec": 22.813
+    },
+    {
+     "text": "and take off about four inches.",
+     "startSec": 22.813,
+     "endSec": 24.213
+    }
+   ],
+   "words": [
+    {
+     "text": "That's",
+     "startSec": 21.053,
+     "endSec": 21.293
+    },
+    {
+     "text": "cute.",
+     "startSec": 21.293,
+     "endSec": 21.553
+    },
+    {
+     "text": "I'll",
+     "startSec": 21.953,
+     "endSec": 22.093
+    },
+    {
+     "text": "keep",
+     "startSec": 22.093,
+     "endSec": 22.253
+    },
+    {
+     "text": "it",
+     "startSec": 22.253,
+     "endSec": 22.393
+    },
+    {
+     "text": "natural",
+     "startSec": 22.393,
+     "endSec": 22.813
+    },
+    {
+     "text": "and",
+     "startSec": 22.813,
+     "endSec": 23.073
+    },
+    {
+     "text": "take",
+     "startSec": 23.073,
+     "endSec": 23.253
+    },
+    {
+     "text": "off",
+     "startSec": 23.253,
+     "endSec": 23.433
+    },
+    {
+     "text": "about",
+     "startSec": 23.433,
+     "endSec": 23.653
+    },
+    {
+     "text": "four",
+     "startSec": 23.653,
+     "endSec": 23.933
+    },
+    {
+     "text": "inches.",
+     "startSec": 23.933,
+     "endSec": 24.213
+    }
+   ],
+   "linking": [
+    {
+     "span": "natural",
+     "type": "palatalization",
+     "ipa": "/ˈnætʃərəl/",
+     "noteJa": "natural の t が、その次の u の /j/ と混ざって /tʃ/ になり、「ナトゥラル」ではなく「ナチュラル」のように聞こえます。"
+    },
+    {
+     "span": "and take",
+     "type": "weak-form",
+     "ipa": "/ən teɪk/",
+     "noteJa": "and が /ænd/ から /ən/ に弱り、「アンド テイク」ではなく「アン テイク」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "startSec": 25.364,
+   "endSec": 30.269,
+   "text": "Perfect. Next year I'm getting married, so I want to grow it out slowly.",
+   "translationJa": "ぴったりです。来年結婚するので、少しずつ伸ばしていきたいんです。",
+   "chunks": [
+    {
+     "text": "Perfect.",
+     "startSec": 25.364,
+     "endSec": 25.704
+    },
+    {
+     "text": "Next year I'm getting married,",
+     "startSec": 26.084,
+     "endSec": 27.504
+    },
+    {
+     "text": "so I want to grow it out slowly.",
+     "startSec": 27.844,
+     "endSec": 29.284
+    }
+   ],
+   "words": [
+    {
+     "text": "Perfect.",
+     "startSec": 25.364,
+     "endSec": 25.704
+    },
+    {
+     "text": "Next",
+     "startSec": 26.084,
+     "endSec": 26.364
+    },
+    {
+     "text": "year",
+     "startSec": 26.364,
+     "endSec": 26.684
+    },
+    {
+     "text": "I'm",
+     "startSec": 26.684,
+     "endSec": 26.944
+    },
+    {
+     "text": "getting",
+     "startSec": 26.944,
+     "endSec": 27.044
+    },
+    {
+     "text": "married,",
+     "startSec": 27.044,
+     "endSec": 27.504
+    },
+    {
+     "text": "so",
+     "startSec": 27.844,
+     "endSec": 28.004
+    },
+    {
+     "text": "I",
+     "startSec": 28.004,
+     "endSec": 28.144
+    },
+    {
+     "text": "want",
+     "startSec": 28.144,
+     "endSec": 28.284
+    },
+    {
+     "text": "to",
+     "startSec": 28.284,
+     "endSec": 28.444
+    },
+    {
+     "text": "grow",
+     "startSec": 28.444,
+     "endSec": 28.624
+    },
+    {
+     "text": "it",
+     "startSec": 28.624,
+     "endSec": 28.784
+    },
+    {
+     "text": "out",
+     "startSec": 28.784,
+     "endSec": 28.924
+    },
+    {
+     "text": "slowly.",
+     "startSec": 28.924,
+     "endSec": 29.284
+    }
+   ],
+   "linking": [
+    {
+     "span": "Next year",
+     "type": "palatalization",
+     "ipa": "/nɛkʃ jɪr/",
+     "noteJa": "next の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ネクスト イヤー」ではなく「ネクシュ イヤー」のように聞こえます。"
+    },
+    {
+     "span": "want to",
+     "type": "reduction",
+     "ipa": "/ˈwɑnə/",
+     "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "startSec": 30.769,
+   "endSec": 35.612,
+   "text": "Oh, congratulations on your engagement! I'll pick a soft color for the big day.",
+   "translationJa": "まあ、ご婚約おめでとうございます！挙式の日はやわらかい色を選びましょうね。",
+   "chunks": [
+    {
+     "text": "Oh, congratulations on your engagement!",
+     "startSec": 30.769,
+     "endSec": 32.689
+    },
+    {
+     "text": "I'll pick a soft color",
+     "startSec": 33.329,
+     "endSec": 34.249
+    },
+    {
+     "text": "for the big day.",
+     "startSec": 34.249,
+     "endSec": 35.049
+    }
+   ],
+   "words": [
+    {
+     "text": "Oh,",
+     "startSec": 30.769,
+     "endSec": 30.929
+    },
+    {
+     "text": "congratulations",
+     "startSec": 31.169,
+     "endSec": 31.689
+    },
+    {
+     "text": "on",
+     "startSec": 31.689,
+     "endSec": 32.169
+    },
+    {
+     "text": "your",
+     "startSec": 32.169,
+     "endSec": 32.289
+    },
+    {
+     "text": "engagement!",
+     "startSec": 32.289,
+     "endSec": 32.689
+    },
+    {
+     "text": "I'll",
+     "startSec": 33.329,
+     "endSec": 33.429
+    },
+    {
+     "text": "pick",
+     "startSec": 33.429,
+     "endSec": 33.569
+    },
+    {
+     "text": "a",
+     "startSec": 33.569,
+     "endSec": 33.689
+    },
+    {
+     "text": "soft",
+     "startSec": 33.689,
+     "endSec": 33.949
+    },
+    {
+     "text": "color",
+     "startSec": 33.949,
+     "endSec": 34.249
+    },
+    {
+     "text": "for",
+     "startSec": 34.249,
+     "endSec": 34.509
+    },
+    {
+     "text": "the",
+     "startSec": 34.509,
+     "endSec": 34.609
+    },
+    {
+     "text": "big",
+     "startSec": 34.609,
+     "endSec": 34.789
+    },
+    {
+     "text": "day.",
+     "startSec": 34.789,
+     "endSec": 35.049
+    }
+   ],
+   "linking": [
+    {
+     "span": "congratulations",
+     "type": "palatalization",
+     "ipa": "/kənˌɡrætʃəˈleɪʃənz/",
+     "noteJa": "congratulations の真ん中の t が、その次の u の /j/ と混ざって /tʃ/ になり、「コングラトゥレーションズ」ではなく「コングラチュレーションズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "startSec": 36.112,
+   "endSec": 41.638,
+   "text": "Thanks. By the way, I'd love some suggestions for a good shampoo for dry hair.",
+   "translationJa": "ありがとう。ところで、乾燥しやすい髪に合ういいシャンプーがあれば、ぜひ教えてほしいです。",
+   "chunks": [
+    {
+     "text": "Thanks.",
+     "startSec": 36.112,
+     "endSec": 36.412
+    },
+    {
+     "text": "By the way,",
+     "startSec": 36.912,
+     "endSec": 37.472
+    },
+    {
+     "text": "I'd love some suggestions",
+     "startSec": 37.772,
+     "endSec": 38.832
+    },
+    {
+     "text": "for a good shampoo for dry hair.",
+     "startSec": 38.832,
+     "endSec": 40.832
+    }
+   ],
+   "words": [
+    {
+     "text": "Thanks.",
+     "startSec": 36.112,
+     "endSec": 36.412
+    },
+    {
+     "text": "By",
+     "startSec": 36.912,
+     "endSec": 37.092
+    },
+    {
+     "text": "the",
+     "startSec": 37.092,
+     "endSec": 37.232
+    },
+    {
+     "text": "way,",
+     "startSec": 37.232,
+     "endSec": 37.472
+    },
+    {
+     "text": "I'd",
+     "startSec": 37.772,
+     "endSec": 38.012
+    },
+    {
+     "text": "love",
+     "startSec": 38.012,
+     "endSec": 38.172
+    },
+    {
+     "text": "some",
+     "startSec": 38.172,
+     "endSec": 38.452
+    },
+    {
+     "text": "suggestions",
+     "startSec": 38.452,
+     "endSec": 38.832
+    },
+    {
+     "text": "for",
+     "startSec": 38.832,
+     "endSec": 39.332
+    },
+    {
+     "text": "a",
+     "startSec": 39.332,
+     "endSec": 39.432
+    },
+    {
+     "text": "good",
+     "startSec": 39.432,
+     "endSec": 39.592
+    },
+    {
+     "text": "shampoo",
+     "startSec": 39.592,
+     "endSec": 39.852
+    },
+    {
+     "text": "for",
+     "startSec": 39.852,
+     "endSec": 40.292
+    },
+    {
+     "text": "dry",
+     "startSec": 40.292,
+     "endSec": 40.452
+    },
+    {
+     "text": "hair.",
+     "startSec": 40.452,
+     "endSec": 40.832
+    }
+   ],
+   "linking": [
+    {
+     "span": "suggestions",
+     "type": "palatalization",
+     "ipa": "/səˈdʒɛstʃənz/",
+     "noteJa": "suggestions の真ん中の st の /t/ が、その次の i の /j/ と混ざって /tʃ/ になり、「サジェスティオン」ではなく「サジェスチョン」のように聞こえます。"
+    },
+    {
+     "span": "for a",
+     "type": "weak-form",
+     "ipa": "/fər‿ə/",
+     "noteJa": "for が弱形の /fər/ になり、次の a とつながって「フォー ア」ではなく「ファラ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "startSec": 42.138,
+   "endSec": 46.671,
+   "text": "Yes, we sell one for dry hair. Please put your glasses in this small tray.",
+   "translationJa": "乾燥しやすい髪用のものはありますよ。では、メガネをこの小さなトレイに置いてください。",
+   "chunks": [
+    {
+     "text": "Yes, we sell one for dry hair.",
+     "startSec": 42.138,
+     "endSec": 43.818
+    },
+    {
+     "text": "Please put your glasses",
+     "startSec": 44.318,
+     "endSec": 45.118
+    },
+    {
+     "text": "in this small tray.",
+     "startSec": 45.118,
+     "endSec": 46.078
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 42.138,
+     "endSec": 42.338
+    },
+    {
+     "text": "we",
+     "startSec": 42.338,
+     "endSec": 42.678
+    },
+    {
+     "text": "sell",
+     "startSec": 42.678,
+     "endSec": 42.878
+    },
+    {
+     "text": "one",
+     "startSec": 42.878,
+     "endSec": 43.098
+    },
+    {
+     "text": "for",
+     "startSec": 43.098,
+     "endSec": 43.258
+    },
+    {
+     "text": "dry",
+     "startSec": 43.258,
+     "endSec": 43.458
+    },
+    {
+     "text": "hair.",
+     "startSec": 43.458,
+     "endSec": 43.818
+    },
+    {
+     "text": "Please",
+     "startSec": 44.318,
+     "endSec": 44.458
+    },
+    {
+     "text": "put",
+     "startSec": 44.458,
+     "endSec": 44.678
+    },
+    {
+     "text": "your",
+     "startSec": 44.678,
+     "endSec": 44.818
+    },
+    {
+     "text": "glasses",
+     "startSec": 44.818,
+     "endSec": 45.118
+    },
+    {
+     "text": "in",
+     "startSec": 45.118,
+     "endSec": 45.438
+    },
+    {
+     "text": "this",
+     "startSec": 45.438,
+     "endSec": 45.558
+    },
+    {
+     "text": "small",
+     "startSec": 45.558,
+     "endSec": 45.798
+    },
+    {
+     "text": "tray.",
+     "startSec": 45.798,
+     "endSec": 46.078
+    }
+   ],
+   "linking": [
+    {
+     "span": "put your",
+     "type": "palatalization",
+     "ipa": "/pʊtʃər/",
+     "noteJa": "put の語尾の /t/ が次の your の /j/ と混ざって /tʃ/ になり、「プット ヨア」ではなく「プッチャー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "startSec": 47.171,
+   "endSec": 52.037,
+   "text": "Sure. Does your shop open on Sundays? My brother needs a haircut too.",
+   "translationJa": "はい。日曜も開いていますか。兄弟も髪を切りたがっているんです。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 47.171,
+     "endSec": 47.471
+    },
+    {
+     "text": "Does your shop open on Sundays?",
+     "startSec": 47.771,
+     "endSec": 49.271
+    },
+    {
+     "text": "My brother needs a haircut too.",
+     "startSec": 49.951,
+     "endSec": 51.491
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 47.171,
+     "endSec": 47.471
+    },
+    {
+     "text": "Does",
+     "startSec": 47.771,
+     "endSec": 47.951
+    },
+    {
+     "text": "your",
+     "startSec": 47.951,
+     "endSec": 48.111
+    },
+    {
+     "text": "shop",
+     "startSec": 48.111,
+     "endSec": 48.371
+    },
+    {
+     "text": "open",
+     "startSec": 48.371,
+     "endSec": 48.651
+    },
+    {
+     "text": "on",
+     "startSec": 48.651,
+     "endSec": 48.851
+    },
+    {
+     "text": "Sundays?",
+     "startSec": 48.851,
+     "endSec": 49.271
+    },
+    {
+     "text": "My",
+     "startSec": 49.951,
+     "endSec": 50.071
+    },
+    {
+     "text": "brother",
+     "startSec": 50.071,
+     "endSec": 50.431
+    },
+    {
+     "text": "needs",
+     "startSec": 50.431,
+     "endSec": 50.631
+    },
+    {
+     "text": "a",
+     "startSec": 50.631,
+     "endSec": 50.811
+    },
+    {
+     "text": "haircut",
+     "startSec": 50.811,
+     "endSec": 51.011
+    },
+    {
+     "text": "too.",
+     "startSec": 51.011,
+     "endSec": 51.491
+    }
+   ],
+   "linking": [
+    {
+     "span": "Does your",
+     "type": "palatalization",
+     "ipa": "/ˈdʌʒər/",
+     "noteJa": "Does の語尾の /z/ が次の your の /j/ と混ざって /ʒ/ になり、「ダズ ヨア」ではなく「ダジャー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "male",
+   "startSec": 52.537,
+   "endSec": 56.464,
+   "text": "Yes, it does. I'll book your next visit before you head out today.",
+   "translationJa": "はい、日曜も営業していますよ。お帰りになる前に、次回のご予約を取りましょう。",
+   "chunks": [
+    {
+     "text": "Yes, it does.",
+     "startSec": 52.537,
+     "endSec": 53.337
+    },
+    {
+     "text": "I'll book your next visit",
+     "startSec": 53.337,
+     "endSec": 54.717
+    },
+    {
+     "text": "before you head out today.",
+     "startSec": 54.717,
+     "endSec": 55.917
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 52.537,
+     "endSec": 52.757
+    },
+    {
+     "text": "it",
+     "startSec": 52.977,
+     "endSec": 53.057
+    },
+    {
+     "text": "does.",
+     "startSec": 53.057,
+     "endSec": 53.337
+    },
+    {
+     "text": "I'll",
+     "startSec": 53.337,
+     "endSec": 53.877
+    },
+    {
+     "text": "book",
+     "startSec": 53.877,
+     "endSec": 54.057
+    },
+    {
+     "text": "your",
+     "startSec": 54.057,
+     "endSec": 54.217
+    },
+    {
+     "text": "next",
+     "startSec": 54.217,
+     "endSec": 54.377
+    },
+    {
+     "text": "visit",
+     "startSec": 54.377,
+     "endSec": 54.717
+    },
+    {
+     "text": "before",
+     "startSec": 54.717,
+     "endSec": 55.137
+    },
+    {
+     "text": "you",
+     "startSec": 55.137,
+     "endSec": 55.317
+    },
+    {
+     "text": "head",
+     "startSec": 55.317,
+     "endSec": 55.457
+    },
+    {
+     "text": "out",
+     "startSec": 55.457,
+     "endSec": 55.617
+    },
+    {
+     "text": "today.",
+     "startSec": 55.617,
+     "endSec": 55.917
+    }
+   ],
+   "linking": [
+    {
+     "span": "head out",
+     "type": "linking",
+     "ipa": "/hɛd‿aʊt/",
+     "noteJa": "head の語尾の /d/ が次の out の母音につながって、「ヘッド アウト」が「ヘッダウト」のように一息で聞こえます。"
+    }
+   ]
+  }
+ ]
+}

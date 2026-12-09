@@ -1,0 +1,273 @@
+{
+ "id": "at-the-hair-salon",
+ "title": "At the Hair Salon",
+ "titleJa": "美容院で髪を切ってもらう",
+ "type": "conversation",
+ "level": "intermediate",
+ "category": "hair-salon",
+ "speakerNames": {
+  "female": "Sophie",
+  "male": "Stylist"
+ },
+ "lines": [
+  {
+   "index": 1,
+   "speaker": "female",
+   "text": "Hi, I have an appointment at two for a cut and color.",
+   "translationJa": "こんにちは。2 時のカットとカラーの予約で来ました。",
+   "chunks": [
+    "Hi,",
+    "I have an appointment at two",
+    "for a cut and color."
+   ],
+   "linking": [
+    {
+     "span": "have an",
+     "type": "linking",
+     "ipa": "/hæv‿ən/",
+     "noteJa": "have の語尾の /v/ が an の母音につながって、「ハヴ アン」が「ハヴァン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "text": "Hi, Sophie. What would you like me to do with your hair today?",
+   "translationJa": "こんにちは、ソフィーさん。今日は髪をどのようにしましょうか。",
+   "chunks": [
+    "Hi, Sophie.",
+    "What would you like me to do",
+    "with your hair today?"
+   ],
+   "linking": [
+    {
+     "span": "would you",
+     "type": "palatalization",
+     "ipa": "/ˈwʊdʒə/",
+     "noteJa": "would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウッジャ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "text": "Could you cut it to my shoulders and add some soft layers around my face?",
+   "translationJa": "肩くらいの長さに切って、顔のまわりにやわらかいレイヤーを入れてもらえますか。",
+   "chunks": [
+    "Could you cut it to my shoulders",
+    "and add some soft layers",
+    "around my face?"
+   ],
+   "linking": [
+    {
+     "span": "Could you",
+     "type": "palatalization",
+     "ipa": "/ˈkʊdʒə/",
+     "noteJa": "Could の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「クッド ユー」ではなく「クッジャ」のように聞こえます。"
+    },
+    {
+     "span": "cut it",
+     "type": "flapping",
+     "ipa": "/kʌ‿ɾɪt/",
+     "noteJa": "cut の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「カット イット」ではなく「カリット」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "text": "Sure. Did you bring a photo of the style you want?",
+   "translationJa": "いいですよ。ご希望のスタイルの写真はお持ちですか。",
+   "chunks": [
+    "Sure.",
+    "Did you bring a photo",
+    "of the style you want?"
+   ],
+   "linking": [
+    {
+     "span": "Did you",
+     "type": "palatalization",
+     "ipa": "/ˈdɪdʒə/",
+     "noteJa": "Did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジャ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "text": "Yes, I saved a picture of a soft bob on my phone.",
+   "translationJa": "はい、やわらかいボブの写真をスマホに保存してあります。",
+   "chunks": [
+    "Yes,",
+    "I saved a picture of a soft bob",
+    "on my phone."
+   ],
+   "linking": [
+    {
+     "span": "saved a",
+     "type": "linking",
+     "ipa": "/seɪvd‿ə/",
+     "noteJa": "saved の語尾の /d/ が a の母音につながって、「セイヴド ア」が「セイヴダ」のように一息で聞こえます。"
+    },
+    {
+     "span": "picture",
+     "type": "palatalization",
+     "ipa": "/ˈpɪktʃər/",
+     "noteJa": "picture の t が、その次の u の /j/ と混ざって /tʃ/ になり、「ピクトゥアー」ではなく「ピクチャー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "text": "That's cute. I'll keep it natural and take off about four inches.",
+   "translationJa": "かわいいですね。自然な感じに仕上げて、4 インチほど切ります。",
+   "chunks": [
+    "That's cute.",
+    "I'll keep it natural",
+    "and take off about four inches."
+   ],
+   "linking": [
+    {
+     "span": "natural",
+     "type": "palatalization",
+     "ipa": "/ˈnætʃərəl/",
+     "noteJa": "natural の t が、その次の u の /j/ と混ざって /tʃ/ になり、「ナトゥラル」ではなく「ナチュラル」のように聞こえます。"
+    },
+    {
+     "span": "and take",
+     "type": "weak-form",
+     "ipa": "/ən teɪk/",
+     "noteJa": "and が /ænd/ から /ən/ に弱り、「アンド テイク」ではなく「アン テイク」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "text": "Perfect. Next year I'm getting married, so I want to grow it out slowly.",
+   "translationJa": "ぴったりです。来年結婚するので、少しずつ伸ばしていきたいんです。",
+   "chunks": [
+    "Perfect.",
+    "Next year I'm getting married,",
+    "so I want to grow it out slowly."
+   ],
+   "linking": [
+    {
+     "span": "Next year",
+     "type": "palatalization",
+     "ipa": "/nɛkʃ jɪr/",
+     "noteJa": "next の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ネクスト イヤー」ではなく「ネクシュ イヤー」のように聞こえます。"
+    },
+    {
+     "span": "want to",
+     "type": "reduction",
+     "ipa": "/ˈwɑnə/",
+     "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "text": "Oh, congratulations on your engagement! I'll pick a soft color for the big day.",
+   "translationJa": "まあ、ご婚約おめでとうございます！挙式の日はやわらかい色を選びましょうね。",
+   "chunks": [
+    "Oh, congratulations on your engagement!",
+    "I'll pick a soft color",
+    "for the big day."
+   ],
+   "linking": [
+    {
+     "span": "congratulations",
+     "type": "palatalization",
+     "ipa": "/kənˌɡrætʃəˈleɪʃənz/",
+     "noteJa": "congratulations の真ん中の t が、その次の u の /j/ と混ざって /tʃ/ になり、「コングラトゥレーションズ」ではなく「コングラチュレーションズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "text": "Thanks. By the way, I'd love some suggestions for a good shampoo for dry hair.",
+   "translationJa": "ありがとう。ところで、乾燥しやすい髪に合ういいシャンプーがあれば、ぜひ教えてほしいです。",
+   "chunks": [
+    "Thanks.",
+    "By the way,",
+    "I'd love some suggestions",
+    "for a good shampoo for dry hair."
+   ],
+   "linking": [
+    {
+     "span": "suggestions",
+     "type": "palatalization",
+     "ipa": "/səˈdʒɛstʃənz/",
+     "noteJa": "suggestions の真ん中の st の /t/ が、その次の i の /j/ と混ざって /tʃ/ になり、「サジェスティオン」ではなく「サジェスチョン」のように聞こえます。"
+    },
+    {
+     "span": "for a",
+     "type": "weak-form",
+     "ipa": "/fər‿ə/",
+     "noteJa": "for が弱形の /fər/ になり、次の a とつながって「フォー ア」ではなく「ファラ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "male",
+   "text": "Yes, we sell one for dry hair. Please put your glasses in this small tray.",
+   "translationJa": "乾燥しやすい髪用のものはありますよ。では、メガネをこの小さなトレイに置いてください。",
+   "chunks": [
+    "Yes, we sell one for dry hair.",
+    "Please put your glasses",
+    "in this small tray."
+   ],
+   "linking": [
+    {
+     "span": "put your",
+     "type": "palatalization",
+     "ipa": "/pʊtʃər/",
+     "noteJa": "put の語尾の /t/ が次の your の /j/ と混ざって /tʃ/ になり、「プット ヨア」ではなく「プッチャー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "female",
+   "text": "Sure. Does your shop open on Sundays? My brother needs a haircut too.",
+   "translationJa": "はい。日曜も開いていますか。兄弟も髪を切りたがっているんです。",
+   "chunks": [
+    "Sure.",
+    "Does your shop open on Sundays?",
+    "My brother needs a haircut too."
+   ],
+   "linking": [
+    {
+     "span": "Does your",
+     "type": "palatalization",
+     "ipa": "/ˈdʌʒər/",
+     "noteJa": "Does の語尾の /z/ が次の your の /j/ と混ざって /ʒ/ になり、「ダズ ヨア」ではなく「ダジャー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "speaker": "male",
+   "text": "Yes, it does. I'll book your next visit before you head out today.",
+   "translationJa": "はい、日曜も営業していますよ。お帰りになる前に、次回のご予約を取りましょう。",
+   "chunks": [
+    "Yes, it does.",
+    "I'll book your next visit",
+    "before you head out today."
+   ],
+   "linking": [
+    {
+     "span": "head out",
+     "type": "linking",
+     "ipa": "/hɛd‿aʊt/",
+     "noteJa": "head の語尾の /d/ が次の out の母音につながって、「ヘッド アウト」が「ヘッダウト」のように一息で聞こえます。"
+    }
+   ]
+  }
+ ]
+}

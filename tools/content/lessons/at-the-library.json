@@ -1,0 +1,238 @@
+{
+ "id": "at-the-library",
+ "title": "At the Library",
+ "titleJa": "図書館で本を借りる",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "library",
+ "speakerNames": {
+  "female": "Librarian",
+  "male": "Ryan"
+ },
+ "lines": [
+  {
+   "index": 1,
+   "speaker": "male",
+   "text": "Hi. I have a question about borrowing these books today.",
+   "translationJa": "こんにちは。今日この本を借りたいのですが、少し質問があります。",
+   "chunks": [
+    "Hi.",
+    "I have a question",
+    "about borrowing these books today."
+   ],
+   "linking": [
+    {
+     "span": "question",
+     "type": "palatalization",
+     "ipa": "/ˈkwɛstʃən/",
+     "noteJa": "question の真ん中の st の /t/ が、その次の i の /j/ と混ざって /tʃ/ になり、「クエスティオン」ではなく「クエスチョン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "text": "Of course. Could you show me your library card first?",
+   "translationJa": "もちろんです。まず図書館カードを見せていただけますか。",
+   "chunks": [
+    "Of course.",
+    "Could you show me",
+    "your library card first?"
+   ],
+   "linking": [
+    {
+     "span": "Could you",
+     "type": "palatalization",
+     "ipa": "/ˈkʊdʒə/",
+     "noteJa": "Could の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「クッド ユー」ではなく「クッジャ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "text": "I'm new to this town, and I actually don't have a library card.",
+   "translationJa": "この町に来たばかりで、実はまだ図書館カードを持っていないんです。",
+   "chunks": [
+    "I'm new to this town,",
+    "and I actually don't have a library card."
+   ],
+   "linking": [
+    {
+     "span": "and I",
+     "type": "weak-form",
+     "ipa": "/ən‿aɪ/",
+     "noteJa": "and が弱形になって /ən/ になり、次の I とつながって「アンドアイ」ではなく「アナイ」のように聞こえます。"
+    },
+    {
+     "span": "actually",
+     "type": "palatalization",
+     "ipa": "/ˈæktʃuəli/",
+     "noteJa": "actually の t が、その次の u の /j/ と混ざって /tʃ/ になり、「アクトゥアリー」ではなく「アクチュアリー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "text": "That's fine. You can get your card today with a photo ID.",
+   "translationJa": "それなら大丈夫です。写真付きの身分証があれば、今日カードが作れますよ。",
+   "chunks": [
+    "That's fine.",
+    "You can get your card today",
+    "with a photo ID."
+   ],
+   "linking": [
+    {
+     "span": "get your",
+     "type": "palatalization",
+     "ipa": "/ɡɛtʃər/",
+     "noteJa": "get の語尾の /t/ が次の your の /j/ と混ざって /tʃ/ になり、「ゲット ヨア」ではなく「ゲッチャー」のように聞こえます。"
+    },
+    {
+     "span": "with a",
+     "type": "linking",
+     "ipa": "/wɪð‿ə/",
+     "noteJa": "with の語尾の /ð/ が a の母音につながって、「ウィズ ア」が「ウィザ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "text": "Sure. Did you need anything else with my address on it?",
+   "translationJa": "わかりました。住所が書かれた書類なども必要ですか。",
+   "chunks": [
+    "Sure.",
+    "Did you need anything else with my address on it?"
+   ],
+   "linking": [
+    {
+     "span": "Did you",
+     "type": "palatalization",
+     "ipa": "/ˈdɪdʒə/",
+     "noteJa": "Did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジャ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "text": "Yes, please. Does your ID show your current address?",
+   "translationJa": "はい、お願いします。お持ちの身分証には現在のご住所が書かれていますか。",
+   "chunks": [
+    "Yes, please.",
+    "Does your ID show",
+    "your current address?"
+   ],
+   "linking": [
+    {
+     "span": "Does your",
+     "type": "palatalization",
+     "ipa": "/ˈdʌʒər/",
+     "noteJa": "Does の語尾の /z/ が次の your の /j/ と混ざって /ʒ/ になり、「ダズ ヨア」ではなく「ダジャー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "text": "No, last year I moved here, and it still shows my old address.",
+   "translationJa": "いいえ、去年こちらに引っ越してきたので、古い住所のままなんです。",
+   "chunks": [
+    "No, last year I moved here,",
+    "and it still shows my old address."
+   ],
+   "linking": [
+    {
+     "span": "last year",
+     "type": "palatalization",
+     "ipa": "/læʃ jɪr/",
+     "noteJa": "last の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ラスト イヤー」ではなく「ラッシュ イヤー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "text": "That's OK. We can let you take two books home today.",
+   "translationJa": "かまいませんよ。今日は 2 冊ならお持ち帰りできます。",
+   "chunks": [
+    "That's OK.",
+    "We can let you take",
+    "two books home today."
+   ],
+   "linking": [
+    {
+     "span": "let you",
+     "type": "palatalization",
+     "ipa": "/ˈlɛtʃə/",
+     "noteJa": "let の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「レット ユー」ではなく「レッチャ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "text": "Great. Should I bring them back to this desk in two weeks?",
+   "translationJa": "よかった。2 週間後にこのカウンターに持ってくればいいですか。",
+   "chunks": [
+    "Great.",
+    "Should I bring them back",
+    "to this desk in two weeks?"
+   ],
+   "linking": [
+    {
+     "span": "desk in",
+     "type": "linking",
+     "ipa": "/dɛsk‿ɪn/",
+     "noteJa": "desk の語尾の /k/ が次の in の母音につながって、「デスク イン」が「デスキン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "text": "Yes, and as you can see, the due date is printed on this receipt.",
+   "translationJa": "はい。ご覧のとおり、返却期限はこのレシートに印字されていますよ。",
+   "chunks": [
+    "Yes, and as you can see,",
+    "the due date is printed",
+    "on this receipt."
+   ],
+   "linking": [
+    {
+     "span": "as you",
+     "type": "palatalization",
+     "ipa": "/əʒu/",
+     "noteJa": "as が弱く /əz/ になり、語尾の /z/ が次の you の /j/ と混ざって /ʒ/ になって、「アズ ユー」ではなく「アジュー」のように聞こえます。"
+    },
+    {
+     "span": "printed on",
+     "type": "linking",
+     "ipa": "/ˈprɪntɪd‿ɑn/",
+     "noteJa": "printed の語尾の /d/ が次の on の母音につながって、「プリンティッド オン」が「プリンティドン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "male",
+   "text": "Thank you. This year I want to read one book every week.",
+   "translationJa": "ありがとうございます。今年は毎週 1 冊本を読みたいと思っています。",
+   "chunks": [
+    "Thank you.",
+    "This year I want to read",
+    "one book every week."
+   ],
+   "linking": [
+    {
+     "span": "This year",
+     "type": "palatalization",
+     "ipa": "/ðɪʃ jɪr/",
+     "noteJa": "this の語尾の /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ディス イヤー」ではなく「ディッシュ イヤー」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

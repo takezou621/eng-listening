@@ -1,0 +1,1047 @@
+{
+ "id": "at-the-library",
+ "title": "At the Library",
+ "titleJa": "図書館で本を借りる",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "library",
+ "audio": "audio.m4a",
+ "durationSec": 44.847,
+ "speakerNames": {
+  "female": "Librarian",
+  "male": "Ryan"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-09T21:26:44Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "male",
+   "startSec": 0.0,
+   "endSec": 3.373,
+   "text": "Hi. I have a question about borrowing these books today.",
+   "translationJa": "こんにちは。今日この本を借りたいのですが、少し質問があります。",
+   "chunks": [
+    {
+     "text": "Hi.",
+     "startSec": 0.0,
+     "endSec": 0.28
+    },
+    {
+     "text": "I have a question",
+     "startSec": 0.54,
+     "endSec": 1.18
+    },
+    {
+     "text": "about borrowing these books today.",
+     "startSec": 1.18,
+     "endSec": 2.84
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi.",
+     "startSec": 0.0,
+     "endSec": 0.28
+    },
+    {
+     "text": "I",
+     "startSec": 0.54,
+     "endSec": 0.64
+    },
+    {
+     "text": "have",
+     "startSec": 0.64,
+     "endSec": 0.78
+    },
+    {
+     "text": "a",
+     "startSec": 0.78,
+     "endSec": 0.86
+    },
+    {
+     "text": "question",
+     "startSec": 0.86,
+     "endSec": 1.18
+    },
+    {
+     "text": "about",
+     "startSec": 1.18,
+     "endSec": 1.48
+    },
+    {
+     "text": "borrowing",
+     "startSec": 1.48,
+     "endSec": 1.88
+    },
+    {
+     "text": "these",
+     "startSec": 1.88,
+     "endSec": 2.16
+    },
+    {
+     "text": "books",
+     "startSec": 2.16,
+     "endSec": 2.44
+    },
+    {
+     "text": "today.",
+     "startSec": 2.44,
+     "endSec": 2.84
+    }
+   ],
+   "linking": [
+    {
+     "span": "question",
+     "type": "palatalization",
+     "ipa": "/ˈkwɛstʃən/",
+     "noteJa": "question の真ん中の st の /t/ が、その次の i の /j/ と混ざって /tʃ/ になり、「クエスティオン」ではなく「クエスチョン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "female",
+   "startSec": 3.873,
+   "endSec": 7.282,
+   "text": "Of course. Could you show me your library card first?",
+   "translationJa": "もちろんです。まず図書館カードを見せていただけますか。",
+   "chunks": [
+    {
+     "text": "Of course.",
+     "startSec": 3.873,
+     "endSec": 4.273
+    },
+    {
+     "text": "Could you show me",
+     "startSec": 4.793,
+     "endSec": 5.473
+    },
+    {
+     "text": "your library card first?",
+     "startSec": 5.473,
+     "endSec": 6.613
+    }
+   ],
+   "words": [
+    {
+     "text": "Of",
+     "startSec": 3.873,
+     "endSec": 4.013
+    },
+    {
+     "text": "course.",
+     "startSec": 4.013,
+     "endSec": 4.273
+    },
+    {
+     "text": "Could",
+     "startSec": 4.793,
+     "endSec": 5.013
+    },
+    {
+     "text": "you",
+     "startSec": 5.013,
+     "endSec": 5.133
+    },
+    {
+     "text": "show",
+     "startSec": 5.133,
+     "endSec": 5.373
+    },
+    {
+     "text": "me",
+     "startSec": 5.373,
+     "endSec": 5.473
+    },
+    {
+     "text": "your",
+     "startSec": 5.473,
+     "endSec": 5.593
+    },
+    {
+     "text": "library",
+     "startSec": 5.593,
+     "endSec": 5.873
+    },
+    {
+     "text": "card",
+     "startSec": 5.873,
+     "endSec": 6.333
+    },
+    {
+     "text": "first?",
+     "startSec": 6.333,
+     "endSec": 6.613
+    }
+   ],
+   "linking": [
+    {
+     "span": "Could you",
+     "type": "palatalization",
+     "ipa": "/ˈkʊdʒə/",
+     "noteJa": "Could の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「クッド ユー」ではなく「クッジャ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "startSec": 7.782,
+   "endSec": 11.487,
+   "text": "I'm new to this town, and I actually don't have a library card.",
+   "translationJa": "この町に来たばかりで、実はまだ図書館カードを持っていないんです。",
+   "chunks": [
+    {
+     "text": "I'm new to this town,",
+     "startSec": 7.782,
+     "endSec": 8.642
+    },
+    {
+     "text": "and I actually don't have a library card.",
+     "startSec": 8.962,
+     "endSec": 10.642
+    }
+   ],
+   "words": [
+    {
+     "text": "I'm",
+     "startSec": 7.782,
+     "endSec": 7.922
+    },
+    {
+     "text": "new",
+     "startSec": 7.922,
+     "endSec": 8.042
+    },
+    {
+     "text": "to",
+     "startSec": 8.042,
+     "endSec": 8.182
+    },
+    {
+     "text": "this",
+     "startSec": 8.182,
+     "endSec": 8.322
+    },
+    {
+     "text": "town,",
+     "startSec": 8.322,
+     "endSec": 8.642
+    },
+    {
+     "text": "and",
+     "startSec": 8.962,
+     "endSec": 9.042
+    },
+    {
+     "text": "I",
+     "startSec": 9.042,
+     "endSec": 9.142
+    },
+    {
+     "text": "actually",
+     "startSec": 9.142,
+     "endSec": 9.342
+    },
+    {
+     "text": "don't",
+     "startSec": 9.342,
+     "endSec": 9.762
+    },
+    {
+     "text": "have",
+     "startSec": 9.762,
+     "endSec": 9.842
+    },
+    {
+     "text": "a",
+     "startSec": 9.842,
+     "endSec": 9.942
+    },
+    {
+     "text": "library",
+     "startSec": 9.942,
+     "endSec": 10.202
+    },
+    {
+     "text": "card.",
+     "startSec": 10.202,
+     "endSec": 10.642
+    }
+   ],
+   "linking": [
+    {
+     "span": "and I",
+     "type": "weak-form",
+     "ipa": "/ən‿aɪ/",
+     "noteJa": "and が弱形になって /ən/ になり、次の I とつながって「アンドアイ」ではなく「アナイ」のように聞こえます。"
+    },
+    {
+     "span": "actually",
+     "type": "palatalization",
+     "ipa": "/ˈæktʃuəli/",
+     "noteJa": "actually の t が、その次の u の /j/ と混ざって /tʃ/ になり、「アクトゥアリー」ではなく「アクチュアリー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "startSec": 11.987,
+   "endSec": 15.751,
+   "text": "That's fine. You can get your card today with a photo ID.",
+   "translationJa": "それなら大丈夫です。写真付きの身分証があれば、今日カードが作れますよ。",
+   "chunks": [
+    {
+     "text": "That's fine.",
+     "startSec": 11.987,
+     "endSec": 12.587
+    },
+    {
+     "text": "You can get your card today",
+     "startSec": 12.947,
+     "endSec": 14.087
+    },
+    {
+     "text": "with a photo ID.",
+     "startSec": 14.087,
+     "endSec": 15.087
+    }
+   ],
+   "words": [
+    {
+     "text": "That's",
+     "startSec": 11.987,
+     "endSec": 12.307
+    },
+    {
+     "text": "fine.",
+     "startSec": 12.307,
+     "endSec": 12.587
+    },
+    {
+     "text": "You",
+     "startSec": 12.947,
+     "endSec": 13.147
+    },
+    {
+     "text": "can",
+     "startSec": 13.147,
+     "endSec": 13.287
+    },
+    {
+     "text": "get",
+     "startSec": 13.287,
+     "endSec": 13.447
+    },
+    {
+     "text": "your",
+     "startSec": 13.447,
+     "endSec": 13.587
+    },
+    {
+     "text": "card",
+     "startSec": 13.587,
+     "endSec": 13.807
+    },
+    {
+     "text": "today",
+     "startSec": 13.807,
+     "endSec": 14.087
+    },
+    {
+     "text": "with",
+     "startSec": 14.087,
+     "endSec": 14.367
+    },
+    {
+     "text": "a",
+     "startSec": 14.367,
+     "endSec": 14.467
+    },
+    {
+     "text": "photo",
+     "startSec": 14.467,
+     "endSec": 14.707
+    },
+    {
+     "text": "ID.",
+     "startSec": 14.707,
+     "endSec": 15.087
+    }
+   ],
+   "linking": [
+    {
+     "span": "get your",
+     "type": "palatalization",
+     "ipa": "/ɡɛtʃər/",
+     "noteJa": "get の語尾の /t/ が次の your の /j/ と混ざって /tʃ/ になり、「ゲット ヨア」ではなく「ゲッチャー」のように聞こえます。"
+    },
+    {
+     "span": "with a",
+     "type": "linking",
+     "ipa": "/wɪð‿ə/",
+     "noteJa": "with の語尾の /ð/ が a の母音につながって、「ウィズ ア」が「ウィザ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "startSec": 16.251,
+   "endSec": 19.173,
+   "text": "Sure. Did you need anything else with my address on it?",
+   "translationJa": "わかりました。住所が書かれた書類なども必要ですか。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 16.251,
+     "endSec": 16.491
+    },
+    {
+     "text": "Did you need anything else with my address on it?",
+     "startSec": 16.811,
+     "endSec": 18.751
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 16.251,
+     "endSec": 16.491
+    },
+    {
+     "text": "Did",
+     "startSec": 16.811,
+     "endSec": 16.931
+    },
+    {
+     "text": "you",
+     "startSec": 16.931,
+     "endSec": 17.071
+    },
+    {
+     "text": "need",
+     "startSec": 17.071,
+     "endSec": 17.211
+    },
+    {
+     "text": "anything",
+     "startSec": 17.211,
+     "endSec": 17.471
+    },
+    {
+     "text": "else",
+     "startSec": 17.471,
+     "endSec": 17.731
+    },
+    {
+     "text": "with",
+     "startSec": 17.731,
+     "endSec": 17.911
+    },
+    {
+     "text": "my",
+     "startSec": 17.911,
+     "endSec": 18.051
+    },
+    {
+     "text": "address",
+     "startSec": 18.051,
+     "endSec": 18.351
+    },
+    {
+     "text": "on",
+     "startSec": 18.351,
+     "endSec": 18.611
+    },
+    {
+     "text": "it?",
+     "startSec": 18.611,
+     "endSec": 18.751
+    }
+   ],
+   "linking": [
+    {
+     "span": "Did you",
+     "type": "palatalization",
+     "ipa": "/ˈdɪdʒə/",
+     "noteJa": "Did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジャ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "startSec": 19.673,
+   "endSec": 23.46,
+   "text": "Yes, please. Does your ID show your current address?",
+   "translationJa": "はい、お願いします。お持ちの身分証には現在のご住所が書かれていますか。",
+   "chunks": [
+    {
+     "text": "Yes, please.",
+     "startSec": 19.673,
+     "endSec": 20.573
+    },
+    {
+     "text": "Does your ID show",
+     "startSec": 21.033,
+     "endSec": 21.993
+    },
+    {
+     "text": "your current address?",
+     "startSec": 21.993,
+     "endSec": 22.753
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 19.673,
+     "endSec": 19.913
+    },
+    {
+     "text": "please.",
+     "startSec": 20.253,
+     "endSec": 20.573
+    },
+    {
+     "text": "Does",
+     "startSec": 21.033,
+     "endSec": 21.213
+    },
+    {
+     "text": "your",
+     "startSec": 21.213,
+     "endSec": 21.393
+    },
+    {
+     "text": "ID",
+     "startSec": 21.393,
+     "endSec": 21.653
+    },
+    {
+     "text": "show",
+     "startSec": 21.653,
+     "endSec": 21.993
+    },
+    {
+     "text": "your",
+     "startSec": 21.993,
+     "endSec": 22.153
+    },
+    {
+     "text": "current",
+     "startSec": 22.153,
+     "endSec": 22.413
+    },
+    {
+     "text": "address?",
+     "startSec": 22.413,
+     "endSec": 22.753
+    }
+   ],
+   "linking": [
+    {
+     "span": "Does your",
+     "type": "palatalization",
+     "ipa": "/ˈdʌʒər/",
+     "noteJa": "Does の語尾の /z/ が次の your の /j/ と混ざって /ʒ/ になり、「ダズ ヨア」ではなく「ダジャー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "startSec": 23.96,
+   "endSec": 28.294,
+   "text": "No, last year I moved here, and it still shows my old address.",
+   "translationJa": "いいえ、去年こちらに引っ越してきたので、古い住所のままなんです。",
+   "chunks": [
+    {
+     "text": "No, last year I moved here,",
+     "startSec": 23.96,
+     "endSec": 25.56
+    },
+    {
+     "text": "and it still shows my old address.",
+     "startSec": 25.8,
+     "endSec": 27.26
+    }
+   ],
+   "words": [
+    {
+     "text": "No,",
+     "startSec": 23.96,
+     "endSec": 24.16
+    },
+    {
+     "text": "last",
+     "startSec": 24.44,
+     "endSec": 24.6
+    },
+    {
+     "text": "year",
+     "startSec": 24.6,
+     "endSec": 24.88
+    },
+    {
+     "text": "I",
+     "startSec": 24.88,
+     "endSec": 25.04
+    },
+    {
+     "text": "moved",
+     "startSec": 25.04,
+     "endSec": 25.24
+    },
+    {
+     "text": "here,",
+     "startSec": 25.24,
+     "endSec": 25.56
+    },
+    {
+     "text": "and",
+     "startSec": 25.8,
+     "endSec": 25.9
+    },
+    {
+     "text": "it",
+     "startSec": 25.9,
+     "endSec": 26.0
+    },
+    {
+     "text": "still",
+     "startSec": 26.0,
+     "endSec": 26.2
+    },
+    {
+     "text": "shows",
+     "startSec": 26.2,
+     "endSec": 26.48
+    },
+    {
+     "text": "my",
+     "startSec": 26.48,
+     "endSec": 26.7
+    },
+    {
+     "text": "old",
+     "startSec": 26.7,
+     "endSec": 26.88
+    },
+    {
+     "text": "address.",
+     "startSec": 26.88,
+     "endSec": 27.26
+    }
+   ],
+   "linking": [
+    {
+     "span": "last year",
+     "type": "palatalization",
+     "ipa": "/læʃ jɪr/",
+     "noteJa": "last の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ラスト イヤー」ではなく「ラッシュ イヤー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "startSec": 28.794,
+   "endSec": 32.192,
+   "text": "That's OK. We can let you take two books home today.",
+   "translationJa": "かまいませんよ。今日は 2 冊ならお持ち帰りできます。",
+   "chunks": [
+    {
+     "text": "That's OK.",
+     "startSec": 28.794,
+     "endSec": 29.394
+    },
+    {
+     "text": "We can let you take",
+     "startSec": 29.754,
+     "endSec": 30.574
+    },
+    {
+     "text": "two books home today.",
+     "startSec": 30.574,
+     "endSec": 31.634
+    }
+   ],
+   "words": [
+    {
+     "text": "That's",
+     "startSec": 28.794,
+     "endSec": 29.114
+    },
+    {
+     "text": "OK.",
+     "startSec": 29.114,
+     "endSec": 29.394
+    },
+    {
+     "text": "We",
+     "startSec": 29.754,
+     "endSec": 29.934
+    },
+    {
+     "text": "can",
+     "startSec": 29.934,
+     "endSec": 30.094
+    },
+    {
+     "text": "let",
+     "startSec": 30.094,
+     "endSec": 30.234
+    },
+    {
+     "text": "you",
+     "startSec": 30.234,
+     "endSec": 30.374
+    },
+    {
+     "text": "take",
+     "startSec": 30.374,
+     "endSec": 30.574
+    },
+    {
+     "text": "two",
+     "startSec": 30.574,
+     "endSec": 30.834
+    },
+    {
+     "text": "books",
+     "startSec": 30.834,
+     "endSec": 31.074
+    },
+    {
+     "text": "home",
+     "startSec": 31.074,
+     "endSec": 31.314
+    },
+    {
+     "text": "today.",
+     "startSec": 31.314,
+     "endSec": 31.634
+    }
+   ],
+   "linking": [
+    {
+     "span": "let you",
+     "type": "palatalization",
+     "ipa": "/ˈlɛtʃə/",
+     "noteJa": "let の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「レット ユー」ではなく「レッチャ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "startSec": 32.692,
+   "endSec": 35.931,
+   "text": "Great. Should I bring them back to this desk in two weeks?",
+   "translationJa": "よかった。2 週間後にこのカウンターに持ってくればいいですか。",
+   "chunks": [
+    {
+     "text": "Great.",
+     "startSec": 32.692,
+     "endSec": 32.972
+    },
+    {
+     "text": "Should I bring them back",
+     "startSec": 33.332,
+     "endSec": 34.112
+    },
+    {
+     "text": "to this desk in two weeks?",
+     "startSec": 34.112,
+     "endSec": 35.332
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 32.692,
+     "endSec": 32.972
+    },
+    {
+     "text": "Should",
+     "startSec": 33.332,
+     "endSec": 33.472
+    },
+    {
+     "text": "I",
+     "startSec": 33.472,
+     "endSec": 33.592
+    },
+    {
+     "text": "bring",
+     "startSec": 33.592,
+     "endSec": 33.732
+    },
+    {
+     "text": "them",
+     "startSec": 33.732,
+     "endSec": 33.892
+    },
+    {
+     "text": "back",
+     "startSec": 33.892,
+     "endSec": 34.112
+    },
+    {
+     "text": "to",
+     "startSec": 34.112,
+     "endSec": 34.292
+    },
+    {
+     "text": "this",
+     "startSec": 34.292,
+     "endSec": 34.452
+    },
+    {
+     "text": "desk",
+     "startSec": 34.452,
+     "endSec": 34.672
+    },
+    {
+     "text": "in",
+     "startSec": 34.672,
+     "endSec": 34.912
+    },
+    {
+     "text": "two",
+     "startSec": 34.912,
+     "endSec": 35.092
+    },
+    {
+     "text": "weeks?",
+     "startSec": 35.092,
+     "endSec": 35.332
+    }
+   ],
+   "linking": [
+    {
+     "span": "desk in",
+     "type": "linking",
+     "ipa": "/dɛsk‿ɪn/",
+     "noteJa": "desk の語尾の /k/ が次の in の母音につながって、「デスク イン」が「デスキン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "startSec": 36.431,
+   "endSec": 41.11,
+   "text": "Yes, and as you can see, the due date is printed on this receipt.",
+   "translationJa": "はい。ご覧のとおり、返却期限はこのレシートに印字されていますよ。",
+   "chunks": [
+    {
+     "text": "Yes, and as you can see,",
+     "startSec": 36.431,
+     "endSec": 37.951
+    },
+    {
+     "text": "the due date is printed",
+     "startSec": 38.291,
+     "endSec": 39.331
+    },
+    {
+     "text": "on this receipt.",
+     "startSec": 39.331,
+     "endSec": 40.131
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 36.431,
+     "endSec": 36.711
+    },
+    {
+     "text": "and",
+     "startSec": 37.071,
+     "endSec": 37.231
+    },
+    {
+     "text": "as",
+     "startSec": 37.231,
+     "endSec": 37.391
+    },
+    {
+     "text": "you",
+     "startSec": 37.391,
+     "endSec": 37.491
+    },
+    {
+     "text": "can",
+     "startSec": 37.491,
+     "endSec": 37.651
+    },
+    {
+     "text": "see,",
+     "startSec": 37.651,
+     "endSec": 37.951
+    },
+    {
+     "text": "the",
+     "startSec": 38.291,
+     "endSec": 38.431
+    },
+    {
+     "text": "due",
+     "startSec": 38.431,
+     "endSec": 38.611
+    },
+    {
+     "text": "date",
+     "startSec": 38.611,
+     "endSec": 38.931
+    },
+    {
+     "text": "is",
+     "startSec": 38.931,
+     "endSec": 39.071
+    },
+    {
+     "text": "printed",
+     "startSec": 39.071,
+     "endSec": 39.331
+    },
+    {
+     "text": "on",
+     "startSec": 39.331,
+     "endSec": 39.631
+    },
+    {
+     "text": "this",
+     "startSec": 39.631,
+     "endSec": 39.791
+    },
+    {
+     "text": "receipt.",
+     "startSec": 39.791,
+     "endSec": 40.131
+    }
+   ],
+   "linking": [
+    {
+     "span": "as you",
+     "type": "palatalization",
+     "ipa": "/əʒu/",
+     "noteJa": "as が弱く /əz/ になり、語尾の /z/ が次の you の /j/ と混ざって /ʒ/ になって、「アズ ユー」ではなく「アジュー」のように聞こえます。"
+    },
+    {
+     "span": "printed on",
+     "type": "linking",
+     "ipa": "/ˈprɪntɪd‿ɑn/",
+     "noteJa": "printed の語尾の /d/ が次の on の母音につながって、「プリンティッド オン」が「プリンティドン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "male",
+   "startSec": 41.61,
+   "endSec": 44.847,
+   "text": "Thank you. This year I want to read one book every week.",
+   "translationJa": "ありがとうございます。今年は毎週 1 冊本を読みたいと思っています。",
+   "chunks": [
+    {
+     "text": "Thank you.",
+     "startSec": 41.61,
+     "endSec": 41.99
+    },
+    {
+     "text": "This year I want to read",
+     "startSec": 42.25,
+     "endSec": 43.25
+    },
+    {
+     "text": "one book every week.",
+     "startSec": 43.25,
+     "endSec": 44.33
+    }
+   ],
+   "words": [
+    {
+     "text": "Thank",
+     "startSec": 41.61,
+     "endSec": 41.75
+    },
+    {
+     "text": "you.",
+     "startSec": 41.75,
+     "endSec": 41.99
+    },
+    {
+     "text": "This",
+     "startSec": 42.25,
+     "endSec": 42.47
+    },
+    {
+     "text": "year",
+     "startSec": 42.47,
+     "endSec": 42.69
+    },
+    {
+     "text": "I",
+     "startSec": 42.69,
+     "endSec": 42.85
+    },
+    {
+     "text": "want",
+     "startSec": 42.85,
+     "endSec": 42.99
+    },
+    {
+     "text": "to",
+     "startSec": 42.99,
+     "endSec": 43.11
+    },
+    {
+     "text": "read",
+     "startSec": 43.11,
+     "endSec": 43.25
+    },
+    {
+     "text": "one",
+     "startSec": 43.25,
+     "endSec": 43.51
+    },
+    {
+     "text": "book",
+     "startSec": 43.51,
+     "endSec": 43.77
+    },
+    {
+     "text": "every",
+     "startSec": 43.77,
+     "endSec": 44.05
+    },
+    {
+     "text": "week.",
+     "startSec": 44.05,
+     "endSec": 44.33
+    }
+   ],
+   "linking": [
+    {
+     "span": "This year",
+     "type": "palatalization",
+     "ipa": "/ðɪʃ jɪr/",
+     "noteJa": "this の語尾の /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ディス イヤー」ではなく「ディッシュ イヤー」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

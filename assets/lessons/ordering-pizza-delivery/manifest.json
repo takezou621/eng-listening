@@ -1,0 +1,127 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "ordering-pizza-delivery",
+ "lines": {
+  "L01_male.wav": {
+   "index": 1,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Hello, I want to order a pizza for delivery tonight, please.",
+   "chars": 60,
+   "durationSec": 3.882,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_female.wav": {
+   "index": 2,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Sure. What kind of pizza would you like to order today?",
+   "chars": 55,
+   "durationSec": 3.25,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_male.wav": {
+   "index": 3,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "I'd like a large pepperoni with extra cheese, and some fries too.",
+   "chars": 65,
+   "durationSec": 4.212,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_female.wav": {
+   "index": 4,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "I'm sorry, but we're out of fries. Would you like a salad instead?",
+   "chars": 66,
+   "durationSec": 4.179,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_male.wav": {
+   "index": 5,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "No, thanks. What do you have for drinks? I'd like something cold.",
+   "chars": 65,
+   "durationSec": 4.07,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_female.wav": {
+   "index": 6,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "We have soda, lemonade, and water to drink. A large soda is three dollars.",
+   "chars": 74,
+   "durationSec": 5.562,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_male.wav": {
+   "index": 7,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Okay. I'm sort of thirsty, so I'll take a large soda too.",
+   "chars": 57,
+   "durationSec": 4.219,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_female.wav": {
+   "index": 8,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Sure. We have a lot of orders tonight, so it will take about fifty minutes.",
+   "chars": 75,
+   "durationSec": 5.068,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_male.wav": {
+   "index": 9,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "That's fine. I've got to finish some homework, so fifty minutes is perfect.",
+   "chars": 75,
+   "durationSec": 4.528,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_female.wav": {
+   "index": 10,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Can I get your address, please?",
+   "chars": 31,
+   "durationSec": 2.173,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_male.wav": {
+   "index": 11,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Sure. It's the blue house on Maple Street, across from the park.",
+   "chars": 64,
+   "durationSec": 4.19,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L12_female.wav": {
+   "index": 12,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Got it. Your pizza and soda are going to arrive in about fifty minutes.",
+   "chars": 71,
+   "durationSec": 4.756,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 31,
+  "lessonRequests": 1,
+  "monthChars": 10382,
+  "monthRequests": 174,
+  "monthlyStopChars": 900000
+ }
+}
