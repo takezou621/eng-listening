@@ -1,0 +1,1048 @@
+{
+ "id": "ordering-at-a-food-truck",
+ "title": "Ordering at a Food Truck",
+ "titleJa": "屋台で食べ物を買う",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "food-truck",
+ "audio": "audio.m4a",
+ "durationSec": 48.662,
+ "speakerNames": {
+  "female": "Vendor",
+  "male": "Tyler"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-10T18:11:42Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "male",
+   "startSec": 0.0,
+   "endSec": 2.711,
+   "text": "Hi! What's the most popular item today?",
+   "translationJa": "こんにちは！今日一番人気の商品は何ですか。",
+   "chunks": [
+    {
+     "text": "Hi!",
+     "startSec": 0.0,
+     "endSec": 0.28
+    },
+    {
+     "text": "What's the most popular item today?",
+     "startSec": 0.52,
+     "endSec": 2.18
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi!",
+     "startSec": 0.0,
+     "endSec": 0.28
+    },
+    {
+     "text": "What's",
+     "startSec": 0.52,
+     "endSec": 0.78
+    },
+    {
+     "text": "the",
+     "startSec": 0.78,
+     "endSec": 0.88
+    },
+    {
+     "text": "most",
+     "startSec": 0.88,
+     "endSec": 1.04
+    },
+    {
+     "text": "popular",
+     "startSec": 1.04,
+     "endSec": 1.48
+    },
+    {
+     "text": "item",
+     "startSec": 1.48,
+     "endSec": 1.82
+    },
+    {
+     "text": "today?",
+     "startSec": 1.82,
+     "endSec": 2.18
+    }
+   ],
+   "linking": [
+    {
+     "span": "most popular",
+     "type": "elision",
+     "ipa": "/moʊs ˈpɑpjələr/",
+     "noteJa": "most の語尾の st の /t/ が、次の popular の /p/ の前で落ちて、「モースト ポピュラー」ではなく「モウス パピュラー」のように聞こえます。"
+    },
+    {
+     "span": "item",
+     "type": "flapping",
+     "ipa": "/ˈaɪɾəm/",
+     "noteJa": "item の /t/ が母音に挟まれて日本語の「ラ」に近い弾音になり、「アイテム」ではなく「アイラム」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "female",
+   "startSec": 3.211,
+   "endSec": 7.735,
+   "text": "The chicken tacos, for sure. We just sold out of the fish ones.",
+   "translationJa": "やっぱりチキンタコスですね。魚のタコスはちょうど売り切れてしまったところです。",
+   "chunks": [
+    {
+     "text": "The chicken tacos, for sure.",
+     "startSec": 3.211,
+     "endSec": 4.991
+    },
+    {
+     "text": "We just sold out of the fish ones.",
+     "startSec": 5.491,
+     "endSec": 7.091
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 3.211,
+     "endSec": 3.311
+    },
+    {
+     "text": "chicken",
+     "startSec": 3.311,
+     "endSec": 3.611
+    },
+    {
+     "text": "tacos,",
+     "startSec": 3.611,
+     "endSec": 4.051
+    },
+    {
+     "text": "for",
+     "startSec": 4.511,
+     "endSec": 4.691
+    },
+    {
+     "text": "sure.",
+     "startSec": 4.691,
+     "endSec": 4.991
+    },
+    {
+     "text": "We",
+     "startSec": 5.491,
+     "endSec": 5.651
+    },
+    {
+     "text": "just",
+     "startSec": 5.651,
+     "endSec": 5.831
+    },
+    {
+     "text": "sold",
+     "startSec": 5.831,
+     "endSec": 6.151
+    },
+    {
+     "text": "out",
+     "startSec": 6.151,
+     "endSec": 6.371
+    },
+    {
+     "text": "of",
+     "startSec": 6.371,
+     "endSec": 6.491
+    },
+    {
+     "text": "the",
+     "startSec": 6.491,
+     "endSec": 6.571
+    },
+    {
+     "text": "fish",
+     "startSec": 6.571,
+     "endSec": 6.771
+    },
+    {
+     "text": "ones.",
+     "startSec": 6.771,
+     "endSec": 7.091
+    }
+   ],
+   "linking": [
+    {
+     "span": "just sold",
+     "type": "elision",
+     "ipa": "/dʒəs soʊld/",
+     "noteJa": "just の語尾の /t/ が、次の sold の /s/ の前で落ちて、「ジャスト ソウルド」ではなく「ジャス ソウルド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "startSec": 8.235,
+   "endSec": 10.827,
+   "text": "Great. I'll take two of those, please.",
+   "translationJa": "いいですね。それを 2 つください。",
+   "chunks": [
+    {
+     "text": "Great.",
+     "startSec": 8.235,
+     "endSec": 8.515
+    },
+    {
+     "text": "I'll take two of those, please.",
+     "startSec": 8.895,
+     "endSec": 10.155
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 8.235,
+     "endSec": 8.515
+    },
+    {
+     "text": "I'll",
+     "startSec": 8.895,
+     "endSec": 8.995
+    },
+    {
+     "text": "take",
+     "startSec": 8.995,
+     "endSec": 9.155
+    },
+    {
+     "text": "two",
+     "startSec": 9.155,
+     "endSec": 9.395
+    },
+    {
+     "text": "of",
+     "startSec": 9.395,
+     "endSec": 9.515
+    },
+    {
+     "text": "those,",
+     "startSec": 9.515,
+     "endSec": 9.735
+    },
+    {
+     "text": "please.",
+     "startSec": 9.935,
+     "endSec": 10.155
+    }
+   ],
+   "linking": [
+    {
+     "span": "of those,",
+     "type": "weak-form",
+     "ipa": "/əv ðoʊz/",
+     "noteJa": "of が弱形になって /əv/ になり、「オブ ゾウズ」ではなく「アヴ ゾウズ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "startSec": 11.327,
+   "endSec": 15.053,
+   "text": "Good choice. We also made fresh lemonade this morning.",
+   "translationJa": "いい選択です。今朝作ったレモネードもありますよ。",
+   "chunks": [
+    {
+     "text": "Good choice.",
+     "startSec": 11.327,
+     "endSec": 11.807
+    },
+    {
+     "text": "We also made fresh lemonade this morning.",
+     "startSec": 11.807,
+     "endSec": 14.507
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 11.327,
+     "endSec": 11.527
+    },
+    {
+     "text": "choice.",
+     "startSec": 11.527,
+     "endSec": 11.807
+    },
+    {
+     "text": "We",
+     "startSec": 11.807,
+     "endSec": 12.527
+    },
+    {
+     "text": "also",
+     "startSec": 12.527,
+     "endSec": 12.687
+    },
+    {
+     "text": "made",
+     "startSec": 12.687,
+     "endSec": 13.067
+    },
+    {
+     "text": "fresh",
+     "startSec": 13.067,
+     "endSec": 13.387
+    },
+    {
+     "text": "lemonade",
+     "startSec": 13.387,
+     "endSec": 13.967
+    },
+    {
+     "text": "this",
+     "startSec": 13.967,
+     "endSec": 14.167
+    },
+    {
+     "text": "morning.",
+     "startSec": 14.167,
+     "endSec": 14.507
+    }
+   ],
+   "linking": []
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "startSec": 15.553,
+   "endSec": 18.325,
+   "text": "Sounds good. How long is the wait right now?",
+   "translationJa": "いいですね。今どれくらい待ちますか。",
+   "chunks": [
+    {
+     "text": "Sounds good.",
+     "startSec": 15.553,
+     "endSec": 16.193
+    },
+    {
+     "text": "How long is the wait right now?",
+     "startSec": 16.493,
+     "endSec": 17.833
+    }
+   ],
+   "words": [
+    {
+     "text": "Sounds",
+     "startSec": 15.553,
+     "endSec": 15.793
+    },
+    {
+     "text": "good.",
+     "startSec": 15.793,
+     "endSec": 16.193
+    },
+    {
+     "text": "How",
+     "startSec": 16.493,
+     "endSec": 16.673
+    },
+    {
+     "text": "long",
+     "startSec": 16.673,
+     "endSec": 16.853
+    },
+    {
+     "text": "is",
+     "startSec": 16.853,
+     "endSec": 17.073
+    },
+    {
+     "text": "the",
+     "startSec": 17.073,
+     "endSec": 17.173
+    },
+    {
+     "text": "wait",
+     "startSec": 17.173,
+     "endSec": 17.333
+    },
+    {
+     "text": "right",
+     "startSec": 17.333,
+     "endSec": 17.613
+    },
+    {
+     "text": "now?",
+     "startSec": 17.613,
+     "endSec": 17.833
+    }
+   ],
+   "linking": [
+    {
+     "span": "right now?",
+     "type": "elision",
+     "ipa": "/raɪ naʊ/",
+     "noteJa": "right の語尾の /t/ が、次の now の /n/ の前で落ちて、「ライト ナウ」ではなく「ライ ナウ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "startSec": 18.825,
+   "endSec": 22.828,
+   "text": "About ten minutes. Most people come between twelve and one.",
+   "translationJa": "10 分ほどです。ほとんどのお客様は 12 時から 1 時の間にいらっしゃいます。",
+   "chunks": [
+    {
+     "text": "About ten minutes.",
+     "startSec": 18.825,
+     "endSec": 19.725
+    },
+    {
+     "text": "Most people come between twelve and one.",
+     "startSec": 20.225,
+     "endSec": 22.325
+    }
+   ],
+   "words": [
+    {
+     "text": "About",
+     "startSec": 18.825,
+     "endSec": 19.045
+    },
+    {
+     "text": "ten",
+     "startSec": 19.045,
+     "endSec": 19.385
+    },
+    {
+     "text": "minutes.",
+     "startSec": 19.385,
+     "endSec": 19.725
+    },
+    {
+     "text": "Most",
+     "startSec": 20.225,
+     "endSec": 20.465
+    },
+    {
+     "text": "people",
+     "startSec": 20.465,
+     "endSec": 20.785
+    },
+    {
+     "text": "come",
+     "startSec": 20.785,
+     "endSec": 21.105
+    },
+    {
+     "text": "between",
+     "startSec": 21.105,
+     "endSec": 21.325
+    },
+    {
+     "text": "twelve",
+     "startSec": 21.325,
+     "endSec": 21.745
+    },
+    {
+     "text": "and",
+     "startSec": 21.745,
+     "endSec": 22.065
+    },
+    {
+     "text": "one.",
+     "startSec": 22.065,
+     "endSec": 22.325
+    }
+   ],
+   "linking": [
+    {
+     "span": "Most people",
+     "type": "elision",
+     "ipa": "/moʊs ˈpiːpəl/",
+     "noteJa": "Most の語尾の /t/ が、次の people の /p/ の前で落ちて、「モースト ピープル」ではなく「モウス ピープル」のように聞こえます。"
+    },
+    {
+     "span": "and one.",
+     "type": "weak-form",
+     "ipa": "/ən wʌn/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド ワン」ではなく「アン ワン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "startSec": 23.328,
+   "endSec": 27.103,
+   "text": "Okay. I'll come back then. I left my cash at home anyway.",
+   "translationJa": "わかりました。それじゃ、また来ます。どうせ現金は家に置いてきたので。",
+   "chunks": [
+    {
+     "text": "Okay.",
+     "startSec": 23.328,
+     "endSec": 23.548
+    },
+    {
+     "text": "I'll come back then.",
+     "startSec": 23.988,
+     "endSec": 24.748
+    },
+    {
+     "text": "I left my cash at home anyway.",
+     "startSec": 25.008,
+     "endSec": 26.408
+    }
+   ],
+   "words": [
+    {
+     "text": "Okay.",
+     "startSec": 23.328,
+     "endSec": 23.548
+    },
+    {
+     "text": "I'll",
+     "startSec": 23.988,
+     "endSec": 24.128
+    },
+    {
+     "text": "come",
+     "startSec": 24.128,
+     "endSec": 24.288
+    },
+    {
+     "text": "back",
+     "startSec": 24.288,
+     "endSec": 24.488
+    },
+    {
+     "text": "then.",
+     "startSec": 24.488,
+     "endSec": 24.748
+    },
+    {
+     "text": "I",
+     "startSec": 25.008,
+     "endSec": 25.108
+    },
+    {
+     "text": "left",
+     "startSec": 25.108,
+     "endSec": 25.288
+    },
+    {
+     "text": "my",
+     "startSec": 25.288,
+     "endSec": 25.488
+    },
+    {
+     "text": "cash",
+     "startSec": 25.488,
+     "endSec": 25.768
+    },
+    {
+     "text": "at",
+     "startSec": 25.768,
+     "endSec": 25.968
+    },
+    {
+     "text": "home",
+     "startSec": 25.968,
+     "endSec": 26.128
+    },
+    {
+     "text": "anyway.",
+     "startSec": 26.128,
+     "endSec": 26.408
+    }
+   ],
+   "linking": [
+    {
+     "span": "left my",
+     "type": "elision",
+     "ipa": "/lɛf maɪ/",
+     "noteJa": "left の語尾の /t/ が、次の my の /m/ の前で落ちて、「レフト マイ」ではなく「レフ マイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "startSec": 27.603,
+   "endSec": 32.933,
+   "text": "No problem. We take cards too. You can order now and come back in ten minutes.",
+   "translationJa": "問題ありません。カードも使えますよ。今ご注文いただいて、10 分後に取りに来ていただけます。",
+   "chunks": [
+    {
+     "text": "No problem.",
+     "startSec": 27.603,
+     "endSec": 28.243
+    },
+    {
+     "text": "We take cards too.",
+     "startSec": 28.623,
+     "endSec": 29.703
+    },
+    {
+     "text": "You can order now and come back in ten minutes.",
+     "startSec": 30.043,
+     "endSec": 32.223
+    }
+   ],
+   "words": [
+    {
+     "text": "No",
+     "startSec": 27.603,
+     "endSec": 27.783
+    },
+    {
+     "text": "problem.",
+     "startSec": 27.783,
+     "endSec": 28.243
+    },
+    {
+     "text": "We",
+     "startSec": 28.623,
+     "endSec": 28.783
+    },
+    {
+     "text": "take",
+     "startSec": 28.783,
+     "endSec": 28.983
+    },
+    {
+     "text": "cards",
+     "startSec": 28.983,
+     "endSec": 29.343
+    },
+    {
+     "text": "too.",
+     "startSec": 29.343,
+     "endSec": 29.703
+    },
+    {
+     "text": "You",
+     "startSec": 30.043,
+     "endSec": 30.223
+    },
+    {
+     "text": "can",
+     "startSec": 30.223,
+     "endSec": 30.363
+    },
+    {
+     "text": "order",
+     "startSec": 30.363,
+     "endSec": 30.563
+    },
+    {
+     "text": "now",
+     "startSec": 30.563,
+     "endSec": 30.863
+    },
+    {
+     "text": "and",
+     "startSec": 30.863,
+     "endSec": 31.083
+    },
+    {
+     "text": "come",
+     "startSec": 31.083,
+     "endSec": 31.263
+    },
+    {
+     "text": "back",
+     "startSec": 31.263,
+     "endSec": 31.503
+    },
+    {
+     "text": "in",
+     "startSec": 31.503,
+     "endSec": 31.703
+    },
+    {
+     "text": "ten",
+     "startSec": 31.703,
+     "endSec": 31.943
+    },
+    {
+     "text": "minutes.",
+     "startSec": 31.943,
+     "endSec": 32.223
+    }
+   ],
+   "linking": []
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "startSec": 33.433,
+   "endSec": 36.593,
+   "text": "Thanks. My friend asked me to bring lunch back for her.",
+   "translationJa": "ありがとう。友達が昼食を持って帰ってほしいと言っていたんだ。",
+   "chunks": [
+    {
+     "text": "Thanks.",
+     "startSec": 33.433,
+     "endSec": 33.653
+    },
+    {
+     "text": "My friend asked me to bring lunch back for her.",
+     "startSec": 34.033,
+     "endSec": 36.173
+    }
+   ],
+   "words": [
+    {
+     "text": "Thanks.",
+     "startSec": 33.433,
+     "endSec": 33.653
+    },
+    {
+     "text": "My",
+     "startSec": 34.033,
+     "endSec": 34.193
+    },
+    {
+     "text": "friend",
+     "startSec": 34.193,
+     "endSec": 34.433
+    },
+    {
+     "text": "asked",
+     "startSec": 34.433,
+     "endSec": 34.693
+    },
+    {
+     "text": "me",
+     "startSec": 34.693,
+     "endSec": 34.973
+    },
+    {
+     "text": "to",
+     "startSec": 34.973,
+     "endSec": 35.093
+    },
+    {
+     "text": "bring",
+     "startSec": 35.093,
+     "endSec": 35.233
+    },
+    {
+     "text": "lunch",
+     "startSec": 35.233,
+     "endSec": 35.453
+    },
+    {
+     "text": "back",
+     "startSec": 35.453,
+     "endSec": 35.753
+    },
+    {
+     "text": "for",
+     "startSec": 35.753,
+     "endSec": 35.953
+    },
+    {
+     "text": "her.",
+     "startSec": 35.953,
+     "endSec": 36.173
+    }
+   ],
+   "linking": [
+    {
+     "span": "asked me",
+     "type": "elision",
+     "ipa": "/æsk mi/",
+     "noteJa": "asked の語尾の /t/ が、次の me の /m/ の前で落ちて、「アスクト ミー」ではなく「アスク ミー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "startSec": 37.093,
+   "endSec": 40.339,
+   "text": "Sure. The drinks are in the cooler next to the truck.",
+   "translationJa": "もちろんです。飲み物はトラックの隣のクーラーに入っています。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 37.093,
+     "endSec": 37.393
+    },
+    {
+     "text": "The drinks are in the cooler next to the truck.",
+     "startSec": 37.733,
+     "endSec": 39.753
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 37.093,
+     "endSec": 37.393
+    },
+    {
+     "text": "The",
+     "startSec": 37.733,
+     "endSec": 37.873
+    },
+    {
+     "text": "drinks",
+     "startSec": 37.873,
+     "endSec": 38.113
+    },
+    {
+     "text": "are",
+     "startSec": 38.113,
+     "endSec": 38.353
+    },
+    {
+     "text": "in",
+     "startSec": 38.353,
+     "endSec": 38.493
+    },
+    {
+     "text": "the",
+     "startSec": 38.493,
+     "endSec": 38.593
+    },
+    {
+     "text": "cooler",
+     "startSec": 38.593,
+     "endSec": 38.793
+    },
+    {
+     "text": "next",
+     "startSec": 38.793,
+     "endSec": 39.213
+    },
+    {
+     "text": "to",
+     "startSec": 39.213,
+     "endSec": 39.453
+    },
+    {
+     "text": "the",
+     "startSec": 39.453,
+     "endSec": 39.533
+    },
+    {
+     "text": "truck.",
+     "startSec": 39.533,
+     "endSec": 39.753
+    }
+   ],
+   "linking": [
+    {
+     "span": "next to",
+     "type": "elision",
+     "ipa": "/nɛks tə/",
+     "noteJa": "next の語尾の /t/ が、次の to の /t/ と重なるため落ちて、「ネクスト トゥ」ではなく「ネクス トゥ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "male",
+   "startSec": 40.839,
+   "endSec": 44.301,
+   "text": "Got it. This is my first time at a food truck, actually.",
+   "translationJa": "わかりました。実は屋台で買うのはこれが初めてなんです。",
+   "chunks": [
+    {
+     "text": "Got it.",
+     "startSec": 40.839,
+     "endSec": 41.179
+    },
+    {
+     "text": "This is my first time at a food truck, actually.",
+     "startSec": 41.459,
+     "endSec": 43.679
+    }
+   ],
+   "words": [
+    {
+     "text": "Got",
+     "startSec": 40.839,
+     "endSec": 41.039
+    },
+    {
+     "text": "it.",
+     "startSec": 41.039,
+     "endSec": 41.179
+    },
+    {
+     "text": "This",
+     "startSec": 41.459,
+     "endSec": 41.619
+    },
+    {
+     "text": "is",
+     "startSec": 41.619,
+     "endSec": 41.719
+    },
+    {
+     "text": "my",
+     "startSec": 41.719,
+     "endSec": 41.899
+    },
+    {
+     "text": "first",
+     "startSec": 41.899,
+     "endSec": 42.139
+    },
+    {
+     "text": "time",
+     "startSec": 42.139,
+     "endSec": 42.439
+    },
+    {
+     "text": "at",
+     "startSec": 42.439,
+     "endSec": 42.579
+    },
+    {
+     "text": "a",
+     "startSec": 42.579,
+     "endSec": 42.639
+    },
+    {
+     "text": "food",
+     "startSec": 42.639,
+     "endSec": 42.839
+    },
+    {
+     "text": "truck,",
+     "startSec": 42.839,
+     "endSec": 43.079
+    },
+    {
+     "text": "actually.",
+     "startSec": 43.359,
+     "endSec": 43.679
+    }
+   ],
+   "linking": [
+    {
+     "span": "first time",
+     "type": "elision",
+     "ipa": "/fɜrs taɪm/",
+     "noteJa": "first の語尾の /t/ が、次の time の /t/ と重なるため落ちて、「ファースト タイム」ではなく「ファース タイム」のように聞こえます。"
+    },
+    {
+     "span": "actually.",
+     "type": "palatalization",
+     "ipa": "/ˈæktʃuəli/",
+     "noteJa": "actually の /t/ が、次の u の /j/ と混ざって /tʃ/ になり、「アクトゥアリー」ではなく「アクチュアリー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "female",
+   "startSec": 44.801,
+   "endSec": 48.662,
+   "text": "I hope you like it! Come back next week and try the special.",
+   "translationJa": "気に入ってもらえるといいな！また来週、スペシャルメニューを試しに来てください。",
+   "chunks": [
+    {
+     "text": "I hope you like it!",
+     "startSec": 44.801,
+     "endSec": 45.841
+    },
+    {
+     "text": "Come back next week and try the special.",
+     "startSec": 46.241,
+     "endSec": 48.041
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 44.801,
+     "endSec": 44.881
+    },
+    {
+     "text": "hope",
+     "startSec": 44.881,
+     "endSec": 45.101
+    },
+    {
+     "text": "you",
+     "startSec": 45.101,
+     "endSec": 45.281
+    },
+    {
+     "text": "like",
+     "startSec": 45.281,
+     "endSec": 45.481
+    },
+    {
+     "text": "it!",
+     "startSec": 45.481,
+     "endSec": 45.841
+    },
+    {
+     "text": "Come",
+     "startSec": 46.241,
+     "endSec": 46.361
+    },
+    {
+     "text": "back",
+     "startSec": 46.361,
+     "endSec": 46.601
+    },
+    {
+     "text": "next",
+     "startSec": 46.601,
+     "endSec": 46.801
+    },
+    {
+     "text": "week",
+     "startSec": 46.801,
+     "endSec": 47.161
+    },
+    {
+     "text": "and",
+     "startSec": 47.161,
+     "endSec": 47.381
+    },
+    {
+     "text": "try",
+     "startSec": 47.381,
+     "endSec": 47.581
+    },
+    {
+     "text": "the",
+     "startSec": 47.581,
+     "endSec": 47.741
+    },
+    {
+     "text": "special.",
+     "startSec": 47.741,
+     "endSec": 48.041
+    }
+   ],
+   "linking": [
+    {
+     "span": "next week",
+     "type": "elision",
+     "ipa": "/nɛks wiːk/",
+     "noteJa": "next の語尾の /t/ が、次の week の /w/ の前で落ちて、「ネクスト ウィーク」ではなく「ネクス ウィーク」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

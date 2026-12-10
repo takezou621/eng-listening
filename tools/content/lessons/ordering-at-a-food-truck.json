@@ -1,0 +1,236 @@
+{
+ "id": "ordering-at-a-food-truck",
+ "title": "Ordering at a Food Truck",
+ "titleJa": "屋台で食べ物を買う",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "food-truck",
+ "speakerNames": {
+  "female": "Vendor",
+  "male": "Tyler"
+ },
+ "lines": [
+  {
+   "index": 1,
+   "speaker": "male",
+   "text": "Hi! What's the most popular item today?",
+   "translationJa": "こんにちは！今日一番人気の商品は何ですか。",
+   "chunks": [
+    "Hi!",
+    "What's the most popular item today?"
+   ],
+   "linking": [
+    {
+     "span": "most popular",
+     "type": "elision",
+     "ipa": "/moʊs ˈpɑpjələr/",
+     "noteJa": "most の語尾の st の /t/ が、次の popular の /p/ の前で落ちて、「モースト ポピュラー」ではなく「モウス パピュラー」のように聞こえます。"
+    },
+    {
+     "span": "item",
+     "type": "flapping",
+     "ipa": "/ˈaɪɾəm/",
+     "noteJa": "item の /t/ が母音に挟まれて日本語の「ラ」に近い弾音になり、「アイテム」ではなく「アイラム」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "text": "The chicken tacos, for sure. We just sold out of the fish ones.",
+   "translationJa": "やっぱりチキンタコスですね。魚のタコスはちょうど売り切れてしまったところです。",
+   "chunks": [
+    "The chicken tacos, for sure.",
+    "We just sold out of the fish ones."
+   ],
+   "linking": [
+    {
+     "span": "just sold",
+     "type": "elision",
+     "ipa": "/dʒəs soʊld/",
+     "noteJa": "just の語尾の /t/ が、次の sold の /s/ の前で落ちて、「ジャスト ソウルド」ではなく「ジャス ソウルド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "text": "Great. I'll take two of those, please.",
+   "translationJa": "いいですね。それを 2 つください。",
+   "chunks": [
+    "Great.",
+    "I'll take two of those, please."
+   ],
+   "linking": [
+    {
+     "span": "of those,",
+     "type": "weak-form",
+     "ipa": "/əv ðoʊz/",
+     "noteJa": "of が弱形になって /əv/ になり、「オブ ゾウズ」ではなく「アヴ ゾウズ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "text": "Good choice. We also made fresh lemonade this morning.",
+   "translationJa": "いい選択です。今朝作ったレモネードもありますよ。",
+   "chunks": [
+    "Good choice.",
+    "We also made fresh lemonade this morning."
+   ],
+   "linking": []
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "text": "Sounds good. How long is the wait right now?",
+   "translationJa": "いいですね。今どれくらい待ちますか。",
+   "chunks": [
+    "Sounds good.",
+    "How long is the wait right now?"
+   ],
+   "linking": [
+    {
+     "span": "right now?",
+     "type": "elision",
+     "ipa": "/raɪ naʊ/",
+     "noteJa": "right の語尾の /t/ が、次の now の /n/ の前で落ちて、「ライト ナウ」ではなく「ライ ナウ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "text": "About ten minutes. Most people come between twelve and one.",
+   "translationJa": "10 分ほどです。ほとんどのお客様は 12 時から 1 時の間にいらっしゃいます。",
+   "chunks": [
+    "About ten minutes.",
+    "Most people come between twelve and one."
+   ],
+   "linking": [
+    {
+     "span": "Most people",
+     "type": "elision",
+     "ipa": "/moʊs ˈpiːpəl/",
+     "noteJa": "Most の語尾の /t/ が、次の people の /p/ の前で落ちて、「モースト ピープル」ではなく「モウス ピープル」のように聞こえます。"
+    },
+    {
+     "span": "and one.",
+     "type": "weak-form",
+     "ipa": "/ən wʌn/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド ワン」ではなく「アン ワン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "text": "Okay. I'll come back then. I left my cash at home anyway.",
+   "translationJa": "わかりました。それじゃ、また来ます。どうせ現金は家に置いてきたので。",
+   "chunks": [
+    "Okay.",
+    "I'll come back then.",
+    "I left my cash at home anyway."
+   ],
+   "linking": [
+    {
+     "span": "left my",
+     "type": "elision",
+     "ipa": "/lɛf maɪ/",
+     "noteJa": "left の語尾の /t/ が、次の my の /m/ の前で落ちて、「レフト マイ」ではなく「レフ マイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "text": "No problem. We take cards too. You can order now and come back in ten minutes.",
+   "translationJa": "問題ありません。カードも使えますよ。今ご注文いただいて、10 分後に取りに来ていただけます。",
+   "chunks": [
+    "No problem.",
+    "We take cards too.",
+    "You can order now and come back in ten minutes."
+   ],
+   "linking": []
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "text": "Thanks. My friend asked me to bring lunch back for her.",
+   "translationJa": "ありがとう。友達が昼食を持って帰ってほしいと言っていたんだ。",
+   "chunks": [
+    "Thanks.",
+    "My friend asked me to bring lunch back for her."
+   ],
+   "linking": [
+    {
+     "span": "asked me",
+     "type": "elision",
+     "ipa": "/æsk mi/",
+     "noteJa": "asked の語尾の /t/ が、次の me の /m/ の前で落ちて、「アスクト ミー」ではなく「アスク ミー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "text": "Sure. The drinks are in the cooler next to the truck.",
+   "translationJa": "もちろんです。飲み物はトラックの隣のクーラーに入っています。",
+   "chunks": [
+    "Sure.",
+    "The drinks are in the cooler next to the truck."
+   ],
+   "linking": [
+    {
+     "span": "next to",
+     "type": "elision",
+     "ipa": "/nɛks tə/",
+     "noteJa": "next の語尾の /t/ が、次の to の /t/ と重なるため落ちて、「ネクスト トゥ」ではなく「ネクス トゥ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "male",
+   "text": "Got it. This is my first time at a food truck, actually.",
+   "translationJa": "わかりました。実は屋台で買うのはこれが初めてなんです。",
+   "chunks": [
+    "Got it.",
+    "This is my first time at a food truck, actually."
+   ],
+   "linking": [
+    {
+     "span": "first time",
+     "type": "elision",
+     "ipa": "/fɜrs taɪm/",
+     "noteJa": "first の語尾の /t/ が、次の time の /t/ と重なるため落ちて、「ファースト タイム」ではなく「ファース タイム」のように聞こえます。"
+    },
+    {
+     "span": "actually.",
+     "type": "palatalization",
+     "ipa": "/ˈæktʃuəli/",
+     "noteJa": "actually の /t/ が、次の u の /j/ と混ざって /tʃ/ になり、「アクトゥアリー」ではなく「アクチュアリー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "speaker": "female",
+   "text": "I hope you like it! Come back next week and try the special.",
+   "translationJa": "気に入ってもらえるといいな！また来週、スペシャルメニューを試しに来てください。",
+   "chunks": [
+    "I hope you like it!",
+    "Come back next week and try the special."
+   ],
+   "linking": [
+    {
+     "span": "next week",
+     "type": "elision",
+     "ipa": "/nɛks wiːk/",
+     "noteJa": "next の語尾の /t/ が、次の week の /w/ の前で落ちて、「ネクスト ウィーク」ではなく「ネクス ウィーク」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

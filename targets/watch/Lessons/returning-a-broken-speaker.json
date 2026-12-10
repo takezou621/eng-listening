@@ -1,0 +1,1142 @@
+{
+ "id": "returning-a-broken-speaker",
+ "title": "Returning a Broken Speaker",
+ "titleJa": "壊れたスピーカーを返品する",
+ "type": "conversation",
+ "level": "intermediate",
+ "category": "electronics-store",
+ "audio": "audio.m4a",
+ "durationSec": 53.095,
+ "speakerNames": {
+  "female": "Store Clerk",
+  "male": "Daniel"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-10T18:16:52Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "male",
+   "startSec": 0.0,
+   "endSec": 4.343,
+   "text": "Hi, I bought this speaker here last week, and it already stopped working.",
+   "translationJa": "こんにちは。先週ここでこのスピーカーを買ったんですが、もう動かなくなってしまったんです。",
+   "chunks": [
+    {
+     "text": "Hi,",
+     "startSec": 0.0,
+     "endSec": 0.28
+    },
+    {
+     "text": "I bought this speaker here last week,",
+     "startSec": 0.54,
+     "endSec": 2.12
+    },
+    {
+     "text": "and it already stopped working.",
+     "startSec": 2.38,
+     "endSec": 3.5
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi,",
+     "startSec": 0.0,
+     "endSec": 0.28
+    },
+    {
+     "text": "I",
+     "startSec": 0.54,
+     "endSec": 0.64
+    },
+    {
+     "text": "bought",
+     "startSec": 0.64,
+     "endSec": 0.82
+    },
+    {
+     "text": "this",
+     "startSec": 0.82,
+     "endSec": 1.04
+    },
+    {
+     "text": "speaker",
+     "startSec": 1.04,
+     "endSec": 1.3
+    },
+    {
+     "text": "here",
+     "startSec": 1.3,
+     "endSec": 1.6
+    },
+    {
+     "text": "last",
+     "startSec": 1.6,
+     "endSec": 1.8
+    },
+    {
+     "text": "week,",
+     "startSec": 1.8,
+     "endSec": 2.12
+    },
+    {
+     "text": "and",
+     "startSec": 2.38,
+     "endSec": 2.46
+    },
+    {
+     "text": "it",
+     "startSec": 2.46,
+     "endSec": 2.52
+    },
+    {
+     "text": "already",
+     "startSec": 2.52,
+     "endSec": 2.78
+    },
+    {
+     "text": "stopped",
+     "startSec": 2.78,
+     "endSec": 3.1
+    },
+    {
+     "text": "working.",
+     "startSec": 3.1,
+     "endSec": 3.5
+    }
+   ],
+   "linking": [
+    {
+     "span": "last week,",
+     "type": "elision",
+     "ipa": "/læs wiːk/",
+     "noteJa": "last の語尾の /t/ が、次の week の /w/ の前で落ちて、「ラスト ウィーク」ではなく「ラス ウィーク」のように聞こえます。"
+    },
+    {
+     "span": "and it",
+     "type": "weak-form",
+     "ipa": "/ən ɪt/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド イット」ではなく「アン イット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "female",
+   "startSec": 4.843,
+   "endSec": 8.197,
+   "text": "I'm sorry to hear that. Do you have the receipt with you?",
+   "translationJa": "それは申し訳ありません。レシートはお持ちでしょうか。",
+   "chunks": [
+    {
+     "text": "I'm sorry to hear that.",
+     "startSec": 4.843,
+     "endSec": 6.043
+    },
+    {
+     "text": "Do you have the receipt with you?",
+     "startSec": 6.043,
+     "endSec": 7.723
+    }
+   ],
+   "words": [
+    {
+     "text": "I'm",
+     "startSec": 4.843,
+     "endSec": 5.023
+    },
+    {
+     "text": "sorry",
+     "startSec": 5.023,
+     "endSec": 5.283
+    },
+    {
+     "text": "to",
+     "startSec": 5.283,
+     "endSec": 5.543
+    },
+    {
+     "text": "hear",
+     "startSec": 5.543,
+     "endSec": 5.743
+    },
+    {
+     "text": "that.",
+     "startSec": 5.743,
+     "endSec": 6.043
+    },
+    {
+     "text": "Do",
+     "startSec": 6.043,
+     "endSec": 6.623
+    },
+    {
+     "text": "you",
+     "startSec": 6.623,
+     "endSec": 6.723
+    },
+    {
+     "text": "have",
+     "startSec": 6.723,
+     "endSec": 6.883
+    },
+    {
+     "text": "the",
+     "startSec": 6.883,
+     "endSec": 7.003
+    },
+    {
+     "text": "receipt",
+     "startSec": 7.003,
+     "endSec": 7.283
+    },
+    {
+     "text": "with",
+     "startSec": 7.283,
+     "endSec": 7.523
+    },
+    {
+     "text": "you?",
+     "startSec": 7.523,
+     "endSec": 7.723
+    }
+   ],
+   "linking": [
+    {
+     "span": "Do you",
+     "type": "weak-form",
+     "ipa": "/du jə/",
+     "noteJa": "you が弱形になって /jə/ になり、「ドゥー ユー」ではなく「ドゥーヤ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "startSec": 8.697,
+   "endSec": 12.582,
+   "text": "Yes, here it is. I paid with my card last Friday night.",
+   "translationJa": "はい、これです。先週の金曜日の夜にカードで支払いました。",
+   "chunks": [
+    {
+     "text": "Yes, here it is.",
+     "startSec": 8.697,
+     "endSec": 9.757
+    },
+    {
+     "text": "I paid with my card last Friday night.",
+     "startSec": 10.177,
+     "endSec": 12.037
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 8.697,
+     "endSec": 8.897
+    },
+    {
+     "text": "here",
+     "startSec": 9.177,
+     "endSec": 9.297
+    },
+    {
+     "text": "it",
+     "startSec": 9.297,
+     "endSec": 9.437
+    },
+    {
+     "text": "is.",
+     "startSec": 9.437,
+     "endSec": 9.757
+    },
+    {
+     "text": "I",
+     "startSec": 10.177,
+     "endSec": 10.297
+    },
+    {
+     "text": "paid",
+     "startSec": 10.297,
+     "endSec": 10.497
+    },
+    {
+     "text": "with",
+     "startSec": 10.497,
+     "endSec": 10.717
+    },
+    {
+     "text": "my",
+     "startSec": 10.717,
+     "endSec": 10.857
+    },
+    {
+     "text": "card",
+     "startSec": 10.857,
+     "endSec": 11.137
+    },
+    {
+     "text": "last",
+     "startSec": 11.137,
+     "endSec": 11.377
+    },
+    {
+     "text": "Friday",
+     "startSec": 11.377,
+     "endSec": 11.697
+    },
+    {
+     "text": "night.",
+     "startSec": 11.697,
+     "endSec": 12.037
+    }
+   ],
+   "linking": [
+    {
+     "span": "last Friday",
+     "type": "elision",
+     "ipa": "/læs ˈfraɪdeɪ/",
+     "noteJa": "last の語尾の /t/ が、次の Friday の /f/ の前で落ちて、「ラスト フライデイ」ではなく「ラス フライデイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "startSec": 13.082,
+   "endSec": 16.388,
+   "text": "Thank you. What exactly happens when you turn it on?",
+   "translationJa": "ありがとうございます。電源を入れると、具体的にどうなりますか。",
+   "chunks": [
+    {
+     "text": "Thank you.",
+     "startSec": 13.082,
+     "endSec": 13.542
+    },
+    {
+     "text": "What exactly happens when you turn it on?",
+     "startSec": 13.822,
+     "endSec": 15.862
+    }
+   ],
+   "words": [
+    {
+     "text": "Thank",
+     "startSec": 13.082,
+     "endSec": 13.262
+    },
+    {
+     "text": "you.",
+     "startSec": 13.262,
+     "endSec": 13.542
+    },
+    {
+     "text": "What",
+     "startSec": 13.822,
+     "endSec": 14.042
+    },
+    {
+     "text": "exactly",
+     "startSec": 14.042,
+     "endSec": 14.262
+    },
+    {
+     "text": "happens",
+     "startSec": 14.262,
+     "endSec": 14.902
+    },
+    {
+     "text": "when",
+     "startSec": 14.902,
+     "endSec": 15.122
+    },
+    {
+     "text": "you",
+     "startSec": 15.122,
+     "endSec": 15.282
+    },
+    {
+     "text": "turn",
+     "startSec": 15.282,
+     "endSec": 15.482
+    },
+    {
+     "text": "it",
+     "startSec": 15.482,
+     "endSec": 15.642
+    },
+    {
+     "text": "on?",
+     "startSec": 15.642,
+     "endSec": 15.862
+    }
+   ],
+   "linking": [
+    {
+     "span": "exactly",
+     "type": "elision",
+     "ipa": "/ɪɡˈzækli/",
+     "noteJa": "exactly の /t/ が /k/ の後ろで落ちて、「イグザクトリー」ではなく「イグザクリー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "startSec": 16.888,
+   "endSec": 20.404,
+   "text": "The light comes on, but there's no sound from the left side.",
+   "translationJa": "ライトは点くんですが、左側から音が出ないんです。",
+   "chunks": [
+    {
+     "text": "The light comes on,",
+     "startSec": 16.888,
+     "endSec": 17.728
+    },
+    {
+     "text": "but there's no sound from the left side.",
+     "startSec": 17.988,
+     "endSec": 19.528
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 16.888,
+     "endSec": 16.988
+    },
+    {
+     "text": "light",
+     "startSec": 16.988,
+     "endSec": 17.168
+    },
+    {
+     "text": "comes",
+     "startSec": 17.168,
+     "endSec": 17.428
+    },
+    {
+     "text": "on,",
+     "startSec": 17.428,
+     "endSec": 17.728
+    },
+    {
+     "text": "but",
+     "startSec": 17.988,
+     "endSec": 18.068
+    },
+    {
+     "text": "there's",
+     "startSec": 18.068,
+     "endSec": 18.268
+    },
+    {
+     "text": "no",
+     "startSec": 18.268,
+     "endSec": 18.428
+    },
+    {
+     "text": "sound",
+     "startSec": 18.428,
+     "endSec": 18.708
+    },
+    {
+     "text": "from",
+     "startSec": 18.708,
+     "endSec": 18.928
+    },
+    {
+     "text": "the",
+     "startSec": 18.928,
+     "endSec": 19.028
+    },
+    {
+     "text": "left",
+     "startSec": 19.028,
+     "endSec": 19.188
+    },
+    {
+     "text": "side.",
+     "startSec": 19.188,
+     "endSec": 19.528
+    }
+   ],
+   "linking": [
+    {
+     "span": "left side.",
+     "type": "elision",
+     "ipa": "/lɛf saɪd/",
+     "noteJa": "left の語尾の /t/ が、次の side の /s/ の前で落ちて、「レフト サイド」ではなく「レフ サイド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "startSec": 20.904,
+   "endSec": 24.655,
+   "text": "I see. Let's test it here first, just to be sure.",
+   "translationJa": "なるほど。念のため、まずここで動かしてみましょう。",
+   "chunks": [
+    {
+     "text": "I see.",
+     "startSec": 20.904,
+     "endSec": 21.304
+    },
+    {
+     "text": "Let's test it here first, just to be sure.",
+     "startSec": 21.664,
+     "endSec": 24.124
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 20.904,
+     "endSec": 21.024
+    },
+    {
+     "text": "see.",
+     "startSec": 21.024,
+     "endSec": 21.304
+    },
+    {
+     "text": "Let's",
+     "startSec": 21.664,
+     "endSec": 22.024
+    },
+    {
+     "text": "test",
+     "startSec": 22.024,
+     "endSec": 22.184
+    },
+    {
+     "text": "it",
+     "startSec": 22.184,
+     "endSec": 22.404
+    },
+    {
+     "text": "here",
+     "startSec": 22.404,
+     "endSec": 22.564
+    },
+    {
+     "text": "first,",
+     "startSec": 22.564,
+     "endSec": 22.884
+    },
+    {
+     "text": "just",
+     "startSec": 23.284,
+     "endSec": 23.504
+    },
+    {
+     "text": "to",
+     "startSec": 23.504,
+     "endSec": 23.704
+    },
+    {
+     "text": "be",
+     "startSec": 23.704,
+     "endSec": 23.824
+    },
+    {
+     "text": "sure.",
+     "startSec": 23.824,
+     "endSec": 24.124
+    }
+   ],
+   "linking": []
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "startSec": 25.155,
+   "endSec": 29.317,
+   "text": "Sure. I mostly use it in my kitchen, so it hasn't gotten wet.",
+   "translationJa": "いいですよ。ほとんどキッチンで使っているので、水に濡れたことはないんです。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 25.155,
+     "endSec": 25.395
+    },
+    {
+     "text": "I mostly use it in my kitchen,",
+     "startSec": 25.715,
+     "endSec": 27.175
+    },
+    {
+     "text": "so it hasn't gotten wet.",
+     "startSec": 27.415,
+     "endSec": 28.475
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 25.155,
+     "endSec": 25.395
+    },
+    {
+     "text": "I",
+     "startSec": 25.715,
+     "endSec": 25.815
+    },
+    {
+     "text": "mostly",
+     "startSec": 25.815,
+     "endSec": 25.995
+    },
+    {
+     "text": "use",
+     "startSec": 25.995,
+     "endSec": 26.395
+    },
+    {
+     "text": "it",
+     "startSec": 26.395,
+     "endSec": 26.575
+    },
+    {
+     "text": "in",
+     "startSec": 26.575,
+     "endSec": 26.655
+    },
+    {
+     "text": "my",
+     "startSec": 26.655,
+     "endSec": 26.775
+    },
+    {
+     "text": "kitchen,",
+     "startSec": 26.775,
+     "endSec": 27.175
+    },
+    {
+     "text": "so",
+     "startSec": 27.415,
+     "endSec": 27.515
+    },
+    {
+     "text": "it",
+     "startSec": 27.515,
+     "endSec": 27.615
+    },
+    {
+     "text": "hasn't",
+     "startSec": 27.615,
+     "endSec": 27.955
+    },
+    {
+     "text": "gotten",
+     "startSec": 27.955,
+     "endSec": 28.135
+    },
+    {
+     "text": "wet.",
+     "startSec": 28.135,
+     "endSec": 28.475
+    }
+   ],
+   "linking": [
+    {
+     "span": "mostly",
+     "type": "elision",
+     "ipa": "/ˈmoʊsli/",
+     "noteJa": "mostly の /t/ が /s/ の後ろで落ちて、「モーストリー」ではなく「モウスリー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "startSec": 29.817,
+   "endSec": 33.834,
+   "text": "It looks fine inside. You can get a new one or a full refund.",
+   "translationJa": "中身は問題ないように見えますね。新しい製品との交換、または全額返金ができます。",
+   "chunks": [
+    {
+     "text": "It looks fine inside.",
+     "startSec": 29.817,
+     "endSec": 30.897
+    },
+    {
+     "text": "You can get a new one or a full refund.",
+     "startSec": 31.357,
+     "endSec": 33.077
+    }
+   ],
+   "words": [
+    {
+     "text": "It",
+     "startSec": 29.817,
+     "endSec": 29.937
+    },
+    {
+     "text": "looks",
+     "startSec": 29.937,
+     "endSec": 30.097
+    },
+    {
+     "text": "fine",
+     "startSec": 30.097,
+     "endSec": 30.457
+    },
+    {
+     "text": "inside.",
+     "startSec": 30.457,
+     "endSec": 30.897
+    },
+    {
+     "text": "You",
+     "startSec": 31.357,
+     "endSec": 31.517
+    },
+    {
+     "text": "can",
+     "startSec": 31.517,
+     "endSec": 31.657
+    },
+    {
+     "text": "get",
+     "startSec": 31.657,
+     "endSec": 31.837
+    },
+    {
+     "text": "a",
+     "startSec": 31.837,
+     "endSec": 31.937
+    },
+    {
+     "text": "new",
+     "startSec": 31.937,
+     "endSec": 32.117
+    },
+    {
+     "text": "one",
+     "startSec": 32.117,
+     "endSec": 32.357
+    },
+    {
+     "text": "or",
+     "startSec": 32.357,
+     "endSec": 32.497
+    },
+    {
+     "text": "a",
+     "startSec": 32.497,
+     "endSec": 32.597
+    },
+    {
+     "text": "full",
+     "startSec": 32.597,
+     "endSec": 32.797
+    },
+    {
+     "text": "refund.",
+     "startSec": 32.797,
+     "endSec": 33.077
+    }
+   ],
+   "linking": [
+    {
+     "span": "or a",
+     "type": "linking",
+     "ipa": "/ɔr ə/",
+     "noteJa": "or の /r/ が次の a につながって、「オー ア」ではなく「オーラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "startSec": 34.334,
+   "endSec": 38.554,
+   "text": "I'd rather get a new one. My last one lasted almost five years.",
+   "translationJa": "新しいのと交換したいです。前のスピーカーは 5 年近く持ちましたから。",
+   "chunks": [
+    {
+     "text": "I'd rather get a new one.",
+     "startSec": 34.334,
+     "endSec": 35.394
+    },
+    {
+     "text": "My last one lasted almost five years.",
+     "startSec": 35.754,
+     "endSec": 37.914
+    }
+   ],
+   "words": [
+    {
+     "text": "I'd",
+     "startSec": 34.334,
+     "endSec": 34.474
+    },
+    {
+     "text": "rather",
+     "startSec": 34.474,
+     "endSec": 34.594
+    },
+    {
+     "text": "get",
+     "startSec": 34.594,
+     "endSec": 34.834
+    },
+    {
+     "text": "a",
+     "startSec": 34.834,
+     "endSec": 34.934
+    },
+    {
+     "text": "new",
+     "startSec": 34.934,
+     "endSec": 35.074
+    },
+    {
+     "text": "one.",
+     "startSec": 35.074,
+     "endSec": 35.394
+    },
+    {
+     "text": "My",
+     "startSec": 35.754,
+     "endSec": 35.874
+    },
+    {
+     "text": "last",
+     "startSec": 35.874,
+     "endSec": 36.094
+    },
+    {
+     "text": "one",
+     "startSec": 36.094,
+     "endSec": 36.414
+    },
+    {
+     "text": "lasted",
+     "startSec": 36.414,
+     "endSec": 36.794
+    },
+    {
+     "text": "almost",
+     "startSec": 36.794,
+     "endSec": 37.134
+    },
+    {
+     "text": "five",
+     "startSec": 37.134,
+     "endSec": 37.554
+    },
+    {
+     "text": "years.",
+     "startSec": 37.554,
+     "endSec": 37.914
+    }
+   ],
+   "linking": [
+    {
+     "span": "last one",
+     "type": "elision",
+     "ipa": "/læs wʌn/",
+     "noteJa": "last の語尾の /t/ が、次の one の /w/ の前で落ちて、「ラスト ワン」ではなく「ラス ワン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "startSec": 39.054,
+   "endSec": 42.648,
+   "text": "No problem. We have the same model in black or gray.",
+   "translationJa": "問題ありません。同じ機種の黒とグレーがございます。",
+   "chunks": [
+    {
+     "text": "No problem.",
+     "startSec": 39.054,
+     "endSec": 39.694
+    },
+    {
+     "text": "We have the same model in black or gray.",
+     "startSec": 40.074,
+     "endSec": 42.114
+    }
+   ],
+   "words": [
+    {
+     "text": "No",
+     "startSec": 39.054,
+     "endSec": 39.254
+    },
+    {
+     "text": "problem.",
+     "startSec": 39.254,
+     "endSec": 39.694
+    },
+    {
+     "text": "We",
+     "startSec": 40.074,
+     "endSec": 40.234
+    },
+    {
+     "text": "have",
+     "startSec": 40.234,
+     "endSec": 40.394
+    },
+    {
+     "text": "the",
+     "startSec": 40.394,
+     "endSec": 40.534
+    },
+    {
+     "text": "same",
+     "startSec": 40.534,
+     "endSec": 40.794
+    },
+    {
+     "text": "model",
+     "startSec": 40.794,
+     "endSec": 41.094
+    },
+    {
+     "text": "in",
+     "startSec": 41.094,
+     "endSec": 41.374
+    },
+    {
+     "text": "black",
+     "startSec": 41.374,
+     "endSec": 41.654
+    },
+    {
+     "text": "or",
+     "startSec": 41.654,
+     "endSec": 41.854
+    },
+    {
+     "text": "gray.",
+     "startSec": 41.854,
+     "endSec": 42.114
+    }
+   ],
+   "linking": []
+  },
+  {
+   "index": 10,
+   "speaker": "male",
+   "startSec": 43.148,
+   "endSec": 48.259,
+   "text": "Black is perfect. My best friend has the gray one, and it scratches easily.",
+   "translationJa": "黒がいいです。親友はグレーのものを持っていて、傷がつきやすいです。",
+   "chunks": [
+    {
+     "text": "Black is perfect.",
+     "startSec": 43.148,
+     "endSec": 44.028
+    },
+    {
+     "text": "My best friend has the gray one,",
+     "startSec": 44.388,
+     "endSec": 45.988
+    },
+    {
+     "text": "and it scratches easily.",
+     "startSec": 46.248,
+     "endSec": 47.168
+    }
+   ],
+   "words": [
+    {
+     "text": "Black",
+     "startSec": 43.148,
+     "endSec": 43.368
+    },
+    {
+     "text": "is",
+     "startSec": 43.368,
+     "endSec": 43.588
+    },
+    {
+     "text": "perfect.",
+     "startSec": 43.588,
+     "endSec": 44.028
+    },
+    {
+     "text": "My",
+     "startSec": 44.388,
+     "endSec": 44.508
+    },
+    {
+     "text": "best",
+     "startSec": 44.508,
+     "endSec": 44.708
+    },
+    {
+     "text": "friend",
+     "startSec": 44.708,
+     "endSec": 45.028
+    },
+    {
+     "text": "has",
+     "startSec": 45.028,
+     "endSec": 45.288
+    },
+    {
+     "text": "the",
+     "startSec": 45.288,
+     "endSec": 45.468
+    },
+    {
+     "text": "gray",
+     "startSec": 45.468,
+     "endSec": 45.668
+    },
+    {
+     "text": "one,",
+     "startSec": 45.668,
+     "endSec": 45.988
+    },
+    {
+     "text": "and",
+     "startSec": 46.248,
+     "endSec": 46.328
+    },
+    {
+     "text": "it",
+     "startSec": 46.328,
+     "endSec": 46.428
+    },
+    {
+     "text": "scratches",
+     "startSec": 46.428,
+     "endSec": 46.668
+    },
+    {
+     "text": "easily.",
+     "startSec": 46.668,
+     "endSec": 47.168
+    }
+   ],
+   "linking": [
+    {
+     "span": "best friend",
+     "type": "elision",
+     "ipa": "/bɛs frɛnd/",
+     "noteJa": "best の語尾の /t/ が、次の friend の /f/ の前で落ちて、「ベスト フレンド」ではなく「ベス フレンド」のように聞こえます。"
+    },
+    {
+     "span": "and it",
+     "type": "weak-form",
+     "ipa": "/ən ɪt/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド イット」ではなく「アン イット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "female",
+   "startSec": 48.759,
+   "endSec": 53.095,
+   "text": "Great. This will be the last step. Please sign here at the bottom.",
+   "translationJa": "かしこまりました。これが最後の手順です。こちらの下部にご記名ください。",
+   "chunks": [
+    {
+     "text": "Great.",
+     "startSec": 48.759,
+     "endSec": 49.039
+    },
+    {
+     "text": "This will be the last step.",
+     "startSec": 49.479,
+     "endSec": 50.779
+    },
+    {
+     "text": "Please sign here at the bottom.",
+     "startSec": 51.339,
+     "endSec": 52.559
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 48.759,
+     "endSec": 49.039
+    },
+    {
+     "text": "This",
+     "startSec": 49.479,
+     "endSec": 49.639
+    },
+    {
+     "text": "will",
+     "startSec": 49.639,
+     "endSec": 49.859
+    },
+    {
+     "text": "be",
+     "startSec": 49.859,
+     "endSec": 49.999
+    },
+    {
+     "text": "the",
+     "startSec": 49.999,
+     "endSec": 50.119
+    },
+    {
+     "text": "last",
+     "startSec": 50.119,
+     "endSec": 50.339
+    },
+    {
+     "text": "step.",
+     "startSec": 50.339,
+     "endSec": 50.779
+    },
+    {
+     "text": "Please",
+     "startSec": 51.339,
+     "endSec": 51.499
+    },
+    {
+     "text": "sign",
+     "startSec": 51.499,
+     "endSec": 51.779
+    },
+    {
+     "text": "here",
+     "startSec": 51.779,
+     "endSec": 52.019
+    },
+    {
+     "text": "at",
+     "startSec": 52.019,
+     "endSec": 52.179
+    },
+    {
+     "text": "the",
+     "startSec": 52.179,
+     "endSec": 52.259
+    },
+    {
+     "text": "bottom.",
+     "startSec": 52.259,
+     "endSec": 52.559
+    }
+   ],
+   "linking": [
+    {
+     "span": "last step.",
+     "type": "elision",
+     "ipa": "/læs stɛp/",
+     "noteJa": "last の語尾の /t/ が、前後の /s/ に挟まれて落ちて、「ラスト ステップ」ではなく「ラス ステップ」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

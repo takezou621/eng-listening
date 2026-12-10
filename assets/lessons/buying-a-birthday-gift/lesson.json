@@ -1,0 +1,1197 @@
+{
+ "id": "buying-a-birthday-gift",
+ "title": "Buying a Birthday Gift",
+ "titleJa": "誕生日プレゼントを選ぶ",
+ "type": "conversation",
+ "level": "intermediate",
+ "category": "gift-shop",
+ "audio": "audio.m4a",
+ "durationSec": 51.935,
+ "speakerNames": {
+  "female": "Shop Clerk",
+  "male": "Marcus"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-10T18:16:59Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "male",
+   "startSec": 0.0,
+   "endSec": 4.938,
+   "text": "Hi, I'm looking for a birthday gift for a friend, and I have no idea what to get.",
+   "translationJa": "こんにちは。友達の誕生日プレゼントを探しているんですが、何を買えばいいか全然思い浮かばなくて。",
+   "chunks": [
+    {
+     "text": "Hi,",
+     "startSec": 0.0,
+     "endSec": 0.28
+    },
+    {
+     "text": "I'm looking for a birthday gift for a friend,",
+     "startSec": 0.54,
+     "endSec": 2.5
+    },
+    {
+     "text": "and I have no idea what to get.",
+     "startSec": 2.72,
+     "endSec": 4.1
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi,",
+     "startSec": 0.0,
+     "endSec": 0.28
+    },
+    {
+     "text": "I'm",
+     "startSec": 0.54,
+     "endSec": 0.68
+    },
+    {
+     "text": "looking",
+     "startSec": 0.68,
+     "endSec": 0.88
+    },
+    {
+     "text": "for",
+     "startSec": 0.88,
+     "endSec": 1.1
+    },
+    {
+     "text": "a",
+     "startSec": 1.1,
+     "endSec": 1.22
+    },
+    {
+     "text": "birthday",
+     "startSec": 1.22,
+     "endSec": 1.4
+    },
+    {
+     "text": "gift",
+     "startSec": 1.4,
+     "endSec": 1.82
+    },
+    {
+     "text": "for",
+     "startSec": 1.82,
+     "endSec": 2.06
+    },
+    {
+     "text": "a",
+     "startSec": 2.06,
+     "endSec": 2.16
+    },
+    {
+     "text": "friend,",
+     "startSec": 2.16,
+     "endSec": 2.5
+    },
+    {
+     "text": "and",
+     "startSec": 2.72,
+     "endSec": 2.82
+    },
+    {
+     "text": "I",
+     "startSec": 2.82,
+     "endSec": 2.92
+    },
+    {
+     "text": "have",
+     "startSec": 2.92,
+     "endSec": 3.06
+    },
+    {
+     "text": "no",
+     "startSec": 3.06,
+     "endSec": 3.22
+    },
+    {
+     "text": "idea",
+     "startSec": 3.22,
+     "endSec": 3.5
+    },
+    {
+     "text": "what",
+     "startSec": 3.5,
+     "endSec": 3.76
+    },
+    {
+     "text": "to",
+     "startSec": 3.76,
+     "endSec": 3.88
+    },
+    {
+     "text": "get.",
+     "startSec": 3.88,
+     "endSec": 4.1
+    }
+   ],
+   "linking": [
+    {
+     "span": "for a",
+     "type": "weak-form",
+     "ipa": "/fər ə/",
+     "noteJa": "for が弱形になって /fər/ になり、「フォー ア」ではなく「ファー ラ」のように軽く聞こえます。"
+    },
+    {
+     "span": "and I",
+     "type": "weak-form",
+     "ipa": "/ən aɪ/",
+     "noteJa": "and が弱形になって /ən/ になり、次の I とつながって「アンドアイ」ではなく「アナイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "female",
+   "startSec": 5.438,
+   "endSec": 9.276,
+   "text": "Of course! Tell me a little about her. What does she like?",
+   "translationJa": "もちろんです！彼女について少し教えてください。どんなものがお好きですか。",
+   "chunks": [
+    {
+     "text": "Of course!",
+     "startSec": 5.438,
+     "endSec": 5.818
+    },
+    {
+     "text": "Tell me a little about her.",
+     "startSec": 6.358,
+     "endSec": 7.578
+    },
+    {
+     "text": "What does she like?",
+     "startSec": 8.058,
+     "endSec": 8.858
+    }
+   ],
+   "words": [
+    {
+     "text": "Of",
+     "startSec": 5.438,
+     "endSec": 5.578
+    },
+    {
+     "text": "course!",
+     "startSec": 5.578,
+     "endSec": 5.818
+    },
+    {
+     "text": "Tell",
+     "startSec": 6.358,
+     "endSec": 6.618
+    },
+    {
+     "text": "me",
+     "startSec": 6.618,
+     "endSec": 6.758
+    },
+    {
+     "text": "a",
+     "startSec": 6.758,
+     "endSec": 6.878
+    },
+    {
+     "text": "little",
+     "startSec": 6.878,
+     "endSec": 7.038
+    },
+    {
+     "text": "about",
+     "startSec": 7.038,
+     "endSec": 7.338
+    },
+    {
+     "text": "her.",
+     "startSec": 7.338,
+     "endSec": 7.578
+    },
+    {
+     "text": "What",
+     "startSec": 8.058,
+     "endSec": 8.198
+    },
+    {
+     "text": "does",
+     "startSec": 8.198,
+     "endSec": 8.378
+    },
+    {
+     "text": "she",
+     "startSec": 8.378,
+     "endSec": 8.598
+    },
+    {
+     "text": "like?",
+     "startSec": 8.598,
+     "endSec": 8.858
+    }
+   ],
+   "linking": []
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "startSec": 9.776,
+   "endSec": 13.49,
+   "text": "She loves cooking, and she often has friends over for dinner.",
+   "translationJa": "料理が好きで、よく友達を夕食に招いているんです。",
+   "chunks": [
+    {
+     "text": "She loves cooking,",
+     "startSec": 9.776,
+     "endSec": 10.576
+    },
+    {
+     "text": "and she often has friends over for dinner.",
+     "startSec": 10.836,
+     "endSec": 12.516
+    }
+   ],
+   "words": [
+    {
+     "text": "She",
+     "startSec": 9.776,
+     "endSec": 9.916
+    },
+    {
+     "text": "loves",
+     "startSec": 9.916,
+     "endSec": 10.116
+    },
+    {
+     "text": "cooking,",
+     "startSec": 10.116,
+     "endSec": 10.576
+    },
+    {
+     "text": "and",
+     "startSec": 10.836,
+     "endSec": 10.916
+    },
+    {
+     "text": "she",
+     "startSec": 10.916,
+     "endSec": 11.056
+    },
+    {
+     "text": "often",
+     "startSec": 11.056,
+     "endSec": 11.316
+    },
+    {
+     "text": "has",
+     "startSec": 11.316,
+     "endSec": 11.556
+    },
+    {
+     "text": "friends",
+     "startSec": 11.556,
+     "endSec": 11.816
+    },
+    {
+     "text": "over",
+     "startSec": 11.816,
+     "endSec": 12.136
+    },
+    {
+     "text": "for",
+     "startSec": 12.136,
+     "endSec": 12.316
+    },
+    {
+     "text": "dinner.",
+     "startSec": 12.316,
+     "endSec": 12.516
+    }
+   ],
+   "linking": [
+    {
+     "span": "for dinner.",
+     "type": "weak-form",
+     "ipa": "/fər ˈdɪnər/",
+     "noteJa": "for が弱形になって /fər/ になり、「フォー ディナー」ではなく「ファー ディナー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "startSec": 13.99,
+   "endSec": 16.719,
+   "text": "Then how about this small lamp for the dinner table?",
+   "translationJa": "では、このダイニングテーブル用の小さなランプはいかがですか。",
+   "chunks": [
+    {
+     "text": "Then how about this small lamp",
+     "startSec": 13.99,
+     "endSec": 15.31
+    },
+    {
+     "text": "for the dinner table?",
+     "startSec": 15.31,
+     "endSec": 16.19
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 13.99,
+     "endSec": 14.15
+    },
+    {
+     "text": "how",
+     "startSec": 14.15,
+     "endSec": 14.37
+    },
+    {
+     "text": "about",
+     "startSec": 14.37,
+     "endSec": 14.53
+    },
+    {
+     "text": "this",
+     "startSec": 14.53,
+     "endSec": 14.73
+    },
+    {
+     "text": "small",
+     "startSec": 14.73,
+     "endSec": 15.03
+    },
+    {
+     "text": "lamp",
+     "startSec": 15.03,
+     "endSec": 15.31
+    },
+    {
+     "text": "for",
+     "startSec": 15.31,
+     "endSec": 15.53
+    },
+    {
+     "text": "the",
+     "startSec": 15.53,
+     "endSec": 15.63
+    },
+    {
+     "text": "dinner",
+     "startSec": 15.63,
+     "endSec": 15.79
+    },
+    {
+     "text": "table?",
+     "startSec": 15.79,
+     "endSec": 16.19
+    }
+   ],
+   "linking": [
+    {
+     "span": "for the",
+     "type": "weak-form",
+     "ipa": "/fər ðə/",
+     "noteJa": "for が弱形になって /fər/ になり、「フォー ザ」ではなく「ファー ザ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "startSec": 17.219,
+   "endSec": 20.566,
+   "text": "It's nice, but I want something she can use in the kitchen.",
+   "translationJa": "素敵ですが、キッチンで使えるものがいいんです。",
+   "chunks": [
+    {
+     "text": "It's nice,",
+     "startSec": 17.219,
+     "endSec": 17.639
+    },
+    {
+     "text": "but I want something she can use in the kitchen.",
+     "startSec": 17.959,
+     "endSec": 19.699
+    }
+   ],
+   "words": [
+    {
+     "text": "It's",
+     "startSec": 17.219,
+     "endSec": 17.399
+    },
+    {
+     "text": "nice,",
+     "startSec": 17.399,
+     "endSec": 17.639
+    },
+    {
+     "text": "but",
+     "startSec": 17.959,
+     "endSec": 18.039
+    },
+    {
+     "text": "I",
+     "startSec": 18.039,
+     "endSec": 18.139
+    },
+    {
+     "text": "want",
+     "startSec": 18.139,
+     "endSec": 18.299
+    },
+    {
+     "text": "something",
+     "startSec": 18.299,
+     "endSec": 18.579
+    },
+    {
+     "text": "she",
+     "startSec": 18.579,
+     "endSec": 18.839
+    },
+    {
+     "text": "can",
+     "startSec": 18.839,
+     "endSec": 18.959
+    },
+    {
+     "text": "use",
+     "startSec": 18.959,
+     "endSec": 19.159
+    },
+    {
+     "text": "in",
+     "startSec": 19.159,
+     "endSec": 19.319
+    },
+    {
+     "text": "the",
+     "startSec": 19.319,
+     "endSec": 19.419
+    },
+    {
+     "text": "kitchen.",
+     "startSec": 19.419,
+     "endSec": 19.699
+    }
+   ],
+   "linking": [
+    {
+     "span": "can use",
+     "type": "weak-form",
+     "ipa": "/kən juːz/",
+     "noteJa": "can が弱形になって /kən/ になり、「キャン ユーズ」ではなく「カン ユーズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "startSec": 21.066,
+   "endSec": 24.506,
+   "text": "We have a set of wooden bowls that were made in Kyoto.",
+   "translationJa": "京都製の木製ボウルのセットがございます。",
+   "chunks": [
+    {
+     "text": "We have a set of wooden bowls",
+     "startSec": 21.066,
+     "endSec": 22.326
+    },
+    {
+     "text": "that were made in Kyoto.",
+     "startSec": 22.326,
+     "endSec": 23.486
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 21.066,
+     "endSec": 21.186
+    },
+    {
+     "text": "have",
+     "startSec": 21.186,
+     "endSec": 21.346
+    },
+    {
+     "text": "a",
+     "startSec": 21.346,
+     "endSec": 21.446
+    },
+    {
+     "text": "set",
+     "startSec": 21.446,
+     "endSec": 21.646
+    },
+    {
+     "text": "of",
+     "startSec": 21.646,
+     "endSec": 21.806
+    },
+    {
+     "text": "wooden",
+     "startSec": 21.806,
+     "endSec": 21.986
+    },
+    {
+     "text": "bowls",
+     "startSec": 21.986,
+     "endSec": 22.326
+    },
+    {
+     "text": "that",
+     "startSec": 22.326,
+     "endSec": 22.626
+    },
+    {
+     "text": "were",
+     "startSec": 22.626,
+     "endSec": 22.766
+    },
+    {
+     "text": "made",
+     "startSec": 22.766,
+     "endSec": 22.966
+    },
+    {
+     "text": "in",
+     "startSec": 22.966,
+     "endSec": 23.146
+    },
+    {
+     "text": "Kyoto.",
+     "startSec": 23.146,
+     "endSec": 23.486
+    }
+   ],
+   "linking": [
+    {
+     "span": "that were",
+     "type": "weak-form",
+     "ipa": "/ðət wər/",
+     "noteJa": "that が弱形になって /ðət/ に、were も /wər/ になって軽く聞こえます。「ザット ワー」のようにはっきりは発音されません。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "startSec": 25.006,
+   "endSec": 28.706,
+   "text": "Oh, those are lovely. How much are they, and do you gift wrap?",
+   "translationJa": "わあ、素敵ですね。おいくらですか。それとラッピングはしてもらえますか。",
+   "chunks": [
+    {
+     "text": "Oh, those are lovely.",
+     "startSec": 25.006,
+     "endSec": 26.066
+    },
+    {
+     "text": "How much are they,",
+     "startSec": 26.686,
+     "endSec": 27.286
+    },
+    {
+     "text": "and do you gift wrap?",
+     "startSec": 27.286,
+     "endSec": 28.166
+    }
+   ],
+   "words": [
+    {
+     "text": "Oh,",
+     "startSec": 25.006,
+     "endSec": 25.166
+    },
+    {
+     "text": "those",
+     "startSec": 25.446,
+     "endSec": 25.566
+    },
+    {
+     "text": "are",
+     "startSec": 25.566,
+     "endSec": 25.726
+    },
+    {
+     "text": "lovely.",
+     "startSec": 25.726,
+     "endSec": 26.066
+    },
+    {
+     "text": "How",
+     "startSec": 26.686,
+     "endSec": 26.786
+    },
+    {
+     "text": "much",
+     "startSec": 26.786,
+     "endSec": 26.926
+    },
+    {
+     "text": "are",
+     "startSec": 26.926,
+     "endSec": 27.086
+    },
+    {
+     "text": "they,",
+     "startSec": 27.086,
+     "endSec": 27.286
+    },
+    {
+     "text": "and",
+     "startSec": 27.286,
+     "endSec": 27.566
+    },
+    {
+     "text": "do",
+     "startSec": 27.566,
+     "endSec": 27.666
+    },
+    {
+     "text": "you",
+     "startSec": 27.666,
+     "endSec": 27.766
+    },
+    {
+     "text": "gift",
+     "startSec": 27.766,
+     "endSec": 27.946
+    },
+    {
+     "text": "wrap?",
+     "startSec": 27.946,
+     "endSec": 28.166
+    }
+   ],
+   "linking": [
+    {
+     "span": "and do",
+     "type": "weak-form",
+     "ipa": "/ən də/",
+     "noteJa": "and が弱形になって /ən/ に、助動詞の do も弱形になって /də/ になり、「アンド ドゥー」ではなく「アン ダ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "startSec": 29.206,
+   "endSec": 33.493,
+   "text": "They're forty dollars, and wrapping is free. We can add a card too.",
+   "translationJa": "40 ドルです。ラッピングは無料で、カードもお付けできますよ。",
+   "chunks": [
+    {
+     "text": "They're forty dollars,",
+     "startSec": 29.206,
+     "endSec": 29.806
+    },
+    {
+     "text": "and wrapping is free.",
+     "startSec": 29.806,
+     "endSec": 31.306
+    },
+    {
+     "text": "We can add a card too.",
+     "startSec": 31.846,
+     "endSec": 32.946
+    }
+   ],
+   "words": [
+    {
+     "text": "They're",
+     "startSec": 29.206,
+     "endSec": 29.416
+    },
+    {
+     "text": "forty",
+     "startSec": 29.416,
+     "endSec": 29.566
+    },
+    {
+     "text": "dollars,",
+     "startSec": 29.566,
+     "endSec": 29.806
+    },
+    {
+     "text": "and",
+     "startSec": 29.806,
+     "endSec": 30.486
+    },
+    {
+     "text": "wrapping",
+     "startSec": 30.486,
+     "endSec": 30.746
+    },
+    {
+     "text": "is",
+     "startSec": 30.746,
+     "endSec": 31.046
+    },
+    {
+     "text": "free.",
+     "startSec": 31.046,
+     "endSec": 31.306
+    },
+    {
+     "text": "We",
+     "startSec": 31.846,
+     "endSec": 31.966
+    },
+    {
+     "text": "can",
+     "startSec": 31.966,
+     "endSec": 32.126
+    },
+    {
+     "text": "add",
+     "startSec": 32.126,
+     "endSec": 32.306
+    },
+    {
+     "text": "a",
+     "startSec": 32.306,
+     "endSec": 32.386
+    },
+    {
+     "text": "card",
+     "startSec": 32.386,
+     "endSec": 32.646
+    },
+    {
+     "text": "too.",
+     "startSec": 32.646,
+     "endSec": 32.946
+    }
+   ],
+   "linking": [
+    {
+     "span": "and wrapping",
+     "type": "weak-form",
+     "ipa": "/ən ˈræpɪŋ/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド ラッピング」ではなく「アン ラッピング」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "startSec": 33.993,
+   "endSec": 37.883,
+   "text": "That would be great. Can you write \"Happy Birthday, Emma\" on it?",
+   "translationJa": "それは助かります。「ハッピーバースデー、エマ」と書いてもらえますか。",
+   "chunks": [
+    {
+     "text": "That would be great.",
+     "startSec": 33.993,
+     "endSec": 34.733
+    },
+    {
+     "text": "Can you write \"Happy Birthday, Emma\" on it?",
+     "startSec": 34.733,
+     "endSec": 37.473
+    }
+   ],
+   "words": [
+    {
+     "text": "That",
+     "startSec": 33.993,
+     "endSec": 34.133
+    },
+    {
+     "text": "would",
+     "startSec": 34.133,
+     "endSec": 34.253
+    },
+    {
+     "text": "be",
+     "startSec": 34.253,
+     "endSec": 34.413
+    },
+    {
+     "text": "great.",
+     "startSec": 34.413,
+     "endSec": 34.733
+    },
+    {
+     "text": "Can",
+     "startSec": 34.733,
+     "endSec": 35.233
+    },
+    {
+     "text": "you",
+     "startSec": 35.233,
+     "endSec": 35.333
+    },
+    {
+     "text": "write",
+     "startSec": 35.333,
+     "endSec": 35.493
+    },
+    {
+     "text": "\"Happy",
+     "startSec": 35.493,
+     "endSec": 35.813
+    },
+    {
+     "text": "Birthday,",
+     "startSec": 35.813,
+     "endSec": 36.233
+    },
+    {
+     "text": "Emma\"",
+     "startSec": 36.673,
+     "endSec": 36.793
+    },
+    {
+     "text": "on",
+     "startSec": 37.133,
+     "endSec": 37.353
+    },
+    {
+     "text": "it?",
+     "startSec": 37.353,
+     "endSec": 37.473
+    }
+   ],
+   "linking": [
+    {
+     "span": "would be",
+     "type": "weak-form",
+     "ipa": "/wəd bi/",
+     "noteJa": "would が弱形になって /wəd/ になり、「ウッド ビー」ではなく「ワッド ビー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "startSec": 38.383,
+   "endSec": 43.091,
+   "text": "Sure. Is she a friend from work, or someone you have known for a long time?",
+   "translationJa": "もちろんです。彼女は仕事の友達ですか、それとも長年の友人ですか。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 38.383,
+     "endSec": 38.663
+    },
+    {
+     "text": "Is she a friend from work,",
+     "startSec": 38.983,
+     "endSec": 40.163
+    },
+    {
+     "text": "or someone you have known for a long time?",
+     "startSec": 40.463,
+     "endSec": 42.223
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 38.383,
+     "endSec": 38.663
+    },
+    {
+     "text": "Is",
+     "startSec": 38.983,
+     "endSec": 39.163
+    },
+    {
+     "text": "she",
+     "startSec": 39.163,
+     "endSec": 39.343
+    },
+    {
+     "text": "a",
+     "startSec": 39.343,
+     "endSec": 39.443
+    },
+    {
+     "text": "friend",
+     "startSec": 39.443,
+     "endSec": 39.663
+    },
+    {
+     "text": "from",
+     "startSec": 39.663,
+     "endSec": 39.903
+    },
+    {
+     "text": "work,",
+     "startSec": 39.903,
+     "endSec": 40.163
+    },
+    {
+     "text": "or",
+     "startSec": 40.463,
+     "endSec": 40.623
+    },
+    {
+     "text": "someone",
+     "startSec": 40.623,
+     "endSec": 40.883
+    },
+    {
+     "text": "you",
+     "startSec": 40.883,
+     "endSec": 41.123
+    },
+    {
+     "text": "have",
+     "startSec": 41.123,
+     "endSec": 41.223
+    },
+    {
+     "text": "known",
+     "startSec": 41.223,
+     "endSec": 41.383
+    },
+    {
+     "text": "for",
+     "startSec": 41.383,
+     "endSec": 41.583
+    },
+    {
+     "text": "a",
+     "startSec": 41.583,
+     "endSec": 41.703
+    },
+    {
+     "text": "long",
+     "startSec": 41.703,
+     "endSec": 41.883
+    },
+    {
+     "text": "time?",
+     "startSec": 41.883,
+     "endSec": 42.223
+    }
+   ],
+   "linking": []
+  },
+  {
+   "index": 10,
+   "speaker": "male",
+   "startSec": 43.591,
+   "endSec": 47.207,
+   "text": "We met at university, and she has been like a sister to me.",
+   "translationJa": "大学で知り合って、彼女は私にとって姉のような存在なんです。",
+   "chunks": [
+    {
+     "text": "We met at university,",
+     "startSec": 43.591,
+     "endSec": 44.631
+    },
+    {
+     "text": "and she has been like a sister to me.",
+     "startSec": 44.931,
+     "endSec": 46.391
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 43.591,
+     "endSec": 43.671
+    },
+    {
+     "text": "met",
+     "startSec": 43.671,
+     "endSec": 43.831
+    },
+    {
+     "text": "at",
+     "startSec": 43.831,
+     "endSec": 43.971
+    },
+    {
+     "text": "university,",
+     "startSec": 43.971,
+     "endSec": 44.631
+    },
+    {
+     "text": "and",
+     "startSec": 44.931,
+     "endSec": 45.011
+    },
+    {
+     "text": "she",
+     "startSec": 45.011,
+     "endSec": 45.151
+    },
+    {
+     "text": "has",
+     "startSec": 45.151,
+     "endSec": 45.291
+    },
+    {
+     "text": "been",
+     "startSec": 45.291,
+     "endSec": 45.471
+    },
+    {
+     "text": "like",
+     "startSec": 45.471,
+     "endSec": 45.611
+    },
+    {
+     "text": "a",
+     "startSec": 45.611,
+     "endSec": 45.731
+    },
+    {
+     "text": "sister",
+     "startSec": 45.731,
+     "endSec": 45.911
+    },
+    {
+     "text": "to",
+     "startSec": 45.911,
+     "endSec": 46.231
+    },
+    {
+     "text": "me.",
+     "startSec": 46.231,
+     "endSec": 46.391
+    }
+   ],
+   "linking": [
+    {
+     "span": "at university,",
+     "type": "weak-form",
+     "ipa": "/ət juːnəˈvɜrsəti/",
+     "noteJa": "at が弱形になって /ət/ になり、「アット ユニバーシティ」ではなく「アッ ユナバーシティ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "female",
+   "startSec": 47.707,
+   "endSec": 51.935,
+   "text": "What a lovely friendship. I'll wrap it in blue and tie it with a ribbon.",
+   "translationJa": "素敵なご友情ですね。青い紙で包んで、リボンをおかけします。",
+   "chunks": [
+    {
+     "text": "What a lovely friendship.",
+     "startSec": 47.707,
+     "endSec": 48.887
+    },
+    {
+     "text": "I'll wrap it in blue",
+     "startSec": 49.287,
+     "endSec": 50.227
+    },
+    {
+     "text": "and tie it with a ribbon.",
+     "startSec": 50.227,
+     "endSec": 51.347
+    }
+   ],
+   "words": [
+    {
+     "text": "What",
+     "startSec": 47.707,
+     "endSec": 47.867
+    },
+    {
+     "text": "a",
+     "startSec": 47.867,
+     "endSec": 47.987
+    },
+    {
+     "text": "lovely",
+     "startSec": 47.987,
+     "endSec": 48.227
+    },
+    {
+     "text": "friendship.",
+     "startSec": 48.227,
+     "endSec": 48.887
+    },
+    {
+     "text": "I'll",
+     "startSec": 49.287,
+     "endSec": 49.527
+    },
+    {
+     "text": "wrap",
+     "startSec": 49.527,
+     "endSec": 49.707
+    },
+    {
+     "text": "it",
+     "startSec": 49.707,
+     "endSec": 49.887
+    },
+    {
+     "text": "in",
+     "startSec": 49.887,
+     "endSec": 50.027
+    },
+    {
+     "text": "blue",
+     "startSec": 50.027,
+     "endSec": 50.227
+    },
+    {
+     "text": "and",
+     "startSec": 50.227,
+     "endSec": 50.507
+    },
+    {
+     "text": "tie",
+     "startSec": 50.507,
+     "endSec": 50.727
+    },
+    {
+     "text": "it",
+     "startSec": 50.727,
+     "endSec": 50.887
+    },
+    {
+     "text": "with",
+     "startSec": 50.887,
+     "endSec": 51.007
+    },
+    {
+     "text": "a",
+     "startSec": 51.007,
+     "endSec": 51.127
+    },
+    {
+     "text": "ribbon.",
+     "startSec": 51.127,
+     "endSec": 51.347
+    }
+   ],
+   "linking": [
+    {
+     "span": "What a",
+     "type": "flapping",
+     "ipa": "/wʌɾə/",
+     "noteJa": "What の /t/ が次の a の母音に挟まれて日本語の「ラ」に近い弾音になり、「ホワット ア」ではなく「ワラ」のように聞こえます。"
+    },
+    {
+     "span": "with a",
+     "type": "linking",
+     "ipa": "/wɪð ə/",
+     "noteJa": "with の語尾の /ð/ が a の母音につながって、「ウィズ ア」が「ウィザ」のように一息で聞こえます。"
+    }
+   ]
+  }
+ ]
+}
