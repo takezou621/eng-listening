@@ -15,8 +15,8 @@
     - `buying-a-birthday-gift` (会話・中級・ギフトショップ): 弱形 10 件 (注釈計 12)
   - 音変化タイプ別の母数 (前後・全レッスン 29 → 33 本 / 313 → 361 文 / 注釈 407 → 458 件):
     - `elision` (脱落): **14 → 17 レッスン** / **27 → 53 注釈** (+26: 新規 3 本の 26 件)。焦点特化レッスン (focus 付き) は **1 → 4 本**。
-    - `weak-form` (弱形): **14 → 18 レッスン** / **41 → 60 注釈** (+19: `buying-a-birthday-gift` 10 + `returning-a-broken-speaker` 3 + `my-first-class-presentation` 3 + `ordering-at-a-food-truck` 3)。焦点特化レッスンは **1 → 2 本**。
-    - 参考: linking 29 → 32 本 / 141 → 144 件、flapping 18 → 20 本 / 38 → 40 件、palatalization 12 → 13 本 / 51 → 52 件、reduction 15 本 / 32 件・intrusion 11 本 / 33 件・assimilation 6 本 / 44 件 (変更なし)。**全 8 種とも焦点特化レッスンが 2 本以上** となり、#104 のカバレッジ計画は完了 (行動面は 2027-02-01 月次で判定)。
+    - `weak-form` (弱形): **14 → 18 レッスン** / **41 → 60 注釈** (+19: `buying-a-birthday-gift` 10 + `my-first-class-presentation` 4 + `returning-a-broken-speaker` 3 + `ordering-at-a-food-truck` 2)。焦点特化レッスンは **1 → 2 本**。
+    - 参考: linking 29 → 32 本 / 141 → 144 件、flapping 18 → 20 本 / 38 → 40 件、palatalization 12 → 13 本 / 51 → 52 件、reduction 15 本 / 32 件・intrusion 11 本 / 33 件・assimilation 6 本 / 44 件 (変更なし)。第 1〜6 波で焦点特化を導入した 6 種 (assimilation・palatalization・elision は各 4 本、intrusion・reduction・weak-form は各 2 本) はすべて 2 本以上となり、焦点特化 1 本のまま残るタイプは解消 (#104 のカバレッジ計画は完了。行動面は 2027-02-01 月次で判定)。
   - TTS 使用量 (`tools/content/usage/monthly-2026-12.json`): 2026-12 累計 **10,382 → 13,381 文字 / 174 → 225 リクエスト** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 1.49%)。内訳は新規 4 本の生成 2,999 文字 (初回 2,814 + レビュー対応による再生成 3 行 185 文字: 屋台 L8 の 78・ギフト L6 の 53 と 54)。`cafe-ordering` を含む既存 29 本は無改変。
   - v1.27 (build 39) の承認・公開 (`2026-12-10T14:27:36Z` = `2026-12-10 23:27:36 JST`) を ASC API / iTunes Lookup で確認し、v1.27 節「承認・公開」へ転記した。
   - アプリバージョンを `src/config/appConfig.json` で `1.27 → 1.28` に更新。アプリ本体コード・権限・課金・計測イベント・画面構成の変更は無し (新規レッスンは既存プレイヤー画面をそのまま使用)。ストアの説明文・プロモーションテキスト・レビューノートは変更していない (非ゴール)。What's New (ja) のみ追加。advanced レベルは導入していない。#104 へ第 6 波の棚卸しコメントを投稿した。
