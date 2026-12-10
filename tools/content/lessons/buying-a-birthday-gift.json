@@ -1,0 +1,235 @@
+{
+ "id": "buying-a-birthday-gift",
+ "title": "Buying a Birthday Gift",
+ "titleJa": "誕生日プレゼントを選ぶ",
+ "type": "conversation",
+ "level": "intermediate",
+ "category": "gift-shop",
+ "speakerNames": {
+  "female": "Shop Clerk",
+  "male": "Marcus"
+ },
+ "lines": [
+  {
+   "index": 1,
+   "speaker": "male",
+   "text": "Hi, I'm looking for a birthday gift for a friend, and I have no idea what to get.",
+   "translationJa": "こんにちは。友達の誕生日プレゼントを探しているんですが、何を買えばいいか全然思い浮かばなくて。",
+   "chunks": [
+    "Hi,",
+    "I'm looking for a birthday gift for a friend,",
+    "and I have no idea what to get."
+   ],
+   "linking": [
+    {
+     "span": "for a",
+     "type": "weak-form",
+     "ipa": "/fər ə/",
+     "noteJa": "for が弱形になって /fər/ になり、「フォー ア」ではなく「ファー ラ」のように軽く聞こえます。"
+    },
+    {
+     "span": "and I",
+     "type": "weak-form",
+     "ipa": "/ən aɪ/",
+     "noteJa": "and が弱形になって /ən/ になり、次の I とつながって「アンドアイ」ではなく「アナイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "text": "Of course! Tell me a little about her. What does she like?",
+   "translationJa": "もちろんです！彼女について少し教えてください。どんなものがお好きですか。",
+   "chunks": [
+    "Of course!",
+    "Tell me a little about her.",
+    "What does she like?"
+   ],
+   "linking": [
+    {
+     "span": "What does",
+     "type": "flapping",
+     "ipa": "/wʌɾ dʌz/",
+     "noteJa": "What の /t/ が母音に挟まれて弾音になり、「ホワット ダズ」ではなく「ワッラ ダズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "text": "She loves cooking, and she often has friends over for dinner.",
+   "translationJa": "料理が好きで、よく友達を夕食に招いているんです。",
+   "chunks": [
+    "She loves cooking,",
+    "and she often has friends over for dinner."
+   ],
+   "linking": [
+    {
+     "span": "for dinner",
+     "type": "weak-form",
+     "ipa": "/fər ˈdɪnər/",
+     "noteJa": "for が弱形になって /fər/ になり、「フォー ディナー」ではなく「ファー ディナー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "text": "Then how about this small lamp for the dinner table?",
+   "translationJa": "では、このダイニングテーブル用の小さなランプはいかがですか。",
+   "chunks": [
+    "Then how about this small lamp",
+    "for the dinner table?"
+   ],
+   "linking": [
+    {
+     "span": "for the",
+     "type": "weak-form",
+     "ipa": "/fər ðə/",
+     "noteJa": "for が弱形になって /fər/ になり、「フォー ザ」ではなく「ファー ザ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "text": "It's nice, but I want something she can use in the kitchen.",
+   "translationJa": "素敵ですが、キッチンで使えるものがいいんです。",
+   "chunks": [
+    "It's nice,",
+    "but I want something she can use in the kitchen."
+   ],
+   "linking": [
+    {
+     "span": "can use",
+     "type": "weak-form",
+     "ipa": "/kən juːz/",
+     "noteJa": "can が弱形になって /kən/ になり、「キャン ユーズ」ではなく「カン ユーズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "text": "We have a set of wooden bowls that was made in Kyoto.",
+   "translationJa": "京都製の木製ボウルのセットがございます。",
+   "chunks": [
+    "We have a set of wooden bowls",
+    "that was made in Kyoto."
+   ],
+   "linking": [
+    {
+     "span": "that was",
+     "type": "weak-form",
+     "ipa": "/ðət wəz/",
+     "noteJa": "that が弱形になって /ðət/、was も /wəz/ になって軽く聞こえます。カタカナの「ザット ワズ」のようにはっきりは発音されません。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "text": "Oh, those are lovely. How much are they, and do you gift wrap?",
+   "translationJa": "わあ、素敵ですね。おいくらですか。それとラッピングはしてもらえますか。",
+   "chunks": [
+    "Oh, those are lovely.",
+    "How much are they,",
+    "and do you gift wrap?"
+   ],
+   "linking": [
+    {
+     "span": "and do",
+     "type": "weak-form",
+     "ipa": "/ən du/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド ドゥー」ではなく「アン ドゥー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "text": "They're forty dollars, and wrapping is free. We can add a card too.",
+   "translationJa": "40 ドルです。ラッピングは無料で、カードもお付けできますよ。",
+   "chunks": [
+    "They're forty dollars,",
+    "and wrapping is free.",
+    "We can add a card too."
+   ],
+   "linking": [
+    {
+     "span": "and wrapping",
+     "type": "weak-form",
+     "ipa": "/ən ˈræpɪŋ/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド ラッピング」ではなく「アン ラッピング」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "text": "That would be great. Can you write \"Happy Birthday, Emma\" on it?",
+   "translationJa": "それは助かります。「ハッピーバースデー、エマ」と書いてもらえますか。",
+   "chunks": [
+    "That would be great.",
+    "Can you write \"Happy Birthday, Emma\" on it?"
+   ],
+   "linking": [
+    {
+     "span": "would be",
+     "type": "weak-form",
+     "ipa": "/wəd bi/",
+     "noteJa": "would が弱形になって /wəd/ になり、「ウッド ビー」ではなく「ワッド ビー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "text": "Sure. Is she a friend from work, or someone you have known for a long time?",
+   "translationJa": "もちろんです。彼女は仕事の友達ですか、それとも長年の友人ですか。",
+   "chunks": [
+    "Sure.",
+    "Is she a friend from work,",
+    "or someone you have known for a long time?"
+   ],
+   "linking": []
+  },
+  {
+   "index": 11,
+   "speaker": "male",
+   "text": "We met at university, and she has been like a sister to me.",
+   "translationJa": "大学で知り合って、彼女は私にとって姉のような存在なんです。",
+   "chunks": [
+    "We met at university,",
+    "and she has been like a sister to me."
+   ],
+   "linking": [
+    {
+     "span": "at university",
+     "type": "weak-form",
+     "ipa": "/ət juːnəˈvɜrsəti/",
+     "noteJa": "at が弱形になって /ət/ になり、「アット ユニバーシティ」ではなく「アッ ユナバーシティ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "speaker": "female",
+   "text": "What a lovely friendship. I'll wrap it in blue and tie it with a ribbon.",
+   "translationJa": "素敵なご友情ですね。青い紙で包んで、リボンをおかけします。",
+   "chunks": [
+    "What a lovely friendship.",
+    "I'll wrap it in blue",
+    "and tie it with a ribbon."
+   ],
+   "linking": [
+    {
+     "span": "with a",
+     "type": "linking",
+     "ipa": "/wɪð ə/",
+     "noteJa": "with の語尾の /ð/ が a の母音につながって、「ウィズ ア」が「ウィザ」のように一息で聞こえます。"
+    }
+   ]
+  }
+ ]
+}

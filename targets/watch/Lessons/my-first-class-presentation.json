@@ -1,0 +1,1100 @@
+{
+ "id": "my-first-class-presentation",
+ "title": "My First Class Presentation",
+ "titleJa": "はじめてのクラス発表",
+ "type": "monologue",
+ "level": "beginner",
+ "category": "school-presentation",
+ "audio": "audio.m4a",
+ "durationSec": 53.114,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-10T17:58:01Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 4.377,
+   "text": "Last month, I gave my first presentation in my English class.",
+   "translationJa": "先月、英語の授業ではじめて発表をしました。",
+   "chunks": [
+    {
+     "text": "Last month,",
+     "startSec": 0.0,
+     "endSec": 0.56
+    },
+    {
+     "text": "I gave my first presentation in my English class.",
+     "startSec": 0.56,
+     "endSec": 3.32
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.22
+    },
+    {
+     "text": "month,",
+     "startSec": 0.22,
+     "endSec": 0.56
+    },
+    {
+     "text": "I",
+     "startSec": 0.56,
+     "endSec": 0.94
+    },
+    {
+     "text": "gave",
+     "startSec": 0.94,
+     "endSec": 1.12
+    },
+    {
+     "text": "my",
+     "startSec": 1.12,
+     "endSec": 1.32
+    },
+    {
+     "text": "first",
+     "startSec": 1.32,
+     "endSec": 1.58
+    },
+    {
+     "text": "presentation",
+     "startSec": 1.58,
+     "endSec": 2.02
+    },
+    {
+     "text": "in",
+     "startSec": 2.02,
+     "endSec": 2.54
+    },
+    {
+     "text": "my",
+     "startSec": 2.54,
+     "endSec": 2.68
+    },
+    {
+     "text": "English",
+     "startSec": 2.68,
+     "endSec": 2.98
+    },
+    {
+     "text": "class.",
+     "startSec": 2.98,
+     "endSec": 3.32
+    }
+   ],
+   "linking": [
+    {
+     "span": "Last month",
+     "type": "elision",
+     "ipa": "/læs mʌnθ/",
+     "noteJa": "Last の語尾の /t/ が、次の month の /m/ の前で落ちて、「ラスト マンス」ではなく「ラス マンス」のように聞こえます。"
+    },
+    {
+     "span": "first presentation",
+     "type": "elision",
+     "ipa": "/fɜrs ˌprɛzənˈteɪʃən/",
+     "noteJa": "first の語尾の /t/ が、次の presentation の /p/ の前で落ちて、「ファースト プレゼンテーション」ではなく「ファース プレゼンテーション」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 4.877,
+   "endSec": 8.96,
+   "text": "The night before, I just lay in bed and could not sleep.",
+   "translationJa": "前日の夜は、ただベッドに横になって眠れませんでした。",
+   "chunks": [
+    {
+     "text": "The night before,",
+     "startSec": 4.877,
+     "endSec": 5.577
+    },
+    {
+     "text": "I just lay in bed and could not sleep.",
+     "startSec": 5.957,
+     "endSec": 8.057
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 4.877,
+     "endSec": 4.957
+    },
+    {
+     "text": "night",
+     "startSec": 4.957,
+     "endSec": 5.157
+    },
+    {
+     "text": "before,",
+     "startSec": 5.157,
+     "endSec": 5.577
+    },
+    {
+     "text": "I",
+     "startSec": 5.957,
+     "endSec": 6.077
+    },
+    {
+     "text": "just",
+     "startSec": 6.077,
+     "endSec": 6.277
+    },
+    {
+     "text": "lay",
+     "startSec": 6.277,
+     "endSec": 6.577
+    },
+    {
+     "text": "in",
+     "startSec": 6.577,
+     "endSec": 6.737
+    },
+    {
+     "text": "bed",
+     "startSec": 6.737,
+     "endSec": 6.997
+    },
+    {
+     "text": "and",
+     "startSec": 6.997,
+     "endSec": 7.297
+    },
+    {
+     "text": "could",
+     "startSec": 7.297,
+     "endSec": 7.457
+    },
+    {
+     "text": "not",
+     "startSec": 7.457,
+     "endSec": 7.697
+    },
+    {
+     "text": "sleep.",
+     "startSec": 7.697,
+     "endSec": 8.057
+    }
+   ],
+   "linking": [
+    {
+     "span": "just lay",
+     "type": "elision",
+     "ipa": "/dʒəs leɪ/",
+     "noteJa": "just の語尾の /t/ が、次の lay の /l/ の前で落ちて、「ジャスト レイ」ではなく「ジャス レイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 9.46,
+   "endSec": 13.401,
+   "text": "I practiced my lines over and over in front of the mirror.",
+   "translationJa": "鏡の前で何度も何度も台詞を練習しました。",
+   "chunks": [
+    {
+     "text": "I practiced my lines over and over",
+     "startSec": 9.46,
+     "endSec": 11.5
+    },
+    {
+     "text": "in front of the mirror.",
+     "startSec": 11.5,
+     "endSec": 12.42
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 9.46,
+     "endSec": 9.54
+    },
+    {
+     "text": "practiced",
+     "startSec": 9.54,
+     "endSec": 9.88
+    },
+    {
+     "text": "my",
+     "startSec": 9.88,
+     "endSec": 10.2
+    },
+    {
+     "text": "lines",
+     "startSec": 10.2,
+     "endSec": 10.6
+    },
+    {
+     "text": "over",
+     "startSec": 10.6,
+     "endSec": 10.96
+    },
+    {
+     "text": "and",
+     "startSec": 10.96,
+     "endSec": 11.2
+    },
+    {
+     "text": "over",
+     "startSec": 11.2,
+     "endSec": 11.5
+    },
+    {
+     "text": "in",
+     "startSec": 11.5,
+     "endSec": 11.72
+    },
+    {
+     "text": "front",
+     "startSec": 11.72,
+     "endSec": 11.96
+    },
+    {
+     "text": "of",
+     "startSec": 11.96,
+     "endSec": 12.12
+    },
+    {
+     "text": "the",
+     "startSec": 12.12,
+     "endSec": 12.22
+    },
+    {
+     "text": "mirror.",
+     "startSec": 12.22,
+     "endSec": 12.42
+    }
+   ],
+   "linking": [
+    {
+     "span": "over and over",
+     "type": "weak-form",
+     "ipa": "/ˈoʊvər ən ˈoʊvər/",
+     "noteJa": "and が弱形になって /ən/ になり、「オーバー アンド オーバー」ではなく「オウヴァー アン オウヴァー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 13.901,
+   "endSec": 16.86,
+   "text": "My best friend texted me, \"You will be great!\"",
+   "translationJa": "親友は「きっと上手くいくよ」とメッセージをくれました。",
+   "chunks": [
+    {
+     "text": "My best friend texted me,",
+     "startSec": 13.901,
+     "endSec": 15.321
+    },
+    {
+     "text": "\"You will be great!\"",
+     "startSec": 15.581,
+     "endSec": 16.321
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 13.901,
+     "endSec": 14.041
+    },
+    {
+     "text": "best",
+     "startSec": 14.041,
+     "endSec": 14.301
+    },
+    {
+     "text": "friend",
+     "startSec": 14.301,
+     "endSec": 14.601
+    },
+    {
+     "text": "texted",
+     "startSec": 14.601,
+     "endSec": 15.021
+    },
+    {
+     "text": "me,",
+     "startSec": 15.021,
+     "endSec": 15.321
+    },
+    {
+     "text": "\"You",
+     "startSec": 15.581,
+     "endSec": 15.701
+    },
+    {
+     "text": "will",
+     "startSec": 15.701,
+     "endSec": 15.841
+    },
+    {
+     "text": "be",
+     "startSec": 15.841,
+     "endSec": 16.001
+    },
+    {
+     "text": "great!\"",
+     "startSec": 16.001,
+     "endSec": 16.321
+    }
+   ],
+   "linking": [
+    {
+     "span": "best friend",
+     "type": "elision",
+     "ipa": "/bɛs frɛnd/",
+     "noteJa": "best の語尾の /t/ が、次の friend の /f/ の前で落ちて、「ベスト フレンド」ではなく「ベス フレンド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 17.36,
+   "endSec": 21.792,
+   "text": "The next morning, my hands were shaking, and my mouth felt dry.",
+   "translationJa": "翌朝は手が震えて、口もカラカラでした。",
+   "chunks": [
+    {
+     "text": "The next morning,",
+     "startSec": 17.36,
+     "endSec": 18.08
+    },
+    {
+     "text": "my hands were shaking,",
+     "startSec": 18.32,
+     "endSec": 19.36
+    },
+    {
+     "text": "and my mouth felt dry.",
+     "startSec": 19.7,
+     "endSec": 20.88
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 17.36,
+     "endSec": 17.44
+    },
+    {
+     "text": "next",
+     "startSec": 17.44,
+     "endSec": 17.62
+    },
+    {
+     "text": "morning,",
+     "startSec": 17.62,
+     "endSec": 18.08
+    },
+    {
+     "text": "my",
+     "startSec": 18.32,
+     "endSec": 18.44
+    },
+    {
+     "text": "hands",
+     "startSec": 18.44,
+     "endSec": 18.74
+    },
+    {
+     "text": "were",
+     "startSec": 18.74,
+     "endSec": 18.96
+    },
+    {
+     "text": "shaking,",
+     "startSec": 18.96,
+     "endSec": 19.36
+    },
+    {
+     "text": "and",
+     "startSec": 19.7,
+     "endSec": 19.8
+    },
+    {
+     "text": "my",
+     "startSec": 19.8,
+     "endSec": 19.92
+    },
+    {
+     "text": "mouth",
+     "startSec": 19.92,
+     "endSec": 20.24
+    },
+    {
+     "text": "felt",
+     "startSec": 20.24,
+     "endSec": 20.5
+    },
+    {
+     "text": "dry.",
+     "startSec": 20.5,
+     "endSec": 20.88
+    }
+   ],
+   "linking": [
+    {
+     "span": "next morning",
+     "type": "elision",
+     "ipa": "/nɛks ˈmɔrnɪŋ/",
+     "noteJa": "next の語尾の /t/ が、次の morning の /m/ の前で落ちて、「ネクスト モーニング」ではなく「ネクス モーニング」のように聞こえます。"
+    },
+    {
+     "span": "and my",
+     "type": "weak-form",
+     "ipa": "/ən maɪ/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド マイ」ではなく「アン マイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 22.292,
+   "endSec": 25.86,
+   "text": "When my turn came, I walked to the front of the room.",
+   "translationJa": "自分の番が来て、教室の前まで歩いていきました。",
+   "chunks": [
+    {
+     "text": "When my turn came,",
+     "startSec": 22.292,
+     "endSec": 23.252
+    },
+    {
+     "text": "I walked to the front of the room.",
+     "startSec": 23.612,
+     "endSec": 24.992
+    }
+   ],
+   "words": [
+    {
+     "text": "When",
+     "startSec": 22.292,
+     "endSec": 22.412
+    },
+    {
+     "text": "my",
+     "startSec": 22.412,
+     "endSec": 22.592
+    },
+    {
+     "text": "turn",
+     "startSec": 22.592,
+     "endSec": 22.872
+    },
+    {
+     "text": "came,",
+     "startSec": 22.872,
+     "endSec": 23.252
+    },
+    {
+     "text": "I",
+     "startSec": 23.612,
+     "endSec": 23.692
+    },
+    {
+     "text": "walked",
+     "startSec": 23.692,
+     "endSec": 23.912
+    },
+    {
+     "text": "to",
+     "startSec": 23.912,
+     "endSec": 24.192
+    },
+    {
+     "text": "the",
+     "startSec": 24.192,
+     "endSec": 24.272
+    },
+    {
+     "text": "front",
+     "startSec": 24.272,
+     "endSec": 24.492
+    },
+    {
+     "text": "of",
+     "startSec": 24.492,
+     "endSec": 24.672
+    },
+    {
+     "text": "the",
+     "startSec": 24.672,
+     "endSec": 24.772
+    },
+    {
+     "text": "room.",
+     "startSec": 24.772,
+     "endSec": 24.992
+    }
+   ],
+   "linking": [
+    {
+     "span": "front of",
+     "type": "elision",
+     "ipa": "/frʌn əv/",
+     "noteJa": "front の語尾の /t/ が、次の of の母音の前で落ちて、「フロント オブ」ではなく「フラン アヴ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 26.36,
+   "endSec": 29.701,
+   "text": "I took a deep breath and started with a simple question.",
+   "translationJa": "深呼吸をして、簡単な質問から話し始めました。",
+   "chunks": [
+    {
+     "text": "I took a deep breath",
+     "startSec": 26.36,
+     "endSec": 27.4
+    },
+    {
+     "text": "and started with a simple question.",
+     "startSec": 27.4,
+     "endSec": 29.1
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 26.36,
+     "endSec": 26.44
+    },
+    {
+     "text": "took",
+     "startSec": 26.44,
+     "endSec": 26.68
+    },
+    {
+     "text": "a",
+     "startSec": 26.68,
+     "endSec": 26.84
+    },
+    {
+     "text": "deep",
+     "startSec": 26.84,
+     "endSec": 27.08
+    },
+    {
+     "text": "breath",
+     "startSec": 27.08,
+     "endSec": 27.4
+    },
+    {
+     "text": "and",
+     "startSec": 27.4,
+     "endSec": 27.7
+    },
+    {
+     "text": "started",
+     "startSec": 27.7,
+     "endSec": 27.98
+    },
+    {
+     "text": "with",
+     "startSec": 27.98,
+     "endSec": 28.28
+    },
+    {
+     "text": "a",
+     "startSec": 28.28,
+     "endSec": 28.38
+    },
+    {
+     "text": "simple",
+     "startSec": 28.38,
+     "endSec": 28.68
+    },
+    {
+     "text": "question.",
+     "startSec": 28.68,
+     "endSec": 29.1
+    }
+   ],
+   "linking": [
+    {
+     "span": "and started",
+     "type": "weak-form",
+     "ipa": "/ən ˈstɑrtɪd/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド スターティッド」ではなく「アン スターティッド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 30.201,
+   "endSec": 34.961,
+   "text": "At first, my voice was small, and I read every word on my cards.",
+   "translationJa": "最初は声が小さくて、カードの言葉をすべてそのまま読んでいました。",
+   "chunks": [
+    {
+     "text": "At first, my voice was small,",
+     "startSec": 30.201,
+     "endSec": 32.021
+    },
+    {
+     "text": "and I read every word on my cards.",
+     "startSec": 32.021,
+     "endSec": 34.001
+    }
+   ],
+   "words": [
+    {
+     "text": "At",
+     "startSec": 30.201,
+     "endSec": 30.321
+    },
+    {
+     "text": "first,",
+     "startSec": 30.321,
+     "endSec": 30.601
+    },
+    {
+     "text": "my",
+     "startSec": 30.981,
+     "endSec": 31.101
+    },
+    {
+     "text": "voice",
+     "startSec": 31.101,
+     "endSec": 31.381
+    },
+    {
+     "text": "was",
+     "startSec": 31.381,
+     "endSec": 31.661
+    },
+    {
+     "text": "small,",
+     "startSec": 31.661,
+     "endSec": 32.021
+    },
+    {
+     "text": "and",
+     "startSec": 32.021,
+     "endSec": 32.481
+    },
+    {
+     "text": "I",
+     "startSec": 32.481,
+     "endSec": 32.581
+    },
+    {
+     "text": "read",
+     "startSec": 32.581,
+     "endSec": 32.761
+    },
+    {
+     "text": "every",
+     "startSec": 32.761,
+     "endSec": 33.061
+    },
+    {
+     "text": "word",
+     "startSec": 33.061,
+     "endSec": 33.361
+    },
+    {
+     "text": "on",
+     "startSec": 33.361,
+     "endSec": 33.541
+    },
+    {
+     "text": "my",
+     "startSec": 33.541,
+     "endSec": 33.681
+    },
+    {
+     "text": "cards.",
+     "startSec": 33.681,
+     "endSec": 34.001
+    }
+   ],
+   "linking": [
+    {
+     "span": "and I",
+     "type": "weak-form",
+     "ipa": "/ən aɪ/",
+     "noteJa": "and が弱形になって /ən/ になり、次の I とつながって「アンドアイ」ではなく「アナイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 35.461,
+   "endSec": 39.641,
+   "text": "Then I noticed my friends smiling, and I started to relax.",
+   "translationJa": "そのとき友達が笑顔でいるのに気づいて、少しずつ落ち着いてきました。",
+   "chunks": [
+    {
+     "text": "Then I noticed my friends smiling,",
+     "startSec": 35.461,
+     "endSec": 37.221
+    },
+    {
+     "text": "and I started to relax.",
+     "startSec": 37.221,
+     "endSec": 38.621
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 35.461,
+     "endSec": 35.621
+    },
+    {
+     "text": "I",
+     "startSec": 35.621,
+     "endSec": 35.781
+    },
+    {
+     "text": "noticed",
+     "startSec": 35.781,
+     "endSec": 36.041
+    },
+    {
+     "text": "my",
+     "startSec": 36.041,
+     "endSec": 36.341
+    },
+    {
+     "text": "friends",
+     "startSec": 36.341,
+     "endSec": 36.621
+    },
+    {
+     "text": "smiling,",
+     "startSec": 36.621,
+     "endSec": 37.221
+    },
+    {
+     "text": "and",
+     "startSec": 37.221,
+     "endSec": 37.621
+    },
+    {
+     "text": "I",
+     "startSec": 37.621,
+     "endSec": 37.741
+    },
+    {
+     "text": "started",
+     "startSec": 37.741,
+     "endSec": 38.061
+    },
+    {
+     "text": "to",
+     "startSec": 38.061,
+     "endSec": 38.281
+    },
+    {
+     "text": "relax.",
+     "startSec": 38.281,
+     "endSec": 38.621
+    }
+   ],
+   "linking": [
+    {
+     "span": "noticed my",
+     "type": "elision",
+     "ipa": "/ˈnoʊtɪs mi/",
+     "noteJa": "noticed の /t/ が、次の my の /m/ の前で落ちて、「ノーティスト マイ」ではなく「ノーティス マイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 40.141,
+   "endSec": 44.306,
+   "text": "After that, the words came out easily, one after another.",
+   "translationJa": "それからは言葉が次から次へとすらすら出てきました。",
+   "chunks": [
+    {
+     "text": "After that,",
+     "startSec": 40.141,
+     "endSec": 40.681
+    },
+    {
+     "text": "the words came out easily,",
+     "startSec": 40.681,
+     "endSec": 42.121
+    },
+    {
+     "text": "one after another.",
+     "startSec": 42.541,
+     "endSec": 43.421
+    }
+   ],
+   "words": [
+    {
+     "text": "After",
+     "startSec": 40.141,
+     "endSec": 40.401
+    },
+    {
+     "text": "that,",
+     "startSec": 40.401,
+     "endSec": 40.681
+    },
+    {
+     "text": "the",
+     "startSec": 40.681,
+     "endSec": 40.981
+    },
+    {
+     "text": "words",
+     "startSec": 40.981,
+     "endSec": 41.241
+    },
+    {
+     "text": "came",
+     "startSec": 41.241,
+     "endSec": 41.541
+    },
+    {
+     "text": "out",
+     "startSec": 41.541,
+     "endSec": 41.761
+    },
+    {
+     "text": "easily,",
+     "startSec": 41.761,
+     "endSec": 42.121
+    },
+    {
+     "text": "one",
+     "startSec": 42.541,
+     "endSec": 42.681
+    },
+    {
+     "text": "after",
+     "startSec": 42.681,
+     "endSec": 43.021
+    },
+    {
+     "text": "another.",
+     "startSec": 43.021,
+     "endSec": 43.421
+    }
+   ],
+   "linking": [
+    {
+     "span": "words came",
+     "type": "elision",
+     "ipa": "/wɜrz keɪm/",
+     "noteJa": "words の /d/ が、次の came の /k/ と重なるため落ちて、「ワードズ ケイム」ではなく「ワーズ ケイム」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 44.806,
+   "endSec": 48.362,
+   "text": "My teacher said it was the best presentation in the class.",
+   "translationJa": "先生は、クラスで一番いい発表だったと言ってくれました。",
+   "chunks": [
+    {
+     "text": "My teacher said",
+     "startSec": 44.806,
+     "endSec": 45.666
+    },
+    {
+     "text": "it was the best presentation in the class.",
+     "startSec": 45.666,
+     "endSec": 47.626
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 44.806,
+     "endSec": 44.946
+    },
+    {
+     "text": "teacher",
+     "startSec": 44.946,
+     "endSec": 45.186
+    },
+    {
+     "text": "said",
+     "startSec": 45.186,
+     "endSec": 45.666
+    },
+    {
+     "text": "it",
+     "startSec": 45.666,
+     "endSec": 45.826
+    },
+    {
+     "text": "was",
+     "startSec": 45.826,
+     "endSec": 45.986
+    },
+    {
+     "text": "the",
+     "startSec": 45.986,
+     "endSec": 46.126
+    },
+    {
+     "text": "best",
+     "startSec": 46.126,
+     "endSec": 46.366
+    },
+    {
+     "text": "presentation",
+     "startSec": 46.366,
+     "endSec": 46.846
+    },
+    {
+     "text": "in",
+     "startSec": 46.846,
+     "endSec": 47.326
+    },
+    {
+     "text": "the",
+     "startSec": 47.326,
+     "endSec": 47.406
+    },
+    {
+     "text": "class.",
+     "startSec": 47.406,
+     "endSec": 47.626
+    }
+   ],
+   "linking": [
+    {
+     "span": "best presentation",
+     "type": "elision",
+     "ipa": "/bɛs ˌprɛzənˈteɪʃən/",
+     "noteJa": "best の語尾の /t/ が、次の presentation の /p/ の前で落ちて、「ベスト プレゼンテーション」ではなく「ベス プレゼンテーション」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 48.862,
+   "endSec": 53.114,
+   "text": "I felt so proud, and now I am not afraid of speaking at all.",
+   "translationJa": "とても誇らしく感じました。そして今は、話すことが全く怖くありません。",
+   "chunks": [
+    {
+     "text": "I felt so proud,",
+     "startSec": 48.862,
+     "endSec": 49.942
+    },
+    {
+     "text": "and now I am not afraid of speaking at all.",
+     "startSec": 50.222,
+     "endSec": 52.282
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 48.862,
+     "endSec": 48.942
+    },
+    {
+     "text": "felt",
+     "startSec": 48.942,
+     "endSec": 49.162
+    },
+    {
+     "text": "so",
+     "startSec": 49.162,
+     "endSec": 49.462
+    },
+    {
+     "text": "proud,",
+     "startSec": 49.462,
+     "endSec": 49.942
+    },
+    {
+     "text": "and",
+     "startSec": 50.222,
+     "endSec": 50.322
+    },
+    {
+     "text": "now",
+     "startSec": 50.322,
+     "endSec": 50.522
+    },
+    {
+     "text": "I",
+     "startSec": 50.522,
+     "endSec": 50.722
+    },
+    {
+     "text": "am",
+     "startSec": 50.722,
+     "endSec": 50.822
+    },
+    {
+     "text": "not",
+     "startSec": 50.822,
+     "endSec": 50.982
+    },
+    {
+     "text": "afraid",
+     "startSec": 50.982,
+     "endSec": 51.282
+    },
+    {
+     "text": "of",
+     "startSec": 51.282,
+     "endSec": 51.462
+    },
+    {
+     "text": "speaking",
+     "startSec": 51.462,
+     "endSec": 51.742
+    },
+    {
+     "text": "at",
+     "startSec": 51.742,
+     "endSec": 52.062
+    },
+    {
+     "text": "all.",
+     "startSec": 52.062,
+     "endSec": 52.282
+    }
+   ],
+   "linking": [
+    {
+     "span": "afraid of",
+     "type": "linking",
+     "ipa": "/əˈfreɪ əv/",
+     "noteJa": "afraid の語尾の /d/ が次の of につながって、「アフレイド オブ」が「アフレイドヴ」のように一息で聞こえます。"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,245 @@
+{
+ "id": "returning-a-broken-speaker",
+ "title": "Returning a Broken Speaker",
+ "titleJa": "壊れたスピーカーを返品する",
+ "type": "conversation",
+ "level": "intermediate",
+ "category": "electronics-store",
+ "speakerNames": {
+  "female": "Store Clerk",
+  "male": "Daniel"
+ },
+ "lines": [
+  {
+   "index": 1,
+   "speaker": "male",
+   "text": "Hi, I bought this speaker here last week, and it already stopped working.",
+   "translationJa": "こんにちは。先週ここでこのスピーカーを買ったんですが、もう動かなくなってしまったんです。",
+   "chunks": [
+    "Hi,",
+    "I bought this speaker here last week,",
+    "and it already stopped working."
+   ],
+   "linking": [
+    {
+     "span": "last week",
+     "type": "elision",
+     "ipa": "/læs wiːk/",
+     "noteJa": "last の語尾の /t/ が、次の week の /w/ の前で落ちて、「ラスト ウィーク」ではなく「ラス ウィーク」のように聞こえます。"
+    },
+    {
+     "span": "and it",
+     "type": "weak-form",
+     "ipa": "/ən ɪt/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド イット」ではなく「アン イット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "text": "I'm sorry to hear that. Do you have the receipt with you?",
+   "translationJa": "それは申し訳ありません。レシートはお持ちでしょうか。",
+   "chunks": [
+    "I'm sorry to hear that.",
+    "Do you have the receipt with you?"
+   ],
+   "linking": [
+    {
+     "span": "Do you",
+     "type": "linking",
+     "ipa": "/du jə/",
+     "noteJa": "Do の語尾の /uː/ が次の you の /j/ につながって、「ドゥー ユー」が「ドゥユァ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "text": "Yes, here it is. I paid with my card last Friday night.",
+   "translationJa": "はい、これです。先週の金曜日の夜にカードで支払いました。",
+   "chunks": [
+    "Yes, here it is.",
+    "I paid with my card last Friday night."
+   ],
+   "linking": [
+    {
+     "span": "last Friday",
+     "type": "elision",
+     "ipa": "/læs ˈfraɪdeɪ/",
+     "noteJa": "last の語尾の /t/ が、次の Friday の /f/ の前で落ちて、「ラスト フライデイ」ではなく「ラス フライデイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "text": "Thank you. What exactly happens when you turn it on?",
+   "translationJa": "ありがとうございます。電源を入えると、具体的にどうなりますか。",
+   "chunks": [
+    "Thank you.",
+    "What exactly happens when you turn it on?"
+   ],
+   "linking": [
+    {
+     "span": "exactly",
+     "type": "elision",
+     "ipa": "/ɪɡˈzækli/",
+     "noteJa": "exactly の /t/ が /k/ の後ろで落ちて、「イグザクトリー」ではなく「イグザクリー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "text": "The light comes on, but there's no sound from the left side.",
+   "translationJa": "ライトは点くんですが、左側から音が出ないんです。",
+   "chunks": [
+    "The light comes on,",
+    "but there's no sound from the left side."
+   ],
+   "linking": [
+    {
+     "span": "sound from",
+     "type": "linking",
+     "ipa": "/saʊnd frəm/",
+     "noteJa": "sound の語尾の /d/ が次の from の /f/ につながって、「サウンド フロム」がほぼ一息で聞こえます。"
+    },
+    {
+     "span": "left side",
+     "type": "elision",
+     "ipa": "/lɛf saɪd/",
+     "noteJa": "left の語尾の /t/ が、次の side の /s/ の前で落ちて、「レフト サイド」ではなく「レフ サイド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "text": "I see. Let's test it here first, just to be sure.",
+   "translationJa": "なるほど。念のため、まずここで動かしてみましょう。",
+   "chunks": [
+    "I see.",
+    "Let's test it here first, just to be sure."
+   ],
+   "linking": [
+    {
+     "span": "first, just",
+     "type": "elision",
+     "ipa": "/fɜrs dʒəst/",
+     "noteJa": "first の語尾の /t/ が、次の just の /dʒ/ の前で落ちて、「ファースト ジャスト」ではなく「ファース ジャスト」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "text": "Sure. I mostly use it in my kitchen, so it hasn't gotten wet.",
+   "translationJa": "いいですよ。ほとんどキッチンで使っているので、水に濡れたことはないんです。",
+   "chunks": [
+    "Sure.",
+    "I mostly use it in my kitchen,",
+    "so it hasn't gotten wet."
+   ],
+   "linking": [
+    {
+     "span": "mostly",
+     "type": "elision",
+     "ipa": "/ˈmoʊsli/",
+     "noteJa": "mostly の /t/ が /s/ の後ろで落ちて、「モーストリー」ではなく「モウスリー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "text": "It looks fine inside. You can get a new one or a full refund.",
+   "translationJa": "中身は問題ないように見えますね。新しい製品との交換、または全額返金ができます。",
+   "chunks": [
+    "It looks fine inside.",
+    "You can get a new one or a full refund."
+   ],
+   "linking": [
+    {
+     "span": "or a",
+     "type": "linking",
+     "ipa": "/ər ə/",
+     "noteJa": "or の /r/ が次の a につながって、「オー ア」ではなく「ーラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "text": "I'd rather get a new one. My last one lasted almost five years.",
+   "translationJa": "新しいのと交換したいです。前のスピーカーは 5 年近く持ちましたから。",
+   "chunks": [
+    "I'd rather get a new one.",
+    "My last one lasted almost five years."
+   ],
+   "linking": [
+    {
+     "span": "last one",
+     "type": "elision",
+     "ipa": "/læs wʌn/",
+     "noteJa": "last の語尾の /t/ が、次の one の /w/ の前で落ちて、「ラスト ワン」ではなく「ラス ワン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "text": "No problem. We have the same model in black or gray.",
+   "translationJa": "問題ありません。同じ機種の黒とグレーがございます。",
+   "chunks": [
+    "No problem.",
+    "We have the same model in black or gray."
+   ],
+   "linking": []
+  },
+  {
+   "index": 11,
+   "speaker": "male",
+   "text": "Black is perfect. My best friend has the gray one, and it scratches easily.",
+   "translationJa": "黒がいいです。親友がグレーを持っていて、傷がつきやすいと言っていました。",
+   "chunks": [
+    "Black is perfect.",
+    "My best friend has the gray one,",
+    "and it scratches easily."
+   ],
+   "linking": [
+    {
+     "span": "best friend",
+     "type": "elision",
+     "ipa": "/bɛs frɛnd/",
+     "noteJa": "best の語尾の /t/ が、次の friend の /f/ の前で落ちて、「ベスト フレンド」ではなく「ベス フレンド」のように聞こえます。"
+    },
+    {
+     "span": "and it",
+     "type": "weak-form",
+     "ipa": "/ən ɪt/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド イット」ではなく「アン イット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "speaker": "female",
+   "text": "Great. This will be the last step. Please sign here at the bottom.",
+   "translationJa": "かしこまりました。これが最後の手順です。こちらの下部にご記名ください。",
+   "chunks": [
+    "Great.",
+    "This will be the last step.",
+    "Please sign here at the bottom."
+   ],
+   "linking": [
+    {
+     "span": "last step",
+     "type": "elision",
+     "ipa": "/læs stɛp/",
+     "noteJa": "last の語尾の /t/ が、次の step の /s/ と重なるため落ちて、「ラスト ステップ」ではなく「ラス ステップ」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

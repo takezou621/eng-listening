@@ -14,6 +14,10 @@ import pizzaJson from '@/assets/lessons/ordering-pizza-delivery/lesson.json';
 import salonJson from '@/assets/lessons/at-the-hair-salon/lesson.json';
 import campingJson from '@/assets/lessons/my-first-camping-trip/lesson.json';
 import jobJson from '@/assets/lessons/my-first-part-time-job/lesson.json';
+import truckJson from '@/assets/lessons/ordering-at-a-food-truck/lesson.json';
+import speakerJson from '@/assets/lessons/returning-a-broken-speaker/lesson.json';
+import giftJson from '@/assets/lessons/buying-a-birthday-gift/lesson.json';
+import presentationJson from '@/assets/lessons/my-first-class-presentation/lesson.json';
 import hometownJson from '@/assets/lessons/introducing-my-hometown/lesson.json';
 import hotelJson from '@/assets/lessons/hotel-checkin/lesson.json';
 import kyotoJson from '@/assets/lessons/weekend-in-kyoto/lesson.json';
@@ -30,9 +34,9 @@ import ticketJson from '@/assets/lessons/buying-a-train-ticket/lesson.json';
 import { assertValidLesson, type LessonData } from '@/features/lesson/types';
 
 /**
- * パイプライン生成レッスンの登録表 (v1.0 12 本 + v1.2 希少音変化特化 3 本 + v1.22 第 2 波 3 本 + v1.23 第 3 波 3 本 + v1.26 第 4 波 4 本 + v1.27 第 5 波 4 本 = 29 本)。
+ * パイプライン生成レッスンの登録表 (v1.0 12 本 + v1.2 希少音変化特化 3 本 + v1.22 第 2 波 3 本 + v1.23 第 3 波 3 本 + v1.26 第 4 波 4 本 + v1.27 第 5 波 4 本 + v1.28 第 6 波 4 本 = 33 本)。
  *
- * - CATALOG が計画の全 29 本。BUNDLES は音声付きで同梱済みのもの。
+ * - CATALOG が計画の全 33 本。BUNDLES は音声付きで同梱済みのもの。
  * - BUNDLES に無いレッスンは「準備中」表示になり、クラッシュしない
  *   (音声の生成は tools/content/ のパイプラインで行う。docs/content-pipeline.md)。
  * - Metro がアセットを静的に解決するため、require のパスはリテラルで書く。
@@ -66,6 +70,9 @@ export const LESSON_CATALOG: CatalogEntry[] = [
   { id: 'mailing-a-package', title: 'Mailing a Package', titleJa: '郵便局で荷物を送る', type: 'conversation', level: 'intermediate' },
   { id: 'at-the-library', title: 'At the Library', titleJa: '図書館で本を借りる', type: 'conversation', level: 'beginner' },
   { id: 'ordering-pizza-delivery', title: 'Ordering Pizza Delivery', titleJa: 'ピザの出前を注文する', type: 'conversation', level: 'beginner' },
+  { id: 'ordering-at-a-food-truck', title: 'Ordering at a Food Truck', titleJa: '屋台で食べ物を買う', type: 'conversation', level: 'beginner' },
+  { id: 'returning-a-broken-speaker', title: 'Returning a Broken Speaker', titleJa: '壊れたスピーカーを返品する', type: 'conversation', level: 'intermediate' },
+  { id: 'buying-a-birthday-gift', title: 'Buying a Birthday Gift', titleJa: '誕生日プレゼントを選ぶ', type: 'conversation', level: 'intermediate' },
   { id: 'at-the-hair-salon', title: 'At the Hair Salon', titleJa: '美容院で髪を切ってもらう', type: 'conversation', level: 'intermediate' },
   { id: 'my-morning-routine', title: 'My Morning Routine', titleJa: '朝の習慣', type: 'monologue', level: 'beginner' },
   { id: 'weekend-in-kyoto', title: 'A Weekend Trip to Kyoto', titleJa: '週末の京都旅行', type: 'monologue', level: 'intermediate' },
@@ -77,6 +84,7 @@ export const LESSON_CATALOG: CatalogEntry[] = [
   { id: 'my-first-camping-trip', title: 'My First Camping Trip', titleJa: 'はじめてのキャンプ', type: 'monologue', level: 'beginner' },
   { id: 'a-day-at-the-museum', title: 'A Day at the Museum', titleJa: '美術館での一日', type: 'monologue', level: 'beginner' },
   { id: 'my-first-part-time-job', title: 'My First Part-Time Job', titleJa: 'はじめてのアルバイト', type: 'monologue', level: 'beginner' },
+  { id: 'my-first-class-presentation', title: 'My First Class Presentation', titleJa: 'はじめてのクラス発表', type: 'monologue', level: 'beginner' },
 ];
 
 function loadLesson(json: unknown, id: string): LessonData {
@@ -211,6 +219,22 @@ export const BUNDLES: Record<string, LessonBundle> = {
     data: loadLesson(jobJson, 'my-first-part-time-job'),
     audio: require('@/assets/lessons/my-first-part-time-job/audio.m4a') as number,
   },
+  'ordering-at-a-food-truck': {
+    data: loadLesson(truckJson, 'ordering-at-a-food-truck'),
+    audio: require('@/assets/lessons/ordering-at-a-food-truck/audio.m4a') as number,
+  },
+  'returning-a-broken-speaker': {
+    data: loadLesson(speakerJson, 'returning-a-broken-speaker'),
+    audio: require('@/assets/lessons/returning-a-broken-speaker/audio.m4a') as number,
+  },
+  'buying-a-birthday-gift': {
+    data: loadLesson(giftJson, 'buying-a-birthday-gift'),
+    audio: require('@/assets/lessons/buying-a-birthday-gift/audio.m4a') as number,
+  },
+  'my-first-class-presentation': {
+    data: loadLesson(presentationJson, 'my-first-class-presentation'),
+    audio: require('@/assets/lessons/my-first-class-presentation/audio.m4a') as number,
+  },
 };
 
 export const DEFAULT_LESSON_ID = 'cafe-ordering';
@@ -221,7 +245,7 @@ export interface LessonListItem {
   bundle: LessonBundle | null;
 }
 
-/** 計画 29 本の一覧。音声の有無を含めて返す */
+/** 計画 33 本の一覧。音声の有無を含めて返す */
 export function getLessonList(): LessonListItem[] {
   return LESSON_CATALOG.map((entry) => ({
     entry,
