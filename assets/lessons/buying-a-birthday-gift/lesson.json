@@ -6,7 +6,7 @@
  "level": "intermediate",
  "category": "gift-shop",
  "audio": "audio.m4a",
- "durationSec": 51.954,
+ "durationSec": 51.935,
  "speakerNames": {
   "female": "Shop Clerk",
   "male": "Marcus"
@@ -18,7 +18,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-10T17:58:08Z",
+ "generatedAtUtc": "2026-12-10T18:12:05Z",
  "sentences": [
   {
    "index": 0,
@@ -237,14 +237,7 @@
      "endSec": 8.858
     }
    ],
-   "linking": [
-    {
-     "span": "What does",
-     "type": "flapping",
-     "ipa": "/wʌɾ dʌz/",
-     "noteJa": "What の /t/ が母音に挟まれて弾音になり、「ホワット ダズ」ではなく「ワッラ ダズ」のように聞こえます。"
-    }
-   ]
+   "linking": []
   },
   {
    "index": 2,
@@ -324,7 +317,7 @@
    ],
    "linking": [
     {
-     "span": "for dinner",
+     "span": "for dinner.",
      "type": "weak-form",
      "ipa": "/fər ˈdɪnər/",
      "noteJa": "for が弱形になって /fər/ になり、「フォー ディナー」ではなく「ファー ディナー」のように聞こえます。"
@@ -505,19 +498,19 @@
    "index": 5,
    "speaker": "female",
    "startSec": 21.066,
-   "endSec": 24.525,
-   "text": "We have a set of wooden bowls that was made in Kyoto.",
+   "endSec": 24.506,
+   "text": "We have a set of wooden bowls that were made in Kyoto.",
    "translationJa": "京都製の木製ボウルのセットがございます。",
    "chunks": [
     {
      "text": "We have a set of wooden bowls",
      "startSec": 21.066,
-     "endSec": 22.306
+     "endSec": 22.326
     },
     {
-     "text": "that was made in Kyoto.",
-     "startSec": 22.306,
-     "endSec": 23.466
+     "text": "that were made in Kyoto.",
+     "startSec": 22.326,
+     "endSec": 23.486
     }
    ],
    "words": [
@@ -539,11 +532,11 @@
     {
      "text": "set",
      "startSec": 21.446,
-     "endSec": 21.666
+     "endSec": 21.646
     },
     {
      "text": "of",
-     "startSec": 21.666,
+     "startSec": 21.646,
      "endSec": 21.806
     },
     {
@@ -554,39 +547,39 @@
     {
      "text": "bowls",
      "startSec": 21.986,
-     "endSec": 22.306
+     "endSec": 22.326
     },
     {
      "text": "that",
-     "startSec": 22.306,
+     "startSec": 22.326,
      "endSec": 22.626
     },
     {
-     "text": "was",
+     "text": "were",
      "startSec": 22.626,
-     "endSec": 22.746
+     "endSec": 22.766
     },
     {
      "text": "made",
-     "startSec": 22.746,
-     "endSec": 23.006
+     "startSec": 22.766,
+     "endSec": 22.966
     },
     {
      "text": "in",
-     "startSec": 23.006,
-     "endSec": 23.166
+     "startSec": 22.966,
+     "endSec": 23.146
     },
     {
      "text": "Kyoto.",
-     "startSec": 23.166,
-     "endSec": 23.466
+     "startSec": 23.146,
+     "endSec": 23.486
     }
    ],
    "linking": [
     {
-     "span": "that was",
+     "span": "that were",
      "type": "weak-form",
-     "ipa": "/ðət wəz/",
+     "ipa": "/ðət wər/",
      "noteJa": "that が弱形になって /ðət/、was も /wəz/ になって軽く聞こえます。カタカナの「ザット ワズ」のようにはっきりは発音されません。"
     }
    ]
@@ -594,192 +587,192 @@
   {
    "index": 6,
    "speaker": "male",
-   "startSec": 25.025,
-   "endSec": 28.724,
+   "startSec": 25.006,
+   "endSec": 28.706,
    "text": "Oh, those are lovely. How much are they, and do you gift wrap?",
    "translationJa": "わあ、素敵ですね。おいくらですか。それとラッピングはしてもらえますか。",
    "chunks": [
     {
      "text": "Oh, those are lovely.",
-     "startSec": 25.025,
-     "endSec": 26.085
+     "startSec": 25.006,
+     "endSec": 26.066
     },
     {
      "text": "How much are they,",
-     "startSec": 26.705,
-     "endSec": 27.305
+     "startSec": 26.686,
+     "endSec": 27.286
     },
     {
      "text": "and do you gift wrap?",
-     "startSec": 27.305,
-     "endSec": 28.185
+     "startSec": 27.286,
+     "endSec": 28.166
     }
    ],
    "words": [
     {
      "text": "Oh,",
-     "startSec": 25.025,
-     "endSec": 25.185
+     "startSec": 25.006,
+     "endSec": 25.166
     },
     {
      "text": "those",
-     "startSec": 25.465,
-     "endSec": 25.585
+     "startSec": 25.446,
+     "endSec": 25.566
     },
     {
      "text": "are",
-     "startSec": 25.585,
-     "endSec": 25.745
+     "startSec": 25.566,
+     "endSec": 25.726
     },
     {
      "text": "lovely.",
-     "startSec": 25.745,
-     "endSec": 26.085
+     "startSec": 25.726,
+     "endSec": 26.066
     },
     {
      "text": "How",
-     "startSec": 26.705,
-     "endSec": 26.805
+     "startSec": 26.686,
+     "endSec": 26.786
     },
     {
      "text": "much",
-     "startSec": 26.805,
-     "endSec": 26.945
+     "startSec": 26.786,
+     "endSec": 26.926
     },
     {
      "text": "are",
-     "startSec": 26.945,
-     "endSec": 27.105
+     "startSec": 26.926,
+     "endSec": 27.086
     },
     {
      "text": "they,",
-     "startSec": 27.105,
-     "endSec": 27.305
+     "startSec": 27.086,
+     "endSec": 27.286
     },
     {
      "text": "and",
-     "startSec": 27.305,
-     "endSec": 27.585
+     "startSec": 27.286,
+     "endSec": 27.566
     },
     {
      "text": "do",
-     "startSec": 27.585,
-     "endSec": 27.685
+     "startSec": 27.566,
+     "endSec": 27.666
     },
     {
      "text": "you",
-     "startSec": 27.685,
-     "endSec": 27.785
+     "startSec": 27.666,
+     "endSec": 27.766
     },
     {
      "text": "gift",
-     "startSec": 27.785,
-     "endSec": 27.965
+     "startSec": 27.766,
+     "endSec": 27.946
     },
     {
      "text": "wrap?",
-     "startSec": 27.965,
-     "endSec": 28.185
+     "startSec": 27.946,
+     "endSec": 28.166
     }
    ],
    "linking": [
     {
      "span": "and do",
      "type": "weak-form",
-     "ipa": "/ən du/",
-     "noteJa": "and が弱形になって /ən/ になり、「アンド ドゥー」ではなく「アン ドゥー」のように聞こえます。"
+     "ipa": "/ən də/",
+     "noteJa": "and が弱形になって /ən/ に、助動詞の do も弱形になって /də/ になり、「アンド ドゥー」ではなく「アン ダ」のように聞こえます。"
     }
    ]
   },
   {
    "index": 7,
    "speaker": "female",
-   "startSec": 29.224,
-   "endSec": 33.512,
+   "startSec": 29.206,
+   "endSec": 33.493,
    "text": "They're forty dollars, and wrapping is free. We can add a card too.",
    "translationJa": "40 ドルです。ラッピングは無料で、カードもお付けできますよ。",
    "chunks": [
     {
      "text": "They're forty dollars,",
-     "startSec": 29.224,
-     "endSec": 29.824
+     "startSec": 29.206,
+     "endSec": 29.806
     },
     {
      "text": "and wrapping is free.",
-     "startSec": 29.824,
-     "endSec": 31.324
+     "startSec": 29.806,
+     "endSec": 31.306
     },
     {
      "text": "We can add a card too.",
-     "startSec": 31.864,
-     "endSec": 32.964
+     "startSec": 31.846,
+     "endSec": 32.946
     }
    ],
    "words": [
     {
      "text": "They're",
-     "startSec": 29.224,
-     "endSec": 29.434
+     "startSec": 29.206,
+     "endSec": 29.416
     },
     {
      "text": "forty",
-     "startSec": 29.434,
-     "endSec": 29.584
+     "startSec": 29.416,
+     "endSec": 29.566
     },
     {
      "text": "dollars,",
-     "startSec": 29.584,
-     "endSec": 29.824
+     "startSec": 29.566,
+     "endSec": 29.806
     },
     {
      "text": "and",
-     "startSec": 29.824,
-     "endSec": 30.504
+     "startSec": 29.806,
+     "endSec": 30.486
     },
     {
      "text": "wrapping",
-     "startSec": 30.504,
-     "endSec": 30.764
+     "startSec": 30.486,
+     "endSec": 30.746
     },
     {
      "text": "is",
-     "startSec": 30.764,
-     "endSec": 31.064
+     "startSec": 30.746,
+     "endSec": 31.046
     },
     {
      "text": "free.",
-     "startSec": 31.064,
-     "endSec": 31.324
+     "startSec": 31.046,
+     "endSec": 31.306
     },
     {
      "text": "We",
-     "startSec": 31.864,
-     "endSec": 31.984
+     "startSec": 31.846,
+     "endSec": 31.966
     },
     {
      "text": "can",
-     "startSec": 31.984,
-     "endSec": 32.144
+     "startSec": 31.966,
+     "endSec": 32.126
     },
     {
      "text": "add",
-     "startSec": 32.144,
-     "endSec": 32.324
+     "startSec": 32.126,
+     "endSec": 32.306
     },
     {
      "text": "a",
-     "startSec": 32.324,
-     "endSec": 32.404
+     "startSec": 32.306,
+     "endSec": 32.386
     },
     {
      "text": "card",
-     "startSec": 32.404,
-     "endSec": 32.664
+     "startSec": 32.386,
+     "endSec": 32.646
     },
     {
      "text": "too.",
-     "startSec": 32.664,
-     "endSec": 32.964
+     "startSec": 32.646,
+     "endSec": 32.946
     }
    ],
    "linking": [
@@ -794,82 +787,82 @@
   {
    "index": 8,
    "speaker": "male",
-   "startSec": 34.012,
-   "endSec": 37.902,
+   "startSec": 33.993,
+   "endSec": 37.883,
    "text": "That would be great. Can you write \"Happy Birthday, Emma\" on it?",
    "translationJa": "それは助かります。「ハッピーバースデー、エマ」と書いてもらえますか。",
    "chunks": [
     {
      "text": "That would be great.",
-     "startSec": 34.012,
-     "endSec": 34.752
+     "startSec": 33.993,
+     "endSec": 34.733
     },
     {
      "text": "Can you write \"Happy Birthday, Emma\" on it?",
-     "startSec": 35.172,
-     "endSec": 37.492
+     "startSec": 34.733,
+     "endSec": 37.473
     }
    ],
    "words": [
     {
      "text": "That",
-     "startSec": 34.012,
-     "endSec": 34.152
+     "startSec": 33.993,
+     "endSec": 34.133
     },
     {
      "text": "would",
-     "startSec": 34.152,
-     "endSec": 34.272
+     "startSec": 34.133,
+     "endSec": 34.253
     },
     {
      "text": "be",
-     "startSec": 34.272,
-     "endSec": 34.432
+     "startSec": 34.253,
+     "endSec": 34.413
     },
     {
      "text": "great.",
-     "startSec": 34.432,
-     "endSec": 34.752
+     "startSec": 34.413,
+     "endSec": 34.733
     },
     {
      "text": "Can",
-     "startSec": 35.172,
-     "endSec": 35.252
+     "startSec": 34.733,
+     "endSec": 35.233
     },
     {
      "text": "you",
-     "startSec": 35.252,
-     "endSec": 35.352
+     "startSec": 35.233,
+     "endSec": 35.333
     },
     {
      "text": "write",
-     "startSec": 35.352,
-     "endSec": 35.512
+     "startSec": 35.333,
+     "endSec": 35.493
     },
     {
      "text": "\"Happy",
-     "startSec": 35.512,
-     "endSec": 35.832
+     "startSec": 35.493,
+     "endSec": 35.813
     },
     {
      "text": "Birthday,",
-     "startSec": 35.832,
-     "endSec": 36.252
+     "startSec": 35.813,
+     "endSec": 36.233
     },
     {
      "text": "Emma\"",
-     "startSec": 36.692,
-     "endSec": 36.812
+     "startSec": 36.673,
+     "endSec": 36.793
     },
     {
      "text": "on",
-     "startSec": 37.152,
-     "endSec": 37.372
+     "startSec": 37.133,
+     "endSec": 37.353
     },
     {
      "text": "it?",
-     "startSec": 37.372,
-     "endSec": 37.492
+     "startSec": 37.353,
+     "endSec": 37.473
     }
    ],
    "linking": [
@@ -884,107 +877,107 @@
   {
    "index": 9,
    "speaker": "female",
-   "startSec": 38.402,
-   "endSec": 43.109,
+   "startSec": 38.383,
+   "endSec": 43.091,
    "text": "Sure. Is she a friend from work, or someone you have known for a long time?",
    "translationJa": "もちろんです。彼女は仕事の友達ですか、それとも長年の友人ですか。",
    "chunks": [
     {
      "text": "Sure.",
-     "startSec": 38.402,
-     "endSec": 38.682
+     "startSec": 38.383,
+     "endSec": 38.663
     },
     {
      "text": "Is she a friend from work,",
-     "startSec": 39.002,
-     "endSec": 40.182
+     "startSec": 38.983,
+     "endSec": 40.163
     },
     {
      "text": "or someone you have known for a long time?",
-     "startSec": 40.482,
-     "endSec": 42.242
+     "startSec": 40.463,
+     "endSec": 42.223
     }
    ],
    "words": [
     {
      "text": "Sure.",
-     "startSec": 38.402,
-     "endSec": 38.682
+     "startSec": 38.383,
+     "endSec": 38.663
     },
     {
      "text": "Is",
-     "startSec": 39.002,
-     "endSec": 39.182
+     "startSec": 38.983,
+     "endSec": 39.163
     },
     {
      "text": "she",
-     "startSec": 39.182,
-     "endSec": 39.362
+     "startSec": 39.163,
+     "endSec": 39.343
     },
     {
      "text": "a",
-     "startSec": 39.362,
-     "endSec": 39.462
+     "startSec": 39.343,
+     "endSec": 39.443
     },
     {
      "text": "friend",
-     "startSec": 39.462,
-     "endSec": 39.682
+     "startSec": 39.443,
+     "endSec": 39.663
     },
     {
      "text": "from",
-     "startSec": 39.682,
-     "endSec": 39.922
+     "startSec": 39.663,
+     "endSec": 39.903
     },
     {
      "text": "work,",
-     "startSec": 39.922,
-     "endSec": 40.182
+     "startSec": 39.903,
+     "endSec": 40.163
     },
     {
      "text": "or",
-     "startSec": 40.482,
-     "endSec": 40.642
+     "startSec": 40.463,
+     "endSec": 40.623
     },
     {
      "text": "someone",
-     "startSec": 40.642,
-     "endSec": 40.902
+     "startSec": 40.623,
+     "endSec": 40.883
     },
     {
      "text": "you",
-     "startSec": 40.902,
-     "endSec": 41.142
+     "startSec": 40.883,
+     "endSec": 41.123
     },
     {
      "text": "have",
-     "startSec": 41.142,
-     "endSec": 41.242
+     "startSec": 41.123,
+     "endSec": 41.223
     },
     {
      "text": "known",
-     "startSec": 41.242,
-     "endSec": 41.402
+     "startSec": 41.223,
+     "endSec": 41.383
     },
     {
      "text": "for",
-     "startSec": 41.402,
-     "endSec": 41.602
+     "startSec": 41.383,
+     "endSec": 41.583
     },
     {
      "text": "a",
-     "startSec": 41.602,
-     "endSec": 41.722
+     "startSec": 41.583,
+     "endSec": 41.703
     },
     {
      "text": "long",
-     "startSec": 41.722,
-     "endSec": 41.902
+     "startSec": 41.703,
+     "endSec": 41.883
     },
     {
      "text": "time?",
-     "startSec": 41.902,
-     "endSec": 42.242
+     "startSec": 41.883,
+     "endSec": 42.223
     }
    ],
    "linking": []
@@ -992,92 +985,92 @@
   {
    "index": 10,
    "speaker": "male",
-   "startSec": 43.609,
-   "endSec": 47.225,
+   "startSec": 43.591,
+   "endSec": 47.207,
    "text": "We met at university, and she has been like a sister to me.",
    "translationJa": "大学で知り合って、彼女は私にとって姉のような存在なんです。",
    "chunks": [
     {
      "text": "We met at university,",
-     "startSec": 43.609,
-     "endSec": 44.649
+     "startSec": 43.591,
+     "endSec": 44.631
     },
     {
      "text": "and she has been like a sister to me.",
-     "startSec": 44.949,
-     "endSec": 46.409
+     "startSec": 44.931,
+     "endSec": 46.391
     }
    ],
    "words": [
     {
      "text": "We",
-     "startSec": 43.609,
-     "endSec": 43.689
+     "startSec": 43.591,
+     "endSec": 43.671
     },
     {
      "text": "met",
-     "startSec": 43.689,
-     "endSec": 43.849
+     "startSec": 43.671,
+     "endSec": 43.831
     },
     {
      "text": "at",
-     "startSec": 43.849,
-     "endSec": 43.989
+     "startSec": 43.831,
+     "endSec": 43.971
     },
     {
      "text": "university,",
-     "startSec": 43.989,
-     "endSec": 44.649
+     "startSec": 43.971,
+     "endSec": 44.631
     },
     {
      "text": "and",
-     "startSec": 44.949,
-     "endSec": 45.029
+     "startSec": 44.931,
+     "endSec": 45.011
     },
     {
      "text": "she",
-     "startSec": 45.029,
-     "endSec": 45.169
+     "startSec": 45.011,
+     "endSec": 45.151
     },
     {
      "text": "has",
-     "startSec": 45.169,
-     "endSec": 45.309
+     "startSec": 45.151,
+     "endSec": 45.291
     },
     {
      "text": "been",
-     "startSec": 45.309,
-     "endSec": 45.489
+     "startSec": 45.291,
+     "endSec": 45.471
     },
     {
      "text": "like",
-     "startSec": 45.489,
-     "endSec": 45.629
+     "startSec": 45.471,
+     "endSec": 45.611
     },
     {
      "text": "a",
-     "startSec": 45.629,
-     "endSec": 45.749
+     "startSec": 45.611,
+     "endSec": 45.731
     },
     {
      "text": "sister",
-     "startSec": 45.749,
-     "endSec": 45.929
+     "startSec": 45.731,
+     "endSec": 45.911
     },
     {
      "text": "to",
-     "startSec": 45.929,
-     "endSec": 46.249
+     "startSec": 45.911,
+     "endSec": 46.231
     },
     {
      "text": "me.",
-     "startSec": 46.249,
-     "endSec": 46.409
+     "startSec": 46.231,
+     "endSec": 46.391
     }
    ],
    "linking": [
     {
-     "span": "at university",
+     "span": "at university,",
      "type": "weak-form",
      "ipa": "/ət juːnəˈvɜrsəti/",
      "noteJa": "at が弱形になって /ət/ になり、「アット ユニバーシティ」ではなく「アッ ユナバーシティ」のように聞こえます。"
@@ -1087,105 +1080,111 @@
   {
    "index": 11,
    "speaker": "female",
-   "startSec": 47.725,
-   "endSec": 51.954,
+   "startSec": 47.707,
+   "endSec": 51.935,
    "text": "What a lovely friendship. I'll wrap it in blue and tie it with a ribbon.",
    "translationJa": "素敵なご友情ですね。青い紙で包んで、リボンをおかけします。",
    "chunks": [
     {
      "text": "What a lovely friendship.",
-     "startSec": 47.725,
-     "endSec": 48.905
+     "startSec": 47.707,
+     "endSec": 48.887
     },
     {
      "text": "I'll wrap it in blue",
-     "startSec": 49.305,
-     "endSec": 50.245
+     "startSec": 49.287,
+     "endSec": 50.227
     },
     {
      "text": "and tie it with a ribbon.",
-     "startSec": 50.245,
-     "endSec": 51.365
+     "startSec": 50.227,
+     "endSec": 51.347
     }
    ],
    "words": [
     {
      "text": "What",
-     "startSec": 47.725,
-     "endSec": 47.885
+     "startSec": 47.707,
+     "endSec": 47.867
     },
     {
      "text": "a",
-     "startSec": 47.885,
-     "endSec": 48.005
+     "startSec": 47.867,
+     "endSec": 47.987
     },
     {
      "text": "lovely",
-     "startSec": 48.005,
-     "endSec": 48.245
+     "startSec": 47.987,
+     "endSec": 48.227
     },
     {
      "text": "friendship.",
-     "startSec": 48.245,
-     "endSec": 48.905
+     "startSec": 48.227,
+     "endSec": 48.887
     },
     {
      "text": "I'll",
-     "startSec": 49.305,
-     "endSec": 49.545
+     "startSec": 49.287,
+     "endSec": 49.527
     },
     {
      "text": "wrap",
-     "startSec": 49.545,
-     "endSec": 49.725
+     "startSec": 49.527,
+     "endSec": 49.707
     },
     {
      "text": "it",
-     "startSec": 49.725,
-     "endSec": 49.905
+     "startSec": 49.707,
+     "endSec": 49.887
     },
     {
      "text": "in",
-     "startSec": 49.905,
-     "endSec": 50.045
+     "startSec": 49.887,
+     "endSec": 50.027
     },
     {
      "text": "blue",
-     "startSec": 50.045,
-     "endSec": 50.245
+     "startSec": 50.027,
+     "endSec": 50.227
     },
     {
      "text": "and",
-     "startSec": 50.245,
-     "endSec": 50.525
+     "startSec": 50.227,
+     "endSec": 50.507
     },
     {
      "text": "tie",
-     "startSec": 50.525,
-     "endSec": 50.745
+     "startSec": 50.507,
+     "endSec": 50.727
     },
     {
      "text": "it",
-     "startSec": 50.745,
-     "endSec": 50.905
+     "startSec": 50.727,
+     "endSec": 50.887
     },
     {
      "text": "with",
-     "startSec": 50.905,
-     "endSec": 51.025
+     "startSec": 50.887,
+     "endSec": 51.007
     },
     {
      "text": "a",
-     "startSec": 51.025,
-     "endSec": 51.145
+     "startSec": 51.007,
+     "endSec": 51.127
     },
     {
      "text": "ribbon.",
-     "startSec": 51.145,
-     "endSec": 51.365
+     "startSec": 51.127,
+     "endSec": 51.347
     }
    ],
    "linking": [
+    {
+     "span": "What a",
+     "type": "flapping",
+     "ipa": "/wʌɾə/",
+     "noteJa": "What の /t/ が次の a の母音に挟まれて日本語の「ラ」に近い弾音になり、「ホワット ア」ではなく「ワラ」のように聞こえます。"
+    },
     {
      "span": "with a",
      "type": "linking",

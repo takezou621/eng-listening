@@ -18,7 +18,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-10T17:57:54Z",
+ "generatedAtUtc": "2026-12-10T18:10:48Z",
  "sentences": [
   {
    "index": 0,
@@ -113,7 +113,7 @@
    ],
    "linking": [
     {
-     "span": "last week",
+     "span": "last week,",
      "type": "elision",
      "ipa": "/læs wiːk/",
      "noteJa": "last の語尾の /t/ が、次の week の /w/ の前で落ちて、「ラスト ウィーク」ではなく「ラス ウィーク」のように聞こえます。"
@@ -312,7 +312,7 @@
    "startSec": 13.082,
    "endSec": 16.388,
    "text": "Thank you. What exactly happens when you turn it on?",
-   "translationJa": "ありがとうございます。電源を入えると、具体的にどうなりますか。",
+   "translationJa": "ありがとうございます。電源を入れると、具体的にどうなりますか。",
    "chunks": [
     {
      "text": "Thank you.",
@@ -469,13 +469,7 @@
    ],
    "linking": [
     {
-     "span": "sound from",
-     "type": "linking",
-     "ipa": "/saʊnd frəm/",
-     "noteJa": "sound の語尾の /d/ が次の from の /f/ につながって、「サウンド フロム」がほぼ一息で聞こえます。"
-    },
-    {
-     "span": "left side",
+     "span": "left side.",
      "type": "elision",
      "ipa": "/lɛf saɪd/",
      "noteJa": "left の語尾の /t/ が、次の side の /s/ の前で落ちて、「レフト サイド」ではなく「レフ サイド」のように聞こえます。"
@@ -558,14 +552,7 @@
      "endSec": 24.124
     }
    ],
-   "linking": [
-    {
-     "span": "first, just",
-     "type": "elision",
-     "ipa": "/fɜrs dʒəst/",
-     "noteJa": "first の語尾の /t/ が、次の just の /dʒ/ の前で落ちて、「ファースト ジャスト」ではなく「ファース ジャスト」のように聞こえます。"
-    }
-   ]
+   "linking": []
   },
   {
    "index": 6,
@@ -763,7 +750,7 @@
      "span": "or a",
      "type": "linking",
      "ipa": "/ər ə/",
-     "noteJa": "or の /r/ が次の a につながって、「オー ア」ではなく「ーラ」のように聞こえます。"
+     "noteJa": "or の /r/ が次の a につながって、「オー ア」ではなく「オーラ」のように聞こえます。"
     }
    ]
   },
@@ -946,7 +933,7 @@
    "startSec": 43.148,
    "endSec": 48.259,
    "text": "Black is perfect. My best friend has the gray one, and it scratches easily.",
-   "translationJa": "黒がいいです。親友がグレーを持っていて、傷がつきやすいと言っていました。",
+   "translationJa": "黒がいいです。親友はグレーのものを持っていて、傷がつきやすいです。",
    "chunks": [
     {
      "text": "Black is perfect.",
@@ -1144,7 +1131,7 @@
    ],
    "linking": [
     {
-     "span": "last step",
+     "span": "last step.",
      "type": "elision",
      "ipa": "/læs stɛp/",
      "noteJa": "last の語尾の /t/ が、次の step の /s/ と重なるため落ちて、「ラスト ステップ」ではなく「ラス ステップ」のように聞こえます。"

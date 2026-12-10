@@ -45,14 +45,7 @@
     "Tell me a little about her.",
     "What does she like?"
    ],
-   "linking": [
-    {
-     "span": "What does",
-     "type": "flapping",
-     "ipa": "/wʌɾ dʌz/",
-     "noteJa": "What の /t/ が母音に挟まれて弾音になり、「ホワット ダズ」ではなく「ワッラ ダズ」のように聞こえます。"
-    }
-   ]
+   "linking": []
   },
   {
    "index": 3,
@@ -65,7 +58,7 @@
    ],
    "linking": [
     {
-     "span": "for dinner",
+     "span": "for dinner.",
      "type": "weak-form",
      "ipa": "/fər ˈdɪnər/",
      "noteJa": "for が弱形になって /fər/ になり、「フォー ディナー」ではなく「ファー ディナー」のように聞こえます。"
@@ -111,17 +104,17 @@
   {
    "index": 6,
    "speaker": "female",
-   "text": "We have a set of wooden bowls that was made in Kyoto.",
+   "text": "We have a set of wooden bowls that were made in Kyoto.",
    "translationJa": "京都製の木製ボウルのセットがございます。",
    "chunks": [
     "We have a set of wooden bowls",
-    "that was made in Kyoto."
+    "that were made in Kyoto."
    ],
    "linking": [
     {
-     "span": "that was",
+     "span": "that were",
      "type": "weak-form",
-     "ipa": "/ðət wəz/",
+     "ipa": "/ðət wər/",
      "noteJa": "that が弱形になって /ðət/、was も /wəz/ になって軽く聞こえます。カタカナの「ザット ワズ」のようにはっきりは発音されません。"
     }
    ]
@@ -140,8 +133,8 @@
     {
      "span": "and do",
      "type": "weak-form",
-     "ipa": "/ən du/",
-     "noteJa": "and が弱形になって /ən/ になり、「アンド ドゥー」ではなく「アン ドゥー」のように聞こえます。"
+     "ipa": "/ən də/",
+     "noteJa": "and が弱形になって /ən/ に、助動詞の do も弱形になって /də/ になり、「アンド ドゥー」ではなく「アン ダ」のように聞こえます。"
     }
    ]
   },
@@ -205,7 +198,7 @@
    ],
    "linking": [
     {
-     "span": "at university",
+     "span": "at university,",
      "type": "weak-form",
      "ipa": "/ət juːnəˈvɜrsəti/",
      "noteJa": "at が弱形になって /ət/ になり、「アット ユニバーシティ」ではなく「アッ ユナバーシティ」のように聞こえます。"
@@ -223,6 +216,12 @@
     "and tie it with a ribbon."
    ],
    "linking": [
+    {
+     "span": "What a",
+     "type": "flapping",
+     "ipa": "/wʌɾə/",
+     "noteJa": "What の /t/ が次の a の母音に挟まれて日本語の「ラ」に近い弾音になり、「ホワット ア」ではなく「ワラ」のように聞こえます。"
+    },
     {
      "span": "with a",
      "type": "linking",

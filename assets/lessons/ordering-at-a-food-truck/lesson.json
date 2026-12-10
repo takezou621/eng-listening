@@ -6,7 +6,7 @@
  "level": "beginner",
  "category": "food-truck",
  "audio": "audio.m4a",
- "durationSec": 47.215,
+ "durationSec": 48.662,
  "speakerNames": {
   "female": "Vendor",
   "male": "Tyler"
@@ -18,7 +18,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-10T17:57:48Z",
+ "generatedAtUtc": "2026-12-10T18:11:42Z",
  "sentences": [
   {
    "index": 0,
@@ -84,10 +84,10 @@
      "noteJa": "most の語尾の st の /t/ が、次の popular の /p/ の前で落ちて、「モースト ポピュラー」ではなく「モウス パピュラー」のように聞こえます。"
     },
     {
-     "span": "today",
+     "span": "item",
      "type": "flapping",
-     "ipa": "/təˈdeɪ/",
-     "noteJa": "today の /t/ が母音に挟まれて日本語の「ラ」に近い弾音になり、「トゥデイ」の /t/ のように舌で止めるのではなく、軽く弾くように聞こえます。"
+     "ipa": "/ˈaɪɾəm/",
+     "noteJa": "item の /t/ が母音に挟まれて日本語の「ラ」に近い弾音になり、「アイテム」ではなく「アイラム」のように聞こえます。"
     }
    ]
   },
@@ -244,10 +244,10 @@
    ],
    "linking": [
     {
-     "span": "of those",
+     "span": "of those,",
      "type": "weak-form",
      "ipa": "/əv ðoʊz/",
-     "noteJa": "of が弱形になって /əv/ になり、「オブ ダズ」ではなく「アヴ ダズ」のように軽く聞こえます。"
+     "noteJa": "of が弱形になって /əv/ になり、「オブ ゾウズ」ではなく「アヴ ゾウズ」のように軽く聞こえます。"
     }
    ]
   },
@@ -387,7 +387,7 @@
    ],
    "linking": [
     {
-     "span": "right now",
+     "span": "right now?",
      "type": "elision",
      "ipa": "/raɪ naʊ/",
      "noteJa": "right の語尾の /t/ が、次の now の /n/ の前で落ちて、「ライト ナウ」ではなく「ライ ナウ」のように聞こえます。"
@@ -473,7 +473,7 @@
      "noteJa": "Most の語尾の /t/ が、次の people の /p/ の前で落ちて、「モースト ピープル」ではなく「モウス ピープル」のように聞こえます。"
     },
     {
-     "span": "and one",
+     "span": "and one.",
      "type": "weak-form",
      "ipa": "/ən wʌn/",
      "noteJa": "and が弱形になって /ən/ になり、「アンド ワン」ではなく「アン ワン」のように聞こえます。"
@@ -579,9 +579,9 @@
    "index": 7,
    "speaker": "female",
    "startSec": 27.603,
-   "endSec": 31.486,
-   "text": "No problem. You can order now and come back in ten minutes.",
-   "translationJa": "問題ありません。今ご注文いただいて、10 分後に取りに来ていただけますよ。",
+   "endSec": 32.933,
+   "text": "No problem. We take cards too. You can order now and come back in ten minutes.",
+   "translationJa": "問題ありません。カードも使えますよ。今ご注文いただいて、10 分後に取りに来ていただけます。",
    "chunks": [
     {
      "text": "No problem.",
@@ -589,9 +589,14 @@
      "endSec": 28.243
     },
     {
+     "text": "We take cards too.",
+     "startSec": 28.623,
+     "endSec": 29.703
+    },
+    {
      "text": "You can order now and come back in ten minutes.",
-     "startSec": 28.603,
-     "endSec": 30.783
+     "startSec": 30.043,
+     "endSec": 32.223
     }
    ],
    "words": [
@@ -606,54 +611,74 @@
      "endSec": 28.243
     },
     {
-     "text": "You",
-     "startSec": 28.603,
+     "text": "We",
+     "startSec": 28.623,
      "endSec": 28.783
     },
     {
-     "text": "can",
+     "text": "take",
      "startSec": 28.783,
-     "endSec": 28.923
+     "endSec": 28.983
+    },
+    {
+     "text": "cards",
+     "startSec": 28.983,
+     "endSec": 29.343
+    },
+    {
+     "text": "too.",
+     "startSec": 29.343,
+     "endSec": 29.703
+    },
+    {
+     "text": "You",
+     "startSec": 30.043,
+     "endSec": 30.223
+    },
+    {
+     "text": "can",
+     "startSec": 30.223,
+     "endSec": 30.363
     },
     {
      "text": "order",
-     "startSec": 28.923,
-     "endSec": 29.143
+     "startSec": 30.363,
+     "endSec": 30.563
     },
     {
      "text": "now",
-     "startSec": 29.143,
-     "endSec": 29.443
+     "startSec": 30.563,
+     "endSec": 30.863
     },
     {
      "text": "and",
-     "startSec": 29.443,
-     "endSec": 29.643
+     "startSec": 30.863,
+     "endSec": 31.083
     },
     {
      "text": "come",
-     "startSec": 29.643,
-     "endSec": 29.803
+     "startSec": 31.083,
+     "endSec": 31.263
     },
     {
      "text": "back",
-     "startSec": 29.803,
-     "endSec": 30.043
+     "startSec": 31.263,
+     "endSec": 31.503
     },
     {
      "text": "in",
-     "startSec": 30.043,
-     "endSec": 30.263
+     "startSec": 31.503,
+     "endSec": 31.703
     },
     {
      "text": "ten",
-     "startSec": 30.263,
-     "endSec": 30.483
+     "startSec": 31.703,
+     "endSec": 31.943
     },
     {
      "text": "minutes.",
-     "startSec": 30.483,
-     "endSec": 30.783
+     "startSec": 31.943,
+     "endSec": 32.223
     }
    ],
    "linking": []
@@ -661,77 +686,77 @@
   {
    "index": 8,
    "speaker": "male",
-   "startSec": 31.986,
-   "endSec": 35.146,
+   "startSec": 33.433,
+   "endSec": 36.593,
    "text": "Thanks. My friend asked me to bring lunch back for her.",
    "translationJa": "ありがとう。友達が昼食を持って帰ってほしいと言っていたんだ。",
    "chunks": [
     {
      "text": "Thanks.",
-     "startSec": 31.986,
-     "endSec": 32.206
+     "startSec": 33.433,
+     "endSec": 33.653
     },
     {
      "text": "My friend asked me to bring lunch back for her.",
-     "startSec": 32.586,
-     "endSec": 34.726
+     "startSec": 34.033,
+     "endSec": 36.173
     }
    ],
    "words": [
     {
      "text": "Thanks.",
-     "startSec": 31.986,
-     "endSec": 32.206
+     "startSec": 33.433,
+     "endSec": 33.653
     },
     {
      "text": "My",
-     "startSec": 32.586,
-     "endSec": 32.746
+     "startSec": 34.033,
+     "endSec": 34.193
     },
     {
      "text": "friend",
-     "startSec": 32.746,
-     "endSec": 32.986
+     "startSec": 34.193,
+     "endSec": 34.433
     },
     {
      "text": "asked",
-     "startSec": 32.986,
-     "endSec": 33.246
+     "startSec": 34.433,
+     "endSec": 34.693
     },
     {
      "text": "me",
-     "startSec": 33.246,
-     "endSec": 33.526
+     "startSec": 34.693,
+     "endSec": 34.973
     },
     {
      "text": "to",
-     "startSec": 33.526,
-     "endSec": 33.646
+     "startSec": 34.973,
+     "endSec": 35.093
     },
     {
      "text": "bring",
-     "startSec": 33.646,
-     "endSec": 33.786
+     "startSec": 35.093,
+     "endSec": 35.233
     },
     {
      "text": "lunch",
-     "startSec": 33.786,
-     "endSec": 34.006
+     "startSec": 35.233,
+     "endSec": 35.453
     },
     {
      "text": "back",
-     "startSec": 34.006,
-     "endSec": 34.306
+     "startSec": 35.453,
+     "endSec": 35.753
     },
     {
      "text": "for",
-     "startSec": 34.306,
-     "endSec": 34.506
+     "startSec": 35.753,
+     "endSec": 35.953
     },
     {
      "text": "her.",
-     "startSec": 34.506,
-     "endSec": 34.726
+     "startSec": 35.953,
+     "endSec": 36.173
     }
    ],
    "linking": [
@@ -746,77 +771,77 @@
   {
    "index": 9,
    "speaker": "female",
-   "startSec": 35.646,
-   "endSec": 38.891,
+   "startSec": 37.093,
+   "endSec": 40.339,
    "text": "Sure. The drinks are in the cooler next to the truck.",
    "translationJa": "もちろんです。飲み物はトラックの隣のクーラーに入っています。",
    "chunks": [
     {
      "text": "Sure.",
-     "startSec": 35.646,
-     "endSec": 35.946
+     "startSec": 37.093,
+     "endSec": 37.393
     },
     {
      "text": "The drinks are in the cooler next to the truck.",
-     "startSec": 36.286,
-     "endSec": 38.306
+     "startSec": 37.733,
+     "endSec": 39.753
     }
    ],
    "words": [
     {
      "text": "Sure.",
-     "startSec": 35.646,
-     "endSec": 35.946
+     "startSec": 37.093,
+     "endSec": 37.393
     },
     {
      "text": "The",
-     "startSec": 36.286,
-     "endSec": 36.426
+     "startSec": 37.733,
+     "endSec": 37.873
     },
     {
      "text": "drinks",
-     "startSec": 36.426,
-     "endSec": 36.666
+     "startSec": 37.873,
+     "endSec": 38.113
     },
     {
      "text": "are",
-     "startSec": 36.666,
-     "endSec": 36.906
+     "startSec": 38.113,
+     "endSec": 38.353
     },
     {
      "text": "in",
-     "startSec": 36.906,
-     "endSec": 37.046
+     "startSec": 38.353,
+     "endSec": 38.493
     },
     {
      "text": "the",
-     "startSec": 37.046,
-     "endSec": 37.146
+     "startSec": 38.493,
+     "endSec": 38.593
     },
     {
      "text": "cooler",
-     "startSec": 37.146,
-     "endSec": 37.346
+     "startSec": 38.593,
+     "endSec": 38.793
     },
     {
      "text": "next",
-     "startSec": 37.346,
-     "endSec": 37.766
+     "startSec": 38.793,
+     "endSec": 39.213
     },
     {
      "text": "to",
-     "startSec": 37.766,
-     "endSec": 38.006
+     "startSec": 39.213,
+     "endSec": 39.453
     },
     {
      "text": "the",
-     "startSec": 38.006,
-     "endSec": 38.086
+     "startSec": 39.453,
+     "endSec": 39.533
     },
     {
      "text": "truck.",
-     "startSec": 38.086,
-     "endSec": 38.306
+     "startSec": 39.533,
+     "endSec": 39.753
     }
    ],
    "linking": [
@@ -831,82 +856,82 @@
   {
    "index": 10,
    "speaker": "male",
-   "startSec": 39.391,
-   "endSec": 42.854,
+   "startSec": 40.839,
+   "endSec": 44.301,
    "text": "Got it. This is my first time at a food truck, actually.",
    "translationJa": "わかりました。実は屋台で買うのはこれが初めてなんです。",
    "chunks": [
     {
      "text": "Got it.",
-     "startSec": 39.391,
-     "endSec": 39.731
+     "startSec": 40.839,
+     "endSec": 41.179
     },
     {
      "text": "This is my first time at a food truck, actually.",
-     "startSec": 40.011,
-     "endSec": 42.231
+     "startSec": 41.459,
+     "endSec": 43.679
     }
    ],
    "words": [
     {
      "text": "Got",
-     "startSec": 39.391,
-     "endSec": 39.591
+     "startSec": 40.839,
+     "endSec": 41.039
     },
     {
      "text": "it.",
-     "startSec": 39.591,
-     "endSec": 39.731
+     "startSec": 41.039,
+     "endSec": 41.179
     },
     {
      "text": "This",
-     "startSec": 40.011,
-     "endSec": 40.171
+     "startSec": 41.459,
+     "endSec": 41.619
     },
     {
      "text": "is",
-     "startSec": 40.171,
-     "endSec": 40.271
+     "startSec": 41.619,
+     "endSec": 41.719
     },
     {
      "text": "my",
-     "startSec": 40.271,
-     "endSec": 40.451
+     "startSec": 41.719,
+     "endSec": 41.899
     },
     {
      "text": "first",
-     "startSec": 40.451,
-     "endSec": 40.691
+     "startSec": 41.899,
+     "endSec": 42.139
     },
     {
      "text": "time",
-     "startSec": 40.691,
-     "endSec": 40.991
+     "startSec": 42.139,
+     "endSec": 42.439
     },
     {
      "text": "at",
-     "startSec": 40.991,
-     "endSec": 41.131
+     "startSec": 42.439,
+     "endSec": 42.579
     },
     {
      "text": "a",
-     "startSec": 41.131,
-     "endSec": 41.191
+     "startSec": 42.579,
+     "endSec": 42.639
     },
     {
      "text": "food",
-     "startSec": 41.191,
-     "endSec": 41.391
+     "startSec": 42.639,
+     "endSec": 42.839
     },
     {
      "text": "truck,",
-     "startSec": 41.391,
-     "endSec": 41.631
+     "startSec": 42.839,
+     "endSec": 43.079
     },
     {
      "text": "actually.",
-     "startSec": 41.911,
-     "endSec": 42.231
+     "startSec": 43.359,
+     "endSec": 43.679
     }
    ],
    "linking": [
@@ -917,7 +942,7 @@
      "noteJa": "first の語尾の /t/ が、次の time の /t/ と重なるため落ちて、「ファースト タイム」ではなく「ファース タイム」のように聞こえます。"
     },
     {
-     "span": "actually",
+     "span": "actually.",
      "type": "palatalization",
      "ipa": "/ˈæktʃuəli/",
      "noteJa": "actually の /t/ が、次の u の /j/ と混ざって /tʃ/ になり、「アクトゥアリー」ではなく「アクチュアリー」のように聞こえます。"
@@ -927,87 +952,87 @@
   {
    "index": 11,
    "speaker": "female",
-   "startSec": 43.354,
-   "endSec": 47.215,
+   "startSec": 44.801,
+   "endSec": 48.662,
    "text": "I hope you like it! Come back next week and try the special.",
    "translationJa": "気に入ってもらえるといいな！また来週、スペシャルメニューを試しに来てください。",
    "chunks": [
     {
      "text": "I hope you like it!",
-     "startSec": 43.354,
-     "endSec": 44.394
+     "startSec": 44.801,
+     "endSec": 45.841
     },
     {
      "text": "Come back next week and try the special.",
-     "startSec": 44.794,
-     "endSec": 46.594
+     "startSec": 46.241,
+     "endSec": 48.041
     }
    ],
    "words": [
     {
      "text": "I",
-     "startSec": 43.354,
-     "endSec": 43.434
+     "startSec": 44.801,
+     "endSec": 44.881
     },
     {
      "text": "hope",
-     "startSec": 43.434,
-     "endSec": 43.654
+     "startSec": 44.881,
+     "endSec": 45.101
     },
     {
      "text": "you",
-     "startSec": 43.654,
-     "endSec": 43.834
+     "startSec": 45.101,
+     "endSec": 45.281
     },
     {
      "text": "like",
-     "startSec": 43.834,
-     "endSec": 44.034
+     "startSec": 45.281,
+     "endSec": 45.481
     },
     {
      "text": "it!",
-     "startSec": 44.034,
-     "endSec": 44.394
+     "startSec": 45.481,
+     "endSec": 45.841
     },
     {
      "text": "Come",
-     "startSec": 44.794,
-     "endSec": 44.914
+     "startSec": 46.241,
+     "endSec": 46.361
     },
     {
      "text": "back",
-     "startSec": 44.914,
-     "endSec": 45.154
+     "startSec": 46.361,
+     "endSec": 46.601
     },
     {
      "text": "next",
-     "startSec": 45.154,
-     "endSec": 45.354
+     "startSec": 46.601,
+     "endSec": 46.801
     },
     {
      "text": "week",
-     "startSec": 45.354,
-     "endSec": 45.714
+     "startSec": 46.801,
+     "endSec": 47.161
     },
     {
      "text": "and",
-     "startSec": 45.714,
-     "endSec": 45.934
+     "startSec": 47.161,
+     "endSec": 47.381
     },
     {
      "text": "try",
-     "startSec": 45.934,
-     "endSec": 46.134
+     "startSec": 47.381,
+     "endSec": 47.581
     },
     {
      "text": "the",
-     "startSec": 46.134,
-     "endSec": 46.294
+     "startSec": 47.581,
+     "endSec": 47.741
     },
     {
      "text": "special.",
-     "startSec": 46.294,
-     "endSec": 46.594
+     "startSec": 47.741,
+     "endSec": 48.041
     }
    ],
    "linking": [
