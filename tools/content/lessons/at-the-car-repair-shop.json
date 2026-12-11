@@ -1,0 +1,246 @@
+{
+ "id": "at-the-car-repair-shop",
+ "title": "At the Car Repair Shop",
+ "titleJa": "自動車整備工場で車を直す",
+ "type": "conversation",
+ "level": "intermediate",
+ "category": "car-repair",
+ "speakerNames": {
+  "female": "Mechanic",
+  "male": "Tom"
+ },
+ "lines": [
+  {
+   "index": 1,
+   "speaker": "male",
+   "text": "Hi, my car started making a strange noise, and I'm kind of worried about it.",
+   "translationJa": "こんにちは。車が変な音を立てるようになって、ちょっと心配なんです。",
+   "chunks": [
+    "Hi,",
+    "my car started making a strange noise,",
+    "and I'm kind of worried about it."
+   ],
+   "linking": [
+    {
+     "span": "kind of",
+     "type": "reduction",
+     "ipa": "/ˈkaɪndə/",
+     "noteJa": "kind of の of が /əv/ から /ə/ に弱って kind にくっつき、「カインド オブ」ではなく「カインダ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "text": "No problem. When do you hear it most, at low speeds or on the highway?",
+   "translationJa": "承知しました。どんなときに一番音がしますか。低速のときですか、それとも高速道路ですか。",
+   "chunks": [
+    "No problem.",
+    "When do you hear it most,",
+    "at low speeds or on the highway?"
+   ],
+   "linking": [
+    {
+     "span": "at low",
+     "type": "weak-form",
+     "ipa": "/ət ˈloʊ/",
+     "noteJa": "at が弱形になって /ət/ になり、「アット ロー」ではなく「アッ ロー」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "text": "It sort of sounds like two metal parts rubbing together, mostly when I turn right.",
+   "translationJa": "金属の部品が 2 つ擦れ合っているような音で、右に曲がるときに一番大きくなります。",
+   "chunks": [
+    "It sort of sounds like",
+    "two metal parts rubbing together,",
+    "mostly when I turn right."
+   ],
+   "linking": [
+    {
+     "span": "sort of",
+     "type": "reduction",
+     "ipa": "/ˈsɔrɾə/",
+     "noteJa": "sort of が /sɔrt əv/ から /ˈsɔrɾə/ に縮まり、「ソート オブ」ではなく「ソーラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "text": "I see. Let me take a closer look first, because I don't know the exact cause yet.",
+   "translationJa": "わかりました。まず詳しく調べさせてください。正確な原因はまだ分かりませんので。",
+   "chunks": [
+    "I see.",
+    "Let me take a closer look first,",
+    "because I don't know the exact cause yet."
+   ],
+   "linking": [
+    {
+     "span": "Let me",
+     "type": "reduction",
+     "ipa": "/ˈlɛmə/",
+     "noteJa": "let me が /lɛt mi/ から /ˈlɛmə/ に縮まり、「レット ミー」ではなく「レマ」のように聞こえます。"
+    },
+    {
+     "span": "don't know",
+     "type": "reduction",
+     "ipa": "/dəˈnoʊ/",
+     "noteJa": "don't know が /doʊnt noʊ/ から /dəˈnoʊ/ に縮まり、「ドント ノウ」ではなく「ダノウ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "text": "Thanks. By the way, do I have to book the car inspection separately?",
+   "translationJa": "ありがとうございます。ところで、車検は別に予約する必要がありますか。",
+   "chunks": [
+    "Thanks.",
+    "By the way,",
+    "do I have to book the car inspection separately?"
+   ],
+   "linking": [
+    {
+     "span": "have to",
+     "type": "reduction",
+     "ipa": "/ˈhæftə/",
+     "noteJa": "have to が /hæv tu/ から /ˈhæftə/ に縮まり、「ハヴ トゥ」ではなく「ハフタ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "text": "Yes, we can do both jobs together. I'm going to order the parts this afternoon.",
+   "translationJa": "はい、両方一緒にできます。部品は今日の午後に注文しますね。",
+   "chunks": [
+    "Yes, we can do both jobs together.",
+    "I'm going to order the parts this afternoon."
+   ],
+   "linking": [
+    {
+     "span": "going to",
+     "type": "reduction",
+     "ipa": "/ˈɡənə/",
+     "noteJa": "going to が /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "text": "Great. It's got to be ready by Friday, because I drive to Osaka on Saturday.",
+   "translationJa": "よかった。金曜日までには直っている必要があるんです。土曜日に大阪へ車で行くので。",
+   "chunks": [
+    "Great.",
+    "It's got to be ready by Friday,",
+    "because I drive to Osaka on Saturday."
+   ],
+   "linking": [
+    {
+     "span": "got to",
+     "type": "reduction",
+     "ipa": "/ˈɡɑɾə/",
+     "noteJa": "got to が /ɡɑt tu/ から /ˈɡɑɾə/ に縮まり、「ガット トゥ」ではなく「ガラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "text": "No worries. A lot of customers need their cars by the weekend, so Friday morning is possible.",
+   "translationJa": "ご心配なく。週末までに車が必要なお客様は多いので、金曜の朝は可能です。",
+   "chunks": [
+    "No worries.",
+    "A lot of customers need their cars by the weekend,",
+    "so Friday morning is possible."
+   ],
+   "linking": [
+    {
+     "span": "A lot of",
+     "type": "reduction",
+     "ipa": "/ə ˈlɑɾə/",
+     "noteJa": "a lot of が /ə lɑt əv/ から /ə ˈlɑɾə/ に縮まり、「ア ロット オブ」ではなく「ア ララ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "text": "Sounds good. Also, what do you charge for a loaner car?",
+   "translationJa": "助かります。あと、代車はいくらかかりますか。",
+   "chunks": [
+    "Sounds good.",
+    "Also, what do you charge for a loaner car?"
+   ],
+   "linking": [
+    {
+     "span": "what do you",
+     "type": "reduction",
+     "ipa": "/ˈwʌɾəjə/",
+     "noteJa": "what do you が /wʌt du ju/ から /ˈwʌɾəjə/ に縮まり、「ホワット ドゥー ユー」ではなく「ワッダヤ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "text": "It's ten dollars a day. We're out of small cars at the moment, so you'd get a white sedan.",
+   "translationJa": "1 日 10 ドルです。小型車は現在在庫がないので、白いセダンになりますね。",
+   "chunks": [
+    "It's ten dollars a day.",
+    "We're out of small cars at the moment,",
+    "so you'd get a white sedan."
+   ],
+   "linking": [
+    {
+     "span": "out of",
+     "type": "reduction",
+     "ipa": "/ˈaʊɾə/",
+     "noteJa": "out of が /aʊt əv/ から /ˈaʊɾə/ に縮まり、「アウト オブ」ではなく「アウラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "male",
+   "text": "A sedan is fine. I want to keep the costs low, so please call me before you start.",
+   "translationJa": "セダンで大丈夫です。費用はできるだけ抑えたいので、始める前に電話で知らせてください。",
+   "chunks": [
+    "A sedan is fine.",
+    "I want to keep the costs low,",
+    "so please call me before you start."
+   ],
+   "linking": [
+    {
+     "span": "want to",
+     "type": "reduction",
+     "ipa": "/ˈwɑnə/",
+     "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "speaker": "female",
+   "text": "Of course. We'll call you by tomorrow noon, and your car will be ready on Friday.",
+   "translationJa": "もちろんです。明日の正午までにご連絡し、車は金曜の朝には上がります。",
+   "chunks": [
+    "Of course.",
+    "We'll call you by tomorrow noon,",
+    "and your car will be ready on Friday."
+   ],
+   "linking": [
+    {
+     "span": "and your",
+     "type": "weak-form",
+     "ipa": "/ən jər/",
+     "noteJa": "and が /ænd/ から /ən/ に弱り、「アンド ヨア」ではなく「アン ヨア」のように軽く聞こえます。"
+    }
+   ]
+  }
+ ]
+}

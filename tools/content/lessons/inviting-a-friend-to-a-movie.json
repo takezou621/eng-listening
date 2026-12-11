@@ -1,0 +1,253 @@
+{
+ "id": "inviting-a-friend-to-a-movie",
+ "title": "Inviting a Friend to a Movie",
+ "titleJa": "友達を映画に誘う",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "movie-night",
+ "speakerNames": {
+  "female": "Emma",
+  "male": "Ryan"
+ },
+ "lines": [
+  {
+   "index": 1,
+   "speaker": "female",
+   "text": "Hey Ryan! Do you want to go to a movie with me tonight, or are you busy?",
+   "translationJa": "ねえライアン！今夜、一緒に映画に行かない？",
+   "chunks": [
+    "Hey Ryan!",
+    "Do you want to go to a movie with me tonight,",
+    "or are you busy?"
+   ],
+   "linking": [
+    {
+     "span": "want to",
+     "type": "reduction",
+     "ipa": "/ˈwɑnə/",
+     "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "text": "Hi Emma! I don't know. I still have a lot of homework to finish.",
+   "translationJa": "やあエマ！どうしようかな。宿題がまだたくさん残っているんだ。",
+   "chunks": [
+    "Hi Emma!",
+    "I don't know.",
+    "I still have a lot of homework to finish."
+   ],
+   "linking": [
+    {
+     "span": "don't know.",
+     "type": "reduction",
+     "ipa": "/dəˈnoʊ/",
+     "noteJa": "don't know が /doʊnt noʊ/ から /dəˈnoʊ/ に縮まり、「ドント ノウ」ではなく「ダノウ」のように聞こえます。"
+    },
+    {
+     "span": "a lot of",
+     "type": "reduction",
+     "ipa": "/ə ˈlɑɾə/",
+     "noteJa": "a lot of が /ə lɑt əv/ から /ə ˈlɑɾə/ に縮まり、「ア ロット オブ」ではなく「ア ララ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "text": "It's the new comedy everyone is talking about, and the reviews are kind of great. You need a break!",
+   "translationJa": "みんなが話題にしている新しいコメディなの。それに評判がけっこういいのよ。ちょっと息抜きが必要でしょ！",
+   "chunks": [
+    "It's the new comedy everyone is talking about,",
+    "and the reviews are kind of great.",
+    "You need a break!"
+   ],
+   "linking": [
+    {
+     "span": "kind of",
+     "type": "reduction",
+     "ipa": "/ˈkaɪndə/",
+     "noteJa": "kind of の of が /əv/ から /ə/ に弱って kind にくっつき、「カインド オブ」ではなく「カインダ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "text": "Okay, you're right. A funny movie sounds good after a hard week.",
+   "translationJa": "わかった、君の言うとおりだよ。大変だった一週間の後には、楽しい映画がいいね。",
+   "chunks": [
+    "Okay, you're right.",
+    "A funny movie sounds good",
+    "after a hard week."
+   ],
+   "linking": []
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "text": "There are two shows, at seven and at nine thirty. Which one do you want?",
+   "translationJa": "7 時と 9 時半の 2 回上映があるよ。どちらがいい？",
+   "chunks": [
+    "There are two shows,",
+    "at seven and at nine thirty.",
+    "Which one do you want?"
+   ],
+   "linking": [
+    {
+     "span": "There are",
+     "type": "linking",
+     "ipa": "/ðɛr‿ɑr/",
+     "noteJa": "there の語尾の /r/ が are の母音につながって、「ゼア アー」が「ゼラー」のように一息で聞こえます。"
+    },
+    {
+     "span": "at seven",
+     "type": "weak-form",
+     "ipa": "/ət ˈsɛvn/",
+     "noteJa": "at が弱形になって /ət/ になり、「アット セブン」ではなく「アッ セブン」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "text": "Seven is better. But we have to get tickets soon, so let me book them online with my phone.",
+   "translationJa": "7 時がいいな。でも早めにチケットを取らないといけないから、携帯でネット予約するね。",
+   "chunks": [
+    "Seven is better.",
+    "But we have to get tickets soon,",
+    "so let me book them online with my phone."
+   ],
+   "linking": [
+    {
+     "span": "have to",
+     "type": "reduction",
+     "ipa": "/ˈhæftə/",
+     "noteJa": "have to が /hæv tu/ から /ˈhæftə/ に縮まり、「ハヴ トゥ」ではなく「ハフタ」のように聞こえます。"
+    },
+    {
+     "span": "let me",
+     "type": "reduction",
+     "ipa": "/ˈlɛmə/",
+     "noteJa": "let me が /lɛt mi/ から /ˈlɛmə/ に縮まり、「レット ミー」ではなく「レマ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "text": "Good idea. I'm going to buy popcorn, so please get two seats near the middle.",
+   "translationJa": "いい考えね。私はポップコーンを買ってくるから、席は真ん中のあたりを 2 席お願い。",
+   "chunks": [
+    "Good idea.",
+    "I'm going to buy popcorn,",
+    "so please get two seats near the middle."
+   ],
+   "linking": [
+    {
+     "span": "going to",
+     "type": "reduction",
+     "ipa": "/ˈɡənə/",
+     "noteJa": "going to が /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "text": "Done! I got two seats in row five. What do you want to eat with the popcorn?",
+   "translationJa": "取れた！5 列目に 2 席取ったよ。ポップコーンと一緒に何か食べる？",
+   "chunks": [
+    "Done!",
+    "I got two seats in row five.",
+    "What do you want to eat with the popcorn?"
+   ],
+   "linking": [
+    {
+     "span": "What do you",
+     "type": "reduction",
+     "ipa": "/ˈwʌɾəjə/",
+     "noteJa": "What do you が /wʌt du ju/ から /ˈwʌɾəjə/ に縮まり、「ホワット ドゥー ユー」ではなく「ワッダヤ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "text": "Okay! The popcorn line is sort of long, so let's meet at the west entrance at six thirty.",
+   "translationJa": "いいわね！ポップコーンの列はけっこう並ぶから、6 時半に西口で待ち合わせしよう。",
+   "chunks": [
+    "Okay!",
+    "The popcorn line is sort of long,",
+    "so let's meet at the west entrance at six thirty."
+   ],
+   "linking": [
+    {
+     "span": "sort of",
+     "type": "reduction",
+     "ipa": "/ˈsɔrɾə/",
+     "noteJa": "sort of が /sɔrt əv/ から /ˈsɔrɾə/ に縮まり、「ソート オブ」ではなく「ソーラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "male",
+   "text": "Sure! And after the movie, I've got to show you the ramen place near the theater.",
+   "translationJa": "もちろん！映画の後で、劇場の近くのラーメン店に君を連れて行かないとね。",
+   "chunks": [
+    "Sure!",
+    "And after the movie,",
+    "I've got to show you the ramen place near the theater."
+   ],
+   "linking": [
+    {
+     "span": "got to",
+     "type": "reduction",
+     "ipa": "/ˈɡɑɾə/",
+     "noteJa": "got to が /ɡɑt tu/ から /ˈɡɑɾə/ に縮まり、「ガット トゥ」ではなく「ガラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "female",
+   "text": "That works. I can get out of work by six, so six thirty is fine.",
+   "translationJa": "それで大丈夫。6 時には仕事が終わるから、6 時半でちょうどいいわ。",
+   "chunks": [
+    "That works.",
+    "I can get out of work by six,",
+    "so six thirty is fine."
+   ],
+   "linking": [
+    {
+     "span": "out of",
+     "type": "reduction",
+     "ipa": "/ˈaʊɾə/",
+     "noteJa": "out of が /aʊt əv/ から /ˈaʊɾə/ に縮まり、「アウト オブ」ではなく「アウラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "speaker": "male",
+   "text": "Great. See you at six thirty! I'm looking forward to the movie and the ramen.",
+   "translationJa": "了解。6 時半にね！映画もラーメンも楽しみだな。",
+   "chunks": [
+    "Great.",
+    "See you at six thirty!",
+    "I'm looking forward to the movie and the ramen."
+   ],
+   "linking": [
+    {
+     "span": "and the",
+     "type": "weak-form",
+     "ipa": "/ən ðə/",
+     "noteJa": "and が /ænd/ から /ən/ に弱り、「アンド ザ」ではなく「アン ザ」のように軽く聞こえます。"
+    }
+   ]
+  }
+ ]
+}

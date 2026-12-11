@@ -1,0 +1,109 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "meeting-a-new-neighbor",
+ "lines": {
+  "L01_male.wav": {
+   "index": 1,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Hi, I'm Daniel. We just moved into the apartment next to yours, on the fourth floor.",
+   "chars": 84,
+   "durationSec": 5.485,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_female.wav": {
+   "index": 2,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Nice to meet you, Daniel! I'm Emily, and I live in 4B with my daughter.",
+   "chars": 71,
+   "durationSec": 5.497,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_male.wav": {
+   "index": 3,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "We came from Osaka for my wife's new job. She started working at a hospital this April.",
+   "chars": 87,
+   "durationSec": 5.207,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_female.wav": {
+   "index": 4,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Oh, welcome to the building! There is a good bakery and a small supermarket near the station.",
+   "chars": 93,
+   "durationSec": 6.173,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_male.wav": {
+   "index": 5,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "That's handy, because I work at a computer company close to the station.",
+   "chars": 72,
+   "durationSec": 4.125,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_female.wav": {
+   "index": 6,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "I see. My husband also takes the train to work, and he leaves the house at about seven thirty.",
+   "chars": 94,
+   "durationSec": 6.15,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_male.wav": {
+   "index": 7,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Yes, I go by train. It takes about forty minutes to my office in the city center.",
+   "chars": 81,
+   "durationSec": 5.432,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_female.wav": {
+   "index": 8,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "By the way, we're getting together for a small party on Saturday. Can your family come?",
+   "chars": 87,
+   "durationSec": 5.453,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_male.wav": {
+   "index": 9,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Thank you! Our kids are already excited about the party, and my wife loves bakeries.",
+   "chars": 84,
+   "durationSec": 5.281,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_female.wav": {
+   "index": 10,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Wonderful! If you need any help with the neighborhood, just knock on our door. See you later!",
+   "chars": 93,
+   "durationSec": 5.948,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 94,
+  "lessonRequests": 1,
+  "monthChars": 18103,
+  "monthRequests": 285,
+  "monthlyStopChars": 900000
+ }
+}

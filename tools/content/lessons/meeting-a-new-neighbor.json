@@ -1,0 +1,235 @@
+{
+ "id": "meeting-a-new-neighbor",
+ "title": "Meeting a New Neighbor",
+ "titleJa": "隣に越してきた人と挨拶する",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "neighbor",
+ "speakerNames": {
+  "female": "Emily",
+  "male": "Daniel"
+ },
+ "lines": [
+  {
+   "index": 1,
+   "speaker": "male",
+   "text": "Hi, I'm Daniel. We just moved into the apartment next to yours, on the fourth floor.",
+   "translationJa": "こんにちは、ダニエルです。あなたのお隣のアパートに越してきたところで、4階に住んでいます。",
+   "chunks": [
+    "Hi, I'm Daniel.",
+    "We just moved into the apartment",
+    "next to yours, on the fourth floor."
+   ],
+   "linking": [
+    {
+     "span": "moved into",
+     "type": "flapping",
+     "ipa": "/ˈmuːvɾɪntu/",
+     "noteJa": "moved の語尾の /d/ が母音に挟まれて弾音 /ɾ/ に変わり、「ムーブド イントゥ」ではなく「ムーヴリントゥ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "text": "Nice to meet you, Daniel! I'm Emily, and I live in 4B with my daughter.",
+   "translationJa": "はじめまして、ダニエルさん！エミリーです。娘と一緒に4B号室に住んでいます。",
+   "chunks": [
+    "Nice to meet you, Daniel!",
+    "I'm Emily,",
+    "and I live in 4B with my daughter."
+   ],
+   "linking": [
+    {
+     "span": "meet you,",
+     "type": "palatalization",
+     "ipa": "/ˈmiːtʃə/",
+     "noteJa": "meet の語尾の /t/ が you の /j/ と結びついて /tʃ/ に変わり、「ミート ユー」ではなく「ミーチュー」のように聞こえます。"
+    },
+    {
+     "span": "daughter.",
+     "type": "flapping",
+     "ipa": "/ˈdɔːɾər/",
+     "noteJa": "daughter の中央の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、「ドーター」ではなく「ドーラー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "text": "We came from Osaka for my wife's new job. She started working at a hospital this April.",
+   "translationJa": "妻の新しい仕事のために大阪から来ました。彼女は今年の4月から病院で働き始めたんです。",
+   "chunks": [
+    "We came from Osaka",
+    "for my wife's new job.",
+    "She started working at a hospital this April."
+   ],
+   "linking": [
+    {
+     "span": "for my",
+     "type": "weak-form",
+     "ipa": "/fər maɪ/",
+     "noteJa": "for が弱形になって /fɔːr/ から /fər/ に弱り、「フォー マイ」ではなく「ファー マイ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "text": "Oh, welcome to the building! There is a good bakery and a small supermarket near the station.",
+   "translationJa": "まあ、この建物にようこそ！駅の近くにいいパン屋と小さなスーパーがありますよ。",
+   "chunks": [
+    "Oh, welcome to the building!",
+    "There is a good bakery",
+    "and a small supermarket near the station."
+   ],
+   "linking": [
+    {
+     "span": "There is",
+     "type": "linking",
+     "ipa": "/ðɛr‿ɪz/",
+     "noteJa": "There の語尾の /r/ が次の is の母音につながって、「ゼア イズ」が「ゼアリズ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "text": "That's handy, because I work at a computer company close to the station.",
+   "translationJa": "それは助かりますね。駅に近いコンピューターの会社で働いているので。",
+   "chunks": [
+    "That's handy, because I work at a computer company",
+    "close to the station."
+   ],
+   "linking": [
+    {
+     "span": "computer",
+     "type": "flapping",
+     "ipa": "/kəmˈpjuːɾər/",
+     "noteJa": "computer の中央の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、「コンピューター」ではなく「コンピューラー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "text": "I see. My husband also takes the train to work, and he leaves the house at about seven thirty.",
+   "translationJa": "そうなんですね。うちの主人も電車で通勤していて、7時半ごろに家を出りますよ。",
+   "chunks": [
+    "I see.",
+    "My husband also takes the train to work,",
+    "and he leaves the house at about seven thirty."
+   ],
+   "linking": [
+    {
+     "span": "to work,",
+     "type": "weak-form",
+     "ipa": "/tə ˈwɜːrk/",
+     "noteJa": "to が弱形になって /tuː/ から /tə/ に弱り、「トゥ ワーク」ではなく「タ ワーク」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "text": "Yes, I go by train. It takes about forty minutes to my office in the city center.",
+   "translationJa": "ええ、電車です。市中心部にあるオフィスまで40分くらいかかります。",
+   "chunks": [
+    "Yes, I go by train.",
+    "It takes about forty minutes",
+    "to my office in the city center."
+   ],
+   "linking": [
+    {
+     "span": "forty",
+     "type": "flapping",
+     "ipa": "/ˈfɔːɾi/",
+     "noteJa": "forty の中央の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、「フォーティ」ではなく「フォーディ」のように聞こえます。"
+    },
+    {
+     "span": "takes about",
+     "type": "linking",
+     "ipa": "/teɪks‿əˈbaʊt/",
+     "noteJa": "takes の語尾の /s/ が次の about の母音につながって、「テイクス アバウト」が「テイクサバウト」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "text": "By the way, we're getting together for a small party on Saturday. Can your family come?",
+   "translationJa": "ところで、土曜日に小さなパーティーをする予定なんです。ご家族も来られますか？",
+   "chunks": [
+    "By the way,",
+    "we're getting together for a small party",
+    "on Saturday.",
+    "Can your family come?"
+   ],
+   "linking": [
+    {
+     "span": "getting",
+     "type": "flapping",
+     "ipa": "/ˈɡɛɾɪŋ/",
+     "noteJa": "getting の中央の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、「ゲッティング」ではなく「ゲリング」のように聞こえます。"
+    },
+    {
+     "span": "Saturday.",
+     "type": "flapping",
+     "ipa": "/ˈsæɾərdeɪ/",
+     "noteJa": "Saturday の最初の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、「サタデー」ではなく「サラデー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "text": "Thank you! Our kids are already excited about the party, and my wife loves bakeries.",
+   "translationJa": "ありがとう！子どもたちはそのパーティーをもう楽しみにしていて、妻はパン屋さんが大好きなんです。",
+   "chunks": [
+    "Thank you!",
+    "Our kids are already excited about the party,",
+    "and my wife loves bakeries."
+   ],
+   "linking": [
+    {
+     "span": "already",
+     "type": "flapping",
+     "ipa": "/ɔːlˈrɛɾi/",
+     "noteJa": "already の後半の /d/ が母音に挟まれて弾音 /ɾ/ に変わり、「オールレディ」ではなく「オールレリ」のように聞こえます。"
+    },
+    {
+     "span": "excited",
+     "type": "flapping",
+     "ipa": "/ɪkˈsaɪɾɪd/",
+     "noteJa": "excited の中央の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、「エキサイテッド」ではなく「エキサイリッド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "text": "Wonderful! If you need any help with the neighborhood, just knock on our door. See you later!",
+   "translationJa": "いいですね！この辺りで何か手伝いが必要になったら、うちのドアをノックしてくださいね。それじゃ、また！",
+   "chunks": [
+    "Wonderful!",
+    "If you need any help with the neighborhood,",
+    "just knock on our door.",
+    "See you later!"
+   ],
+   "linking": [
+    {
+     "span": "need any",
+     "type": "linking",
+     "ipa": "/niːd‿ɛni/",
+     "noteJa": "need の語尾の /d/ が次の any の母音につながって、「ニード エニー」が「ニーダニー」のように一息で聞こえます。"
+    },
+    {
+     "span": "later!",
+     "type": "flapping",
+     "ipa": "/ˈleɪɾər/",
+     "noteJa": "later の中央の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、「レイター」ではなく「レイラー」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

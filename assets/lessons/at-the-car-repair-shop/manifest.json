@@ -1,0 +1,127 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "at-the-car-repair-shop",
+ "lines": {
+  "L01_male.wav": {
+   "index": 1,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Hi, my car started making a strange noise, and I'm kind of worried about it.",
+   "chars": 76,
+   "durationSec": 4.829,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_female.wav": {
+   "index": 2,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "No problem. When do you hear it most, at low speeds or on the highway?",
+   "chars": 70,
+   "durationSec": 4.822,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_male.wav": {
+   "index": 3,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "It sort of sounds like two metal parts rubbing together, mostly when I turn right.",
+   "chars": 82,
+   "durationSec": 4.869,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_female.wav": {
+   "index": 4,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "I see. Let me take a closer look first, because I don't know the exact cause yet.",
+   "chars": 81,
+   "durationSec": 5.555,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_male.wav": {
+   "index": 5,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Thanks. By the way, do I have to book the car inspection separately?",
+   "chars": 68,
+   "durationSec": 4.317,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_female.wav": {
+   "index": 6,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Yes, we can do both jobs together. I'm going to order the parts this afternoon.",
+   "chars": 79,
+   "durationSec": 5.209,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_male.wav": {
+   "index": 7,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Great. It's got to be ready by Friday, because I drive to Osaka on Saturday.",
+   "chars": 76,
+   "durationSec": 5.041,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_female.wav": {
+   "index": 8,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "No worries. A lot of customers need their cars by the weekend, so Friday morning is possible.",
+   "chars": 93,
+   "durationSec": 6.268,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_male.wav": {
+   "index": 9,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Sounds good. Also, what do you charge for a loaner car?",
+   "chars": 55,
+   "durationSec": 3.425,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_female.wav": {
+   "index": 10,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "It's ten dollars a day. We're out of small cars at the moment, so you'd get a white sedan.",
+   "chars": 90,
+   "durationSec": 5.958,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_male.wav": {
+   "index": 11,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "A sedan is fine. I want to keep the costs low, so please call me before you start.",
+   "chars": 82,
+   "durationSec": 5.203,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L12_female.wav": {
+   "index": 12,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Of course. We'll call you by tomorrow noon, and your car will be ready on Friday.",
+   "chars": 81,
+   "durationSec": 5.267,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 933,
+  "lessonRequests": 12,
+  "monthChars": 17201,
+  "monthRequests": 273,
+  "monthlyStopChars": 900000
+ }
+}

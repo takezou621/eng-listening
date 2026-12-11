@@ -1,0 +1,1415 @@
+{
+ "id": "inviting-a-friend-to-a-movie",
+ "title": "Inviting a Friend to a Movie",
+ "titleJa": "友達を映画に誘う",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "movie-night",
+ "audio": "audio.m4a",
+ "durationSec": 64.689,
+ "speakerNames": {
+  "female": "Emma",
+  "male": "Ryan"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-11T15:05:34Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "female",
+   "startSec": 0.0,
+   "endSec": 4.71,
+   "text": "Hey Ryan! Do you want to go to a movie with me tonight, or are you busy?",
+   "translationJa": "ねえライアン！今夜、一緒に映画に行かない？",
+   "chunks": [
+    {
+     "text": "Hey Ryan!",
+     "startSec": 0.0,
+     "endSec": 0.56
+    },
+    {
+     "text": "Do you want to go to a movie with me tonight,",
+     "startSec": 0.92,
+     "endSec": 2.7
+    },
+    {
+     "text": "or are you busy?",
+     "startSec": 3.12,
+     "endSec": 3.74
+    }
+   ],
+   "words": [
+    {
+     "text": "Hey",
+     "startSec": 0.0,
+     "endSec": 0.16
+    },
+    {
+     "text": "Ryan!",
+     "startSec": 0.16,
+     "endSec": 0.56
+    },
+    {
+     "text": "Do",
+     "startSec": 0.92,
+     "endSec": 1.1
+    },
+    {
+     "text": "you",
+     "startSec": 1.1,
+     "endSec": 1.22
+    },
+    {
+     "text": "want",
+     "startSec": 1.22,
+     "endSec": 1.36
+    },
+    {
+     "text": "to",
+     "startSec": 1.36,
+     "endSec": 1.5
+    },
+    {
+     "text": "go",
+     "startSec": 1.5,
+     "endSec": 1.64
+    },
+    {
+     "text": "to",
+     "startSec": 1.64,
+     "endSec": 1.78
+    },
+    {
+     "text": "a",
+     "startSec": 1.78,
+     "endSec": 1.88
+    },
+    {
+     "text": "movie",
+     "startSec": 1.88,
+     "endSec": 2.04
+    },
+    {
+     "text": "with",
+     "startSec": 2.04,
+     "endSec": 2.32
+    },
+    {
+     "text": "me",
+     "startSec": 2.32,
+     "endSec": 2.44
+    },
+    {
+     "text": "tonight,",
+     "startSec": 2.44,
+     "endSec": 2.7
+    },
+    {
+     "text": "or",
+     "startSec": 3.12,
+     "endSec": 3.3
+    },
+    {
+     "text": "are",
+     "startSec": 3.3,
+     "endSec": 3.42
+    },
+    {
+     "text": "you",
+     "startSec": 3.42,
+     "endSec": 3.52
+    },
+    {
+     "text": "busy?",
+     "startSec": 3.52,
+     "endSec": 3.74
+    }
+   ],
+   "linking": [
+    {
+     "span": "want to",
+     "type": "reduction",
+     "ipa": "/ˈwɑnə/",
+     "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "male",
+   "startSec": 5.21,
+   "endSec": 9.167,
+   "text": "Hi Emma! I don't know. I still have a lot of homework to finish.",
+   "translationJa": "やあエマ！どうしようかな。宿題がまだたくさん残っているんだ。",
+   "chunks": [
+    {
+     "text": "Hi Emma!",
+     "startSec": 5.21,
+     "endSec": 5.63
+    },
+    {
+     "text": "I don't know.",
+     "startSec": 5.99,
+     "endSec": 6.47
+    },
+    {
+     "text": "I still have a lot of homework to finish.",
+     "startSec": 6.85,
+     "endSec": 8.57
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi",
+     "startSec": 5.21,
+     "endSec": 5.39
+    },
+    {
+     "text": "Emma!",
+     "startSec": 5.39,
+     "endSec": 5.63
+    },
+    {
+     "text": "I",
+     "startSec": 5.99,
+     "endSec": 6.07
+    },
+    {
+     "text": "don't",
+     "startSec": 6.07,
+     "endSec": 6.27
+    },
+    {
+     "text": "know.",
+     "startSec": 6.27,
+     "endSec": 6.47
+    },
+    {
+     "text": "I",
+     "startSec": 6.85,
+     "endSec": 6.95
+    },
+    {
+     "text": "still",
+     "startSec": 6.95,
+     "endSec": 7.15
+    },
+    {
+     "text": "have",
+     "startSec": 7.15,
+     "endSec": 7.39
+    },
+    {
+     "text": "a",
+     "startSec": 7.39,
+     "endSec": 7.45
+    },
+    {
+     "text": "lot",
+     "startSec": 7.45,
+     "endSec": 7.63
+    },
+    {
+     "text": "of",
+     "startSec": 7.63,
+     "endSec": 7.77
+    },
+    {
+     "text": "homework",
+     "startSec": 7.77,
+     "endSec": 7.97
+    },
+    {
+     "text": "to",
+     "startSec": 7.97,
+     "endSec": 8.29
+    },
+    {
+     "text": "finish.",
+     "startSec": 8.29,
+     "endSec": 8.57
+    }
+   ],
+   "linking": [
+    {
+     "span": "don't know.",
+     "type": "reduction",
+     "ipa": "/dəˈnoʊ/",
+     "noteJa": "don't know が /doʊnt noʊ/ から /dəˈnoʊ/ に縮まり、「ドント ノウ」ではなく「ダノウ」のように聞こえます。"
+    },
+    {
+     "span": "a lot of",
+     "type": "reduction",
+     "ipa": "/ə ˈlɑɾə/",
+     "noteJa": "a lot of が /ə lɑt əv/ から /ə ˈlɑɾə/ に縮まり、「ア ロット オブ」ではなく「ア ララ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "startSec": 9.667,
+   "endSec": 15.653,
+   "text": "It's the new comedy everyone is talking about, and the reviews are kind of great. You need a break!",
+   "translationJa": "みんなが話題にしている新しいコメディなの。それに評判がけっこういいのよ。ちょっと息抜きが必要でしょ！",
+   "chunks": [
+    {
+     "text": "It's the new comedy everyone is talking about,",
+     "startSec": 9.667,
+     "endSec": 11.827
+    },
+    {
+     "text": "and the reviews are kind of great.",
+     "startSec": 12.147,
+     "endSec": 13.567
+    },
+    {
+     "text": "You need a break!",
+     "startSec": 14.107,
+     "endSec": 15.167
+    }
+   ],
+   "words": [
+    {
+     "text": "It's",
+     "startSec": 9.667,
+     "endSec": 9.867
+    },
+    {
+     "text": "the",
+     "startSec": 9.867,
+     "endSec": 9.967
+    },
+    {
+     "text": "new",
+     "startSec": 9.967,
+     "endSec": 10.107
+    },
+    {
+     "text": "comedy",
+     "startSec": 10.107,
+     "endSec": 10.427
+    },
+    {
+     "text": "everyone",
+     "startSec": 10.427,
+     "endSec": 10.907
+    },
+    {
+     "text": "is",
+     "startSec": 10.907,
+     "endSec": 11.187
+    },
+    {
+     "text": "talking",
+     "startSec": 11.187,
+     "endSec": 11.447
+    },
+    {
+     "text": "about,",
+     "startSec": 11.447,
+     "endSec": 11.827
+    },
+    {
+     "text": "and",
+     "startSec": 12.147,
+     "endSec": 12.307
+    },
+    {
+     "text": "the",
+     "startSec": 12.307,
+     "endSec": 12.387
+    },
+    {
+     "text": "reviews",
+     "startSec": 12.387,
+     "endSec": 12.647
+    },
+    {
+     "text": "are",
+     "startSec": 12.647,
+     "endSec": 12.907
+    },
+    {
+     "text": "kind",
+     "startSec": 12.907,
+     "endSec": 13.127
+    },
+    {
+     "text": "of",
+     "startSec": 13.127,
+     "endSec": 13.307
+    },
+    {
+     "text": "great.",
+     "startSec": 13.307,
+     "endSec": 13.567
+    },
+    {
+     "text": "You",
+     "startSec": 14.107,
+     "endSec": 14.627
+    },
+    {
+     "text": "need",
+     "startSec": 14.627,
+     "endSec": 14.807
+    },
+    {
+     "text": "a",
+     "startSec": 14.807,
+     "endSec": 14.947
+    },
+    {
+     "text": "break!",
+     "startSec": 14.947,
+     "endSec": 15.167
+    }
+   ],
+   "linking": [
+    {
+     "span": "kind of",
+     "type": "reduction",
+     "ipa": "/ˈkaɪndə/",
+     "noteJa": "kind of の of が /əv/ から /ə/ に弱って kind にくっつき、「カインド オブ」ではなく「カインダ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "startSec": 16.153,
+   "endSec": 20.164,
+   "text": "Okay, you're right. A funny movie sounds good after a hard week.",
+   "translationJa": "わかった、君の言うとおりだよ。大変だった一週間の後には、楽しい映画がいいね。",
+   "chunks": [
+    {
+     "text": "Okay, you're right.",
+     "startSec": 16.153,
+     "endSec": 17.093
+    },
+    {
+     "text": "A funny movie sounds good",
+     "startSec": 17.373,
+     "endSec": 18.753
+    },
+    {
+     "text": "after a hard week.",
+     "startSec": 18.753,
+     "endSec": 19.633
+    }
+   ],
+   "words": [
+    {
+     "text": "Okay,",
+     "startSec": 16.153,
+     "endSec": 16.373
+    },
+    {
+     "text": "you're",
+     "startSec": 16.693,
+     "endSec": 16.853
+    },
+    {
+     "text": "right.",
+     "startSec": 16.853,
+     "endSec": 17.093
+    },
+    {
+     "text": "A",
+     "startSec": 17.373,
+     "endSec": 17.493
+    },
+    {
+     "text": "funny",
+     "startSec": 17.493,
+     "endSec": 17.713
+    },
+    {
+     "text": "movie",
+     "startSec": 17.713,
+     "endSec": 18.073
+    },
+    {
+     "text": "sounds",
+     "startSec": 18.073,
+     "endSec": 18.453
+    },
+    {
+     "text": "good",
+     "startSec": 18.453,
+     "endSec": 18.753
+    },
+    {
+     "text": "after",
+     "startSec": 18.753,
+     "endSec": 19.033
+    },
+    {
+     "text": "a",
+     "startSec": 19.033,
+     "endSec": 19.153
+    },
+    {
+     "text": "hard",
+     "startSec": 19.153,
+     "endSec": 19.333
+    },
+    {
+     "text": "week.",
+     "startSec": 19.333,
+     "endSec": 19.633
+    }
+   ],
+   "linking": []
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "startSec": 20.664,
+   "endSec": 25.379,
+   "text": "There are two shows, at seven and at nine thirty. Which one do you want?",
+   "translationJa": "7 時と 9 時半の 2 回上映があるよ。どちらがいい？",
+   "chunks": [
+    {
+     "text": "There are two shows,",
+     "startSec": 20.664,
+     "endSec": 21.544
+    },
+    {
+     "text": "at seven and at nine thirty.",
+     "startSec": 21.884,
+     "endSec": 23.304
+    },
+    {
+     "text": "Which one do you want?",
+     "startSec": 23.644,
+     "endSec": 24.764
+    }
+   ],
+   "words": [
+    {
+     "text": "There",
+     "startSec": 20.664,
+     "endSec": 20.804
+    },
+    {
+     "text": "are",
+     "startSec": 20.804,
+     "endSec": 20.924
+    },
+    {
+     "text": "two",
+     "startSec": 20.924,
+     "endSec": 21.164
+    },
+    {
+     "text": "shows,",
+     "startSec": 21.164,
+     "endSec": 21.544
+    },
+    {
+     "text": "at",
+     "startSec": 21.884,
+     "endSec": 21.984
+    },
+    {
+     "text": "seven",
+     "startSec": 21.984,
+     "endSec": 22.324
+    },
+    {
+     "text": "and",
+     "startSec": 22.324,
+     "endSec": 22.564
+    },
+    {
+     "text": "at",
+     "startSec": 22.564,
+     "endSec": 22.684
+    },
+    {
+     "text": "nine",
+     "startSec": 22.684,
+     "endSec": 22.909
+    },
+    {
+     "text": "thirty.",
+     "startSec": 22.909,
+     "endSec": 23.304
+    },
+    {
+     "text": "Which",
+     "startSec": 23.644,
+     "endSec": 23.984
+    },
+    {
+     "text": "one",
+     "startSec": 23.984,
+     "endSec": 24.264
+    },
+    {
+     "text": "do",
+     "startSec": 24.264,
+     "endSec": 24.424
+    },
+    {
+     "text": "you",
+     "startSec": 24.424,
+     "endSec": 24.544
+    },
+    {
+     "text": "want?",
+     "startSec": 24.544,
+     "endSec": 24.764
+    }
+   ],
+   "linking": [
+    {
+     "span": "There are",
+     "type": "linking",
+     "ipa": "/ðɛr‿ɑr/",
+     "noteJa": "there の語尾の /r/ が are の母音につながって、「ゼア アー」が「ゼラー」のように一息で聞こえます。"
+    },
+    {
+     "span": "at seven",
+     "type": "weak-form",
+     "ipa": "/ət ˈsɛvn/",
+     "noteJa": "at が弱形になって /ət/ になり、「アット セブン」ではなく「アッ セブン」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "startSec": 25.879,
+   "endSec": 31.226,
+   "text": "Seven is better. But we have to get tickets soon, so let me book them online with my phone.",
+   "translationJa": "7 時がいいな。でも早めにチケットを取らないといけないから、携帯でネット予約するね。",
+   "chunks": [
+    {
+     "text": "Seven is better.",
+     "startSec": 25.879,
+     "endSec": 26.699
+    },
+    {
+     "text": "But we have to get tickets soon,",
+     "startSec": 27.019,
+     "endSec": 28.379
+    },
+    {
+     "text": "so let me book them online with my phone.",
+     "startSec": 28.659,
+     "endSec": 30.359
+    }
+   ],
+   "words": [
+    {
+     "text": "Seven",
+     "startSec": 25.879,
+     "endSec": 26.119
+    },
+    {
+     "text": "is",
+     "startSec": 26.119,
+     "endSec": 26.339
+    },
+    {
+     "text": "better.",
+     "startSec": 26.339,
+     "endSec": 26.699
+    },
+    {
+     "text": "But",
+     "startSec": 27.019,
+     "endSec": 27.179
+    },
+    {
+     "text": "we",
+     "startSec": 27.179,
+     "endSec": 27.299
+    },
+    {
+     "text": "have",
+     "startSec": 27.299,
+     "endSec": 27.459
+    },
+    {
+     "text": "to",
+     "startSec": 27.459,
+     "endSec": 27.559
+    },
+    {
+     "text": "get",
+     "startSec": 27.559,
+     "endSec": 27.699
+    },
+    {
+     "text": "tickets",
+     "startSec": 27.699,
+     "endSec": 27.899
+    },
+    {
+     "text": "soon,",
+     "startSec": 27.899,
+     "endSec": 28.379
+    },
+    {
+     "text": "so",
+     "startSec": 28.659,
+     "endSec": 28.759
+    },
+    {
+     "text": "let",
+     "startSec": 28.759,
+     "endSec": 28.899
+    },
+    {
+     "text": "me",
+     "startSec": 28.899,
+     "endSec": 28.999
+    },
+    {
+     "text": "book",
+     "startSec": 28.999,
+     "endSec": 29.199
+    },
+    {
+     "text": "them",
+     "startSec": 29.199,
+     "endSec": 29.379
+    },
+    {
+     "text": "online",
+     "startSec": 29.379,
+     "endSec": 29.599
+    },
+    {
+     "text": "with",
+     "startSec": 29.599,
+     "endSec": 29.939
+    },
+    {
+     "text": "my",
+     "startSec": 29.939,
+     "endSec": 30.079
+    },
+    {
+     "text": "phone.",
+     "startSec": 30.079,
+     "endSec": 30.359
+    }
+   ],
+   "linking": [
+    {
+     "span": "have to",
+     "type": "reduction",
+     "ipa": "/ˈhæftə/",
+     "noteJa": "have to が /hæv tu/ から /ˈhæftə/ に縮まり、「ハヴ トゥ」ではなく「ハフタ」のように聞こえます。"
+    },
+    {
+     "span": "let me",
+     "type": "reduction",
+     "ipa": "/ˈlɛmə/",
+     "noteJa": "let me が /lɛt mi/ から /ˈlɛmə/ に縮まり、「レット ミー」ではなく「レマ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "startSec": 31.726,
+   "endSec": 37.14,
+   "text": "Good idea. I'm going to buy popcorn, so please get two seats near the middle.",
+   "translationJa": "いい考えね。私はポップコーンを買ってくるから、席は真ん中のあたりを 2 席お願い。",
+   "chunks": [
+    {
+     "text": "Good idea.",
+     "startSec": 31.726,
+     "endSec": 32.266
+    },
+    {
+     "text": "I'm going to buy popcorn,",
+     "startSec": 32.686,
+     "endSec": 33.886
+    },
+    {
+     "text": "so please get two seats near the middle.",
+     "startSec": 34.386,
+     "endSec": 36.266
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 31.726,
+     "endSec": 31.886
+    },
+    {
+     "text": "idea.",
+     "startSec": 31.886,
+     "endSec": 32.266
+    },
+    {
+     "text": "I'm",
+     "startSec": 32.686,
+     "endSec": 32.926
+    },
+    {
+     "text": "going",
+     "startSec": 32.926,
+     "endSec": 33.086
+    },
+    {
+     "text": "to",
+     "startSec": 33.086,
+     "endSec": 33.226
+    },
+    {
+     "text": "buy",
+     "startSec": 33.226,
+     "endSec": 33.386
+    },
+    {
+     "text": "popcorn,",
+     "startSec": 33.386,
+     "endSec": 33.886
+    },
+    {
+     "text": "so",
+     "startSec": 34.386,
+     "endSec": 34.526
+    },
+    {
+     "text": "please",
+     "startSec": 34.526,
+     "endSec": 34.786
+    },
+    {
+     "text": "get",
+     "startSec": 34.786,
+     "endSec": 35.026
+    },
+    {
+     "text": "two",
+     "startSec": 35.026,
+     "endSec": 35.266
+    },
+    {
+     "text": "seats",
+     "startSec": 35.266,
+     "endSec": 35.586
+    },
+    {
+     "text": "near",
+     "startSec": 35.586,
+     "endSec": 35.906
+    },
+    {
+     "text": "the",
+     "startSec": 35.906,
+     "endSec": 36.046
+    },
+    {
+     "text": "middle.",
+     "startSec": 36.046,
+     "endSec": 36.266
+    }
+   ],
+   "linking": [
+    {
+     "span": "going to",
+     "type": "reduction",
+     "ipa": "/ˈɡənə/",
+     "noteJa": "going to が /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "startSec": 37.64,
+   "endSec": 42.089,
+   "text": "Done! I got two seats in row five. What do you want to eat with the popcorn?",
+   "translationJa": "取れた！5 列目に 2 席取ったよ。ポップコーンと一緒に何か食べる？",
+   "chunks": [
+    {
+     "text": "Done!",
+     "startSec": 37.64,
+     "endSec": 37.84
+    },
+    {
+     "text": "I got two seats in row five.",
+     "startSec": 38.18,
+     "endSec": 39.76
+    },
+    {
+     "text": "What do you want to eat with the popcorn?",
+     "startSec": 40.2,
+     "endSec": 41.4
+    }
+   ],
+   "words": [
+    {
+     "text": "Done!",
+     "startSec": 37.64,
+     "endSec": 37.84
+    },
+    {
+     "text": "I",
+     "startSec": 38.18,
+     "endSec": 38.28
+    },
+    {
+     "text": "got",
+     "startSec": 38.28,
+     "endSec": 38.44
+    },
+    {
+     "text": "two",
+     "startSec": 38.44,
+     "endSec": 38.66
+    },
+    {
+     "text": "seats",
+     "startSec": 38.66,
+     "endSec": 38.96
+    },
+    {
+     "text": "in",
+     "startSec": 38.96,
+     "endSec": 39.2
+    },
+    {
+     "text": "row",
+     "startSec": 39.2,
+     "endSec": 39.36
+    },
+    {
+     "text": "five.",
+     "startSec": 39.36,
+     "endSec": 39.76
+    },
+    {
+     "text": "What",
+     "startSec": 40.2,
+     "endSec": 40.32
+    },
+    {
+     "text": "do",
+     "startSec": 40.32,
+     "endSec": 40.44
+    },
+    {
+     "text": "you",
+     "startSec": 40.44,
+     "endSec": 40.52
+    },
+    {
+     "text": "want",
+     "startSec": 40.52,
+     "endSec": 40.64
+    },
+    {
+     "text": "to",
+     "startSec": 40.64,
+     "endSec": 40.78
+    },
+    {
+     "text": "eat",
+     "startSec": 40.78,
+     "endSec": 40.9
+    },
+    {
+     "text": "with",
+     "startSec": 40.9,
+     "endSec": 41.02
+    },
+    {
+     "text": "the",
+     "startSec": 41.02,
+     "endSec": 41.14
+    },
+    {
+     "text": "popcorn?",
+     "startSec": 41.14,
+     "endSec": 41.4
+    }
+   ],
+   "linking": [
+    {
+     "span": "What do you",
+     "type": "reduction",
+     "ipa": "/ˈwʌɾəjə/",
+     "noteJa": "What do you が /wʌt du ju/ から /ˈwʌɾəjə/ に縮まり、「ホワット ドゥー ユー」ではなく「ワッダヤ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "startSec": 42.589,
+   "endSec": 48.705,
+   "text": "Okay! The popcorn line is sort of long, so let's meet at the west entrance at six thirty.",
+   "translationJa": "いいわね！ポップコーンの列はけっこう並ぶから、6 時半に西口で待ち合わせしよう。",
+   "chunks": [
+    {
+     "text": "Okay!",
+     "startSec": 42.589,
+     "endSec": 42.889
+    },
+    {
+     "text": "The popcorn line is sort of long,",
+     "startSec": 43.309,
+     "endSec": 45.009
+    },
+    {
+     "text": "so let's meet at the west entrance at six thirty.",
+     "startSec": 45.369,
+     "endSec": 47.869
+    }
+   ],
+   "words": [
+    {
+     "text": "Okay!",
+     "startSec": 42.589,
+     "endSec": 42.889
+    },
+    {
+     "text": "The",
+     "startSec": 43.309,
+     "endSec": 43.429
+    },
+    {
+     "text": "popcorn",
+     "startSec": 43.429,
+     "endSec": 43.749
+    },
+    {
+     "text": "line",
+     "startSec": 43.749,
+     "endSec": 44.129
+    },
+    {
+     "text": "is",
+     "startSec": 44.129,
+     "endSec": 44.329
+    },
+    {
+     "text": "sort",
+     "startSec": 44.329,
+     "endSec": 44.549
+    },
+    {
+     "text": "of",
+     "startSec": 44.549,
+     "endSec": 44.709
+    },
+    {
+     "text": "long,",
+     "startSec": 44.709,
+     "endSec": 45.009
+    },
+    {
+     "text": "so",
+     "startSec": 45.369,
+     "endSec": 45.549
+    },
+    {
+     "text": "let's",
+     "startSec": 45.549,
+     "endSec": 45.869
+    },
+    {
+     "text": "meet",
+     "startSec": 45.869,
+     "endSec": 46.009
+    },
+    {
+     "text": "at",
+     "startSec": 46.009,
+     "endSec": 46.169
+    },
+    {
+     "text": "the",
+     "startSec": 46.169,
+     "endSec": 46.269
+    },
+    {
+     "text": "west",
+     "startSec": 46.269,
+     "endSec": 46.469
+    },
+    {
+     "text": "entrance",
+     "startSec": 46.469,
+     "endSec": 46.809
+    },
+    {
+     "text": "at",
+     "startSec": 46.809,
+     "endSec": 47.189
+    },
+    {
+     "text": "six",
+     "startSec": 47.189,
+     "endSec": 47.393
+    },
+    {
+     "text": "thirty.",
+     "startSec": 47.393,
+     "endSec": 47.869
+    }
+   ],
+   "linking": [
+    {
+     "span": "sort of",
+     "type": "reduction",
+     "ipa": "/ˈsɔrɾə/",
+     "noteJa": "sort of が /sɔrt əv/ から /ˈsɔrɾə/ に縮まり、「ソート オブ」ではなく「ソーラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "startSec": 49.205,
+   "endSec": 53.903,
+   "text": "Sure! And after the movie, I've got to show you the ramen place near the theater.",
+   "translationJa": "もちろん！映画の後で、劇場の近くのラーメン店に君を連れて行かないとね。",
+   "chunks": [
+    {
+     "text": "Sure!",
+     "startSec": 49.205,
+     "endSec": 49.465
+    },
+    {
+     "text": "And after the movie,",
+     "startSec": 49.785,
+     "endSec": 50.625
+    },
+    {
+     "text": "I've got to show you the ramen place near the theater.",
+     "startSec": 50.905,
+     "endSec": 52.945
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure!",
+     "startSec": 49.205,
+     "endSec": 49.465
+    },
+    {
+     "text": "And",
+     "startSec": 49.785,
+     "endSec": 49.945
+    },
+    {
+     "text": "after",
+     "startSec": 49.945,
+     "endSec": 50.185
+    },
+    {
+     "text": "the",
+     "startSec": 50.185,
+     "endSec": 50.345
+    },
+    {
+     "text": "movie,",
+     "startSec": 50.345,
+     "endSec": 50.625
+    },
+    {
+     "text": "I've",
+     "startSec": 50.905,
+     "endSec": 51.045
+    },
+    {
+     "text": "got",
+     "startSec": 51.045,
+     "endSec": 51.145
+    },
+    {
+     "text": "to",
+     "startSec": 51.145,
+     "endSec": 51.285
+    },
+    {
+     "text": "show",
+     "startSec": 51.285,
+     "endSec": 51.485
+    },
+    {
+     "text": "you",
+     "startSec": 51.485,
+     "endSec": 51.625
+    },
+    {
+     "text": "the",
+     "startSec": 51.625,
+     "endSec": 51.725
+    },
+    {
+     "text": "ramen",
+     "startSec": 51.725,
+     "endSec": 52.065
+    },
+    {
+     "text": "place",
+     "startSec": 52.065,
+     "endSec": 52.305
+    },
+    {
+     "text": "near",
+     "startSec": 52.305,
+     "endSec": 52.545
+    },
+    {
+     "text": "the",
+     "startSec": 52.545,
+     "endSec": 52.685
+    },
+    {
+     "text": "theater.",
+     "startSec": 52.685,
+     "endSec": 52.945
+    }
+   ],
+   "linking": [
+    {
+     "span": "got to",
+     "type": "reduction",
+     "ipa": "/ˈɡɑɾə/",
+     "noteJa": "got to が /ɡɑt tu/ から /ˈɡɑɾə/ に縮まり、「ガット トゥ」ではなく「ガラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "startSec": 54.403,
+   "endSec": 59.672,
+   "text": "That works. I can get out of work by six, so six thirty is fine.",
+   "translationJa": "それで大丈夫。6 時には仕事が終わるから、6 時半でちょうどいいわ。",
+   "chunks": [
+    {
+     "text": "That works.",
+     "startSec": 54.403,
+     "endSec": 54.863
+    },
+    {
+     "text": "I can get out of work by six,",
+     "startSec": 54.863,
+     "endSec": 56.903
+    },
+    {
+     "text": "so six thirty is fine.",
+     "startSec": 57.323,
+     "endSec": 58.743
+    }
+   ],
+   "words": [
+    {
+     "text": "That",
+     "startSec": 54.403,
+     "endSec": 54.603
+    },
+    {
+     "text": "works.",
+     "startSec": 54.603,
+     "endSec": 54.863
+    },
+    {
+     "text": "I",
+     "startSec": 54.863,
+     "endSec": 55.563
+    },
+    {
+     "text": "can",
+     "startSec": 55.563,
+     "endSec": 55.723
+    },
+    {
+     "text": "get",
+     "startSec": 55.723,
+     "endSec": 55.883
+    },
+    {
+     "text": "out",
+     "startSec": 55.883,
+     "endSec": 56.043
+    },
+    {
+     "text": "of",
+     "startSec": 56.043,
+     "endSec": 56.163
+    },
+    {
+     "text": "work",
+     "startSec": 56.163,
+     "endSec": 56.343
+    },
+    {
+     "text": "by",
+     "startSec": 56.343,
+     "endSec": 56.603
+    },
+    {
+     "text": "six,",
+     "startSec": 56.603,
+     "endSec": 56.903
+    },
+    {
+     "text": "so",
+     "startSec": 57.323,
+     "endSec": 57.603
+    },
+    {
+     "text": "six",
+     "startSec": 57.603,
+     "endSec": 57.836
+    },
+    {
+     "text": "thirty",
+     "startSec": 57.836,
+     "endSec": 58.303
+    },
+    {
+     "text": "is",
+     "startSec": 58.303,
+     "endSec": 58.503
+    },
+    {
+     "text": "fine.",
+     "startSec": 58.503,
+     "endSec": 58.743
+    }
+   ],
+   "linking": [
+    {
+     "span": "out of",
+     "type": "reduction",
+     "ipa": "/ˈaʊɾə/",
+     "noteJa": "out of が /aʊt əv/ から /ˈaʊɾə/ に縮まり、「アウト オブ」ではなく「アウラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "male",
+   "startSec": 60.172,
+   "endSec": 64.689,
+   "text": "Great. See you at six thirty! I'm looking forward to the movie and the ramen.",
+   "translationJa": "了解。6 時半にね！映画もラーメンも楽しみだな。",
+   "chunks": [
+    {
+     "text": "Great.",
+     "startSec": 60.172,
+     "endSec": 60.432
+    },
+    {
+     "text": "See you at six thirty!",
+     "startSec": 60.832,
+     "endSec": 61.872
+    },
+    {
+     "text": "I'm looking forward to the movie and the ramen.",
+     "startSec": 62.292,
+     "endSec": 64.272
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 60.172,
+     "endSec": 60.432
+    },
+    {
+     "text": "See",
+     "startSec": 60.832,
+     "endSec": 61.012
+    },
+    {
+     "text": "you",
+     "startSec": 61.012,
+     "endSec": 61.172
+    },
+    {
+     "text": "at",
+     "startSec": 61.172,
+     "endSec": 61.272
+    },
+    {
+     "text": "six",
+     "startSec": 61.272,
+     "endSec": 61.452
+    },
+    {
+     "text": "thirty!",
+     "startSec": 61.452,
+     "endSec": 61.872
+    },
+    {
+     "text": "I'm",
+     "startSec": 62.292,
+     "endSec": 62.492
+    },
+    {
+     "text": "looking",
+     "startSec": 62.492,
+     "endSec": 62.672
+    },
+    {
+     "text": "forward",
+     "startSec": 62.672,
+     "endSec": 63.072
+    },
+    {
+     "text": "to",
+     "startSec": 63.072,
+     "endSec": 63.272
+    },
+    {
+     "text": "the",
+     "startSec": 63.272,
+     "endSec": 63.372
+    },
+    {
+     "text": "movie",
+     "startSec": 63.372,
+     "endSec": 63.612
+    },
+    {
+     "text": "and",
+     "startSec": 63.612,
+     "endSec": 63.832
+    },
+    {
+     "text": "the",
+     "startSec": 63.832,
+     "endSec": 63.912
+    },
+    {
+     "text": "ramen.",
+     "startSec": 63.912,
+     "endSec": 64.272
+    }
+   ],
+   "linking": [
+    {
+     "span": "and the",
+     "type": "weak-form",
+     "ipa": "/ən ðə/",
+     "noteJa": "and が /ænd/ から /ən/ に弱り、「アンド ザ」ではなく「アン ザ」のように軽く聞こえます。"
+    }
+   ]
+  }
+ ]
+}

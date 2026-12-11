@@ -1,0 +1,127 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "inviting-a-friend-to-a-movie",
+ "lines": {
+  "L01_female.wav": {
+   "index": 1,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Hey Ryan! Do you want to go to a movie with me tonight, or are you busy?",
+   "chars": 72,
+   "durationSec": 4.71,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_male.wav": {
+   "index": 2,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Hi Emma! I don't know. I still have a lot of homework to finish.",
+   "chars": 64,
+   "durationSec": 3.957,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_female.wav": {
+   "index": 3,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "It's the new comedy everyone is talking about, and the reviews are kind of great. You need a break!",
+   "chars": 99,
+   "durationSec": 5.986,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_male.wav": {
+   "index": 4,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Okay, you're right. A funny movie sounds good after a hard week.",
+   "chars": 64,
+   "durationSec": 4.011,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_female.wav": {
+   "index": 5,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "There are two shows, at seven and at nine thirty. Which one do you want?",
+   "chars": 72,
+   "durationSec": 4.715,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_male.wav": {
+   "index": 6,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Seven is better. But we have to get tickets soon, so let me book them online with my phone.",
+   "chars": 91,
+   "durationSec": 5.348,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_female.wav": {
+   "index": 7,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Good idea. I'm going to buy popcorn, so please get two seats near the middle.",
+   "chars": 77,
+   "durationSec": 5.413,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_male.wav": {
+   "index": 8,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Done! I got two seats in row five. What do you want to eat with the popcorn?",
+   "chars": 76,
+   "durationSec": 4.449,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_female.wav": {
+   "index": 9,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Okay! The popcorn line is sort of long, so let's meet at the west entrance at six thirty.",
+   "chars": 89,
+   "durationSec": 6.116,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_male.wav": {
+   "index": 10,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Sure! And after the movie, I've got to show you the ramen place near the theater.",
+   "chars": 81,
+   "durationSec": 4.698,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_female.wav": {
+   "index": 11,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "That works. I can get out of work by six, so six thirty is fine.",
+   "chars": 64,
+   "durationSec": 5.269,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L12_male.wav": {
+   "index": 12,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Great. See you at six thirty! I'm looking forward to the movie and the ramen.",
+   "chars": 77,
+   "durationSec": 4.517,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 72,
+  "lessonRequests": 1,
+  "monthChars": 17621,
+  "monthRequests": 280,
+  "monthlyStopChars": 900000
+ }
+}
