@@ -6,7 +6,7 @@
  "level": "beginner",
  "category": "neighbor",
  "audio": "audio.m4a",
- "durationSec": 59.253,
+ "durationSec": 60.862,
  "speakerNames": {
   "female": "Emily",
   "male": "Daniel"
@@ -18,7 +18,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-11T15:05:16Z",
+ "generatedAtUtc": "2026-12-11T15:13:12Z",
  "sentences": [
   {
    "index": 0,
@@ -26,7 +26,7 @@
    "startSec": 0.0,
    "endSec": 5.485,
    "text": "Hi, I'm Daniel. We just moved into the apartment next to yours, on the fourth floor.",
-   "translationJa": "こんにちは、ダニエルです。あなたのお隣のアパートに越してきたところで、4階に住んでいます。",
+   "translationJa": "こんにちは、ダニエルです。お宅の隣の部屋に越してきたばかりで、4階に住んでいます。",
    "chunks": [
     {
      "text": "Hi, I'm Daniel.",
@@ -129,9 +129,9 @@
    "linking": [
     {
      "span": "moved into",
-     "type": "flapping",
-     "ipa": "/ˈmuːvɾɪntu/",
-     "noteJa": "moved の語尾の /d/ が母音に挟まれて弾音 /ɾ/ に変わり、「ムーブド イントゥ」ではなく「ムーヴリントゥ」のように聞こえます。"
+     "type": "linking",
+     "ipa": "/ˈmuːvd‿ˈɪntu/",
+     "noteJa": "moved の語尾の /d/ が次の into の母音につながって、「ムーブド イントゥ」が「ムーヴディントゥ」のように一息で聞こえます。"
     }
    ]
   },
@@ -240,7 +240,7 @@
     {
      "span": "meet you,",
      "type": "palatalization",
-     "ipa": "/ˈmiːtʃə/",
+     "ipa": "/ˈmiːtʃuː/",
      "noteJa": "meet の語尾の /t/ が you の /j/ と結びついて /tʃ/ に変わり、「ミート ユー」ではなく「ミーチュー」のように聞こえます。"
     },
     {
@@ -590,9 +590,9 @@
    "index": 5,
    "speaker": "female",
    "startSec": 28.988,
-   "endSec": 35.138,
-   "text": "I see. My husband also takes the train to work, and he leaves the house at about seven thirty.",
-   "translationJa": "そうなんですね。うちの主人も電車で通勤していて、7時半ごろに家を出りますよ。",
+   "endSec": 36.747,
+   "text": "I see. My husband also takes the train to work, and he leaves the house at about seven thirty. Do you take the train too?",
+   "translationJa": "そうなんですね。うちの主人も電車で通勤していて、7時半ごろに家を出ますよ。ダニエルさんも電車で通っているんですか？",
    "chunks": [
     {
      "text": "I see.",
@@ -606,44 +606,49 @@
     },
     {
      "text": "and he leaves the house at about seven thirty.",
-     "startSec": 32.188,
-     "endSec": 34.248
+     "startSec": 32.148,
+     "endSec": 34.308
+    },
+    {
+     "text": "Do you take the train too?",
+     "startSec": 34.768,
+     "endSec": 36.208
     }
    ],
    "words": [
     {
      "text": "I",
      "startSec": 28.988,
-     "endSec": 29.108
+     "endSec": 29.088
     },
     {
      "text": "see.",
-     "startSec": 29.108,
+     "startSec": 29.088,
      "endSec": 29.408
     },
     {
      "text": "My",
      "startSec": 29.748,
-     "endSec": 29.928
+     "endSec": 29.948
     },
     {
      "text": "husband",
-     "startSec": 29.928,
+     "startSec": 29.948,
      "endSec": 30.308
     },
     {
      "text": "also",
      "startSec": 30.308,
-     "endSec": 30.728
+     "endSec": 30.708
     },
     {
      "text": "takes",
-     "startSec": 30.728,
-     "endSec": 30.988
+     "startSec": 30.708,
+     "endSec": 31.008
     },
     {
      "text": "the",
-     "startSec": 30.988,
+     "startSec": 31.008,
      "endSec": 31.168
     },
     {
@@ -663,7 +668,7 @@
     },
     {
      "text": "and",
-     "startSec": 32.188,
+     "startSec": 32.148,
      "endSec": 32.328
     },
     {
@@ -684,11 +689,11 @@
     {
      "text": "house",
      "startSec": 32.888,
-     "endSec": 33.108
+     "endSec": 33.128
     },
     {
      "text": "at",
-     "startSec": 33.108,
+     "startSec": 33.128,
      "endSec": 33.328
     },
     {
@@ -699,12 +704,42 @@
     {
      "text": "seven",
      "startSec": 33.508,
-     "endSec": 33.816
+     "endSec": 33.841
     },
     {
      "text": "thirty.",
-     "startSec": 33.816,
-     "endSec": 34.248
+     "startSec": 33.841,
+     "endSec": 34.308
+    },
+    {
+     "text": "Do",
+     "startSec": 34.768,
+     "endSec": 35.208
+    },
+    {
+     "text": "you",
+     "startSec": 35.208,
+     "endSec": 35.328
+    },
+    {
+     "text": "take",
+     "startSec": 35.328,
+     "endSec": 35.528
+    },
+    {
+     "text": "the",
+     "startSec": 35.528,
+     "endSec": 35.688
+    },
+    {
+     "text": "train",
+     "startSec": 35.688,
+     "endSec": 35.908
+    },
+    {
+     "text": "too?",
+     "startSec": 35.908,
+     "endSec": 36.208
     }
    ],
    "linking": [
@@ -719,119 +754,119 @@
   {
    "index": 6,
    "speaker": "male",
-   "startSec": 35.638,
-   "endSec": 41.071,
+   "startSec": 37.247,
+   "endSec": 42.68,
    "text": "Yes, I go by train. It takes about forty minutes to my office in the city center.",
    "translationJa": "ええ、電車です。市中心部にあるオフィスまで40分くらいかかります。",
    "chunks": [
     {
      "text": "Yes, I go by train.",
-     "startSec": 35.638,
-     "endSec": 36.798
+     "startSec": 37.247,
+     "endSec": 38.407
     },
     {
      "text": "It takes about forty minutes",
-     "startSec": 37.358,
-     "endSec": 38.598
+     "startSec": 38.967,
+     "endSec": 40.207
     },
     {
      "text": "to my office in the city center.",
-     "startSec": 38.598,
-     "endSec": 40.158
+     "startSec": 40.207,
+     "endSec": 41.767
     }
    ],
    "words": [
     {
      "text": "Yes,",
-     "startSec": 35.638,
-     "endSec": 35.838
+     "startSec": 37.247,
+     "endSec": 37.447
     },
     {
      "text": "I",
-     "startSec": 36.138,
-     "endSec": 36.238
+     "startSec": 37.747,
+     "endSec": 37.847
     },
     {
      "text": "go",
-     "startSec": 36.238,
-     "endSec": 36.378
+     "startSec": 37.847,
+     "endSec": 37.987
     },
     {
      "text": "by",
-     "startSec": 36.378,
-     "endSec": 36.518
+     "startSec": 37.987,
+     "endSec": 38.127
     },
     {
      "text": "train.",
-     "startSec": 36.518,
-     "endSec": 36.798
+     "startSec": 38.127,
+     "endSec": 38.407
     },
     {
      "text": "It",
-     "startSec": 37.358,
-     "endSec": 37.458
+     "startSec": 38.967,
+     "endSec": 39.067
     },
     {
      "text": "takes",
-     "startSec": 37.458,
-     "endSec": 37.638
+     "startSec": 39.067,
+     "endSec": 39.247
     },
     {
      "text": "about",
-     "startSec": 37.638,
-     "endSec": 37.918
+     "startSec": 39.247,
+     "endSec": 39.527
     },
     {
      "text": "forty",
-     "startSec": 37.918,
-     "endSec": 38.278
+     "startSec": 39.527,
+     "endSec": 39.887
     },
     {
      "text": "minutes",
-     "startSec": 38.278,
-     "endSec": 38.598
+     "startSec": 39.887,
+     "endSec": 40.207
     },
     {
      "text": "to",
-     "startSec": 38.598,
-     "endSec": 38.838
+     "startSec": 40.207,
+     "endSec": 40.447
     },
     {
      "text": "my",
-     "startSec": 38.838,
-     "endSec": 38.938
+     "startSec": 40.447,
+     "endSec": 40.547
     },
     {
      "text": "office",
-     "startSec": 38.938,
-     "endSec": 39.258
+     "startSec": 40.547,
+     "endSec": 40.867
     },
     {
      "text": "in",
-     "startSec": 39.258,
-     "endSec": 39.498
+     "startSec": 40.867,
+     "endSec": 41.107
     },
     {
      "text": "the",
-     "startSec": 39.498,
-     "endSec": 39.598
+     "startSec": 41.107,
+     "endSec": 41.207
     },
     {
      "text": "city",
-     "startSec": 39.598,
-     "endSec": 39.798
+     "startSec": 41.207,
+     "endSec": 41.407
     },
     {
      "text": "center.",
-     "startSec": 39.798,
-     "endSec": 40.158
+     "startSec": 41.407,
+     "endSec": 41.767
     }
    ],
    "linking": [
     {
      "span": "forty",
      "type": "flapping",
-     "ipa": "/ˈfɔːɾi/",
+     "ipa": "/ˈfɔːrɾi/",
      "noteJa": "forty の中央の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、「フォーティ」ではなく「フォーディ」のように聞こえます。"
     },
     {
@@ -845,112 +880,112 @@
   {
    "index": 7,
    "speaker": "female",
-   "startSec": 41.571,
-   "endSec": 47.024,
+   "startSec": 43.18,
+   "endSec": 48.633,
    "text": "By the way, we're getting together for a small party on Saturday. Can your family come?",
    "translationJa": "ところで、土曜日に小さなパーティーをする予定なんです。ご家族も来られますか？",
    "chunks": [
     {
      "text": "By the way,",
-     "startSec": 41.571,
-     "endSec": 42.051
+     "startSec": 43.18,
+     "endSec": 43.66
     },
     {
      "text": "we're getting together for a small party",
-     "startSec": 42.331,
-     "endSec": 44.051
+     "startSec": 43.94,
+     "endSec": 45.66
     },
     {
      "text": "on Saturday.",
-     "startSec": 44.051,
-     "endSec": 44.791
+     "startSec": 45.66,
+     "endSec": 46.4
     },
     {
      "text": "Can your family come?",
-     "startSec": 45.391,
-     "endSec": 46.611
+     "startSec": 47.0,
+     "endSec": 48.22
     }
    ],
    "words": [
     {
      "text": "By",
-     "startSec": 41.571,
-     "endSec": 41.691
+     "startSec": 43.18,
+     "endSec": 43.3
     },
     {
      "text": "the",
-     "startSec": 41.691,
-     "endSec": 41.811
+     "startSec": 43.3,
+     "endSec": 43.42
     },
     {
      "text": "way,",
-     "startSec": 41.811,
-     "endSec": 42.051
+     "startSec": 43.42,
+     "endSec": 43.66
     },
     {
      "text": "we're",
-     "startSec": 42.331,
-     "endSec": 42.511
+     "startSec": 43.94,
+     "endSec": 44.12
     },
     {
      "text": "getting",
-     "startSec": 42.511,
-     "endSec": 42.711
+     "startSec": 44.12,
+     "endSec": 44.32
     },
     {
      "text": "together",
-     "startSec": 42.711,
-     "endSec": 43.011
+     "startSec": 44.32,
+     "endSec": 44.62
     },
     {
      "text": "for",
-     "startSec": 43.011,
-     "endSec": 43.351
+     "startSec": 44.62,
+     "endSec": 44.96
     },
     {
      "text": "a",
-     "startSec": 43.351,
-     "endSec": 43.471
+     "startSec": 44.96,
+     "endSec": 45.08
     },
     {
      "text": "small",
-     "startSec": 43.471,
-     "endSec": 43.671
+     "startSec": 45.08,
+     "endSec": 45.28
     },
     {
      "text": "party",
-     "startSec": 43.671,
-     "endSec": 44.051
+     "startSec": 45.28,
+     "endSec": 45.66
     },
     {
      "text": "on",
-     "startSec": 44.051,
-     "endSec": 44.331
+     "startSec": 45.66,
+     "endSec": 45.94
     },
     {
      "text": "Saturday.",
-     "startSec": 44.331,
-     "endSec": 44.791
+     "startSec": 45.94,
+     "endSec": 46.4
     },
     {
      "text": "Can",
-     "startSec": 45.391,
-     "endSec": 45.851
+     "startSec": 47.0,
+     "endSec": 47.46
     },
     {
      "text": "your",
-     "startSec": 45.851,
-     "endSec": 45.971
+     "startSec": 47.46,
+     "endSec": 47.58
     },
     {
      "text": "family",
-     "startSec": 45.971,
-     "endSec": 46.311
+     "startSec": 47.58,
+     "endSec": 47.92
     },
     {
      "text": "come?",
-     "startSec": 46.311,
-     "endSec": 46.611
+     "startSec": 47.92,
+     "endSec": 48.22
     }
    ],
    "linking": [
@@ -971,102 +1006,102 @@
   {
    "index": 8,
    "speaker": "male",
-   "startSec": 47.524,
-   "endSec": 52.804,
+   "startSec": 49.133,
+   "endSec": 54.413,
    "text": "Thank you! Our kids are already excited about the party, and my wife loves bakeries.",
    "translationJa": "ありがとう！子どもたちはそのパーティーをもう楽しみにしていて、妻はパン屋さんが大好きなんです。",
    "chunks": [
     {
      "text": "Thank you!",
-     "startSec": 47.524,
-     "endSec": 47.904
+     "startSec": 49.133,
+     "endSec": 49.513
     },
     {
      "text": "Our kids are already excited about the party,",
-     "startSec": 48.204,
-     "endSec": 50.264
+     "startSec": 49.813,
+     "endSec": 51.873
     },
     {
      "text": "and my wife loves bakeries.",
-     "startSec": 50.264,
-     "endSec": 51.964
+     "startSec": 51.873,
+     "endSec": 53.573
     }
    ],
    "words": [
     {
      "text": "Thank",
-     "startSec": 47.524,
-     "endSec": 47.664
+     "startSec": 49.133,
+     "endSec": 49.273
     },
     {
      "text": "you!",
-     "startSec": 47.664,
-     "endSec": 47.904
+     "startSec": 49.273,
+     "endSec": 49.513
     },
     {
      "text": "Our",
-     "startSec": 48.204,
-     "endSec": 48.324
+     "startSec": 49.813,
+     "endSec": 49.933
     },
     {
      "text": "kids",
-     "startSec": 48.324,
-     "endSec": 48.564
+     "startSec": 49.933,
+     "endSec": 50.173
     },
     {
      "text": "are",
-     "startSec": 48.564,
-     "endSec": 48.724
+     "startSec": 50.173,
+     "endSec": 50.333
     },
     {
      "text": "already",
-     "startSec": 48.724,
-     "endSec": 49.004
+     "startSec": 50.333,
+     "endSec": 50.613
     },
     {
      "text": "excited",
-     "startSec": 49.004,
-     "endSec": 49.404
+     "startSec": 50.613,
+     "endSec": 51.013
     },
     {
      "text": "about",
-     "startSec": 49.404,
-     "endSec": 49.784
+     "startSec": 51.013,
+     "endSec": 51.393
     },
     {
      "text": "the",
-     "startSec": 49.784,
-     "endSec": 49.944
+     "startSec": 51.393,
+     "endSec": 51.553
     },
     {
      "text": "party,",
-     "startSec": 49.944,
-     "endSec": 50.264
+     "startSec": 51.553,
+     "endSec": 51.873
     },
     {
      "text": "and",
-     "startSec": 50.264,
-     "endSec": 50.684
+     "startSec": 51.873,
+     "endSec": 52.293
     },
     {
      "text": "my",
-     "startSec": 50.684,
-     "endSec": 50.784
+     "startSec": 52.293,
+     "endSec": 52.393
     },
     {
      "text": "wife",
-     "startSec": 50.784,
-     "endSec": 51.044
+     "startSec": 52.393,
+     "endSec": 52.653
     },
     {
      "text": "loves",
-     "startSec": 51.044,
-     "endSec": 51.304
+     "startSec": 52.653,
+     "endSec": 52.913
     },
     {
      "text": "bakeries.",
-     "startSec": 51.304,
-     "endSec": 51.964
+     "startSec": 52.913,
+     "endSec": 53.573
     }
    ],
    "linking": [
@@ -1087,117 +1122,117 @@
   {
    "index": 9,
    "speaker": "female",
-   "startSec": 53.304,
-   "endSec": 59.253,
+   "startSec": 54.913,
+   "endSec": 60.862,
    "text": "Wonderful! If you need any help with the neighborhood, just knock on our door. See you later!",
    "translationJa": "いいですね！この辺りで何か手伝いが必要になったら、うちのドアをノックしてくださいね。それじゃ、また！",
    "chunks": [
     {
      "text": "Wonderful!",
-     "startSec": 53.304,
-     "endSec": 53.684
+     "startSec": 54.913,
+     "endSec": 55.293
     },
     {
      "text": "If you need any help with the neighborhood,",
-     "startSec": 54.124,
-     "endSec": 55.724
+     "startSec": 55.733,
+     "endSec": 57.333
     },
     {
      "text": "just knock on our door.",
-     "startSec": 56.184,
-     "endSec": 57.204
+     "startSec": 57.793,
+     "endSec": 58.813
     },
     {
      "text": "See you later!",
-     "startSec": 58.024,
-     "endSec": 58.804
+     "startSec": 59.633,
+     "endSec": 60.413
     }
    ],
    "words": [
     {
      "text": "Wonderful!",
-     "startSec": 53.304,
-     "endSec": 53.684
+     "startSec": 54.913,
+     "endSec": 55.293
     },
     {
      "text": "If",
-     "startSec": 54.124,
-     "endSec": 54.304
+     "startSec": 55.733,
+     "endSec": 55.913
     },
     {
      "text": "you",
-     "startSec": 54.304,
-     "endSec": 54.444
+     "startSec": 55.913,
+     "endSec": 56.053
     },
     {
      "text": "need",
-     "startSec": 54.444,
-     "endSec": 54.604
+     "startSec": 56.053,
+     "endSec": 56.213
     },
     {
      "text": "any",
-     "startSec": 54.604,
-     "endSec": 54.784
+     "startSec": 56.213,
+     "endSec": 56.393
     },
     {
      "text": "help",
-     "startSec": 54.784,
-     "endSec": 55.044
+     "startSec": 56.393,
+     "endSec": 56.653
     },
     {
      "text": "with",
-     "startSec": 55.044,
-     "endSec": 55.244
+     "startSec": 56.653,
+     "endSec": 56.853
     },
     {
      "text": "the",
-     "startSec": 55.244,
-     "endSec": 55.384
+     "startSec": 56.853,
+     "endSec": 56.993
     },
     {
      "text": "neighborhood,",
-     "startSec": 55.384,
-     "endSec": 55.724
+     "startSec": 56.993,
+     "endSec": 57.333
     },
     {
      "text": "just",
-     "startSec": 56.184,
-     "endSec": 56.324
+     "startSec": 57.793,
+     "endSec": 57.933
     },
     {
      "text": "knock",
-     "startSec": 56.324,
-     "endSec": 56.584
+     "startSec": 57.933,
+     "endSec": 58.193
     },
     {
      "text": "on",
-     "startSec": 56.584,
-     "endSec": 56.844
+     "startSec": 58.193,
+     "endSec": 58.453
     },
     {
      "text": "our",
-     "startSec": 56.844,
-     "endSec": 56.984
+     "startSec": 58.453,
+     "endSec": 58.593
     },
     {
      "text": "door.",
-     "startSec": 56.984,
-     "endSec": 57.204
+     "startSec": 58.593,
+     "endSec": 58.813
     },
     {
      "text": "See",
-     "startSec": 58.024,
-     "endSec": 58.324
+     "startSec": 59.633,
+     "endSec": 59.933
     },
     {
      "text": "you",
-     "startSec": 58.324,
-     "endSec": 58.504
+     "startSec": 59.933,
+     "endSec": 60.113
     },
     {
      "text": "later!",
-     "startSec": 58.504,
-     "endSec": 58.804
+     "startSec": 60.113,
+     "endSec": 60.413
     }
    ],
    "linking": [

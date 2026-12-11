@@ -6,7 +6,7 @@
  "level": "beginner",
  "category": "movie-night",
  "audio": "audio.m4a",
- "durationSec": 64.689,
+ "durationSec": 65.924,
  "speakerNames": {
   "female": "Emma",
   "male": "Ryan"
@@ -18,7 +18,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-11T15:05:34Z",
+ "generatedAtUtc": "2026-12-11T15:13:30Z",
  "sentences": [
   {
    "index": 0,
@@ -26,7 +26,7 @@
    "startSec": 0.0,
    "endSec": 4.71,
    "text": "Hey Ryan! Do you want to go to a movie with me tonight, or are you busy?",
-   "translationJa": "ねえライアン！今夜、一緒に映画に行かない？",
+   "translationJa": "ねえライアン！今夜、一緒に映画に行かない？それとも忙しい？",
    "chunks": [
     {
      "text": "Hey Ryan!",
@@ -947,7 +947,7 @@
      "span": "What do you",
      "type": "reduction",
      "ipa": "/ˈwʌɾəjə/",
-     "noteJa": "What do you が /wʌt du ju/ から /ˈwʌɾəjə/ に縮まり、「ホワット ドゥー ユー」ではなく「ワッダヤ」のように聞こえます。"
+     "noteJa": "What do you が /wʌt du ju/ から /ˈwʌɾəjə/ に縮まり、「ホワット ドゥー ユー」ではなく「ワダヤ」のように聞こえます。"
     }
    ]
   },
@@ -955,116 +955,131 @@
    "index": 8,
    "speaker": "female",
    "startSec": 42.589,
-   "endSec": 48.705,
-   "text": "Okay! The popcorn line is sort of long, so let's meet at the west entrance at six thirty.",
-   "translationJa": "いいわね！ポップコーンの列はけっこう並ぶから、6 時半に西口で待ち合わせしよう。",
+   "endSec": 49.94,
+   "text": "Nothing for me, thanks. The popcorn line is sort of long, so let's meet at the west entrance at six thirty.",
+   "translationJa": "私はいらないわ、ありがとう。ポップコーンの列はけっこう並ぶから、6時半に西口で待ち合わせしよう。",
    "chunks": [
     {
-     "text": "Okay!",
+     "text": "Nothing for me, thanks.",
      "startSec": 42.589,
-     "endSec": 42.889
+     "endSec": 43.989
     },
     {
      "text": "The popcorn line is sort of long,",
-     "startSec": 43.309,
-     "endSec": 45.009
+     "startSec": 43.989,
+     "endSec": 46.249
     },
     {
      "text": "so let's meet at the west entrance at six thirty.",
-     "startSec": 45.369,
-     "endSec": 47.869
+     "startSec": 46.629,
+     "endSec": 49.089
     }
    ],
    "words": [
     {
-     "text": "Okay!",
+     "text": "Nothing",
      "startSec": 42.589,
-     "endSec": 42.889
+     "endSec": 42.869
+    },
+    {
+     "text": "for",
+     "startSec": 42.869,
+     "endSec": 43.089
+    },
+    {
+     "text": "me,",
+     "startSec": 43.089,
+     "endSec": 43.289
+    },
+    {
+     "text": "thanks.",
+     "startSec": 43.589,
+     "endSec": 43.989
     },
     {
      "text": "The",
-     "startSec": 43.309,
-     "endSec": 43.429
+     "startSec": 43.989,
+     "endSec": 44.669
     },
     {
      "text": "popcorn",
-     "startSec": 43.429,
-     "endSec": 43.749
+     "startSec": 44.669,
+     "endSec": 44.909
     },
     {
      "text": "line",
-     "startSec": 43.749,
-     "endSec": 44.129
+     "startSec": 44.909,
+     "endSec": 45.369
     },
     {
      "text": "is",
-     "startSec": 44.129,
-     "endSec": 44.329
+     "startSec": 45.369,
+     "endSec": 45.569
     },
     {
      "text": "sort",
-     "startSec": 44.329,
-     "endSec": 44.549
+     "startSec": 45.569,
+     "endSec": 45.789
     },
     {
      "text": "of",
-     "startSec": 44.549,
-     "endSec": 44.709
+     "startSec": 45.789,
+     "endSec": 45.949
     },
     {
      "text": "long,",
-     "startSec": 44.709,
-     "endSec": 45.009
+     "startSec": 45.949,
+     "endSec": 46.249
     },
     {
      "text": "so",
-     "startSec": 45.369,
-     "endSec": 45.549
+     "startSec": 46.629,
+     "endSec": 46.769
     },
     {
      "text": "let's",
-     "startSec": 45.549,
-     "endSec": 45.869
+     "startSec": 46.769,
+     "endSec": 47.109
     },
     {
      "text": "meet",
-     "startSec": 45.869,
-     "endSec": 46.009
+     "startSec": 47.109,
+     "endSec": 47.249
     },
     {
      "text": "at",
-     "startSec": 46.009,
-     "endSec": 46.169
+     "startSec": 47.249,
+     "endSec": 47.409
     },
     {
      "text": "the",
-     "startSec": 46.169,
-     "endSec": 46.269
+     "startSec": 47.409,
+     "endSec": 47.509
     },
     {
      "text": "west",
-     "startSec": 46.269,
-     "endSec": 46.469
+     "startSec": 47.509,
+     "endSec": 47.729
     },
     {
      "text": "entrance",
-     "startSec": 46.469,
-     "endSec": 46.809
+     "startSec": 47.729,
+     "endSec": 48.029
     },
     {
      "text": "at",
-     "startSec": 46.809,
-     "endSec": 47.189
+     "startSec": 48.029,
+     "endSec": 48.429
     },
     {
      "text": "six",
-     "startSec": 47.189,
-     "endSec": 47.393
+     "startSec": 48.429,
+     "endSec": 48.627
     },
     {
      "text": "thirty.",
-     "startSec": 47.393,
-     "endSec": 47.869
+     "startSec": 48.627,
+     "endSec": 49.089
     }
    ],
    "linking": [
@@ -1079,107 +1094,107 @@
   {
    "index": 9,
    "speaker": "male",
-   "startSec": 49.205,
-   "endSec": 53.903,
+   "startSec": 50.44,
+   "endSec": 55.138,
    "text": "Sure! And after the movie, I've got to show you the ramen place near the theater.",
    "translationJa": "もちろん！映画の後で、劇場の近くのラーメン店に君を連れて行かないとね。",
    "chunks": [
     {
      "text": "Sure!",
-     "startSec": 49.205,
-     "endSec": 49.465
+     "startSec": 50.44,
+     "endSec": 50.7
     },
     {
      "text": "And after the movie,",
-     "startSec": 49.785,
-     "endSec": 50.625
+     "startSec": 51.02,
+     "endSec": 51.86
     },
     {
      "text": "I've got to show you the ramen place near the theater.",
-     "startSec": 50.905,
-     "endSec": 52.945
+     "startSec": 52.14,
+     "endSec": 54.18
     }
    ],
    "words": [
     {
      "text": "Sure!",
-     "startSec": 49.205,
-     "endSec": 49.465
+     "startSec": 50.44,
+     "endSec": 50.7
     },
     {
      "text": "And",
-     "startSec": 49.785,
-     "endSec": 49.945
+     "startSec": 51.02,
+     "endSec": 51.18
     },
     {
      "text": "after",
-     "startSec": 49.945,
-     "endSec": 50.185
+     "startSec": 51.18,
+     "endSec": 51.42
     },
     {
      "text": "the",
-     "startSec": 50.185,
-     "endSec": 50.345
+     "startSec": 51.42,
+     "endSec": 51.58
     },
     {
      "text": "movie,",
-     "startSec": 50.345,
-     "endSec": 50.625
+     "startSec": 51.58,
+     "endSec": 51.86
     },
     {
      "text": "I've",
-     "startSec": 50.905,
-     "endSec": 51.045
+     "startSec": 52.14,
+     "endSec": 52.28
     },
     {
      "text": "got",
-     "startSec": 51.045,
-     "endSec": 51.145
+     "startSec": 52.28,
+     "endSec": 52.38
     },
     {
      "text": "to",
-     "startSec": 51.145,
-     "endSec": 51.285
+     "startSec": 52.38,
+     "endSec": 52.52
     },
     {
      "text": "show",
-     "startSec": 51.285,
-     "endSec": 51.485
+     "startSec": 52.52,
+     "endSec": 52.72
     },
     {
      "text": "you",
-     "startSec": 51.485,
-     "endSec": 51.625
+     "startSec": 52.72,
+     "endSec": 52.86
     },
     {
      "text": "the",
-     "startSec": 51.625,
-     "endSec": 51.725
+     "startSec": 52.86,
+     "endSec": 52.96
     },
     {
      "text": "ramen",
-     "startSec": 51.725,
-     "endSec": 52.065
+     "startSec": 52.96,
+     "endSec": 53.3
     },
     {
      "text": "place",
-     "startSec": 52.065,
-     "endSec": 52.305
+     "startSec": 53.3,
+     "endSec": 53.54
     },
     {
      "text": "near",
-     "startSec": 52.305,
-     "endSec": 52.545
+     "startSec": 53.54,
+     "endSec": 53.78
     },
     {
      "text": "the",
-     "startSec": 52.545,
-     "endSec": 52.685
+     "startSec": 53.78,
+     "endSec": 53.92
     },
     {
      "text": "theater.",
-     "startSec": 52.685,
-     "endSec": 52.945
+     "startSec": 53.92,
+     "endSec": 54.18
     }
    ],
    "linking": [
@@ -1194,102 +1209,102 @@
   {
    "index": 10,
    "speaker": "female",
-   "startSec": 54.403,
-   "endSec": 59.672,
+   "startSec": 55.638,
+   "endSec": 60.907,
    "text": "That works. I can get out of work by six, so six thirty is fine.",
    "translationJa": "それで大丈夫。6 時には仕事が終わるから、6 時半でちょうどいいわ。",
    "chunks": [
     {
      "text": "That works.",
-     "startSec": 54.403,
-     "endSec": 54.863
+     "startSec": 55.638,
+     "endSec": 56.098
     },
     {
      "text": "I can get out of work by six,",
-     "startSec": 54.863,
-     "endSec": 56.903
+     "startSec": 56.098,
+     "endSec": 58.138
     },
     {
      "text": "so six thirty is fine.",
-     "startSec": 57.323,
-     "endSec": 58.743
+     "startSec": 58.558,
+     "endSec": 59.978
     }
    ],
    "words": [
     {
      "text": "That",
-     "startSec": 54.403,
-     "endSec": 54.603
+     "startSec": 55.638,
+     "endSec": 55.838
     },
     {
      "text": "works.",
-     "startSec": 54.603,
-     "endSec": 54.863
+     "startSec": 55.838,
+     "endSec": 56.098
     },
     {
      "text": "I",
-     "startSec": 54.863,
-     "endSec": 55.563
+     "startSec": 56.098,
+     "endSec": 56.798
     },
     {
      "text": "can",
-     "startSec": 55.563,
-     "endSec": 55.723
+     "startSec": 56.798,
+     "endSec": 56.958
     },
     {
      "text": "get",
-     "startSec": 55.723,
-     "endSec": 55.883
+     "startSec": 56.958,
+     "endSec": 57.118
     },
     {
      "text": "out",
-     "startSec": 55.883,
-     "endSec": 56.043
+     "startSec": 57.118,
+     "endSec": 57.278
     },
     {
      "text": "of",
-     "startSec": 56.043,
-     "endSec": 56.163
+     "startSec": 57.278,
+     "endSec": 57.398
     },
     {
      "text": "work",
-     "startSec": 56.163,
-     "endSec": 56.343
+     "startSec": 57.398,
+     "endSec": 57.578
     },
     {
      "text": "by",
-     "startSec": 56.343,
-     "endSec": 56.603
+     "startSec": 57.578,
+     "endSec": 57.838
     },
     {
      "text": "six,",
-     "startSec": 56.603,
-     "endSec": 56.903
+     "startSec": 57.838,
+     "endSec": 58.138
     },
     {
      "text": "so",
-     "startSec": 57.323,
-     "endSec": 57.603
+     "startSec": 58.558,
+     "endSec": 58.838
     },
     {
      "text": "six",
-     "startSec": 57.603,
-     "endSec": 57.836
+     "startSec": 58.838,
+     "endSec": 59.071
     },
     {
      "text": "thirty",
-     "startSec": 57.836,
-     "endSec": 58.303
+     "startSec": 59.071,
+     "endSec": 59.538
     },
     {
      "text": "is",
-     "startSec": 58.303,
-     "endSec": 58.503
+     "startSec": 59.538,
+     "endSec": 59.738
     },
     {
      "text": "fine.",
-     "startSec": 58.503,
-     "endSec": 58.743
+     "startSec": 59.738,
+     "endSec": 59.978
     }
    ],
    "linking": [
@@ -1304,102 +1319,102 @@
   {
    "index": 11,
    "speaker": "male",
-   "startSec": 60.172,
-   "endSec": 64.689,
+   "startSec": 61.407,
+   "endSec": 65.924,
    "text": "Great. See you at six thirty! I'm looking forward to the movie and the ramen.",
    "translationJa": "了解。6 時半にね！映画もラーメンも楽しみだな。",
    "chunks": [
     {
      "text": "Great.",
-     "startSec": 60.172,
-     "endSec": 60.432
+     "startSec": 61.407,
+     "endSec": 61.667
     },
     {
      "text": "See you at six thirty!",
-     "startSec": 60.832,
-     "endSec": 61.872
+     "startSec": 62.067,
+     "endSec": 63.107
     },
     {
      "text": "I'm looking forward to the movie and the ramen.",
-     "startSec": 62.292,
-     "endSec": 64.272
+     "startSec": 63.527,
+     "endSec": 65.507
     }
    ],
    "words": [
     {
      "text": "Great.",
-     "startSec": 60.172,
-     "endSec": 60.432
+     "startSec": 61.407,
+     "endSec": 61.667
     },
     {
      "text": "See",
-     "startSec": 60.832,
-     "endSec": 61.012
+     "startSec": 62.067,
+     "endSec": 62.247
     },
     {
      "text": "you",
-     "startSec": 61.012,
-     "endSec": 61.172
+     "startSec": 62.247,
+     "endSec": 62.407
     },
     {
      "text": "at",
-     "startSec": 61.172,
-     "endSec": 61.272
+     "startSec": 62.407,
+     "endSec": 62.507
     },
     {
      "text": "six",
-     "startSec": 61.272,
-     "endSec": 61.452
+     "startSec": 62.507,
+     "endSec": 62.687
     },
     {
      "text": "thirty!",
-     "startSec": 61.452,
-     "endSec": 61.872
+     "startSec": 62.687,
+     "endSec": 63.107
     },
     {
      "text": "I'm",
-     "startSec": 62.292,
-     "endSec": 62.492
+     "startSec": 63.527,
+     "endSec": 63.727
     },
     {
      "text": "looking",
-     "startSec": 62.492,
-     "endSec": 62.672
+     "startSec": 63.727,
+     "endSec": 63.907
     },
     {
      "text": "forward",
-     "startSec": 62.672,
-     "endSec": 63.072
+     "startSec": 63.907,
+     "endSec": 64.307
     },
     {
      "text": "to",
-     "startSec": 63.072,
-     "endSec": 63.272
+     "startSec": 64.307,
+     "endSec": 64.507
     },
     {
      "text": "the",
-     "startSec": 63.272,
-     "endSec": 63.372
+     "startSec": 64.507,
+     "endSec": 64.607
     },
     {
      "text": "movie",
-     "startSec": 63.372,
-     "endSec": 63.612
+     "startSec": 64.607,
+     "endSec": 64.847
     },
     {
      "text": "and",
-     "startSec": 63.612,
-     "endSec": 63.832
+     "startSec": 64.847,
+     "endSec": 65.067
     },
     {
      "text": "the",
-     "startSec": 63.832,
-     "endSec": 63.912
+     "startSec": 65.067,
+     "endSec": 65.147
     },
     {
      "text": "ramen.",
-     "startSec": 63.912,
-     "endSec": 64.272
+     "startSec": 65.147,
+     "endSec": 65.507
     }
    ],
    "linking": [

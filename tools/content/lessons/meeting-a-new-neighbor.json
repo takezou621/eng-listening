@@ -14,7 +14,7 @@
    "index": 1,
    "speaker": "male",
    "text": "Hi, I'm Daniel. We just moved into the apartment next to yours, on the fourth floor.",
-   "translationJa": "こんにちは、ダニエルです。あなたのお隣のアパートに越してきたところで、4階に住んでいます。",
+   "translationJa": "こんにちは、ダニエルです。お宅の隣の部屋に越してきたばかりで、4階に住んでいます。",
    "chunks": [
     "Hi, I'm Daniel.",
     "We just moved into the apartment",
@@ -23,9 +23,9 @@
    "linking": [
     {
      "span": "moved into",
-     "type": "flapping",
-     "ipa": "/ˈmuːvɾɪntu/",
-     "noteJa": "moved の語尾の /d/ が母音に挟まれて弾音 /ɾ/ に変わり、「ムーブド イントゥ」ではなく「ムーヴリントゥ」のように聞こえます。"
+     "type": "linking",
+     "ipa": "/ˈmuːvd‿ˈɪntu/",
+     "noteJa": "moved の語尾の /d/ が次の into の母音につながって、「ムーブド イントゥ」が「ムーヴディントゥ」のように一息で聞こえます。"
     }
    ]
   },
@@ -43,7 +43,7 @@
     {
      "span": "meet you,",
      "type": "palatalization",
-     "ipa": "/ˈmiːtʃə/",
+     "ipa": "/ˈmiːtʃuː/",
      "noteJa": "meet の語尾の /t/ が you の /j/ と結びついて /tʃ/ に変わり、「ミート ユー」ではなく「ミーチュー」のように聞こえます。"
     },
     {
@@ -113,12 +113,13 @@
   {
    "index": 6,
    "speaker": "female",
-   "text": "I see. My husband also takes the train to work, and he leaves the house at about seven thirty.",
-   "translationJa": "そうなんですね。うちの主人も電車で通勤していて、7時半ごろに家を出りますよ。",
+   "text": "I see. My husband also takes the train to work, and he leaves the house at about seven thirty. Do you take the train too?",
+   "translationJa": "そうなんですね。うちの主人も電車で通勤していて、7時半ごろに家を出ますよ。ダニエルさんも電車で通っているんですか？",
    "chunks": [
     "I see.",
     "My husband also takes the train to work,",
-    "and he leaves the house at about seven thirty."
+    "and he leaves the house at about seven thirty.",
+    "Do you take the train too?"
    ],
    "linking": [
     {
@@ -143,7 +144,7 @@
     {
      "span": "forty",
      "type": "flapping",
-     "ipa": "/ˈfɔːɾi/",
+     "ipa": "/ˈfɔːrɾi/",
      "noteJa": "forty の中央の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、「フォーティ」ではなく「フォーディ」のように聞こえます。"
     },
     {
