@@ -1,0 +1,1254 @@
+{
+ "id": "meeting-a-new-neighbor",
+ "title": "Meeting a New Neighbor",
+ "titleJa": "隣に越してきた人と挨拶する",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "neighbor",
+ "audio": "audio.m4a",
+ "durationSec": 61.073,
+ "speakerNames": {
+  "female": "Emily",
+  "male": "Daniel"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-11T15:18:52Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "male",
+   "startSec": 0.0,
+   "endSec": 5.485,
+   "text": "Hi, I'm Daniel. We just moved into the apartment next to yours, on the fourth floor.",
+   "translationJa": "こんにちは、ダニエルです。お宅の隣の部屋に越してきたばかりで、4階に住んでいます。",
+   "chunks": [
+    {
+     "text": "Hi, I'm Daniel.",
+     "startSec": 0.0,
+     "endSec": 0.96
+    },
+    {
+     "text": "We just moved into the apartment",
+     "startSec": 1.42,
+     "endSec": 2.66
+    },
+    {
+     "text": "next to yours, on the fourth floor.",
+     "startSec": 2.66,
+     "endSec": 4.64
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi,",
+     "startSec": 0.0,
+     "endSec": 0.28
+    },
+    {
+     "text": "I'm",
+     "startSec": 0.52,
+     "endSec": 0.66
+    },
+    {
+     "text": "Daniel.",
+     "startSec": 0.66,
+     "endSec": 0.96
+    },
+    {
+     "text": "We",
+     "startSec": 1.42,
+     "endSec": 1.5
+    },
+    {
+     "text": "just",
+     "startSec": 1.5,
+     "endSec": 1.66
+    },
+    {
+     "text": "moved",
+     "startSec": 1.66,
+     "endSec": 1.96
+    },
+    {
+     "text": "into",
+     "startSec": 1.96,
+     "endSec": 2.16
+    },
+    {
+     "text": "the",
+     "startSec": 2.16,
+     "endSec": 2.36
+    },
+    {
+     "text": "apartment",
+     "startSec": 2.36,
+     "endSec": 2.66
+    },
+    {
+     "text": "next",
+     "startSec": 2.66,
+     "endSec": 3.06
+    },
+    {
+     "text": "to",
+     "startSec": 3.06,
+     "endSec": 3.28
+    },
+    {
+     "text": "yours,",
+     "startSec": 3.28,
+     "endSec": 3.56
+    },
+    {
+     "text": "on",
+     "startSec": 3.56,
+     "endSec": 3.96
+    },
+    {
+     "text": "the",
+     "startSec": 3.96,
+     "endSec": 4.04
+    },
+    {
+     "text": "fourth",
+     "startSec": 4.04,
+     "endSec": 4.24
+    },
+    {
+     "text": "floor.",
+     "startSec": 4.24,
+     "endSec": 4.64
+    }
+   ],
+   "linking": [
+    {
+     "span": "moved into",
+     "type": "linking",
+     "ipa": "/ˈmuːvd‿ˈɪntu/",
+     "noteJa": "moved の語尾の /d/ が次の into の母音につながって、「ムーブド イントゥ」が「ムーヴディントゥ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "female",
+   "startSec": 5.985,
+   "endSec": 11.482,
+   "text": "Nice to meet you, Daniel! I'm Emily, and I live in 4B with my daughter.",
+   "translationJa": "はじめまして、ダニエルさん！エミリーです。娘と一緒に4B号室に住んでいます。",
+   "chunks": [
+    {
+     "text": "Nice to meet you, Daniel!",
+     "startSec": 5.985,
+     "endSec": 7.305
+    },
+    {
+     "text": "I'm Emily,",
+     "startSec": 7.905,
+     "endSec": 8.445
+    },
+    {
+     "text": "and I live in 4B with my daughter.",
+     "startSec": 8.885,
+     "endSec": 10.545
+    }
+   ],
+   "words": [
+    {
+     "text": "Nice",
+     "startSec": 5.985,
+     "endSec": 6.165
+    },
+    {
+     "text": "to",
+     "startSec": 6.165,
+     "endSec": 6.385
+    },
+    {
+     "text": "meet",
+     "startSec": 6.385,
+     "endSec": 6.525
+    },
+    {
+     "text": "you,",
+     "startSec": 6.525,
+     "endSec": 6.825
+    },
+    {
+     "text": "Daniel!",
+     "startSec": 7.065,
+     "endSec": 7.305
+    },
+    {
+     "text": "I'm",
+     "startSec": 7.905,
+     "endSec": 8.165
+    },
+    {
+     "text": "Emily,",
+     "startSec": 8.165,
+     "endSec": 8.445
+    },
+    {
+     "text": "and",
+     "startSec": 8.885,
+     "endSec": 9.005
+    },
+    {
+     "text": "I",
+     "startSec": 9.005,
+     "endSec": 9.125
+    },
+    {
+     "text": "live",
+     "startSec": 9.125,
+     "endSec": 9.325
+    },
+    {
+     "text": "in",
+     "startSec": 9.325,
+     "endSec": 9.465
+    },
+    {
+     "text": "4B",
+     "startSec": 9.465,
+     "endSec": 9.925
+    },
+    {
+     "text": "with",
+     "startSec": 9.925,
+     "endSec": 10.125
+    },
+    {
+     "text": "my",
+     "startSec": 10.125,
+     "endSec": 10.265
+    },
+    {
+     "text": "daughter.",
+     "startSec": 10.265,
+     "endSec": 10.545
+    }
+   ],
+   "linking": [
+    {
+     "span": "meet you,",
+     "type": "palatalization",
+     "ipa": "/ˈmiːtʃuː/",
+     "noteJa": "meet の語尾の /t/ が you の /j/ と結びついて /tʃ/ に変わり、「ミート ユー」ではなく「ミーチュー」のように聞こえます。"
+    },
+    {
+     "span": "daughter.",
+     "type": "flapping",
+     "ipa": "/ˈdɔːɾər/",
+     "noteJa": "daughter の中央の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、「ドーター」ではなく「ドーラー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "startSec": 11.982,
+   "endSec": 17.19,
+   "text": "We came from Osaka for my wife's new job. She started working at a hospital this April.",
+   "translationJa": "妻の新しい仕事のために大阪から来ました。彼女は今年の4月から病院で働き始めたんです。",
+   "chunks": [
+    {
+     "text": "We came from Osaka",
+     "startSec": 11.982,
+     "endSec": 12.802
+    },
+    {
+     "text": "for my wife's new job.",
+     "startSec": 12.802,
+     "endSec": 14.102
+    },
+    {
+     "text": "She started working at a hospital this April.",
+     "startSec": 14.602,
+     "endSec": 16.642
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 11.982,
+     "endSec": 12.062
+    },
+    {
+     "text": "came",
+     "startSec": 12.062,
+     "endSec": 12.262
+    },
+    {
+     "text": "from",
+     "startSec": 12.262,
+     "endSec": 12.442
+    },
+    {
+     "text": "Osaka",
+     "startSec": 12.442,
+     "endSec": 12.802
+    },
+    {
+     "text": "for",
+     "startSec": 12.802,
+     "endSec": 13.162
+    },
+    {
+     "text": "my",
+     "startSec": 13.162,
+     "endSec": 13.282
+    },
+    {
+     "text": "wife's",
+     "startSec": 13.282,
+     "endSec": 13.622
+    },
+    {
+     "text": "new",
+     "startSec": 13.622,
+     "endSec": 13.742
+    },
+    {
+     "text": "job.",
+     "startSec": 13.742,
+     "endSec": 14.102
+    },
+    {
+     "text": "She",
+     "startSec": 14.602,
+     "endSec": 14.742
+    },
+    {
+     "text": "started",
+     "startSec": 14.742,
+     "endSec": 14.982
+    },
+    {
+     "text": "working",
+     "startSec": 14.982,
+     "endSec": 15.322
+    },
+    {
+     "text": "at",
+     "startSec": 15.322,
+     "endSec": 15.542
+    },
+    {
+     "text": "a",
+     "startSec": 15.542,
+     "endSec": 15.622
+    },
+    {
+     "text": "hospital",
+     "startSec": 15.622,
+     "endSec": 15.902
+    },
+    {
+     "text": "this",
+     "startSec": 15.902,
+     "endSec": 16.302
+    },
+    {
+     "text": "April.",
+     "startSec": 16.302,
+     "endSec": 16.642
+    }
+   ],
+   "linking": [
+    {
+     "span": "for my",
+     "type": "weak-form",
+     "ipa": "/fər maɪ/",
+     "noteJa": "for が弱形になって /fɔːr/ から /fər/ に弱り、「フォー マイ」ではなく「ファー マイ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "startSec": 17.69,
+   "endSec": 23.863,
+   "text": "Oh, welcome to the building! There is a good bakery and a small supermarket near the station.",
+   "translationJa": "まあ、この建物にようこそ！駅の近くにいいパン屋と小さなスーパーがありますよ。",
+   "chunks": [
+    {
+     "text": "Oh, welcome to the building!",
+     "startSec": 17.69,
+     "endSec": 19.19
+    },
+    {
+     "text": "There is a good bakery",
+     "startSec": 19.77,
+     "endSec": 20.69
+    },
+    {
+     "text": "and a small supermarket near the station.",
+     "startSec": 20.69,
+     "endSec": 22.85
+    }
+   ],
+   "words": [
+    {
+     "text": "Oh,",
+     "startSec": 17.69,
+     "endSec": 17.87
+    },
+    {
+     "text": "welcome",
+     "startSec": 18.19,
+     "endSec": 18.43
+    },
+    {
+     "text": "to",
+     "startSec": 18.43,
+     "endSec": 18.77
+    },
+    {
+     "text": "the",
+     "startSec": 18.77,
+     "endSec": 18.87
+    },
+    {
+     "text": "building!",
+     "startSec": 18.87,
+     "endSec": 19.19
+    },
+    {
+     "text": "There",
+     "startSec": 19.77,
+     "endSec": 19.89
+    },
+    {
+     "text": "is",
+     "startSec": 19.89,
+     "endSec": 20.01
+    },
+    {
+     "text": "a",
+     "startSec": 20.01,
+     "endSec": 20.13
+    },
+    {
+     "text": "good",
+     "startSec": 20.13,
+     "endSec": 20.31
+    },
+    {
+     "text": "bakery",
+     "startSec": 20.31,
+     "endSec": 20.69
+    },
+    {
+     "text": "and",
+     "startSec": 20.69,
+     "endSec": 21.07
+    },
+    {
+     "text": "a",
+     "startSec": 21.07,
+     "endSec": 21.17
+    },
+    {
+     "text": "small",
+     "startSec": 21.17,
+     "endSec": 21.41
+    },
+    {
+     "text": "supermarket",
+     "startSec": 21.41,
+     "endSec": 21.87
+    },
+    {
+     "text": "near",
+     "startSec": 21.87,
+     "endSec": 22.35
+    },
+    {
+     "text": "the",
+     "startSec": 22.35,
+     "endSec": 22.53
+    },
+    {
+     "text": "station.",
+     "startSec": 22.53,
+     "endSec": 22.85
+    }
+   ],
+   "linking": [
+    {
+     "span": "There is",
+     "type": "linking",
+     "ipa": "/ðɛr‿ɪz/",
+     "noteJa": "There の語尾の /r/ が次の is の母音につながって、「ゼア イズ」が「ゼアリズ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "startSec": 24.363,
+   "endSec": 28.488,
+   "text": "That's handy, because I work at a computer company close to the station.",
+   "translationJa": "それは助かりますね。駅に近いコンピューターの会社で働いているので。",
+   "chunks": [
+    {
+     "text": "That's handy, because I work at a computer company",
+     "startSec": 24.363,
+     "endSec": 26.583
+    },
+    {
+     "text": "close to the station.",
+     "startSec": 26.583,
+     "endSec": 27.563
+    }
+   ],
+   "words": [
+    {
+     "text": "That's",
+     "startSec": 24.363,
+     "endSec": 24.603
+    },
+    {
+     "text": "handy,",
+     "startSec": 24.603,
+     "endSec": 24.803
+    },
+    {
+     "text": "because",
+     "startSec": 25.143,
+     "endSec": 25.303
+    },
+    {
+     "text": "I",
+     "startSec": 25.303,
+     "endSec": 25.423
+    },
+    {
+     "text": "work",
+     "startSec": 25.423,
+     "endSec": 25.603
+    },
+    {
+     "text": "at",
+     "startSec": 25.603,
+     "endSec": 25.743
+    },
+    {
+     "text": "a",
+     "startSec": 25.743,
+     "endSec": 25.823
+    },
+    {
+     "text": "computer",
+     "startSec": 25.823,
+     "endSec": 26.123
+    },
+    {
+     "text": "company",
+     "startSec": 26.123,
+     "endSec": 26.583
+    },
+    {
+     "text": "close",
+     "startSec": 26.583,
+     "endSec": 26.903
+    },
+    {
+     "text": "to",
+     "startSec": 26.903,
+     "endSec": 27.143
+    },
+    {
+     "text": "the",
+     "startSec": 27.143,
+     "endSec": 27.223
+    },
+    {
+     "text": "station.",
+     "startSec": 27.223,
+     "endSec": 27.563
+    }
+   ],
+   "linking": [
+    {
+     "span": "computer",
+     "type": "flapping",
+     "ipa": "/kəmˈpjuːɾər/",
+     "noteJa": "computer の中央の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、「コンピューター」ではなく「コンピューラー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "startSec": 28.988,
+   "endSec": 36.959,
+   "text": "I see. My husband takes the train to work, too, and he leaves the house at about seven thirty. Do you take the train too?",
+   "translationJa": "そうなんですね。うちの主人も電車で通勤していて、7時半ごろに家を出ますよ。ダニエルさんも電車で通っているんですか？",
+   "chunks": [
+    {
+     "text": "I see.",
+     "startSec": 28.988,
+     "endSec": 29.408
+    },
+    {
+     "text": "My husband takes the train to work, too,",
+     "startSec": 29.748,
+     "endSec": 32.028
+    },
+    {
+     "text": "and he leaves the house at about seven thirty.",
+     "startSec": 32.368,
+     "endSec": 34.528
+    },
+    {
+     "text": "Do you take the train too?",
+     "startSec": 35.008,
+     "endSec": 36.428
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 28.988,
+     "endSec": 29.088
+    },
+    {
+     "text": "see.",
+     "startSec": 29.088,
+     "endSec": 29.408
+    },
+    {
+     "text": "My",
+     "startSec": 29.748,
+     "endSec": 29.928
+    },
+    {
+     "text": "husband",
+     "startSec": 29.928,
+     "endSec": 30.288
+    },
+    {
+     "text": "takes",
+     "startSec": 30.288,
+     "endSec": 30.608
+    },
+    {
+     "text": "the",
+     "startSec": 30.608,
+     "endSec": 30.828
+    },
+    {
+     "text": "train",
+     "startSec": 30.828,
+     "endSec": 30.988
+    },
+    {
+     "text": "to",
+     "startSec": 30.988,
+     "endSec": 31.208
+    },
+    {
+     "text": "work,",
+     "startSec": 31.208,
+     "endSec": 31.428
+    },
+    {
+     "text": "too,",
+     "startSec": 31.768,
+     "endSec": 32.028
+    },
+    {
+     "text": "and",
+     "startSec": 32.368,
+     "endSec": 32.548
+    },
+    {
+     "text": "he",
+     "startSec": 32.548,
+     "endSec": 32.668
+    },
+    {
+     "text": "leaves",
+     "startSec": 32.668,
+     "endSec": 32.888
+    },
+    {
+     "text": "the",
+     "startSec": 32.888,
+     "endSec": 33.128
+    },
+    {
+     "text": "house",
+     "startSec": 33.128,
+     "endSec": 33.328
+    },
+    {
+     "text": "at",
+     "startSec": 33.328,
+     "endSec": 33.528
+    },
+    {
+     "text": "about",
+     "startSec": 33.528,
+     "endSec": 33.708
+    },
+    {
+     "text": "seven",
+     "startSec": 33.708,
+     "endSec": 34.05
+    },
+    {
+     "text": "thirty.",
+     "startSec": 34.05,
+     "endSec": 34.528
+    },
+    {
+     "text": "Do",
+     "startSec": 35.008,
+     "endSec": 35.448
+    },
+    {
+     "text": "you",
+     "startSec": 35.448,
+     "endSec": 35.528
+    },
+    {
+     "text": "take",
+     "startSec": 35.528,
+     "endSec": 35.728
+    },
+    {
+     "text": "the",
+     "startSec": 35.728,
+     "endSec": 35.908
+    },
+    {
+     "text": "train",
+     "startSec": 35.908,
+     "endSec": 36.108
+    },
+    {
+     "text": "too?",
+     "startSec": 36.108,
+     "endSec": 36.428
+    }
+   ],
+   "linking": [
+    {
+     "span": "to work,",
+     "type": "weak-form",
+     "ipa": "/tə ˈwɜːrk/",
+     "noteJa": "to が弱形になって /tuː/ から /tə/ に弱り、「トゥ ワーク」ではなく「タ ワーク」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "startSec": 37.459,
+   "endSec": 42.891,
+   "text": "Yes, I go by train. It takes about forty minutes to my office in the city center.",
+   "translationJa": "ええ、電車です。市中心部にあるオフィスまで40分くらいかかります。",
+   "chunks": [
+    {
+     "text": "Yes, I go by train.",
+     "startSec": 37.459,
+     "endSec": 38.619
+    },
+    {
+     "text": "It takes about forty minutes",
+     "startSec": 39.179,
+     "endSec": 40.419
+    },
+    {
+     "text": "to my office in the city center.",
+     "startSec": 40.419,
+     "endSec": 41.979
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 37.459,
+     "endSec": 37.659
+    },
+    {
+     "text": "I",
+     "startSec": 37.959,
+     "endSec": 38.059
+    },
+    {
+     "text": "go",
+     "startSec": 38.059,
+     "endSec": 38.199
+    },
+    {
+     "text": "by",
+     "startSec": 38.199,
+     "endSec": 38.339
+    },
+    {
+     "text": "train.",
+     "startSec": 38.339,
+     "endSec": 38.619
+    },
+    {
+     "text": "It",
+     "startSec": 39.179,
+     "endSec": 39.279
+    },
+    {
+     "text": "takes",
+     "startSec": 39.279,
+     "endSec": 39.459
+    },
+    {
+     "text": "about",
+     "startSec": 39.459,
+     "endSec": 39.739
+    },
+    {
+     "text": "forty",
+     "startSec": 39.739,
+     "endSec": 40.099
+    },
+    {
+     "text": "minutes",
+     "startSec": 40.099,
+     "endSec": 40.419
+    },
+    {
+     "text": "to",
+     "startSec": 40.419,
+     "endSec": 40.659
+    },
+    {
+     "text": "my",
+     "startSec": 40.659,
+     "endSec": 40.759
+    },
+    {
+     "text": "office",
+     "startSec": 40.759,
+     "endSec": 41.079
+    },
+    {
+     "text": "in",
+     "startSec": 41.079,
+     "endSec": 41.319
+    },
+    {
+     "text": "the",
+     "startSec": 41.319,
+     "endSec": 41.419
+    },
+    {
+     "text": "city",
+     "startSec": 41.419,
+     "endSec": 41.619
+    },
+    {
+     "text": "center.",
+     "startSec": 41.619,
+     "endSec": 41.979
+    }
+   ],
+   "linking": [
+    {
+     "span": "forty",
+     "type": "flapping",
+     "ipa": "/ˈfɔːrɾi/",
+     "noteJa": "forty の中央の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、「フォーティ」ではなく「フォーディ」のように聞こえます。"
+    },
+    {
+     "span": "takes about",
+     "type": "linking",
+     "ipa": "/teɪks‿əˈbaʊt/",
+     "noteJa": "takes の語尾の /s/ が次の about の母音につながって、「テイクス アバウト」が「テイクサバウト」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "startSec": 43.391,
+   "endSec": 48.844,
+   "text": "By the way, we're getting together for a small party on Saturday. Can your family come?",
+   "translationJa": "ところで、土曜日に小さなパーティーをする予定なんです。ご家族も来られますか？",
+   "chunks": [
+    {
+     "text": "By the way,",
+     "startSec": 43.391,
+     "endSec": 43.871
+    },
+    {
+     "text": "we're getting together for a small party",
+     "startSec": 44.151,
+     "endSec": 45.871
+    },
+    {
+     "text": "on Saturday.",
+     "startSec": 45.871,
+     "endSec": 46.611
+    },
+    {
+     "text": "Can your family come?",
+     "startSec": 47.211,
+     "endSec": 48.431
+    }
+   ],
+   "words": [
+    {
+     "text": "By",
+     "startSec": 43.391,
+     "endSec": 43.511
+    },
+    {
+     "text": "the",
+     "startSec": 43.511,
+     "endSec": 43.631
+    },
+    {
+     "text": "way,",
+     "startSec": 43.631,
+     "endSec": 43.871
+    },
+    {
+     "text": "we're",
+     "startSec": 44.151,
+     "endSec": 44.331
+    },
+    {
+     "text": "getting",
+     "startSec": 44.331,
+     "endSec": 44.531
+    },
+    {
+     "text": "together",
+     "startSec": 44.531,
+     "endSec": 44.831
+    },
+    {
+     "text": "for",
+     "startSec": 44.831,
+     "endSec": 45.171
+    },
+    {
+     "text": "a",
+     "startSec": 45.171,
+     "endSec": 45.291
+    },
+    {
+     "text": "small",
+     "startSec": 45.291,
+     "endSec": 45.491
+    },
+    {
+     "text": "party",
+     "startSec": 45.491,
+     "endSec": 45.871
+    },
+    {
+     "text": "on",
+     "startSec": 45.871,
+     "endSec": 46.151
+    },
+    {
+     "text": "Saturday.",
+     "startSec": 46.151,
+     "endSec": 46.611
+    },
+    {
+     "text": "Can",
+     "startSec": 47.211,
+     "endSec": 47.671
+    },
+    {
+     "text": "your",
+     "startSec": 47.671,
+     "endSec": 47.791
+    },
+    {
+     "text": "family",
+     "startSec": 47.791,
+     "endSec": 48.131
+    },
+    {
+     "text": "come?",
+     "startSec": 48.131,
+     "endSec": 48.431
+    }
+   ],
+   "linking": [
+    {
+     "span": "getting",
+     "type": "flapping",
+     "ipa": "/ˈɡɛɾɪŋ/",
+     "noteJa": "getting の中央の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、「ゲッティング」ではなく「ゲリング」のように聞こえます。"
+    },
+    {
+     "span": "Saturday.",
+     "type": "flapping",
+     "ipa": "/ˈsæɾərdeɪ/",
+     "noteJa": "Saturday の最初の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、「サタデー」ではなく「サラデー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "startSec": 49.344,
+   "endSec": 54.625,
+   "text": "Thank you! Our kids are already excited about the party, and my wife loves bakeries.",
+   "translationJa": "ありがとう！子どもたちはそのパーティーをもう楽しみにしていて、妻はパン屋さんが大好きなんです。",
+   "chunks": [
+    {
+     "text": "Thank you!",
+     "startSec": 49.344,
+     "endSec": 49.724
+    },
+    {
+     "text": "Our kids are already excited about the party,",
+     "startSec": 50.024,
+     "endSec": 52.084
+    },
+    {
+     "text": "and my wife loves bakeries.",
+     "startSec": 52.084,
+     "endSec": 53.784
+    }
+   ],
+   "words": [
+    {
+     "text": "Thank",
+     "startSec": 49.344,
+     "endSec": 49.484
+    },
+    {
+     "text": "you!",
+     "startSec": 49.484,
+     "endSec": 49.724
+    },
+    {
+     "text": "Our",
+     "startSec": 50.024,
+     "endSec": 50.144
+    },
+    {
+     "text": "kids",
+     "startSec": 50.144,
+     "endSec": 50.384
+    },
+    {
+     "text": "are",
+     "startSec": 50.384,
+     "endSec": 50.544
+    },
+    {
+     "text": "already",
+     "startSec": 50.544,
+     "endSec": 50.824
+    },
+    {
+     "text": "excited",
+     "startSec": 50.824,
+     "endSec": 51.224
+    },
+    {
+     "text": "about",
+     "startSec": 51.224,
+     "endSec": 51.604
+    },
+    {
+     "text": "the",
+     "startSec": 51.604,
+     "endSec": 51.764
+    },
+    {
+     "text": "party,",
+     "startSec": 51.764,
+     "endSec": 52.084
+    },
+    {
+     "text": "and",
+     "startSec": 52.084,
+     "endSec": 52.504
+    },
+    {
+     "text": "my",
+     "startSec": 52.504,
+     "endSec": 52.604
+    },
+    {
+     "text": "wife",
+     "startSec": 52.604,
+     "endSec": 52.864
+    },
+    {
+     "text": "loves",
+     "startSec": 52.864,
+     "endSec": 53.124
+    },
+    {
+     "text": "bakeries.",
+     "startSec": 53.124,
+     "endSec": 53.784
+    }
+   ],
+   "linking": [
+    {
+     "span": "already",
+     "type": "flapping",
+     "ipa": "/ɔːlˈrɛɾi/",
+     "noteJa": "already の後半の /d/ が母音に挟まれて弾音 /ɾ/ に変わり、「オールレディ」ではなく「オールレリ」のように聞こえます。"
+    },
+    {
+     "span": "excited",
+     "type": "flapping",
+     "ipa": "/ɪkˈsaɪɾɪd/",
+     "noteJa": "excited の中央の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、「エキサイテッド」ではなく「エキサイリッド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "startSec": 55.125,
+   "endSec": 61.073,
+   "text": "Wonderful! If you need any help with the neighborhood, just knock on our door. See you later!",
+   "translationJa": "いいですね！この辺りで何か手伝いが必要になったら、うちのドアをノックしてくださいね。それじゃ、また！",
+   "chunks": [
+    {
+     "text": "Wonderful!",
+     "startSec": 55.125,
+     "endSec": 55.505
+    },
+    {
+     "text": "If you need any help with the neighborhood,",
+     "startSec": 55.945,
+     "endSec": 57.545
+    },
+    {
+     "text": "just knock on our door.",
+     "startSec": 58.005,
+     "endSec": 59.025
+    },
+    {
+     "text": "See you later!",
+     "startSec": 59.845,
+     "endSec": 60.625
+    }
+   ],
+   "words": [
+    {
+     "text": "Wonderful!",
+     "startSec": 55.125,
+     "endSec": 55.505
+    },
+    {
+     "text": "If",
+     "startSec": 55.945,
+     "endSec": 56.125
+    },
+    {
+     "text": "you",
+     "startSec": 56.125,
+     "endSec": 56.265
+    },
+    {
+     "text": "need",
+     "startSec": 56.265,
+     "endSec": 56.425
+    },
+    {
+     "text": "any",
+     "startSec": 56.425,
+     "endSec": 56.605
+    },
+    {
+     "text": "help",
+     "startSec": 56.605,
+     "endSec": 56.865
+    },
+    {
+     "text": "with",
+     "startSec": 56.865,
+     "endSec": 57.065
+    },
+    {
+     "text": "the",
+     "startSec": 57.065,
+     "endSec": 57.205
+    },
+    {
+     "text": "neighborhood,",
+     "startSec": 57.205,
+     "endSec": 57.545
+    },
+    {
+     "text": "just",
+     "startSec": 58.005,
+     "endSec": 58.145
+    },
+    {
+     "text": "knock",
+     "startSec": 58.145,
+     "endSec": 58.405
+    },
+    {
+     "text": "on",
+     "startSec": 58.405,
+     "endSec": 58.665
+    },
+    {
+     "text": "our",
+     "startSec": 58.665,
+     "endSec": 58.805
+    },
+    {
+     "text": "door.",
+     "startSec": 58.805,
+     "endSec": 59.025
+    },
+    {
+     "text": "See",
+     "startSec": 59.845,
+     "endSec": 60.145
+    },
+    {
+     "text": "you",
+     "startSec": 60.145,
+     "endSec": 60.325
+    },
+    {
+     "text": "later!",
+     "startSec": 60.325,
+     "endSec": 60.625
+    }
+   ],
+   "linking": [
+    {
+     "span": "need any",
+     "type": "linking",
+     "ipa": "/niːd‿ɛni/",
+     "noteJa": "need の語尾の /d/ が次の any の母音につながって、「ニード エニー」が「ニーダニー」のように一息で聞こえます。"
+    },
+    {
+     "span": "later!",
+     "type": "flapping",
+     "ipa": "/ˈleɪɾər/",
+     "noteJa": "later の中央の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、「レイター」ではなく「レイラー」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}
