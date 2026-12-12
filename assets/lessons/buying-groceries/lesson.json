@@ -1,0 +1,1080 @@
+{
+ "id": "buying-groceries",
+ "title": "Shopping for Groceries",
+ "titleJa": "スーパーで食料品を買う",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "grocery",
+ "audio": "audio.m4a",
+ "durationSec": 49.144,
+ "speakerNames": {
+  "female": "Sophie",
+  "male": "Kevin"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-12T05:35:48Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "female",
+   "startSec": 0.0,
+   "endSec": 4.667,
+   "text": "Kevin, we are out of milk and eggs, so I wrote a list on my phone.",
+   "translationJa": "ケビン、牛乳と卵が切れてたから、スマホに買い物リストを書いたの。",
+   "chunks": [
+    {
+     "text": "Kevin,",
+     "startSec": 0.0,
+     "endSec": 0.28
+    },
+    {
+     "text": "we are out of milk and eggs,",
+     "startSec": 0.62,
+     "endSec": 1.98
+    },
+    {
+     "text": "so I wrote a list on my phone.",
+     "startSec": 2.32,
+     "endSec": 3.78
+    }
+   ],
+   "words": [
+    {
+     "text": "Kevin,",
+     "startSec": 0.0,
+     "endSec": 0.28
+    },
+    {
+     "text": "we",
+     "startSec": 0.62,
+     "endSec": 0.8
+    },
+    {
+     "text": "are",
+     "startSec": 0.8,
+     "endSec": 0.9
+    },
+    {
+     "text": "out",
+     "startSec": 0.9,
+     "endSec": 1.12
+    },
+    {
+     "text": "of",
+     "startSec": 1.12,
+     "endSec": 1.22
+    },
+    {
+     "text": "milk",
+     "startSec": 1.22,
+     "endSec": 1.42
+    },
+    {
+     "text": "and",
+     "startSec": 1.42,
+     "endSec": 1.66
+    },
+    {
+     "text": "eggs,",
+     "startSec": 1.66,
+     "endSec": 1.98
+    },
+    {
+     "text": "so",
+     "startSec": 2.32,
+     "endSec": 2.5
+    },
+    {
+     "text": "I",
+     "startSec": 2.5,
+     "endSec": 2.64
+    },
+    {
+     "text": "wrote",
+     "startSec": 2.64,
+     "endSec": 2.8
+    },
+    {
+     "text": "a",
+     "startSec": 2.8,
+     "endSec": 2.92
+    },
+    {
+     "text": "list",
+     "startSec": 2.92,
+     "endSec": 3.12
+    },
+    {
+     "text": "on",
+     "startSec": 3.12,
+     "endSec": 3.34
+    },
+    {
+     "text": "my",
+     "startSec": 3.34,
+     "endSec": 3.48
+    },
+    {
+     "text": "phone.",
+     "startSec": 3.48,
+     "endSec": 3.78
+    }
+   ],
+   "linking": [
+    {
+     "span": "we are",
+     "type": "intrusion",
+     "ipa": "/wiː‿j‿ɑr/",
+     "noteJa": "we の母音 /iː/ から are の母音へ移る際に /j/ が挟まり、「ウィー アー」ではなく「ウィーヤー」のようにつながります。"
+    },
+    {
+     "span": "so I",
+     "type": "intrusion",
+     "ipa": "/soʊ‿w‿aɪ/",
+     "noteJa": "so の母音 /oʊ/ の後ろに /w/ が挟まって I につながり、「ソー アイ」ではなく「ソウワイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "male",
+   "startSec": 5.167,
+   "endSec": 9.298,
+   "text": "Good idea. I need two apples and some coffee for breakfast tomorrow.",
+   "translationJa": "いいね。明日の朝食用に、リンゴ2個とコーヒーも必要なんだ。",
+   "chunks": [
+    {
+     "text": "Good idea.",
+     "startSec": 5.167,
+     "endSec": 5.667
+    },
+    {
+     "text": "I need two apples",
+     "startSec": 6.087,
+     "endSec": 6.907
+    },
+    {
+     "text": "and some coffee for breakfast tomorrow.",
+     "startSec": 6.907,
+     "endSec": 8.607
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 5.167,
+     "endSec": 5.307
+    },
+    {
+     "text": "idea.",
+     "startSec": 5.307,
+     "endSec": 5.667
+    },
+    {
+     "text": "I",
+     "startSec": 6.087,
+     "endSec": 6.167
+    },
+    {
+     "text": "need",
+     "startSec": 6.167,
+     "endSec": 6.307
+    },
+    {
+     "text": "two",
+     "startSec": 6.307,
+     "endSec": 6.547
+    },
+    {
+     "text": "apples",
+     "startSec": 6.547,
+     "endSec": 6.907
+    },
+    {
+     "text": "and",
+     "startSec": 6.907,
+     "endSec": 7.167
+    },
+    {
+     "text": "some",
+     "startSec": 7.167,
+     "endSec": 7.287
+    },
+    {
+     "text": "coffee",
+     "startSec": 7.287,
+     "endSec": 7.567
+    },
+    {
+     "text": "for",
+     "startSec": 7.567,
+     "endSec": 7.867
+    },
+    {
+     "text": "breakfast",
+     "startSec": 7.867,
+     "endSec": 8.127
+    },
+    {
+     "text": "tomorrow.",
+     "startSec": 8.127,
+     "endSec": 8.607
+    }
+   ],
+   "linking": [
+    {
+     "span": "two apples",
+     "type": "intrusion",
+     "ipa": "/tuː‿w‿ˈæpəlz/",
+     "noteJa": "two の母音 /uː/ の後ろに /w/ が滑り込んで apples につながり、「トゥー アップルズ」ではなく「トゥワップルズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "startSec": 9.798,
+   "endSec": 15.225,
+   "text": "Okay, and they are having a sale on juice today, so one big bottle is cheap.",
+   "translationJa": "うん、それと今日ジュースがセール中で、大きいボトル1本が安いの。",
+   "chunks": [
+    {
+     "text": "Okay,",
+     "startSec": 9.798,
+     "endSec": 10.098
+    },
+    {
+     "text": "and they are having a sale on juice today,",
+     "startSec": 10.498,
+     "endSec": 12.418
+    },
+    {
+     "text": "so one big bottle is cheap.",
+     "startSec": 12.798,
+     "endSec": 14.278
+    }
+   ],
+   "words": [
+    {
+     "text": "Okay,",
+     "startSec": 9.798,
+     "endSec": 10.098
+    },
+    {
+     "text": "and",
+     "startSec": 10.498,
+     "endSec": 10.678
+    },
+    {
+     "text": "they",
+     "startSec": 10.678,
+     "endSec": 10.818
+    },
+    {
+     "text": "are",
+     "startSec": 10.818,
+     "endSec": 10.918
+    },
+    {
+     "text": "having",
+     "startSec": 10.918,
+     "endSec": 11.158
+    },
+    {
+     "text": "a",
+     "startSec": 11.158,
+     "endSec": 11.298
+    },
+    {
+     "text": "sale",
+     "startSec": 11.298,
+     "endSec": 11.518
+    },
+    {
+     "text": "on",
+     "startSec": 11.518,
+     "endSec": 11.778
+    },
+    {
+     "text": "juice",
+     "startSec": 11.778,
+     "endSec": 11.978
+    },
+    {
+     "text": "today,",
+     "startSec": 11.978,
+     "endSec": 12.418
+    },
+    {
+     "text": "so",
+     "startSec": 12.798,
+     "endSec": 13.018
+    },
+    {
+     "text": "one",
+     "startSec": 13.018,
+     "endSec": 13.278
+    },
+    {
+     "text": "big",
+     "startSec": 13.278,
+     "endSec": 13.458
+    },
+    {
+     "text": "bottle",
+     "startSec": 13.458,
+     "endSec": 13.778
+    },
+    {
+     "text": "is",
+     "startSec": 13.778,
+     "endSec": 14.058
+    },
+    {
+     "text": "cheap.",
+     "startSec": 14.058,
+     "endSec": 14.278
+    }
+   ],
+   "linking": [
+    {
+     "span": "they are",
+     "type": "intrusion",
+     "ipa": "/ðeɪ‿j‿ɑr/",
+     "noteJa": "they の母音 /eɪ/ から are の母音へ移る際に /j/ が挟まり、「デイ アー」ではなく「デイヤー」のようにつながります。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "startSec": 15.725,
+   "endSec": 19.774,
+   "text": "Nice. Do you want to buy any cheese? We can make tacos tonight.",
+   "translationJa": "いいね。チーズも買う?今夜タコスを作れるよ。",
+   "chunks": [
+    {
+     "text": "Nice.",
+     "startSec": 15.725,
+     "endSec": 15.985
+    },
+    {
+     "text": "Do you want to buy any cheese?",
+     "startSec": 16.385,
+     "endSec": 17.465
+    },
+    {
+     "text": "We can make tacos tonight.",
+     "startSec": 18.045,
+     "endSec": 19.245
+    }
+   ],
+   "words": [
+    {
+     "text": "Nice.",
+     "startSec": 15.725,
+     "endSec": 15.985
+    },
+    {
+     "text": "Do",
+     "startSec": 16.385,
+     "endSec": 16.505
+    },
+    {
+     "text": "you",
+     "startSec": 16.505,
+     "endSec": 16.585
+    },
+    {
+     "text": "want",
+     "startSec": 16.585,
+     "endSec": 16.705
+    },
+    {
+     "text": "to",
+     "startSec": 16.705,
+     "endSec": 16.805
+    },
+    {
+     "text": "buy",
+     "startSec": 16.805,
+     "endSec": 16.945
+    },
+    {
+     "text": "any",
+     "startSec": 16.945,
+     "endSec": 17.165
+    },
+    {
+     "text": "cheese?",
+     "startSec": 17.165,
+     "endSec": 17.465
+    },
+    {
+     "text": "We",
+     "startSec": 18.045,
+     "endSec": 18.165
+    },
+    {
+     "text": "can",
+     "startSec": 18.165,
+     "endSec": 18.285
+    },
+    {
+     "text": "make",
+     "startSec": 18.285,
+     "endSec": 18.445
+    },
+    {
+     "text": "tacos",
+     "startSec": 18.445,
+     "endSec": 18.745
+    },
+    {
+     "text": "tonight.",
+     "startSec": 18.745,
+     "endSec": 19.245
+    }
+   ],
+   "linking": [
+    {
+     "span": "buy any",
+     "type": "intrusion",
+     "ipa": "/baɪ‿j‿ˈɛni/",
+     "noteJa": "buy の母音 /aɪ/ から any の母音へ移る際に /j/ が挟まり、「バイ エニー」ではなく「バイェニー」のようにつながります。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "startSec": 20.274,
+   "endSec": 24.72,
+   "text": "Sure. I saw cheddar at the far end of that aisle, near the milk.",
+   "translationJa": "いいよ。あの通路の一番奥、牛乳の近くにチェダーがあるのを見たよ。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 20.274,
+     "endSec": 20.554
+    },
+    {
+     "text": "I saw cheddar at the far end of that aisle,",
+     "startSec": 20.914,
+     "endSec": 22.914
+    },
+    {
+     "text": "near the milk.",
+     "startSec": 23.294,
+     "endSec": 23.794
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 20.274,
+     "endSec": 20.554
+    },
+    {
+     "text": "I",
+     "startSec": 20.914,
+     "endSec": 21.034
+    },
+    {
+     "text": "saw",
+     "startSec": 21.034,
+     "endSec": 21.254
+    },
+    {
+     "text": "cheddar",
+     "startSec": 21.254,
+     "endSec": 21.614
+    },
+    {
+     "text": "at",
+     "startSec": 21.614,
+     "endSec": 21.834
+    },
+    {
+     "text": "the",
+     "startSec": 21.834,
+     "endSec": 21.914
+    },
+    {
+     "text": "far",
+     "startSec": 21.914,
+     "endSec": 22.114
+    },
+    {
+     "text": "end",
+     "startSec": 22.114,
+     "endSec": 22.374
+    },
+    {
+     "text": "of",
+     "startSec": 22.374,
+     "endSec": 22.494
+    },
+    {
+     "text": "that",
+     "startSec": 22.494,
+     "endSec": 22.674
+    },
+    {
+     "text": "aisle,",
+     "startSec": 22.674,
+     "endSec": 22.914
+    },
+    {
+     "text": "near",
+     "startSec": 23.294,
+     "endSec": 23.434
+    },
+    {
+     "text": "the",
+     "startSec": 23.434,
+     "endSec": 23.574
+    },
+    {
+     "text": "milk.",
+     "startSec": 23.574,
+     "endSec": 23.794
+    }
+   ],
+   "linking": [
+    {
+     "span": "far end",
+     "type": "linking",
+     "ipa": "/fɑːr‿ɛnd/",
+     "noteJa": "far の語尾の /r/ が次の end の母音につながって、「ファー エンド」ではなく「ファレンド」のように一息で聞こえます。"
+    },
+    {
+     "span": "at the",
+     "type": "weak-form",
+     "ipa": "/ət‿ðə/",
+     "noteJa": "at が弱形の /ət/ になり、次の the と軽くつながって、「アット ザ」ではなく「アッザ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "startSec": 25.22,
+   "endSec": 29.079,
+   "text": "Perfect. Can we also throw in some tomatoes for the tacos tonight?",
+   "translationJa": "完璧だね。今夜のタコス用にトマトもいくつか入れてもいい?",
+   "chunks": [
+    {
+     "text": "Perfect.",
+     "startSec": 25.22,
+     "endSec": 25.54
+    },
+    {
+     "text": "Can we also throw in some tomatoes",
+     "startSec": 25.92,
+     "endSec": 27.42
+    },
+    {
+     "text": "for the tacos tonight?",
+     "startSec": 27.42,
+     "endSec": 28.56
+    }
+   ],
+   "words": [
+    {
+     "text": "Perfect.",
+     "startSec": 25.22,
+     "endSec": 25.54
+    },
+    {
+     "text": "Can",
+     "startSec": 25.92,
+     "endSec": 26.04
+    },
+    {
+     "text": "we",
+     "startSec": 26.04,
+     "endSec": 26.14
+    },
+    {
+     "text": "also",
+     "startSec": 26.14,
+     "endSec": 26.36
+    },
+    {
+     "text": "throw",
+     "startSec": 26.36,
+     "endSec": 26.72
+    },
+    {
+     "text": "in",
+     "startSec": 26.72,
+     "endSec": 26.88
+    },
+    {
+     "text": "some",
+     "startSec": 26.88,
+     "endSec": 27.08
+    },
+    {
+     "text": "tomatoes",
+     "startSec": 27.08,
+     "endSec": 27.42
+    },
+    {
+     "text": "for",
+     "startSec": 27.42,
+     "endSec": 27.8
+    },
+    {
+     "text": "the",
+     "startSec": 27.8,
+     "endSec": 27.9
+    },
+    {
+     "text": "tacos",
+     "startSec": 27.9,
+     "endSec": 28.14
+    },
+    {
+     "text": "tonight?",
+     "startSec": 28.14,
+     "endSec": 28.56
+    }
+   ],
+   "linking": [
+    {
+     "span": "throw in",
+     "type": "intrusion",
+     "ipa": "/θroʊ‿w‿ɪn/",
+     "noteJa": "throw の母音 /oʊ/ の後ろに /w/ が滑り込んで in につながり、「スロー イン」ではなく「スロウウィン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "startSec": 29.579,
+   "endSec": 33.708,
+   "text": "That sounds easy, and I can cut up the tomatoes in no time.",
+   "translationJa": "それなら簡単だね。トマトはすぐに切れるよ。",
+   "chunks": [
+    {
+     "text": "That sounds easy,",
+     "startSec": 29.579,
+     "endSec": 30.479
+    },
+    {
+     "text": "and I can cut up the tomatoes",
+     "startSec": 30.799,
+     "endSec": 32.019
+    },
+    {
+     "text": "in no time.",
+     "startSec": 32.019,
+     "endSec": 32.839
+    }
+   ],
+   "words": [
+    {
+     "text": "That",
+     "startSec": 29.579,
+     "endSec": 29.759
+    },
+    {
+     "text": "sounds",
+     "startSec": 29.759,
+     "endSec": 30.019
+    },
+    {
+     "text": "easy,",
+     "startSec": 30.019,
+     "endSec": 30.479
+    },
+    {
+     "text": "and",
+     "startSec": 30.799,
+     "endSec": 30.919
+    },
+    {
+     "text": "I",
+     "startSec": 30.919,
+     "endSec": 31.019
+    },
+    {
+     "text": "can",
+     "startSec": 31.019,
+     "endSec": 31.159
+    },
+    {
+     "text": "cut",
+     "startSec": 31.159,
+     "endSec": 31.379
+    },
+    {
+     "text": "up",
+     "startSec": 31.379,
+     "endSec": 31.519
+    },
+    {
+     "text": "the",
+     "startSec": 31.519,
+     "endSec": 31.679
+    },
+    {
+     "text": "tomatoes",
+     "startSec": 31.679,
+     "endSec": 32.019
+    },
+    {
+     "text": "in",
+     "startSec": 32.019,
+     "endSec": 32.339
+    },
+    {
+     "text": "no",
+     "startSec": 32.339,
+     "endSec": 32.519
+    },
+    {
+     "text": "time.",
+     "startSec": 32.519,
+     "endSec": 32.839
+    }
+   ],
+   "linking": [
+    {
+     "span": "easy, and",
+     "type": "intrusion",
+     "ipa": "/ˈiːzi‿j‿ənd/",
+     "noteJa": "easy の母音 /iː/ から and の母音へ移る際に /j/ が挟まり、「イージー アンド」ではなく「イージーヤンド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "startSec": 34.208,
+   "endSec": 38.639,
+   "text": "Great. I have everything on my list, so we can go to the register now.",
+   "translationJa": "よし。リストのものは全部あるから、もうレジに行けるね。",
+   "chunks": [
+    {
+     "text": "Great.",
+     "startSec": 34.208,
+     "endSec": 34.448
+    },
+    {
+     "text": "I have everything on my list,",
+     "startSec": 34.808,
+     "endSec": 35.968
+    },
+    {
+     "text": "so we can go to the register now.",
+     "startSec": 36.348,
+     "endSec": 37.768
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 34.208,
+     "endSec": 34.448
+    },
+    {
+     "text": "I",
+     "startSec": 34.808,
+     "endSec": 34.928
+    },
+    {
+     "text": "have",
+     "startSec": 34.928,
+     "endSec": 35.048
+    },
+    {
+     "text": "everything",
+     "startSec": 35.048,
+     "endSec": 35.328
+    },
+    {
+     "text": "on",
+     "startSec": 35.328,
+     "endSec": 35.588
+    },
+    {
+     "text": "my",
+     "startSec": 35.588,
+     "endSec": 35.728
+    },
+    {
+     "text": "list,",
+     "startSec": 35.728,
+     "endSec": 35.968
+    },
+    {
+     "text": "so",
+     "startSec": 36.348,
+     "endSec": 36.448
+    },
+    {
+     "text": "we",
+     "startSec": 36.448,
+     "endSec": 36.548
+    },
+    {
+     "text": "can",
+     "startSec": 36.548,
+     "endSec": 36.668
+    },
+    {
+     "text": "go",
+     "startSec": 36.668,
+     "endSec": 36.828
+    },
+    {
+     "text": "to",
+     "startSec": 36.828,
+     "endSec": 36.928
+    },
+    {
+     "text": "the",
+     "startSec": 36.928,
+     "endSec": 37.028
+    },
+    {
+     "text": "register",
+     "startSec": 37.028,
+     "endSec": 37.308
+    },
+    {
+     "text": "now.",
+     "startSec": 37.308,
+     "endSec": 37.768
+    }
+   ],
+   "linking": []
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "startSec": 39.139,
+   "endSec": 44.147,
+   "text": "Perfect. I hope the total is not too high. I brought twenty dollars with me.",
+   "translationJa": "いいわね。合計が高すぎないといいけど。20ドル持ってきたから。",
+   "chunks": [
+    {
+     "text": "Perfect.",
+     "startSec": 39.139,
+     "endSec": 39.479
+    },
+    {
+     "text": "I hope the total is not too high.",
+     "startSec": 39.859,
+     "endSec": 41.699
+    },
+    {
+     "text": "I brought twenty dollars with me.",
+     "startSec": 41.699,
+     "endSec": 43.619
+    }
+   ],
+   "words": [
+    {
+     "text": "Perfect.",
+     "startSec": 39.139,
+     "endSec": 39.479
+    },
+    {
+     "text": "I",
+     "startSec": 39.859,
+     "endSec": 40.079
+    },
+    {
+     "text": "hope",
+     "startSec": 40.079,
+     "endSec": 40.259
+    },
+    {
+     "text": "the",
+     "startSec": 40.259,
+     "endSec": 40.439
+    },
+    {
+     "text": "total",
+     "startSec": 40.439,
+     "endSec": 40.679
+    },
+    {
+     "text": "is",
+     "startSec": 40.679,
+     "endSec": 40.959
+    },
+    {
+     "text": "not",
+     "startSec": 40.959,
+     "endSec": 41.159
+    },
+    {
+     "text": "too",
+     "startSec": 41.159,
+     "endSec": 41.399
+    },
+    {
+     "text": "high.",
+     "startSec": 41.399,
+     "endSec": 41.699
+    },
+    {
+     "text": "I",
+     "startSec": 41.699,
+     "endSec": 42.239
+    },
+    {
+     "text": "brought",
+     "startSec": 42.239,
+     "endSec": 42.439
+    },
+    {
+     "text": "twenty",
+     "startSec": 42.439,
+     "endSec": 42.661
+    },
+    {
+     "text": "dollars",
+     "startSec": 42.661,
+     "endSec": 42.919
+    },
+    {
+     "text": "with",
+     "startSec": 42.919,
+     "endSec": 43.439
+    },
+    {
+     "text": "me.",
+     "startSec": 43.439,
+     "endSec": 43.619
+    }
+   ],
+   "linking": [
+    {
+     "span": "total",
+     "type": "flapping",
+     "ipa": "/ˈtoʊɾəl/",
+     "noteJa": "total の中央の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、「トータル」ではなく「トウラル」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "startSec": 44.647,
+   "endSec": 49.144,
+   "text": "Thanks, Sophie. Tomorrow is my day off, so I have time to cook.",
+   "translationJa": "ありがとう、ソフィー。明日は僕の休みだから、料理をする時間があるよ。",
+   "chunks": [
+    {
+     "text": "Thanks, Sophie.",
+     "startSec": 44.647,
+     "endSec": 45.527
+    },
+    {
+     "text": "Tomorrow is my day off,",
+     "startSec": 45.907,
+     "endSec": 47.087
+    },
+    {
+     "text": "so I have time to cook.",
+     "startSec": 47.347,
+     "endSec": 48.267
+    }
+   ],
+   "words": [
+    {
+     "text": "Thanks,",
+     "startSec": 44.647,
+     "endSec": 44.907
+    },
+    {
+     "text": "Sophie.",
+     "startSec": 45.167,
+     "endSec": 45.527
+    },
+    {
+     "text": "Tomorrow",
+     "startSec": 45.907,
+     "endSec": 46.127
+    },
+    {
+     "text": "is",
+     "startSec": 46.127,
+     "endSec": 46.487
+    },
+    {
+     "text": "my",
+     "startSec": 46.487,
+     "endSec": 46.607
+    },
+    {
+     "text": "day",
+     "startSec": 46.607,
+     "endSec": 46.787
+    },
+    {
+     "text": "off,",
+     "startSec": 46.787,
+     "endSec": 47.087
+    },
+    {
+     "text": "so",
+     "startSec": 47.347,
+     "endSec": 47.467
+    },
+    {
+     "text": "I",
+     "startSec": 47.467,
+     "endSec": 47.567
+    },
+    {
+     "text": "have",
+     "startSec": 47.567,
+     "endSec": 47.707
+    },
+    {
+     "text": "time",
+     "startSec": 47.707,
+     "endSec": 47.887
+    },
+    {
+     "text": "to",
+     "startSec": 47.887,
+     "endSec": 48.047
+    },
+    {
+     "text": "cook.",
+     "startSec": 48.047,
+     "endSec": 48.267
+    }
+   ],
+   "linking": [
+    {
+     "span": "day off,",
+     "type": "intrusion",
+     "ipa": "/deɪ‿j‿ɔf/",
+     "noteJa": "day の母音 /eɪ/ から off の母音へ移る際に /j/ が挟まり、「デイ オフ」ではなく「デイヤフ」のようにつながります。"
+    },
+    {
+     "span": "Tomorrow is",
+     "type": "intrusion",
+     "ipa": "/təˈmɑːroʊ‿w‿ɪz/",
+     "noteJa": "tomorrow の母音 /oʊ/ の後ろに /w/ が挟まって is につながり、「トゥモロー イズ」ではなく「トゥモロウウィズ」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

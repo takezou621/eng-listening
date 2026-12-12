@@ -54,6 +54,17 @@
 - **Light/Dark (W7)・iPhone Duo**: UI レイアウト・テーマ配色・画面構成・文言の変更は無いため、コンテンツ追加の前例 (v1.22 / v1.23 / v1.26 / v1.27 / v1.28) と同じ扱いとし、本版では新規の撮影は行わず前版までの確認を踏襲した (ペイウォールのレッスン数表記は `LESSON_CATALOG.length` から自動反映)。**ゲート逸脱の記録: `docs/ui-design-rules.md` の W7 は提出前に全画面を両モードで撮影することを要求しており、本版は新規レッスン 4 本が表示される画面 (ライブラリ一覧・プレイヤー) を含め提出前の撮影をしていないため、提出前ゲートとしては未達である** (v1.26〜v1.28 と同じ扱い、本セッションの判断)。オーナーが撮影を必要と判断した場合は提出後に補う。
 - **設問確認 (W8)**: 初期診断 16 問の変更は無し (前版踏襲)。新規 4 レッスンから生成されるミニクイズ (`src/features/learning/lessonQuiz.ts`) は全 64 注釈の候補を `sentenceToPrompt` と同じ規則で全件検査して正解漏洩 0 件・設問不可 0 件。実装上の出題 (1 レッスン最大 2 問) を固定乱数で生成し、8 問の設問文 (空欄を含む英文) と正解語句を一覧で目視確認した (空欄が文意を壊していないこと・設問文に正解が残っていないこと)。
 
+### 承認・公開 (2026-12-12 13:09 JST 公開確認 / 2026-12-12 13:14 JST 記録)
+
+| 項目 | 値 | 取得元・時刻 |
+|---|---|---|
+| 公開日時 | **2026-12-12T03:43:53Z (= 2026-12-12 12:43:53 JST)** / version 1.29 | iTunes Lookup (`id=6837503600`、キャッシュバスター付き)。**jp・us とも 1.29 で一致** (jp は監督側の 13:09 JST 定期チェック、us は v1.30 セッション 13:13 JST) |
+| reviewSubmission | `e6744fb5-176a-4b1b-be57-3220f63a1f8b` (IOS)、submittedDate `2026-12-11T15:52:08.848Z` (= `2026-12-12 00:52:08.848 JST`)、state = **COMPLETE**、item 1 件 = **APPROVED** | ASC API (`reviewSubmissions?filter[app]=6837503600` + `/items`) / 2026-12-12 13:13 JST |
+| ASC 版状態 | **v1.29 = READY_FOR_SALE** (version `de6e59b0-003f-4f04-9ead-46725beae1db`、createdDate `2026-12-11T07:51:27-08:00` = `2026-12-12 00:51:27 JST`) / `appStoreState = READY_FOR_SALE` / `appVersionState = READY_FOR_DISTRIBUTION` | ASC API (`apps/6837503600/appStoreVersions?filter[versionString]=1.29`) / 2026-12-12 13:13 JST |
+| build | **41** (id `7fb02e9b-c6ae-47c4-a27c-dc6cfba77d39`、`processingState = VALID`、`usesNonExemptEncryption = false`) — v1.29 節「経路の記録」のとおり。ASC の最大 build = 41 → 次は **build 42** (本版の upload 時に ASC のビルド番号重複エラーが出ないことで確認) | ASC API (`builds?filter[app]=6837503600&sort=-uploadedDate`) / 2026-12-12 13:13 JST |
+| 申請記録 PR | **PR #186 マージ済み** (`c56d472`、mergedAt `2026-12-11T15:59:42Z` = `2026-12-12 00:59:42 JST`、`docs(appstore): v1.29 (build 41) 申請記録を追記`)。版上げ PR #185 マージ済み (`97f2a0a`、mergedAt `2026-12-11T15:31:25Z` = `2026-12-12 00:31:25 JST`) | `gh pr view 186` / `gh pr view 185` / 2026-12-12 13:14 JST |
+| 所要 | 提出 `2026-12-12 00:52:08 JST` (`submittedDate`) → 公開 `2026-12-12 12:43:53 JST` = **約 11 時間 52 分** (前版 v1.28 は約 19 時間 55 分) | `submittedDate` (ASC API) と公開日時 (Lookup) から算出
+
 
 ## v1.28 (build 40) — 2026-12-11 (希少音変化レッスン拡充・第 6 波 #104 elision 焦点化 + weak-form + v1.27 承認記録)
 

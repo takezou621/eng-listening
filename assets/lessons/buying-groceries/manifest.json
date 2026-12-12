@@ -1,0 +1,109 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "buying-groceries",
+ "lines": {
+  "L01_female.wav": {
+   "index": 1,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Kevin, we are out of milk and eggs, so I wrote a list on my phone.",
+   "chars": 66,
+   "durationSec": 4.667,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_male.wav": {
+   "index": 2,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Good idea. I need two apples and some coffee for breakfast tomorrow.",
+   "chars": 68,
+   "durationSec": 4.131,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_female.wav": {
+   "index": 3,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Okay, and they are having a sale on juice today, so one big bottle is cheap.",
+   "chars": 76,
+   "durationSec": 5.428,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_male.wav": {
+   "index": 4,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Nice. Do you want to buy any cheese? We can make tacos tonight.",
+   "chars": 63,
+   "durationSec": 4.049,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_female.wav": {
+   "index": 5,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Sure. I saw cheddar at the far end of that aisle, near the milk.",
+   "chars": 64,
+   "durationSec": 4.446,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_male.wav": {
+   "index": 6,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Perfect. Can we also throw in some tomatoes for the tacos tonight?",
+   "chars": 66,
+   "durationSec": 3.859,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_female.wav": {
+   "index": 7,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "That sounds easy, and I can cut up the tomatoes in no time.",
+   "chars": 59,
+   "durationSec": 4.129,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_male.wav": {
+   "index": 8,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Great. I have everything on my list, so we can go to the register now.",
+   "chars": 70,
+   "durationSec": 4.431,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_female.wav": {
+   "index": 9,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Perfect. I hope the total is not too high. I brought twenty dollars with me.",
+   "chars": 76,
+   "durationSec": 5.009,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_male.wav": {
+   "index": 10,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Thanks, Sophie. Tomorrow is my day off, so I have time to cook.",
+   "chars": 63,
+   "durationSec": 4.497,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 76,
+  "lessonRequests": 1,
+  "monthChars": 22072,
+  "monthRequests": 343,
+  "monthlyStopChars": 900000
+ }
+}

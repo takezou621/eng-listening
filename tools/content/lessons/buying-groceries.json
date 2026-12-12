@@ -1,0 +1,215 @@
+{
+  "id": "buying-groceries",
+  "title": "Shopping for Groceries",
+  "titleJa": "スーパーで食料品を買う",
+  "type": "conversation",
+  "level": "beginner",
+  "category": "grocery",
+  "speakerNames": {
+    "female": "Sophie",
+    "male": "Kevin"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "female",
+      "text": "Kevin, we are out of milk and eggs, so I wrote a list on my phone.",
+      "chunks": [
+        "Kevin,",
+        "we are out of milk and eggs,",
+        "so I wrote a list on my phone."
+      ],
+      "translationJa": "ケビン、牛乳と卵が切れてたから、スマホに買い物リストを書いたの。",
+      "linking": [
+        {
+          "span": "we are",
+          "type": "intrusion",
+          "ipa": "/wiː‿j‿ɑr/",
+          "noteJa": "we の母音 /iː/ から are の母音へ移る際に /j/ が挟まり、「ウィー アー」ではなく「ウィーヤー」のようにつながります。"
+        },
+        {
+          "span": "so I",
+          "type": "intrusion",
+          "ipa": "/soʊ‿w‿aɪ/",
+          "noteJa": "so の母音 /oʊ/ の後ろに /w/ が挟まって I につながり、「ソー アイ」ではなく「ソウワイ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "male",
+      "text": "Good idea. I need two apples and some coffee for breakfast tomorrow.",
+      "chunks": [
+        "Good idea.",
+        "I need two apples",
+        "and some coffee for breakfast tomorrow."
+      ],
+      "translationJa": "いいね。明日の朝食用に、リンゴ2個とコーヒーも必要なんだ。",
+      "linking": [
+        {
+          "span": "two apples",
+          "type": "intrusion",
+          "ipa": "/tuː‿w‿ˈæpəlz/",
+          "noteJa": "two の母音 /uː/ の後ろに /w/ が滑り込んで apples につながり、「トゥー アップルズ」ではなく「トゥワップルズ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "female",
+      "text": "Okay, and they are having a sale on juice today, so one big bottle is cheap.",
+      "chunks": [
+        "Okay,",
+        "and they are having a sale on juice today,",
+        "so one big bottle is cheap."
+      ],
+      "translationJa": "うん、それと今日ジュースがセール中で、大きいボトル1本が安いの。",
+      "linking": [
+        {
+          "span": "they are",
+          "type": "intrusion",
+          "ipa": "/ðeɪ‿j‿ɑr/",
+          "noteJa": "they の母音 /eɪ/ から are の母音へ移る際に /j/ が挟まり、「デイ アー」ではなく「デイヤー」のようにつながります。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "male",
+      "text": "Nice. Do you want to buy any cheese? We can make tacos tonight.",
+      "chunks": [
+        "Nice.",
+        "Do you want to buy any cheese?",
+        "We can make tacos tonight."
+      ],
+      "translationJa": "いいね。チーズも買う?今夜タコスを作れるよ。",
+      "linking": [
+        {
+          "span": "buy any",
+          "type": "intrusion",
+          "ipa": "/baɪ‿j‿ˈɛni/",
+          "noteJa": "buy の母音 /aɪ/ から any の母音へ移る際に /j/ が挟まり、「バイ エニー」ではなく「バイェニー」のようにつながります。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "female",
+      "text": "Sure. I saw cheddar at the far end of that aisle, near the milk.",
+      "chunks": [
+        "Sure.",
+        "I saw cheddar at the far end of that aisle,",
+        "near the milk."
+      ],
+      "translationJa": "いいよ。あの通路の一番奥、牛乳の近くにチェダーがあるのを見たよ。",
+      "linking": [
+        {
+          "span": "far end",
+          "type": "linking",
+          "ipa": "/fɑːr‿ɛnd/",
+          "noteJa": "far の語尾の /r/ が次の end の母音につながって、「ファー エンド」ではなく「ファレンド」のように一息で聞こえます。"
+        },
+        {
+          "span": "at the",
+          "type": "weak-form",
+          "ipa": "/ət‿ðə/",
+          "noteJa": "at が弱形の /ət/ になり、次の the と軽くつながって、「アット ザ」ではなく「アッザ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "male",
+      "text": "Perfect. Can we also throw in some tomatoes for the tacos tonight?",
+      "chunks": [
+        "Perfect.",
+        "Can we also throw in some tomatoes",
+        "for the tacos tonight?"
+      ],
+      "translationJa": "完璧だね。今夜のタコス用にトマトもいくつか入れてもいい?",
+      "linking": [
+        {
+          "span": "throw in",
+          "type": "intrusion",
+          "ipa": "/θroʊ‿w‿ɪn/",
+          "noteJa": "throw の母音 /oʊ/ の後ろに /w/ が滑り込んで in につながり、「スロー イン」ではなく「スロウウィン」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "female",
+      "text": "That sounds easy, and I can cut up the tomatoes in no time.",
+      "chunks": [
+        "That sounds easy,",
+        "and I can cut up the tomatoes",
+        "in no time."
+      ],
+      "translationJa": "それなら簡単だね。トマトはすぐに切れるよ。",
+      "linking": [
+        {
+          "span": "easy, and",
+          "type": "intrusion",
+          "ipa": "/ˈiːzi‿j‿ənd/",
+          "noteJa": "easy の母音 /iː/ から and の母音へ移る際に /j/ が挟まり、「イージー アンド」ではなく「イージーヤンド」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "male",
+      "text": "Great. I have everything on my list, so we can go to the register now.",
+      "chunks": [
+        "Great.",
+        "I have everything on my list,",
+        "so we can go to the register now."
+      ],
+      "translationJa": "よし。リストのものは全部あるから、もうレジに行けるね。",
+      "linking": []
+    },
+    {
+      "index": 9,
+      "speaker": "female",
+      "text": "Perfect. I hope the total is not too high. I brought twenty dollars with me.",
+      "chunks": [
+        "Perfect.",
+        "I hope the total is not too high.",
+        "I brought twenty dollars with me."
+      ],
+      "translationJa": "いいわね。合計が高すぎないといいけど。20ドル持ってきたから。",
+      "linking": [
+        {
+          "span": "total",
+          "type": "flapping",
+          "ipa": "/ˈtoʊɾəl/",
+          "noteJa": "total の中央の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、「トータル」ではなく「トウラル」のように軽く聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "male",
+      "text": "Thanks, Sophie. Tomorrow is my day off, so I have time to cook.",
+      "chunks": [
+        "Thanks, Sophie.",
+        "Tomorrow is my day off,",
+        "so I have time to cook."
+      ],
+      "translationJa": "ありがとう、ソフィー。明日は僕の休みだから、料理をする時間があるよ。",
+      "linking": [
+        {
+          "span": "day off,",
+          "type": "intrusion",
+          "ipa": "/deɪ‿j‿ɔf/",
+          "noteJa": "day の母音 /eɪ/ から off の母音へ移る際に /j/ が挟まり、「デイ オフ」ではなく「デイヤフ」のようにつながります。"
+        },
+        {
+          "span": "Tomorrow is",
+          "type": "intrusion",
+          "ipa": "/təˈmɑːroʊ‿w‿ɪz/",
+          "noteJa": "tomorrow の母音 /oʊ/ の後ろに /w/ が挟まって is につながり、「トゥモロー イズ」ではなく「トゥモロウウィズ」のように聞こえます。"
+        }
+      ]
+    }
+  ]
+}

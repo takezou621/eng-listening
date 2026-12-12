@@ -1,0 +1,1147 @@
+{
+ "id": "ordering-ice-cream",
+ "title": "Ordering at an Ice Cream Shop",
+ "titleJa": "アイスクリームショップで注文する",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "ice-cream",
+ "audio": "audio.m4a",
+ "durationSec": 56.282,
+ "speakerNames": {
+  "female": "Mia",
+  "male": "Tom"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-12T05:27:54Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "female",
+   "startSec": 0.0,
+   "endSec": 4.345,
+   "text": "Good morning. Welcome to Sweet Hills. What can I get for you today?",
+   "translationJa": "おはようございます。スウィートヒルズへようこそ。今日は何になさいますか。",
+   "chunks": [
+    {
+     "text": "Good morning.",
+     "startSec": 0.0,
+     "endSec": 0.52
+    },
+    {
+     "text": "Welcome to Sweet Hills.",
+     "startSec": 0.9,
+     "endSec": 2.0
+    },
+    {
+     "text": "What can I get for you today?",
+     "startSec": 2.54,
+     "endSec": 3.86
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 0.0,
+     "endSec": 0.16
+    },
+    {
+     "text": "morning.",
+     "startSec": 0.16,
+     "endSec": 0.52
+    },
+    {
+     "text": "Welcome",
+     "startSec": 0.9,
+     "endSec": 1.22
+    },
+    {
+     "text": "to",
+     "startSec": 1.22,
+     "endSec": 1.48
+    },
+    {
+     "text": "Sweet",
+     "startSec": 1.48,
+     "endSec": 1.68
+    },
+    {
+     "text": "Hills.",
+     "startSec": 1.68,
+     "endSec": 2.0
+    },
+    {
+     "text": "What",
+     "startSec": 2.54,
+     "endSec": 2.72
+    },
+    {
+     "text": "can",
+     "startSec": 2.72,
+     "endSec": 2.9
+    },
+    {
+     "text": "I",
+     "startSec": 2.9,
+     "endSec": 3.04
+    },
+    {
+     "text": "get",
+     "startSec": 3.04,
+     "endSec": 3.2
+    },
+    {
+     "text": "for",
+     "startSec": 3.2,
+     "endSec": 3.4
+    },
+    {
+     "text": "you",
+     "startSec": 3.4,
+     "endSec": 3.54
+    },
+    {
+     "text": "today?",
+     "startSec": 3.54,
+     "endSec": 3.86
+    }
+   ],
+   "linking": [
+    {
+     "span": "Good morning.",
+     "type": "assimilation",
+     "ipa": "/ɡʊb ˈmɔrnɪŋ/",
+     "noteJa": "Good の語尾の /d/ が次の /m/ (両唇音) に引きずられて /b/ に変わり、「グッドモーニング」ではなく「グッブモーニング」のように聞こえます。"
+    },
+    {
+     "span": "can I",
+     "type": "weak-form",
+     "ipa": "/kən‿aɪ/",
+     "noteJa": "can が弱形になって /kən/ になり、次の I とつながって「キャン アイ」ではなく「キャナイ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "male",
+   "startSec": 4.845,
+   "endSec": 10.066,
+   "text": "Hello. I would like some strawberry ice cream, please. It is my favorite flavor.",
+   "translationJa": "こんにちは。ストロベリーのアイスクリームをください。一番好きなフレーバーなんです。",
+   "chunks": [
+    {
+     "text": "Hello.",
+     "startSec": 4.845,
+     "endSec": 5.105
+    },
+    {
+     "text": "I would like some strawberry ice cream, please.",
+     "startSec": 5.505,
+     "endSec": 7.665
+    },
+    {
+     "text": "It is my favorite flavor.",
+     "startSec": 7.665,
+     "endSec": 9.365
+    }
+   ],
+   "words": [
+    {
+     "text": "Hello.",
+     "startSec": 4.845,
+     "endSec": 5.105
+    },
+    {
+     "text": "I",
+     "startSec": 5.505,
+     "endSec": 5.625
+    },
+    {
+     "text": "would",
+     "startSec": 5.625,
+     "endSec": 5.725
+    },
+    {
+     "text": "like",
+     "startSec": 5.725,
+     "endSec": 5.865
+    },
+    {
+     "text": "some",
+     "startSec": 5.865,
+     "endSec": 6.085
+    },
+    {
+     "text": "strawberry",
+     "startSec": 6.085,
+     "endSec": 6.425
+    },
+    {
+     "text": "ice",
+     "startSec": 6.425,
+     "endSec": 6.865
+    },
+    {
+     "text": "cream,",
+     "startSec": 6.865,
+     "endSec": 7.205
+    },
+    {
+     "text": "please.",
+     "startSec": 7.465,
+     "endSec": 7.665
+    },
+    {
+     "text": "It",
+     "startSec": 7.665,
+     "endSec": 8.405
+    },
+    {
+     "text": "is",
+     "startSec": 8.405,
+     "endSec": 8.485
+    },
+    {
+     "text": "my",
+     "startSec": 8.485,
+     "endSec": 8.665
+    },
+    {
+     "text": "favorite",
+     "startSec": 8.665,
+     "endSec": 9.025
+    },
+    {
+     "text": "flavor.",
+     "startSec": 9.025,
+     "endSec": 9.365
+    }
+   ],
+   "linking": []
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "startSec": 10.566,
+   "endSec": 17.215,
+   "text": "Sure. We have cups and cones. I recommend the cup. It holds more, and it is easier to eat.",
+   "translationJa": "かしこまりました。カップとコーンがございます。カップがおすすめです。コーンよりたくさん入りますし、食べやすいですよ。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 10.566,
+     "endSec": 10.846
+    },
+    {
+     "text": "We have cups and cones.",
+     "startSec": 11.166,
+     "endSec": 12.386
+    },
+    {
+     "text": "I recommend the cup.",
+     "startSec": 12.386,
+     "endSec": 14.146
+    },
+    {
+     "text": "It holds more, and it is easier to eat.",
+     "startSec": 14.446,
+     "endSec": 16.666
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 10.566,
+     "endSec": 10.846
+    },
+    {
+     "text": "We",
+     "startSec": 11.166,
+     "endSec": 11.366
+    },
+    {
+     "text": "have",
+     "startSec": 11.366,
+     "endSec": 11.606
+    },
+    {
+     "text": "cups",
+     "startSec": 11.606,
+     "endSec": 11.786
+    },
+    {
+     "text": "and",
+     "startSec": 11.786,
+     "endSec": 12.166
+    },
+    {
+     "text": "cones.",
+     "startSec": 12.166,
+     "endSec": 12.386
+    },
+    {
+     "text": "I",
+     "startSec": 12.386,
+     "endSec": 13.246
+    },
+    {
+     "text": "recommend",
+     "startSec": 13.246,
+     "endSec": 13.586
+    },
+    {
+     "text": "the",
+     "startSec": 13.586,
+     "endSec": 13.906
+    },
+    {
+     "text": "cup.",
+     "startSec": 13.906,
+     "endSec": 14.146
+    },
+    {
+     "text": "It",
+     "startSec": 14.446,
+     "endSec": 14.626
+    },
+    {
+     "text": "holds",
+     "startSec": 14.626,
+     "endSec": 14.846
+    },
+    {
+     "text": "more,",
+     "startSec": 14.846,
+     "endSec": 15.266
+    },
+    {
+     "text": "and",
+     "startSec": 15.606,
+     "endSec": 15.686
+    },
+    {
+     "text": "it",
+     "startSec": 15.686,
+     "endSec": 15.806
+    },
+    {
+     "text": "is",
+     "startSec": 15.806,
+     "endSec": 15.906
+    },
+    {
+     "text": "easier",
+     "startSec": 15.906,
+     "endSec": 16.206
+    },
+    {
+     "text": "to",
+     "startSec": 16.206,
+     "endSec": 16.486
+    },
+    {
+     "text": "eat.",
+     "startSec": 16.486,
+     "endSec": 16.666
+    }
+   ],
+   "linking": [
+    {
+     "span": "it is",
+     "type": "flapping",
+     "ipa": "/ɪ‿ɾɪz/",
+     "noteJa": "it の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「イット イズ」ではなく「イリズ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "startSec": 17.715,
+   "endSec": 21.7,
+   "text": "Then a medium cup, please. Can I mix two flavors in my cup?",
+   "translationJa": "では、ミディアムのカップでお願いします。カップに 2 種類ミックスできますか。",
+   "chunks": [
+    {
+     "text": "Then a medium cup, please.",
+     "startSec": 17.715,
+     "endSec": 18.995
+    },
+    {
+     "text": "Can I mix two flavors",
+     "startSec": 18.995,
+     "endSec": 20.535
+    },
+    {
+     "text": "in my cup?",
+     "startSec": 20.535,
+     "endSec": 21.215
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 17.715,
+     "endSec": 17.855
+    },
+    {
+     "text": "a",
+     "startSec": 17.855,
+     "endSec": 17.975
+    },
+    {
+     "text": "medium",
+     "startSec": 17.975,
+     "endSec": 18.235
+    },
+    {
+     "text": "cup,",
+     "startSec": 18.235,
+     "endSec": 18.535
+    },
+    {
+     "text": "please.",
+     "startSec": 18.775,
+     "endSec": 18.995
+    },
+    {
+     "text": "Can",
+     "startSec": 18.995,
+     "endSec": 19.735
+    },
+    {
+     "text": "I",
+     "startSec": 19.735,
+     "endSec": 19.815
+    },
+    {
+     "text": "mix",
+     "startSec": 19.815,
+     "endSec": 19.955
+    },
+    {
+     "text": "two",
+     "startSec": 19.955,
+     "endSec": 20.215
+    },
+    {
+     "text": "flavors",
+     "startSec": 20.215,
+     "endSec": 20.535
+    },
+    {
+     "text": "in",
+     "startSec": 20.535,
+     "endSec": 20.855
+    },
+    {
+     "text": "my",
+     "startSec": 20.855,
+     "endSec": 20.975
+    },
+    {
+     "text": "cup?",
+     "startSec": 20.975,
+     "endSec": 21.215
+    }
+   ],
+   "linking": [
+    {
+     "span": "in my",
+     "type": "assimilation",
+     "ipa": "/ɪm maɪ/",
+     "noteJa": "in の語尾の /n/ が次の /m/ (両唇音) に合わせて /m/ に変わり、「インマイ」ではなく「イムマイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "startSec": 22.2,
+   "endSec": 27.319,
+   "text": "Sure. You can mix any two flavors. A medium cup is five dollars.",
+   "translationJa": "もちろんです。どの 2 種類でもミックスできますよ。ミディアムは 5 ドルです。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 22.2,
+     "endSec": 22.5
+    },
+    {
+     "text": "You can mix any two flavors.",
+     "startSec": 22.82,
+     "endSec": 24.32
+    },
+    {
+     "text": "A medium cup is five dollars.",
+     "startSec": 25.02,
+     "endSec": 26.4
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 22.2,
+     "endSec": 22.5
+    },
+    {
+     "text": "You",
+     "startSec": 22.82,
+     "endSec": 23.0
+    },
+    {
+     "text": "can",
+     "startSec": 23.0,
+     "endSec": 23.14
+    },
+    {
+     "text": "mix",
+     "startSec": 23.14,
+     "endSec": 23.3
+    },
+    {
+     "text": "any",
+     "startSec": 23.3,
+     "endSec": 23.64
+    },
+    {
+     "text": "two",
+     "startSec": 23.64,
+     "endSec": 23.92
+    },
+    {
+     "text": "flavors.",
+     "startSec": 23.92,
+     "endSec": 24.32
+    },
+    {
+     "text": "A",
+     "startSec": 25.02,
+     "endSec": 25.1
+    },
+    {
+     "text": "medium",
+     "startSec": 25.1,
+     "endSec": 25.4
+    },
+    {
+     "text": "cup",
+     "startSec": 25.4,
+     "endSec": 25.78
+    },
+    {
+     "text": "is",
+     "startSec": 25.78,
+     "endSec": 26.0
+    },
+    {
+     "text": "five",
+     "startSec": 26.0,
+     "endSec": 26.133
+    },
+    {
+     "text": "dollars.",
+     "startSec": 26.133,
+     "endSec": 26.4
+    }
+   ],
+   "linking": [
+    {
+     "span": "can mix",
+     "type": "assimilation",
+     "ipa": "/kəm mɪks/",
+     "noteJa": "can の語尾の /n/ が次の /m/ (両唇音) に引きずられて /m/ に変わり、「キャンミックス」ではなく「キャムミックス」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "startSec": 27.819,
+   "endSec": 31.99,
+   "text": "Then strawberry and banana, please. That is a good price.",
+   "translationJa": "では、ストロベリーとバナナでお願いします。いい値段ですね。",
+   "chunks": [
+    {
+     "text": "Then strawberry and banana, please.",
+     "startSec": 27.819,
+     "endSec": 29.779
+    },
+    {
+     "text": "That is a good price.",
+     "startSec": 30.499,
+     "endSec": 31.319
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 27.819,
+     "endSec": 27.999
+    },
+    {
+     "text": "strawberry",
+     "startSec": 27.999,
+     "endSec": 28.399
+    },
+    {
+     "text": "and",
+     "startSec": 28.399,
+     "endSec": 28.919
+    },
+    {
+     "text": "banana,",
+     "startSec": 28.919,
+     "endSec": 29.219
+    },
+    {
+     "text": "please.",
+     "startSec": 29.619,
+     "endSec": 29.779
+    },
+    {
+     "text": "That",
+     "startSec": 30.499,
+     "endSec": 30.599
+    },
+    {
+     "text": "is",
+     "startSec": 30.599,
+     "endSec": 30.699
+    },
+    {
+     "text": "a",
+     "startSec": 30.699,
+     "endSec": 30.799
+    },
+    {
+     "text": "good",
+     "startSec": 30.799,
+     "endSec": 30.979
+    },
+    {
+     "text": "price.",
+     "startSec": 30.979,
+     "endSec": 31.319
+    }
+   ],
+   "linking": [
+    {
+     "span": "and banana,",
+     "type": "assimilation",
+     "ipa": "/əm bəˈnænə/",
+     "noteJa": "and の語尾の /d/ が落ち、残った /n/ が次の両唇音 /b/ に合わせて /m/ に変わり、「アンドバナナ」ではなく「アムバナナ」のように聞こえます。"
+    },
+    {
+     "span": "good price.",
+     "type": "assimilation",
+     "ipa": "/ɡʊb praɪs/",
+     "noteJa": "good の語尾の /d/ が次の /p/ の影響で /b/ になり、「グッドプライス」ではなく「グッブプライス」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "startSec": 32.49,
+   "endSec": 36.466,
+   "text": "By the way, do you want to add one more topping for one dollar?",
+   "translationJa": "ところで、1 ドル追加でもう 1 種類トッピングをのせますか。",
+   "chunks": [
+    {
+     "text": "By the way,",
+     "startSec": 32.49,
+     "endSec": 32.95
+    },
+    {
+     "text": "do you want to add one more topping",
+     "startSec": 33.29,
+     "endSec": 34.75
+    },
+    {
+     "text": "for one dollar?",
+     "startSec": 34.75,
+     "endSec": 35.43
+    }
+   ],
+   "words": [
+    {
+     "text": "By",
+     "startSec": 32.49,
+     "endSec": 32.61
+    },
+    {
+     "text": "the",
+     "startSec": 32.61,
+     "endSec": 32.73
+    },
+    {
+     "text": "way,",
+     "startSec": 32.73,
+     "endSec": 32.95
+    },
+    {
+     "text": "do",
+     "startSec": 33.29,
+     "endSec": 33.47
+    },
+    {
+     "text": "you",
+     "startSec": 33.47,
+     "endSec": 33.57
+    },
+    {
+     "text": "want",
+     "startSec": 33.57,
+     "endSec": 33.71
+    },
+    {
+     "text": "to",
+     "startSec": 33.71,
+     "endSec": 33.85
+    },
+    {
+     "text": "add",
+     "startSec": 33.85,
+     "endSec": 34.01
+    },
+    {
+     "text": "one",
+     "startSec": 34.01,
+     "endSec": 34.25
+    },
+    {
+     "text": "more",
+     "startSec": 34.25,
+     "endSec": 34.45
+    },
+    {
+     "text": "topping",
+     "startSec": 34.45,
+     "endSec": 34.75
+    },
+    {
+     "text": "for",
+     "startSec": 34.75,
+     "endSec": 35.05
+    },
+    {
+     "text": "one",
+     "startSec": 35.05,
+     "endSec": 35.164
+    },
+    {
+     "text": "dollar?",
+     "startSec": 35.164,
+     "endSec": 35.43
+    }
+   ],
+   "linking": [
+    {
+     "span": "one more",
+     "type": "assimilation",
+     "ipa": "/wʌm mɔr/",
+     "noteJa": "one の語尾の /n/ が次の /m/ (両唇音) に合わせて /m/ に変わり、「ワン モア」ではなく「ワムモア」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "startSec": 36.966,
+   "endSec": 39.844,
+   "text": "Yes. Please put my chocolate chips on top.",
+   "translationJa": "はい。チョコレートチップを上にのせてください。",
+   "chunks": [
+    {
+     "text": "Yes.",
+     "startSec": 36.966,
+     "endSec": 37.186
+    },
+    {
+     "text": "Please put my chocolate chips",
+     "startSec": 37.606,
+     "endSec": 38.766
+    },
+    {
+     "text": "on top.",
+     "startSec": 38.766,
+     "endSec": 39.266
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes.",
+     "startSec": 36.966,
+     "endSec": 37.186
+    },
+    {
+     "text": "Please",
+     "startSec": 37.606,
+     "endSec": 37.806
+    },
+    {
+     "text": "put",
+     "startSec": 37.806,
+     "endSec": 38.006
+    },
+    {
+     "text": "my",
+     "startSec": 38.006,
+     "endSec": 38.146
+    },
+    {
+     "text": "chocolate",
+     "startSec": 38.146,
+     "endSec": 38.446
+    },
+    {
+     "text": "chips",
+     "startSec": 38.446,
+     "endSec": 38.766
+    },
+    {
+     "text": "on",
+     "startSec": 38.766,
+     "endSec": 39.026
+    },
+    {
+     "text": "top.",
+     "startSec": 39.026,
+     "endSec": 39.266
+    }
+   ],
+   "linking": [
+    {
+     "span": "put my",
+     "type": "assimilation",
+     "ipa": "/pʊp maɪ/",
+     "noteJa": "put の語尾の /t/ が次の /m/ (両唇音) に合わせて /p/ に変わり、「プットマイ」ではなく「プップマイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "startSec": 40.344,
+   "endSec": 44.922,
+   "text": "All right. That is six dollars in total. You can pay right here.",
+   "translationJa": "かしこまりました。合計で 6 ドルです。こちらでお支払いください。",
+   "chunks": [
+    {
+     "text": "All right.",
+     "startSec": 40.344,
+     "endSec": 40.784
+    },
+    {
+     "text": "That is six dollars in total.",
+     "startSec": 41.244,
+     "endSec": 42.764
+    },
+    {
+     "text": "You can pay right here.",
+     "startSec": 43.364,
+     "endSec": 44.444
+    }
+   ],
+   "words": [
+    {
+     "text": "All",
+     "startSec": 40.344,
+     "endSec": 40.491
+    },
+    {
+     "text": "right.",
+     "startSec": 40.491,
+     "endSec": 40.784
+    },
+    {
+     "text": "That",
+     "startSec": 41.244,
+     "endSec": 41.464
+    },
+    {
+     "text": "is",
+     "startSec": 41.464,
+     "endSec": 41.604
+    },
+    {
+     "text": "six",
+     "startSec": 41.604,
+     "endSec": 41.718
+    },
+    {
+     "text": "dollars",
+     "startSec": 41.718,
+     "endSec": 41.984
+    },
+    {
+     "text": "in",
+     "startSec": 41.984,
+     "endSec": 42.524
+    },
+    {
+     "text": "total.",
+     "startSec": 42.524,
+     "endSec": 42.764
+    },
+    {
+     "text": "You",
+     "startSec": 43.364,
+     "endSec": 43.544
+    },
+    {
+     "text": "can",
+     "startSec": 43.544,
+     "endSec": 43.704
+    },
+    {
+     "text": "pay",
+     "startSec": 43.704,
+     "endSec": 43.904
+    },
+    {
+     "text": "right",
+     "startSec": 43.904,
+     "endSec": 44.164
+    },
+    {
+     "text": "here.",
+     "startSec": 44.164,
+     "endSec": 44.444
+    }
+   ],
+   "linking": [
+    {
+     "span": "can pay",
+     "type": "assimilation",
+     "ipa": "/kəm peɪ/",
+     "noteJa": "can の語尾の /n/ が次の /p/ の影響で /m/ に変わり、「キャン ペイ」ではなく「カムペイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "startSec": 45.422,
+   "endSec": 52.481,
+   "text": "Here you go. Thank you for everything. This strawberry and banana ice cream looks wonderful, and I really appreciate it.",
+   "translationJa": "はい、どうぞ。本当にありがとうございます。このストロベリーとバナナのアイスクリームはおいしそうで、とてもうれしいです。",
+   "chunks": [
+    {
+     "text": "Here you go.",
+     "startSec": 45.422,
+     "endSec": 45.862
+    },
+    {
+     "text": "Thank you for everything.",
+     "startSec": 46.202,
+     "endSec": 47.042
+    },
+    {
+     "text": "This strawberry and banana ice cream looks wonderful,",
+     "startSec": 47.502,
+     "endSec": 50.162
+    },
+    {
+     "text": "and I really appreciate it.",
+     "startSec": 50.162,
+     "endSec": 51.722
+    }
+   ],
+   "words": [
+    {
+     "text": "Here",
+     "startSec": 45.422,
+     "endSec": 45.542
+    },
+    {
+     "text": "you",
+     "startSec": 45.542,
+     "endSec": 45.642
+    },
+    {
+     "text": "go.",
+     "startSec": 45.642,
+     "endSec": 45.862
+    },
+    {
+     "text": "Thank",
+     "startSec": 46.202,
+     "endSec": 46.322
+    },
+    {
+     "text": "you",
+     "startSec": 46.322,
+     "endSec": 46.502
+    },
+    {
+     "text": "for",
+     "startSec": 46.502,
+     "endSec": 46.662
+    },
+    {
+     "text": "everything.",
+     "startSec": 46.662,
+     "endSec": 47.042
+    },
+    {
+     "text": "This",
+     "startSec": 47.502,
+     "endSec": 47.622
+    },
+    {
+     "text": "strawberry",
+     "startSec": 47.622,
+     "endSec": 48.082
+    },
+    {
+     "text": "and",
+     "startSec": 48.082,
+     "endSec": 48.542
+    },
+    {
+     "text": "banana",
+     "startSec": 48.542,
+     "endSec": 48.762
+    },
+    {
+     "text": "ice",
+     "startSec": 48.762,
+     "endSec": 49.162
+    },
+    {
+     "text": "cream",
+     "startSec": 49.162,
+     "endSec": 49.422
+    },
+    {
+     "text": "looks",
+     "startSec": 49.422,
+     "endSec": 49.682
+    },
+    {
+     "text": "wonderful,",
+     "startSec": 49.682,
+     "endSec": 50.162
+    },
+    {
+     "text": "and",
+     "startSec": 50.162,
+     "endSec": 50.602
+    },
+    {
+     "text": "I",
+     "startSec": 50.602,
+     "endSec": 50.702
+    },
+    {
+     "text": "really",
+     "startSec": 50.702,
+     "endSec": 50.882
+    },
+    {
+     "text": "appreciate",
+     "startSec": 50.882,
+     "endSec": 51.382
+    },
+    {
+     "text": "it.",
+     "startSec": 51.382,
+     "endSec": 51.722
+    }
+   ],
+   "linking": []
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "startSec": 52.981,
+   "endSec": 56.282,
+   "text": "Thank you. You can get a spoon and napkins over there.",
+   "translationJa": "ありがとうございます。スプーンとナプキンはあちらにあります。",
+   "chunks": [
+    {
+     "text": "Thank you.",
+     "startSec": 52.981,
+     "endSec": 53.441
+    },
+    {
+     "text": "You can get a spoon and napkins over there.",
+     "startSec": 53.721,
+     "endSec": 55.821
+    }
+   ],
+   "words": [
+    {
+     "text": "Thank",
+     "startSec": 52.981,
+     "endSec": 53.181
+    },
+    {
+     "text": "you.",
+     "startSec": 53.181,
+     "endSec": 53.441
+    },
+    {
+     "text": "You",
+     "startSec": 53.721,
+     "endSec": 53.901
+    },
+    {
+     "text": "can",
+     "startSec": 53.901,
+     "endSec": 54.061
+    },
+    {
+     "text": "get",
+     "startSec": 54.061,
+     "endSec": 54.201
+    },
+    {
+     "text": "a",
+     "startSec": 54.201,
+     "endSec": 54.321
+    },
+    {
+     "text": "spoon",
+     "startSec": 54.321,
+     "endSec": 54.581
+    },
+    {
+     "text": "and",
+     "startSec": 54.581,
+     "endSec": 54.781
+    },
+    {
+     "text": "napkins",
+     "startSec": 54.781,
+     "endSec": 55.201
+    },
+    {
+     "text": "over",
+     "startSec": 55.201,
+     "endSec": 55.521
+    },
+    {
+     "text": "there.",
+     "startSec": 55.521,
+     "endSec": 55.821
+    }
+   ],
+   "linking": [
+    {
+     "span": "can get",
+     "type": "assimilation",
+     "ipa": "/kəŋ ɡɛt/",
+     "noteJa": "can の語尾の /n/ が次の軟口蓋音 /ɡ/ に合わせて /ŋ/ に変わり、「カンゲット」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+    }
+   ]
+  }
+ ]
+}

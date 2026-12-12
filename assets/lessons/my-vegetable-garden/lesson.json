@@ -1,0 +1,1235 @@
+{
+ "id": "my-vegetable-garden",
+ "title": "My Small Vegetable Garden",
+ "titleJa": "家庭菜園ではじめた野菜づくり",
+ "type": "monologue",
+ "level": "intermediate",
+ "category": "gardening",
+ "audio": "audio.m4a",
+ "durationSec": 57.271,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-12T05:26:52Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 4.575,
+   "text": "This spring I got the idea to grow vegetables in a corner of my yard.",
+   "translationJa": "今年の春、裏庭のすみで野菜を育ててみようと思い立ちました。",
+   "chunks": [
+    {
+     "text": "This spring I got the idea",
+     "startSec": 0.0,
+     "endSec": 1.4
+    },
+    {
+     "text": "to grow vegetables in a corner of my yard.",
+     "startSec": 1.4,
+     "endSec": 3.7
+    }
+   ],
+   "words": [
+    {
+     "text": "This",
+     "startSec": 0.0,
+     "endSec": 0.2
+    },
+    {
+     "text": "spring",
+     "startSec": 0.2,
+     "endSec": 0.5
+    },
+    {
+     "text": "I",
+     "startSec": 0.5,
+     "endSec": 0.8
+    },
+    {
+     "text": "got",
+     "startSec": 0.8,
+     "endSec": 0.98
+    },
+    {
+     "text": "the",
+     "startSec": 0.98,
+     "endSec": 1.14
+    },
+    {
+     "text": "idea",
+     "startSec": 1.14,
+     "endSec": 1.4
+    },
+    {
+     "text": "to",
+     "startSec": 1.4,
+     "endSec": 1.7
+    },
+    {
+     "text": "grow",
+     "startSec": 1.7,
+     "endSec": 1.86
+    },
+    {
+     "text": "vegetables",
+     "startSec": 1.86,
+     "endSec": 2.28
+    },
+    {
+     "text": "in",
+     "startSec": 2.28,
+     "endSec": 2.72
+    },
+    {
+     "text": "a",
+     "startSec": 2.72,
+     "endSec": 2.8
+    },
+    {
+     "text": "corner",
+     "startSec": 2.8,
+     "endSec": 3.04
+    },
+    {
+     "text": "of",
+     "startSec": 3.04,
+     "endSec": 3.28
+    },
+    {
+     "text": "my",
+     "startSec": 3.28,
+     "endSec": 3.42
+    },
+    {
+     "text": "yard.",
+     "startSec": 3.42,
+     "endSec": 3.7
+    }
+   ],
+   "linking": [
+    {
+     "span": "the idea",
+     "type": "intrusion",
+     "ipa": "/ði‿j‿aɪˈdiə/",
+     "noteJa": "the が母音の前で /ði/ となり、idea の母音へ移る際に /j/ が挟まるので、「ザ アイディア」ではなく「ディヤイディア」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 5.075,
+   "endSec": 9.746,
+   "text": "My uncle knows a lot about plants, and I asked him for some advice.",
+   "translationJa": "植物に詳しいおじがいて、アドバイスを頼みました。",
+   "chunks": [
+    {
+     "text": "My uncle knows a lot about plants,",
+     "startSec": 5.075,
+     "endSec": 6.915
+    },
+    {
+     "text": "and I asked him for some advice.",
+     "startSec": 7.195,
+     "endSec": 8.735
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 5.075,
+     "endSec": 5.195
+    },
+    {
+     "text": "uncle",
+     "startSec": 5.195,
+     "endSec": 5.435
+    },
+    {
+     "text": "knows",
+     "startSec": 5.435,
+     "endSec": 5.775
+    },
+    {
+     "text": "a",
+     "startSec": 5.775,
+     "endSec": 5.955
+    },
+    {
+     "text": "lot",
+     "startSec": 5.955,
+     "endSec": 6.135
+    },
+    {
+     "text": "about",
+     "startSec": 6.135,
+     "endSec": 6.395
+    },
+    {
+     "text": "plants,",
+     "startSec": 6.395,
+     "endSec": 6.915
+    },
+    {
+     "text": "and",
+     "startSec": 7.195,
+     "endSec": 7.335
+    },
+    {
+     "text": "I",
+     "startSec": 7.335,
+     "endSec": 7.455
+    },
+    {
+     "text": "asked",
+     "startSec": 7.455,
+     "endSec": 7.715
+    },
+    {
+     "text": "him",
+     "startSec": 7.715,
+     "endSec": 7.955
+    },
+    {
+     "text": "for",
+     "startSec": 7.955,
+     "endSec": 8.135
+    },
+    {
+     "text": "some",
+     "startSec": 8.135,
+     "endSec": 8.335
+    },
+    {
+     "text": "advice.",
+     "startSec": 8.335,
+     "endSec": 8.735
+    }
+   ],
+   "linking": [
+    {
+     "span": "My uncle",
+     "type": "intrusion",
+     "ipa": "/maɪ‿j‿ˈʌŋkəl/",
+     "noteJa": "my の母音 /aɪ/ から uncle の母音へ移る際に /j/ が挟まり、「マイ アンクル」ではなく「マイヤンクル」のように聞こえます。"
+    },
+    {
+     "span": "and I",
+     "type": "weak-form",
+     "ipa": "/ən‿aɪ/",
+     "noteJa": "and が弱形になって /ən/ になり、次の I とつながって「アンド アイ」ではなく「アナイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 10.246,
+   "endSec": 14.493,
+   "text": "He told me to go out and buy good soil before I put anything in.",
+   "translationJa": "何かを植える前に、いい土を買いに行くようにと言われました。",
+   "chunks": [
+    {
+     "text": "He told me to go out and buy good soil",
+     "startSec": 10.246,
+     "endSec": 12.226
+    },
+    {
+     "text": "before I put anything in.",
+     "startSec": 12.226,
+     "endSec": 13.666
+    }
+   ],
+   "words": [
+    {
+     "text": "He",
+     "startSec": 10.246,
+     "endSec": 10.346
+    },
+    {
+     "text": "told",
+     "startSec": 10.346,
+     "endSec": 10.546
+    },
+    {
+     "text": "me",
+     "startSec": 10.546,
+     "endSec": 10.766
+    },
+    {
+     "text": "to",
+     "startSec": 10.766,
+     "endSec": 10.906
+    },
+    {
+     "text": "go",
+     "startSec": 10.906,
+     "endSec": 11.066
+    },
+    {
+     "text": "out",
+     "startSec": 11.066,
+     "endSec": 11.286
+    },
+    {
+     "text": "and",
+     "startSec": 11.286,
+     "endSec": 11.446
+    },
+    {
+     "text": "buy",
+     "startSec": 11.446,
+     "endSec": 11.626
+    },
+    {
+     "text": "good",
+     "startSec": 11.626,
+     "endSec": 11.886
+    },
+    {
+     "text": "soil",
+     "startSec": 11.886,
+     "endSec": 12.226
+    },
+    {
+     "text": "before",
+     "startSec": 12.226,
+     "endSec": 12.566
+    },
+    {
+     "text": "I",
+     "startSec": 12.566,
+     "endSec": 12.846
+    },
+    {
+     "text": "put",
+     "startSec": 12.846,
+     "endSec": 13.006
+    },
+    {
+     "text": "anything",
+     "startSec": 13.006,
+     "endSec": 13.306
+    },
+    {
+     "text": "in.",
+     "startSec": 13.306,
+     "endSec": 13.666
+    }
+   ],
+   "linking": [
+    {
+     "span": "go out",
+     "type": "intrusion",
+     "ipa": "/ɡoʊ‿w‿aʊt/",
+     "noteJa": "go の母音 /oʊ/ の後ろに /w/ が滑り込んで out につながり、「ゴー アウト」ではなく「ゴウワウト」のように聞こえます。"
+    },
+    {
+     "span": "put anything",
+     "type": "linking",
+     "ipa": "/pʊt‿ˈɛniθɪŋ/",
+     "noteJa": "put の語尾の /t/ が次の anything につながって、「プット エニシング」ではなく「プッテニシング」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 14.993,
+   "endSec": 19.404,
+   "text": "On my day off I dug the soil and made two long rows for the seeds.",
+   "translationJa": "休みの日に土を耕して、種まき用の長い畝を2列作りました。",
+   "chunks": [
+    {
+     "text": "On my day off I dug the soil",
+     "startSec": 14.993,
+     "endSec": 16.493
+    },
+    {
+     "text": "and made two long rows for the seeds.",
+     "startSec": 16.493,
+     "endSec": 18.413
+    }
+   ],
+   "words": [
+    {
+     "text": "On",
+     "startSec": 14.993,
+     "endSec": 15.113
+    },
+    {
+     "text": "my",
+     "startSec": 15.113,
+     "endSec": 15.273
+    },
+    {
+     "text": "day",
+     "startSec": 15.273,
+     "endSec": 15.493
+    },
+    {
+     "text": "off",
+     "startSec": 15.493,
+     "endSec": 15.713
+    },
+    {
+     "text": "I",
+     "startSec": 15.713,
+     "endSec": 15.853
+    },
+    {
+     "text": "dug",
+     "startSec": 15.853,
+     "endSec": 16.033
+    },
+    {
+     "text": "the",
+     "startSec": 16.033,
+     "endSec": 16.233
+    },
+    {
+     "text": "soil",
+     "startSec": 16.233,
+     "endSec": 16.493
+    },
+    {
+     "text": "and",
+     "startSec": 16.493,
+     "endSec": 16.813
+    },
+    {
+     "text": "made",
+     "startSec": 16.813,
+     "endSec": 16.973
+    },
+    {
+     "text": "two",
+     "startSec": 16.973,
+     "endSec": 17.233
+    },
+    {
+     "text": "long",
+     "startSec": 17.233,
+     "endSec": 17.493
+    },
+    {
+     "text": "rows",
+     "startSec": 17.493,
+     "endSec": 17.793
+    },
+    {
+     "text": "for",
+     "startSec": 17.793,
+     "endSec": 18.053
+    },
+    {
+     "text": "the",
+     "startSec": 18.053,
+     "endSec": 18.153
+    },
+    {
+     "text": "seeds.",
+     "startSec": 18.153,
+     "endSec": 18.413
+    }
+   ],
+   "linking": [
+    {
+     "span": "day off",
+     "type": "intrusion",
+     "ipa": "/deɪ‿j‿ɔf/",
+     "noteJa": "day の母音 /eɪ/ から off の母音へ移る際に /j/ が挟まり、「デイ オフ」ではなく「デイヤフ」のようにつながります。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 19.904,
+   "endSec": 24.679,
+   "text": "In May I put in seeds of tomatoes, cucumbers, and green onions.",
+   "translationJa": "5月にトマト、きゅうり、万能ねぎの種をまきました。",
+   "chunks": [
+    {
+     "text": "In May I put in seeds",
+     "startSec": 19.904,
+     "endSec": 21.004
+    },
+    {
+     "text": "of tomatoes, cucumbers, and green onions.",
+     "startSec": 21.004,
+     "endSec": 23.584
+    }
+   ],
+   "words": [
+    {
+     "text": "In",
+     "startSec": 19.904,
+     "endSec": 20.044
+    },
+    {
+     "text": "May",
+     "startSec": 20.044,
+     "endSec": 20.204
+    },
+    {
+     "text": "I",
+     "startSec": 20.204,
+     "endSec": 20.404
+    },
+    {
+     "text": "put",
+     "startSec": 20.404,
+     "endSec": 20.624
+    },
+    {
+     "text": "in",
+     "startSec": 20.624,
+     "endSec": 20.784
+    },
+    {
+     "text": "seeds",
+     "startSec": 20.784,
+     "endSec": 21.004
+    },
+    {
+     "text": "of",
+     "startSec": 21.004,
+     "endSec": 21.264
+    },
+    {
+     "text": "tomatoes,",
+     "startSec": 21.264,
+     "endSec": 21.624
+    },
+    {
+     "text": "cucumbers,",
+     "startSec": 22.124,
+     "endSec": 22.644
+    },
+    {
+     "text": "and",
+     "startSec": 22.644,
+     "endSec": 23.064
+    },
+    {
+     "text": "green",
+     "startSec": 23.064,
+     "endSec": 23.284
+    },
+    {
+     "text": "onions.",
+     "startSec": 23.284,
+     "endSec": 23.584
+    }
+   ],
+   "linking": [
+    {
+     "span": "May I",
+     "type": "intrusion",
+     "ipa": "/meɪ‿j‿aɪ/",
+     "noteJa": "May の母音 /eɪ/ から I の母音へ移る際に /j/ が挟まり、「メイ アイ」ではなく「メイヤイ」のようにつながります。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 25.179,
+   "endSec": 27.837,
+   "text": "Every day I went out to give the plants water.",
+   "translationJa": "毎日、植物に水をあげに出かけました。",
+   "chunks": [
+    {
+     "text": "Every day I went out",
+     "startSec": 25.179,
+     "endSec": 26.219
+    },
+    {
+     "text": "to give the plants water.",
+     "startSec": 26.219,
+     "endSec": 27.239
+    }
+   ],
+   "words": [
+    {
+     "text": "Every",
+     "startSec": 25.179,
+     "endSec": 25.379
+    },
+    {
+     "text": "day",
+     "startSec": 25.379,
+     "endSec": 25.619
+    },
+    {
+     "text": "I",
+     "startSec": 25.619,
+     "endSec": 25.839
+    },
+    {
+     "text": "went",
+     "startSec": 25.839,
+     "endSec": 25.999
+    },
+    {
+     "text": "out",
+     "startSec": 25.999,
+     "endSec": 26.219
+    },
+    {
+     "text": "to",
+     "startSec": 26.219,
+     "endSec": 26.399
+    },
+    {
+     "text": "give",
+     "startSec": 26.399,
+     "endSec": 26.539
+    },
+    {
+     "text": "the",
+     "startSec": 26.539,
+     "endSec": 26.699
+    },
+    {
+     "text": "plants",
+     "startSec": 26.699,
+     "endSec": 26.879
+    },
+    {
+     "text": "water.",
+     "startSec": 26.879,
+     "endSec": 27.239
+    }
+   ],
+   "linking": [
+    {
+     "span": "day I",
+     "type": "intrusion",
+     "ipa": "/deɪ‿j‿aɪ/",
+     "noteJa": "day の母音 /eɪ/ から I の母音へ移る際に /j/ が挟まり、「デイ アイ」ではなく「デイヤイ」のようにつながります。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 28.337,
+   "endSec": 32.399,
+   "text": "Two weeks later I saw a yellow leaf on my cucumber plant.",
+   "translationJa": "2週間後、きゅうりの苗に黄色い葉が1枚見えました。",
+   "chunks": [
+    {
+     "text": "Two weeks later",
+     "startSec": 28.337,
+     "endSec": 29.057
+    },
+    {
+     "text": "I saw a yellow leaf",
+     "startSec": 29.057,
+     "endSec": 30.317
+    },
+    {
+     "text": "on my cucumber plant.",
+     "startSec": 30.317,
+     "endSec": 31.477
+    }
+   ],
+   "words": [
+    {
+     "text": "Two",
+     "startSec": 28.337,
+     "endSec": 28.477
+    },
+    {
+     "text": "weeks",
+     "startSec": 28.477,
+     "endSec": 28.697
+    },
+    {
+     "text": "later",
+     "startSec": 28.697,
+     "endSec": 29.057
+    },
+    {
+     "text": "I",
+     "startSec": 29.057,
+     "endSec": 29.317
+    },
+    {
+     "text": "saw",
+     "startSec": 29.317,
+     "endSec": 29.537
+    },
+    {
+     "text": "a",
+     "startSec": 29.537,
+     "endSec": 29.697
+    },
+    {
+     "text": "yellow",
+     "startSec": 29.697,
+     "endSec": 29.977
+    },
+    {
+     "text": "leaf",
+     "startSec": 29.977,
+     "endSec": 30.317
+    },
+    {
+     "text": "on",
+     "startSec": 30.317,
+     "endSec": 30.537
+    },
+    {
+     "text": "my",
+     "startSec": 30.537,
+     "endSec": 30.697
+    },
+    {
+     "text": "cucumber",
+     "startSec": 30.697,
+     "endSec": 31.197
+    },
+    {
+     "text": "plant.",
+     "startSec": 31.197,
+     "endSec": 31.477
+    }
+   ],
+   "linking": [
+    {
+     "span": "saw a",
+     "type": "intrusion",
+     "ipa": "/sɔː‿w‿ə/",
+     "noteJa": "saw の母音 /ɔ/ の後ろに /w/ が挟まって a につながり、「ソー ア」ではなく「ソウワ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 32.899,
+   "endSec": 38.446,
+   "text": "I called my uncle, and I asked what was wrong. He said I was giving them too much water.",
+   "translationJa": "おじに電話で何がいけないのか聞きました。「水のあげすぎだよ」と言われました。",
+   "chunks": [
+    {
+     "text": "I called my uncle,",
+     "startSec": 32.899,
+     "endSec": 33.839
+    },
+    {
+     "text": "and I asked what was wrong.",
+     "startSec": 33.839,
+     "endSec": 35.379
+    },
+    {
+     "text": "He said I was giving them too much water.",
+     "startSec": 35.879,
+     "endSec": 37.879
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 32.899,
+     "endSec": 32.979
+    },
+    {
+     "text": "called",
+     "startSec": 32.979,
+     "endSec": 33.239
+    },
+    {
+     "text": "my",
+     "startSec": 33.239,
+     "endSec": 33.459
+    },
+    {
+     "text": "uncle,",
+     "startSec": 33.459,
+     "endSec": 33.839
+    },
+    {
+     "text": "and",
+     "startSec": 33.839,
+     "endSec": 34.179
+    },
+    {
+     "text": "I",
+     "startSec": 34.179,
+     "endSec": 34.319
+    },
+    {
+     "text": "asked",
+     "startSec": 34.319,
+     "endSec": 34.619
+    },
+    {
+     "text": "what",
+     "startSec": 34.619,
+     "endSec": 34.899
+    },
+    {
+     "text": "was",
+     "startSec": 34.899,
+     "endSec": 35.059
+    },
+    {
+     "text": "wrong.",
+     "startSec": 35.059,
+     "endSec": 35.379
+    },
+    {
+     "text": "He",
+     "startSec": 35.879,
+     "endSec": 35.999
+    },
+    {
+     "text": "said",
+     "startSec": 35.999,
+     "endSec": 36.219
+    },
+    {
+     "text": "I",
+     "startSec": 36.219,
+     "endSec": 36.399
+    },
+    {
+     "text": "was",
+     "startSec": 36.399,
+     "endSec": 36.539
+    },
+    {
+     "text": "giving",
+     "startSec": 36.539,
+     "endSec": 36.779
+    },
+    {
+     "text": "them",
+     "startSec": 36.779,
+     "endSec": 37.079
+    },
+    {
+     "text": "too",
+     "startSec": 37.079,
+     "endSec": 37.279
+    },
+    {
+     "text": "much",
+     "startSec": 37.279,
+     "endSec": 37.519
+    },
+    {
+     "text": "water.",
+     "startSec": 37.519,
+     "endSec": 37.879
+    }
+   ],
+   "linking": [
+    {
+     "span": "I asked",
+     "type": "intrusion",
+     "ipa": "/aɪ‿j‿æskt/",
+     "noteJa": "I の母音 /aɪ/ から asked の母音へ移る際に /j/ が挟まり、「アイ アスクト」ではなく「アイヤスクト」のようにつながります。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 38.946,
+   "endSec": 42.937,
+   "text": "So I stopped watering every day and gave them less for a week.",
+   "translationJa": "それで毎日の水やりをやめて、1週間は水を控えました。",
+   "chunks": [
+    {
+     "text": "So I stopped watering every day",
+     "startSec": 38.946,
+     "endSec": 40.606
+    },
+    {
+     "text": "and gave them less for a week.",
+     "startSec": 40.606,
+     "endSec": 42.086
+    }
+   ],
+   "words": [
+    {
+     "text": "So",
+     "startSec": 38.946,
+     "endSec": 39.106
+    },
+    {
+     "text": "I",
+     "startSec": 39.106,
+     "endSec": 39.246
+    },
+    {
+     "text": "stopped",
+     "startSec": 39.246,
+     "endSec": 39.526
+    },
+    {
+     "text": "watering",
+     "startSec": 39.526,
+     "endSec": 39.886
+    },
+    {
+     "text": "every",
+     "startSec": 39.886,
+     "endSec": 40.306
+    },
+    {
+     "text": "day",
+     "startSec": 40.306,
+     "endSec": 40.606
+    },
+    {
+     "text": "and",
+     "startSec": 40.606,
+     "endSec": 40.846
+    },
+    {
+     "text": "gave",
+     "startSec": 40.846,
+     "endSec": 41.026
+    },
+    {
+     "text": "them",
+     "startSec": 41.026,
+     "endSec": 41.246
+    },
+    {
+     "text": "less",
+     "startSec": 41.246,
+     "endSec": 41.506
+    },
+    {
+     "text": "for",
+     "startSec": 41.506,
+     "endSec": 41.766
+    },
+    {
+     "text": "a",
+     "startSec": 41.766,
+     "endSec": 41.866
+    },
+    {
+     "text": "week.",
+     "startSec": 41.866,
+     "endSec": 42.086
+    }
+   ],
+   "linking": [
+    {
+     "span": "for a",
+     "type": "weak-form",
+     "ipa": "/fər‿ə/",
+     "noteJa": "for が弱形の /fər/ になり、次の a とつながって「フォー ア」ではなく「ファラ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 43.437,
+   "endSec": 47.497,
+   "text": "Then one morning I was glad to see it making new green leaves.",
+   "translationJa": "するとある朝、新しい緑の葉をつけているのを見てうれしくなりました。",
+   "chunks": [
+    {
+     "text": "Then one morning I was glad",
+     "startSec": 43.437,
+     "endSec": 44.817
+    },
+    {
+     "text": "to see it making new green leaves.",
+     "startSec": 44.817,
+     "endSec": 46.497
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 43.437,
+     "endSec": 43.657
+    },
+    {
+     "text": "one",
+     "startSec": 43.657,
+     "endSec": 43.897
+    },
+    {
+     "text": "morning",
+     "startSec": 43.897,
+     "endSec": 44.197
+    },
+    {
+     "text": "I",
+     "startSec": 44.197,
+     "endSec": 44.417
+    },
+    {
+     "text": "was",
+     "startSec": 44.417,
+     "endSec": 44.557
+    },
+    {
+     "text": "glad",
+     "startSec": 44.557,
+     "endSec": 44.817
+    },
+    {
+     "text": "to",
+     "startSec": 44.817,
+     "endSec": 45.077
+    },
+    {
+     "text": "see",
+     "startSec": 45.077,
+     "endSec": 45.257
+    },
+    {
+     "text": "it",
+     "startSec": 45.257,
+     "endSec": 45.377
+    },
+    {
+     "text": "making",
+     "startSec": 45.377,
+     "endSec": 45.597
+    },
+    {
+     "text": "new",
+     "startSec": 45.597,
+     "endSec": 45.917
+    },
+    {
+     "text": "green",
+     "startSec": 45.917,
+     "endSec": 46.157
+    },
+    {
+     "text": "leaves.",
+     "startSec": 46.157,
+     "endSec": 46.497
+    }
+   ],
+   "linking": [
+    {
+     "span": "see it",
+     "type": "intrusion",
+     "ipa": "/siː‿j‿ɪt/",
+     "noteJa": "see の母音 /iː/ から it の母音へ移る際に /j/ が挟まり、「シー イット」ではなく「シーィット」のようにつながります。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 47.997,
+   "endSec": 52.484,
+   "text": "In August I picked my first tomato and it was big and red.",
+   "translationJa": "8月に初めてのトマトを収穫しました。大きくて赤い実でした。",
+   "chunks": [
+    {
+     "text": "In August I picked my first tomato",
+     "startSec": 47.997,
+     "endSec": 50.217
+    },
+    {
+     "text": "and it was big and red.",
+     "startSec": 50.217,
+     "endSec": 51.657
+    }
+   ],
+   "words": [
+    {
+     "text": "In",
+     "startSec": 47.997,
+     "endSec": 48.097
+    },
+    {
+     "text": "August",
+     "startSec": 48.097,
+     "endSec": 48.417
+    },
+    {
+     "text": "I",
+     "startSec": 48.697,
+     "endSec": 49.017
+    },
+    {
+     "text": "picked",
+     "startSec": 49.017,
+     "endSec": 49.317
+    },
+    {
+     "text": "my",
+     "startSec": 49.317,
+     "endSec": 49.577
+    },
+    {
+     "text": "first",
+     "startSec": 49.577,
+     "endSec": 49.857
+    },
+    {
+     "text": "tomato",
+     "startSec": 49.857,
+     "endSec": 50.217
+    },
+    {
+     "text": "and",
+     "startSec": 50.217,
+     "endSec": 50.677
+    },
+    {
+     "text": "it",
+     "startSec": 50.677,
+     "endSec": 50.777
+    },
+    {
+     "text": "was",
+     "startSec": 50.777,
+     "endSec": 50.917
+    },
+    {
+     "text": "big",
+     "startSec": 50.917,
+     "endSec": 51.217
+    },
+    {
+     "text": "and",
+     "startSec": 51.217,
+     "endSec": 51.397
+    },
+    {
+     "text": "red.",
+     "startSec": 51.397,
+     "endSec": 51.657
+    }
+   ],
+   "linking": [
+    {
+     "span": "tomato and",
+     "type": "intrusion",
+     "ipa": "/təˈmeɪtoʊ‿w‿ənd/",
+     "noteJa": "tomato の母音 /oʊ/ の後ろに /w/ が滑り込んで and につながり、「トメイトー アンド」ではなく「トメイトーワンド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 52.984,
+   "endSec": 57.271,
+   "text": "I cut it up for dinner, and it tasted better than any store tomato.",
+   "translationJa": "夕食に切って食べてみると、店で買うトマトよりおいしかったです。",
+   "chunks": [
+    {
+     "text": "I cut it up for dinner,",
+     "startSec": 52.984,
+     "endSec": 54.044
+    },
+    {
+     "text": "and it tasted better than any store tomato.",
+     "startSec": 54.344,
+     "endSec": 56.264
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 52.984,
+     "endSec": 53.064
+    },
+    {
+     "text": "cut",
+     "startSec": 53.064,
+     "endSec": 53.304
+    },
+    {
+     "text": "it",
+     "startSec": 53.304,
+     "endSec": 53.424
+    },
+    {
+     "text": "up",
+     "startSec": 53.424,
+     "endSec": 53.564
+    },
+    {
+     "text": "for",
+     "startSec": 53.564,
+     "endSec": 53.744
+    },
+    {
+     "text": "dinner,",
+     "startSec": 53.744,
+     "endSec": 54.044
+    },
+    {
+     "text": "and",
+     "startSec": 54.344,
+     "endSec": 54.444
+    },
+    {
+     "text": "it",
+     "startSec": 54.444,
+     "endSec": 54.544
+    },
+    {
+     "text": "tasted",
+     "startSec": 54.544,
+     "endSec": 54.784
+    },
+    {
+     "text": "better",
+     "startSec": 54.784,
+     "endSec": 55.224
+    },
+    {
+     "text": "than",
+     "startSec": 55.224,
+     "endSec": 55.504
+    },
+    {
+     "text": "any",
+     "startSec": 55.504,
+     "endSec": 55.664
+    },
+    {
+     "text": "store",
+     "startSec": 55.664,
+     "endSec": 55.964
+    },
+    {
+     "text": "tomato.",
+     "startSec": 55.964,
+     "endSec": 56.264
+    }
+   ],
+   "linking": [
+    {
+     "span": "cut it",
+     "type": "flapping",
+     "ipa": "/kʌɾ‿ɪt/",
+     "noteJa": "cut の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「カット イット」ではなく「カリット」のように一息で聞こえます。"
+    }
+   ]
+  }
+ ]
+}

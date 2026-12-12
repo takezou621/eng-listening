@@ -1,0 +1,1087 @@
+{
+ "id": "booking-a-tennis-court",
+ "title": "Booking a Tennis Court",
+ "titleJa": "テニスコートを予約する",
+ "type": "conversation",
+ "level": "intermediate",
+ "category": "tennis",
+ "audio": "audio.m4a",
+ "durationSec": 49.059,
+ "speakerNames": {
+  "female": "Laura",
+  "male": "Ben"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-12T05:22:56Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "female",
+   "startSec": 0.0,
+   "endSec": 4.802,
+   "text": "Good afternoon. This is Riverside Sports Center. How can I help you?",
+   "translationJa": "こんにちは。リバーサイド スポーツセンターです。どのようなご用件でしょうか。",
+   "chunks": [
+    {
+     "text": "Good afternoon.",
+     "startSec": 0.0,
+     "endSec": 0.62
+    },
+    {
+     "text": "This is Riverside Sports Center.",
+     "startSec": 1.14,
+     "endSec": 2.76
+    },
+    {
+     "text": "How can I help you?",
+     "startSec": 3.4,
+     "endSec": 4.32
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 0.0,
+     "endSec": 0.16
+    },
+    {
+     "text": "afternoon.",
+     "startSec": 0.16,
+     "endSec": 0.62
+    },
+    {
+     "text": "This",
+     "startSec": 1.14,
+     "endSec": 1.32
+    },
+    {
+     "text": "is",
+     "startSec": 1.32,
+     "endSec": 1.48
+    },
+    {
+     "text": "Riverside",
+     "startSec": 1.48,
+     "endSec": 1.7
+    },
+    {
+     "text": "Sports",
+     "startSec": 1.7,
+     "endSec": 2.32
+    },
+    {
+     "text": "Center.",
+     "startSec": 2.32,
+     "endSec": 2.76
+    },
+    {
+     "text": "How",
+     "startSec": 3.4,
+     "endSec": 3.56
+    },
+    {
+     "text": "can",
+     "startSec": 3.56,
+     "endSec": 3.72
+    },
+    {
+     "text": "I",
+     "startSec": 3.72,
+     "endSec": 3.84
+    },
+    {
+     "text": "help",
+     "startSec": 3.84,
+     "endSec": 4.06
+    },
+    {
+     "text": "you?",
+     "startSec": 4.06,
+     "endSec": 4.32
+    }
+   ],
+   "linking": [
+    {
+     "span": "can I",
+     "type": "weak-form",
+     "ipa": "/kən‿aɪ/",
+     "noteJa": "can が弱形になって /kən/ になり、次の I とつながって「キャン アイ」ではなく「キャナイ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "male",
+   "startSec": 5.302,
+   "endSec": 9.605,
+   "text": "Hello, this is Ben. I would like to book one court for Saturday morning.",
+   "translationJa": "もしもし、ベンです。土曜の朝にテニスコートを 1 面予約したいのですが。",
+   "chunks": [
+    {
+     "text": "Hello, this is Ben.",
+     "startSec": 5.302,
+     "endSec": 6.422
+    },
+    {
+     "text": "I would like to book one court",
+     "startSec": 6.922,
+     "endSec": 8.162
+    },
+    {
+     "text": "for Saturday morning.",
+     "startSec": 8.162,
+     "endSec": 9.102
+    }
+   ],
+   "words": [
+    {
+     "text": "Hello,",
+     "startSec": 5.302,
+     "endSec": 5.562
+    },
+    {
+     "text": "this",
+     "startSec": 5.902,
+     "endSec": 6.042
+    },
+    {
+     "text": "is",
+     "startSec": 6.042,
+     "endSec": 6.162
+    },
+    {
+     "text": "Ben.",
+     "startSec": 6.162,
+     "endSec": 6.422
+    },
+    {
+     "text": "I",
+     "startSec": 6.922,
+     "endSec": 7.022
+    },
+    {
+     "text": "would",
+     "startSec": 7.022,
+     "endSec": 7.122
+    },
+    {
+     "text": "like",
+     "startSec": 7.122,
+     "endSec": 7.262
+    },
+    {
+     "text": "to",
+     "startSec": 7.262,
+     "endSec": 7.402
+    },
+    {
+     "text": "book",
+     "startSec": 7.402,
+     "endSec": 7.582
+    },
+    {
+     "text": "one",
+     "startSec": 7.582,
+     "endSec": 7.842
+    },
+    {
+     "text": "court",
+     "startSec": 7.842,
+     "endSec": 8.162
+    },
+    {
+     "text": "for",
+     "startSec": 8.162,
+     "endSec": 8.382
+    },
+    {
+     "text": "Saturday",
+     "startSec": 8.382,
+     "endSec": 8.622
+    },
+    {
+     "text": "morning.",
+     "startSec": 8.622,
+     "endSec": 9.102
+    }
+   ],
+   "linking": [
+    {
+     "span": "one court",
+     "type": "assimilation",
+     "ipa": "/wʌŋ kɔrt/",
+     "noteJa": "one の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「ワンコート」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "startSec": 10.105,
+   "endSec": 15.046,
+   "text": "Of course. We have hard courts and clay courts. Which one would you like?",
+   "translationJa": "かしこまりました。ハードコートとクレイコートがございます。どちらになさいますか。",
+   "chunks": [
+    {
+     "text": "Of course.",
+     "startSec": 10.105,
+     "endSec": 10.465
+    },
+    {
+     "text": "We have hard courts and clay courts.",
+     "startSec": 11.025,
+     "endSec": 12.825
+    },
+    {
+     "text": "Which one would you like?",
+     "startSec": 13.465,
+     "endSec": 14.485
+    }
+   ],
+   "words": [
+    {
+     "text": "Of",
+     "startSec": 10.105,
+     "endSec": 10.265
+    },
+    {
+     "text": "course.",
+     "startSec": 10.265,
+     "endSec": 10.465
+    },
+    {
+     "text": "We",
+     "startSec": 11.025,
+     "endSec": 11.225
+    },
+    {
+     "text": "have",
+     "startSec": 11.225,
+     "endSec": 11.425
+    },
+    {
+     "text": "hard",
+     "startSec": 11.425,
+     "endSec": 11.665
+    },
+    {
+     "text": "courts",
+     "startSec": 11.665,
+     "endSec": 11.925
+    },
+    {
+     "text": "and",
+     "startSec": 11.925,
+     "endSec": 12.265
+    },
+    {
+     "text": "clay",
+     "startSec": 12.265,
+     "endSec": 12.485
+    },
+    {
+     "text": "courts.",
+     "startSec": 12.485,
+     "endSec": 12.825
+    },
+    {
+     "text": "Which",
+     "startSec": 13.465,
+     "endSec": 13.685
+    },
+    {
+     "text": "one",
+     "startSec": 13.685,
+     "endSec": 13.965
+    },
+    {
+     "text": "would",
+     "startSec": 13.965,
+     "endSec": 14.105
+    },
+    {
+     "text": "you",
+     "startSec": 14.105,
+     "endSec": 14.245
+    },
+    {
+     "text": "like?",
+     "startSec": 14.245,
+     "endSec": 14.485
+    }
+   ],
+   "linking": [
+    {
+     "span": "would you",
+     "type": "palatalization",
+     "ipa": "/ˈwʊdʒə/",
+     "noteJa": "would の語尾の /d/ が次の you の /j/ とくっついて /ʤ/ になり、「ウッド ユー」ではなく「ウジュ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "startSec": 15.546,
+   "endSec": 19.199,
+   "text": "A hard court, please. My friend can come only in the morning.",
+   "translationJa": "ハードコートでお願いします。友だちは朝しか来られないものですから。",
+   "chunks": [
+    {
+     "text": "A hard court, please.",
+     "startSec": 15.546,
+     "endSec": 16.546
+    },
+    {
+     "text": "My friend can come only in the morning.",
+     "startSec": 17.166,
+     "endSec": 18.686
+    }
+   ],
+   "words": [
+    {
+     "text": "A",
+     "startSec": 15.546,
+     "endSec": 15.626
+    },
+    {
+     "text": "hard",
+     "startSec": 15.626,
+     "endSec": 15.806
+    },
+    {
+     "text": "court,",
+     "startSec": 15.806,
+     "endSec": 16.086
+    },
+    {
+     "text": "please.",
+     "startSec": 16.326,
+     "endSec": 16.546
+    },
+    {
+     "text": "My",
+     "startSec": 17.166,
+     "endSec": 17.266
+    },
+    {
+     "text": "friend",
+     "startSec": 17.266,
+     "endSec": 17.526
+    },
+    {
+     "text": "can",
+     "startSec": 17.526,
+     "endSec": 17.726
+    },
+    {
+     "text": "come",
+     "startSec": 17.726,
+     "endSec": 17.926
+    },
+    {
+     "text": "only",
+     "startSec": 17.926,
+     "endSec": 18.126
+    },
+    {
+     "text": "in",
+     "startSec": 18.126,
+     "endSec": 18.326
+    },
+    {
+     "text": "the",
+     "startSec": 18.326,
+     "endSec": 18.406
+    },
+    {
+     "text": "morning.",
+     "startSec": 18.406,
+     "endSec": 18.686
+    }
+   ],
+   "linking": [
+    {
+     "span": "can come",
+     "type": "assimilation",
+     "ipa": "/kəŋ kʌm/",
+     "noteJa": "can の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「キャンカム」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "startSec": 19.699,
+   "endSec": 23.941,
+   "text": "Ten o'clock is free. A hard court would be twelve dollars per hour.",
+   "translationJa": "10 時のコートが空いていますよ。ハードコートは 1 時間 12 ドルです。",
+   "chunks": [
+    {
+     "text": "Ten o'clock is free.",
+     "startSec": 19.699,
+     "endSec": 20.799
+    },
+    {
+     "text": "A hard court would be twelve dollars",
+     "startSec": 21.099,
+     "endSec": 22.539
+    },
+    {
+     "text": "per hour.",
+     "startSec": 22.539,
+     "endSec": 23.419
+    }
+   ],
+   "words": [
+    {
+     "text": "Ten",
+     "startSec": 19.699,
+     "endSec": 19.885
+    },
+    {
+     "text": "o'clock",
+     "startSec": 19.885,
+     "endSec": 20.319
+    },
+    {
+     "text": "is",
+     "startSec": 20.319,
+     "endSec": 20.519
+    },
+    {
+     "text": "free.",
+     "startSec": 20.519,
+     "endSec": 20.799
+    },
+    {
+     "text": "A",
+     "startSec": 21.099,
+     "endSec": 21.259
+    },
+    {
+     "text": "hard",
+     "startSec": 21.259,
+     "endSec": 21.479
+    },
+    {
+     "text": "court",
+     "startSec": 21.479,
+     "endSec": 21.779
+    },
+    {
+     "text": "would",
+     "startSec": 21.779,
+     "endSec": 22.019
+    },
+    {
+     "text": "be",
+     "startSec": 22.019,
+     "endSec": 22.159
+    },
+    {
+     "text": "twelve",
+     "startSec": 22.159,
+     "endSec": 22.334
+    },
+    {
+     "text": "dollars",
+     "startSec": 22.334,
+     "endSec": 22.539
+    },
+    {
+     "text": "per",
+     "startSec": 22.539,
+     "endSec": 23.099
+    },
+    {
+     "text": "hour.",
+     "startSec": 23.099,
+     "endSec": 23.419
+    }
+   ],
+   "linking": [
+    {
+     "span": "Ten o'clock",
+     "type": "linking",
+     "ipa": "/tɛn‿əˈklɑk/",
+     "noteJa": "Ten の語尾の /n/ が次の o'clock につながって、「テン オクロック」ではなく「テナクロック」のように一息で聞こえます。"
+    },
+    {
+     "span": "would be",
+     "type": "assimilation",
+     "ipa": "/wʊb bi/",
+     "noteJa": "would の語尾の /d/ が次の /b/ (両唇音) の影響で /b/ になり、「ウッドビー」ではなく「ウッビー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "startSec": 24.441,
+   "endSec": 28.533,
+   "text": "Sounds good. One more thing. Do you rent rackets at the front desk?",
+   "translationJa": "わかりました。あと 1 つ伺います。ラケットの貸し出しはありますか。",
+   "chunks": [
+    {
+     "text": "Sounds good.",
+     "startSec": 24.441,
+     "endSec": 25.081
+    },
+    {
+     "text": "One more thing.",
+     "startSec": 25.401,
+     "endSec": 26.121
+    },
+    {
+     "text": "Do you rent rackets at the front desk?",
+     "startSec": 26.121,
+     "endSec": 27.981
+    }
+   ],
+   "words": [
+    {
+     "text": "Sounds",
+     "startSec": 24.441,
+     "endSec": 24.681
+    },
+    {
+     "text": "good.",
+     "startSec": 24.681,
+     "endSec": 25.081
+    },
+    {
+     "text": "One",
+     "startSec": 25.401,
+     "endSec": 25.561
+    },
+    {
+     "text": "more",
+     "startSec": 25.561,
+     "endSec": 25.761
+    },
+    {
+     "text": "thing.",
+     "startSec": 25.761,
+     "endSec": 26.121
+    },
+    {
+     "text": "Do",
+     "startSec": 26.121,
+     "endSec": 26.561
+    },
+    {
+     "text": "you",
+     "startSec": 26.561,
+     "endSec": 26.681
+    },
+    {
+     "text": "rent",
+     "startSec": 26.681,
+     "endSec": 26.861
+    },
+    {
+     "text": "rackets",
+     "startSec": 26.861,
+     "endSec": 27.321
+    },
+    {
+     "text": "at",
+     "startSec": 27.321,
+     "endSec": 27.441
+    },
+    {
+     "text": "the",
+     "startSec": 27.441,
+     "endSec": 27.521
+    },
+    {
+     "text": "front",
+     "startSec": 27.521,
+     "endSec": 27.741
+    },
+    {
+     "text": "desk?",
+     "startSec": 27.741,
+     "endSec": 27.981
+    }
+   ],
+   "linking": [
+    {
+     "span": "One more",
+     "type": "assimilation",
+     "ipa": "/wʌm mɔr/",
+     "noteJa": "one の語尾の /n/ が次の /m/ (両唇音) に合わせて /m/ に変わり、「ワン モア」ではなく「ワムモア」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "startSec": 29.033,
+   "endSec": 32.175,
+   "text": "Yes. You can get one for three dollars a day.",
+   "translationJa": "はい。1 日 3 ドルでお貸しできます。",
+   "chunks": [
+    {
+     "text": "Yes.",
+     "startSec": 29.033,
+     "endSec": 29.313
+    },
+    {
+     "text": "You can get one",
+     "startSec": 29.753,
+     "endSec": 30.453
+    },
+    {
+     "text": "for three dollars a day.",
+     "startSec": 30.453,
+     "endSec": 31.613
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes.",
+     "startSec": 29.033,
+     "endSec": 29.313
+    },
+    {
+     "text": "You",
+     "startSec": 29.753,
+     "endSec": 29.933
+    },
+    {
+     "text": "can",
+     "startSec": 29.933,
+     "endSec": 30.093
+    },
+    {
+     "text": "get",
+     "startSec": 30.093,
+     "endSec": 30.253
+    },
+    {
+     "text": "one",
+     "startSec": 30.253,
+     "endSec": 30.453
+    },
+    {
+     "text": "for",
+     "startSec": 30.453,
+     "endSec": 30.673
+    },
+    {
+     "text": "three",
+     "startSec": 30.673,
+     "endSec": 30.798
+    },
+    {
+     "text": "dollars",
+     "startSec": 30.798,
+     "endSec": 30.973
+    },
+    {
+     "text": "a",
+     "startSec": 30.973,
+     "endSec": 31.453
+    },
+    {
+     "text": "day.",
+     "startSec": 31.453,
+     "endSec": 31.613
+    }
+   ],
+   "linking": [
+    {
+     "span": "can get",
+     "type": "assimilation",
+     "ipa": "/kəŋ ɡɛt/",
+     "noteJa": "can の語尾の /n/ が次の軟口蓋音 /ɡ/ に合わせて /ŋ/ に変わり、「カンゲット」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "startSec": 32.675,
+   "endSec": 35.861,
+   "text": "Great. What happens if I cannot make it on Saturday?",
+   "translationJa": "いいですね。もし土曜に行けなくなった場合はどうすればいいですか。",
+   "chunks": [
+    {
+     "text": "Great.",
+     "startSec": 32.675,
+     "endSec": 32.935
+    },
+    {
+     "text": "What happens if I cannot make it on Saturday?",
+     "startSec": 33.295,
+     "endSec": 35.095
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 32.675,
+     "endSec": 32.935
+    },
+    {
+     "text": "What",
+     "startSec": 33.295,
+     "endSec": 33.415
+    },
+    {
+     "text": "happens",
+     "startSec": 33.415,
+     "endSec": 33.735
+    },
+    {
+     "text": "if",
+     "startSec": 33.735,
+     "endSec": 33.955
+    },
+    {
+     "text": "I",
+     "startSec": 33.955,
+     "endSec": 34.055
+    },
+    {
+     "text": "cannot",
+     "startSec": 34.055,
+     "endSec": 34.255
+    },
+    {
+     "text": "make",
+     "startSec": 34.255,
+     "endSec": 34.535
+    },
+    {
+     "text": "it",
+     "startSec": 34.535,
+     "endSec": 34.695
+    },
+    {
+     "text": "on",
+     "startSec": 34.695,
+     "endSec": 34.795
+    },
+    {
+     "text": "Saturday?",
+     "startSec": 34.795,
+     "endSec": 35.095
+    }
+   ],
+   "linking": [
+    {
+     "span": "cannot make",
+     "type": "assimilation",
+     "ipa": "/ˈkænɑp meɪk/",
+     "noteJa": "cannot の語尾の /t/ が次の /m/ (両唇音) に合わせて /p/ に変わり、「キャノット メイク」ではなく「キャノップ メイク」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "startSec": 36.361,
+   "endSec": 40.091,
+   "text": "You can call us by nine the night before, and it is free.",
+   "translationJa": "前日の夜 9 時までにお電話いただければ、キャンセルは無料です。",
+   "chunks": [
+    {
+     "text": "You can call us by nine the night before,",
+     "startSec": 36.361,
+     "endSec": 38.141
+    },
+    {
+     "text": "and it is free.",
+     "startSec": 38.561,
+     "endSec": 39.181
+    }
+   ],
+   "words": [
+    {
+     "text": "You",
+     "startSec": 36.361,
+     "endSec": 36.481
+    },
+    {
+     "text": "can",
+     "startSec": 36.481,
+     "endSec": 36.621
+    },
+    {
+     "text": "call",
+     "startSec": 36.621,
+     "endSec": 36.861
+    },
+    {
+     "text": "us",
+     "startSec": 36.861,
+     "endSec": 37.041
+    },
+    {
+     "text": "by",
+     "startSec": 37.041,
+     "endSec": 37.201
+    },
+    {
+     "text": "nine",
+     "startSec": 37.201,
+     "endSec": 37.401
+    },
+    {
+     "text": "the",
+     "startSec": 37.401,
+     "endSec": 37.581
+    },
+    {
+     "text": "night",
+     "startSec": 37.581,
+     "endSec": 37.741
+    },
+    {
+     "text": "before,",
+     "startSec": 37.741,
+     "endSec": 38.141
+    },
+    {
+     "text": "and",
+     "startSec": 38.561,
+     "endSec": 38.721
+    },
+    {
+     "text": "it",
+     "startSec": 38.721,
+     "endSec": 38.801
+    },
+    {
+     "text": "is",
+     "startSec": 38.801,
+     "endSec": 38.921
+    },
+    {
+     "text": "free.",
+     "startSec": 38.921,
+     "endSec": 39.181
+    }
+   ],
+   "linking": [
+    {
+     "span": "can call",
+     "type": "assimilation",
+     "ipa": "/kəŋ kɔl/",
+     "noteJa": "can の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「キャンコール」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+    },
+    {
+     "span": "night before,",
+     "type": "assimilation",
+     "ipa": "/naɪp bɪˈfɔr/",
+     "noteJa": "night の語尾の /t/ が次の /b/ (両唇音) に合わせて /p/ に変わり、「ナイトビフォー」ではなく「ナイプビフォー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "startSec": 40.591,
+   "endSec": 44.762,
+   "text": "That is a good plan. Please put my name down for two hours from ten.",
+   "translationJa": "それはいい案ですね。10 時から 2 時間で予約をお願いします。",
+   "chunks": [
+    {
+     "text": "That is a good plan.",
+     "startSec": 40.591,
+     "endSec": 41.531
+    },
+    {
+     "text": "Please put my name down",
+     "startSec": 42.071,
+     "endSec": 42.991
+    },
+    {
+     "text": "for two hours from ten.",
+     "startSec": 42.991,
+     "endSec": 44.231
+    }
+   ],
+   "words": [
+    {
+     "text": "That",
+     "startSec": 40.591,
+     "endSec": 40.731
+    },
+    {
+     "text": "is",
+     "startSec": 40.731,
+     "endSec": 40.831
+    },
+    {
+     "text": "a",
+     "startSec": 40.831,
+     "endSec": 40.951
+    },
+    {
+     "text": "good",
+     "startSec": 40.951,
+     "endSec": 41.131
+    },
+    {
+     "text": "plan.",
+     "startSec": 41.131,
+     "endSec": 41.531
+    },
+    {
+     "text": "Please",
+     "startSec": 42.071,
+     "endSec": 42.211
+    },
+    {
+     "text": "put",
+     "startSec": 42.211,
+     "endSec": 42.411
+    },
+    {
+     "text": "my",
+     "startSec": 42.411,
+     "endSec": 42.571
+    },
+    {
+     "text": "name",
+     "startSec": 42.571,
+     "endSec": 42.751
+    },
+    {
+     "text": "down",
+     "startSec": 42.751,
+     "endSec": 42.991
+    },
+    {
+     "text": "for",
+     "startSec": 42.991,
+     "endSec": 43.251
+    },
+    {
+     "text": "two",
+     "startSec": 43.251,
+     "endSec": 43.451
+    },
+    {
+     "text": "hours",
+     "startSec": 43.451,
+     "endSec": 43.751
+    },
+    {
+     "text": "from",
+     "startSec": 43.751,
+     "endSec": 43.991
+    },
+    {
+     "text": "ten.",
+     "startSec": 43.991,
+     "endSec": 44.231
+    }
+   ],
+   "linking": [
+    {
+     "span": "good plan.",
+     "type": "assimilation",
+     "ipa": "/ɡʊb plæn/",
+     "noteJa": "good の語尾の /d/ が次の /p/ の影響で /b/ になり、「グッドプラン」ではなく「グッブプラン」のように聞こえます。"
+    },
+    {
+     "span": "put my",
+     "type": "assimilation",
+     "ipa": "/pʊp maɪ/",
+     "noteJa": "put の語尾の /t/ が次の /m/ (両唇音) に合わせて /p/ に変わり、「プットマイ」ではなく「プップマイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "startSec": 45.262,
+   "endSec": 49.059,
+   "text": "All set, Ben. Have a good game on Saturday morning!",
+   "translationJa": "予約が完了しました、ベンさん。土曜の朝、よいゲームを。",
+   "chunks": [
+    {
+     "text": "All set, Ben.",
+     "startSec": 45.262,
+     "endSec": 46.362
+    },
+    {
+     "text": "Have a good game on Saturday morning!",
+     "startSec": 46.762,
+     "endSec": 48.482
+    }
+   ],
+   "words": [
+    {
+     "text": "All",
+     "startSec": 45.262,
+     "endSec": 45.462
+    },
+    {
+     "text": "set,",
+     "startSec": 45.462,
+     "endSec": 45.722
+    },
+    {
+     "text": "Ben.",
+     "startSec": 46.082,
+     "endSec": 46.362
+    },
+    {
+     "text": "Have",
+     "startSec": 46.762,
+     "endSec": 46.962
+    },
+    {
+     "text": "a",
+     "startSec": 46.962,
+     "endSec": 47.062
+    },
+    {
+     "text": "good",
+     "startSec": 47.062,
+     "endSec": 47.222
+    },
+    {
+     "text": "game",
+     "startSec": 47.222,
+     "endSec": 47.502
+    },
+    {
+     "text": "on",
+     "startSec": 47.502,
+     "endSec": 47.682
+    },
+    {
+     "text": "Saturday",
+     "startSec": 47.682,
+     "endSec": 47.962
+    },
+    {
+     "text": "morning!",
+     "startSec": 47.962,
+     "endSec": 48.482
+    }
+   ],
+   "linking": [
+    {
+     "span": "Have a",
+     "type": "linking",
+     "ipa": "/hæv‿ə/",
+     "noteJa": "Have の語尾の /v/ が次の a につながって、「ハブ ア」ではなく「ハヴァ」のように一息で聞こえます。"
+    }
+   ]
+  }
+ ]
+}

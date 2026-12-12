@@ -1,0 +1,237 @@
+{
+  "id": "booking-a-tennis-court",
+  "title": "Booking a Tennis Court",
+  "titleJa": "テニスコートを予約する",
+  "type": "conversation",
+  "level": "intermediate",
+  "category": "tennis",
+  "speakerNames": {
+    "female": "Laura",
+    "male": "Ben"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "female",
+      "text": "Good afternoon. This is Riverside Sports Center. How can I help you?",
+      "chunks": [
+        "Good afternoon.",
+        "This is Riverside Sports Center.",
+        "How can I help you?"
+      ],
+      "translationJa": "こんにちは。リバーサイド スポーツセンターです。どのようなご用件でしょうか。",
+      "linking": [
+        {
+          "span": "can I",
+          "type": "weak-form",
+          "ipa": "/kən‿aɪ/",
+          "noteJa": "can が弱形になって /kən/ になり、次の I とつながって「キャン アイ」ではなく「キャナイ」のように軽く聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "male",
+      "text": "Hello, this is Ben. I would like to book one court for Saturday morning.",
+      "chunks": [
+        "Hello, this is Ben.",
+        "I would like to book one court",
+        "for Saturday morning."
+      ],
+      "translationJa": "もしもし、ベンです。土曜の朝にテニスコートを 1 面予約したいのですが。",
+      "linking": [
+        {
+          "span": "one court",
+          "type": "assimilation",
+          "ipa": "/wʌŋ kɔrt/",
+          "noteJa": "one の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「ワンコート」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "female",
+      "text": "Of course. We have hard courts and clay courts. Which one would you like?",
+      "chunks": [
+        "Of course.",
+        "We have hard courts and clay courts.",
+        "Which one would you like?"
+      ],
+      "translationJa": "かしこまりました。ハードコートとクレイコートがございます。どちらになさいますか。",
+      "linking": [
+        {
+          "span": "would you",
+          "type": "palatalization",
+          "ipa": "/ˈwʊdʒə/",
+          "noteJa": "would の語尾の /d/ が次の you の /j/ とくっついて /ʤ/ になり、「ウッド ユー」ではなく「ウジュ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "male",
+      "text": "A hard court, please. My friend can come only in the morning.",
+      "chunks": [
+        "A hard court, please.",
+        "My friend can come only in the morning."
+      ],
+      "translationJa": "ハードコートでお願いします。友だちは朝しか来られないものですから。",
+      "linking": [
+        {
+          "span": "can come",
+          "type": "assimilation",
+          "ipa": "/kəŋ kʌm/",
+          "noteJa": "can の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「キャンカム」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "female",
+      "text": "Ten o'clock is free. A hard court would be twelve dollars per hour.",
+      "chunks": [
+        "Ten o'clock is free.",
+        "A hard court would be twelve dollars",
+        "per hour."
+      ],
+      "translationJa": "10 時のコートが空いていますよ。ハードコートは 1 時間 12 ドルです。",
+      "linking": [
+        {
+          "span": "Ten o'clock",
+          "type": "linking",
+          "ipa": "/tɛn‿əˈklɑk/",
+          "noteJa": "Ten の語尾の /n/ が次の o'clock につながって、「テン オクロック」ではなく「テナクロック」のように一息で聞こえます。"
+        },
+        {
+          "span": "would be",
+          "type": "assimilation",
+          "ipa": "/wʊb bi/",
+          "noteJa": "would の語尾の /d/ が次の /b/ (両唇音) の影響で /b/ になり、「ウッドビー」ではなく「ウッビー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "male",
+      "text": "Sounds good. One more thing. Do you rent rackets at the front desk?",
+      "chunks": [
+        "Sounds good.",
+        "One more thing.",
+        "Do you rent rackets at the front desk?"
+      ],
+      "translationJa": "わかりました。あと 1 つ伺います。ラケットの貸し出しはありますか。",
+      "linking": [
+        {
+          "span": "One more",
+          "type": "assimilation",
+          "ipa": "/wʌm mɔr/",
+          "noteJa": "one の語尾の /n/ が次の /m/ (両唇音) に合わせて /m/ に変わり、「ワン モア」ではなく「ワムモア」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "female",
+      "text": "Yes. You can get one for three dollars a day.",
+      "chunks": [
+        "Yes.",
+        "You can get one",
+        "for three dollars a day."
+      ],
+      "translationJa": "はい。1 日 3 ドルでお貸しできます。",
+      "linking": [
+        {
+          "span": "can get",
+          "type": "assimilation",
+          "ipa": "/kəŋ ɡɛt/",
+          "noteJa": "can の語尾の /n/ が次の軟口蓋音 /ɡ/ に合わせて /ŋ/ に変わり、「カンゲット」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "male",
+      "text": "Great. What happens if I cannot make it on Saturday?",
+      "chunks": [
+        "Great.",
+        "What happens if I cannot make it on Saturday?"
+      ],
+      "translationJa": "いいですね。もし土曜に行けなくなった場合はどうすればいいですか。",
+      "linking": [
+        {
+          "span": "cannot make",
+          "type": "assimilation",
+          "ipa": "/ˈkænɑp meɪk/",
+          "noteJa": "cannot の語尾の /t/ が次の /m/ (両唇音) に合わせて /p/ に変わり、「キャノット メイク」ではなく「キャノップ メイク」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "female",
+      "text": "You can call us by nine the night before, and it is free.",
+      "chunks": [
+        "You can call us by nine the night before,",
+        "and it is free."
+      ],
+      "translationJa": "前日の夜 9 時までにお電話いただければ、キャンセルは無料です。",
+      "linking": [
+        {
+          "span": "can call",
+          "type": "assimilation",
+          "ipa": "/kəŋ kɔl/",
+          "noteJa": "can の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「キャンコール」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+        },
+        {
+          "span": "night before,",
+          "type": "assimilation",
+          "ipa": "/naɪp bɪˈfɔr/",
+          "noteJa": "night の語尾の /t/ が次の /b/ (両唇音) に合わせて /p/ に変わり、「ナイトビフォー」ではなく「ナイプビフォー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "male",
+      "text": "That is a good plan. Please put my name down for two hours from ten.",
+      "chunks": [
+        "That is a good plan.",
+        "Please put my name down",
+        "for two hours from ten."
+      ],
+      "translationJa": "それはいい案ですね。10 時から 2 時間で予約をお願いします。",
+      "linking": [
+        {
+          "span": "good plan.",
+          "type": "assimilation",
+          "ipa": "/ɡʊb plæn/",
+          "noteJa": "good の語尾の /d/ が次の /p/ の影響で /b/ になり、「グッドプラン」ではなく「グッブプラン」のように聞こえます。"
+        },
+        {
+          "span": "put my",
+          "type": "assimilation",
+          "ipa": "/pʊp maɪ/",
+          "noteJa": "put の語尾の /t/ が次の /m/ (両唇音) に合わせて /p/ に変わり、「プットマイ」ではなく「プップマイ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "female",
+      "text": "All set, Ben. Have a good game on Saturday morning!",
+      "chunks": [
+        "All set, Ben.",
+        "Have a good game on Saturday morning!"
+      ],
+      "translationJa": "予約が完了しました、ベンさん。土曜の朝、よいゲームを。",
+      "linking": [
+        {
+          "span": "Have a",
+          "type": "linking",
+          "ipa": "/hæv‿ə/",
+          "noteJa": "Have の語尾の /v/ が次の a につながって、「ハブ ア」ではなく「ハヴァ」のように一息で聞こえます。"
+        }
+      ]
+    }
+  ]
+}

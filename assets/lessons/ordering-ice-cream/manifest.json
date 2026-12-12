@@ -1,0 +1,118 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "ordering-ice-cream",
+ "lines": {
+  "L01_female.wav": {
+   "index": 1,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Good morning. Welcome to Sweet Hills. What can I get for you today?",
+   "chars": 67,
+   "durationSec": 4.345,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_male.wav": {
+   "index": 2,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Hello. I would like some strawberry ice cream, please. It is my favorite flavor.",
+   "chars": 80,
+   "durationSec": 5.221,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_female.wav": {
+   "index": 3,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Sure. We have cups and cones. I recommend the cup. It holds more, and it is easier to eat.",
+   "chars": 90,
+   "durationSec": 6.649,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_male.wav": {
+   "index": 4,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Then a medium cup, please. Can I mix two flavors in my cup?",
+   "chars": 59,
+   "durationSec": 3.985,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_female.wav": {
+   "index": 5,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Sure. You can mix any two flavors. A medium cup is five dollars.",
+   "chars": 64,
+   "durationSec": 5.119,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_male.wav": {
+   "index": 6,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Then strawberry and banana, please. That is a good price.",
+   "chars": 57,
+   "durationSec": 4.171,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_female.wav": {
+   "index": 7,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "By the way, do you want to add one more topping for one dollar?",
+   "chars": 63,
+   "durationSec": 3.977,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_male.wav": {
+   "index": 8,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Yes. Please put my chocolate chips on top.",
+   "chars": 42,
+   "durationSec": 2.878,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_female.wav": {
+   "index": 9,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "All right. That is six dollars in total. You can pay right here.",
+   "chars": 64,
+   "durationSec": 4.578,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_male.wav": {
+   "index": 10,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Here you go. Thank you for everything. This strawberry and banana ice cream looks wonderful, and I really appreciate it.",
+   "chars": 120,
+   "durationSec": 7.059,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_female.wav": {
+   "index": 11,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Thank you. You can get a spoon and napkins over there.",
+   "chars": 54,
+   "durationSec": 3.3,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 234,
+  "lessonRequests": 3,
+  "monthChars": 21996,
+  "monthRequests": 342,
+  "monthlyStopChars": 900000
+ }
+}
