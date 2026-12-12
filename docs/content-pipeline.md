@@ -11,7 +11,7 @@ Text-to-Speech に置き換えている (GM 決定: Gemini TTS はアニメ側�
 ## 全体の流れ
 
 ```
-tools/content/lesson-plan.json       # 37 本計画 (id / type / level / category / situation / speakers / focus?)
+tools/content/lesson-plan.json       # 41 本計画 (id / type / level / category / situation / speakers / focus?)
         │  ⓪ generate_scripts.py     LLM (Gemini) で台本 JSON を生成 + バリデーション
         ▼
 tools/content/lessons/<id>.json      # 入力: 台本 (話者・英文・チャンク・直訳・リンキング注釈)
@@ -35,8 +35,8 @@ assets/lessons/<id>/                 # 出力: アプリが読む成果物 (コ�
 
 ## 台本の LLM 生成 (Issue #1, generate_scripts.py)
 
-37 本計画は `tools/content/lesson-plan.json` (v1.0: 会話 8 本 + モノローグ 4 本の 12 本、
-v1.2 #104 第 1 波・v1.22 #104 第 2 波・v1.23 #104 第 3 波: それぞれ希少音変化特化 3 本、v1.26 #104 第 4 波: 同化 3 本 + 侵入 1 本、v1.27 #104 第 5 波: 口蓋化 3 本 + 縮約 1 本、v1.28 #104 第 6 波: 脱落 3 本 + 弱形 1 本、v1.29 #104 第 7 波: 弾音化 2 本 + 縮約 2 本の計 37 本、
+41 本計画は `tools/content/lesson-plan.json` (v1.0: 会話 8 本 + モノローグ 4 本の 12 本、
+v1.2 #104 第 1 波・v1.22 #104 第 2 波・v1.23 #104 第 3 波: それぞれ希少音変化特化 3 本、v1.26 #104 第 4 波: 同化 3 本 + 侵入 1 本、v1.27 #104 第 5 波: 口蓋化 3 本 + 縮約 1 本、v1.28 #104 第 6 波: 脱落 3 本 + 弱形 1 本、v1.29 #104 第 7 波: 弾音化 2 本 + 縮約 2 本、v1.30 #104 第 8 波: 侵入 2 本 + 同化 2 本の計 41 本、
 シチュエーション重複なし)。cafe-ordering は既存ファイルが正なので再生成しない
 (`--force` を付けても常にスキップする)。
 

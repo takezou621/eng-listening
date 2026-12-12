@@ -1,0 +1,221 @@
+{
+  "id": "ordering-ice-cream",
+  "title": "Ordering at an Ice Cream Shop",
+  "titleJa": "アイスクリームショップで注文する",
+  "type": "conversation",
+  "level": "beginner",
+  "category": "ice-cream",
+  "speakerNames": {
+    "female": "Mia",
+    "male": "Tom"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "female",
+      "text": "Good morning. Welcome to Sweet Hills. What can I get for you today?",
+      "chunks": [
+        "Good morning.",
+        "Welcome to Sweet Hills.",
+        "What can I get for you today?"
+      ],
+      "translationJa": "おはようございます。スウィートヒルズへようこそ。今日は何になさいますか。",
+      "linking": [
+        {
+          "span": "Good morning.",
+          "type": "assimilation",
+          "ipa": "/ɡʊb ˈmɔrnɪŋ/",
+          "noteJa": "Good の語尾の /d/ が次の /m/ (両唇音) に引きずられて /b/ に変わり、「グッドモーニング」ではなく「グッブモーニング」のように聞こえます。"
+        },
+        {
+          "span": "can I",
+          "type": "weak-form",
+          "ipa": "/kən‿aɪ/",
+          "noteJa": "can が弱形になって /kən/ になり、次の I とつながって「キャン アイ」ではなく「キャナイ」のように軽く聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "male",
+      "text": "Hello. I would like one cup of strawberry ice cream, please.",
+      "chunks": [
+        "Hello.",
+        "I would like one cup",
+        "of strawberry ice cream, please."
+      ],
+      "translationJa": "こんにちは。ストロベリーのアイスクリームをカップで1つください。",
+      "linking": [
+        {
+          "span": "one cup",
+          "type": "assimilation",
+          "ipa": "/wʌŋ kʌp/",
+          "noteJa": "one の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「ワンカップ」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "female",
+      "text": "I recommend the cup. It holds more, and it is easier to eat.",
+      "chunks": [
+        "I recommend the cup.",
+        "It holds more,",
+        "and it is easier to eat."
+      ],
+      "translationJa": "カップがおすすめです。コーンよりたくさん入りますし、食べやすいですよ。",
+      "linking": [
+        {
+          "span": "it is",
+          "type": "flapping",
+          "ipa": "/ɪ‿ɾɪz/",
+          "noteJa": "it の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「イット イズ」ではなく「イリズ」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "male",
+      "text": "Then a medium cup, please. Can I mix two flavors in my cup?",
+      "chunks": [
+        "Then a medium cup, please.",
+        "Can I mix two flavors",
+        "in my cup?"
+      ],
+      "translationJa": "では、ミディアムのカップでお願いします。カップに 2 種類ミックスできますか。",
+      "linking": [
+        {
+          "span": "in my",
+          "type": "assimilation",
+          "ipa": "/ɪm maɪ/",
+          "noteJa": "in の語尾の /n/ が次の /m/ (両唇音) に合わせて /m/ に変わり、「インマイ」ではなく「イムマイ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "female",
+      "text": "Sure. You can mix any two flavors. A medium cup is five dollars.",
+      "chunks": [
+        "Sure.",
+        "You can mix any two flavors.",
+        "A medium cup is five dollars."
+      ],
+      "translationJa": "もちろんです。どの 2 種類でもミックスできますよ。ミディアムは 5 ドルです。",
+      "linking": [
+        {
+          "span": "can mix",
+          "type": "assimilation",
+          "ipa": "/kəm mɪks/",
+          "noteJa": "can の語尾の /n/ が次の /m/ (両唇音) に引きずられて /m/ に変わり、「キャンミックス」ではなく「キャムミックス」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "male",
+      "text": "Then strawberry and banana, please. That is a good price.",
+      "chunks": [
+        "Then strawberry and banana, please.",
+        "That is a good price."
+      ],
+      "translationJa": "では、ストロベリーとバナナでお願いします。いい値段ですね。",
+      "linking": [
+        {
+          "span": "good price.",
+          "type": "assimilation",
+          "ipa": "/ɡʊb praɪs/",
+          "noteJa": "good の語尾の /d/ が次の /p/ の影響で /b/ になり、「グッドプライス」ではなく「グッブプライス」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "female",
+      "text": "By the way, do you want to add one more topping for one dollar?",
+      "chunks": [
+        "By the way,",
+        "do you want to add one more topping",
+        "for one dollar?"
+      ],
+      "translationJa": "ところで、1 ドルを足してもう 1 種類トッピングをのせますか。",
+      "linking": [
+        {
+          "span": "one more",
+          "type": "assimilation",
+          "ipa": "/wʌm mɔr/",
+          "noteJa": "one の語尾の /n/ が次の /m/ (両唇音) に合わせて /m/ に変わり、「ワン モア」ではなく「ワムモア」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "male",
+      "text": "Yes. Please put my chocolate chips on top.",
+      "chunks": [
+        "Yes.",
+        "Please put my chocolate chips",
+        "on top."
+      ],
+      "translationJa": "はい。チョコレートチップを上にのせてください。",
+      "linking": [
+        {
+          "span": "put my",
+          "type": "assimilation",
+          "ipa": "/pʊp maɪ/",
+          "noteJa": "put の語尾の /t/ が次の /m/ (両唇音) に合わせて /p/ に変わり、「プットマイ」ではなく「プップマイ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "female",
+      "text": "All right. That is six dollars in total. You can pay at the register over there.",
+      "chunks": [
+        "All right.",
+        "That is six dollars in total.",
+        "You can pay at the register over there."
+      ],
+      "translationJa": "かしこまりました。合計で 6 ドルです。お支払いはあちらのレジでどうぞ。",
+      "linking": [
+        {
+          "span": "can pay",
+          "type": "assimilation",
+          "ipa": "/kəm peɪ/",
+          "noteJa": "can の語尾の /n/ が次の /p/ の影響で /m/ に変わり、「キャン ペイ」ではなく「カムペイ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "male",
+      "text": "Here you go. Thank you for everything. This strawberry and banana ice cream looks wonderful, and I really appreciate it.",
+      "chunks": [
+        "Here you go.",
+        "Thank you for everything.",
+        "This strawberry and banana ice cream looks wonderful,",
+        "and I really appreciate it."
+      ],
+      "translationJa": "はい、どうぞ。本当にありがとうございます。このストロベリーとバナナのアイスクリームはおいしそうで、とてもうれしいです。",
+      "linking": []
+    },
+    {
+      "index": 11,
+      "speaker": "female",
+      "text": "Thank you. You can get a spoon and napkins over there.",
+      "chunks": [
+        "Thank you.",
+        "You can get a spoon and napkins over there."
+      ],
+      "translationJa": "ありがとうございます。スプーンとナプキンはあちらにあります。",
+      "linking": [
+        {
+          "span": "can get",
+          "type": "assimilation",
+          "ipa": "/kəŋ ɡɛt/",
+          "noteJa": "can の語尾の /n/ が次の軟口蓋音 /ɡ/ に合わせて /ŋ/ に変わり、「カンゲット」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+        }
+      ]
+    }
+  ]
+}
