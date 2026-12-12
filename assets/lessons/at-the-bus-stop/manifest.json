@@ -1,0 +1,127 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "at-the-bus-stop",
+ "lines": {
+  "L01_female.wav": {
+   "index": 1,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Excuse me, which bus goes to the old town?",
+   "chars": 42,
+   "durationSec": 3.035,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_male.wav": {
+   "index": 2,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Take bus number twelve. It stops right next to the park.",
+   "chars": 56,
+   "durationSec": 3.534,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_female.wav": {
+   "index": 3,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Great. How much is it? This is my first time on a bus here.",
+   "chars": 59,
+   "durationSec": 4.138,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_male.wav": {
+   "index": 4,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "It's just two dollars. You can pay with cash or a card.",
+   "chars": 55,
+   "durationSec": 3.378,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_female.wav": {
+   "index": 5,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Perfect. I asked the hotel desk, but they told me different prices.",
+   "chars": 67,
+   "durationSec": 4.857,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_male.wav": {
+   "index": 6,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "That's because the airport bus costs more. This one is the best way to get there.",
+   "chars": 81,
+   "durationSec": 4.612,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_female.wav": {
+   "index": 7,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Got it. How long does it take to the last stop?",
+   "chars": 47,
+   "durationSec": 3.172,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_male.wav": {
+   "index": 8,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "About fifteen minutes. Most people get off at the central station.",
+   "chars": 66,
+   "durationSec": 3.944,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_female.wav": {
+   "index": 9,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Thanks. I hope I didn't just miss the bus.",
+   "chars": 42,
+   "durationSec": 3.036,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_male.wav": {
+   "index": 10,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "No, a bus comes every ten minutes. Here it is now. Hurry up!",
+   "chars": 60,
+   "durationSec": 4.256,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_female.wav": {
+   "index": 11,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Thank you so much. This is exactly what I needed to know.",
+   "chars": 57,
+   "durationSec": 3.722,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L12_male.wav": {
+   "index": 12,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "You're welcome. Have a great day in the old town!",
+   "chars": 49,
+   "durationSec": 2.848,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 681,
+  "lessonRequests": 12,
+  "monthChars": 22753,
+  "monthRequests": 355,
+  "monthlyStopChars": 900000
+ }
+}

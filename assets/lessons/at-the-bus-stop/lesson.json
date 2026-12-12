@@ -1,0 +1,1117 @@
+{
+ "id": "at-the-bus-stop",
+ "title": "At the Bus Stop",
+ "titleJa": "バス停でバスの乗り方を聞く",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "bus-stop",
+ "audio": "audio.m4a",
+ "durationSec": 50.034,
+ "speakerNames": {
+  "female": "Yuki",
+  "male": "Tom"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-12T23:48:31Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "female",
+   "startSec": 0.0,
+   "endSec": 3.035,
+   "text": "Excuse me, which bus goes to the old town?",
+   "translationJa": "すみません、旧市街へ行くのはどのバスですか。",
+   "chunks": [
+    {
+     "text": "Excuse me,",
+     "startSec": 0.0,
+     "endSec": 0.64
+    },
+    {
+     "text": "which bus goes to the old town?",
+     "startSec": 0.92,
+     "endSec": 2.44
+    }
+   ],
+   "words": [
+    {
+     "text": "Excuse",
+     "startSec": 0.0,
+     "endSec": 0.46
+    },
+    {
+     "text": "me,",
+     "startSec": 0.46,
+     "endSec": 0.64
+    },
+    {
+     "text": "which",
+     "startSec": 0.92,
+     "endSec": 1.14
+    },
+    {
+     "text": "bus",
+     "startSec": 1.14,
+     "endSec": 1.42
+    },
+    {
+     "text": "goes",
+     "startSec": 1.42,
+     "endSec": 1.72
+    },
+    {
+     "text": "to",
+     "startSec": 1.72,
+     "endSec": 1.92
+    },
+    {
+     "text": "the",
+     "startSec": 1.92,
+     "endSec": 2.0
+    },
+    {
+     "text": "old",
+     "startSec": 2.0,
+     "endSec": 2.18
+    },
+    {
+     "text": "town?",
+     "startSec": 2.18,
+     "endSec": 2.44
+    }
+   ],
+   "linking": [
+    {
+     "span": "old town",
+     "type": "elision",
+     "ipa": "/oʊl taʊn/",
+     "noteJa": "old の語尾の /d/ が、次の town の /t/ と重なるため落ちて、「オールド タウン」ではなく「オール タウン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "male",
+   "startSec": 3.535,
+   "endSec": 7.07,
+   "text": "Take bus number twelve. It stops right next to the park.",
+   "translationJa": "12番のバスに乗ってください。公園のすぐ近くに停まりますよ。",
+   "chunks": [
+    {
+     "text": "Take bus number twelve.",
+     "startSec": 3.535,
+     "endSec": 4.695
+    },
+    {
+     "text": "It stops right next to the park.",
+     "startSec": 5.035,
+     "endSec": 6.495
+    }
+   ],
+   "words": [
+    {
+     "text": "Take",
+     "startSec": 3.535,
+     "endSec": 3.695
+    },
+    {
+     "text": "bus",
+     "startSec": 3.695,
+     "endSec": 3.955
+    },
+    {
+     "text": "number",
+     "startSec": 3.955,
+     "endSec": 4.275
+    },
+    {
+     "text": "twelve.",
+     "startSec": 4.275,
+     "endSec": 4.695
+    },
+    {
+     "text": "It",
+     "startSec": 5.035,
+     "endSec": 5.135
+    },
+    {
+     "text": "stops",
+     "startSec": 5.135,
+     "endSec": 5.335
+    },
+    {
+     "text": "right",
+     "startSec": 5.335,
+     "endSec": 5.675
+    },
+    {
+     "text": "next",
+     "startSec": 5.675,
+     "endSec": 5.955
+    },
+    {
+     "text": "to",
+     "startSec": 5.955,
+     "endSec": 6.155
+    },
+    {
+     "text": "the",
+     "startSec": 6.155,
+     "endSec": 6.255
+    },
+    {
+     "text": "park.",
+     "startSec": 6.255,
+     "endSec": 6.495
+    }
+   ],
+   "linking": [
+    {
+     "span": "next to",
+     "type": "elision",
+     "ipa": "/nɛks tə/",
+     "noteJa": "next の語尾の /t/ が、次の to の /t/ と重なるため落ちて、「ネクスト トゥ」ではなく「ネクス トゥ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "startSec": 7.57,
+   "endSec": 11.707,
+   "text": "Great. How much is it? This is my first time on a bus here.",
+   "translationJa": "よかった。料金はいくらですか？　ここでバスに乗るのは初めてなんです。",
+   "chunks": [
+    {
+     "text": "Great.",
+     "startSec": 7.57,
+     "endSec": 7.87
+    },
+    {
+     "text": "How much is it?",
+     "startSec": 8.31,
+     "endSec": 9.11
+    },
+    {
+     "text": "This is my first time on a bus here.",
+     "startSec": 9.47,
+     "endSec": 11.25
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 7.57,
+     "endSec": 7.87
+    },
+    {
+     "text": "How",
+     "startSec": 8.31,
+     "endSec": 8.47
+    },
+    {
+     "text": "much",
+     "startSec": 8.47,
+     "endSec": 8.67
+    },
+    {
+     "text": "is",
+     "startSec": 8.67,
+     "endSec": 8.91
+    },
+    {
+     "text": "it?",
+     "startSec": 8.91,
+     "endSec": 9.11
+    },
+    {
+     "text": "This",
+     "startSec": 9.47,
+     "endSec": 9.63
+    },
+    {
+     "text": "is",
+     "startSec": 9.63,
+     "endSec": 9.77
+    },
+    {
+     "text": "my",
+     "startSec": 9.77,
+     "endSec": 9.93
+    },
+    {
+     "text": "first",
+     "startSec": 9.93,
+     "endSec": 10.19
+    },
+    {
+     "text": "time",
+     "startSec": 10.19,
+     "endSec": 10.51
+    },
+    {
+     "text": "on",
+     "startSec": 10.51,
+     "endSec": 10.67
+    },
+    {
+     "text": "a",
+     "startSec": 10.67,
+     "endSec": 10.75
+    },
+    {
+     "text": "bus",
+     "startSec": 10.75,
+     "endSec": 10.89
+    },
+    {
+     "text": "here.",
+     "startSec": 10.89,
+     "endSec": 11.25
+    }
+   ],
+   "linking": [
+    {
+     "span": "first time",
+     "type": "elision",
+     "ipa": "/fɜrs taɪm/",
+     "noteJa": "first の語尾の /t/ が、次の time の /t/ と重なるため落ちて、「ファースト タイム」ではなく「ファース タイム」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "startSec": 12.207,
+   "endSec": 15.586,
+   "text": "It's just two dollars. You can pay with cash or a card.",
+   "translationJa": "ちょうど2ドルです。現金かカードで払えますよ。",
+   "chunks": [
+    {
+     "text": "It's just two dollars.",
+     "startSec": 12.207,
+     "endSec": 12.967
+    },
+    {
+     "text": "You can pay with cash or a card.",
+     "startSec": 13.487,
+     "endSec": 15.047
+    }
+   ],
+   "words": [
+    {
+     "text": "It's",
+     "startSec": 12.207,
+     "endSec": 12.387
+    },
+    {
+     "text": "just",
+     "startSec": 12.387,
+     "endSec": 12.507
+    },
+    {
+     "text": "two",
+     "startSec": 12.507,
+     "endSec": 12.632
+    },
+    {
+     "text": "dollars.",
+     "startSec": 12.632,
+     "endSec": 12.967
+    },
+    {
+     "text": "You",
+     "startSec": 13.487,
+     "endSec": 13.687
+    },
+    {
+     "text": "can",
+     "startSec": 13.687,
+     "endSec": 13.847
+    },
+    {
+     "text": "pay",
+     "startSec": 13.847,
+     "endSec": 14.027
+    },
+    {
+     "text": "with",
+     "startSec": 14.027,
+     "endSec": 14.207
+    },
+    {
+     "text": "cash",
+     "startSec": 14.207,
+     "endSec": 14.427
+    },
+    {
+     "text": "or",
+     "startSec": 14.427,
+     "endSec": 14.667
+    },
+    {
+     "text": "a",
+     "startSec": 14.667,
+     "endSec": 14.767
+    },
+    {
+     "text": "card.",
+     "startSec": 14.767,
+     "endSec": 15.047
+    }
+   ],
+   "linking": [
+    {
+     "span": "just two",
+     "type": "elision",
+     "ipa": "/dʒʌs tuː/",
+     "noteJa": "just の語尾の /t/ が、次の two の /t/ と重なるため落ちて、「ジャスト トゥー」ではなく「ジャス トゥー」のように聞こえます。"
+    },
+    {
+     "span": "can pay",
+     "type": "weak-form",
+     "ipa": "/kən peɪ/",
+     "noteJa": "can が弱形になって /kən/ になり、「キャン ペイ」ではなく「カン ペイ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "startSec": 16.086,
+   "endSec": 20.943,
+   "text": "Perfect. I asked the hotel desk, but they told me different prices.",
+   "translationJa": "それでいきます。ホテルのフロントに聞いたのですが、違う料金を教えられたんです。",
+   "chunks": [
+    {
+     "text": "Perfect.",
+     "startSec": 16.086,
+     "endSec": 16.446
+    },
+    {
+     "text": "I asked the hotel desk,",
+     "startSec": 16.826,
+     "endSec": 18.186
+    },
+    {
+     "text": "but they told me different prices.",
+     "startSec": 18.526,
+     "endSec": 19.806
+    }
+   ],
+   "words": [
+    {
+     "text": "Perfect.",
+     "startSec": 16.086,
+     "endSec": 16.446
+    },
+    {
+     "text": "I",
+     "startSec": 16.826,
+     "endSec": 17.006
+    },
+    {
+     "text": "asked",
+     "startSec": 17.006,
+     "endSec": 17.266
+    },
+    {
+     "text": "the",
+     "startSec": 17.266,
+     "endSec": 17.486
+    },
+    {
+     "text": "hotel",
+     "startSec": 17.486,
+     "endSec": 17.646
+    },
+    {
+     "text": "desk,",
+     "startSec": 17.646,
+     "endSec": 18.186
+    },
+    {
+     "text": "but",
+     "startSec": 18.526,
+     "endSec": 18.646
+    },
+    {
+     "text": "they",
+     "startSec": 18.646,
+     "endSec": 18.766
+    },
+    {
+     "text": "told",
+     "startSec": 18.766,
+     "endSec": 18.966
+    },
+    {
+     "text": "me",
+     "startSec": 18.966,
+     "endSec": 19.166
+    },
+    {
+     "text": "different",
+     "startSec": 19.166,
+     "endSec": 19.466
+    },
+    {
+     "text": "prices.",
+     "startSec": 19.466,
+     "endSec": 19.806
+    }
+   ],
+   "linking": [
+    {
+     "span": "told me",
+     "type": "elision",
+     "ipa": "/toʊl mi/",
+     "noteJa": "told の語尾の /d/ が、次の me の /m/ の前で落ちて、「トールド ミー」ではなく「トール ミー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "startSec": 21.443,
+   "endSec": 26.056,
+   "text": "That's because the airport bus costs more. This one is the best way to get there.",
+   "translationJa": "それは空港行きのバスの方が高いからです。こちらの方が行きやすいですよ。",
+   "chunks": [
+    {
+     "text": "That's because the airport bus costs more.",
+     "startSec": 21.443,
+     "endSec": 23.423
+    },
+    {
+     "text": "This one is the best way to get there.",
+     "startSec": 23.983,
+     "endSec": 25.563
+    }
+   ],
+   "words": [
+    {
+     "text": "That's",
+     "startSec": 21.443,
+     "endSec": 21.683
+    },
+    {
+     "text": "because",
+     "startSec": 21.683,
+     "endSec": 21.843
+    },
+    {
+     "text": "the",
+     "startSec": 21.843,
+     "endSec": 22.103
+    },
+    {
+     "text": "airport",
+     "startSec": 22.103,
+     "endSec": 22.303
+    },
+    {
+     "text": "bus",
+     "startSec": 22.303,
+     "endSec": 22.723
+    },
+    {
+     "text": "costs",
+     "startSec": 22.723,
+     "endSec": 23.103
+    },
+    {
+     "text": "more.",
+     "startSec": 23.103,
+     "endSec": 23.423
+    },
+    {
+     "text": "This",
+     "startSec": 23.983,
+     "endSec": 24.123
+    },
+    {
+     "text": "one",
+     "startSec": 24.123,
+     "endSec": 24.303
+    },
+    {
+     "text": "is",
+     "startSec": 24.303,
+     "endSec": 24.443
+    },
+    {
+     "text": "the",
+     "startSec": 24.443,
+     "endSec": 24.583
+    },
+    {
+     "text": "best",
+     "startSec": 24.583,
+     "endSec": 24.783
+    },
+    {
+     "text": "way",
+     "startSec": 24.783,
+     "endSec": 25.023
+    },
+    {
+     "text": "to",
+     "startSec": 25.023,
+     "endSec": 25.143
+    },
+    {
+     "text": "get",
+     "startSec": 25.143,
+     "endSec": 25.303
+    },
+    {
+     "text": "there.",
+     "startSec": 25.303,
+     "endSec": 25.563
+    }
+   ],
+   "linking": [
+    {
+     "span": "costs more",
+     "type": "elision",
+     "ipa": "/kɔːs mɔr/",
+     "noteJa": "costs の語尾の /t/ /s/ のうち /t/ が、次の more の /m/ の前で落ちて、「コスツ モア」ではなく「コース モア」に近い音で聞こえます。"
+    },
+    {
+     "span": "best way",
+     "type": "elision",
+     "ipa": "/bɛs weɪ/",
+     "noteJa": "best の語尾の /t/ が、次の way の /w/ の前で落ちて、「ベスト ウェイ」ではなく「ベス ウェイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "startSec": 26.556,
+   "endSec": 29.728,
+   "text": "Got it. How long does it take to the last stop?",
+   "translationJa": "わかりました。終点までどのくらいかかりますか？",
+   "chunks": [
+    {
+     "text": "Got it.",
+     "startSec": 26.556,
+     "endSec": 26.976
+    },
+    {
+     "text": "How long does it take to the last stop?",
+     "startSec": 27.316,
+     "endSec": 29.156
+    }
+   ],
+   "words": [
+    {
+     "text": "Got",
+     "startSec": 26.556,
+     "endSec": 26.796
+    },
+    {
+     "text": "it.",
+     "startSec": 26.796,
+     "endSec": 26.976
+    },
+    {
+     "text": "How",
+     "startSec": 27.316,
+     "endSec": 27.536
+    },
+    {
+     "text": "long",
+     "startSec": 27.536,
+     "endSec": 27.736
+    },
+    {
+     "text": "does",
+     "startSec": 27.736,
+     "endSec": 27.956
+    },
+    {
+     "text": "it",
+     "startSec": 27.956,
+     "endSec": 28.076
+    },
+    {
+     "text": "take",
+     "startSec": 28.076,
+     "endSec": 28.256
+    },
+    {
+     "text": "to",
+     "startSec": 28.256,
+     "endSec": 28.456
+    },
+    {
+     "text": "the",
+     "startSec": 28.456,
+     "endSec": 28.556
+    },
+    {
+     "text": "last",
+     "startSec": 28.556,
+     "endSec": 28.756
+    },
+    {
+     "text": "stop?",
+     "startSec": 28.756,
+     "endSec": 29.156
+    }
+   ],
+   "linking": [
+    {
+     "span": "last stop",
+     "type": "elision",
+     "ipa": "/læs stɑp/",
+     "noteJa": "last の語尾の /t/ が、次の stop の /s/ の前で落ちて、「ラスト ストップ」ではなく「ラス ストップ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "startSec": 30.228,
+   "endSec": 34.172,
+   "text": "About fifteen minutes. Most people get off at the central station.",
+   "translationJa": "15分くらいです。ほとんどの人はセントラル駅で降りますよ。",
+   "chunks": [
+    {
+     "text": "About fifteen minutes.",
+     "startSec": 30.228,
+     "endSec": 31.288
+    },
+    {
+     "text": "Most people get off at the central station.",
+     "startSec": 31.688,
+     "endSec": 33.528
+    }
+   ],
+   "words": [
+    {
+     "text": "About",
+     "startSec": 30.228,
+     "endSec": 30.428
+    },
+    {
+     "text": "fifteen",
+     "startSec": 30.428,
+     "endSec": 30.828
+    },
+    {
+     "text": "minutes.",
+     "startSec": 30.828,
+     "endSec": 31.288
+    },
+    {
+     "text": "Most",
+     "startSec": 31.688,
+     "endSec": 31.908
+    },
+    {
+     "text": "people",
+     "startSec": 31.908,
+     "endSec": 32.248
+    },
+    {
+     "text": "get",
+     "startSec": 32.248,
+     "endSec": 32.488
+    },
+    {
+     "text": "off",
+     "startSec": 32.488,
+     "endSec": 32.668
+    },
+    {
+     "text": "at",
+     "startSec": 32.668,
+     "endSec": 32.808
+    },
+    {
+     "text": "the",
+     "startSec": 32.808,
+     "endSec": 32.888
+    },
+    {
+     "text": "central",
+     "startSec": 32.888,
+     "endSec": 33.128
+    },
+    {
+     "text": "station.",
+     "startSec": 33.128,
+     "endSec": 33.528
+    }
+   ],
+   "linking": [
+    {
+     "span": "Most people",
+     "type": "elision",
+     "ipa": "/moʊs ˈpiːpəl/",
+     "noteJa": "Most の語尾の /t/ が、次の people の /p/ の前で落ちて、「モースト ピープル」ではなく「モウス ピープル」のように聞こえます。"
+    },
+    {
+     "span": "off at",
+     "type": "linking",
+     "ipa": "/ɔːf‿ət/",
+     "noteJa": "get off の最後の /f/ が at の母音につながって、「オフ アット」ではなく「オファット」のように続けて聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "startSec": 34.672,
+   "endSec": 37.708,
+   "text": "Thanks. I hope I didn't just miss the bus.",
+   "translationJa": "ありがとうございます。ちょうどバスを出したばかりじゃないといいけど。",
+   "chunks": [
+    {
+     "text": "Thanks.",
+     "startSec": 34.672,
+     "endSec": 34.932
+    },
+    {
+     "text": "I hope I didn't just miss the bus.",
+     "startSec": 35.432,
+     "endSec": 37.032
+    }
+   ],
+   "words": [
+    {
+     "text": "Thanks.",
+     "startSec": 34.672,
+     "endSec": 34.932
+    },
+    {
+     "text": "I",
+     "startSec": 35.432,
+     "endSec": 35.612
+    },
+    {
+     "text": "hope",
+     "startSec": 35.612,
+     "endSec": 35.812
+    },
+    {
+     "text": "I",
+     "startSec": 35.812,
+     "endSec": 35.972
+    },
+    {
+     "text": "didn't",
+     "startSec": 35.972,
+     "endSec": 36.252
+    },
+    {
+     "text": "just",
+     "startSec": 36.252,
+     "endSec": 36.412
+    },
+    {
+     "text": "miss",
+     "startSec": 36.412,
+     "endSec": 36.672
+    },
+    {
+     "text": "the",
+     "startSec": 36.672,
+     "endSec": 36.852
+    },
+    {
+     "text": "bus.",
+     "startSec": 36.852,
+     "endSec": 37.032
+    }
+   ],
+   "linking": [
+    {
+     "span": "just miss",
+     "type": "elision",
+     "ipa": "/dʒʌs mɪs/",
+     "noteJa": "just の語尾の /t/ が、次の miss の /m/ の前で落ちて、「ジャスト ミス」ではなく「ジャス ミス」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "startSec": 38.208,
+   "endSec": 42.464,
+   "text": "No, a bus comes every ten minutes. Here it is now. Hurry up!",
+   "translationJa": "いいえ、バスは10分おきに来ますよ。ほら、今来ました。急いで！",
+   "chunks": [
+    {
+     "text": "No, a bus comes every ten minutes.",
+     "startSec": 38.208,
+     "endSec": 40.108
+    },
+    {
+     "text": "Here it is now.",
+     "startSec": 40.628,
+     "endSec": 41.328
+    },
+    {
+     "text": "Hurry up!",
+     "startSec": 41.728,
+     "endSec": 42.128
+    }
+   ],
+   "words": [
+    {
+     "text": "No,",
+     "startSec": 38.208,
+     "endSec": 38.428
+    },
+    {
+     "text": "a",
+     "startSec": 38.428,
+     "endSec": 38.808
+    },
+    {
+     "text": "bus",
+     "startSec": 38.808,
+     "endSec": 39.008
+    },
+    {
+     "text": "comes",
+     "startSec": 39.008,
+     "endSec": 39.288
+    },
+    {
+     "text": "every",
+     "startSec": 39.288,
+     "endSec": 39.548
+    },
+    {
+     "text": "ten",
+     "startSec": 39.548,
+     "endSec": 39.828
+    },
+    {
+     "text": "minutes.",
+     "startSec": 39.828,
+     "endSec": 40.108
+    },
+    {
+     "text": "Here",
+     "startSec": 40.628,
+     "endSec": 40.828
+    },
+    {
+     "text": "it",
+     "startSec": 40.828,
+     "endSec": 40.968
+    },
+    {
+     "text": "is",
+     "startSec": 40.968,
+     "endSec": 41.048
+    },
+    {
+     "text": "now.",
+     "startSec": 41.048,
+     "endSec": 41.328
+    },
+    {
+     "text": "Hurry",
+     "startSec": 41.728,
+     "endSec": 41.928
+    },
+    {
+     "text": "up!",
+     "startSec": 41.928,
+     "endSec": 42.128
+    }
+   ],
+   "linking": [
+    {
+     "span": "it is",
+     "type": "linking",
+     "ipa": "/ɪt‿ɪz/",
+     "noteJa": "it の語尾の /t/ が is の母音につながって、「イット イズ」ではなく「イティズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "startSec": 42.964,
+   "endSec": 46.686,
+   "text": "Thank you so much. This is exactly what I needed to know.",
+   "translationJa": "本当にありがとうございます。知りたかったことがすべてわかりました。",
+   "chunks": [
+    {
+     "text": "Thank you so much.",
+     "startSec": 42.964,
+     "endSec": 43.944
+    },
+    {
+     "text": "This is exactly what I needed to know.",
+     "startSec": 44.364,
+     "endSec": 46.164
+    }
+   ],
+   "words": [
+    {
+     "text": "Thank",
+     "startSec": 42.964,
+     "endSec": 43.144
+    },
+    {
+     "text": "you",
+     "startSec": 43.144,
+     "endSec": 43.364
+    },
+    {
+     "text": "so",
+     "startSec": 43.364,
+     "endSec": 43.584
+    },
+    {
+     "text": "much.",
+     "startSec": 43.584,
+     "endSec": 43.944
+    },
+    {
+     "text": "This",
+     "startSec": 44.364,
+     "endSec": 44.524
+    },
+    {
+     "text": "is",
+     "startSec": 44.524,
+     "endSec": 44.664
+    },
+    {
+     "text": "exactly",
+     "startSec": 44.664,
+     "endSec": 45.024
+    },
+    {
+     "text": "what",
+     "startSec": 45.024,
+     "endSec": 45.424
+    },
+    {
+     "text": "I",
+     "startSec": 45.424,
+     "endSec": 45.544
+    },
+    {
+     "text": "needed",
+     "startSec": 45.544,
+     "endSec": 45.704
+    },
+    {
+     "text": "to",
+     "startSec": 45.704,
+     "endSec": 45.964
+    },
+    {
+     "text": "know.",
+     "startSec": 45.964,
+     "endSec": 46.164
+    }
+   ],
+   "linking": [
+    {
+     "span": "exactly",
+     "type": "elision",
+     "ipa": "/ɪɡˈzækli/",
+     "noteJa": "exactly の途中の /t/ が発音されず、「イグザクトリー」ではなく「イグザクリ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "male",
+   "startSec": 47.186,
+   "endSec": 50.034,
+   "text": "You're welcome. Have a great day in the old town!",
+   "translationJa": "どういたしまして。旧市街で良い一日を！",
+   "chunks": [
+    {
+     "text": "You're welcome.",
+     "startSec": 47.186,
+     "endSec": 47.646
+    },
+    {
+     "text": "Have a great day in the old town!",
+     "startSec": 47.986,
+     "endSec": 49.446
+    }
+   ],
+   "words": [
+    {
+     "text": "You're",
+     "startSec": 47.186,
+     "endSec": 47.326
+    },
+    {
+     "text": "welcome.",
+     "startSec": 47.326,
+     "endSec": 47.646
+    },
+    {
+     "text": "Have",
+     "startSec": 47.986,
+     "endSec": 48.126
+    },
+    {
+     "text": "a",
+     "startSec": 48.126,
+     "endSec": 48.206
+    },
+    {
+     "text": "great",
+     "startSec": 48.206,
+     "endSec": 48.426
+    },
+    {
+     "text": "day",
+     "startSec": 48.426,
+     "endSec": 48.706
+    },
+    {
+     "text": "in",
+     "startSec": 48.706,
+     "endSec": 48.926
+    },
+    {
+     "text": "the",
+     "startSec": 48.926,
+     "endSec": 49.026
+    },
+    {
+     "text": "old",
+     "startSec": 49.026,
+     "endSec": 49.166
+    },
+    {
+     "text": "town!",
+     "startSec": 49.166,
+     "endSec": 49.446
+    }
+   ],
+   "linking": [
+    {
+     "span": "old town",
+     "type": "elision",
+     "ipa": "/oʊl taʊn/",
+     "noteJa": "old の語尾の /d/ が、次の town の /t/ と重なるため落ちて、「オールド タウン」ではなく「オール タウン」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}
