@@ -6,7 +6,7 @@
  "level": "beginner",
  "category": "ice-cream",
  "audio": "audio.m4a",
- "durationSec": 53.15,
+ "durationSec": 56.282,
  "speakerNames": {
   "female": "Mia",
   "male": "Tom"
@@ -18,7 +18,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-12T04:30:27Z",
+ "generatedAtUtc": "2026-12-12T05:27:54Z",
  "sentences": [
   {
    "index": 0,
@@ -130,9 +130,9 @@
    "index": 1,
    "speaker": "male",
    "startSec": 4.845,
-   "endSec": 8.731,
-   "text": "Hello. I would like one cup of strawberry ice cream, please.",
-   "translationJa": "こんにちは。ストロベリーのアイスクリームをカップで1つください。",
+   "endSec": 10.066,
+   "text": "Hello. I would like some strawberry ice cream, please. It is my favorite flavor.",
+   "translationJa": "こんにちは。ストロベリーのアイスクリームをください。一番好きなフレーバーなんです。",
    "chunks": [
     {
      "text": "Hello.",
@@ -140,14 +140,14 @@
      "endSec": 5.105
     },
     {
-     "text": "I would like one cup",
-     "startSec": 5.525,
-     "endSec": 6.405
+     "text": "I would like some strawberry ice cream, please.",
+     "startSec": 5.505,
+     "endSec": 7.665
     },
     {
-     "text": "of strawberry ice cream, please.",
-     "startSec": 6.405,
-     "endSec": 8.045
+     "text": "It is my favorite flavor.",
+     "startSec": 7.665,
+     "endSec": 9.365
     }
    ],
    "words": [
@@ -158,7 +158,7 @@
     },
     {
      "text": "I",
-     "startSec": 5.525,
+     "startSec": 5.505,
      "endSec": 5.625
     },
     {
@@ -172,139 +172,182 @@
      "endSec": 5.865
     },
     {
-     "text": "one",
+     "text": "some",
      "startSec": 5.865,
-     "endSec": 6.125
-    },
-    {
-     "text": "cup",
-     "startSec": 6.125,
-     "endSec": 6.405
-    },
-    {
-     "text": "of",
-     "startSec": 6.405,
-     "endSec": 6.585
+     "endSec": 6.085
     },
     {
      "text": "strawberry",
-     "startSec": 6.585,
-     "endSec": 6.865
+     "startSec": 6.085,
+     "endSec": 6.425
     },
     {
      "text": "ice",
-     "startSec": 6.865,
-     "endSec": 7.325
+     "startSec": 6.425,
+     "endSec": 6.865
     },
     {
      "text": "cream,",
-     "startSec": 7.325,
-     "endSec": 7.625
+     "startSec": 6.865,
+     "endSec": 7.205
     },
     {
      "text": "please.",
-     "startSec": 7.885,
-     "endSec": 8.045
+     "startSec": 7.465,
+     "endSec": 7.665
+    },
+    {
+     "text": "It",
+     "startSec": 7.665,
+     "endSec": 8.405
+    },
+    {
+     "text": "is",
+     "startSec": 8.405,
+     "endSec": 8.485
+    },
+    {
+     "text": "my",
+     "startSec": 8.485,
+     "endSec": 8.665
+    },
+    {
+     "text": "favorite",
+     "startSec": 8.665,
+     "endSec": 9.025
+    },
+    {
+     "text": "flavor.",
+     "startSec": 9.025,
+     "endSec": 9.365
     }
    ],
-   "linking": [
-    {
-     "span": "one cup",
-     "type": "assimilation",
-     "ipa": "/wʌŋ kʌp/",
-     "noteJa": "one の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「ワンカップ」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
-    }
-   ]
+   "linking": []
   },
   {
    "index": 2,
    "speaker": "female",
-   "startSec": 9.231,
-   "endSec": 13.307,
-   "text": "I recommend the cup. It holds more, and it is easier to eat.",
-   "translationJa": "カップがおすすめです。コーンよりたくさん入りますし、食べやすいですよ。",
+   "startSec": 10.566,
+   "endSec": 17.215,
+   "text": "Sure. We have cups and cones. I recommend the cup. It holds more, and it is easier to eat.",
+   "translationJa": "かしこまりました。カップとコーンがございます。カップがおすすめです。コーンよりたくさん入りますし、食べやすいですよ。",
    "chunks": [
     {
+     "text": "Sure.",
+     "startSec": 10.566,
+     "endSec": 10.846
+    },
+    {
+     "text": "We have cups and cones.",
+     "startSec": 11.166,
+     "endSec": 12.386
+    },
+    {
      "text": "I recommend the cup.",
-     "startSec": 9.231,
-     "endSec": 10.251
+     "startSec": 12.386,
+     "endSec": 14.146
     },
     {
-     "text": "It holds more,",
-     "startSec": 10.591,
-     "endSec": 11.351
-    },
-    {
-     "text": "and it is easier to eat.",
-     "startSec": 11.351,
-     "endSec": 12.791
+     "text": "It holds more, and it is easier to eat.",
+     "startSec": 14.446,
+     "endSec": 16.666
     }
    ],
    "words": [
     {
-     "text": "I",
-     "startSec": 9.231,
-     "endSec": 9.331
+     "text": "Sure.",
+     "startSec": 10.566,
+     "endSec": 10.846
     },
     {
-     "text": "recommend",
-     "startSec": 9.331,
-     "endSec": 9.671
+     "text": "We",
+     "startSec": 11.166,
+     "endSec": 11.366
     },
     {
-     "text": "the",
-     "startSec": 9.671,
-     "endSec": 9.991
+     "text": "have",
+     "startSec": 11.366,
+     "endSec": 11.606
     },
     {
-     "text": "cup.",
-     "startSec": 9.991,
-     "endSec": 10.251
-    },
-    {
-     "text": "It",
-     "startSec": 10.591,
-     "endSec": 10.731
-    },
-    {
-     "text": "holds",
-     "startSec": 10.731,
-     "endSec": 10.951
-    },
-    {
-     "text": "more,",
-     "startSec": 10.951,
-     "endSec": 11.351
+     "text": "cups",
+     "startSec": 11.606,
+     "endSec": 11.786
     },
     {
      "text": "and",
-     "startSec": 11.351,
-     "endSec": 11.771
+     "startSec": 11.786,
+     "endSec": 12.166
+    },
+    {
+     "text": "cones.",
+     "startSec": 12.166,
+     "endSec": 12.386
+    },
+    {
+     "text": "I",
+     "startSec": 12.386,
+     "endSec": 13.246
+    },
+    {
+     "text": "recommend",
+     "startSec": 13.246,
+     "endSec": 13.586
+    },
+    {
+     "text": "the",
+     "startSec": 13.586,
+     "endSec": 13.906
+    },
+    {
+     "text": "cup.",
+     "startSec": 13.906,
+     "endSec": 14.146
+    },
+    {
+     "text": "It",
+     "startSec": 14.446,
+     "endSec": 14.626
+    },
+    {
+     "text": "holds",
+     "startSec": 14.626,
+     "endSec": 14.846
+    },
+    {
+     "text": "more,",
+     "startSec": 14.846,
+     "endSec": 15.266
+    },
+    {
+     "text": "and",
+     "startSec": 15.606,
+     "endSec": 15.686
     },
     {
      "text": "it",
-     "startSec": 11.771,
-     "endSec": 11.871
+     "startSec": 15.686,
+     "endSec": 15.806
     },
     {
      "text": "is",
-     "startSec": 11.871,
-     "endSec": 11.971
+     "startSec": 15.806,
+     "endSec": 15.906
     },
     {
      "text": "easier",
-     "startSec": 11.971,
-     "endSec": 12.311
+     "startSec": 15.906,
+     "endSec": 16.206
     },
     {
      "text": "to",
-     "startSec": 12.311,
-     "endSec": 12.571
+     "startSec": 16.206,
+     "endSec": 16.486
     },
     {
      "text": "eat.",
-     "startSec": 12.571,
-     "endSec": 12.791
+     "startSec": 16.486,
+     "endSec": 16.666
     }
    ],
    "linking": [
@@ -319,92 +362,92 @@
   {
    "index": 3,
    "speaker": "male",
-   "startSec": 13.807,
-   "endSec": 17.792,
+   "startSec": 17.715,
+   "endSec": 21.7,
    "text": "Then a medium cup, please. Can I mix two flavors in my cup?",
    "translationJa": "では、ミディアムのカップでお願いします。カップに 2 種類ミックスできますか。",
    "chunks": [
     {
      "text": "Then a medium cup, please.",
-     "startSec": 13.807,
-     "endSec": 15.087
+     "startSec": 17.715,
+     "endSec": 18.995
     },
     {
      "text": "Can I mix two flavors",
-     "startSec": 15.747,
-     "endSec": 16.627
+     "startSec": 18.995,
+     "endSec": 20.535
     },
     {
      "text": "in my cup?",
-     "startSec": 16.627,
-     "endSec": 17.307
+     "startSec": 20.535,
+     "endSec": 21.215
     }
    ],
    "words": [
     {
      "text": "Then",
-     "startSec": 13.807,
-     "endSec": 13.947
+     "startSec": 17.715,
+     "endSec": 17.855
     },
     {
      "text": "a",
-     "startSec": 13.947,
-     "endSec": 14.067
+     "startSec": 17.855,
+     "endSec": 17.975
     },
     {
      "text": "medium",
-     "startSec": 14.067,
-     "endSec": 14.327
+     "startSec": 17.975,
+     "endSec": 18.235
     },
     {
      "text": "cup,",
-     "startSec": 14.327,
-     "endSec": 14.627
+     "startSec": 18.235,
+     "endSec": 18.535
     },
     {
      "text": "please.",
-     "startSec": 14.867,
-     "endSec": 15.087
+     "startSec": 18.775,
+     "endSec": 18.995
     },
     {
      "text": "Can",
-     "startSec": 15.747,
-     "endSec": 15.827
+     "startSec": 18.995,
+     "endSec": 19.735
     },
     {
      "text": "I",
-     "startSec": 15.827,
-     "endSec": 15.907
+     "startSec": 19.735,
+     "endSec": 19.815
     },
     {
      "text": "mix",
-     "startSec": 15.907,
-     "endSec": 16.047
+     "startSec": 19.815,
+     "endSec": 19.955
     },
     {
      "text": "two",
-     "startSec": 16.047,
-     "endSec": 16.307
+     "startSec": 19.955,
+     "endSec": 20.215
     },
     {
      "text": "flavors",
-     "startSec": 16.307,
-     "endSec": 16.627
+     "startSec": 20.215,
+     "endSec": 20.535
     },
     {
      "text": "in",
-     "startSec": 16.627,
-     "endSec": 16.947
+     "startSec": 20.535,
+     "endSec": 20.855
     },
     {
      "text": "my",
-     "startSec": 16.947,
-     "endSec": 17.067
+     "startSec": 20.855,
+     "endSec": 20.975
     },
     {
      "text": "cup?",
-     "startSec": 17.067,
-     "endSec": 17.307
+     "startSec": 20.975,
+     "endSec": 21.215
     }
    ],
    "linking": [
@@ -419,92 +462,92 @@
   {
    "index": 4,
    "speaker": "female",
-   "startSec": 18.292,
-   "endSec": 23.411,
+   "startSec": 22.2,
+   "endSec": 27.319,
    "text": "Sure. You can mix any two flavors. A medium cup is five dollars.",
    "translationJa": "もちろんです。どの 2 種類でもミックスできますよ。ミディアムは 5 ドルです。",
    "chunks": [
     {
      "text": "Sure.",
-     "startSec": 18.292,
-     "endSec": 18.592
+     "startSec": 22.2,
+     "endSec": 22.5
     },
     {
      "text": "You can mix any two flavors.",
-     "startSec": 18.912,
-     "endSec": 20.412
+     "startSec": 22.82,
+     "endSec": 24.32
     },
     {
      "text": "A medium cup is five dollars.",
-     "startSec": 21.112,
-     "endSec": 22.492
+     "startSec": 25.02,
+     "endSec": 26.4
     }
    ],
    "words": [
     {
      "text": "Sure.",
-     "startSec": 18.292,
-     "endSec": 18.592
+     "startSec": 22.2,
+     "endSec": 22.5
     },
     {
      "text": "You",
-     "startSec": 18.912,
-     "endSec": 19.092
+     "startSec": 22.82,
+     "endSec": 23.0
     },
     {
      "text": "can",
-     "startSec": 19.092,
-     "endSec": 19.232
+     "startSec": 23.0,
+     "endSec": 23.14
     },
     {
      "text": "mix",
-     "startSec": 19.232,
-     "endSec": 19.392
+     "startSec": 23.14,
+     "endSec": 23.3
     },
     {
      "text": "any",
-     "startSec": 19.392,
-     "endSec": 19.732
+     "startSec": 23.3,
+     "endSec": 23.64
     },
     {
      "text": "two",
-     "startSec": 19.732,
-     "endSec": 20.012
+     "startSec": 23.64,
+     "endSec": 23.92
     },
     {
      "text": "flavors.",
-     "startSec": 20.012,
-     "endSec": 20.412
+     "startSec": 23.92,
+     "endSec": 24.32
     },
     {
      "text": "A",
-     "startSec": 21.112,
-     "endSec": 21.192
+     "startSec": 25.02,
+     "endSec": 25.1
     },
     {
      "text": "medium",
-     "startSec": 21.192,
-     "endSec": 21.492
+     "startSec": 25.1,
+     "endSec": 25.4
     },
     {
      "text": "cup",
-     "startSec": 21.492,
-     "endSec": 21.872
+     "startSec": 25.4,
+     "endSec": 25.78
     },
     {
      "text": "is",
-     "startSec": 21.872,
-     "endSec": 22.092
+     "startSec": 25.78,
+     "endSec": 26.0
     },
     {
      "text": "five",
-     "startSec": 22.092,
-     "endSec": 22.225
+     "startSec": 26.0,
+     "endSec": 26.133
     },
     {
      "text": "dollars.",
-     "startSec": 22.225,
-     "endSec": 22.492
+     "startSec": 26.133,
+     "endSec": 26.4
     }
    ],
    "linking": [
@@ -519,75 +562,81 @@
   {
    "index": 5,
    "speaker": "male",
-   "startSec": 23.911,
-   "endSec": 28.082,
+   "startSec": 27.819,
+   "endSec": 31.99,
    "text": "Then strawberry and banana, please. That is a good price.",
    "translationJa": "では、ストロベリーとバナナでお願いします。いい値段ですね。",
    "chunks": [
     {
      "text": "Then strawberry and banana, please.",
-     "startSec": 23.911,
-     "endSec": 25.871
+     "startSec": 27.819,
+     "endSec": 29.779
     },
     {
      "text": "That is a good price.",
-     "startSec": 26.591,
-     "endSec": 27.411
+     "startSec": 30.499,
+     "endSec": 31.319
     }
    ],
    "words": [
     {
      "text": "Then",
-     "startSec": 23.911,
-     "endSec": 24.091
+     "startSec": 27.819,
+     "endSec": 27.999
     },
     {
      "text": "strawberry",
-     "startSec": 24.091,
-     "endSec": 24.491
+     "startSec": 27.999,
+     "endSec": 28.399
     },
     {
      "text": "and",
-     "startSec": 24.491,
-     "endSec": 25.011
+     "startSec": 28.399,
+     "endSec": 28.919
     },
     {
      "text": "banana,",
-     "startSec": 25.011,
-     "endSec": 25.311
+     "startSec": 28.919,
+     "endSec": 29.219
     },
     {
      "text": "please.",
-     "startSec": 25.711,
-     "endSec": 25.871
+     "startSec": 29.619,
+     "endSec": 29.779
     },
     {
      "text": "That",
-     "startSec": 26.591,
-     "endSec": 26.691
+     "startSec": 30.499,
+     "endSec": 30.599
     },
     {
      "text": "is",
-     "startSec": 26.691,
-     "endSec": 26.791
+     "startSec": 30.599,
+     "endSec": 30.699
     },
     {
      "text": "a",
-     "startSec": 26.791,
-     "endSec": 26.891
+     "startSec": 30.699,
+     "endSec": 30.799
     },
     {
      "text": "good",
-     "startSec": 26.891,
-     "endSec": 27.071
+     "startSec": 30.799,
+     "endSec": 30.979
     },
     {
      "text": "price.",
-     "startSec": 27.071,
-     "endSec": 27.411
+     "startSec": 30.979,
+     "endSec": 31.319
     }
    ],
    "linking": [
+    {
+     "span": "and banana,",
+     "type": "assimilation",
+     "ipa": "/əm bəˈnænə/",
+     "noteJa": "and の語尾の /d/ が落ち、残った /n/ が次の両唇音 /b/ に合わせて /m/ に変わり、「アンドバナナ」ではなく「アムバナナ」のように聞こえます。"
+    },
     {
      "span": "good price.",
      "type": "assimilation",
@@ -599,97 +648,97 @@
   {
    "index": 6,
    "speaker": "female",
-   "startSec": 28.582,
-   "endSec": 32.558,
+   "startSec": 32.49,
+   "endSec": 36.466,
    "text": "By the way, do you want to add one more topping for one dollar?",
-   "translationJa": "ところで、1 ドルを足してもう 1 種類トッピングをのせますか。",
+   "translationJa": "ところで、1 ドル追加でもう 1 種類トッピングをのせますか。",
    "chunks": [
     {
      "text": "By the way,",
-     "startSec": 28.582,
-     "endSec": 29.042
+     "startSec": 32.49,
+     "endSec": 32.95
     },
     {
      "text": "do you want to add one more topping",
-     "startSec": 29.382,
-     "endSec": 30.842
+     "startSec": 33.29,
+     "endSec": 34.75
     },
     {
      "text": "for one dollar?",
-     "startSec": 30.842,
-     "endSec": 31.522
+     "startSec": 34.75,
+     "endSec": 35.43
     }
    ],
    "words": [
     {
      "text": "By",
-     "startSec": 28.582,
-     "endSec": 28.702
+     "startSec": 32.49,
+     "endSec": 32.61
     },
     {
      "text": "the",
-     "startSec": 28.702,
-     "endSec": 28.822
+     "startSec": 32.61,
+     "endSec": 32.73
     },
     {
      "text": "way,",
-     "startSec": 28.822,
-     "endSec": 29.042
+     "startSec": 32.73,
+     "endSec": 32.95
     },
     {
      "text": "do",
-     "startSec": 29.382,
-     "endSec": 29.562
+     "startSec": 33.29,
+     "endSec": 33.47
     },
     {
      "text": "you",
-     "startSec": 29.562,
-     "endSec": 29.662
+     "startSec": 33.47,
+     "endSec": 33.57
     },
     {
      "text": "want",
-     "startSec": 29.662,
-     "endSec": 29.802
+     "startSec": 33.57,
+     "endSec": 33.71
     },
     {
      "text": "to",
-     "startSec": 29.802,
-     "endSec": 29.942
+     "startSec": 33.71,
+     "endSec": 33.85
     },
     {
      "text": "add",
-     "startSec": 29.942,
-     "endSec": 30.102
+     "startSec": 33.85,
+     "endSec": 34.01
     },
     {
      "text": "one",
-     "startSec": 30.102,
-     "endSec": 30.342
+     "startSec": 34.01,
+     "endSec": 34.25
     },
     {
      "text": "more",
-     "startSec": 30.342,
-     "endSec": 30.542
+     "startSec": 34.25,
+     "endSec": 34.45
     },
     {
      "text": "topping",
-     "startSec": 30.542,
-     "endSec": 30.842
+     "startSec": 34.45,
+     "endSec": 34.75
     },
     {
      "text": "for",
-     "startSec": 30.842,
-     "endSec": 31.142
+     "startSec": 34.75,
+     "endSec": 35.05
     },
     {
      "text": "one",
-     "startSec": 31.142,
-     "endSec": 31.256
+     "startSec": 35.05,
+     "endSec": 35.164
     },
     {
      "text": "dollar?",
-     "startSec": 31.256,
-     "endSec": 31.522
+     "startSec": 35.164,
+     "endSec": 35.43
     }
    ],
    "linking": [
@@ -704,67 +753,67 @@
   {
    "index": 7,
    "speaker": "male",
-   "startSec": 33.058,
-   "endSec": 35.936,
+   "startSec": 36.966,
+   "endSec": 39.844,
    "text": "Yes. Please put my chocolate chips on top.",
    "translationJa": "はい。チョコレートチップを上にのせてください。",
    "chunks": [
     {
      "text": "Yes.",
-     "startSec": 33.058,
-     "endSec": 33.278
+     "startSec": 36.966,
+     "endSec": 37.186
     },
     {
      "text": "Please put my chocolate chips",
-     "startSec": 33.698,
-     "endSec": 34.858
+     "startSec": 37.606,
+     "endSec": 38.766
     },
     {
      "text": "on top.",
-     "startSec": 34.858,
-     "endSec": 35.358
+     "startSec": 38.766,
+     "endSec": 39.266
     }
    ],
    "words": [
     {
      "text": "Yes.",
-     "startSec": 33.058,
-     "endSec": 33.278
+     "startSec": 36.966,
+     "endSec": 37.186
     },
     {
      "text": "Please",
-     "startSec": 33.698,
-     "endSec": 33.898
+     "startSec": 37.606,
+     "endSec": 37.806
     },
     {
      "text": "put",
-     "startSec": 33.898,
-     "endSec": 34.098
+     "startSec": 37.806,
+     "endSec": 38.006
     },
     {
      "text": "my",
-     "startSec": 34.098,
-     "endSec": 34.238
+     "startSec": 38.006,
+     "endSec": 38.146
     },
     {
      "text": "chocolate",
-     "startSec": 34.238,
-     "endSec": 34.538
+     "startSec": 38.146,
+     "endSec": 38.446
     },
     {
      "text": "chips",
-     "startSec": 34.538,
-     "endSec": 34.858
+     "startSec": 38.446,
+     "endSec": 38.766
     },
     {
      "text": "on",
-     "startSec": 34.858,
-     "endSec": 35.118
+     "startSec": 38.766,
+     "endSec": 39.026
     },
     {
      "text": "top.",
-     "startSec": 35.118,
-     "endSec": 35.358
+     "startSec": 39.026,
+     "endSec": 39.266
     }
    ],
    "linking": [
@@ -779,107 +828,92 @@
   {
    "index": 8,
    "speaker": "female",
-   "startSec": 36.436,
-   "endSec": 41.79,
-   "text": "All right. That is six dollars in total. You can pay at the register over there.",
-   "translationJa": "かしこまりました。合計で 6 ドルです。お支払いはあちらのレジでどうぞ。",
+   "startSec": 40.344,
+   "endSec": 44.922,
+   "text": "All right. That is six dollars in total. You can pay right here.",
+   "translationJa": "かしこまりました。合計で 6 ドルです。こちらでお支払いください。",
    "chunks": [
     {
      "text": "All right.",
-     "startSec": 36.436,
-     "endSec": 36.916
+     "startSec": 40.344,
+     "endSec": 40.784
     },
     {
      "text": "That is six dollars in total.",
-     "startSec": 37.336,
-     "endSec": 38.876
+     "startSec": 41.244,
+     "endSec": 42.764
     },
     {
-     "text": "You can pay at the register over there.",
-     "startSec": 39.496,
-     "endSec": 41.296
+     "text": "You can pay right here.",
+     "startSec": 43.364,
+     "endSec": 44.444
     }
    ],
    "words": [
     {
      "text": "All",
-     "startSec": 36.436,
-     "endSec": 36.656
+     "startSec": 40.344,
+     "endSec": 40.491
     },
     {
      "text": "right.",
-     "startSec": 36.656,
-     "endSec": 36.916
+     "startSec": 40.491,
+     "endSec": 40.784
     },
     {
      "text": "That",
-     "startSec": 37.336,
-     "endSec": 37.556
+     "startSec": 41.244,
+     "endSec": 41.464
     },
     {
      "text": "is",
-     "startSec": 37.556,
-     "endSec": 37.696
+     "startSec": 41.464,
+     "endSec": 41.604
     },
     {
      "text": "six",
-     "startSec": 37.696,
-     "endSec": 37.81
+     "startSec": 41.604,
+     "endSec": 41.718
     },
     {
      "text": "dollars",
-     "startSec": 37.81,
-     "endSec": 38.076
+     "startSec": 41.718,
+     "endSec": 41.984
     },
     {
      "text": "in",
-     "startSec": 38.076,
-     "endSec": 38.616
+     "startSec": 41.984,
+     "endSec": 42.524
     },
     {
      "text": "total.",
-     "startSec": 38.616,
-     "endSec": 38.876
+     "startSec": 42.524,
+     "endSec": 42.764
     },
     {
      "text": "You",
-     "startSec": 39.496,
-     "endSec": 39.636
+     "startSec": 43.364,
+     "endSec": 43.544
     },
     {
      "text": "can",
-     "startSec": 39.636,
-     "endSec": 39.776
+     "startSec": 43.544,
+     "endSec": 43.704
     },
     {
      "text": "pay",
-     "startSec": 39.776,
-     "endSec": 39.996
+     "startSec": 43.704,
+     "endSec": 43.904
     },
     {
-     "text": "at",
-     "startSec": 39.996,
-     "endSec": 40.136
+     "text": "right",
+     "startSec": 43.904,
+     "endSec": 44.164
     },
     {
-     "text": "the",
-     "startSec": 40.136,
-     "endSec": 40.256
-    },
-    {
-     "text": "register",
-     "startSec": 40.256,
-     "endSec": 40.536
-    },
-    {
-     "text": "over",
-     "startSec": 40.536,
-     "endSec": 40.996
-    },
-    {
-     "text": "there.",
-     "startSec": 40.996,
-     "endSec": 41.296
+     "text": "here.",
+     "startSec": 44.164,
+     "endSec": 44.444
     }
    ],
    "linking": [
@@ -894,132 +928,132 @@
   {
    "index": 9,
    "speaker": "male",
-   "startSec": 42.29,
-   "endSec": 49.35,
+   "startSec": 45.422,
+   "endSec": 52.481,
    "text": "Here you go. Thank you for everything. This strawberry and banana ice cream looks wonderful, and I really appreciate it.",
    "translationJa": "はい、どうぞ。本当にありがとうございます。このストロベリーとバナナのアイスクリームはおいしそうで、とてもうれしいです。",
    "chunks": [
     {
      "text": "Here you go.",
-     "startSec": 42.29,
-     "endSec": 42.73
+     "startSec": 45.422,
+     "endSec": 45.862
     },
     {
      "text": "Thank you for everything.",
-     "startSec": 43.07,
-     "endSec": 43.91
+     "startSec": 46.202,
+     "endSec": 47.042
     },
     {
      "text": "This strawberry and banana ice cream looks wonderful,",
-     "startSec": 44.37,
-     "endSec": 47.03
+     "startSec": 47.502,
+     "endSec": 50.162
     },
     {
      "text": "and I really appreciate it.",
-     "startSec": 47.03,
-     "endSec": 48.59
+     "startSec": 50.162,
+     "endSec": 51.722
     }
    ],
    "words": [
     {
      "text": "Here",
-     "startSec": 42.29,
-     "endSec": 42.41
+     "startSec": 45.422,
+     "endSec": 45.542
     },
     {
      "text": "you",
-     "startSec": 42.41,
-     "endSec": 42.51
+     "startSec": 45.542,
+     "endSec": 45.642
     },
     {
      "text": "go.",
-     "startSec": 42.51,
-     "endSec": 42.73
+     "startSec": 45.642,
+     "endSec": 45.862
     },
     {
      "text": "Thank",
-     "startSec": 43.07,
-     "endSec": 43.19
+     "startSec": 46.202,
+     "endSec": 46.322
     },
     {
      "text": "you",
-     "startSec": 43.19,
-     "endSec": 43.37
+     "startSec": 46.322,
+     "endSec": 46.502
     },
     {
      "text": "for",
-     "startSec": 43.37,
-     "endSec": 43.53
+     "startSec": 46.502,
+     "endSec": 46.662
     },
     {
      "text": "everything.",
-     "startSec": 43.53,
-     "endSec": 43.91
+     "startSec": 46.662,
+     "endSec": 47.042
     },
     {
      "text": "This",
-     "startSec": 44.37,
-     "endSec": 44.49
+     "startSec": 47.502,
+     "endSec": 47.622
     },
     {
      "text": "strawberry",
-     "startSec": 44.49,
-     "endSec": 44.95
+     "startSec": 47.622,
+     "endSec": 48.082
     },
     {
      "text": "and",
-     "startSec": 44.95,
-     "endSec": 45.41
+     "startSec": 48.082,
+     "endSec": 48.542
     },
     {
      "text": "banana",
-     "startSec": 45.41,
-     "endSec": 45.63
+     "startSec": 48.542,
+     "endSec": 48.762
     },
     {
      "text": "ice",
-     "startSec": 45.63,
-     "endSec": 46.03
+     "startSec": 48.762,
+     "endSec": 49.162
     },
     {
      "text": "cream",
-     "startSec": 46.03,
-     "endSec": 46.29
+     "startSec": 49.162,
+     "endSec": 49.422
     },
     {
      "text": "looks",
-     "startSec": 46.29,
-     "endSec": 46.55
+     "startSec": 49.422,
+     "endSec": 49.682
     },
     {
      "text": "wonderful,",
-     "startSec": 46.55,
-     "endSec": 47.03
+     "startSec": 49.682,
+     "endSec": 50.162
     },
     {
      "text": "and",
-     "startSec": 47.03,
-     "endSec": 47.47
+     "startSec": 50.162,
+     "endSec": 50.602
     },
     {
      "text": "I",
-     "startSec": 47.47,
-     "endSec": 47.57
+     "startSec": 50.602,
+     "endSec": 50.702
     },
     {
      "text": "really",
-     "startSec": 47.57,
-     "endSec": 47.75
+     "startSec": 50.702,
+     "endSec": 50.882
     },
     {
      "text": "appreciate",
-     "startSec": 47.75,
-     "endSec": 48.25
+     "startSec": 50.882,
+     "endSec": 51.382
     },
     {
      "text": "it.",
-     "startSec": 48.25,
-     "endSec": 48.59
+     "startSec": 51.382,
+     "endSec": 51.722
     }
    ],
    "linking": []
@@ -1027,77 +1061,77 @@
   {
    "index": 10,
    "speaker": "female",
-   "startSec": 49.85,
-   "endSec": 53.15,
+   "startSec": 52.981,
+   "endSec": 56.282,
    "text": "Thank you. You can get a spoon and napkins over there.",
    "translationJa": "ありがとうございます。スプーンとナプキンはあちらにあります。",
    "chunks": [
     {
      "text": "Thank you.",
-     "startSec": 49.85,
-     "endSec": 50.31
+     "startSec": 52.981,
+     "endSec": 53.441
     },
     {
      "text": "You can get a spoon and napkins over there.",
-     "startSec": 50.59,
-     "endSec": 52.69
+     "startSec": 53.721,
+     "endSec": 55.821
     }
    ],
    "words": [
     {
      "text": "Thank",
-     "startSec": 49.85,
-     "endSec": 50.05
+     "startSec": 52.981,
+     "endSec": 53.181
     },
     {
      "text": "you.",
-     "startSec": 50.05,
-     "endSec": 50.31
+     "startSec": 53.181,
+     "endSec": 53.441
     },
     {
      "text": "You",
-     "startSec": 50.59,
-     "endSec": 50.77
+     "startSec": 53.721,
+     "endSec": 53.901
     },
     {
      "text": "can",
-     "startSec": 50.77,
-     "endSec": 50.93
+     "startSec": 53.901,
+     "endSec": 54.061
     },
     {
      "text": "get",
-     "startSec": 50.93,
-     "endSec": 51.07
+     "startSec": 54.061,
+     "endSec": 54.201
     },
     {
      "text": "a",
-     "startSec": 51.07,
-     "endSec": 51.19
+     "startSec": 54.201,
+     "endSec": 54.321
     },
     {
      "text": "spoon",
-     "startSec": 51.19,
-     "endSec": 51.45
+     "startSec": 54.321,
+     "endSec": 54.581
     },
     {
      "text": "and",
-     "startSec": 51.45,
-     "endSec": 51.65
+     "startSec": 54.581,
+     "endSec": 54.781
     },
     {
      "text": "napkins",
-     "startSec": 51.65,
-     "endSec": 52.07
+     "startSec": 54.781,
+     "endSec": 55.201
     },
     {
      "text": "over",
-     "startSec": 52.07,
-     "endSec": 52.39
+     "startSec": 55.201,
+     "endSec": 55.521
     },
     {
      "text": "there.",
-     "startSec": 52.39,
-     "endSec": 52.69
+     "startSec": 55.521,
+     "endSec": 55.821
     }
    ],
    "linking": [

@@ -51,12 +51,6 @@
           "type": "intrusion",
           "ipa": "/tuː‿w‿ˈæpəlz/",
           "noteJa": "two の母音 /uː/ の後ろに /w/ が滑り込んで apples につながり、「トゥー アップルズ」ではなく「トゥワップルズ」のように聞こえます。"
-        },
-        {
-          "span": "apples and",
-          "type": "linking",
-          "ipa": "/ˈæpəlz‿ənd/",
-          "noteJa": "apples の語尾の /z/ が次の and につながって、「アップルズ アンド」ではなく「アップルザンド」のように一息で聞こえます。"
         }
       ]
     },
@@ -88,7 +82,7 @@
         "Do you want to buy any cheese?",
         "We can make tacos tonight."
       ],
-      "translationJa": "いいね。チーズも見てみる?今夜タコスを作れるよ。",
+      "translationJa": "いいね。チーズも買う?今夜タコスを作れるよ。",
       "linking": [
         {
           "span": "buy any",
@@ -101,19 +95,19 @@
     {
       "index": 5,
       "speaker": "female",
-      "text": "Sure. I saw cheddar at the low end of that aisle, near the milk.",
+      "text": "Sure. I saw cheddar at the far end of that aisle, near the milk.",
       "chunks": [
         "Sure.",
-        "I saw cheddar at the low end of that aisle,",
+        "I saw cheddar at the far end of that aisle,",
         "near the milk."
       ],
       "translationJa": "いいよ。あの通路の一番奥、牛乳の近くにチェダーがあるのを見たよ。",
       "linking": [
         {
-          "span": "low end",
+          "span": "far end",
           "type": "intrusion",
-          "ipa": "/loʊ‿w‿ɛnd/",
-          "noteJa": "low の母音 /oʊ/ の後ろに /w/ が滑り込んで end につながり、「ロー エンド」ではなく「ロウウェンド」のように聞こえます。"
+          "ipa": "/fɑːr‿j‿ɛnd/",
+          "noteJa": "far の母音 /ɑː/ から end の母音へ移る際に /j/ が挟まり、「ファー エンド」ではなく「ファーエンド」のようにつながります。"
         },
         {
           "span": "at the",
@@ -176,13 +170,13 @@
     {
       "index": 9,
       "speaker": "female",
-      "text": "Perfect. I will pay with my card, and the total is only fourteen dollars.",
+      "text": "Perfect. I hope the total is not too high. I brought twenty dollars with me.",
       "chunks": [
         "Perfect.",
-        "I will pay with my card,",
-        "and the total is only fourteen dollars."
+        "I hope the total is not too high.",
+        "I brought twenty dollars with me."
       ],
-      "translationJa": "いいわね。カードで払うわ。合計はたったの14ドルなの。",
+      "translationJa": "いいわね。合計が高すぎないといいけど。20ドル持ってきたから。",
       "linking": [
         {
           "span": "total",
@@ -208,6 +202,12 @@
           "type": "intrusion",
           "ipa": "/deɪ‿j‿ɔf/",
           "noteJa": "day の母音 /eɪ/ から off の母音へ移る際に /j/ が挟まり、「デイ オフ」ではなく「デイヤフ」のようにつながります。"
+        },
+        {
+          "span": "Tomorrow is",
+          "type": "intrusion",
+          "ipa": "/təˈmɑːroʊ‿w‿ɪz/",
+          "noteJa": "tomorrow の母音 /oʊ/ の後ろに /w/ が挟まって is につながり、「トゥモロー イズ」ではなく「トゥモロウウィズ」のように聞こえます。"
         }
       ]
     }

@@ -21,18 +21,18 @@
    "index": 2,
    "speaker": "male",
    "voice": "en-US-Neural2-D",
-   "text": "Hello. I would like one cup of strawberry ice cream, please.",
-   "chars": 60,
-   "durationSec": 3.885,
+   "text": "Hello. I would like some strawberry ice cream, please. It is my favorite flavor.",
+   "chars": 80,
+   "durationSec": 5.221,
    "configHash": "1b1725b9a69efe25"
   },
   "L03_female.wav": {
    "index": 3,
    "speaker": "female",
    "voice": "en-US-Neural2-F",
-   "text": "I recommend the cup. It holds more, and it is easier to eat.",
-   "chars": 60,
-   "durationSec": 4.076,
+   "text": "Sure. We have cups and cones. I recommend the cup. It holds more, and it is easier to eat.",
+   "chars": 90,
+   "durationSec": 6.649,
    "configHash": "1b1725b9a69efe25"
   },
   "L04_male.wav": {
@@ -84,9 +84,9 @@
    "index": 9,
    "speaker": "female",
    "voice": "en-US-Neural2-F",
-   "text": "All right. That is six dollars in total. You can pay at the register over there.",
-   "chars": 80,
-   "durationSec": 5.354,
+   "text": "All right. That is six dollars in total. You can pay right here.",
+   "chars": 64,
+   "durationSec": 4.578,
    "configHash": "1b1725b9a69efe25"
   },
   "L10_male.wav": {
@@ -109,10 +109,10 @@
   }
  },
  "totals": {
-  "lessonChars": 120,
-  "lessonRequests": 1,
-  "monthChars": 21610,
-  "monthRequests": 337,
+  "lessonChars": 234,
+  "lessonRequests": 3,
+  "monthChars": 21996,
+  "monthRequests": 342,
   "monthlyStopChars": 900000
  }
 }

@@ -38,32 +38,26 @@
     {
       "index": 2,
       "speaker": "male",
-      "text": "Hello. I would like one cup of strawberry ice cream, please.",
+      "text": "Hello. I would like some strawberry ice cream, please. It is my favorite flavor.",
       "chunks": [
         "Hello.",
-        "I would like one cup",
-        "of strawberry ice cream, please."
+        "I would like some strawberry ice cream, please.",
+        "It is my favorite flavor."
       ],
-      "translationJa": "こんにちは。ストロベリーのアイスクリームをカップで1つください。",
-      "linking": [
-        {
-          "span": "one cup",
-          "type": "assimilation",
-          "ipa": "/wʌŋ kʌp/",
-          "noteJa": "one の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「ワンカップ」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
-        }
-      ]
+      "translationJa": "こんにちは。ストロベリーのアイスクリームをください。一番好きなフレーバーなんです。",
+      "linking": []
     },
     {
       "index": 3,
       "speaker": "female",
-      "text": "I recommend the cup. It holds more, and it is easier to eat.",
+      "text": "Sure. We have cups and cones. I recommend the cup. It holds more, and it is easier to eat.",
       "chunks": [
+        "Sure.",
+        "We have cups and cones.",
         "I recommend the cup.",
-        "It holds more,",
-        "and it is easier to eat."
+        "It holds more, and it is easier to eat."
       ],
-      "translationJa": "カップがおすすめです。コーンよりたくさん入りますし、食べやすいですよ。",
+      "translationJa": "かしこまりました。カップとコーンがございます。カップがおすすめです。コーンよりたくさん入りますし、食べやすいですよ。",
       "linking": [
         {
           "span": "it is",
@@ -122,6 +116,12 @@
       "translationJa": "では、ストロベリーとバナナでお願いします。いい値段ですね。",
       "linking": [
         {
+          "span": "and banana,",
+          "type": "assimilation",
+          "ipa": "/əm bəˈnænə/",
+          "noteJa": "and の語尾の /d/ が落ち、残った /n/ が次の両唇音 /b/ に合わせて /m/ に変わり、「アンドバナナ」ではなく「アムバナナ」のように聞こえます。"
+        },
+        {
           "span": "good price.",
           "type": "assimilation",
           "ipa": "/ɡʊb praɪs/",
@@ -138,7 +138,7 @@
         "do you want to add one more topping",
         "for one dollar?"
       ],
-      "translationJa": "ところで、1 ドルを足してもう 1 種類トッピングをのせますか。",
+      "translationJa": "ところで、1 ドル追加でもう 1 種類トッピングをのせますか。",
       "linking": [
         {
           "span": "one more",
@@ -170,13 +170,13 @@
     {
       "index": 9,
       "speaker": "female",
-      "text": "All right. That is six dollars in total. You can pay at the register over there.",
+      "text": "All right. That is six dollars in total. You can pay right here.",
       "chunks": [
         "All right.",
         "That is six dollars in total.",
-        "You can pay at the register over there."
+        "You can pay right here."
       ],
-      "translationJa": "かしこまりました。合計で 6 ドルです。お支払いはあちらのレジでどうぞ。",
+      "translationJa": "かしこまりました。合計で 6 ドルです。こちらでお支払いください。",
       "linking": [
         {
           "span": "can pay",

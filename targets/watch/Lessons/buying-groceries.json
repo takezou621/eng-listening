@@ -6,7 +6,7 @@
  "level": "beginner",
  "category": "grocery",
  "audio": "audio.m4a",
- "durationSec": 49.216,
+ "durationSec": 49.144,
  "speakerNames": {
   "female": "Sophie",
   "male": "Kevin"
@@ -18,7 +18,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-12T04:49:59Z",
+ "generatedAtUtc": "2026-12-12T05:25:50Z",
  "sentences": [
   {
    "index": 0,
@@ -233,12 +233,6 @@
      "type": "intrusion",
      "ipa": "/tuː‿w‿ˈæpəlz/",
      "noteJa": "two の母音 /uː/ の後ろに /w/ が滑り込んで apples につながり、「トゥー アップルズ」ではなく「トゥワップルズ」のように聞こえます。"
-    },
-    {
-     "span": "apples and",
-     "type": "linking",
-     "ipa": "/ˈæpəlz‿ənd/",
-     "noteJa": "apples の語尾の /z/ が次の and につながって、「アップルズ アンド」ではなく「アップルザンド」のように一息で聞こえます。"
     }
    ]
   },
@@ -363,7 +357,7 @@
    "startSec": 15.725,
    "endSec": 19.774,
    "text": "Nice. Do you want to buy any cheese? We can make tacos tonight.",
-   "translationJa": "いいね。チーズも見てみる?今夜タコスを作れるよ。",
+   "translationJa": "いいね。チーズも買う?今夜タコスを作れるよ。",
    "chunks": [
     {
      "text": "Nice.",
@@ -461,8 +455,8 @@
    "index": 4,
    "speaker": "female",
    "startSec": 20.274,
-   "endSec": 24.716,
-   "text": "Sure. I saw cheddar at the low end of that aisle, near the milk.",
+   "endSec": 24.72,
+   "text": "Sure. I saw cheddar at the far end of that aisle, near the milk.",
    "translationJa": "いいよ。あの通路の一番奥、牛乳の近くにチェダーがあるのを見たよ。",
    "chunks": [
     {
@@ -471,14 +465,14 @@
      "endSec": 20.554
     },
     {
-     "text": "I saw cheddar at the low end of that aisle,",
-     "startSec": 20.874,
+     "text": "I saw cheddar at the far end of that aisle,",
+     "startSec": 20.914,
      "endSec": 22.914
     },
     {
      "text": "near the milk.",
      "startSec": 23.294,
-     "endSec": 23.774
+     "endSec": 23.794
     }
    ],
    "words": [
@@ -489,7 +483,7 @@
     },
     {
      "text": "I",
-     "startSec": 20.874,
+     "startSec": 20.914,
      "endSec": 21.034
     },
     {
@@ -513,28 +507,28 @@
      "endSec": 21.914
     },
     {
-     "text": "low",
+     "text": "far",
      "startSec": 21.914,
-     "endSec": 22.094
+     "endSec": 22.114
     },
     {
      "text": "end",
-     "startSec": 22.094,
-     "endSec": 22.354
+     "startSec": 22.114,
+     "endSec": 22.374
     },
     {
      "text": "of",
-     "startSec": 22.354,
-     "endSec": 22.474
+     "startSec": 22.374,
+     "endSec": 22.494
     },
     {
      "text": "that",
-     "startSec": 22.474,
-     "endSec": 22.654
+     "startSec": 22.494,
+     "endSec": 22.674
     },
     {
      "text": "aisle,",
-     "startSec": 22.654,
+     "startSec": 22.674,
      "endSec": 22.914
     },
     {
@@ -550,15 +544,15 @@
     {
      "text": "milk.",
      "startSec": 23.574,
-     "endSec": 23.774
+     "endSec": 23.794
     }
    ],
    "linking": [
     {
-     "span": "low end",
+     "span": "far end",
      "type": "intrusion",
-     "ipa": "/loʊ‿w‿ɛnd/",
-     "noteJa": "low の母音 /oʊ/ の後ろに /w/ が滑り込んで end につながり、「ロー エンド」ではなく「ロウウェンド」のように聞こえます。"
+     "ipa": "/fɑːr‿j‿ɛnd/",
+     "noteJa": "far の母音 /ɑː/ から end の母音へ移る際に /j/ が挟まり、「ファー エンド」ではなく「ファーエンド」のようにつながります。"
     },
     {
      "span": "at the",
@@ -571,87 +565,87 @@
   {
    "index": 5,
    "speaker": "male",
-   "startSec": 25.216,
-   "endSec": 29.075,
+   "startSec": 25.22,
+   "endSec": 29.079,
    "text": "Perfect. Can we also throw in some tomatoes for the tacos tonight?",
    "translationJa": "完璧だね。今夜のタコス用にトマトもいくつか入れてもいい?",
    "chunks": [
     {
      "text": "Perfect.",
-     "startSec": 25.216,
-     "endSec": 25.536
+     "startSec": 25.22,
+     "endSec": 25.54
     },
     {
      "text": "Can we also throw in some tomatoes",
-     "startSec": 25.916,
-     "endSec": 27.416
+     "startSec": 25.92,
+     "endSec": 27.42
     },
     {
      "text": "for the tacos tonight?",
-     "startSec": 27.416,
-     "endSec": 28.556
+     "startSec": 27.42,
+     "endSec": 28.56
     }
    ],
    "words": [
     {
      "text": "Perfect.",
-     "startSec": 25.216,
-     "endSec": 25.536
+     "startSec": 25.22,
+     "endSec": 25.54
     },
     {
      "text": "Can",
-     "startSec": 25.916,
-     "endSec": 26.036
+     "startSec": 25.92,
+     "endSec": 26.04
     },
     {
      "text": "we",
-     "startSec": 26.036,
-     "endSec": 26.136
+     "startSec": 26.04,
+     "endSec": 26.14
     },
     {
      "text": "also",
-     "startSec": 26.136,
-     "endSec": 26.356
+     "startSec": 26.14,
+     "endSec": 26.36
     },
     {
      "text": "throw",
-     "startSec": 26.356,
-     "endSec": 26.716
+     "startSec": 26.36,
+     "endSec": 26.72
     },
     {
      "text": "in",
-     "startSec": 26.716,
-     "endSec": 26.876
+     "startSec": 26.72,
+     "endSec": 26.88
     },
     {
      "text": "some",
-     "startSec": 26.876,
-     "endSec": 27.076
+     "startSec": 26.88,
+     "endSec": 27.08
     },
     {
      "text": "tomatoes",
-     "startSec": 27.076,
-     "endSec": 27.416
+     "startSec": 27.08,
+     "endSec": 27.42
     },
     {
      "text": "for",
-     "startSec": 27.416,
-     "endSec": 27.796
+     "startSec": 27.42,
+     "endSec": 27.8
     },
     {
      "text": "the",
-     "startSec": 27.796,
-     "endSec": 27.896
+     "startSec": 27.8,
+     "endSec": 27.9
     },
     {
      "text": "tacos",
-     "startSec": 27.896,
-     "endSec": 28.136
+     "startSec": 27.9,
+     "endSec": 28.14
     },
     {
      "text": "tonight?",
-     "startSec": 28.136,
-     "endSec": 28.556
+     "startSec": 28.14,
+     "endSec": 28.56
     }
    ],
    "linking": [
@@ -666,92 +660,92 @@
   {
    "index": 6,
    "speaker": "female",
-   "startSec": 29.575,
-   "endSec": 33.704,
+   "startSec": 29.579,
+   "endSec": 33.708,
    "text": "That sounds easy, and I can cut up the tomatoes in no time.",
    "translationJa": "それなら簡単だね。トマトはすぐに切れるよ。",
    "chunks": [
     {
      "text": "That sounds easy,",
-     "startSec": 29.575,
-     "endSec": 30.475
+     "startSec": 29.579,
+     "endSec": 30.479
     },
     {
      "text": "and I can cut up the tomatoes",
-     "startSec": 30.795,
-     "endSec": 32.015
+     "startSec": 30.799,
+     "endSec": 32.019
     },
     {
      "text": "in no time.",
-     "startSec": 32.015,
-     "endSec": 32.835
+     "startSec": 32.019,
+     "endSec": 32.839
     }
    ],
    "words": [
     {
      "text": "That",
-     "startSec": 29.575,
-     "endSec": 29.755
+     "startSec": 29.579,
+     "endSec": 29.759
     },
     {
      "text": "sounds",
-     "startSec": 29.755,
-     "endSec": 30.015
+     "startSec": 29.759,
+     "endSec": 30.019
     },
     {
      "text": "easy,",
-     "startSec": 30.015,
-     "endSec": 30.475
+     "startSec": 30.019,
+     "endSec": 30.479
     },
     {
      "text": "and",
-     "startSec": 30.795,
-     "endSec": 30.915
+     "startSec": 30.799,
+     "endSec": 30.919
     },
     {
      "text": "I",
-     "startSec": 30.915,
-     "endSec": 31.015
+     "startSec": 30.919,
+     "endSec": 31.019
     },
     {
      "text": "can",
-     "startSec": 31.015,
-     "endSec": 31.155
+     "startSec": 31.019,
+     "endSec": 31.159
     },
     {
      "text": "cut",
-     "startSec": 31.155,
-     "endSec": 31.375
+     "startSec": 31.159,
+     "endSec": 31.379
     },
     {
      "text": "up",
-     "startSec": 31.375,
-     "endSec": 31.515
+     "startSec": 31.379,
+     "endSec": 31.519
     },
     {
      "text": "the",
-     "startSec": 31.515,
-     "endSec": 31.675
+     "startSec": 31.519,
+     "endSec": 31.679
     },
     {
      "text": "tomatoes",
-     "startSec": 31.675,
-     "endSec": 32.015
+     "startSec": 31.679,
+     "endSec": 32.019
     },
     {
      "text": "in",
-     "startSec": 32.015,
-     "endSec": 32.335
+     "startSec": 32.019,
+     "endSec": 32.339
     },
     {
      "text": "no",
-     "startSec": 32.335,
-     "endSec": 32.515
+     "startSec": 32.339,
+     "endSec": 32.519
     },
     {
      "text": "time.",
-     "startSec": 32.515,
-     "endSec": 32.835
+     "startSec": 32.519,
+     "endSec": 32.839
     }
    ],
    "linking": [
@@ -766,102 +760,102 @@
   {
    "index": 7,
    "speaker": "male",
-   "startSec": 34.204,
-   "endSec": 38.635,
+   "startSec": 34.208,
+   "endSec": 38.639,
    "text": "Great. I have everything on my list, so we can go to the register now.",
    "translationJa": "よし。リストのものは全部あるから、もうレジに行けるね。",
    "chunks": [
     {
      "text": "Great.",
-     "startSec": 34.204,
-     "endSec": 34.444
+     "startSec": 34.208,
+     "endSec": 34.448
     },
     {
      "text": "I have everything on my list,",
-     "startSec": 34.804,
-     "endSec": 35.964
+     "startSec": 34.808,
+     "endSec": 35.968
     },
     {
      "text": "so we can go to the register now.",
-     "startSec": 36.344,
-     "endSec": 37.764
+     "startSec": 36.348,
+     "endSec": 37.768
     }
    ],
    "words": [
     {
      "text": "Great.",
-     "startSec": 34.204,
-     "endSec": 34.444
+     "startSec": 34.208,
+     "endSec": 34.448
     },
     {
      "text": "I",
-     "startSec": 34.804,
-     "endSec": 34.924
+     "startSec": 34.808,
+     "endSec": 34.928
     },
     {
      "text": "have",
-     "startSec": 34.924,
-     "endSec": 35.044
+     "startSec": 34.928,
+     "endSec": 35.048
     },
     {
      "text": "everything",
-     "startSec": 35.044,
-     "endSec": 35.324
+     "startSec": 35.048,
+     "endSec": 35.328
     },
     {
      "text": "on",
-     "startSec": 35.324,
-     "endSec": 35.584
+     "startSec": 35.328,
+     "endSec": 35.588
     },
     {
      "text": "my",
-     "startSec": 35.584,
-     "endSec": 35.724
+     "startSec": 35.588,
+     "endSec": 35.728
     },
     {
      "text": "list,",
-     "startSec": 35.724,
-     "endSec": 35.964
+     "startSec": 35.728,
+     "endSec": 35.968
     },
     {
      "text": "so",
-     "startSec": 36.344,
-     "endSec": 36.444
+     "startSec": 36.348,
+     "endSec": 36.448
     },
     {
      "text": "we",
-     "startSec": 36.444,
-     "endSec": 36.544
+     "startSec": 36.448,
+     "endSec": 36.548
     },
     {
      "text": "can",
-     "startSec": 36.544,
-     "endSec": 36.664
+     "startSec": 36.548,
+     "endSec": 36.668
     },
     {
      "text": "go",
-     "startSec": 36.664,
-     "endSec": 36.824
+     "startSec": 36.668,
+     "endSec": 36.828
     },
     {
      "text": "to",
-     "startSec": 36.824,
-     "endSec": 36.924
+     "startSec": 36.828,
+     "endSec": 36.928
     },
     {
      "text": "the",
-     "startSec": 36.924,
-     "endSec": 37.024
+     "startSec": 36.928,
+     "endSec": 37.028
     },
     {
      "text": "register",
-     "startSec": 37.024,
-     "endSec": 37.304
+     "startSec": 37.028,
+     "endSec": 37.308
     },
     {
      "text": "now.",
-     "startSec": 37.304,
-     "endSec": 37.764
+     "startSec": 37.308,
+     "endSec": 37.768
     }
    ],
    "linking": []
@@ -869,97 +863,102 @@
   {
    "index": 8,
    "speaker": "female",
-   "startSec": 39.135,
-   "endSec": 44.219,
-   "text": "Perfect. I will pay with my card, and the total is only fourteen dollars.",
-   "translationJa": "いいわね。カードで払うわ。合計はたったの14ドルなの。",
+   "startSec": 39.139,
+   "endSec": 44.147,
+   "text": "Perfect. I hope the total is not too high. I brought twenty dollars with me.",
+   "translationJa": "いいわね。合計が高すぎないといいけど。20ドル持ってきたから。",
    "chunks": [
     {
      "text": "Perfect.",
-     "startSec": 39.135,
-     "endSec": 39.455
+     "startSec": 39.139,
+     "endSec": 39.479
     },
     {
-     "text": "I will pay with my card,",
-     "startSec": 39.875,
-     "endSec": 41.115
+     "text": "I hope the total is not too high.",
+     "startSec": 39.859,
+     "endSec": 41.699
     },
     {
-     "text": "and the total is only fourteen dollars.",
-     "startSec": 41.415,
-     "endSec": 42.895
+     "text": "I brought twenty dollars with me.",
+     "startSec": 41.699,
+     "endSec": 43.619
     }
    ],
    "words": [
     {
      "text": "Perfect.",
-     "startSec": 39.135,
-     "endSec": 39.455
+     "startSec": 39.139,
+     "endSec": 39.479
     },
     {
      "text": "I",
-     "startSec": 39.875,
-     "endSec": 40.075
+     "startSec": 39.859,
+     "endSec": 40.079
     },
     {
-     "text": "will",
-     "startSec": 40.075,
-     "endSec": 40.235
-    },
-    {
-     "text": "pay",
-     "startSec": 40.235,
-     "endSec": 40.435
-    },
-    {
-     "text": "with",
-     "startSec": 40.435,
-     "endSec": 40.595
-    },
-    {
-     "text": "my",
-     "startSec": 40.595,
-     "endSec": 40.755
-    },
-    {
-     "text": "card,",
-     "startSec": 40.755,
-     "endSec": 41.115
-    },
-    {
-     "text": "and",
-     "startSec": 41.415,
-     "endSec": 41.515
+     "text": "hope",
+     "startSec": 40.079,
+     "endSec": 40.259
     },
     {
      "text": "the",
-     "startSec": 41.515,
-     "endSec": 41.595
+     "startSec": 40.259,
+     "endSec": 40.439
     },
     {
      "text": "total",
-     "startSec": 41.595,
-     "endSec": 41.855
+     "startSec": 40.439,
+     "endSec": 40.679
     },
     {
      "text": "is",
-     "startSec": 41.855,
-     "endSec": 42.135
+     "startSec": 40.679,
+     "endSec": 40.959
     },
     {
-     "text": "only",
-     "startSec": 42.135,
-     "endSec": 42.355
+     "text": "not",
+     "startSec": 40.959,
+     "endSec": 41.159
     },
     {
-     "text": "fourteen",
-     "startSec": 42.355,
-     "endSec": 42.625
+     "text": "too",
+     "startSec": 41.159,
+     "endSec": 41.399
     },
     {
-     "text": "dollars.",
-     "startSec": 42.625,
-     "endSec": 42.895
+     "text": "high.",
+     "startSec": 41.399,
+     "endSec": 41.699
+    },
+    {
+     "text": "I",
+     "startSec": 41.699,
+     "endSec": 42.239
+    },
+    {
+     "text": "brought",
+     "startSec": 42.239,
+     "endSec": 42.439
+    },
+    {
+     "text": "twenty",
+     "startSec": 42.439,
+     "endSec": 42.661
+    },
+    {
+     "text": "dollars",
+     "startSec": 42.661,
+     "endSec": 42.919
+    },
+    {
+     "text": "with",
+     "startSec": 42.919,
+     "endSec": 43.439
+    },
+    {
+     "text": "me.",
+     "startSec": 43.439,
+     "endSec": 43.619
     }
    ],
    "linking": [
@@ -974,92 +973,92 @@
   {
    "index": 9,
    "speaker": "male",
-   "startSec": 44.719,
-   "endSec": 49.216,
+   "startSec": 44.647,
+   "endSec": 49.144,
    "text": "Thanks, Sophie. Tomorrow is my day off, so I have time to cook.",
    "translationJa": "ありがとう、ソフィー。明日は僕の休みだから、料理をする時間があるよ。",
    "chunks": [
     {
      "text": "Thanks, Sophie.",
-     "startSec": 44.719,
-     "endSec": 45.599
+     "startSec": 44.647,
+     "endSec": 45.527
     },
     {
      "text": "Tomorrow is my day off,",
-     "startSec": 45.979,
-     "endSec": 47.159
+     "startSec": 45.907,
+     "endSec": 47.087
     },
     {
      "text": "so I have time to cook.",
-     "startSec": 47.419,
-     "endSec": 48.339
+     "startSec": 47.347,
+     "endSec": 48.267
     }
    ],
    "words": [
     {
      "text": "Thanks,",
-     "startSec": 44.719,
-     "endSec": 44.979
+     "startSec": 44.647,
+     "endSec": 44.907
     },
     {
      "text": "Sophie.",
-     "startSec": 45.239,
-     "endSec": 45.599
+     "startSec": 45.167,
+     "endSec": 45.527
     },
     {
      "text": "Tomorrow",
-     "startSec": 45.979,
-     "endSec": 46.199
+     "startSec": 45.907,
+     "endSec": 46.127
     },
     {
      "text": "is",
-     "startSec": 46.199,
-     "endSec": 46.559
+     "startSec": 46.127,
+     "endSec": 46.487
     },
     {
      "text": "my",
-     "startSec": 46.559,
-     "endSec": 46.679
+     "startSec": 46.487,
+     "endSec": 46.607
     },
     {
      "text": "day",
-     "startSec": 46.679,
-     "endSec": 46.859
+     "startSec": 46.607,
+     "endSec": 46.787
     },
     {
      "text": "off,",
-     "startSec": 46.859,
-     "endSec": 47.159
+     "startSec": 46.787,
+     "endSec": 47.087
     },
     {
      "text": "so",
-     "startSec": 47.419,
-     "endSec": 47.539
+     "startSec": 47.347,
+     "endSec": 47.467
     },
     {
      "text": "I",
-     "startSec": 47.539,
-     "endSec": 47.639
+     "startSec": 47.467,
+     "endSec": 47.567
     },
     {
      "text": "have",
-     "startSec": 47.639,
-     "endSec": 47.779
+     "startSec": 47.567,
+     "endSec": 47.707
     },
     {
      "text": "time",
-     "startSec": 47.779,
-     "endSec": 47.959
+     "startSec": 47.707,
+     "endSec": 47.887
     },
     {
      "text": "to",
-     "startSec": 47.959,
-     "endSec": 48.119
+     "startSec": 47.887,
+     "endSec": 48.047
     },
     {
      "text": "cook.",
-     "startSec": 48.119,
-     "endSec": 48.339
+     "startSec": 48.047,
+     "endSec": 48.267
     }
    ],
    "linking": [
@@ -1068,6 +1067,12 @@
      "type": "intrusion",
      "ipa": "/deɪ‿j‿ɔf/",
      "noteJa": "day の母音 /eɪ/ から off の母音へ移る際に /j/ が挟まり、「デイ オフ」ではなく「デイヤフ」のようにつながります。"
+    },
+    {
+     "span": "Tomorrow is",
+     "type": "intrusion",
+     "ipa": "/təˈmɑːroʊ‿w‿ɪz/",
+     "noteJa": "tomorrow の母音 /oʊ/ の後ろに /w/ が挟まって is につながり、「トゥモロー イズ」ではなく「トゥモロウウィズ」のように聞こえます。"
     }
    ]
   }
