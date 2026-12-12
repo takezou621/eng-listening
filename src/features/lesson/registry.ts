@@ -85,6 +85,9 @@ export const LESSON_CATALOG: CatalogEntry[] = [
   { id: 'meeting-a-new-neighbor', title: 'Meeting a New Neighbor', titleJa: '隣に越してきた人と挨拶する', type: 'conversation', level: 'beginner' },
   { id: 'inviting-a-friend-to-a-movie', title: 'Inviting a Friend to a Movie', titleJa: '友達を映画に誘う', type: 'conversation', level: 'beginner' },
   { id: 'at-the-car-repair-shop', title: 'At the Car Repair Shop', titleJa: '自動車整備工場で車を直す', type: 'conversation', level: 'intermediate' },
+  { id: 'buying-groceries', title: 'Shopping for Groceries', titleJa: 'スーパーで食料品を買う', type: 'conversation', level: 'beginner' },
+  { id: 'ordering-ice-cream', title: 'Ordering at an Ice Cream Shop', titleJa: 'アイスクリームショップで注文する', type: 'conversation', level: 'beginner' },
+  { id: 'booking-a-tennis-court', title: 'Booking a Tennis Court', titleJa: 'テニスコートを予約する', type: 'conversation', level: 'intermediate' },
   { id: 'my-morning-routine', title: 'My Morning Routine', titleJa: '朝の習慣', type: 'monologue', level: 'beginner' },
   { id: 'weekend-in-kyoto', title: 'A Weekend Trip to Kyoto', titleJa: '週末の京都旅行', type: 'monologue', level: 'intermediate' },
   { id: 'introducing-my-hometown', title: 'Introducing My Hometown', titleJa: '故郷の紹介', type: 'monologue', level: 'intermediate' },
@@ -97,9 +100,6 @@ export const LESSON_CATALOG: CatalogEntry[] = [
   { id: 'my-first-part-time-job', title: 'My First Part-Time Job', titleJa: 'はじめてのアルバイト', type: 'monologue', level: 'beginner' },
   { id: 'my-first-class-presentation', title: 'My First Class Presentation', titleJa: 'はじめてのクラス発表', type: 'monologue', level: 'beginner' },
   { id: 'running-my-first-marathon', title: 'Running My First Marathon', titleJa: 'はじめてのマラソン', type: 'monologue', level: 'intermediate' },
-  { id: 'buying-groceries', title: 'Shopping for Groceries', titleJa: 'スーパーで食料品を買う', type: 'conversation', level: 'beginner' },
-  { id: 'ordering-ice-cream', title: 'Ordering at an Ice Cream Shop', titleJa: 'アイスクリームショップで注文する', type: 'conversation', level: 'beginner' },
-  { id: 'booking-a-tennis-court', title: 'Booking a Tennis Court', titleJa: 'テニスコートを予約する', type: 'conversation', level: 'intermediate' },
   { id: 'my-vegetable-garden', title: 'My Small Vegetable Garden', titleJa: '家庭菜園ではじめた野菜づくり', type: 'monologue', level: 'intermediate' },
 ];
 
