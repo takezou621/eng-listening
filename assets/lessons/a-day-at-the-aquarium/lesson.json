@@ -6,7 +6,7 @@
  "level": "beginner",
  "category": "aquarium",
  "audio": "audio.m4a",
- "durationSec": 71.616,
+ "durationSec": 75.746,
  "speakerNames": {
   "narrator": "Narrator"
  },
@@ -17,7 +17,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-12T23:59:41Z",
+ "generatedAtUtc": "2026-12-13T00:08:35Z",
  "sentences": [
   {
    "index": 0,
@@ -115,7 +115,7 @@
      "span": "friend and",
      "type": "linking",
      "ipa": "/frɛnd‿ən/",
-     "noteJa": "friend の語尾の /d/ が and の母音につながって、「フレンド アンド」ではなく「フレンダン」のようにように聞こえます。"
+     "noteJa": "friend の語尾の /d/ が and の母音につながって、「フレンド アンド」ではなく「フレンダン」のように聞こえます。"
     }
    ]
   },
@@ -123,24 +123,24 @@
    "index": 1,
    "speaker": "narrator",
    "startSec": 5.24,
-   "endSec": 10.842,
-   "text": "The ticket machine was confusing, but a kind worker asked, \"Did you need help with tickets?\"",
-   "translationJa": "チケットの機械はわかりにくかったのですが、親切なスタッフが「チケットで困っていますか？」と声をかけてくれました。",
+   "endSec": 12.033,
+   "text": "The ticket machine was confusing, but did you know there is a help desk? A kind worker sold us tickets there.",
+   "translationJa": "チケットの機械はわかりにくかったのですが、ヘルプデスクがあるのをご存じですか。親切なスタッフがそこでチケットを売ってくれました。",
    "chunks": [
     {
      "text": "The ticket machine was confusing,",
      "startSec": 5.24,
-     "endSec": 6.82
+     "endSec": 6.86
     },
     {
-     "text": "but a kind worker asked,",
+     "text": "but did you know there is a help desk?",
      "startSec": 7.12,
-     "endSec": 8.26
+     "endSec": 8.62
     },
     {
-     "text": "\"Did you need help with tickets?\"",
-     "startSec": 8.74,
-     "endSec": 9.8
+     "text": "A kind worker sold us tickets there.",
+     "startSec": 9.5,
+     "endSec": 11.52
     }
    ],
    "words": [
@@ -152,22 +152,22 @@
     {
      "text": "ticket",
      "startSec": 5.34,
-     "endSec": 5.52
+     "endSec": 5.56
     },
     {
      "text": "machine",
-     "startSec": 5.52,
-     "endSec": 5.9
+     "startSec": 5.56,
+     "endSec": 6.0
     },
     {
      "text": "was",
-     "startSec": 5.9,
+     "startSec": 6.0,
      "endSec": 6.24
     },
     {
      "text": "confusing,",
      "startSec": 6.24,
-     "endSec": 6.82
+     "endSec": 6.86
     },
     {
      "text": "but",
@@ -175,204 +175,229 @@
      "endSec": 7.24
     },
     {
-     "text": "a",
+     "text": "did",
      "startSec": 7.24,
-     "endSec": 7.34
-    },
-    {
-     "text": "kind",
-     "startSec": 7.34,
-     "endSec": 7.5
-    },
-    {
-     "text": "worker",
-     "startSec": 7.5,
-     "endSec": 7.82
-    },
-    {
-     "text": "asked,",
-     "startSec": 7.82,
-     "endSec": 8.26
-    },
-    {
-     "text": "\"Did",
-     "startSec": 8.74,
-     "endSec": 8.84
+     "endSec": 7.38
     },
     {
      "text": "you",
-     "startSec": 8.84,
-     "endSec": 8.96
+     "startSec": 7.38,
+     "endSec": 7.52
     },
     {
-     "text": "need",
-     "startSec": 8.96,
-     "endSec": 9.12
+     "text": "know",
+     "startSec": 7.52,
+     "endSec": 7.7
+    },
+    {
+     "text": "there",
+     "startSec": 7.7,
+     "endSec": 7.9
+    },
+    {
+     "text": "is",
+     "startSec": 7.9,
+     "endSec": 8.06
+    },
+    {
+     "text": "a",
+     "startSec": 8.06,
+     "endSec": 8.12
     },
     {
      "text": "help",
-     "startSec": 9.12,
-     "endSec": 9.38
+     "startSec": 8.12,
+     "endSec": 8.34
     },
     {
-     "text": "with",
-     "startSec": 9.38,
-     "endSec": 9.58
+     "text": "desk?",
+     "startSec": 8.34,
+     "endSec": 8.62
     },
     {
-     "text": "tickets?\"",
-     "startSec": 9.58,
-     "endSec": 9.8
+     "text": "A",
+     "startSec": 9.5,
+     "endSec": 9.62
+    },
+    {
+     "text": "kind",
+     "startSec": 9.62,
+     "endSec": 9.84
+    },
+    {
+     "text": "worker",
+     "startSec": 9.84,
+     "endSec": 10.2
+    },
+    {
+     "text": "sold",
+     "startSec": 10.2,
+     "endSec": 10.64
+    },
+    {
+     "text": "us",
+     "startSec": 10.64,
+     "endSec": 10.86
+    },
+    {
+     "text": "tickets",
+     "startSec": 10.86,
+     "endSec": 11.12
+    },
+    {
+     "text": "there.",
+     "startSec": 11.12,
+     "endSec": 11.52
     }
    ],
    "linking": [
     {
-     "span": "Did you",
+     "span": "did you",
      "type": "palatalization",
      "ipa": "/dɪdʒuː/",
-     "noteJa": "Did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジュ」のように聞こえます。"
+     "noteJa": "did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジュ」のように聞こえます。"
     }
    ]
   },
   {
    "index": 2,
    "speaker": "narrator",
-   "startSec": 11.342,
-   "endSec": 18.349,
+   "startSec": 12.533,
+   "endSec": 19.539,
    "text": "The dolphin show was the first thing on our list, and we got there early, because last year the seats filled up fast.",
    "translationJa": "イルカのショーが一番の楽しみだったので、昨年は席がすぐ埋まったことを思い出し、早めに向かいました。",
    "chunks": [
     {
      "text": "The dolphin show was the first thing on our list,",
-     "startSec": 11.342,
-     "endSec": 13.582
+     "startSec": 12.533,
+     "endSec": 14.773
     },
     {
      "text": "and we got there early,",
-     "startSec": 14.002,
-     "endSec": 14.982
+     "startSec": 15.193,
+     "endSec": 16.173
     },
     {
      "text": "because last year the seats filled up fast.",
-     "startSec": 14.982,
-     "endSec": 17.362
+     "startSec": 16.173,
+     "endSec": 18.553
     }
    ],
    "words": [
     {
      "text": "The",
-     "startSec": 11.342,
-     "endSec": 11.422
+     "startSec": 12.533,
+     "endSec": 12.613
     },
     {
      "text": "dolphin",
-     "startSec": 11.422,
-     "endSec": 11.702
+     "startSec": 12.613,
+     "endSec": 12.893
     },
     {
      "text": "show",
-     "startSec": 11.702,
-     "endSec": 12.142
+     "startSec": 12.893,
+     "endSec": 13.333
     },
     {
      "text": "was",
-     "startSec": 12.142,
-     "endSec": 12.362
+     "startSec": 13.333,
+     "endSec": 13.553
     },
     {
      "text": "the",
-     "startSec": 12.362,
-     "endSec": 12.502
+     "startSec": 13.553,
+     "endSec": 13.693
     },
     {
      "text": "first",
-     "startSec": 12.502,
-     "endSec": 12.742
+     "startSec": 13.693,
+     "endSec": 13.933
     },
     {
      "text": "thing",
-     "startSec": 12.742,
-     "endSec": 13.042
+     "startSec": 13.933,
+     "endSec": 14.233
     },
     {
      "text": "on",
-     "startSec": 13.042,
-     "endSec": 13.182
+     "startSec": 14.233,
+     "endSec": 14.373
     },
     {
      "text": "our",
-     "startSec": 13.182,
-     "endSec": 13.322
+     "startSec": 14.373,
+     "endSec": 14.513
     },
     {
      "text": "list,",
-     "startSec": 13.322,
-     "endSec": 13.582
+     "startSec": 14.513,
+     "endSec": 14.773
     },
     {
      "text": "and",
-     "startSec": 14.002,
-     "endSec": 14.102
+     "startSec": 15.193,
+     "endSec": 15.293
     },
     {
      "text": "we",
-     "startSec": 14.102,
-     "endSec": 14.222
+     "startSec": 15.293,
+     "endSec": 15.413
     },
     {
      "text": "got",
-     "startSec": 14.222,
-     "endSec": 14.422
+     "startSec": 15.413,
+     "endSec": 15.613
     },
     {
      "text": "there",
-     "startSec": 14.422,
-     "endSec": 14.642
+     "startSec": 15.613,
+     "endSec": 15.833
     },
     {
      "text": "early,",
-     "startSec": 14.642,
-     "endSec": 14.982
+     "startSec": 15.833,
+     "endSec": 16.173
     },
     {
      "text": "because",
-     "startSec": 14.982,
-     "endSec": 15.442
+     "startSec": 16.173,
+     "endSec": 16.633
     },
     {
      "text": "last",
-     "startSec": 15.442,
-     "endSec": 15.722
+     "startSec": 16.633,
+     "endSec": 16.913
     },
     {
      "text": "year",
-     "startSec": 15.722,
-     "endSec": 16.042
+     "startSec": 16.913,
+     "endSec": 17.233
     },
     {
      "text": "the",
-     "startSec": 16.042,
-     "endSec": 16.222
+     "startSec": 17.233,
+     "endSec": 17.413
     },
     {
      "text": "seats",
-     "startSec": 16.222,
-     "endSec": 16.442
+     "startSec": 17.413,
+     "endSec": 17.633
     },
     {
      "text": "filled",
-     "startSec": 16.442,
-     "endSec": 16.782
+     "startSec": 17.633,
+     "endSec": 17.973
     },
     {
      "text": "up",
-     "startSec": 16.782,
-     "endSec": 17.002
+     "startSec": 17.973,
+     "endSec": 18.193
     },
     {
      "text": "fast.",
-     "startSec": 17.002,
-     "endSec": 17.362
+     "startSec": 18.193,
+     "endSec": 18.553
     }
    ],
    "linking": [
@@ -393,223 +418,242 @@
   {
    "index": 3,
    "speaker": "narrator",
-   "startSec": 18.849,
-   "endSec": 24.564,
-   "text": "The trainer smiled and asked us, \"Don't you want to sit closer?\" We moved right up front.",
-   "translationJa": "トレーナーが笑って「もっと近くに座りたくない？」と聞いてくれたので、私たちは一番前へ移動しました。",
+   "startSec": 20.039,
+   "endSec": 26.667,
+   "text": "The trainer saw us in the back and said, \"Come on, don't you want to sit closer?\" We moved right up front.",
+   "translationJa": "トレーナーが後ろに立つ私たちを見つけて、「もっと近くに座りたくない？」と言ってくれたので、一番前へ移動しました。",
    "chunks": [
     {
-     "text": "The trainer smiled and asked us,",
-     "startSec": 18.849,
-     "endSec": 20.589
+     "text": "The trainer saw us in the back and said,",
+     "startSec": 20.039,
+     "endSec": 21.919
     },
     {
-     "text": "\"Don't you want to sit closer?\"",
-     "startSec": 20.809,
-     "endSec": 21.809
+     "text": "\"Come on, don't you want to sit closer?\"",
+     "startSec": 22.239,
+     "endSec": 23.959
     },
     {
      "text": "We moved right up front.",
-     "startSec": 22.709,
-     "endSec": 24.029
+     "startSec": 24.879,
+     "endSec": 26.079
     }
    ],
    "words": [
     {
      "text": "The",
-     "startSec": 18.849,
-     "endSec": 18.929
+     "startSec": 20.039,
+     "endSec": 20.119
     },
     {
      "text": "trainer",
-     "startSec": 18.929,
-     "endSec": 19.169
+     "startSec": 20.119,
+     "endSec": 20.359
     },
     {
-     "text": "smiled",
-     "startSec": 19.169,
-     "endSec": 19.689
+     "text": "saw",
+     "startSec": 20.359,
+     "endSec": 20.799
+    },
+    {
+     "text": "us",
+     "startSec": 20.799,
+     "endSec": 20.979
+    },
+    {
+     "text": "in",
+     "startSec": 20.979,
+     "endSec": 21.099
+    },
+    {
+     "text": "the",
+     "startSec": 21.099,
+     "endSec": 21.199
+    },
+    {
+     "text": "back",
+     "startSec": 21.199,
+     "endSec": 21.439
     },
     {
      "text": "and",
-     "startSec": 19.689,
-     "endSec": 20.049
+     "startSec": 21.439,
+     "endSec": 21.639
     },
     {
-     "text": "asked",
-     "startSec": 20.049,
-     "endSec": 20.289
+     "text": "said,",
+     "startSec": 21.639,
+     "endSec": 21.919
     },
     {
-     "text": "us,",
-     "startSec": 20.289,
-     "endSec": 20.589
+     "text": "\"Come",
+     "startSec": 22.239,
+     "endSec": 22.379
     },
     {
-     "text": "\"Don't",
-     "startSec": 20.809,
-     "endSec": 21.009
+     "text": "on,",
+     "startSec": 22.379,
+     "endSec": 22.659
+    },
+    {
+     "text": "don't",
+     "startSec": 22.899,
+     "endSec": 23.119
     },
     {
      "text": "you",
-     "startSec": 21.009,
-     "endSec": 21.069
+     "startSec": 23.119,
+     "endSec": 23.199
     },
     {
      "text": "want",
-     "startSec": 21.069,
-     "endSec": 21.229
+     "startSec": 23.199,
+     "endSec": 23.359
     },
     {
      "text": "to",
-     "startSec": 21.229,
-     "endSec": 21.389
+     "startSec": 23.359,
+     "endSec": 23.519
     },
     {
      "text": "sit",
-     "startSec": 21.389,
-     "endSec": 21.529
+     "startSec": 23.519,
+     "endSec": 23.679
     },
     {
      "text": "closer?\"",
-     "startSec": 21.529,
-     "endSec": 21.809
+     "startSec": 23.679,
+     "endSec": 23.959
     },
     {
      "text": "We",
-     "startSec": 22.709,
-     "endSec": 22.929
+     "startSec": 24.879,
+     "endSec": 25.019
     },
     {
      "text": "moved",
-     "startSec": 22.929,
-     "endSec": 23.209
+     "startSec": 25.019,
+     "endSec": 25.299
     },
     {
      "text": "right",
-     "startSec": 23.209,
-     "endSec": 23.509
+     "startSec": 25.299,
+     "endSec": 25.619
     },
     {
      "text": "up",
-     "startSec": 23.509,
-     "endSec": 23.689
+     "startSec": 25.619,
+     "endSec": 25.819
     },
     {
      "text": "front.",
-     "startSec": 23.689,
-     "endSec": 24.029
+     "startSec": 25.819,
+     "endSec": 26.079
     }
    ],
    "linking": [
     {
-     "span": "asked us",
-     "type": "linking",
-     "ipa": "/æskt‿əs/",
-     "noteJa": "asked の語尾の /t/ が us の母音につながって、「アスクド アス」ではなく「アスクタス」のようにように聞こえます。"
-    },
-    {
-     "span": "Don't you",
+     "span": "don't you",
      "type": "palatalization",
      "ipa": "/doʊntʃuː/",
-     "noteJa": "Don't の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「ドント ユー」ではなく「ドンチュ」のように聞こえます。"
+     "noteJa": "don't の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「ドント ユー」ではなく「ドンチュ」のように聞こえます。"
     }
    ]
   },
   {
    "index": 4,
    "speaker": "narrator",
-   "startSec": 25.064,
-   "endSec": 29.978,
+   "startSec": 27.167,
+   "endSec": 32.08,
    "text": "It was my first time so close to the water, and the dolphins looked huge.",
-   "translationJa": "水こんな近くで見たのは初めてで、イルカはとても大きく見えました。",
+   "translationJa": "水辺のこんなに近くまで来たのは初めてで、イルカはとても大きく見えました。",
    "chunks": [
     {
      "text": "It was my first time so close to the water,",
-     "startSec": 25.064,
-     "endSec": 27.344
+     "startSec": 27.167,
+     "endSec": 29.447
     },
     {
      "text": "and the dolphins looked huge.",
-     "startSec": 27.744,
-     "endSec": 29.064
+     "startSec": 29.847,
+     "endSec": 31.167
     }
    ],
    "words": [
     {
      "text": "It",
-     "startSec": 25.064,
-     "endSec": 25.144
+     "startSec": 27.167,
+     "endSec": 27.247
     },
     {
      "text": "was",
-     "startSec": 25.144,
-     "endSec": 25.304
+     "startSec": 27.247,
+     "endSec": 27.407
     },
     {
      "text": "my",
-     "startSec": 25.304,
-     "endSec": 25.504
+     "startSec": 27.407,
+     "endSec": 27.607
     },
     {
      "text": "first",
-     "startSec": 25.504,
-     "endSec": 25.804
+     "startSec": 27.607,
+     "endSec": 27.907
     },
     {
      "text": "time",
-     "startSec": 25.804,
-     "endSec": 26.164
+     "startSec": 27.907,
+     "endSec": 28.267
     },
     {
      "text": "so",
-     "startSec": 26.164,
-     "endSec": 26.424
+     "startSec": 28.267,
+     "endSec": 28.527
     },
     {
      "text": "close",
-     "startSec": 26.424,
-     "endSec": 26.744
+     "startSec": 28.527,
+     "endSec": 28.847
     },
     {
      "text": "to",
-     "startSec": 26.744,
-     "endSec": 26.964
+     "startSec": 28.847,
+     "endSec": 29.067
     },
     {
      "text": "the",
-     "startSec": 26.964,
-     "endSec": 27.044
+     "startSec": 29.067,
+     "endSec": 29.147
     },
     {
      "text": "water,",
-     "startSec": 27.044,
-     "endSec": 27.344
+     "startSec": 29.147,
+     "endSec": 29.447
     },
     {
      "text": "and",
-     "startSec": 27.744,
-     "endSec": 27.844
+     "startSec": 29.847,
+     "endSec": 29.947
     },
     {
      "text": "the",
-     "startSec": 27.844,
-     "endSec": 27.924
+     "startSec": 29.947,
+     "endSec": 30.027
     },
     {
      "text": "dolphins",
-     "startSec": 27.924,
-     "endSec": 28.264
+     "startSec": 30.027,
+     "endSec": 30.367
     },
     {
      "text": "looked",
-     "startSec": 28.264,
-     "endSec": 28.664
+     "startSec": 30.367,
+     "endSec": 30.767
     },
     {
      "text": "huge.",
-     "startSec": 28.664,
-     "endSec": 29.064
+     "startSec": 30.767,
+     "endSec": 31.167
     }
    ],
    "linking": [
@@ -624,137 +668,137 @@
   {
    "index": 5,
    "speaker": "narrator",
-   "startSec": 30.478,
-   "endSec": 37.42,
+   "startSec": 32.58,
+   "endSec": 39.522,
    "text": "My favorite part was the penguins. I took a picture for my parents, as you always do at a place like this.",
    "translationJa": "一番のお気に入りはペンギンでした。こういう場所でいつもするように、親のために写真を撮りました。",
    "chunks": [
     {
      "text": "My favorite part was the penguins.",
-     "startSec": 30.478,
-     "endSec": 32.278
+     "startSec": 32.58,
+     "endSec": 34.38
     },
     {
      "text": "I took a picture for my parents,",
-     "startSec": 32.758,
-     "endSec": 34.358
+     "startSec": 34.86,
+     "endSec": 36.46
     },
     {
      "text": "as you always do at a place like this.",
-     "startSec": 34.358,
-     "endSec": 36.498
+     "startSec": 36.8,
+     "endSec": 38.6
     }
    ],
    "words": [
     {
      "text": "My",
-     "startSec": 30.478,
-     "endSec": 30.598
+     "startSec": 32.58,
+     "endSec": 32.7
     },
     {
      "text": "favorite",
-     "startSec": 30.598,
-     "endSec": 30.998
+     "startSec": 32.7,
+     "endSec": 33.1
     },
     {
      "text": "part",
-     "startSec": 30.998,
-     "endSec": 31.318
+     "startSec": 33.1,
+     "endSec": 33.42
     },
     {
      "text": "was",
-     "startSec": 31.318,
-     "endSec": 31.578
+     "startSec": 33.42,
+     "endSec": 33.68
     },
     {
      "text": "the",
-     "startSec": 31.578,
-     "endSec": 31.738
+     "startSec": 33.68,
+     "endSec": 33.84
     },
     {
      "text": "penguins.",
-     "startSec": 31.738,
-     "endSec": 32.278
+     "startSec": 33.84,
+     "endSec": 34.38
     },
     {
      "text": "I",
-     "startSec": 32.758,
-     "endSec": 32.858
+     "startSec": 34.86,
+     "endSec": 34.96
     },
     {
      "text": "took",
-     "startSec": 32.858,
-     "endSec": 33.058
+     "startSec": 34.96,
+     "endSec": 35.16
     },
     {
      "text": "a",
-     "startSec": 33.058,
-     "endSec": 33.238
+     "startSec": 35.16,
+     "endSec": 35.34
     },
     {
      "text": "picture",
-     "startSec": 33.238,
-     "endSec": 33.518
+     "startSec": 35.34,
+     "endSec": 35.62
     },
     {
      "text": "for",
-     "startSec": 33.518,
-     "endSec": 33.758
+     "startSec": 35.62,
+     "endSec": 35.86
     },
     {
      "text": "my",
-     "startSec": 33.758,
-     "endSec": 33.918
+     "startSec": 35.86,
+     "endSec": 36.02
     },
     {
      "text": "parents,",
-     "startSec": 33.918,
-     "endSec": 34.358
+     "startSec": 36.02,
+     "endSec": 36.46
     },
     {
      "text": "as",
-     "startSec": 34.358,
-     "endSec": 34.778
+     "startSec": 36.8,
+     "endSec": 36.88
     },
     {
      "text": "you",
-     "startSec": 34.778,
-     "endSec": 34.918
+     "startSec": 36.88,
+     "endSec": 37.02
     },
     {
      "text": "always",
-     "startSec": 34.918,
-     "endSec": 35.158
+     "startSec": 37.02,
+     "endSec": 37.26
     },
     {
      "text": "do",
-     "startSec": 35.158,
-     "endSec": 35.518
+     "startSec": 37.26,
+     "endSec": 37.62
     },
     {
      "text": "at",
-     "startSec": 35.518,
-     "endSec": 35.638
+     "startSec": 37.62,
+     "endSec": 37.74
     },
     {
      "text": "a",
-     "startSec": 35.638,
-     "endSec": 35.718
+     "startSec": 37.74,
+     "endSec": 37.82
     },
     {
      "text": "place",
-     "startSec": 35.718,
-     "endSec": 35.938
+     "startSec": 37.82,
+     "endSec": 38.04
     },
     {
      "text": "like",
-     "startSec": 35.938,
-     "endSec": 36.218
+     "startSec": 38.04,
+     "endSec": 38.32
     },
     {
      "text": "this.",
-     "startSec": 36.218,
-     "endSec": 36.498
+     "startSec": 38.32,
+     "endSec": 38.6
     }
    ],
    "linking": [
@@ -775,82 +819,82 @@
   {
    "index": 6,
    "speaker": "narrator",
-   "startSec": 37.92,
-   "endSec": 42.222,
+   "startSec": 40.022,
+   "endSec": 44.325,
    "text": "Next year, the aquarium will open a new tank for sea turtles.",
    "translationJa": "来年、水族館はウミガメのための新しい水槽を開くそうです。",
    "chunks": [
     {
      "text": "Next year, the aquarium will open a new tank for sea turtles.",
-     "startSec": 37.92,
-     "endSec": 41.18
+     "startSec": 40.022,
+     "endSec": 43.282
     }
    ],
    "words": [
     {
      "text": "Next",
-     "startSec": 37.92,
-     "endSec": 38.18
+     "startSec": 40.022,
+     "endSec": 40.282
     },
     {
      "text": "year,",
-     "startSec": 38.18,
-     "endSec": 38.48
+     "startSec": 40.282,
+     "endSec": 40.582
     },
     {
      "text": "the",
-     "startSec": 38.48,
-     "endSec": 38.82
+     "startSec": 40.582,
+     "endSec": 40.922
     },
     {
      "text": "aquarium",
-     "startSec": 38.82,
-     "endSec": 39.14
+     "startSec": 40.922,
+     "endSec": 41.242
     },
     {
      "text": "will",
-     "startSec": 39.14,
-     "endSec": 39.58
+     "startSec": 41.242,
+     "endSec": 41.682
     },
     {
      "text": "open",
-     "startSec": 39.58,
-     "endSec": 39.88
+     "startSec": 41.682,
+     "endSec": 41.982
     },
     {
      "text": "a",
-     "startSec": 39.88,
-     "endSec": 40.04
+     "startSec": 41.982,
+     "endSec": 42.142
     },
     {
      "text": "new",
-     "startSec": 40.04,
-     "endSec": 40.18
+     "startSec": 42.142,
+     "endSec": 42.282
     },
     {
      "text": "tank",
-     "startSec": 40.18,
-     "endSec": 40.44
+     "startSec": 42.282,
+     "endSec": 42.542
     },
     {
      "text": "for",
-     "startSec": 40.44,
-     "endSec": 40.74
+     "startSec": 42.542,
+     "endSec": 42.842
     },
     {
      "text": "sea",
-     "startSec": 40.74,
-     "endSec": 40.9
+     "startSec": 42.842,
+     "endSec": 43.002
     },
     {
      "text": "turtles.",
-     "startSec": 40.9,
-     "endSec": 41.18
+     "startSec": 43.002,
+     "endSec": 43.282
     }
    ],
    "linking": [
     {
-     "span": "Next year",
+     "span": "Next year,",
      "type": "palatalization",
      "ipa": "/nɛkʃ jɪr/",
      "noteJa": "Next の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ネクスト イヤー」ではなく「ネクシュ イヤー」のように聞こえます。"
@@ -860,122 +904,122 @@
   {
    "index": 7,
    "speaker": "narrator",
-   "startSec": 42.722,
-   "endSec": 47.776,
+   "startSec": 44.825,
+   "endSec": 49.879,
    "text": "I loved the old tank this year, but I will go again as soon as the new one opens.",
    "translationJa": "今年も既存の水槽を十分楽しみましたが、新しい水槽ができたらすぐにまた行きたいです。",
    "chunks": [
     {
      "text": "I loved the old tank this year,",
-     "startSec": 42.722,
-     "endSec": 44.282
+     "startSec": 44.825,
+     "endSec": 46.385
     },
     {
      "text": "but I will go again as soon as the new one opens.",
-     "startSec": 44.282,
-     "endSec": 46.802
+     "startSec": 46.385,
+     "endSec": 48.905
     }
    ],
    "words": [
     {
      "text": "I",
-     "startSec": 42.722,
-     "endSec": 42.802
+     "startSec": 44.825,
+     "endSec": 44.905
     },
     {
      "text": "loved",
-     "startSec": 42.802,
-     "endSec": 43.062
+     "startSec": 44.905,
+     "endSec": 45.165
     },
     {
      "text": "the",
-     "startSec": 43.062,
-     "endSec": 43.302
+     "startSec": 45.165,
+     "endSec": 45.405
     },
     {
      "text": "old",
-     "startSec": 43.302,
-     "endSec": 43.442
+     "startSec": 45.405,
+     "endSec": 45.545
     },
     {
      "text": "tank",
-     "startSec": 43.442,
-     "endSec": 43.722
+     "startSec": 45.545,
+     "endSec": 45.825
     },
     {
      "text": "this",
-     "startSec": 43.722,
-     "endSec": 44.002
+     "startSec": 45.825,
+     "endSec": 46.105
     },
     {
      "text": "year,",
-     "startSec": 44.002,
-     "endSec": 44.282
+     "startSec": 46.105,
+     "endSec": 46.385
     },
     {
      "text": "but",
-     "startSec": 44.282,
-     "endSec": 44.622
+     "startSec": 46.385,
+     "endSec": 46.725
     },
     {
      "text": "I",
-     "startSec": 44.622,
-     "endSec": 44.742
+     "startSec": 46.725,
+     "endSec": 46.845
     },
     {
      "text": "will",
-     "startSec": 44.742,
-     "endSec": 44.902
+     "startSec": 46.845,
+     "endSec": 47.005
     },
     {
      "text": "go",
-     "startSec": 44.902,
-     "endSec": 45.082
+     "startSec": 47.005,
+     "endSec": 47.185
     },
     {
      "text": "again",
-     "startSec": 45.082,
-     "endSec": 45.402
+     "startSec": 47.185,
+     "endSec": 47.505
     },
     {
      "text": "as",
-     "startSec": 45.402,
-     "endSec": 45.642
+     "startSec": 47.505,
+     "endSec": 47.745
     },
     {
      "text": "soon",
-     "startSec": 45.642,
-     "endSec": 45.862
+     "startSec": 47.745,
+     "endSec": 47.965
     },
     {
      "text": "as",
-     "startSec": 45.862,
-     "endSec": 46.002
+     "startSec": 47.965,
+     "endSec": 48.105
     },
     {
      "text": "the",
-     "startSec": 46.002,
-     "endSec": 46.122
+     "startSec": 48.105,
+     "endSec": 48.225
     },
     {
      "text": "new",
-     "startSec": 46.122,
-     "endSec": 46.282
+     "startSec": 48.225,
+     "endSec": 48.385
     },
     {
      "text": "one",
-     "startSec": 46.282,
-     "endSec": 46.482
+     "startSec": 48.385,
+     "endSec": 48.585
     },
     {
      "text": "opens.",
-     "startSec": 46.482,
-     "endSec": 46.802
+     "startSec": 48.585,
+     "endSec": 48.905
     }
    ],
    "linking": [
     {
-     "span": "this year",
+     "span": "this year,",
      "type": "palatalization",
      "ipa": "/ðɪʃ jɪr/",
      "noteJa": "this の語尾の /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ディス イヤー」ではなく「ディシ イヤー」のように聞こえます。"
@@ -985,107 +1029,107 @@
   {
    "index": 8,
    "speaker": "narrator",
-   "startSec": 48.276,
-   "endSec": 53.277,
+   "startSec": 50.379,
+   "endSec": 55.38,
    "text": "On the way out, we stopped at the gift shop and bought postcards for our families.",
    "translationJa": "帰り道にお土産屋に寄って、家族へ絵はがきを買いました。",
    "chunks": [
     {
      "text": "On the way out,",
-     "startSec": 48.276,
-     "endSec": 49.056
+     "startSec": 50.379,
+     "endSec": 51.159
     },
     {
      "text": "we stopped at the gift shop",
-     "startSec": 49.236,
-     "endSec": 50.436
+     "startSec": 51.339,
+     "endSec": 52.539
     },
     {
      "text": "and bought postcards for our families.",
-     "startSec": 50.436,
-     "endSec": 52.276
+     "startSec": 52.539,
+     "endSec": 54.379
     }
    ],
    "words": [
     {
      "text": "On",
-     "startSec": 48.276,
-     "endSec": 48.416
+     "startSec": 50.379,
+     "endSec": 50.519
     },
     {
      "text": "the",
-     "startSec": 48.416,
-     "endSec": 48.516
+     "startSec": 50.519,
+     "endSec": 50.619
     },
     {
      "text": "way",
-     "startSec": 48.516,
-     "endSec": 48.696
+     "startSec": 50.619,
+     "endSec": 50.799
     },
     {
      "text": "out,",
-     "startSec": 48.696,
-     "endSec": 49.056
+     "startSec": 50.799,
+     "endSec": 51.159
     },
     {
      "text": "we",
-     "startSec": 49.236,
-     "endSec": 49.336
+     "startSec": 51.339,
+     "endSec": 51.439
     },
     {
      "text": "stopped",
-     "startSec": 49.336,
-     "endSec": 49.596
+     "startSec": 51.439,
+     "endSec": 51.699
     },
     {
      "text": "at",
-     "startSec": 49.596,
-     "endSec": 49.856
+     "startSec": 51.699,
+     "endSec": 51.959
     },
     {
      "text": "the",
-     "startSec": 49.856,
-     "endSec": 49.956
+     "startSec": 51.959,
+     "endSec": 52.059
     },
     {
      "text": "gift",
-     "startSec": 49.956,
-     "endSec": 50.136
+     "startSec": 52.059,
+     "endSec": 52.239
     },
     {
      "text": "shop",
-     "startSec": 50.136,
-     "endSec": 50.436
+     "startSec": 52.239,
+     "endSec": 52.539
     },
     {
      "text": "and",
-     "startSec": 50.436,
-     "endSec": 50.716
+     "startSec": 52.539,
+     "endSec": 52.819
     },
     {
      "text": "bought",
-     "startSec": 50.716,
-     "endSec": 50.896
+     "startSec": 52.819,
+     "endSec": 52.999
     },
     {
      "text": "postcards",
-     "startSec": 50.896,
-     "endSec": 51.496
+     "startSec": 52.999,
+     "endSec": 53.599
     },
     {
      "text": "for",
-     "startSec": 51.496,
-     "endSec": 51.756
+     "startSec": 53.599,
+     "endSec": 53.859
     },
     {
      "text": "our",
-     "startSec": 51.756,
-     "endSec": 51.916
+     "startSec": 53.859,
+     "endSec": 54.019
     },
     {
      "text": "families.",
-     "startSec": 51.916,
-     "endSec": 52.276
+     "startSec": 54.019,
+     "endSec": 54.379
     }
    ],
    "linking": [
@@ -1093,368 +1137,377 @@
      "span": "stopped at",
      "type": "linking",
      "ipa": "/stɑpt‿ət/",
-     "noteJa": "stopped の語尾の /t/ が at の母音につながって、「ストップト アット」ではなく「ストップタット」のようにように聞こえます。"
+     "noteJa": "stopped の語尾の /t/ が at の母音につながって、「ストップト アット」ではなく「ストップタット」のように聞こえます。"
     }
    ]
   },
   {
    "index": 9,
    "speaker": "narrator",
-   "startSec": 53.777,
-   "endSec": 58.578,
-   "text": "A guide told us about an old sea turtle and its slow, natural recovery.",
-   "translationJa": "ガイドさんが、年老いたウミガメとそのゆっくりとした自然な回復について話してくれました。",
+   "startSec": 55.88,
+   "endSec": 61.957,
+   "text": "A guide explained, as you might expect, that the old turtle was recovering slowly from an injury.",
+   "translationJa": "ガイドさんが、想像どおり、年老いたウミガメがけがからゆっくり回復しているところだと説明してくれました。",
    "chunks": [
     {
-     "text": "A guide told us about an old sea turtle",
-     "startSec": 53.777,
-     "endSec": 55.757
-    },
-    {
-     "text": "and its slow, natural recovery.",
-     "startSec": 55.757,
-     "endSec": 57.577
+     "text": "A guide explained, as you might expect, that the old turtle was recovering slowly from an injury.",
+     "startSec": 55.88,
+     "endSec": 61.02
     }
    ],
    "words": [
     {
      "text": "A",
-     "startSec": 53.777,
-     "endSec": 53.837
+     "startSec": 55.88,
+     "endSec": 55.96
     },
     {
      "text": "guide",
-     "startSec": 53.837,
-     "endSec": 54.057
+     "startSec": 55.96,
+     "endSec": 56.16
     },
     {
-     "text": "told",
-     "startSec": 54.057,
-     "endSec": 54.417
+     "text": "explained,",
+     "startSec": 56.16,
+     "endSec": 56.74
     },
     {
-     "text": "us",
-     "startSec": 54.417,
-     "endSec": 54.637
+     "text": "as",
+     "startSec": 57.04,
+     "endSec": 57.18
     },
     {
-     "text": "about",
-     "startSec": 54.637,
-     "endSec": 54.877
+     "text": "you",
+     "startSec": 57.18,
+     "endSec": 57.3
     },
     {
-     "text": "an",
-     "startSec": 54.877,
-     "endSec": 55.017
+     "text": "might",
+     "startSec": 57.3,
+     "endSec": 57.5
+    },
+    {
+     "text": "expect,",
+     "startSec": 57.5,
+     "endSec": 57.96
+    },
+    {
+     "text": "that",
+     "startSec": 58.28,
+     "endSec": 58.4
+    },
+    {
+     "text": "the",
+     "startSec": 58.4,
+     "endSec": 58.52
     },
     {
      "text": "old",
-     "startSec": 55.017,
-     "endSec": 55.177
-    },
-    {
-     "text": "sea",
-     "startSec": 55.177,
-     "endSec": 55.477
+     "startSec": 58.52,
+     "endSec": 58.7
     },
     {
      "text": "turtle",
-     "startSec": 55.477,
-     "endSec": 55.757
+     "startSec": 58.7,
+     "endSec": 59.04
     },
     {
-     "text": "and",
-     "startSec": 55.757,
-     "endSec": 56.057
+     "text": "was",
+     "startSec": 59.04,
+     "endSec": 59.38
     },
     {
-     "text": "its",
-     "startSec": 56.057,
-     "endSec": 56.177
+     "text": "recovering",
+     "startSec": 59.38,
+     "endSec": 59.74
     },
     {
-     "text": "slow,",
-     "startSec": 56.177,
-     "endSec": 56.477
+     "text": "slowly",
+     "startSec": 59.74,
+     "endSec": 60.24
     },
     {
-     "text": "natural",
-     "startSec": 56.777,
-     "endSec": 57.097
+     "text": "from",
+     "startSec": 60.24,
+     "endSec": 60.64
     },
     {
-     "text": "recovery.",
-     "startSec": 57.097,
-     "endSec": 57.577
+     "text": "an",
+     "startSec": 60.64,
+     "endSec": 60.76
+    },
+    {
+     "text": "injury.",
+     "startSec": 60.76,
+     "endSec": 61.02
     }
    ],
    "linking": [
     {
-     "span": "told us",
-     "type": "linking",
-     "ipa": "/toʊld‿əs/",
-     "noteJa": "told の語尾の /d/ が us の母音につながって、「トールド アス」ではなく「トールダス」のようにように聞こえます。"
-    },
-    {
-     "span": "natural",
+     "span": "as you",
      "type": "palatalization",
-     "ipa": "/ˈnætʃərəl/",
-     "noteJa": "natural の /t/ が次の u の /j/ と混ざって /tʃ/ になり、「ナトゥラル」ではなく「ナチュラル」のように聞こえます。"
+     "ipa": "/æʒuː/",
+     "noteJa": "as の語尾の /z/ が次の you の /j/ と混ざって /ʒ/ になり、「アズ ユー」ではなく「アジュ」のように聞こえます。"
     }
    ]
   },
   {
    "index": 10,
    "speaker": "narrator",
-   "startSec": 59.078,
-   "endSec": 63.975,
-   "text": "It was a big day for a small turtle, and everyone said congratulations.",
-   "translationJa": "小さなカメにとっては大事な日で、みんながおめでとうと言っていました。",
+   "startSec": 62.457,
+   "endSec": 68.443,
+   "text": "The turtle swam slowly past the glass, as usual, but it seemed proud of its new tank.",
+   "translationJa": "カメはいつもどおりゆっくりとガラスの前を泳ぎましたが、新しい水槽が誇らしげに見えました。",
    "chunks": [
     {
-     "text": "It was a big day for a small turtle,",
-     "startSec": 59.078,
-     "endSec": 60.998
+     "text": "The turtle swam slowly past the glass, as usual,",
+     "startSec": 62.457,
+     "endSec": 65.577
     },
     {
-     "text": "and everyone said congratulations.",
-     "startSec": 61.318,
-     "endSec": 62.858
+     "text": "but it seemed proud of its new tank.",
+     "startSec": 65.577,
+     "endSec": 67.557
     }
    ],
    "words": [
     {
-     "text": "It",
-     "startSec": 59.078,
-     "endSec": 59.178
+     "text": "The",
+     "startSec": 62.457,
+     "endSec": 62.537
     },
     {
-     "text": "was",
-     "startSec": 59.178,
-     "endSec": 59.318
+     "text": "turtle",
+     "startSec": 62.537,
+     "endSec": 62.797
     },
     {
-     "text": "a",
-     "startSec": 59.318,
-     "endSec": 59.458
+     "text": "swam",
+     "startSec": 62.797,
+     "endSec": 63.317
     },
     {
-     "text": "big",
-     "startSec": 59.458,
-     "endSec": 59.698
+     "text": "slowly",
+     "startSec": 63.317,
+     "endSec": 63.717
     },
     {
-     "text": "day",
-     "startSec": 59.698,
-     "endSec": 59.998
+     "text": "past",
+     "startSec": 63.717,
+     "endSec": 64.077
     },
     {
-     "text": "for",
-     "startSec": 59.998,
-     "endSec": 60.238
+     "text": "the",
+     "startSec": 64.077,
+     "endSec": 64.317
     },
     {
-     "text": "a",
-     "startSec": 60.238,
-     "endSec": 60.358
+     "text": "glass,",
+     "startSec": 64.317,
+     "endSec": 64.577
     },
     {
-     "text": "small",
-     "startSec": 60.358,
-     "endSec": 60.598
+     "text": "as",
+     "startSec": 65.037,
+     "endSec": 65.157
     },
     {
-     "text": "turtle,",
-     "startSec": 60.598,
-     "endSec": 60.998
+     "text": "usual,",
+     "startSec": 65.157,
+     "endSec": 65.577
     },
     {
-     "text": "and",
-     "startSec": 61.318,
-     "endSec": 61.438
+     "text": "but",
+     "startSec": 65.577,
+     "endSec": 65.997
     },
     {
-     "text": "everyone",
-     "startSec": 61.438,
-     "endSec": 61.718
+     "text": "it",
+     "startSec": 65.997,
+     "endSec": 66.097
     },
     {
-     "text": "said",
-     "startSec": 61.718,
-     "endSec": 62.098
+     "text": "seemed",
+     "startSec": 66.097,
+     "endSec": 66.337
     },
     {
-     "text": "congratulations.",
-     "startSec": 62.098,
-     "endSec": 62.858
+     "text": "proud",
+     "startSec": 66.337,
+     "endSec": 66.677
+    },
+    {
+     "text": "of",
+     "startSec": 66.677,
+     "endSec": 66.917
+    },
+    {
+     "text": "its",
+     "startSec": 66.917,
+     "endSec": 67.037
+    },
+    {
+     "text": "new",
+     "startSec": 67.037,
+     "endSec": 67.237
+    },
+    {
+     "text": "tank.",
+     "startSec": 67.237,
+     "endSec": 67.557
     }
    ],
    "linking": [
     {
-     "span": "congratulations",
+     "span": "as usual,",
      "type": "palatalization",
-     "ipa": "/kənˌɡrætʃəˈleɪʃənz/",
-     "noteJa": "congratulations の /t/ が次の u の /j/ と混ざって /tʃ/ になり、「コングラチュレーションズ」の「ティ」が「チ」で発音されます。"
+     "ipa": "/æʒˈjuːʒuəl/",
+     "noteJa": "as の語尾の /z/ が次の usual の /j/ と混ざって /ʒ/ になり、「アズ ユージュアル」ではなく「アジュージュアル」のように聞こえます。"
     }
    ]
   },
   {
    "index": 11,
    "speaker": "narrator",
-   "startSec": 64.475,
-   "endSec": 71.616,
-   "text": "If you ever get the chance to visit, you should go there too. I'm sure you'll love it as much as we did on Saturday.",
-   "translationJa": "機会があれば、あなたもぜひ行ってみてください。土曜日の私たちと同じくらい気に入るはずだと、私は確信しています。",
+   "startSec": 68.943,
+   "endSec": 75.746,
+   "text": "Won't you go there too, if you ever get the chance? I'm sure you'll love it as much as we did on Saturday.",
+   "translationJa": "機会があれば、あなたもぜひ行ってみませんか。土曜日の私たちと同じくらい気に入るはずだと、私は確信しています。",
    "chunks": [
     {
-     "text": "If you ever get the chance to visit,",
-     "startSec": 64.475,
-     "endSec": 66.075
-    },
-    {
-     "text": "you should go there too.",
-     "startSec": 66.435,
-     "endSec": 67.395
+     "text": "Won't you go there too, if you ever get the chance?",
+     "startSec": 68.943,
+     "endSec": 71.423
     },
     {
      "text": "I'm sure you'll love it as much as we did on Saturday.",
-     "startSec": 68.015,
-     "endSec": 70.615
+     "startSec": 72.323,
+     "endSec": 74.703
     }
    ],
    "words": [
     {
-     "text": "If",
-     "startSec": 64.475,
-     "endSec": 64.595
+     "text": "Won't",
+     "startSec": 68.943,
+     "endSec": 69.183
     },
     {
      "text": "you",
-     "startSec": 64.595,
-     "endSec": 64.715
-    },
-    {
-     "text": "ever",
-     "startSec": 64.715,
-     "endSec": 64.975
-    },
-    {
-     "text": "get",
-     "startSec": 64.975,
-     "endSec": 65.215
-    },
-    {
-     "text": "the",
-     "startSec": 65.215,
-     "endSec": 65.355
-    },
-    {
-     "text": "chance",
-     "startSec": 65.355,
-     "endSec": 65.555
-    },
-    {
-     "text": "to",
-     "startSec": 65.555,
-     "endSec": 65.855
-    },
-    {
-     "text": "visit,",
-     "startSec": 65.855,
-     "endSec": 66.075
-    },
-    {
-     "text": "you",
-     "startSec": 66.435,
-     "endSec": 66.535
-    },
-    {
-     "text": "should",
-     "startSec": 66.535,
-     "endSec": 66.715
+     "startSec": 69.183,
+     "endSec": 69.303
     },
     {
      "text": "go",
-     "startSec": 66.715,
-     "endSec": 66.895
+     "startSec": 69.303,
+     "endSec": 69.503
     },
     {
      "text": "there",
-     "startSec": 66.895,
-     "endSec": 67.095
+     "startSec": 69.503,
+     "endSec": 69.723
     },
     {
-     "text": "too.",
-     "startSec": 67.095,
-     "endSec": 67.395
+     "text": "too,",
+     "startSec": 69.723,
+     "endSec": 70.003
+    },
+    {
+     "text": "if",
+     "startSec": 70.303,
+     "endSec": 70.443
+    },
+    {
+     "text": "you",
+     "startSec": 70.443,
+     "endSec": 70.563
+    },
+    {
+     "text": "ever",
+     "startSec": 70.563,
+     "endSec": 70.763
+    },
+    {
+     "text": "get",
+     "startSec": 70.763,
+     "endSec": 71.003
+    },
+    {
+     "text": "the",
+     "startSec": 71.003,
+     "endSec": 71.163
+    },
+    {
+     "text": "chance?",
+     "startSec": 71.163,
+     "endSec": 71.423
     },
     {
      "text": "I'm",
-     "startSec": 68.015,
-     "endSec": 68.415
+     "startSec": 72.323,
+     "endSec": 72.543
     },
     {
      "text": "sure",
-     "startSec": 68.415,
-     "endSec": 68.615
+     "startSec": 72.543,
+     "endSec": 72.743
     },
     {
      "text": "you'll",
-     "startSec": 68.615,
-     "endSec": 68.875
+     "startSec": 72.743,
+     "endSec": 73.003
     },
     {
      "text": "love",
-     "startSec": 68.875,
-     "endSec": 69.075
+     "startSec": 73.003,
+     "endSec": 73.203
     },
     {
      "text": "it",
-     "startSec": 69.075,
-     "endSec": 69.215
+     "startSec": 73.203,
+     "endSec": 73.363
     },
     {
      "text": "as",
-     "startSec": 69.215,
-     "endSec": 69.375
+     "startSec": 73.363,
+     "endSec": 73.503
     },
     {
      "text": "much",
-     "startSec": 69.375,
-     "endSec": 69.555
+     "startSec": 73.503,
+     "endSec": 73.683
     },
     {
      "text": "as",
-     "startSec": 69.555,
-     "endSec": 69.775
+     "startSec": 73.683,
+     "endSec": 73.903
     },
     {
      "text": "we",
-     "startSec": 69.775,
-     "endSec": 69.915
+     "startSec": 73.903,
+     "endSec": 74.043
     },
     {
      "text": "did",
-     "startSec": 69.915,
-     "endSec": 70.095
+     "startSec": 74.043,
+     "endSec": 74.223
     },
     {
      "text": "on",
-     "startSec": 70.095,
-     "endSec": 70.255
+     "startSec": 74.223,
+     "endSec": 74.383
     },
     {
      "text": "Saturday.",
-     "startSec": 70.255,
-     "endSec": 70.615
+     "startSec": 74.383,
+     "endSec": 74.703
     }
    ],
    "linking": [
     {
-     "span": "love it",
-     "type": "linking",
-     "ipa": "/lʌv‿ɪt/",
-     "noteJa": "love の語尾の /v/ が it の母音につながって、「ラブ イット」ではなく「ラビット」に近い音でように聞こえます。"
+     "span": "Won't you",
+     "type": "palatalization",
+     "ipa": "/woʊntʃuː/",
+     "noteJa": "Won't の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「ウォント ユー」ではなく「ウォンチュー」のように聞こえます。"
     }
    ]
   }
