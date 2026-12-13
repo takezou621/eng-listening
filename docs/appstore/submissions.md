@@ -9,14 +9,14 @@
   - 根拠 (本版前の全 45 レッスン / 502 文 / 注釈 635 件の実物棚卸し): linking 166 / elision 84 / weak-form 76 / palatalization 74 / flapping 66 / assimilation 63 / **reduction 54** (17 本・焦点特化 4 本) / **intrusion 52** (13 本・焦点特化 4 本)。intrusion と reduction が注釈数で最薄の 2 タイプで、これより薄いタイプは無いため対象の変更はなし (intrusion 2 本 + reduction 2 本の 4 本を追加)。
   - 新規レッスン 4 本を既存パイプライン (Google Cloud TTS Neural2 / `configHash = 1b1725b9a69efe25` 不変) で生成し、iPhone 登録表 (`src/features/lesson/registry.ts`) と Apple Watch 同梱資産 (`targets/watch/Lessons/` 98 ファイル、`targets/watch/LocalPlayback.swift` の `orderedIds`) を全 49 本へ更新した。台本はセッション内で執筆し (omp は既定モデル `zai/glm-5.3-flash` の資格情報がなく停止したため DSH 本体で実施)、`generate_scripts.py` の `validate_script` (focus `{type, minCount}` を含む) で検証した。
     - `at-the-flower-shop` (会話・初級・花屋で花を買う): 侵入 11 件 (注釈計 14)
-    - `a-morning-at-the-market` (モノローグ・中級・朝の農産物直売市で): 侵入 13 件 (注釈計 18)
+    - `a-morning-at-the-market` (モノローグ・中級・朝の農産物直売市で): 侵入 12 件 (注釈計 18)
     - `asking-a-friend-to-help-move` (会話・初級・引っ越しの手伝いをお願いする): 縮約 11 件 (注釈計 15)
     - `my-first-solo-trip` (モノローグ・中級・はじめての一人旅): 縮約 8 件 (注釈計 13)
   - 音変化タイプ別の母数 (前後・全レッスン 45 → 49 本 / 502 → 546 文 / 注釈 635 → 695 件):
-    - `intrusion` (侵入): **13 → 16 レッスン** / **52 → 79 注釈** (+27)。焦点特化レッスン (focus 付き) は **4 → 6 本**。
+    - `intrusion` (侵入): **13 → 16 レッスン** / **52 → 78 注釈** (+26)。焦点特化レッスン (focus 付き) は **4 → 6 本**。
     - `reduction` (縮約): **17 → 20 レッスン** / **54 → 74 注釈** (+20)。焦点特化レッスンは **4 → 6 本**。
-    - 参考: linking 46 本 / 166 → 172 件、elision 84 → 89 件、palatalization 74 → 75 件、weak-form 76 件・flapping 66 件・assimilation 63 件 (変更なし)。#104 へ第 10 波の棚卸しコメントを投稿した。
-  - TTS 使用量 (`tools/content/usage/monthly-2026-12.json`): 2026-12 累計 **28,578 → 36,070 文字 / 425 → 527 リクエスト** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 4.01%)。内訳は新規 4 本分の課金 7,492 文字 (最終台本 44 行 = 約 3,100 文字 + レビュー対応での再生成分)。再生成の内訳は、独立レビューで指摘された注釈の誤り (母音終わりでない語への侵入・実音変化の無い連結・弾音化と脱落の混同) と縮約の正規綴り化 (`wanna / gonna / gotta` → `want to / going to / got to`)、会話の矛盾・和訳の不一致の解消に伴う文修正 (4 本 44 行全量を作り直し)、一貫性ゲートで話速超過となった `asking-a-friend-to-help-move` L3 の再生成、および CodeRabbit 指摘の渡り音の修正 (`try it` / `say on` は /j/、`saw a` / `cheese, and` を母音終わりの組へ差し替え) に伴う再生成。
+    - 参考: linking 46 本 / 166 → 173 件、elision 84 → 89 件、palatalization 74 → 75 件、weak-form 76 件・flapping 66 件・assimilation 63 件 (変更なし)。#104 へ第 10 波の棚卸しコメントを投稿した。
+  - TTS 使用量 (`tools/content/usage/monthly-2026-12.json`): 2026-12 累計 **28,578 → 36,228 文字 / 425 → 529 リクエスト** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 4.03%)。内訳は新規 4 本分の課金 7,650 文字 (最終台本 44 行 = 約 3,100 文字 + レビュー対応での再生成分)。再生成の内訳は、独立レビューで指摘された注釈の誤り (母音終わりでない語への侵入・実音変化の無い連結・弾音化と脱落の混同) と縮約の正規綴り化 (`wanna / gonna / gotta` → `want to / going to / got to`)、会話の矛盾・和訳の不一致の解消に伴う文修正 (4 本 44 行全量を作り直し)、一貫性ゲートで話速超過となった `asking-a-friend-to-help-move` L3 の再生成、および CodeRabbit 指摘の渡り音の修正 (`try it` / `say on` は /j/、`saw a` / `cheese, and` を母音終わりの組へ差し替え) に伴う再生成。
   - v1.31 (build 43) の承認・公開 (`2026-12-13T16:53:08Z` = `2026-12-14 01:53:08 JST`) を ASC API / iTunes Lookup で確認し、v1.31 節「承認・公開」へ転記した。
   - アプリバージョンを `src/config/appConfig.json` で `1.31 → 1.32` に更新。アプリ本体コード・権限・課金・計測イベント・画面構成の変更は無し (新規レッスンは既存プレイヤー画面をそのまま使用)。ストアの説明文・プロモーションテキスト・レビューノートは変更していない (非ゴール)。What's New (ja) のみ追加。advanced レベルは導入していない。
 
@@ -32,7 +32,7 @@
     - `joining-a-photography-club` (会話・中級・写真サークルに入る): 口蓋化 10 件 (注釈計 15)
     - `a-day-at-the-aquarium` (モノローグ・初級・水族館での一日): 口蓋化 9 件 (注釈計 14)
   - 音変化タイプ別の母数 (前後・全レッスン 41 → 45 本 / 453 → 502 文 / 注釈 573 → 635 件):
-    - `elision` (脱落): **17 → 21 レッスン** / **53 → 84 注釈** (+31: 新規 4 本の 31 件)。焦点特化レッスン (focus 付き) は **4 → 6 本**。
+    - `elision` (脱落): **17 → 20 レッスン** / **53 → 84 注釈** (+31: 新規 4 本の 31 件)。焦点特化レッスン (focus 付き) は **4 → 6 本**。
     - `palatalization` (口蓋化): **15 → 18 レッスン** / **54 → 74 注釈** (+20: 新規 4 本の 20 件)。焦点特化レッスンは **4 → 6 本**。
     - 参考: linking 38 → 42 本 / 157 → 166 件、weak-form 26 → 27 本 / 75 → 76 件、flapping 25 → 26 本 / 65 → 66 件、assimilation 8 本 63 件・reduction 17 本 54 件・intrusion 13 本 52 件 (変更なし)。#104 へ第 9 波の棚卸しコメントを投稿した。
   - TTS 使用量 (`tools/content/usage/monthly-2026-12.json`): 2026-12 累計 **22,072 → 28,578 文字 / 343 → 425 リクエスト** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 3.18%)。内訳は新規 4 本分の課金 6,506 文字 (最終台本 49 行 = 3,728 文字 + 再生成 82 リクエスト分 = 2,778 文字)。再生成の内訳は、一貫性ゲートで話速超過となった `a-day-at-the-aquarium` L12・`at-the-bus-stop` L7 の 2 行 (文を伸ばして再生成) と、レビュー対応で英文を変えた行。`cafe-ordering` を含む既存 41 本は無改変。

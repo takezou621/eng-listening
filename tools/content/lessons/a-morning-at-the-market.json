@@ -79,7 +79,7 @@
       "index": 4,
       "speaker": "narrator",
       "text": "There was a long line in front of a small stand that sold sweet strawberries.",
-      "translationJa": "甘いイチゴを売る小さな露店の前に、長い列ができているのが見えました。",
+      "translationJa": "甘いイチゴを売る小さな露店の前に、長い列ができていました。",
       "chunks": [
         "There was a long line in front of a small stand",
         "that sold sweet strawberries."
@@ -87,9 +87,9 @@
       "linking": [
         {
           "span": "line in",
-          "type": "intrusion",
-          "ipa": "/laɪn‿j‿ɪn/",
-          "noteJa": "line の二重母音の後ろに /j/ が挟まって in につながり、「ライン イン」ではなく「ラインユイン」のように聞こえます。"
+          "type": "linking",
+          "ipa": "/laɪn‿ɪn/",
+          "noteJa": "line の語尾の /n/ が in の母音につながって、「ライン イン」が「ライニン」のように一息で聞こえます。"
         }
       ]
     },
@@ -113,7 +113,7 @@
           "span": "try it,",
           "type": "intrusion",
           "ipa": "/traɪ‿j‿ɪt/",
-          "noteJa": "try の二重母音の後ろに /j/ が挟まって it につながり、「トライ イット」ではなく「トライユット」のように聞こえます。"
+          "noteJa": "try の二重母音の後ろに /j/ が挟まって it につながり、「トライ イット」ではなく「トライィット」のように聞こえます。"
         }
       ]
     },
@@ -191,17 +191,17 @@
           "span": "early every",
           "type": "intrusion",
           "ipa": "/ˈɜrli‿j‿ˈɛvri/",
-          "noteJa": "early の母音 /i/ の後ろに /j/ が挟まって every につながり、「アーリー エブリ」ではなく「アーリーィエブリ」のように聞こえます。"
+          "noteJa": "early の母音 /i/ の後ろに /j/ が挟まって every につながり、「アーリー エブリ」ではなく「アーリーイェブリ」のように聞こえます。"
         }
       ]
     },
     {
       "index": 10,
       "speaker": "narrator",
-      "text": "I bought some cheese, three apples, and a little honey for my breakfast.",
-      "translationJa": "朝食用に、チーズとリンゴを3個、それに蜂蜜を少し買いました。",
+      "text": "At the end I bought some cheese, three apples, and a little honey for my breakfast.",
+      "translationJa": "最後に、市場全体でチーズとリンゴを3個、それに蜂蜜を少し買いました。",
       "chunks": [
-        "I bought some cheese,",
+        "At the end I bought some cheese,",
         "three apples, and a little honey for my breakfast."
       ],
       "linking": [
@@ -257,7 +257,7 @@
           "span": "there is",
           "type": "linking",
           "ipa": "/ðɛr‿ɪz/",
-          "noteJa": "there の語尾の /r/ が is の母音につながって、「ゼア イズ」が「ゼアイズ」のように一息で聞こえます。"
+          "noteJa": "there の語尾の /r/ が is の母音につながって、「ゼア イズ」が「ゼアリズ」のように一息で聞こえます。"
         }
       ]
     }
