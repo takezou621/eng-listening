@@ -18,7 +18,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-13T00:15:12Z",
+ "generatedAtUtc": "2026-12-13T00:34:35Z",
  "sentences": [
   {
    "index": 0,
@@ -291,7 +291,7 @@
    "startSec": 12.207,
    "endSec": 15.586,
    "text": "It's just two dollars. You can pay with cash or a card.",
-   "translationJa": "ちょうど2ドルです。現金かカードで払えますよ。",
+   "translationJa": "たった2ドルです。現金かカードで払えますよ。",
    "chunks": [
     {
      "text": "It's just two dollars.",
@@ -598,7 +598,7 @@
    "startSec": 26.556,
    "endSec": 30.483,
    "text": "Got it. About how long does it take to get to the old town?",
-   "translationJa": "わかりました。終点までどのくらいかかりますか？",
+   "translationJa": "わかりました。旧市街までどのくらいかかりますか？",
    "chunks": [
     {
      "text": "Got it.",
@@ -685,10 +685,10 @@
    ],
    "linking": [
     {
-     "span": "old town?",
+     "span": "get to",
      "type": "elision",
-     "ipa": "/oʊl taʊn/",
-     "noteJa": "old の語尾の /d/ が、次の town の /t/ と重なるため落ちて、「オールド タウン」ではなく「オール タウン」のように聞こえます。"
+     "ipa": "/ɡɛ tə/",
+     "noteJa": "get の語尾の /t/ が、次の to の /t/ と重なるため落ちて、「ゲット トゥー」ではなく「ゲ トゥ」のように聞こえます。"
     }
    ]
   },
@@ -698,7 +698,7 @@
    "startSec": 30.983,
    "endSec": 37.273,
    "text": "About fifteen minutes. The old town is the last stop, but most people get off at the central station.",
-   "translationJa": "15分くらいです。旧市街が終点ですが、ほとんどの人はセントラル駅で降りますよ。",
+   "translationJa": "15分くらいです。旧市街が終点ですが、ほとんどの人は中央駅で降りますよ。",
    "chunks": [
     {
      "text": "About fifteen minutes.",
