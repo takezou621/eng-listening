@@ -32,7 +32,7 @@
       "chunks": [
         "It was the best decision I have made in a long time."
       ],
-      "translationJa": "それはここ近年で一番よい決断でした。",
+      "translationJa": "それはここ数年で一番よい決断でした。",
       "linking": [
         {
           "span": "best decision",
@@ -51,26 +51,13 @@
     {
       "index": 3,
       "speaker": "narrator",
-      "text": "At first, my fingers hurt, and the chords sounded exactly wrong.",
+      "text": "At first my fingers hurt, and the chords sounded completely wrong.",
       "chunks": [
-        "At first, my fingers hurt,",
-        "and the chords sounded exactly wrong."
+        "At first my fingers hurt,",
+        "and the chords sounded completely wrong."
       ],
-      "translationJa": "最初は指が痛く、コードはまるで間違った音にしか聞こえませんでした。",
-      "linking": [
-        {
-          "span": "first, my",
-          "type": "elision",
-          "ipa": "/fɜrs maɪ/",
-          "noteJa": "first の語尾の /t/ が、次の my の /m/ の前で落ちて、「ファースト マイ」ではなく「ファース マイ」のように聞こえます。"
-        },
-        {
-          "span": "exactly wrong",
-          "type": "elision",
-          "ipa": "/ɪɡˈzækli rɔŋ/",
-          "noteJa": "exactly の途中の /t/ が発音されず、「イグザクトリー」ではなく「イグザクリ」のように聞こえます。"
-        }
-      ]
+      "translationJa": "最初は指が痛く、コードはまったく違う音にしか聞こえませんでした。",
+      "linking": []
     },
     {
       "index": 4,
@@ -96,7 +83,7 @@
       "chunks": [
         "Then my best friend showed me a simple trick for changing chords."
       ],
-      "translationJa": "そんなとき、親友がコードを押さえる簡単なこつを教えてくれました。",
+      "translationJa": "そんなとき、親友がコードを切り替える簡単なこつを教えてくれました。",
       "linking": [
         {
           "span": "best friend",
@@ -172,9 +159,9 @@
         },
         {
           "span": "practice stops",
-          "type": "assimilation",
-          "ipa": "/ˈpræksɪs stɑps/",
-          "noteJa": "practice の語尾の /s/ が次の stops の /s/ と重なって一つに聞こえ、「プラクティス ストップス」ではなく「プラクティス トップス」に近い音で聞こえます。"
+          "type": "linking",
+          "ipa": "/ˈpræktɪs‿stɑps/",
+          "noteJa": "practice の /s/ と stops の /s/ が一つにつながって、「プラクティス ストップス」ではなく「プラクティス トップス」に近い音で続けてように聞こえます。"
         }
       ]
     },
@@ -198,10 +185,10 @@
     {
       "index": 10,
       "speaker": "narrator",
-      "text": "It was my favorite song, and I played it from start to end.",
+      "text": "It was my favorite song, and I played it from start to finish.",
       "chunks": [
         "It was my favorite song,",
-        "and I played it from start to end."
+        "and I played it from start to finish."
       ],
       "translationJa": "それは大好きな曲で、最初から最後まで弾き切ったのです。",
       "linking": [
@@ -215,7 +202,7 @@
           "span": "and I",
           "type": "linking",
           "ipa": "/ən‿aɪ/",
-          "noteJa": "and の語尾の /n/ が I の母音につながって、「アンド アイ」ではなく「アンダイ」のように聞こえます。"
+          "noteJa": "and の語尾の /d/ が落ち、残った /n/ が I の母音につながって、「アンド アイ」ではなく「アナイ」のようにように聞こえます。"
         }
       ]
     },

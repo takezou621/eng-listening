@@ -96,7 +96,7 @@
         "I asked the hotel desk,",
         "but they told me different prices."
       ],
-      "translationJa": "それでいきます。ホテルのフロントに聞いたのですが、違う料金を教えられたんです。",
+      "translationJa": "助かります。ホテルのフロントに聞いたのですが、違う料金を教えられたんです。",
       "linking": [
         {
           "span": "told me",
@@ -133,10 +133,10 @@
     {
       "index": 7,
       "speaker": "female",
-      "text": "Got it. How long does it take to the last stop?",
+      "text": "Got it. How long does it take to get to the last stop?",
       "chunks": [
         "Got it.",
-        "How long does it take to the last stop?"
+        "How long does it take to get to the last stop?"
       ],
       "translationJa": "わかりました。終点までどのくらいかかりますか？",
       "linking": [
@@ -151,24 +151,25 @@
     {
       "index": 8,
       "speaker": "male",
-      "text": "About fifteen minutes. Most people get off at the central station.",
+      "text": "About fifteen minutes. The old town is the last stop, but most people get off at the central station.",
       "chunks": [
         "About fifteen minutes.",
-        "Most people get off at the central station."
+        "The old town is the last stop,",
+        "but most people get off at the central station."
       ],
-      "translationJa": "15分くらいです。ほとんどの人はセントラル駅で降りますよ。",
+      "translationJa": "15分くらいです。旧市街が終点ですが、ほとんどの人はセントラル駅で降りますよ。",
       "linking": [
         {
-          "span": "Most people",
+          "span": "most people",
           "type": "elision",
           "ipa": "/moʊs ˈpiːpəl/",
-          "noteJa": "Most の語尾の /t/ が、次の people の /p/ の前で落ちて、「モースト ピープル」ではなく「モウス ピープル」のように聞こえます。"
+          "noteJa": "most の語尾の /t/ が、次の people の /p/ の前で落ちて、「モースト ピープル」ではなく「モウス ピープル」のように聞こえます。"
         },
         {
           "span": "off at",
           "type": "linking",
           "ipa": "/ɔːf‿ət/",
-          "noteJa": "get off の最後の /f/ が at の母音につながって、「オフ アット」ではなく「オファット」のように続けて聞こえます。"
+          "noteJa": "get off の最後の /f/ が at の母音につながって、「オフ アット」ではなく「オファット」のように続けてように聞こえます。"
         }
       ]
     },
@@ -180,7 +181,7 @@
         "Thanks.",
         "I hope I didn't just miss the bus."
       ],
-      "translationJa": "ありがとうございます。ちょうどバスを出したばかりじゃないといいけど。",
+      "translationJa": "ありがとうございます。ちょうどバスを逃したところじゃないといいんですが。",
       "linking": [
         {
           "span": "just miss",

@@ -29,25 +29,26 @@
     {
       "index": 2,
       "speaker": "male",
-      "text": "Of course. We meet on campus every Friday, and we take pictures around the city.",
+      "text": "Of course. We meet on campus every Friday, and we shoot around the city. We can meet you at the main gate at five.",
       "chunks": [
         "Of course.",
         "We meet on campus every Friday,",
-        "and we take pictures around the city."
+        "and we shoot around the city.",
+        "We can meet you at the main gate at five."
       ],
-      "translationJa": "もちろん。毎週金曜日にキャンパスに集まって、街なかで写真を撮っています。",
+      "translationJa": "もちろん。毎週金曜日にキャンパスに集まって、街なかで撮影しています。五時に正門でお会いできますよ。",
       "linking": [
-        {
-          "span": "pictures",
-          "type": "palatalization",
-          "ipa": "/ˈpɪktʃərz/",
-          "noteJa": "pictures の /t/ が次の u の /j/ と混ざって /tʃ/ になり、「ピクトゥアーズ」ではなく「ピクチャーズ」のように聞こえます。"
-        },
         {
           "span": "meet on",
           "type": "linking",
           "ipa": "/miːt‿ɒn/",
-          "noteJa": "meet の語尾の /t/ が on の母音につながって、「ミート オン」ではなく「ミートン」のように聞こえます。"
+          "noteJa": "meet の語尾の /t/ が on の母音につながって、「ミート オン」ではなく「ミートン」のようにように聞こえます。"
+        },
+        {
+          "span": "meet you",
+          "type": "palatalization",
+          "ipa": "/miːtʃuː/",
+          "noteJa": "meet の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「ミート ユー」ではなく「ミーチュー」のように聞こえます。"
         }
       ]
     },
@@ -153,9 +154,9 @@
       "linking": [
         {
           "span": "cost of",
-          "type": "flapping",
-          "ipa": "/kɔːs‿təv/",
-          "noteJa": "cost の /t/ が母音をはさんで弾音になり、「コスト オブ」ではなく「コス ロブ」に近い軽い音で聞こえます。"
+          "type": "linking",
+          "ipa": "/kɔst‿əv/",
+          "noteJa": "cost の語尾の /t/ が of の母音につながって、「コスト オブ」ではなく「コストブ」のようにように聞こえます。"
         }
       ]
     },
@@ -211,46 +212,40 @@
     {
       "index": 11,
       "speaker": "female",
-      "text": "One last question. I've never taken a class. Will you teach us the basics?",
+      "text": "One last question. I've never taken a class, but I bet you can teach me the basics.",
       "chunks": [
         "One last question.",
-        "I've never taken a class.",
-        "Will you teach us the basics?"
+        "I've never taken a class,",
+        "but I bet you can teach me the basics."
       ],
-      "translationJa": "最後にひとつだけ。私は講習を受けたことがありません。基礎は教えてもらえますか。",
+      "translationJa": "最後にひとつだけ。私は講習を受けたことがありませんが、基礎くらいは教えてもらえると思います。",
       "linking": [
         {
-          "span": "question",
+          "span": "bet you",
           "type": "palatalization",
-          "ipa": "/ˈkwɛstʃən/",
-          "noteJa": "question の /t/ が次の i の /j/ と混ざって /tʃ/ になり、「クエスチョン」の「ス」と「チョ」がつながった音で聞こえます。"
+          "ipa": "/bɛtʃuː/",
+          "noteJa": "bet の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「ベット ユー」ではなく「ベッチュー」のように聞こえます。"
         },
         {
           "span": "taken a",
           "type": "linking",
           "ipa": "/ˈteɪkən‿ə/",
-          "noteJa": "taken の語尾の /n/ が a の母音につながって、「テイカン ア」ではなく「テイカナ」のように聞こえます。"
+          "noteJa": "taken の語尾の /n/ が a の母音につながって、「テイカン ア」ではなく「テイカナ」のようにように聞こえます。"
         }
       ]
     },
     {
       "index": 12,
       "speaker": "male",
-      "text": "Sure. We start with questions and suggestions, then we practice as a group. Could you come this Friday?",
+      "text": "Sure. We start with a short lesson on the basics, then we practice as a group. Could you come this Friday?",
       "chunks": [
         "Sure.",
-        "We start with questions and suggestions,",
+        "We start with a short lesson on the basics,",
         "then we practice as a group.",
         "Could you come this Friday?"
       ],
-      "translationJa": "もちろんです。質問と提案を出し合ってから、グループで練習します。今週の金曜日に来られますか。",
+      "translationJa": "もちろんです。まず基礎の短い講習から始めて、そのあとグループで練習します。今週の金曜日に来られますか。",
       "linking": [
-        {
-          "span": "suggestions",
-          "type": "palatalization",
-          "ipa": "/səgˈdʒɛstʃənz/",
-          "noteJa": "suggestions の /d/ と /t/ がそれぞれ次の /j/ と混ざって /dʒ/ と /tʃ/ になり、「サジェスチョンズ」ではなく「サジェスチャンズ」に近い音で聞こえます。"
-        },
         {
           "span": "Could you",
           "type": "palatalization",

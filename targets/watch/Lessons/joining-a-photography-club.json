@@ -6,7 +6,7 @@
  "level": "intermediate",
  "category": "photography-club",
  "audio": "audio.m4a",
- "durationSec": 63.0,
+ "durationSec": 65.562,
  "speakerNames": {
   "female": "Nina",
   "male": "Mark"
@@ -18,7 +18,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-12T23:49:44Z",
+ "generatedAtUtc": "2026-12-12T23:59:19Z",
  "sentences": [
   {
    "index": 0,
@@ -134,14 +134,14 @@
    "index": 1,
    "speaker": "male",
    "startSec": 5.676,
-   "endSec": 10.737,
-   "text": "Of course. We meet on campus every Friday, and we take pictures around the city.",
-   "translationJa": "もちろん。毎週金曜日にキャンパスに集まって、街なかで写真を撮っています。",
+   "endSec": 12.588,
+   "text": "Of course. We meet on campus every Friday, and we shoot around the city. We can meet you at the main gate at five.",
+   "translationJa": "もちろん。毎週金曜日にキャンパスに集まって、街なかで撮影しています。五時に正門でお会いできますよ。",
    "chunks": [
     {
      "text": "Of course.",
      "startSec": 5.676,
-     "endSec": 6.016
+     "endSec": 5.996
     },
     {
      "text": "We meet on campus every Friday,",
@@ -149,21 +149,26 @@
      "endSec": 8.136
     },
     {
-     "text": "and we take pictures around the city.",
+     "text": "and we shoot around the city.",
      "startSec": 8.136,
-     "endSec": 9.796
+     "endSec": 9.436
+    },
+    {
+     "text": "We can meet you at the main gate at five.",
+     "startSec": 10.296,
+     "endSec": 11.976
     }
    ],
    "words": [
     {
      "text": "Of",
      "startSec": 5.676,
-     "endSec": 5.796
+     "endSec": 5.776
     },
     {
      "text": "course.",
-     "startSec": 5.796,
-     "endSec": 6.016
+     "startSec": 5.776,
+     "endSec": 5.996
     },
     {
      "text": "We",
@@ -183,11 +188,11 @@
     {
      "text": "campus",
      "startSec": 6.976,
-     "endSec": 7.256
+     "endSec": 7.276
     },
     {
      "text": "every",
-     "startSec": 7.256,
+     "startSec": 7.276,
      "endSec": 7.656
     },
     {
@@ -206,115 +211,160 @@
      "endSec": 8.576
     },
     {
-     "text": "take",
+     "text": "shoot",
      "startSec": 8.576,
      "endSec": 8.776
     },
     {
-     "text": "pictures",
-     "startSec": 8.776,
-     "endSec": 9.136
-    },
-    {
      "text": "around",
-     "startSec": 9.136,
-     "endSec": 9.416
+     "startSec": 8.776,
+     "endSec": 8.996
     },
     {
      "text": "the",
-     "startSec": 9.416,
-     "endSec": 9.576
+     "startSec": 8.996,
+     "endSec": 9.176
     },
     {
      "text": "city.",
-     "startSec": 9.576,
-     "endSec": 9.796
+     "startSec": 9.176,
+     "endSec": 9.436
+    },
+    {
+     "text": "We",
+     "startSec": 10.296,
+     "endSec": 10.396
+    },
+    {
+     "text": "can",
+     "startSec": 10.396,
+     "endSec": 10.536
+    },
+    {
+     "text": "meet",
+     "startSec": 10.536,
+     "endSec": 10.716
+    },
+    {
+     "text": "you",
+     "startSec": 10.716,
+     "endSec": 10.936
+    },
+    {
+     "text": "at",
+     "startSec": 10.936,
+     "endSec": 11.036
+    },
+    {
+     "text": "the",
+     "startSec": 11.036,
+     "endSec": 11.136
+    },
+    {
+     "text": "main",
+     "startSec": 11.136,
+     "endSec": 11.296
+    },
+    {
+     "text": "gate",
+     "startSec": 11.296,
+     "endSec": 11.556
+    },
+    {
+     "text": "at",
+     "startSec": 11.556,
+     "endSec": 11.736
+    },
+    {
+     "text": "five.",
+     "startSec": 11.736,
+     "endSec": 11.976
     }
    ],
    "linking": [
     {
-     "span": "pictures",
-     "type": "palatalization",
-     "ipa": "/ˈpɪktʃərz/",
-     "noteJa": "pictures の /t/ が次の u の /j/ と混ざって /tʃ/ になり、「ピクトゥアーズ」ではなく「ピクチャーズ」のように聞こえます。"
-    },
-    {
      "span": "meet on",
      "type": "linking",
      "ipa": "/miːt‿ɒn/",
-     "noteJa": "meet の語尾の /t/ が on の母音につながって、「ミート オン」ではなく「ミートン」のように聞こえます。"
+     "noteJa": "meet の語尾の /t/ が on の母音につながって、「ミート オン」ではなく「ミートン」のようにように聞こえます。"
+    },
+    {
+     "span": "meet you",
+     "type": "palatalization",
+     "ipa": "/miːtʃuː/",
+     "noteJa": "meet の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「ミート ユー」ではなく「ミーチュー」のように聞こえます。"
     }
    ]
   },
   {
    "index": 2,
    "speaker": "female",
-   "startSec": 11.237,
-   "endSec": 15.082,
+   "startSec": 13.088,
+   "endSec": 16.933,
    "text": "That sounds fun. Did you go anywhere special last semester?",
    "translationJa": "楽しそうですね。先学期はどこか特別な場所に行きましたか。",
    "chunks": [
     {
      "text": "That sounds fun.",
-     "startSec": 11.237,
-     "endSec": 12.117
+     "startSec": 13.088,
+     "endSec": 13.968
     },
     {
      "text": "Did you go anywhere special last semester?",
-     "startSec": 12.557,
-     "endSec": 14.357
+     "startSec": 14.408,
+     "endSec": 16.208
     }
    ],
    "words": [
     {
      "text": "That",
-     "startSec": 11.237,
-     "endSec": 11.417
+     "startSec": 13.088,
+     "endSec": 13.268
     },
     {
      "text": "sounds",
-     "startSec": 11.417,
-     "endSec": 11.737
+     "startSec": 13.268,
+     "endSec": 13.588
     },
     {
      "text": "fun.",
-     "startSec": 11.737,
-     "endSec": 12.117
+     "startSec": 13.588,
+     "endSec": 13.968
     },
     {
      "text": "Did",
-     "startSec": 12.557,
-     "endSec": 12.637
+     "startSec": 14.408,
+     "endSec": 14.488
     },
     {
      "text": "you",
-     "startSec": 12.637,
-     "endSec": 12.777
+     "startSec": 14.488,
+     "endSec": 14.628
     },
     {
      "text": "go",
-     "startSec": 12.777,
-     "endSec": 12.937
+     "startSec": 14.628,
+     "endSec": 14.788
     },
     {
      "text": "anywhere",
-     "startSec": 12.937,
-     "endSec": 13.177
+     "startSec": 14.788,
+     "endSec": 15.028
     },
     {
      "text": "special",
-     "startSec": 13.177,
-     "endSec": 13.657
+     "startSec": 15.028,
+     "endSec": 15.508
     },
     {
      "text": "last",
-     "startSec": 13.657,
-     "endSec": 14.017
+     "startSec": 15.508,
+     "endSec": 15.868
     },
     {
      "text": "semester?",
-     "startSec": 14.017,
-     "endSec": 14.357
+     "startSec": 15.868,
+     "endSec": 16.208
     }
    ],
    "linking": [
@@ -329,92 +379,92 @@
   {
    "index": 3,
    "speaker": "male",
-   "startSec": 15.582,
-   "endSec": 20.461,
+   "startSec": 17.433,
+   "endSec": 22.311,
    "text": "Yes, we went to the coast to shoot pictures of seabirds in their natural habitat.",
    "translationJa": "はい。海鳥を自然の生息環境で撮るために、海岸へ行きました。",
    "chunks": [
     {
      "text": "Yes, we went to the coast to shoot pictures of seabirds in their natural habitat.",
-     "startSec": 15.582,
-     "endSec": 19.502
+     "startSec": 17.433,
+     "endSec": 21.353
     }
    ],
    "words": [
     {
      "text": "Yes,",
-     "startSec": 15.582,
-     "endSec": 15.802
+     "startSec": 17.433,
+     "endSec": 17.653
     },
     {
      "text": "we",
-     "startSec": 16.102,
-     "endSec": 16.222
+     "startSec": 17.953,
+     "endSec": 18.073
     },
     {
      "text": "went",
-     "startSec": 16.222,
-     "endSec": 16.382
+     "startSec": 18.073,
+     "endSec": 18.233
     },
     {
      "text": "to",
-     "startSec": 16.382,
-     "endSec": 16.522
+     "startSec": 18.233,
+     "endSec": 18.373
     },
     {
      "text": "the",
-     "startSec": 16.522,
-     "endSec": 16.602
+     "startSec": 18.373,
+     "endSec": 18.453
     },
     {
      "text": "coast",
-     "startSec": 16.602,
-     "endSec": 16.862
+     "startSec": 18.453,
+     "endSec": 18.713
     },
     {
      "text": "to",
-     "startSec": 16.862,
-     "endSec": 17.122
+     "startSec": 18.713,
+     "endSec": 18.973
     },
     {
      "text": "shoot",
-     "startSec": 17.122,
-     "endSec": 17.282
+     "startSec": 18.973,
+     "endSec": 19.133
     },
     {
      "text": "pictures",
-     "startSec": 17.282,
-     "endSec": 17.642
+     "startSec": 19.133,
+     "endSec": 19.493
     },
     {
      "text": "of",
-     "startSec": 17.642,
-     "endSec": 17.882
+     "startSec": 19.493,
+     "endSec": 19.733
     },
     {
      "text": "seabirds",
-     "startSec": 17.882,
-     "endSec": 18.362
+     "startSec": 19.733,
+     "endSec": 20.213
     },
     {
      "text": "in",
-     "startSec": 18.362,
-     "endSec": 18.562
+     "startSec": 20.213,
+     "endSec": 20.413
     },
     {
      "text": "their",
-     "startSec": 18.562,
-     "endSec": 18.682
+     "startSec": 20.413,
+     "endSec": 20.533
     },
     {
      "text": "natural",
-     "startSec": 18.682,
-     "endSec": 19.002
+     "startSec": 20.533,
+     "endSec": 20.853
     },
     {
      "text": "habitat.",
-     "startSec": 19.002,
-     "endSec": 19.502
+     "startSec": 20.853,
+     "endSec": 21.353
     }
    ],
    "linking": [
@@ -429,102 +479,102 @@
   {
    "index": 4,
    "speaker": "female",
-   "startSec": 20.961,
-   "endSec": 25.727,
+   "startSec": 22.811,
+   "endSec": 27.577,
    "text": "Nice. I don't have a camera yet. Does your club lend one to new members?",
    "translationJa": "いいですね。私はまだカメラを持っていないんですが、サークルでは貸してくれますか。",
    "chunks": [
     {
      "text": "Nice.",
-     "startSec": 20.961,
-     "endSec": 21.201
+     "startSec": 22.811,
+     "endSec": 23.051
     },
     {
      "text": "I don't have a camera yet.",
-     "startSec": 21.681,
-     "endSec": 23.041
+     "startSec": 23.531,
+     "endSec": 24.891
     },
     {
      "text": "Does your club lend one to new members?",
-     "startSec": 23.041,
-     "endSec": 25.081
+     "startSec": 24.891,
+     "endSec": 26.931
     }
    ],
    "words": [
     {
      "text": "Nice.",
-     "startSec": 20.961,
-     "endSec": 21.201
+     "startSec": 22.811,
+     "endSec": 23.051
     },
     {
      "text": "I",
-     "startSec": 21.681,
-     "endSec": 21.841
+     "startSec": 23.531,
+     "endSec": 23.691
     },
     {
      "text": "don't",
-     "startSec": 21.841,
-     "endSec": 22.121
+     "startSec": 23.691,
+     "endSec": 23.971
     },
     {
      "text": "have",
-     "startSec": 22.121,
-     "endSec": 22.261
+     "startSec": 23.971,
+     "endSec": 24.111
     },
     {
      "text": "a",
-     "startSec": 22.261,
-     "endSec": 22.361
+     "startSec": 24.111,
+     "endSec": 24.211
     },
     {
      "text": "camera",
-     "startSec": 22.361,
-     "endSec": 22.641
+     "startSec": 24.211,
+     "endSec": 24.491
     },
     {
      "text": "yet.",
-     "startSec": 22.641,
-     "endSec": 23.041
+     "startSec": 24.491,
+     "endSec": 24.891
     },
     {
      "text": "Does",
-     "startSec": 23.041,
-     "endSec": 23.621
+     "startSec": 24.891,
+     "endSec": 25.471
     },
     {
      "text": "your",
-     "startSec": 23.621,
-     "endSec": 23.761
+     "startSec": 25.471,
+     "endSec": 25.611
     },
     {
      "text": "club",
-     "startSec": 23.761,
-     "endSec": 24.021
+     "startSec": 25.611,
+     "endSec": 25.871
     },
     {
      "text": "lend",
-     "startSec": 24.021,
-     "endSec": 24.301
+     "startSec": 25.871,
+     "endSec": 26.151
     },
     {
      "text": "one",
-     "startSec": 24.301,
-     "endSec": 24.481
+     "startSec": 26.151,
+     "endSec": 26.331
     },
     {
      "text": "to",
-     "startSec": 24.481,
-     "endSec": 24.661
+     "startSec": 26.331,
+     "endSec": 26.511
     },
     {
      "text": "new",
-     "startSec": 24.661,
-     "endSec": 24.781
+     "startSec": 26.511,
+     "endSec": 26.631
     },
     {
      "text": "members?",
-     "startSec": 24.781,
-     "endSec": 25.081
+     "startSec": 26.631,
+     "endSec": 26.931
     }
    ],
    "linking": [
@@ -539,87 +589,87 @@
   {
    "index": 5,
    "speaker": "male",
-   "startSec": 26.227,
-   "endSec": 30.732,
+   "startSec": 28.077,
+   "endSec": 32.583,
    "text": "We do, actually. We have six cameras that members can borrow for free.",
    "translationJa": "実は貸し出しています。会員が無料で借りられるカメラが六台ありますよ。",
    "chunks": [
     {
      "text": "We do, actually.",
-     "startSec": 26.227,
-     "endSec": 27.087
+     "startSec": 28.077,
+     "endSec": 28.937
     },
     {
      "text": "We have six cameras that members can borrow for free.",
-     "startSec": 27.567,
-     "endSec": 30.207
+     "startSec": 29.417,
+     "endSec": 32.057
     }
    ],
    "words": [
     {
      "text": "We",
-     "startSec": 26.227,
-     "endSec": 26.327
+     "startSec": 28.077,
+     "endSec": 28.177
     },
     {
      "text": "do,",
-     "startSec": 26.327,
-     "endSec": 26.487
+     "startSec": 28.177,
+     "endSec": 28.337
     },
     {
      "text": "actually.",
-     "startSec": 26.767,
-     "endSec": 27.087
+     "startSec": 28.617,
+     "endSec": 28.937
     },
     {
      "text": "We",
-     "startSec": 27.567,
-     "endSec": 27.667
+     "startSec": 29.417,
+     "endSec": 29.517
     },
     {
      "text": "have",
-     "startSec": 27.667,
-     "endSec": 27.807
+     "startSec": 29.517,
+     "endSec": 29.657
     },
     {
      "text": "six",
-     "startSec": 27.807,
-     "endSec": 28.067
+     "startSec": 29.657,
+     "endSec": 29.917
     },
     {
      "text": "cameras",
-     "startSec": 28.067,
-     "endSec": 28.507
+     "startSec": 29.917,
+     "endSec": 30.357
     },
     {
      "text": "that",
-     "startSec": 28.507,
-     "endSec": 28.827
+     "startSec": 30.357,
+     "endSec": 30.677
     },
     {
      "text": "members",
-     "startSec": 28.827,
-     "endSec": 29.087
+     "startSec": 30.677,
+     "endSec": 30.937
     },
     {
      "text": "can",
-     "startSec": 29.087,
-     "endSec": 29.387
+     "startSec": 30.937,
+     "endSec": 31.237
     },
     {
      "text": "borrow",
-     "startSec": 29.387,
-     "endSec": 29.587
+     "startSec": 31.237,
+     "endSec": 31.437
     },
     {
      "text": "for",
-     "startSec": 29.587,
-     "endSec": 29.887
+     "startSec": 31.437,
+     "endSec": 31.737
     },
     {
      "text": "free.",
-     "startSec": 29.887,
-     "endSec": 30.207
+     "startSec": 31.737,
+     "endSec": 32.057
     }
    ],
    "linking": [
@@ -634,77 +684,77 @@
   {
    "index": 6,
    "speaker": "female",
-   "startSec": 31.232,
-   "endSec": 34.513,
+   "startSec": 33.083,
+   "endSec": 36.364,
    "text": "Great. Could you tell me how much the membership fee is?",
    "translationJa": "よかった。会費はいくらですか。",
    "chunks": [
     {
      "text": "Great.",
-     "startSec": 31.232,
-     "endSec": 31.532
+     "startSec": 33.083,
+     "endSec": 33.383
     },
     {
      "text": "Could you tell me how much the membership fee is?",
-     "startSec": 31.932,
-     "endSec": 33.952
+     "startSec": 33.783,
+     "endSec": 35.803
     }
    ],
    "words": [
     {
      "text": "Great.",
-     "startSec": 31.232,
-     "endSec": 31.532
+     "startSec": 33.083,
+     "endSec": 33.383
     },
     {
      "text": "Could",
-     "startSec": 31.932,
-     "endSec": 32.112
+     "startSec": 33.783,
+     "endSec": 33.963
     },
     {
      "text": "you",
-     "startSec": 32.112,
-     "endSec": 32.252
+     "startSec": 33.963,
+     "endSec": 34.103
     },
     {
      "text": "tell",
-     "startSec": 32.252,
-     "endSec": 32.472
+     "startSec": 34.103,
+     "endSec": 34.323
     },
     {
      "text": "me",
-     "startSec": 32.472,
-     "endSec": 32.592
+     "startSec": 34.323,
+     "endSec": 34.443
     },
     {
      "text": "how",
-     "startSec": 32.592,
-     "endSec": 32.752
+     "startSec": 34.443,
+     "endSec": 34.603
     },
     {
      "text": "much",
-     "startSec": 32.752,
-     "endSec": 32.892
+     "startSec": 34.603,
+     "endSec": 34.743
     },
     {
      "text": "the",
-     "startSec": 32.892,
-     "endSec": 33.092
+     "startSec": 34.743,
+     "endSec": 34.943
     },
     {
      "text": "membership",
-     "startSec": 33.092,
-     "endSec": 33.392
+     "startSec": 34.943,
+     "endSec": 35.243
     },
     {
      "text": "fee",
-     "startSec": 33.392,
-     "endSec": 33.732
+     "startSec": 35.243,
+     "endSec": 35.583
     },
     {
      "text": "is?",
-     "startSec": 33.732,
-     "endSec": 33.952
+     "startSec": 35.583,
+     "endSec": 35.803
     }
    ],
    "linking": [
@@ -719,187 +769,187 @@
   {
    "index": 7,
    "speaker": "male",
-   "startSec": 35.013,
-   "endSec": 39.632,
+   "startSec": 36.864,
+   "endSec": 41.483,
    "text": "It's thirty dollars a semester, and that covers the cost of most of our events.",
    "translationJa": "学期ごとに30ドルで、ほとんどのイベントの費用がそれに含まれます。",
    "chunks": [
     {
      "text": "It's thirty dollars a semester,",
-     "startSec": 35.013,
-     "endSec": 36.493
+     "startSec": 36.864,
+     "endSec": 38.344
     },
     {
      "text": "and that covers the cost of most of our events.",
-     "startSec": 36.493,
-     "endSec": 38.673
+     "startSec": 38.344,
+     "endSec": 40.524
     }
    ],
    "words": [
     {
      "text": "It's",
-     "startSec": 35.013,
-     "endSec": 35.193
+     "startSec": 36.864,
+     "endSec": 37.044
     },
     {
      "text": "thirty",
-     "startSec": 35.193,
-     "endSec": 35.35
+     "startSec": 37.044,
+     "endSec": 37.201
     },
     {
      "text": "dollars",
-     "startSec": 35.35,
-     "endSec": 35.533
+     "startSec": 37.201,
+     "endSec": 37.384
     },
     {
      "text": "a",
-     "startSec": 35.533,
-     "endSec": 35.973
+     "startSec": 37.384,
+     "endSec": 37.824
     },
     {
      "text": "semester,",
-     "startSec": 35.973,
-     "endSec": 36.493
+     "startSec": 37.824,
+     "endSec": 38.344
     },
     {
      "text": "and",
-     "startSec": 36.493,
-     "endSec": 36.853
+     "startSec": 38.344,
+     "endSec": 38.704
     },
     {
      "text": "that",
-     "startSec": 36.853,
-     "endSec": 36.953
+     "startSec": 38.704,
+     "endSec": 38.804
     },
     {
      "text": "covers",
-     "startSec": 36.953,
-     "endSec": 37.213
+     "startSec": 38.804,
+     "endSec": 39.064
     },
     {
      "text": "the",
-     "startSec": 37.213,
-     "endSec": 37.453
+     "startSec": 39.064,
+     "endSec": 39.304
     },
     {
      "text": "cost",
-     "startSec": 37.453,
-     "endSec": 37.713
+     "startSec": 39.304,
+     "endSec": 39.564
     },
     {
      "text": "of",
-     "startSec": 37.713,
-     "endSec": 37.933
+     "startSec": 39.564,
+     "endSec": 39.784
     },
     {
      "text": "most",
-     "startSec": 37.933,
-     "endSec": 38.133
+     "startSec": 39.784,
+     "endSec": 39.984
     },
     {
      "text": "of",
-     "startSec": 38.133,
-     "endSec": 38.293
+     "startSec": 39.984,
+     "endSec": 40.144
     },
     {
      "text": "our",
-     "startSec": 38.293,
-     "endSec": 38.373
+     "startSec": 40.144,
+     "endSec": 40.224
     },
     {
      "text": "events.",
-     "startSec": 38.373,
-     "endSec": 38.673
+     "startSec": 40.224,
+     "endSec": 40.524
     }
    ],
    "linking": [
     {
      "span": "cost of",
-     "type": "flapping",
-     "ipa": "/kɔːs‿təv/",
-     "noteJa": "cost の /t/ が母音をはさんで弾音になり、「コスト オブ」ではなく「コス ロブ」に近い軽い音で聞こえます。"
+     "type": "linking",
+     "ipa": "/kɔst‿əv/",
+     "noteJa": "cost の語尾の /t/ が of の母音につながって、「コスト オブ」ではなく「コストブ」のようにように聞こえます。"
     }
    ]
   },
   {
    "index": 8,
    "speaker": "female",
-   "startSec": 40.132,
-   "endSec": 44.824,
+   "startSec": 41.983,
+   "endSec": 46.674,
    "text": "That's reasonable. As you know, most students don't have much extra money.",
    "translationJa": "それは手頃ですね。ご存じのとおり、学生はあまりお金に余裕がありませんから。",
    "chunks": [
     {
      "text": "That's reasonable.",
-     "startSec": 40.132,
-     "endSec": 40.852
+     "startSec": 41.983,
+     "endSec": 42.703
     },
     {
      "text": "As you know, most students don't have much extra money.",
-     "startSec": 41.412,
-     "endSec": 44.252
+     "startSec": 43.263,
+     "endSec": 46.103
     }
    ],
    "words": [
     {
      "text": "That's",
-     "startSec": 40.132,
-     "endSec": 40.452
+     "startSec": 41.983,
+     "endSec": 42.303
     },
     {
      "text": "reasonable.",
-     "startSec": 40.452,
-     "endSec": 40.852
+     "startSec": 42.303,
+     "endSec": 42.703
     },
     {
      "text": "As",
-     "startSec": 41.412,
-     "endSec": 41.532
+     "startSec": 43.263,
+     "endSec": 43.383
     },
     {
      "text": "you",
-     "startSec": 41.532,
-     "endSec": 41.672
+     "startSec": 43.383,
+     "endSec": 43.523
     },
     {
      "text": "know,",
-     "startSec": 41.672,
-     "endSec": 41.892
+     "startSec": 43.523,
+     "endSec": 43.743
     },
     {
      "text": "most",
-     "startSec": 42.232,
-     "endSec": 42.412
+     "startSec": 44.083,
+     "endSec": 44.263
     },
     {
      "text": "students",
-     "startSec": 42.412,
-     "endSec": 42.872
+     "startSec": 44.263,
+     "endSec": 44.723
     },
     {
      "text": "don't",
-     "startSec": 42.872,
-     "endSec": 43.272
+     "startSec": 44.723,
+     "endSec": 45.123
     },
     {
      "text": "have",
-     "startSec": 43.272,
-     "endSec": 43.392
+     "startSec": 45.123,
+     "endSec": 45.243
     },
     {
      "text": "much",
-     "startSec": 43.392,
-     "endSec": 43.612
+     "startSec": 45.243,
+     "endSec": 45.463
     },
     {
      "text": "extra",
-     "startSec": 43.612,
-     "endSec": 43.992
+     "startSec": 45.463,
+     "endSec": 45.843
     },
     {
      "text": "money.",
-     "startSec": 43.992,
-     "endSec": 44.252
+     "startSec": 45.843,
+     "endSec": 46.103
     }
    ],
    "linking": [
@@ -920,112 +970,112 @@
   {
    "index": 9,
    "speaker": "male",
-   "startSec": 45.324,
-   "endSec": 50.466,
+   "startSec": 47.174,
+   "endSec": 52.317,
    "text": "Exactly. That's why we keep it low, and next year we hope to buy some new lenses.",
    "translationJa": "そのとおりです。だから会費を低く抑えていて、来年は新しいレンズを買えたらと思っています。",
    "chunks": [
     {
      "text": "Exactly.",
-     "startSec": 45.324,
-     "endSec": 45.684
+     "startSec": 47.174,
+     "endSec": 47.534
     },
     {
      "text": "That's why we keep it low,",
-     "startSec": 46.164,
-     "endSec": 47.344
+     "startSec": 48.014,
+     "endSec": 49.194
     },
     {
      "text": "and next year we hope to buy some new lenses.",
-     "startSec": 47.644,
-     "endSec": 49.404
+     "startSec": 49.494,
+     "endSec": 51.254
     }
    ],
    "words": [
     {
      "text": "Exactly.",
-     "startSec": 45.324,
-     "endSec": 45.684
+     "startSec": 47.174,
+     "endSec": 47.534
     },
     {
      "text": "That's",
-     "startSec": 46.164,
-     "endSec": 46.464
+     "startSec": 48.014,
+     "endSec": 48.314
     },
     {
      "text": "why",
-     "startSec": 46.464,
-     "endSec": 46.584
+     "startSec": 48.314,
+     "endSec": 48.434
     },
     {
      "text": "we",
-     "startSec": 46.584,
-     "endSec": 46.724
+     "startSec": 48.434,
+     "endSec": 48.574
     },
     {
      "text": "keep",
-     "startSec": 46.724,
-     "endSec": 46.904
+     "startSec": 48.574,
+     "endSec": 48.754
     },
     {
      "text": "it",
-     "startSec": 46.904,
-     "endSec": 47.064
+     "startSec": 48.754,
+     "endSec": 48.914
     },
     {
      "text": "low,",
-     "startSec": 47.064,
-     "endSec": 47.344
+     "startSec": 48.914,
+     "endSec": 49.194
     },
     {
      "text": "and",
-     "startSec": 47.644,
-     "endSec": 47.744
+     "startSec": 49.494,
+     "endSec": 49.594
     },
     {
      "text": "next",
-     "startSec": 47.744,
-     "endSec": 47.884
+     "startSec": 49.594,
+     "endSec": 49.734
     },
     {
      "text": "year",
-     "startSec": 47.884,
-     "endSec": 48.124
+     "startSec": 49.734,
+     "endSec": 49.974
     },
     {
      "text": "we",
-     "startSec": 48.124,
-     "endSec": 48.304
+     "startSec": 49.974,
+     "endSec": 50.154
     },
     {
      "text": "hope",
-     "startSec": 48.304,
-     "endSec": 48.484
+     "startSec": 50.154,
+     "endSec": 50.334
     },
     {
      "text": "to",
-     "startSec": 48.484,
-     "endSec": 48.644
+     "startSec": 50.334,
+     "endSec": 50.494
     },
     {
      "text": "buy",
-     "startSec": 48.644,
-     "endSec": 48.764
+     "startSec": 50.494,
+     "endSec": 50.614
     },
     {
      "text": "some",
-     "startSec": 48.764,
-     "endSec": 48.984
+     "startSec": 50.614,
+     "endSec": 50.834
     },
     {
      "text": "new",
-     "startSec": 48.984,
-     "endSec": 49.144
+     "startSec": 50.834,
+     "endSec": 50.994
     },
     {
      "text": "lenses.",
-     "startSec": 49.144,
-     "endSec": 49.404
+     "startSec": 50.994,
+     "endSec": 51.254
     }
    ],
    "linking": [
@@ -1046,242 +1096,266 @@
   {
    "index": 10,
    "speaker": "female",
-   "startSec": 50.966,
-   "endSec": 56.26,
-   "text": "One last question. I've never taken a class. Will you teach us the basics?",
-   "translationJa": "最後にひとつだけ。私は講習を受けたことがありません。基礎は教えてもらえますか。",
+   "startSec": 52.817,
+   "endSec": 58.748,
+   "text": "One last question. I've never taken a class, but I bet you can teach me the basics.",
+   "translationJa": "最後にひとつだけ。私は講習を受けたことがありませんが、基礎くらいは教えてもらえると思います。",
    "chunks": [
     {
      "text": "One last question.",
-     "startSec": 50.966,
-     "endSec": 52.106
+     "startSec": 52.817,
+     "endSec": 53.957
     },
     {
-     "text": "I've never taken a class.",
-     "startSec": 52.446,
-     "endSec": 53.746
+     "text": "I've never taken a class,",
+     "startSec": 54.277,
+     "endSec": 55.537
     },
     {
-     "text": "Will you teach us the basics?",
-     "startSec": 54.386,
-     "endSec": 55.446
+     "text": "but I bet you can teach me the basics.",
+     "startSec": 55.997,
+     "endSec": 57.617
     }
    ],
    "words": [
     {
      "text": "One",
-     "startSec": 50.966,
-     "endSec": 51.166
+     "startSec": 52.817,
+     "endSec": 53.017
     },
     {
      "text": "last",
-     "startSec": 51.166,
-     "endSec": 51.426
+     "startSec": 53.017,
+     "endSec": 53.257
     },
     {
      "text": "question.",
-     "startSec": 51.426,
-     "endSec": 52.106
+     "startSec": 53.257,
+     "endSec": 53.957
     },
     {
      "text": "I've",
-     "startSec": 52.446,
-     "endSec": 52.686
+     "startSec": 54.277,
+     "endSec": 54.537
     },
     {
      "text": "never",
-     "startSec": 52.686,
-     "endSec": 52.886
+     "startSec": 54.537,
+     "endSec": 54.717
     },
     {
      "text": "taken",
-     "startSec": 52.886,
-     "endSec": 53.246
+     "startSec": 54.717,
+     "endSec": 55.057
     },
     {
      "text": "a",
-     "startSec": 53.246,
-     "endSec": 53.426
+     "startSec": 55.057,
+     "endSec": 55.237
     },
     {
-     "text": "class.",
-     "startSec": 53.426,
-     "endSec": 53.746
+     "text": "class,",
+     "startSec": 55.237,
+     "endSec": 55.537
     },
     {
-     "text": "Will",
-     "startSec": 54.386,
-     "endSec": 54.506
+     "text": "but",
+     "startSec": 55.997,
+     "endSec": 56.117
+    },
+    {
+     "text": "I",
+     "startSec": 56.117,
+     "endSec": 56.237
+    },
+    {
+     "text": "bet",
+     "startSec": 56.237,
+     "endSec": 56.417
     },
     {
      "text": "you",
-     "startSec": 54.506,
-     "endSec": 54.646
+     "startSec": 56.417,
+     "endSec": 56.617
+    },
+    {
+     "text": "can",
+     "startSec": 56.617,
+     "endSec": 56.737
     },
     {
      "text": "teach",
-     "startSec": 54.646,
-     "endSec": 54.886
+     "startSec": 56.737,
+     "endSec": 56.957
     },
     {
-     "text": "us",
-     "startSec": 54.886,
-     "endSec": 55.066
+     "text": "me",
+     "startSec": 56.957,
+     "endSec": 57.197
     },
     {
      "text": "the",
-     "startSec": 55.066,
-     "endSec": 55.206
+     "startSec": 57.197,
+     "endSec": 57.317
     },
     {
-     "text": "basics?",
-     "startSec": 55.206,
-     "endSec": 55.446
+     "text": "basics.",
+     "startSec": 57.317,
+     "endSec": 57.617
     }
    ],
    "linking": [
     {
-     "span": "question",
+     "span": "bet you",
      "type": "palatalization",
-     "ipa": "/ˈkwɛstʃən/",
-     "noteJa": "question の /t/ が次の i の /j/ と混ざって /tʃ/ になり、「クエスチョン」の「ス」と「チョ」がつながった音で聞こえます。"
+     "ipa": "/bɛtʃuː/",
+     "noteJa": "bet の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「ベット ユー」ではなく「ベッチュー」のように聞こえます。"
     },
     {
      "span": "taken a",
      "type": "linking",
      "ipa": "/ˈteɪkən‿ə/",
-     "noteJa": "taken の語尾の /n/ が a の母音につながって、「テイカン ア」ではなく「テイカナ」のように聞こえます。"
+     "noteJa": "taken の語尾の /n/ が a の母音につながって、「テイカン ア」ではなく「テイカナ」のようにように聞こえます。"
     }
    ]
   },
   {
    "index": 11,
    "speaker": "male",
-   "startSec": 56.76,
-   "endSec": 63.0,
-   "text": "Sure. We start with questions and suggestions, then we practice as a group. Could you come this Friday?",
-   "translationJa": "もちろんです。質問と提案を出し合ってから、グループで練習します。今週の金曜日に来られますか。",
+   "startSec": 59.248,
+   "endSec": 65.562,
+   "text": "Sure. We start with a short lesson on the basics, then we practice as a group. Could you come this Friday?",
+   "translationJa": "もちろんです。まず基礎の短い講習から始めて、そのあとグループで練習します。今週の金曜日に来られますか。",
    "chunks": [
     {
      "text": "Sure.",
-     "startSec": 56.76,
-     "endSec": 57.0
+     "startSec": 59.248,
+     "endSec": 59.488
     },
     {
-     "text": "We start with questions and suggestions,",
-     "startSec": 57.32,
-     "endSec": 59.06
+     "text": "We start with a short lesson on the basics,",
+     "startSec": 59.808,
+     "endSec": 61.688
     },
     {
      "text": "then we practice as a group.",
-     "startSec": 59.06,
-     "endSec": 60.68
+     "startSec": 62.148,
+     "endSec": 63.248
     },
     {
      "text": "Could you come this Friday?",
-     "startSec": 61.46,
-     "endSec": 62.34
+     "startSec": 64.068,
+     "endSec": 64.888
     }
    ],
    "words": [
     {
      "text": "Sure.",
-     "startSec": 56.76,
-     "endSec": 57.0
+     "startSec": 59.248,
+     "endSec": 59.488
     },
     {
      "text": "We",
-     "startSec": 57.32,
-     "endSec": 57.44
+     "startSec": 59.808,
+     "endSec": 59.928
     },
     {
      "text": "start",
-     "startSec": 57.44,
-     "endSec": 57.68
+     "startSec": 59.928,
+     "endSec": 60.188
     },
     {
      "text": "with",
-     "startSec": 57.68,
-     "endSec": 57.86
-    },
-    {
-     "text": "questions",
-     "startSec": 57.86,
-     "endSec": 58.32
-    },
-    {
-     "text": "and",
-     "startSec": 58.32,
-     "endSec": 58.58
-    },
-    {
-     "text": "suggestions,",
-     "startSec": 58.58,
-     "endSec": 59.06
-    },
-    {
-     "text": "then",
-     "startSec": 59.06,
-     "endSec": 59.68
-    },
-    {
-     "text": "we",
-     "startSec": 59.68,
-     "endSec": 59.82
-    },
-    {
-     "text": "practice",
-     "startSec": 59.82,
-     "endSec": 60.08
-    },
-    {
-     "text": "as",
-     "startSec": 60.08,
-     "endSec": 60.32
+     "startSec": 60.188,
+     "endSec": 60.388
     },
     {
      "text": "a",
-     "startSec": 60.32,
-     "endSec": 60.42
+     "startSec": 60.388,
+     "endSec": 60.488
+    },
+    {
+     "text": "short",
+     "startSec": 60.488,
+     "endSec": 60.708
+    },
+    {
+     "text": "lesson",
+     "startSec": 60.708,
+     "endSec": 61.028
+    },
+    {
+     "text": "on",
+     "startSec": 61.028,
+     "endSec": 61.268
+    },
+    {
+     "text": "the",
+     "startSec": 61.268,
+     "endSec": 61.368
+    },
+    {
+     "text": "basics,",
+     "startSec": 61.368,
+     "endSec": 61.688
+    },
+    {
+     "text": "then",
+     "startSec": 62.148,
+     "endSec": 62.248
+    },
+    {
+     "text": "we",
+     "startSec": 62.248,
+     "endSec": 62.368
+    },
+    {
+     "text": "practice",
+     "startSec": 62.368,
+     "endSec": 62.648
+    },
+    {
+     "text": "as",
+     "startSec": 62.648,
+     "endSec": 62.888
+    },
+    {
+     "text": "a",
+     "startSec": 62.888,
+     "endSec": 62.988
     },
     {
      "text": "group.",
-     "startSec": 60.42,
-     "endSec": 60.68
+     "startSec": 62.988,
+     "endSec": 63.248
     },
     {
      "text": "Could",
-     "startSec": 61.46,
-     "endSec": 61.64
+     "startSec": 64.068,
+     "endSec": 64.208
     },
     {
      "text": "you",
-     "startSec": 61.64,
-     "endSec": 61.74
+     "startSec": 64.208,
+     "endSec": 64.308
     },
     {
      "text": "come",
-     "startSec": 61.74,
-     "endSec": 61.94
+     "startSec": 64.308,
+     "endSec": 64.488
     },
     {
      "text": "this",
-     "startSec": 61.94,
-     "endSec": 62.1
+     "startSec": 64.488,
+     "endSec": 64.648
     },
     {
      "text": "Friday?",
-     "startSec": 62.1,
-     "endSec": 62.34
+     "startSec": 64.648,
+     "endSec": 64.888
     }
    ],
    "linking": [
-    {
-     "span": "suggestions",
-     "type": "palatalization",
-     "ipa": "/səgˈdʒɛstʃənz/",
-     "noteJa": "suggestions の /d/ と /t/ がそれぞれ次の /j/ と混ざって /dʒ/ と /tʃ/ になり、「サジェスチョンズ」ではなく「サジェスチャンズ」に近い音で聞こえます。"
-    },
     {
      "span": "Could you",
      "type": "palatalization",
