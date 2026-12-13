@@ -13,16 +13,16 @@
     {
       "index": 1,
       "speaker": "female",
-      "text": "Hi, Dan. Are you free on Sunday? I wanna ask you a big favor.",
+      "text": "Hi, Dan. Are you free on Sunday? I want to ask you a big favor.",
       "translationJa": "ダン、こんにちは。日曜は空いてる?ちょっと大きなお願いがあるんだけど。",
       "chunks": [
         "Hi, Dan.",
         "Are you free on Sunday?",
-        "I wanna ask you a big favor."
+        "I want to ask you a big favor."
       ],
       "linking": [
         {
-          "span": "wanna",
+          "span": "want to",
           "type": "reduction",
           "ipa": "/ˈwɑnə/",
           "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
@@ -41,31 +41,31 @@
       ],
       "linking": [
         {
-          "span": "What do",
+          "span": "What do you",
           "type": "reduction",
-          "ipa": "/wʌɾə/",
-          "noteJa": "What do が /wʌt du/ から /wʌɾə/ に縮まり、「ホワット ドゥ」ではなく「ワッダ」のように聞こえます。"
+          "ipa": "/wʌɾəjə/",
+          "noteJa": "What do you が /wʌt du ju/ から /wʌɾəjə/ に縮まり、「ホワット ドゥ ユー」ではなく「ワッダヤ」のように聞こえます。"
         }
       ]
     },
     {
       "index": 3,
       "speaker": "female",
-      "text": "I am gonna move to a new apartment, and I gotta carry some heavy boxes.",
+      "text": "I am going to move to a new apartment, and I have got to carry some heavy boxes.",
       "translationJa": "新しいアパートに引っ越すことになって、重い段ボールを運ばなきゃいけないの。",
       "chunks": [
-        "I am gonna move to a new apartment,",
-        "and I gotta carry some heavy boxes."
+        "I am going to move to a new apartment,",
+        "and I have got to carry some heavy boxes."
       ],
       "linking": [
         {
-          "span": "gonna",
+          "span": "going to",
           "type": "reduction",
           "ipa": "/ˈɡənə/",
           "noteJa": "going to が /ˈɡoʊɪŋ tu/ から /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
         },
         {
-          "span": "gotta",
+          "span": "got to",
           "type": "reduction",
           "ipa": "/ˈɡɑɾə/",
           "noteJa": "got to が /ɡɑt tu/ から /ˈɡɑɾə/ に縮まり、「ガット トゥ」ではなく「ガラ」のように聞こえます。"
@@ -75,11 +75,11 @@
     {
       "index": 4,
       "speaker": "male",
-      "text": "No problem. I have to visit my grandma at noon, but I can help until then.",
-      "translationJa": "いいよ。正午におばあちゃんのところに行かないといけないけど、それまでは手伝えるよ。",
+      "text": "No problem. I have to visit my grandma at two, but I can help until then.",
+      "translationJa": "いいよ。2時におばあちゃんのところに行かないといけないけど、それまでは手伝えるよ。",
       "chunks": [
         "No problem.",
-        "I have to visit my grandma at noon,",
+        "I have to visit my grandma at two,",
         "but I can help until then."
       ],
       "linking": [
@@ -94,11 +94,11 @@
     {
       "index": 5,
       "speaker": "female",
-      "text": "That is enough. It is kind of a small place, so it should not take long.",
+      "text": "That is enough. It is kind of small, so it should not take long.",
       "translationJa": "それで十分よ。わりと小さい部屋だから、そんなにかからないと思うの。",
       "chunks": [
         "That is enough.",
-        "It is kind of a small place,",
+        "It is kind of small,",
         "so it should not take long."
       ],
       "linking": [
@@ -122,41 +122,41 @@
       ],
       "linking": [
         {
-          "span": "How many",
-          "type": "linking",
-          "ipa": "/haʊ‿ˈmɛni/",
-          "noteJa": "How の母音と many がつながって一息で聞こえ、「ハウ メニー」が「ハウメニー」のようになります。"
-        },
-        {
           "span": "don't know",
           "type": "reduction",
           "ipa": "/dəˈnoʊ/",
-          "noteJa": "don't know の /t/ が落ちて /dənoʊ/ に縮まり、「ドント ノウ」ではなく「ダノウ」のように聞こえます。"
+          "noteJa": "don't know が /doʊnt noʊ/ から /dəˈnoʊ/ に縮まり、「ドント ノウ」ではなく「ダノウ」のように聞こえます。"
+        },
+        {
+          "span": "big enough.",
+          "type": "linking",
+          "ipa": "/bɪɡ‿ɪˈnʌf/",
+          "noteJa": "big の語尾の /ɡ/ が enough の母音につながって、「ビッグ イナフ」が「ビギナフ」のように一息で聞こえます。"
         }
       ]
     },
     {
       "index": 7,
       "speaker": "female",
-      "text": "About twenty. My kind neighbor will let me use his truck, so one trip may be enough.",
-      "translationJa": "20個くらい。親切な隣人がトラックを貸してくれるから、1回で足りるかも。",
+      "text": "About twenty. My neighbor will let me use his truck, so one trip may be enough.",
+      "translationJa": "20個くらい。隣人がトラックを貸してくれるから、1回で足りるかも。",
       "chunks": [
         "About twenty.",
-        "My kind neighbor will let me use his truck,",
+        "My neighbor will let me use his truck,",
         "so one trip may be enough."
       ],
       "linking": [
-        {
-          "span": "neighbor will",
-          "type": "linking",
-          "ipa": "/ˈneɪbər‿wɪl/",
-          "noteJa": "neighbor の語尾の /r/ が will につながって、「ネイバー ウィル」が「ネイバーウィル」のように一息で聞こえます。"
-        },
         {
           "span": "let me",
           "type": "reduction",
           "ipa": "/ˈlɛmi/",
           "noteJa": "let me の /t/ が落ちて /ˈlɛmi/ に縮まり、「レット ミー」ではなく「レミー」のように聞こえます。"
+        },
+        {
+          "span": "be enough.",
+          "type": "intrusion",
+          "ipa": "/bi‿j‿ɪˈnʌf/",
+          "noteJa": "be の母音 /i/ の後ろに /j/ が挟まって enough につながり、「ビー イナフ」ではなく「ビヤイナフ」のように聞こえます。"
         }
       ]
     },
@@ -182,41 +182,48 @@
     {
       "index": 9,
       "speaker": "female",
-      "text": "Thank you! I will make lunch for us. I wanna pay you back with pizza and salad.",
-      "translationJa": "ありがとう!昼ごはんは私が作るね。ピザとサラダでお礼がしたいの。",
+      "text": "Thanks! I will buy lunch. You are saving me a lot of trouble, so pizza is on me.",
+      "translationJa": "ありがとう!昼ごはんは私が買うね。かなり助けてもらうから、ピザは私のおごりね。",
       "chunks": [
-        "Thank you!",
-        "I will make lunch for us.",
-        "I wanna pay you back with pizza and salad."
+        "Thanks!",
+        "I will buy lunch.",
+        "You are saving me a lot of trouble,",
+        "so pizza is on me."
       ],
       "linking": [
         {
-          "span": "wanna",
+          "span": "You are",
+          "type": "intrusion",
+          "ipa": "/ju‿wɑr/",
+          "noteJa": "You の母音 /u/ の後ろに /w/ が挟まって are につながり、「ユー アー」ではなく「ユーワー」のように聞こえます。"
+        },
+        {
+          "span": "a lot of",
           "type": "reduction",
-          "ipa": "/ˈwɑnə/",
-          "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
+          "ipa": "/əˈlɑɾə/",
+          "noteJa": "a lot of が /ə lɑt əv/ から /əˈlɑɾə/ に縮まり、「ア ロット オブ」ではなく「アララ」のように聞こえます。"
         }
       ]
     },
     {
       "index": 10,
       "speaker": "male",
-      "text": "Pizza is the best payment. See you at nine. I gotta run to my class now.",
-      "translationJa": "ピザは最高の報酬だね。じゃあ9時に。今は授業に走らないといけないんだ。",
+      "text": "Pizza is the best payment. See you at nine. I have got to run to my class now.",
+      "translationJa": "ピザは最高の報酬だね。じゃあ9時に。今はもう授業に行かないといけないんだ。",
       "chunks": [
         "Pizza is the best payment.",
         "See you at nine.",
-        "I gotta run to my class now."
+        "I have got to run to my class now."
       ],
       "linking": [
         {
-          "span": "Pizza is",
+          "span": "you at",
           "type": "intrusion",
-          "ipa": "/ˈpiːtsə‿j‿ɪz/",
-          "noteJa": "Pizza の母音の後ろに /j/ が挟まって is につながり、「ピザ イズ」ではなく「ピザィズ」のように聞こえます。"
+          "ipa": "/ju‿w‿æt/",
+          "noteJa": "you の母音 /u/ の後ろに /w/ が挟まって at につながり、「ユー アット」ではなく「ユーワット」のように聞こえます。"
         },
         {
-          "span": "gotta",
+          "span": "got to",
           "type": "reduction",
           "ipa": "/ˈɡɑɾə/",
           "noteJa": "got to が /ɡɑt tu/ から /ˈɡɑɾə/ に縮まり、「ガット トゥ」ではなく「ガラ」のように聞こえます。"

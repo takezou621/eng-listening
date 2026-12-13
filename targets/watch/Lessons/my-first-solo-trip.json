@@ -6,7 +6,7 @@
  "level": "intermediate",
  "category": "solo-trip",
  "audio": "audio.m4a",
- "durationSec": 67.697,
+ "durationSec": 67.855,
  "speakerNames": {
   "narrator": "Narrator"
  },
@@ -17,7 +17,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-13T18:12:36Z",
+ "generatedAtUtc": "2026-12-13T18:30:53Z",
  "sentences": [
   {
    "index": 0,
@@ -138,19 +138,19 @@
    "index": 1,
    "speaker": "narrator",
    "startSec": 6.636,
-   "endSec": 11.024,
-   "text": "My friends kept telling me I was gonna love it, but I didn't believe them.",
+   "endSec": 11.127,
+   "text": "My friends kept telling me I was going to love it, but I didn't believe them.",
    "translationJa": "友達は「絶対気に入るよ」と言い続けてくれましたが、私は信じていませんでした。",
    "chunks": [
     {
-     "text": "My friends kept telling me I was gonna love it,",
+     "text": "My friends kept telling me I was going to love it,",
      "startSec": 6.636,
-     "endSec": 8.936
+     "endSec": 9.036
     },
     {
      "text": "but I didn't believe them.",
-     "startSec": 9.116,
-     "endSec": 10.236
+     "startSec": 9.236,
+     "endSec": 10.336
     }
    ],
    "words": [
@@ -162,72 +162,77 @@
     {
      "text": "friends",
      "startSec": 6.756,
-     "endSec": 7.096
+     "endSec": 7.116
     },
     {
      "text": "kept",
-     "startSec": 7.096,
-     "endSec": 7.396
+     "startSec": 7.116,
+     "endSec": 7.376
     },
     {
      "text": "telling",
-     "startSec": 7.396,
-     "endSec": 7.756
+     "startSec": 7.376,
+     "endSec": 7.736
     },
     {
      "text": "me",
-     "startSec": 7.756,
-     "endSec": 7.976
+     "startSec": 7.736,
+     "endSec": 7.956
     },
     {
      "text": "I",
-     "startSec": 7.976,
-     "endSec": 8.116
+     "startSec": 7.956,
+     "endSec": 8.096
     },
     {
      "text": "was",
-     "startSec": 8.116,
-     "endSec": 8.256
+     "startSec": 8.096,
+     "endSec": 8.236
     },
     {
-     "text": "gonna",
-     "startSec": 8.256,
+     "text": "going",
+     "startSec": 8.236,
      "endSec": 8.456
     },
     {
-     "text": "love",
+     "text": "to",
      "startSec": 8.456,
-     "endSec": 8.736
+     "endSec": 8.616
+    },
+    {
+     "text": "love",
+     "startSec": 8.616,
+     "endSec": 8.816
     },
     {
      "text": "it,",
-     "startSec": 8.736,
-     "endSec": 8.936
+     "startSec": 8.816,
+     "endSec": 9.036
     },
     {
      "text": "but",
-     "startSec": 9.116,
-     "endSec": 9.236
-    },
-    {
-     "text": "I",
      "startSec": 9.236,
      "endSec": 9.356
     },
     {
-     "text": "didn't",
+     "text": "I",
      "startSec": 9.356,
-     "endSec": 9.656
+     "endSec": 9.476
+    },
+    {
+     "text": "didn't",
+     "startSec": 9.476,
+     "endSec": 9.776
     },
     {
      "text": "believe",
-     "startSec": 9.656,
-     "endSec": 9.856
+     "startSec": 9.776,
+     "endSec": 9.956
     },
     {
      "text": "them.",
-     "startSec": 9.856,
-     "endSec": 10.236
+     "startSec": 9.956,
+     "endSec": 10.336
     }
    ],
    "linking": [
@@ -238,7 +243,7 @@
      "noteJa": "kept の語尾の /t/ が次の /t/ と重なって落ち、「ケプト テリング」ではなく「ケップ テリング」のように短く聞こえます。"
     },
     {
-     "span": "gonna",
+     "span": "going to",
      "type": "reduction",
      "ipa": "/ˈɡənə/",
      "noteJa": "going to が /ˈɡoʊɪŋ tu/ から /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
@@ -248,102 +253,107 @@
   {
    "index": 2,
    "speaker": "narrator",
-   "startSec": 11.524,
-   "endSec": 16.236,
-   "text": "I woke up before six, which made me wanna go back to sleep right away.",
-   "translationJa": "6時前に目が覚めましたが、そのせいで今すぐまた眠りたくなりました。",
+   "startSec": 11.627,
+   "endSec": 16.373,
+   "text": "I woke up before six, which made me want to go back to sleep right away.",
+   "translationJa": "6時前に目が覚めましたが、そのせいですぐにまた眠くなりました。",
    "chunks": [
     {
      "text": "I woke up before six,",
-     "startSec": 11.524,
-     "endSec": 12.904
+     "startSec": 11.627,
+     "endSec": 13.007
     },
     {
-     "text": "which made me wanna go back to sleep right away.",
-     "startSec": 13.184,
-     "endSec": 15.344
+     "text": "which made me want to go back to sleep right away.",
+     "startSec": 13.287,
+     "endSec": 15.467
     }
    ],
    "words": [
     {
      "text": "I",
-     "startSec": 11.524,
-     "endSec": 11.624
+     "startSec": 11.627,
+     "endSec": 11.727
     },
     {
      "text": "woke",
-     "startSec": 11.624,
-     "endSec": 11.844
+     "startSec": 11.727,
+     "endSec": 11.947
     },
     {
      "text": "up",
-     "startSec": 11.844,
-     "endSec": 12.084
+     "startSec": 11.947,
+     "endSec": 12.187
     },
     {
      "text": "before",
-     "startSec": 12.084,
-     "endSec": 12.424
+     "startSec": 12.187,
+     "endSec": 12.527
     },
     {
      "text": "six,",
-     "startSec": 12.424,
-     "endSec": 12.904
+     "startSec": 12.527,
+     "endSec": 13.007
     },
     {
      "text": "which",
-     "startSec": 13.184,
-     "endSec": 13.364
+     "startSec": 13.287,
+     "endSec": 13.467
     },
     {
      "text": "made",
-     "startSec": 13.364,
-     "endSec": 13.584
+     "startSec": 13.467,
+     "endSec": 13.687
     },
     {
      "text": "me",
-     "startSec": 13.584,
-     "endSec": 13.764
+     "startSec": 13.687,
+     "endSec": 13.847
     },
     {
-     "text": "wanna",
-     "startSec": 13.764,
-     "endSec": 14.024
-    },
-    {
-     "text": "go",
-     "startSec": 14.024,
-     "endSec": 14.164
-    },
-    {
-     "text": "back",
-     "startSec": 14.164,
-     "endSec": 14.364
+     "text": "want",
+     "startSec": 13.847,
+     "endSec": 14.007
     },
     {
      "text": "to",
-     "startSec": 14.364,
-     "endSec": 14.564
+     "startSec": 14.007,
+     "endSec": 14.147
+    },
+    {
+     "text": "go",
+     "startSec": 14.147,
+     "endSec": 14.287
+    },
+    {
+     "text": "back",
+     "startSec": 14.287,
+     "endSec": 14.507
+    },
+    {
+     "text": "to",
+     "startSec": 14.507,
+     "endSec": 14.687
     },
     {
      "text": "sleep",
-     "startSec": 14.564,
-     "endSec": 14.764
+     "startSec": 14.687,
+     "endSec": 14.907
     },
     {
      "text": "right",
-     "startSec": 14.764,
-     "endSec": 15.084
+     "startSec": 14.907,
+     "endSec": 15.207
     },
     {
      "text": "away.",
-     "startSec": 15.084,
-     "endSec": 15.344
+     "startSec": 15.207,
+     "endSec": 15.467
     }
    ],
    "linking": [
     {
-     "span": "wanna",
+     "span": "want to",
      "type": "reduction",
      "ipa": "/ˈwɑnə/",
      "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
@@ -353,92 +363,92 @@
   {
    "index": 3,
    "speaker": "narrator",
-   "startSec": 16.736,
-   "endSec": 20.838,
+   "startSec": 16.873,
+   "endSec": 20.975,
    "text": "At the station I just stood there and thought, what do you do now?",
    "translationJa": "駅に着いてからはただ立ちすくんで、「さあ、どうすればいいの?」と思いました。",
    "chunks": [
     {
      "text": "At the station I just stood there and thought,",
-     "startSec": 16.736,
-     "endSec": 18.836
+     "startSec": 16.873,
+     "endSec": 18.973
     },
     {
      "text": "what do you do now?",
-     "startSec": 19.156,
-     "endSec": 19.996
+     "startSec": 19.293,
+     "endSec": 20.133
     }
    ],
    "words": [
     {
      "text": "At",
-     "startSec": 16.736,
-     "endSec": 16.836
+     "startSec": 16.873,
+     "endSec": 16.973
     },
     {
      "text": "the",
-     "startSec": 16.836,
-     "endSec": 16.936
+     "startSec": 16.973,
+     "endSec": 17.073
     },
     {
      "text": "station",
-     "startSec": 16.936,
-     "endSec": 17.276
+     "startSec": 17.073,
+     "endSec": 17.413
     },
     {
      "text": "I",
-     "startSec": 17.276,
-     "endSec": 17.556
+     "startSec": 17.413,
+     "endSec": 17.693
     },
     {
      "text": "just",
-     "startSec": 17.556,
-     "endSec": 17.776
+     "startSec": 17.693,
+     "endSec": 17.913
     },
     {
      "text": "stood",
-     "startSec": 17.776,
-     "endSec": 18.136
+     "startSec": 17.913,
+     "endSec": 18.273
     },
     {
      "text": "there",
-     "startSec": 18.136,
-     "endSec": 18.376
+     "startSec": 18.273,
+     "endSec": 18.513
     },
     {
      "text": "and",
-     "startSec": 18.376,
-     "endSec": 18.556
+     "startSec": 18.513,
+     "endSec": 18.693
     },
     {
      "text": "thought,",
-     "startSec": 18.556,
-     "endSec": 18.836
+     "startSec": 18.693,
+     "endSec": 18.973
     },
     {
      "text": "what",
-     "startSec": 19.156,
-     "endSec": 19.356
+     "startSec": 19.293,
+     "endSec": 19.493
     },
     {
      "text": "do",
-     "startSec": 19.356,
-     "endSec": 19.496
+     "startSec": 19.493,
+     "endSec": 19.633
     },
     {
      "text": "you",
-     "startSec": 19.496,
-     "endSec": 19.596
+     "startSec": 19.633,
+     "endSec": 19.733
     },
     {
      "text": "do",
-     "startSec": 19.596,
-     "endSec": 19.736
+     "startSec": 19.733,
+     "endSec": 19.873
     },
     {
      "text": "now?",
-     "startSec": 19.736,
-     "endSec": 19.996
+     "startSec": 19.873,
+     "endSec": 20.133
     }
    ],
    "linking": [
@@ -453,197 +463,197 @@
   {
    "index": 4,
    "speaker": "narrator",
-   "startSec": 21.338,
-   "endSec": 25.939,
+   "startSec": 21.475,
+   "endSec": 26.076,
    "text": "A station worker noticed my confused face and came over to help.",
    "translationJa": "駅員さんが困った顔をした私に気づいて、助けに来てくれました。",
    "chunks": [
     {
      "text": "A station worker noticed my confused face",
-     "startSec": 21.338,
-     "endSec": 23.718
+     "startSec": 21.475,
+     "endSec": 23.855
     },
     {
      "text": "and came over to help.",
-     "startSec": 23.718,
-     "endSec": 25.078
+     "startSec": 23.855,
+     "endSec": 25.215
     }
    ],
    "words": [
     {
      "text": "A",
-     "startSec": 21.338,
-     "endSec": 21.398
+     "startSec": 21.475,
+     "endSec": 21.535
     },
     {
      "text": "station",
-     "startSec": 21.398,
-     "endSec": 21.698
+     "startSec": 21.535,
+     "endSec": 21.835
     },
     {
      "text": "worker",
-     "startSec": 21.698,
-     "endSec": 22.078
+     "startSec": 21.835,
+     "endSec": 22.215
     },
     {
      "text": "noticed",
-     "startSec": 22.078,
-     "endSec": 22.538
+     "startSec": 22.215,
+     "endSec": 22.675
     },
     {
      "text": "my",
-     "startSec": 22.538,
-     "endSec": 22.838
+     "startSec": 22.675,
+     "endSec": 22.975
     },
     {
      "text": "confused",
-     "startSec": 22.838,
-     "endSec": 23.138
+     "startSec": 22.975,
+     "endSec": 23.275
     },
     {
      "text": "face",
-     "startSec": 23.138,
-     "endSec": 23.718
+     "startSec": 23.275,
+     "endSec": 23.855
     },
     {
      "text": "and",
-     "startSec": 23.718,
-     "endSec": 24.138
+     "startSec": 23.855,
+     "endSec": 24.275
     },
     {
      "text": "came",
-     "startSec": 24.138,
-     "endSec": 24.318
+     "startSec": 24.275,
+     "endSec": 24.455
     },
     {
      "text": "over",
-     "startSec": 24.318,
-     "endSec": 24.658
+     "startSec": 24.455,
+     "endSec": 24.795
     },
     {
      "text": "to",
-     "startSec": 24.658,
-     "endSec": 24.818
+     "startSec": 24.795,
+     "endSec": 24.955
     },
     {
      "text": "help.",
-     "startSec": 24.818,
-     "endSec": 25.078
+     "startSec": 24.955,
+     "endSec": 25.215
     }
    ],
    "linking": [
     {
      "span": "noticed my",
      "type": "elision",
-     "ipa": "/ˈnoʊsɪs maɪ/",
-     "noteJa": "noticed の語尾の /t/ が /s/ と /m/ に挟まれて落ち、「ノウティスト マイ」ではなく「ノウシス マイ」のように聞こえます。"
+     "ipa": "/ˈnoʊtɪs maɪ/",
+     "noteJa": "noticed の語尾の /t/ が /s/ と /m/ に挟まれて落ち、「ノウティスト マイ」ではなく「ノウティス マイ」のように聞こえます。"
     }
    ]
   },
   {
    "index": 5,
    "speaker": "narrator",
-   "startSec": 26.439,
-   "endSec": 31.497,
+   "startSec": 26.576,
+   "endSec": 31.635,
    "text": "On the train, I sort of relaxed and watched the sea through the window for an hour.",
-   "translationJa": "電車の中では、なんとなく気が緩んで、1時間ほど窓から海を眺めていました。",
+   "translationJa": "電車の中では、なんとなく気がほぐれて、1時間ほど窓から海を眺めていました。",
    "chunks": [
     {
      "text": "On the train, I sort of relaxed",
-     "startSec": 26.439,
-     "endSec": 28.199
+     "startSec": 26.576,
+     "endSec": 28.336
     },
     {
      "text": "and watched the sea through the window for an hour.",
-     "startSec": 28.199,
-     "endSec": 30.619
+     "startSec": 28.336,
+     "endSec": 30.756
     }
    ],
    "words": [
     {
      "text": "On",
-     "startSec": 26.439,
-     "endSec": 26.579
+     "startSec": 26.576,
+     "endSec": 26.716
     },
     {
      "text": "the",
-     "startSec": 26.579,
-     "endSec": 26.679
+     "startSec": 26.716,
+     "endSec": 26.816
     },
     {
      "text": "train,",
-     "startSec": 26.679,
-     "endSec": 27.019
+     "startSec": 26.816,
+     "endSec": 27.156
     },
     {
      "text": "I",
-     "startSec": 27.339,
-     "endSec": 27.419
+     "startSec": 27.476,
+     "endSec": 27.556
     },
     {
      "text": "sort",
-     "startSec": 27.419,
-     "endSec": 27.679
+     "startSec": 27.556,
+     "endSec": 27.816
     },
     {
      "text": "of",
-     "startSec": 27.679,
-     "endSec": 27.819
+     "startSec": 27.816,
+     "endSec": 27.956
     },
     {
      "text": "relaxed",
-     "startSec": 27.819,
-     "endSec": 28.199
+     "startSec": 27.956,
+     "endSec": 28.336
     },
     {
      "text": "and",
-     "startSec": 28.199,
-     "endSec": 28.579
+     "startSec": 28.336,
+     "endSec": 28.716
     },
     {
      "text": "watched",
-     "startSec": 28.579,
-     "endSec": 28.799
+     "startSec": 28.716,
+     "endSec": 28.936
     },
     {
      "text": "the",
-     "startSec": 28.799,
-     "endSec": 29.079
+     "startSec": 28.936,
+     "endSec": 29.216
     },
     {
      "text": "sea",
-     "startSec": 29.079,
-     "endSec": 29.299
+     "startSec": 29.216,
+     "endSec": 29.436
     },
     {
      "text": "through",
-     "startSec": 29.299,
-     "endSec": 29.579
+     "startSec": 29.436,
+     "endSec": 29.716
     },
     {
      "text": "the",
-     "startSec": 29.579,
-     "endSec": 29.719
+     "startSec": 29.716,
+     "endSec": 29.856
     },
     {
      "text": "window",
-     "startSec": 29.719,
-     "endSec": 29.979
+     "startSec": 29.856,
+     "endSec": 30.116
     },
     {
      "text": "for",
-     "startSec": 29.979,
-     "endSec": 30.259
+     "startSec": 30.116,
+     "endSec": 30.396
     },
     {
      "text": "an",
-     "startSec": 30.259,
-     "endSec": 30.379
+     "startSec": 30.396,
+     "endSec": 30.516
     },
     {
      "text": "hour.",
-     "startSec": 30.379,
-     "endSec": 30.619
+     "startSec": 30.516,
+     "endSec": 30.756
     }
    ],
    "linking": [
@@ -658,107 +668,102 @@
   {
    "index": 6,
    "speaker": "narrator",
-   "startSec": 31.997,
-   "endSec": 37.103,
-   "text": "In the old town, I got out of the station and walked the wrong way with confidence.",
-   "translationJa": "古い町並みでは、駅を出て自信満々に反対の方向へ歩き出してしまいました。",
+   "startSec": 32.135,
+   "endSec": 36.915,
+   "text": "In the old town, I got out of the station and immediately walked the wrong way.",
+   "translationJa": "古い町並みでは、駅を出てすぐに反対の方向へ歩き出してしまいました。",
    "chunks": [
     {
      "text": "In the old town,",
-     "startSec": 31.997,
-     "endSec": 32.817
+     "startSec": 32.135,
+     "endSec": 32.955
     },
     {
-     "text": "I got out of the station and walked the wrong way with confidence.",
-     "startSec": 32.817,
-     "endSec": 36.037
+     "text": "I got out of the station and immediately walked the wrong way.",
+     "startSec": 33.255,
+     "endSec": 36.135
     }
    ],
    "words": [
     {
      "text": "In",
-     "startSec": 31.997,
-     "endSec": 32.117
+     "startSec": 32.135,
+     "endSec": 32.255
     },
     {
      "text": "the",
-     "startSec": 32.117,
-     "endSec": 32.217
+     "startSec": 32.255,
+     "endSec": 32.355
     },
     {
      "text": "old",
-     "startSec": 32.217,
-     "endSec": 32.417
+     "startSec": 32.355,
+     "endSec": 32.575
     },
     {
      "text": "town,",
-     "startSec": 32.417,
-     "endSec": 32.817
+     "startSec": 32.575,
+     "endSec": 32.955
     },
     {
      "text": "I",
-     "startSec": 32.817,
-     "endSec": 33.217
+     "startSec": 33.255,
+     "endSec": 33.355
     },
     {
      "text": "got",
-     "startSec": 33.217,
-     "endSec": 33.377
+     "startSec": 33.355,
+     "endSec": 33.515
     },
     {
      "text": "out",
-     "startSec": 33.377,
-     "endSec": 33.557
+     "startSec": 33.515,
+     "endSec": 33.695
     },
     {
      "text": "of",
-     "startSec": 33.557,
-     "endSec": 33.657
+     "startSec": 33.695,
+     "endSec": 33.795
     },
     {
      "text": "the",
-     "startSec": 33.657,
-     "endSec": 33.757
+     "startSec": 33.795,
+     "endSec": 33.895
     },
     {
      "text": "station",
-     "startSec": 33.757,
-     "endSec": 34.077
+     "startSec": 33.895,
+     "endSec": 34.215
     },
     {
      "text": "and",
-     "startSec": 34.077,
-     "endSec": 34.457
+     "startSec": 34.215,
+     "endSec": 34.535
+    },
+    {
+     "text": "immediately",
+     "startSec": 34.535,
+     "endSec": 34.935
     },
     {
      "text": "walked",
-     "startSec": 34.457,
-     "endSec": 34.697
+     "startSec": 34.935,
+     "endSec": 35.355
     },
     {
      "text": "the",
-     "startSec": 34.697,
-     "endSec": 34.897
+     "startSec": 35.355,
+     "endSec": 35.575
     },
     {
      "text": "wrong",
-     "startSec": 34.897,
-     "endSec": 35.117
+     "startSec": 35.575,
+     "endSec": 35.795
     },
     {
-     "text": "way",
-     "startSec": 35.117,
-     "endSec": 35.397
-    },
-    {
-     "text": "with",
-     "startSec": 35.397,
-     "endSec": 35.637
-    },
-    {
-     "text": "confidence.",
-     "startSec": 35.637,
-     "endSec": 36.037
+     "text": "way.",
+     "startSec": 35.795,
+     "endSec": 36.135
     }
    ],
    "linking": [
@@ -773,117 +778,117 @@
   {
    "index": 7,
    "speaker": "narrator",
-   "startSec": 37.603,
-   "endSec": 43.17,
-   "text": "A woman at a shop saw me. I thought, you gotta try, so I asked her the way.",
-   "translationJa": "店先にいた女性が私に気づきました。「ダメでもともとだ」と思い、道を聞いてみました。",
+   "startSec": 37.415,
+   "endSec": 43.289,
+   "text": "A shop owner saw me looking lost. I thought, you have got to try, and asked the way.",
+   "translationJa": "店の人が迷っている私に気づきました。「一度は試してみないと」と思い、道を聞きました。",
    "chunks": [
     {
-     "text": "A woman at a shop saw me.",
-     "startSec": 37.603,
-     "endSec": 39.103
+     "text": "A shop owner saw me looking lost.",
+     "startSec": 37.415,
+     "endSec": 39.195
     },
     {
-     "text": "I thought, you gotta try, so I asked her the way.",
-     "startSec": 39.483,
-     "endSec": 42.283
+     "text": "I thought, you have got to try, and asked the way.",
+     "startSec": 39.775,
+     "endSec": 42.435
     }
    ],
    "words": [
     {
      "text": "A",
-     "startSec": 37.603,
-     "endSec": 37.683
-    },
-    {
-     "text": "woman",
-     "startSec": 37.683,
-     "endSec": 37.983
-    },
-    {
-     "text": "at",
-     "startSec": 37.983,
-     "endSec": 38.163
-    },
-    {
-     "text": "a",
-     "startSec": 38.163,
-     "endSec": 38.243
+     "startSec": 37.415,
+     "endSec": 37.475
     },
     {
      "text": "shop",
-     "startSec": 38.243,
-     "endSec": 38.503
+     "startSec": 37.475,
+     "endSec": 37.715
+    },
+    {
+     "text": "owner",
+     "startSec": 37.715,
+     "endSec": 37.975
     },
     {
      "text": "saw",
-     "startSec": 38.503,
-     "endSec": 38.903
+     "startSec": 37.975,
+     "endSec": 38.355
     },
     {
-     "text": "me.",
-     "startSec": 38.903,
-     "endSec": 39.103
+     "text": "me",
+     "startSec": 38.355,
+     "endSec": 38.515
+    },
+    {
+     "text": "looking",
+     "startSec": 38.515,
+     "endSec": 38.795
+    },
+    {
+     "text": "lost.",
+     "startSec": 38.795,
+     "endSec": 39.195
     },
     {
      "text": "I",
-     "startSec": 39.483,
-     "endSec": 39.623
+     "startSec": 39.775,
+     "endSec": 39.895
     },
     {
      "text": "thought,",
-     "startSec": 39.623,
-     "endSec": 39.943
+     "startSec": 39.895,
+     "endSec": 40.195
     },
     {
      "text": "you",
-     "startSec": 40.183,
-     "endSec": 40.303
+     "startSec": 40.195,
+     "endSec": 40.555
     },
     {
-     "text": "gotta",
-     "startSec": 40.303,
-     "endSec": 40.503
+     "text": "have",
+     "startSec": 40.555,
+     "endSec": 40.695
+    },
+    {
+     "text": "got",
+     "startSec": 40.695,
+     "endSec": 40.855
+    },
+    {
+     "text": "to",
+     "startSec": 40.855,
+     "endSec": 41.035
     },
     {
      "text": "try,",
-     "startSec": 40.503,
-     "endSec": 40.943
+     "startSec": 41.035,
+     "endSec": 41.335
     },
     {
-     "text": "so",
-     "startSec": 41.243,
-     "endSec": 41.403
-    },
-    {
-     "text": "I",
-     "startSec": 41.403,
-     "endSec": 41.543
+     "text": "and",
+     "startSec": 41.335,
+     "endSec": 41.755
     },
     {
      "text": "asked",
-     "startSec": 41.543,
-     "endSec": 41.803
-    },
-    {
-     "text": "her",
-     "startSec": 41.803,
-     "endSec": 41.983
+     "startSec": 41.755,
+     "endSec": 41.975
     },
     {
      "text": "the",
-     "startSec": 41.983,
-     "endSec": 42.103
+     "startSec": 41.975,
+     "endSec": 42.235
     },
     {
      "text": "way.",
-     "startSec": 42.103,
-     "endSec": 42.283
+     "startSec": 42.235,
+     "endSec": 42.435
     }
    ],
    "linking": [
     {
-     "span": "gotta",
+     "span": "got to",
      "type": "reduction",
      "ipa": "/ˈɡɑɾə/",
      "noteJa": "got to が /ɡɑt tu/ から /ˈɡɑɾə/ に縮まり、「ガット トゥ」ではなく「ガラ」のように聞こえます。"
@@ -893,112 +898,102 @@
   {
    "index": 8,
    "speaker": "narrator",
-   "startSec": 43.67,
-   "endSec": 48.943,
-   "text": "She pointed down the street and said, \"Take a left at the church. You can't miss it.\"",
-   "translationJa": "彼女は通りの先を指さして、「教会のところを左です。絶対に分かりますよ」と言ってくれました。",
+   "startSec": 43.789,
+   "endSec": 48.778,
+   "text": "The owner pointed and said, \"Take a left at the church. You can't miss it.\"",
+   "translationJa": "その人は通りを指さして、「教会のところを左です。絶対に分かりますよ」と言ってくれました。",
    "chunks": [
     {
-     "text": "She pointed down the street and said,",
-     "startSec": 43.67,
-     "endSec": 45.37
+     "text": "The owner pointed and said,",
+     "startSec": 43.789,
+     "endSec": 45.189
     },
     {
      "text": "\"Take a left at the church.",
-     "startSec": 45.69,
-     "endSec": 46.67
+     "startSec": 45.509,
+     "endSec": 46.509
     },
     {
      "text": "You can't miss it.\"",
-     "startSec": 47.61,
-     "endSec": 48.67
+     "startSec": 47.209,
+     "endSec": 48.529
     }
    ],
    "words": [
     {
-     "text": "She",
-     "startSec": 43.67,
-     "endSec": 43.81
+     "text": "The",
+     "startSec": 43.789,
+     "endSec": 43.889
+    },
+    {
+     "text": "owner",
+     "startSec": 43.889,
+     "endSec": 44.109
     },
     {
      "text": "pointed",
-     "startSec": 43.81,
-     "endSec": 44.11
-    },
-    {
-     "text": "down",
-     "startSec": 44.11,
-     "endSec": 44.45
-    },
-    {
-     "text": "the",
-     "startSec": 44.45,
-     "endSec": 44.59
-    },
-    {
-     "text": "street",
-     "startSec": 44.59,
-     "endSec": 44.85
+     "startSec": 44.109,
+     "endSec": 44.549
     },
     {
      "text": "and",
-     "startSec": 44.85,
-     "endSec": 45.09
+     "startSec": 44.549,
+     "endSec": 44.889
     },
     {
      "text": "said,",
-     "startSec": 45.09,
-     "endSec": 45.37
+     "startSec": 44.889,
+     "endSec": 45.189
     },
     {
      "text": "\"Take",
-     "startSec": 45.69,
-     "endSec": 45.85
+     "startSec": 45.509,
+     "endSec": 45.649
     },
     {
      "text": "a",
-     "startSec": 45.85,
-     "endSec": 45.99
+     "startSec": 45.649,
+     "endSec": 45.789
     },
     {
      "text": "left",
-     "startSec": 45.99,
-     "endSec": 46.17
+     "startSec": 45.789,
+     "endSec": 45.969
     },
     {
      "text": "at",
-     "startSec": 46.17,
-     "endSec": 46.39
+     "startSec": 45.969,
+     "endSec": 46.209
     },
     {
      "text": "the",
-     "startSec": 46.39,
-     "endSec": 46.47
+     "startSec": 46.209,
+     "endSec": 46.309
     },
     {
      "text": "church.",
-     "startSec": 46.47,
-     "endSec": 46.67
+     "startSec": 46.309,
+     "endSec": 46.509
     },
     {
      "text": "You",
-     "startSec": 47.61,
-     "endSec": 47.83
+     "startSec": 47.209,
+     "endSec": 47.669
     },
     {
      "text": "can't",
-     "startSec": 47.83,
-     "endSec": 48.23
+     "startSec": 47.669,
+     "endSec": 48.069
     },
     {
      "text": "miss",
-     "startSec": 48.23,
-     "endSec": 48.39
+     "startSec": 48.069,
+     "endSec": 48.229
     },
     {
      "text": "it.\"",
-     "startSec": 48.39,
-     "endSec": 48.67
+     "startSec": 48.229,
+     "endSec": 48.529
     }
    ],
    "linking": [
@@ -1013,228 +1008,222 @@
   {
    "index": 9,
    "speaker": "narrator",
-   "startSec": 49.443,
-   "endSec": 55.364,
+   "startSec": 49.278,
+   "endSec": 55.2,
    "text": "I found a little cafe by the river and thought, why not? So I went in for lunch.",
    "translationJa": "川沿いに小さなカフェを見つけて、「せっかくだし」と入って、昼食を食べることにしました。",
    "chunks": [
     {
      "text": "I found a little cafe by the river and thought, why not?",
-     "startSec": 49.443,
-     "endSec": 52.643
+     "startSec": 49.278,
+     "endSec": 52.478
     },
     {
      "text": "So I went in for lunch.",
-     "startSec": 53.423,
-     "endSec": 54.743
+     "startSec": 53.258,
+     "endSec": 54.578
     }
    ],
    "words": [
     {
      "text": "I",
-     "startSec": 49.443,
-     "endSec": 49.523
+     "startSec": 49.278,
+     "endSec": 49.358
     },
     {
      "text": "found",
-     "startSec": 49.523,
-     "endSec": 49.783
+     "startSec": 49.358,
+     "endSec": 49.618
     },
     {
      "text": "a",
-     "startSec": 49.783,
-     "endSec": 49.963
+     "startSec": 49.618,
+     "endSec": 49.798
     },
     {
      "text": "little",
-     "startSec": 49.963,
-     "endSec": 50.163
+     "startSec": 49.798,
+     "endSec": 49.998
     },
     {
      "text": "cafe",
-     "startSec": 50.163,
-     "endSec": 50.483
+     "startSec": 49.998,
+     "endSec": 50.318
     },
     {
      "text": "by",
-     "startSec": 50.483,
-     "endSec": 50.883
+     "startSec": 50.318,
+     "endSec": 50.718
     },
     {
      "text": "the",
-     "startSec": 50.883,
-     "endSec": 51.023
+     "startSec": 50.718,
+     "endSec": 50.858
     },
     {
      "text": "river",
-     "startSec": 51.023,
-     "endSec": 51.243
+     "startSec": 50.858,
+     "endSec": 51.078
     },
     {
      "text": "and",
-     "startSec": 51.243,
-     "endSec": 51.563
+     "startSec": 51.078,
+     "endSec": 51.398
     },
     {
      "text": "thought,",
-     "startSec": 51.563,
-     "endSec": 51.863
+     "startSec": 51.398,
+     "endSec": 51.698
     },
     {
      "text": "why",
-     "startSec": 52.143,
-     "endSec": 52.383
+     "startSec": 51.978,
+     "endSec": 52.218
     },
     {
      "text": "not?",
-     "startSec": 52.383,
-     "endSec": 52.643
+     "startSec": 52.218,
+     "endSec": 52.478
     },
     {
      "text": "So",
-     "startSec": 53.423,
-     "endSec": 53.683
+     "startSec": 53.258,
+     "endSec": 53.518
     },
     {
      "text": "I",
-     "startSec": 53.683,
-     "endSec": 53.883
+     "startSec": 53.518,
+     "endSec": 53.718
     },
     {
      "text": "went",
-     "startSec": 53.883,
-     "endSec": 54.103
+     "startSec": 53.718,
+     "endSec": 53.938
     },
     {
      "text": "in",
-     "startSec": 54.103,
-     "endSec": 54.283
+     "startSec": 53.938,
+     "endSec": 54.118
     },
     {
      "text": "for",
-     "startSec": 54.283,
-     "endSec": 54.463
+     "startSec": 54.118,
+     "endSec": 54.298
     },
     {
      "text": "lunch.",
-     "startSec": 54.463,
-     "endSec": 54.743
+     "startSec": 54.298,
+     "endSec": 54.578
     }
    ],
    "linking": [
     {
-     "span": "cafe by",
-     "type": "linking",
-     "ipa": "/kæˈfeɪ‿baɪ/",
-     "noteJa": "cafe の母音と by がつながって一息で聞こえ、「カフェ バイ」が「カフェバイ」のようになります。"
-    },
-    {
-     "span": "So I",
-     "type": "intrusion",
-     "ipa": "/soʊ‿w‿aɪ/",
-     "noteJa": "So の母音 /oʊ/ の後ろに /w/ が挟まって I につながり、「ソー アイ」ではなく「ソウワイ」のように聞こえます。"
+     "span": "went in",
+     "type": "flapping",
+     "ipa": "/wɛn‿ɾ‿ɪn/",
+     "noteJa": "went の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「ウェント イン」ではなく「ウェリン」のように聞こえます。"
     }
    ]
   },
   {
    "index": 10,
    "speaker": "narrator",
-   "startSec": 55.864,
-   "endSec": 61.89,
+   "startSec": 55.7,
+   "endSec": 61.725,
    "text": "Eating alone felt strange at first, but nobody stared at me, and I started to relax.",
-   "translationJa": "一人で食べるのは最初は変な感じでしたが、誰も私を見ないので、だんだん落ち着いてきました。",
+   "translationJa": "一人で食べるのは最初は変な感じでしたが、誰もじろじろ見てこないので、だんだん落ち着いてきました。",
    "chunks": [
     {
      "text": "Eating alone felt strange at first,",
-     "startSec": 55.864,
-     "endSec": 57.804
+     "startSec": 55.7,
+     "endSec": 57.64
     },
     {
      "text": "but nobody stared at me, and I started to relax.",
-     "startSec": 58.204,
-     "endSec": 60.844
+     "startSec": 58.04,
+     "endSec": 60.68
     }
    ],
    "words": [
     {
      "text": "Eating",
-     "startSec": 55.864,
-     "endSec": 56.044
+     "startSec": 55.7,
+     "endSec": 55.88
     },
     {
      "text": "alone",
-     "startSec": 56.044,
-     "endSec": 56.364
+     "startSec": 55.88,
+     "endSec": 56.2
     },
     {
      "text": "felt",
-     "startSec": 56.364,
-     "endSec": 56.784
+     "startSec": 56.2,
+     "endSec": 56.62
     },
     {
      "text": "strange",
-     "startSec": 56.784,
-     "endSec": 57.224
+     "startSec": 56.62,
+     "endSec": 57.06
     },
     {
      "text": "at",
-     "startSec": 57.224,
-     "endSec": 57.504
+     "startSec": 57.06,
+     "endSec": 57.34
     },
     {
      "text": "first,",
-     "startSec": 57.504,
-     "endSec": 57.804
+     "startSec": 57.34,
+     "endSec": 57.64
     },
     {
      "text": "but",
-     "startSec": 58.204,
-     "endSec": 58.324
+     "startSec": 58.04,
+     "endSec": 58.16
     },
     {
      "text": "nobody",
-     "startSec": 58.324,
-     "endSec": 58.544
+     "startSec": 58.16,
+     "endSec": 58.38
     },
     {
      "text": "stared",
-     "startSec": 58.544,
-     "endSec": 58.984
+     "startSec": 58.38,
+     "endSec": 58.82
     },
     {
      "text": "at",
-     "startSec": 58.984,
-     "endSec": 59.204
+     "startSec": 58.82,
+     "endSec": 59.04
     },
     {
      "text": "me,",
-     "startSec": 59.204,
-     "endSec": 59.444
+     "startSec": 59.04,
+     "endSec": 59.28
     },
     {
      "text": "and",
-     "startSec": 59.724,
-     "endSec": 59.844
+     "startSec": 59.56,
+     "endSec": 59.68
     },
     {
      "text": "I",
-     "startSec": 59.844,
-     "endSec": 59.964
+     "startSec": 59.68,
+     "endSec": 59.8
     },
     {
      "text": "started",
-     "startSec": 59.964,
-     "endSec": 60.264
+     "startSec": 59.8,
+     "endSec": 60.1
     },
     {
      "text": "to",
-     "startSec": 60.264,
-     "endSec": 60.504
+     "startSec": 60.1,
+     "endSec": 60.34
     },
     {
      "text": "relax.",
-     "startSec": 60.504,
-     "endSec": 60.844
+     "startSec": 60.34,
+     "endSec": 60.68
     }
    ],
    "linking": [
@@ -1242,119 +1231,124 @@
      "span": "stared at",
      "type": "linking",
      "ipa": "/stɛrd‿æt/",
-     "noteJa": "stared の語尾の /d/ が at の母音につながって、「ステアード アット」が「スターダット」のように一息で聞こえます。"
+     "noteJa": "stared の語尾の /d/ が at の母音につながって、「ステアード アット」が「ステアーダット」のように一息で聞こえます。"
     }
    ]
   },
   {
    "index": 11,
    "speaker": "narrator",
-   "startSec": 62.39,
-   "endSec": 67.697,
-   "text": "On the way back, I felt proud. I did it, and now I wanna plan another trip.",
+   "startSec": 62.225,
+   "endSec": 67.855,
+   "text": "On the way back, I felt proud. I did it, and now I want to plan another trip.",
    "translationJa": "帰り道、誇らしい気持ちになりました。やり遂げたので、次はまた自分で旅を計画したいと思っています。",
    "chunks": [
     {
      "text": "On the way back, I felt proud.",
-     "startSec": 62.39,
-     "endSec": 64.21
+     "startSec": 62.225,
+     "endSec": 63.925
     },
     {
-     "text": "I did it, and now I wanna plan another trip.",
-     "startSec": 64.75,
-     "endSec": 67.13
+     "text": "I did it, and now I want to plan another trip.",
+     "startSec": 63.925,
+     "endSec": 66.985
     }
    ],
    "words": [
     {
      "text": "On",
-     "startSec": 62.39,
-     "endSec": 62.51
+     "startSec": 62.225,
+     "endSec": 62.345
     },
     {
      "text": "the",
-     "startSec": 62.51,
-     "endSec": 62.63
+     "startSec": 62.345,
+     "endSec": 62.465
     },
     {
      "text": "way",
-     "startSec": 62.63,
-     "endSec": 62.81
+     "startSec": 62.465,
+     "endSec": 62.645
     },
     {
      "text": "back,",
-     "startSec": 62.81,
-     "endSec": 63.19
+     "startSec": 62.645,
+     "endSec": 63.005
     },
     {
      "text": "I",
-     "startSec": 63.47,
-     "endSec": 63.57
+     "startSec": 63.285,
+     "endSec": 63.405
     },
     {
      "text": "felt",
-     "startSec": 63.57,
-     "endSec": 63.79
+     "startSec": 63.405,
+     "endSec": 63.625
     },
     {
      "text": "proud.",
-     "startSec": 63.79,
-     "endSec": 64.21
+     "startSec": 63.625,
+     "endSec": 63.925
     },
     {
      "text": "I",
-     "startSec": 64.75,
-     "endSec": 64.85
+     "startSec": 63.925,
+     "endSec": 64.685
     },
     {
      "text": "did",
-     "startSec": 64.85,
-     "endSec": 65.05
+     "startSec": 64.685,
+     "endSec": 64.885
     },
     {
      "text": "it,",
-     "startSec": 65.05,
-     "endSec": 65.29
+     "startSec": 64.885,
+     "endSec": 65.105
     },
     {
      "text": "and",
-     "startSec": 65.49,
-     "endSec": 65.59
+     "startSec": 65.305,
+     "endSec": 65.405
     },
     {
      "text": "now",
-     "startSec": 65.59,
-     "endSec": 65.81
+     "startSec": 65.405,
+     "endSec": 65.645
     },
     {
      "text": "I",
-     "startSec": 65.81,
-     "endSec": 66.01
+     "startSec": 65.645,
+     "endSec": 65.805
     },
     {
-     "text": "wanna",
-     "startSec": 66.01,
-     "endSec": 66.29
+     "text": "want",
+     "startSec": 65.805,
+     "endSec": 65.985
+    },
+    {
+     "text": "to",
+     "startSec": 65.985,
+     "endSec": 66.125
     },
     {
      "text": "plan",
-     "startSec": 66.29,
-     "endSec": 66.49
+     "startSec": 66.125,
+     "endSec": 66.305
     },
     {
      "text": "another",
-     "startSec": 66.49,
-     "endSec": 66.83
+     "startSec": 66.305,
+     "endSec": 66.625
     },
     {
      "text": "trip.",
-     "startSec": 66.83,
-     "endSec": 67.13
+     "startSec": 66.625,
+     "endSec": 66.985
     }
    ],
    "linking": [
     {
-     "span": "wanna",
+     "span": "want to",
      "type": "reduction",
      "ipa": "/ˈwɑnə/",
      "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"

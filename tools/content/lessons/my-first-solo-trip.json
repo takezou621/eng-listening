@@ -30,10 +30,10 @@
     {
       "index": 2,
       "speaker": "narrator",
-      "text": "My friends kept telling me I was gonna love it, but I didn't believe them.",
+      "text": "My friends kept telling me I was going to love it, but I didn't believe them.",
       "translationJa": "友達は「絶対気に入るよ」と言い続けてくれましたが、私は信じていませんでした。",
       "chunks": [
-        "My friends kept telling me I was gonna love it,",
+        "My friends kept telling me I was going to love it,",
         "but I didn't believe them."
       ],
       "linking": [
@@ -44,7 +44,7 @@
           "noteJa": "kept の語尾の /t/ が次の /t/ と重なって落ち、「ケプト テリング」ではなく「ケップ テリング」のように短く聞こえます。"
         },
         {
-          "span": "gonna",
+          "span": "going to",
           "type": "reduction",
           "ipa": "/ˈɡənə/",
           "noteJa": "going to が /ˈɡoʊɪŋ tu/ から /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
@@ -54,15 +54,15 @@
     {
       "index": 3,
       "speaker": "narrator",
-      "text": "I woke up before six, which made me wanna go back to sleep right away.",
-      "translationJa": "6時前に目が覚めましたが、そのせいで今すぐまた眠りたくなりました。",
+      "text": "I woke up before six, which made me want to go back to sleep right away.",
+      "translationJa": "6時前に目が覚めましたが、そのせいですぐにまた眠くなりました。",
       "chunks": [
         "I woke up before six,",
-        "which made me wanna go back to sleep right away."
+        "which made me want to go back to sleep right away."
       ],
       "linking": [
         {
-          "span": "wanna",
+          "span": "want to",
           "type": "reduction",
           "ipa": "/ˈwɑnə/",
           "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
@@ -100,8 +100,8 @@
         {
           "span": "noticed my",
           "type": "elision",
-          "ipa": "/ˈnoʊsɪs maɪ/",
-          "noteJa": "noticed の語尾の /t/ が /s/ と /m/ に挟まれて落ち、「ノウティスト マイ」ではなく「ノウシス マイ」のように聞こえます。"
+          "ipa": "/ˈnoʊtɪs maɪ/",
+          "noteJa": "noticed の語尾の /t/ が /s/ と /m/ に挟まれて落ち、「ノウティスト マイ」ではなく「ノウティス マイ」のように聞こえます。"
         }
       ]
     },
@@ -109,7 +109,7 @@
       "index": 6,
       "speaker": "narrator",
       "text": "On the train, I sort of relaxed and watched the sea through the window for an hour.",
-      "translationJa": "電車の中では、なんとなく気が緩んで、1時間ほど窓から海を眺めていました。",
+      "translationJa": "電車の中では、なんとなく気がほぐれて、1時間ほど窓から海を眺めていました。",
       "chunks": [
         "On the train, I sort of relaxed",
         "and watched the sea through the window for an hour."
@@ -126,11 +126,11 @@
     {
       "index": 7,
       "speaker": "narrator",
-      "text": "In the old town, I got out of the station and walked the wrong way with confidence.",
-      "translationJa": "古い町並みでは、駅を出て自信満々に反対の方向へ歩き出してしまいました。",
+      "text": "In the old town, I got out of the station and immediately walked the wrong way.",
+      "translationJa": "古い町並みでは、駅を出てすぐに反対の方向へ歩き出してしまいました。",
       "chunks": [
         "In the old town,",
-        "I got out of the station and walked the wrong way with confidence."
+        "I got out of the station and immediately walked the wrong way."
       ],
       "linking": [
         {
@@ -144,15 +144,15 @@
     {
       "index": 8,
       "speaker": "narrator",
-      "text": "A woman at a shop saw me. I thought, you gotta try, so I asked her the way.",
-      "translationJa": "店先にいた女性が私に気づきました。「ダメでもともとだ」と思い、道を聞いてみました。",
+      "text": "A shop owner saw me looking lost. I thought, you have got to try, and asked the way.",
+      "translationJa": "店の人が迷っている私に気づきました。「一度は試してみないと」と思い、道を聞きました。",
       "chunks": [
-        "A woman at a shop saw me.",
-        "I thought, you gotta try, so I asked her the way."
+        "A shop owner saw me looking lost.",
+        "I thought, you have got to try, and asked the way."
       ],
       "linking": [
         {
-          "span": "gotta",
+          "span": "got to",
           "type": "reduction",
           "ipa": "/ˈɡɑɾə/",
           "noteJa": "got to が /ɡɑt tu/ から /ˈɡɑɾə/ に縮まり、「ガット トゥ」ではなく「ガラ」のように聞こえます。"
@@ -162,10 +162,10 @@
     {
       "index": 9,
       "speaker": "narrator",
-      "text": "She pointed down the street and said, \"Take a left at the church. You can't miss it.\"",
-      "translationJa": "彼女は通りの先を指さして、「教会のところを左です。絶対に分かりますよ」と言ってくれました。",
+      "text": "The owner pointed and said, \"Take a left at the church. You can't miss it.\"",
+      "translationJa": "その人は通りを指さして、「教会のところを左です。絶対に分かりますよ」と言ってくれました。",
       "chunks": [
-        "She pointed down the street and said,",
+        "The owner pointed and said,",
         "\"Take a left at the church.",
         "You can't miss it.\""
       ],
@@ -189,16 +189,10 @@
       ],
       "linking": [
         {
-          "span": "cafe by",
-          "type": "linking",
-          "ipa": "/kæˈfeɪ‿baɪ/",
-          "noteJa": "cafe の母音と by がつながって一息で聞こえ、「カフェ バイ」が「カフェバイ」のようになります。"
-        },
-        {
-          "span": "So I",
-          "type": "intrusion",
-          "ipa": "/soʊ‿w‿aɪ/",
-          "noteJa": "So の母音 /oʊ/ の後ろに /w/ が挟まって I につながり、「ソー アイ」ではなく「ソウワイ」のように聞こえます。"
+          "span": "went in",
+          "type": "flapping",
+          "ipa": "/wɛn‿ɾ‿ɪn/",
+          "noteJa": "went の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「ウェント イン」ではなく「ウェリン」のように聞こえます。"
         }
       ]
     },
@@ -206,7 +200,7 @@
       "index": 11,
       "speaker": "narrator",
       "text": "Eating alone felt strange at first, but nobody stared at me, and I started to relax.",
-      "translationJa": "一人で食べるのは最初は変な感じでしたが、誰も私を見ないので、だんだん落ち着いてきました。",
+      "translationJa": "一人で食べるのは最初は変な感じでしたが、誰もじろじろ見てこないので、だんだん落ち着いてきました。",
       "chunks": [
         "Eating alone felt strange at first,",
         "but nobody stared at me, and I started to relax."
@@ -216,22 +210,22 @@
           "span": "stared at",
           "type": "linking",
           "ipa": "/stɛrd‿æt/",
-          "noteJa": "stared の語尾の /d/ が at の母音につながって、「ステアード アット」が「スターダット」のように一息で聞こえます。"
+          "noteJa": "stared の語尾の /d/ が at の母音につながって、「ステアード アット」が「ステアーダット」のように一息で聞こえます。"
         }
       ]
     },
     {
       "index": 12,
       "speaker": "narrator",
-      "text": "On the way back, I felt proud. I did it, and now I wanna plan another trip.",
+      "text": "On the way back, I felt proud. I did it, and now I want to plan another trip.",
       "translationJa": "帰り道、誇らしい気持ちになりました。やり遂げたので、次はまた自分で旅を計画したいと思っています。",
       "chunks": [
         "On the way back, I felt proud.",
-        "I did it, and now I wanna plan another trip."
+        "I did it, and now I want to plan another trip."
       ],
       "linking": [
         {
-          "span": "wanna",
+          "span": "want to",
           "type": "reduction",
           "ipa": "/ˈwɑnə/",
           "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
