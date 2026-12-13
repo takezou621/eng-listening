@@ -6,7 +6,7 @@
  "level": "beginner",
  "category": "bus-stop",
  "audio": "audio.m4a",
- "durationSec": 52.636,
+ "durationSec": 53.136,
  "speakerNames": {
   "female": "Yuki",
   "male": "Tom"
@@ -18,7 +18,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-13T00:07:46Z",
+ "generatedAtUtc": "2026-12-13T00:15:12Z",
  "sentences": [
   {
    "index": 0,
@@ -596,8 +596,8 @@
    "index": 6,
    "speaker": "female",
    "startSec": 26.556,
-   "endSec": 29.983,
-   "text": "Got it. How long does it take to get to the last stop?",
+   "endSec": 30.483,
+   "text": "Got it. About how long does it take to get to the old town?",
    "translationJa": "わかりました。終点までどのくらいかかりますか？",
    "chunks": [
     {
@@ -606,287 +606,292 @@
      "endSec": 26.976
     },
     {
-     "text": "How long does it take to get to the last stop?",
-     "startSec": 27.296,
-     "endSec": 29.416
+     "text": "About how long does it take to get to the old town?",
+     "startSec": 27.276,
+     "endSec": 29.556
     }
    ],
    "words": [
     {
      "text": "Got",
      "startSec": 26.556,
-     "endSec": 26.796
+     "endSec": 26.776
     },
     {
      "text": "it.",
-     "startSec": 26.796,
+     "startSec": 26.776,
      "endSec": 26.976
     },
     {
-     "text": "How",
-     "startSec": 27.296,
+     "text": "About",
+     "startSec": 27.276,
      "endSec": 27.516
     },
     {
-     "text": "long",
+     "text": "how",
      "startSec": 27.516,
-     "endSec": 27.736
+     "endSec": 27.756
+    },
+    {
+     "text": "long",
+     "startSec": 27.756,
+     "endSec": 27.976
     },
     {
      "text": "does",
-     "startSec": 27.736,
-     "endSec": 27.956
+     "startSec": 27.976,
+     "endSec": 28.216
     },
     {
      "text": "it",
-     "startSec": 27.956,
-     "endSec": 28.076
+     "startSec": 28.216,
+     "endSec": 28.336
     },
     {
      "text": "take",
-     "startSec": 28.076,
-     "endSec": 28.256
+     "startSec": 28.336,
+     "endSec": 28.536
     },
     {
      "text": "to",
-     "startSec": 28.256,
-     "endSec": 28.436
+     "startSec": 28.536,
+     "endSec": 28.696
     },
     {
      "text": "get",
-     "startSec": 28.436,
-     "endSec": 28.576
+     "startSec": 28.696,
+     "endSec": 28.856
     },
     {
      "text": "to",
-     "startSec": 28.576,
-     "endSec": 28.716
-    },
-    {
-     "text": "the",
-     "startSec": 28.716,
-     "endSec": 28.816
-    },
-    {
-     "text": "last",
-     "startSec": 28.816,
+     "startSec": 28.856,
      "endSec": 28.996
     },
     {
-     "text": "stop?",
+     "text": "the",
      "startSec": 28.996,
-     "endSec": 29.416
+     "endSec": 29.076
+    },
+    {
+     "text": "old",
+     "startSec": 29.076,
+     "endSec": 29.256
+    },
+    {
+     "text": "town?",
+     "startSec": 29.256,
+     "endSec": 29.556
     }
    ],
    "linking": [
     {
-     "span": "last stop?",
+     "span": "old town?",
      "type": "elision",
-     "ipa": "/læs stɑp/",
-     "noteJa": "last の語尾の /t/ が、次の stop の /s/ の前で落ちて、「ラスト ストップ」ではなく「ラス ストップ」のように聞こえます。"
+     "ipa": "/oʊl taʊn/",
+     "noteJa": "old の語尾の /d/ が、次の town の /t/ と重なるため落ちて、「オールド タウン」ではなく「オール タウン」のように聞こえます。"
     }
    ]
   },
   {
    "index": 7,
    "speaker": "male",
-   "startSec": 30.483,
-   "endSec": 36.774,
+   "startSec": 30.983,
+   "endSec": 37.273,
    "text": "About fifteen minutes. The old town is the last stop, but most people get off at the central station.",
    "translationJa": "15分くらいです。旧市街が終点ですが、ほとんどの人はセントラル駅で降りますよ。",
    "chunks": [
     {
      "text": "About fifteen minutes.",
-     "startSec": 30.483,
-     "endSec": 31.523
+     "startSec": 30.983,
+     "endSec": 32.023
     },
     {
      "text": "The old town is the last stop,",
-     "startSec": 31.943,
-     "endSec": 33.583
+     "startSec": 32.443,
+     "endSec": 34.083
     },
     {
      "text": "but most people get off at the central station.",
-     "startSec": 33.863,
-     "endSec": 35.783
+     "startSec": 34.363,
+     "endSec": 36.283
     }
    ],
    "words": [
     {
      "text": "About",
-     "startSec": 30.483,
-     "endSec": 30.683
+     "startSec": 30.983,
+     "endSec": 31.183
     },
     {
      "text": "fifteen",
-     "startSec": 30.683,
-     "endSec": 31.123
+     "startSec": 31.183,
+     "endSec": 31.623
     },
     {
      "text": "minutes.",
-     "startSec": 31.123,
-     "endSec": 31.523
+     "startSec": 31.623,
+     "endSec": 32.023
     },
     {
      "text": "The",
-     "startSec": 31.943,
-     "endSec": 32.103
+     "startSec": 32.443,
+     "endSec": 32.603
     },
     {
      "text": "old",
-     "startSec": 32.103,
-     "endSec": 32.263
+     "startSec": 32.603,
+     "endSec": 32.763
     },
     {
      "text": "town",
-     "startSec": 32.263,
-     "endSec": 32.543
+     "startSec": 32.763,
+     "endSec": 33.043
     },
     {
      "text": "is",
-     "startSec": 32.543,
-     "endSec": 32.783
+     "startSec": 33.043,
+     "endSec": 33.283
     },
     {
      "text": "the",
-     "startSec": 32.783,
-     "endSec": 32.923
+     "startSec": 33.283,
+     "endSec": 33.423
     },
     {
      "text": "last",
-     "startSec": 32.923,
-     "endSec": 33.123
+     "startSec": 33.423,
+     "endSec": 33.623
     },
     {
      "text": "stop,",
-     "startSec": 33.123,
-     "endSec": 33.583
+     "startSec": 33.623,
+     "endSec": 34.083
     },
     {
      "text": "but",
-     "startSec": 33.863,
-     "endSec": 33.963
+     "startSec": 34.363,
+     "endSec": 34.463
     },
     {
      "text": "most",
-     "startSec": 33.963,
-     "endSec": 34.163
+     "startSec": 34.463,
+     "endSec": 34.663
     },
     {
      "text": "people",
-     "startSec": 34.163,
-     "endSec": 34.443
+     "startSec": 34.663,
+     "endSec": 34.943
     },
     {
      "text": "get",
-     "startSec": 34.443,
-     "endSec": 34.743
+     "startSec": 34.943,
+     "endSec": 35.243
     },
     {
      "text": "off",
-     "startSec": 34.743,
-     "endSec": 34.923
+     "startSec": 35.243,
+     "endSec": 35.423
     },
     {
      "text": "at",
-     "startSec": 34.923,
-     "endSec": 35.043
+     "startSec": 35.423,
+     "endSec": 35.543
     },
     {
      "text": "the",
-     "startSec": 35.043,
-     "endSec": 35.123
+     "startSec": 35.543,
+     "endSec": 35.623
     },
     {
      "text": "central",
-     "startSec": 35.123,
-     "endSec": 35.383
+     "startSec": 35.623,
+     "endSec": 35.883
     },
     {
      "text": "station.",
-     "startSec": 35.383,
-     "endSec": 35.783
+     "startSec": 35.883,
+     "endSec": 36.283
     }
    ],
    "linking": [
+    {
+     "span": "last stop,",
+     "type": "elision",
+     "ipa": "/læs stɑp/",
+     "noteJa": "last の語尾の /t/ が、次の stop の /s/ の前で落ちて、「ラスト ストップ」ではなく「ラス ストップ」のように聞こえます。"
+    },
     {
      "span": "most people",
      "type": "elision",
      "ipa": "/moʊs ˈpiːpəl/",
      "noteJa": "most の語尾の /t/ が、次の people の /p/ の前で落ちて、「モースト ピープル」ではなく「モウス ピープル」のように聞こえます。"
-    },
-    {
-     "span": "off at",
-     "type": "linking",
-     "ipa": "/ɔːf‿ət/",
-     "noteJa": "get off の最後の /f/ が at の母音につながって、「オフ アット」ではなく「オファット」のように続けて聞こえます。"
     }
    ]
   },
   {
    "index": 8,
    "speaker": "female",
-   "startSec": 37.274,
-   "endSec": 40.309,
+   "startSec": 37.773,
+   "endSec": 40.809,
    "text": "Thanks. I hope I didn't just miss the bus.",
    "translationJa": "ありがとうございます。ちょうどバスを逃したところじゃないといいんですが。",
    "chunks": [
     {
      "text": "Thanks.",
-     "startSec": 37.274,
-     "endSec": 37.534
+     "startSec": 37.773,
+     "endSec": 38.033
     },
     {
      "text": "I hope I didn't just miss the bus.",
-     "startSec": 38.034,
-     "endSec": 39.634
+     "startSec": 38.533,
+     "endSec": 40.133
     }
    ],
    "words": [
     {
      "text": "Thanks.",
-     "startSec": 37.274,
-     "endSec": 37.534
+     "startSec": 37.773,
+     "endSec": 38.033
     },
     {
      "text": "I",
-     "startSec": 38.034,
-     "endSec": 38.214
+     "startSec": 38.533,
+     "endSec": 38.713
     },
     {
      "text": "hope",
-     "startSec": 38.214,
-     "endSec": 38.414
+     "startSec": 38.713,
+     "endSec": 38.913
     },
     {
      "text": "I",
-     "startSec": 38.414,
-     "endSec": 38.574
+     "startSec": 38.913,
+     "endSec": 39.073
     },
     {
      "text": "didn't",
-     "startSec": 38.574,
-     "endSec": 38.854
+     "startSec": 39.073,
+     "endSec": 39.353
     },
     {
      "text": "just",
-     "startSec": 38.854,
-     "endSec": 39.014
+     "startSec": 39.353,
+     "endSec": 39.513
     },
     {
      "text": "miss",
-     "startSec": 39.014,
-     "endSec": 39.274
+     "startSec": 39.513,
+     "endSec": 39.773
     },
     {
      "text": "the",
-     "startSec": 39.274,
-     "endSec": 39.454
+     "startSec": 39.773,
+     "endSec": 39.953
     },
     {
      "text": "bus.",
-     "startSec": 39.454,
-     "endSec": 39.634
+     "startSec": 39.953,
+     "endSec": 40.133
     }
    ],
    "linking": [
@@ -901,92 +906,92 @@
   {
    "index": 9,
    "speaker": "male",
-   "startSec": 40.809,
-   "endSec": 45.066,
+   "startSec": 41.309,
+   "endSec": 45.566,
    "text": "No, a bus comes every ten minutes. Here it is now. Hurry up!",
    "translationJa": "いいえ、バスは10分おきに来ますよ。ほら、今来ました。急いで！",
    "chunks": [
     {
      "text": "No, a bus comes every ten minutes.",
-     "startSec": 40.809,
-     "endSec": 42.709
+     "startSec": 41.309,
+     "endSec": 43.209
     },
     {
      "text": "Here it is now.",
-     "startSec": 43.229,
-     "endSec": 43.929
+     "startSec": 43.729,
+     "endSec": 44.429
     },
     {
      "text": "Hurry up!",
-     "startSec": 44.329,
-     "endSec": 44.729
+     "startSec": 44.829,
+     "endSec": 45.229
     }
    ],
    "words": [
     {
      "text": "No,",
-     "startSec": 40.809,
-     "endSec": 41.029
+     "startSec": 41.309,
+     "endSec": 41.529
     },
     {
      "text": "a",
-     "startSec": 41.029,
-     "endSec": 41.409
+     "startSec": 41.529,
+     "endSec": 41.909
     },
     {
      "text": "bus",
-     "startSec": 41.409,
-     "endSec": 41.609
+     "startSec": 41.909,
+     "endSec": 42.109
     },
     {
      "text": "comes",
-     "startSec": 41.609,
-     "endSec": 41.889
+     "startSec": 42.109,
+     "endSec": 42.389
     },
     {
      "text": "every",
-     "startSec": 41.889,
-     "endSec": 42.149
+     "startSec": 42.389,
+     "endSec": 42.649
     },
     {
      "text": "ten",
-     "startSec": 42.149,
-     "endSec": 42.429
+     "startSec": 42.649,
+     "endSec": 42.929
     },
     {
      "text": "minutes.",
-     "startSec": 42.429,
-     "endSec": 42.709
+     "startSec": 42.929,
+     "endSec": 43.209
     },
     {
      "text": "Here",
-     "startSec": 43.229,
-     "endSec": 43.429
-    },
-    {
-     "text": "it",
-     "startSec": 43.429,
-     "endSec": 43.569
-    },
-    {
-     "text": "is",
-     "startSec": 43.569,
-     "endSec": 43.649
-    },
-    {
-     "text": "now.",
-     "startSec": 43.649,
+     "startSec": 43.729,
      "endSec": 43.929
     },
     {
+     "text": "it",
+     "startSec": 43.929,
+     "endSec": 44.069
+    },
+    {
+     "text": "is",
+     "startSec": 44.069,
+     "endSec": 44.149
+    },
+    {
+     "text": "now.",
+     "startSec": 44.149,
+     "endSec": 44.429
+    },
+    {
      "text": "Hurry",
-     "startSec": 44.329,
-     "endSec": 44.529
+     "startSec": 44.829,
+     "endSec": 45.029
     },
     {
      "text": "up!",
-     "startSec": 44.529,
-     "endSec": 44.729
+     "startSec": 45.029,
+     "endSec": 45.229
     }
    ],
    "linking": [
@@ -1001,82 +1006,82 @@
   {
    "index": 10,
    "speaker": "female",
-   "startSec": 45.566,
-   "endSec": 49.288,
+   "startSec": 46.066,
+   "endSec": 49.788,
    "text": "Thank you so much. This is exactly what I needed to know.",
    "translationJa": "本当にありがとうございます。知りたかったことがすべてわかりました。",
    "chunks": [
     {
      "text": "Thank you so much.",
-     "startSec": 45.566,
-     "endSec": 46.546
+     "startSec": 46.066,
+     "endSec": 47.046
     },
     {
      "text": "This is exactly what I needed to know.",
-     "startSec": 46.966,
-     "endSec": 48.766
+     "startSec": 47.466,
+     "endSec": 49.266
     }
    ],
    "words": [
     {
      "text": "Thank",
-     "startSec": 45.566,
-     "endSec": 45.746
+     "startSec": 46.066,
+     "endSec": 46.246
     },
     {
      "text": "you",
-     "startSec": 45.746,
-     "endSec": 45.966
+     "startSec": 46.246,
+     "endSec": 46.466
     },
     {
      "text": "so",
-     "startSec": 45.966,
-     "endSec": 46.186
+     "startSec": 46.466,
+     "endSec": 46.686
     },
     {
      "text": "much.",
-     "startSec": 46.186,
-     "endSec": 46.546
+     "startSec": 46.686,
+     "endSec": 47.046
     },
     {
      "text": "This",
-     "startSec": 46.966,
-     "endSec": 47.126
-    },
-    {
-     "text": "is",
-     "startSec": 47.126,
-     "endSec": 47.266
-    },
-    {
-     "text": "exactly",
-     "startSec": 47.266,
+     "startSec": 47.466,
      "endSec": 47.626
     },
     {
-     "text": "what",
+     "text": "is",
      "startSec": 47.626,
-     "endSec": 48.026
+     "endSec": 47.766
+    },
+    {
+     "text": "exactly",
+     "startSec": 47.766,
+     "endSec": 48.126
+    },
+    {
+     "text": "what",
+     "startSec": 48.126,
+     "endSec": 48.526
     },
     {
      "text": "I",
-     "startSec": 48.026,
-     "endSec": 48.146
+     "startSec": 48.526,
+     "endSec": 48.646
     },
     {
      "text": "needed",
-     "startSec": 48.146,
-     "endSec": 48.306
+     "startSec": 48.646,
+     "endSec": 48.806
     },
     {
      "text": "to",
-     "startSec": 48.306,
-     "endSec": 48.566
+     "startSec": 48.806,
+     "endSec": 49.066
     },
     {
      "text": "know.",
-     "startSec": 48.566,
-     "endSec": 48.766
+     "startSec": 49.066,
+     "endSec": 49.266
     }
    ],
    "linking": [
@@ -1091,72 +1096,72 @@
   {
    "index": 11,
    "speaker": "male",
-   "startSec": 49.788,
-   "endSec": 52.636,
+   "startSec": 50.288,
+   "endSec": 53.136,
    "text": "You're welcome. Have a great day in the old town!",
    "translationJa": "どういたしまして。旧市街で良い一日を！",
    "chunks": [
     {
      "text": "You're welcome.",
-     "startSec": 49.788,
-     "endSec": 50.248
+     "startSec": 50.288,
+     "endSec": 50.748
     },
     {
      "text": "Have a great day in the old town!",
-     "startSec": 50.588,
-     "endSec": 52.048
+     "startSec": 51.088,
+     "endSec": 52.548
     }
    ],
    "words": [
     {
      "text": "You're",
-     "startSec": 49.788,
-     "endSec": 49.928
+     "startSec": 50.288,
+     "endSec": 50.428
     },
     {
      "text": "welcome.",
-     "startSec": 49.928,
-     "endSec": 50.248
+     "startSec": 50.428,
+     "endSec": 50.748
     },
     {
      "text": "Have",
-     "startSec": 50.588,
-     "endSec": 50.728
+     "startSec": 51.088,
+     "endSec": 51.228
     },
     {
      "text": "a",
-     "startSec": 50.728,
-     "endSec": 50.808
-    },
-    {
-     "text": "great",
-     "startSec": 50.808,
-     "endSec": 51.028
-    },
-    {
-     "text": "day",
-     "startSec": 51.028,
+     "startSec": 51.228,
      "endSec": 51.308
     },
     {
-     "text": "in",
+     "text": "great",
      "startSec": 51.308,
      "endSec": 51.528
     },
     {
-     "text": "the",
+     "text": "day",
      "startSec": 51.528,
-     "endSec": 51.628
+     "endSec": 51.808
+    },
+    {
+     "text": "in",
+     "startSec": 51.808,
+     "endSec": 52.028
+    },
+    {
+     "text": "the",
+     "startSec": 52.028,
+     "endSec": 52.128
     },
     {
      "text": "old",
-     "startSec": 51.628,
-     "endSec": 51.768
+     "startSec": 52.128,
+     "endSec": 52.268
     },
     {
      "text": "town!",
-     "startSec": 51.768,
-     "endSec": 52.048
+     "startSec": 52.268,
+     "endSec": 52.548
     }
    ],
    "linking": [

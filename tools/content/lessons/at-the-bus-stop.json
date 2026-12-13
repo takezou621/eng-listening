@@ -133,18 +133,18 @@
     {
       "index": 7,
       "speaker": "female",
-      "text": "Got it. How long does it take to get to the last stop?",
+      "text": "Got it. About how long does it take to get to the old town?",
       "chunks": [
         "Got it.",
-        "How long does it take to get to the last stop?"
+        "About how long does it take to get to the old town?"
       ],
       "translationJa": "わかりました。終点までどのくらいかかりますか？",
       "linking": [
         {
-          "span": "last stop?",
+          "span": "old town?",
           "type": "elision",
-          "ipa": "/læs stɑp/",
-          "noteJa": "last の語尾の /t/ が、次の stop の /s/ の前で落ちて、「ラスト ストップ」ではなく「ラス ストップ」のように聞こえます。"
+          "ipa": "/oʊl taʊn/",
+          "noteJa": "old の語尾の /d/ が、次の town の /t/ と重なるため落ちて、「オールド タウン」ではなく「オール タウン」のように聞こえます。"
         }
       ]
     },
@@ -160,16 +160,16 @@
       "translationJa": "15分くらいです。旧市街が終点ですが、ほとんどの人はセントラル駅で降りますよ。",
       "linking": [
         {
+          "span": "last stop,",
+          "type": "elision",
+          "ipa": "/læs stɑp/",
+          "noteJa": "last の語尾の /t/ が、次の stop の /s/ の前で落ちて、「ラスト ストップ」ではなく「ラス ストップ」のように聞こえます。"
+        },
+        {
           "span": "most people",
           "type": "elision",
           "ipa": "/moʊs ˈpiːpəl/",
           "noteJa": "most の語尾の /t/ が、次の people の /p/ の前で落ちて、「モースト ピープル」ではなく「モウス ピープル」のように聞こえます。"
-        },
-        {
-          "span": "off at",
-          "type": "linking",
-          "ipa": "/ɔːf‿ət/",
-          "noteJa": "get off の最後の /f/ が at の母音につながって、「オフ アット」ではなく「オファット」のように続けて聞こえます。"
         }
       ]
     },

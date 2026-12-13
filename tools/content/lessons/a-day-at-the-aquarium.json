@@ -28,13 +28,13 @@
     {
       "index": 2,
       "speaker": "narrator",
-      "text": "The ticket machine was confusing, but did you know there is a help desk? A kind worker sold us tickets there.",
+      "text": "The ticket machine was confusing, so a kind worker at the help desk said, \"Hi — did you buy tickets online?\"",
       "chunks": [
         "The ticket machine was confusing,",
-        "but did you know there is a help desk?",
-        "A kind worker sold us tickets there."
+        "so a kind worker at the help desk said,",
+        "\"Hi — did you buy tickets online?\""
       ],
-      "translationJa": "チケットの機械はわかりにくかったのですが、ヘルプデスクがあるのをご存じですか。親切なスタッフがそこでチケットを売ってくれました。",
+      "translationJa": "チケットの機械はわかりにくかったので、ヘルプデスクの親切なスタッフが「こんにちは。チケットはオンラインで買いましたか？」と言ってくれました。",
       "linking": [
         {
           "span": "did you",
@@ -151,12 +151,12 @@
     {
       "index": 8,
       "speaker": "narrator",
-      "text": "I loved the old tank this year, but I will go again as soon as the new one opens.",
+      "text": "I loved the turtle tank this year, but I will go again as soon as the new one opens.",
       "chunks": [
-        "I loved the old tank this year,",
+        "I loved the turtle tank this year,",
         "but I will go again as soon as the new one opens."
       ],
-      "translationJa": "今年も既存の水槽を十分楽しみましたが、新しい水槽ができたらすぐにまた行きたいです。",
+      "translationJa": "今年は今のウミガメの水槽を存分に楽しみましたが、新しい水槽ができたらすぐにまた行きたいです。",
       "linking": [
         {
           "span": "this year,",
@@ -168,6 +168,43 @@
     },
     {
       "index": 9,
+      "speaker": "narrator",
+      "text": "A guide explained that the old turtle was recovering slowly from an injury, and said, \"Hello — would you like to see it up close?\"",
+      "chunks": [
+        "A guide explained that the old turtle was recovering slowly from an injury,",
+        "and said,",
+        "\"Hello — would you like to see it up close?\""
+      ],
+      "translationJa": "ガイドさんが、年老いたウミガメがけがからゆっくり回復しているところだと説明し、「こんにちは。間近で見てみませんか？」と言ってくれました。",
+      "linking": [
+        {
+          "span": "would you",
+          "type": "palatalization",
+          "ipa": "/wʊdʒuː/",
+          "noteJa": "would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウッジュ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "narrator",
+      "text": "The turtle swam slowly past the glass, as usual, but it seemed happy in its big tank.",
+      "chunks": [
+        "The turtle swam slowly past the glass, as usual,",
+        "but it seemed happy in its big tank."
+      ],
+      "translationJa": "カメはいつもどおりゆっくりとガラスの前を泳ぎましたが、大きな水槽で楽しそうに見えました。",
+      "linking": [
+        {
+          "span": "as usual,",
+          "type": "palatalization",
+          "ipa": "/əˈʒuːʒuəl/",
+          "noteJa": "as の語尾の /z/ が次の usual の /j/ と混ざって /ʒ/ になり、「アズ ユージュアル」ではなく「アジュージュアル」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
       "speaker": "narrator",
       "text": "On the way out, we stopped at the gift shop and bought postcards for our families.",
       "chunks": [
@@ -182,41 +219,6 @@
           "type": "linking",
           "ipa": "/stɑpt‿ət/",
           "noteJa": "stopped の語尾の /t/ が at の母音につながって、「ストップト アット」ではなく「ストップタット」のように聞こえます。"
-        }
-      ]
-    },
-    {
-      "index": 10,
-      "speaker": "narrator",
-      "text": "A guide explained, as you might expect, that the old turtle was recovering slowly from an injury.",
-      "chunks": [
-        "A guide explained, as you might expect, that the old turtle was recovering slowly from an injury."
-      ],
-      "translationJa": "ガイドさんが、想像どおり、年老いたウミガメがけがからゆっくり回復しているところだと説明してくれました。",
-      "linking": [
-        {
-          "span": "as you",
-          "type": "palatalization",
-          "ipa": "/æʒuː/",
-          "noteJa": "as の語尾の /z/ が次の you の /j/ と混ざって /ʒ/ になり、「アズ ユー」ではなく「アジュ」のように聞こえます。"
-        }
-      ]
-    },
-    {
-      "index": 11,
-      "speaker": "narrator",
-      "text": "The turtle swam slowly past the glass, as usual, but it seemed proud of its new tank.",
-      "chunks": [
-        "The turtle swam slowly past the glass, as usual,",
-        "but it seemed proud of its new tank."
-      ],
-      "translationJa": "カメはいつもどおりゆっくりとガラスの前を泳ぎましたが、新しい水槽が誇らしげに見えました。",
-      "linking": [
-        {
-          "span": "as usual,",
-          "type": "palatalization",
-          "ipa": "/æʒˈjuːʒuəl/",
-          "noteJa": "as の語尾の /z/ が次の usual の /j/ と混ざって /ʒ/ になり、「アズ ユージュアル」ではなく「アジュージュアル」のように聞こえます。"
         }
       ]
     },
