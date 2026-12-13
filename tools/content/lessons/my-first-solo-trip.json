@@ -55,7 +55,7 @@
       "index": 3,
       "speaker": "narrator",
       "text": "I woke up before six, which made me want to go back to sleep right away.",
-      "translationJa": "6時前に目が覚めましたが、そのせいですぐにまた眠くなりました。",
+      "translationJa": "6時前に目が覚めましたが、そのせいですぐにまた寝たくなりました。",
       "chunks": [
         "I woke up before six,",
         "which made me want to go back to sleep right away."
@@ -127,7 +127,7 @@
       "index": 7,
       "speaker": "narrator",
       "text": "In the old town, I got out of the station and immediately walked the wrong way.",
-      "translationJa": "古い町並みでは、駅を出てすぐに反対の方向へ歩き出してしまいました。",
+      "translationJa": "古い町に着いて駅を出ると、すぐに間違った方向へ歩き出してしまいました。",
       "chunks": [
         "In the old town,",
         "I got out of the station and immediately walked the wrong way."
@@ -144,11 +144,11 @@
     {
       "index": 8,
       "speaker": "narrator",
-      "text": "A shop owner saw me looking lost. I thought, you have got to try, and asked the way.",
-      "translationJa": "店の人が迷っている私に気づきました。「一度は試してみないと」と思い、道を聞きました。",
+      "text": "A shop owner saw me looking lost. I thought, you have got to try, and asked for directions.",
+      "translationJa": "店の人が迷っている私に気づきました。「一度は試してみないと」と思い、道を尋ねました。",
       "chunks": [
         "A shop owner saw me looking lost.",
-        "I thought, you have got to try, and asked the way."
+        "I thought, you have got to try, and asked for directions."
       ],
       "linking": [
         {
@@ -187,14 +187,7 @@
         "I found a little cafe by the river and thought, why not?",
         "So I went in for lunch."
       ],
-      "linking": [
-        {
-          "span": "went in",
-          "type": "flapping",
-          "ipa": "/wɛn‿ɾ‿ɪn/",
-          "noteJa": "went の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「ウェント イン」ではなく「ウェリン」のように聞こえます。"
-        }
-      ]
+      "linking": []
     },
     {
       "index": 11,
@@ -229,6 +222,12 @@
           "type": "reduction",
           "ipa": "/ˈwɑnə/",
           "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
+        },
+        {
+          "span": "did it,",
+          "type": "flapping",
+          "ipa": "/dɪɾɪt/",
+          "noteJa": "did の語尾の /d/ が母音に挟まれて日本語の「ラ」に近い音になり、「ディド イット」ではなく「ディリット」のように聞こえます。"
         }
       ]
     }

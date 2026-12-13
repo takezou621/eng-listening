@@ -36,11 +36,11 @@
     {
       "index": 2,
       "speaker": "narrator",
-      "text": "The idea was simple: buy fresh vegetables and try something I had never eaten.",
+      "text": "The idea was simple: buy fresh fruit and try something I had never eaten.",
       "translationJa": "ねらいは単純で、新鮮な果物を買って、食べたことのないものを試してみることでした。",
       "chunks": [
         "The idea was simple:",
-        "buy fresh vegetables and try something I had never eaten."
+        "buy fresh fruit and try something I had never eaten."
       ],
       "linking": [
         {
@@ -104,10 +104,10 @@
       ],
       "linking": [
         {
-          "span": "handed me",
+          "span": "told me",
           "type": "elision",
-          "ipa": "/ˈhændɪ mi/",
-          "noteJa": "handed の語尾の /d/ が次の /m/ の前で落ち、「ハンディド ミー」ではなく「ハンディ ミー」のように聞こえます。"
+          "ipa": "/toʊl mi/",
+          "noteJa": "told の語尾の /d/ が次の /m/ の前で落ち、「トールド ミー」ではなく「トール ミー」のように聞こえます。"
         },
         {
           "span": "try it,",
@@ -129,9 +129,9 @@
       "linking": [
         {
           "span": "bought two",
-          "type": "elision",
-          "ipa": "/bɔt tu/",
-          "noteJa": "bought の語尾の /t/ が次の two の /t/ と重なって落ち、「ボート トゥー」ではなく「ボットゥー」のように短く聞こえます。"
+          "type": "linking",
+          "ipa": "/bɔːt‿tuː/",
+          "noteJa": "bought の語尾の /t/ が two の /t/ と重なって一つになり、「ボート トゥー」が「ボットゥー」のように一息で聞こえます。"
         }
       ]
     },
@@ -156,11 +156,11 @@
     {
       "index": 8,
       "speaker": "narrator",
-      "text": "I know his son from work, so after a while we talked about the weather.",
-      "translationJa": "息子さんが職場の知り合いなので、しばらく天気の話をしました。",
+      "text": "I know his son from work, so after I paid, we talked about the weather.",
+      "translationJa": "息子さんが職場の知り合いなので、会計を済ませたあとで天気の話をしました。",
       "chunks": [
         "I know his son from work,",
-        "so after a while we talked about the weather."
+        "so after I paid, we talked about the weather."
       ],
       "linking": [
         {
@@ -191,7 +191,7 @@
           "span": "early every",
           "type": "intrusion",
           "ipa": "/ˈɜrli‿j‿ˈɛvri/",
-          "noteJa": "early の母音 /i/ の後ろに /j/ が挟まって every につながり、「アーリー エブリ」ではなく「アーリーエブリ」のように聞こえます。"
+          "noteJa": "early の母音 /i/ の後ろに /j/ が挟まって every につながり、「アーリー エブリ」ではなく「アーリーィエブリ」のように聞こえます。"
         }
       ]
     },
@@ -240,11 +240,11 @@
     {
       "index": 12,
       "speaker": "narrator",
-      "text": "Now I want to go every week because I know everyone there, even early in the morning.",
-      "translationJa": "今は毎週行きたいと思っています。朝早くでも、あそこにいるみんなが親切だと分かったからです。",
+      "text": "Now I want to go every week because I know everyone there is friendly, even early in the morning.",
+      "translationJa": "今は毎週行きたいと思っています。朝早くでも、あそこにいるみんなが親切だと知っているからです。",
       "chunks": [
         "Now I want to go every week",
-        "because I know everyone there, even early in the morning."
+        "because I know everyone there is friendly, even early in the morning."
       ],
       "linking": [
         {
@@ -254,10 +254,10 @@
           "noteJa": "know の母音 /oʊ/ の後ろに /w/ が挟まって everyone につながり、「ノー エブリワン」ではなく「ノウウェブリワン」のように聞こえます。"
         },
         {
-          "span": "there, even",
+          "span": "there is",
           "type": "linking",
-          "ipa": "/ðɛr‿ˈivɪn/",
-          "noteJa": "there の語尾の /r/ が even の母音につながって、「ゼア イブン」が「ゼアリブン」のように一息で聞こえます。"
+          "ipa": "/ðɛr‿ɪz/",
+          "noteJa": "there の語尾の /r/ が is の母音につながって、「ゼア イズ」が「ゼアイズ」のように一息で聞こえます。"
         }
       ]
     }

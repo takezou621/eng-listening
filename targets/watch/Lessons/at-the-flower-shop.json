@@ -6,7 +6,7 @@
  "level": "beginner",
  "category": "flower-shop",
  "audio": "audio.m4a",
- "durationSec": 47.165,
+ "durationSec": 46.876,
  "speakerNames": {
   "female": "Florist",
   "male": "Customer"
@@ -18,7 +18,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-13T18:34:21Z",
+ "generatedAtUtc": "2026-12-13T18:36:54Z",
  "sentences": [
   {
    "index": 0,
@@ -316,7 +316,7 @@
      "span": "see if",
      "type": "intrusion",
      "ipa": "/siː‿j‿ɪf/",
-     "noteJa": "母音で終わる see と母音で始まる if の間に /j/ が挟まり、「シー イフ」ではなく「シーユィフ」のようにつながります。"
+     "noteJa": "母音で終わる see と母音で始まる if の間に /j/ が挟まり、「シー イフ」ではなく「シーィフ」のようにつながります。"
     }
    ]
   },
@@ -972,111 +972,101 @@
    "index": 9,
    "speaker": "female",
    "startSec": 41.764,
-   "endSec": 47.165,
-   "text": "It will be ready by two. The ribbon is usually extra, so it is on us today.",
-   "translationJa": "2時までに用意します。リボンは普段有料ですが、今日はサービスしますね。",
+   "endSec": 46.876,
+   "text": "The ribbon is usually extra, but it is her birthday, so it is on us today.",
+   "translationJa": "リボンは普段有料ですが、お誕生日ですから、今日はサービスしますね。",
    "chunks": [
     {
-     "text": "It will be ready by two.",
-     "startSec": 41.764,
-     "endSec": 42.904
-    },
-    {
      "text": "The ribbon is usually extra,",
-     "startSec": 43.404,
-     "endSec": 44.744
+     "startSec": 41.764,
+     "endSec": 43.104
     },
     {
-     "text": "so it is on us today.",
-     "startSec": 45.244,
-     "endSec": 46.284
+     "text": "but it is her birthday, so it is on us today.",
+     "startSec": 43.584,
+     "endSec": 46.004
     }
    ],
    "words": [
     {
-     "text": "It",
-     "startSec": 41.764,
-     "endSec": 41.884
-    },
-    {
-     "text": "will",
-     "startSec": 41.884,
-     "endSec": 42.024
-    },
-    {
-     "text": "be",
-     "startSec": 42.024,
-     "endSec": 42.164
-    },
-    {
-     "text": "ready",
-     "startSec": 42.164,
-     "endSec": 42.324
-    },
-    {
-     "text": "by",
-     "startSec": 42.324,
-     "endSec": 42.624
-    },
-    {
-     "text": "two.",
-     "startSec": 42.624,
-     "endSec": 42.904
-    },
-    {
      "text": "The",
-     "startSec": 43.404,
-     "endSec": 43.524
+     "startSec": 41.764,
+     "endSec": 41.864
     },
     {
      "text": "ribbon",
-     "startSec": 43.524,
-     "endSec": 43.704
+     "startSec": 41.864,
+     "endSec": 42.064
     },
     {
      "text": "is",
-     "startSec": 43.704,
-     "endSec": 43.964
+     "startSec": 42.064,
+     "endSec": 42.324
     },
     {
      "text": "usually",
-     "startSec": 43.964,
-     "endSec": 44.324
+     "startSec": 42.324,
+     "endSec": 42.684
     },
     {
      "text": "extra,",
-     "startSec": 44.324,
-     "endSec": 44.744
+     "startSec": 42.684,
+     "endSec": 43.104
     },
     {
-     "text": "so",
-     "startSec": 45.244,
-     "endSec": 45.404
+     "text": "but",
+     "startSec": 43.584,
+     "endSec": 43.684
     },
     {
      "text": "it",
-     "startSec": 45.404,
-     "endSec": 45.524
+     "startSec": 43.684,
+     "endSec": 43.804
     },
     {
      "text": "is",
-     "startSec": 45.524,
-     "endSec": 45.624
+     "startSec": 43.804,
+     "endSec": 43.924
+    },
+    {
+     "text": "her",
+     "startSec": 43.924,
+     "endSec": 44.084
+    },
+    {
+     "text": "birthday,",
+     "startSec": 44.084,
+     "endSec": 44.544
+    },
+    {
+     "text": "so",
+     "startSec": 44.904,
+     "endSec": 45.104
+    },
+    {
+     "text": "it",
+     "startSec": 45.104,
+     "endSec": 45.224
+    },
+    {
+     "text": "is",
+     "startSec": 45.224,
+     "endSec": 45.344
     },
     {
      "text": "on",
-     "startSec": 45.624,
-     "endSec": 45.744
+     "startSec": 45.344,
+     "endSec": 45.464
     },
     {
      "text": "us",
-     "startSec": 45.744,
-     "endSec": 45.864
+     "startSec": 45.464,
+     "endSec": 45.584
     },
     {
      "text": "today.",
-     "startSec": 45.864,
-     "endSec": 46.284
+     "startSec": 45.584,
+     "endSec": 46.004
     }
    ],
    "linking": [
@@ -1084,7 +1074,7 @@
      "span": "usually extra,",
      "type": "intrusion",
      "ipa": "/ˈjuːʒəli‿j‿ˈɛkstrə/",
-     "noteJa": "usually の母音 /i/ の後ろに /j/ が挟まって extra につながり、「ユージュアリー エクストラ」ではなく「ユージュアリーエクストラ」のように聞こえます。"
+     "noteJa": "usually の母音 /i/ の後ろに /j/ が挟まって extra につながり、「ユージュアリー エクストラ」ではなく「ユージュアリーィエクストラ」のように聞こえます。"
     },
     {
      "span": "so it",
