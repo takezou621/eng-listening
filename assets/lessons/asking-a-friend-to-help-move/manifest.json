@@ -1,0 +1,109 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "asking-a-friend-to-help-move",
+ "lines": {
+  "L01_female.wav": {
+   "index": 1,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Hi, Dan. Are you free on Sunday? I wanna ask you a big favor.",
+   "chars": 61,
+   "durationSec": 5.055,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_male.wav": {
+   "index": 2,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Hi, Yuki. I am free in the morning. What do you need?",
+   "chars": 53,
+   "durationSec": 3.536,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_female.wav": {
+   "index": 3,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "I am gonna move to a new apartment, and I gotta carry some heavy boxes.",
+   "chars": 71,
+   "durationSec": 4.679,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_male.wav": {
+   "index": 4,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "No problem. I have to visit my grandma at noon, but I can help until then.",
+   "chars": 74,
+   "durationSec": 4.731,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_female.wav": {
+   "index": 5,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "That is enough. It is kind of a small place, so it should not take long.",
+   "chars": 72,
+   "durationSec": 4.982,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_male.wav": {
+   "index": 6,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Sounds good. How many boxes are there? I don't know if my car is big enough.",
+   "chars": 76,
+   "durationSec": 4.675,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_female.wav": {
+   "index": 7,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "About twenty. My kind neighbor will let me use his truck, so one trip may be enough.",
+   "chars": 84,
+   "durationSec": 5.782,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_male.wav": {
+   "index": 8,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Great. Give me the address, and I will be there by nine with gloves and tape.",
+   "chars": 77,
+   "durationSec": 4.731,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_female.wav": {
+   "index": 9,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Thank you! I will make lunch for us. I wanna pay you back with pizza and salad.",
+   "chars": 79,
+   "durationSec": 5.09,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_male.wav": {
+   "index": 10,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Pizza is the best payment. See you at nine. I gotta run to my class now.",
+   "chars": 72,
+   "durationSec": 4.727,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 719,
+  "lessonRequests": 10,
+  "monthChars": 30829,
+  "monthRequests": 457,
+  "monthlyStopChars": 900000
+ }
+}

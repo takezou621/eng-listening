@@ -1,0 +1,1098 @@
+{
+ "id": "at-the-flower-shop",
+ "title": "At the Flower Shop",
+ "titleJa": "花屋で花を買う",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "flower-shop",
+ "audio": "audio.m4a",
+ "durationSec": 47.082,
+ "speakerNames": {
+  "female": "Florist",
+  "male": "Customer"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-13T18:11:55Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "male",
+   "startSec": 0.0,
+   "endSec": 4.34,
+   "text": "Hi. I want to buy some flowers for my mother. May I look around first?",
+   "translationJa": "こんにちは。母に贈る花を買いたいのですが。少し見て回ってもいいですか。",
+   "chunks": [
+    {
+     "text": "Hi.",
+     "startSec": 0.0,
+     "endSec": 0.28
+    },
+    {
+     "text": "I want to buy some flowers for my mother.",
+     "startSec": 0.54,
+     "endSec": 2.32
+    },
+    {
+     "text": "May I look around first?",
+     "startSec": 2.82,
+     "endSec": 3.76
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi.",
+     "startSec": 0.0,
+     "endSec": 0.28
+    },
+    {
+     "text": "I",
+     "startSec": 0.54,
+     "endSec": 0.64
+    },
+    {
+     "text": "want",
+     "startSec": 0.64,
+     "endSec": 0.8
+    },
+    {
+     "text": "to",
+     "startSec": 0.8,
+     "endSec": 0.9
+    },
+    {
+     "text": "buy",
+     "startSec": 0.9,
+     "endSec": 1.02
+    },
+    {
+     "text": "some",
+     "startSec": 1.02,
+     "endSec": 1.24
+    },
+    {
+     "text": "flowers",
+     "startSec": 1.24,
+     "endSec": 1.5
+    },
+    {
+     "text": "for",
+     "startSec": 1.5,
+     "endSec": 1.88
+    },
+    {
+     "text": "my",
+     "startSec": 1.88,
+     "endSec": 2.0
+    },
+    {
+     "text": "mother.",
+     "startSec": 2.0,
+     "endSec": 2.32
+    },
+    {
+     "text": "May",
+     "startSec": 2.82,
+     "endSec": 2.94
+    },
+    {
+     "text": "I",
+     "startSec": 2.94,
+     "endSec": 3.04
+    },
+    {
+     "text": "look",
+     "startSec": 3.04,
+     "endSec": 3.18
+    },
+    {
+     "text": "around",
+     "startSec": 3.18,
+     "endSec": 3.44
+    },
+    {
+     "text": "first?",
+     "startSec": 3.44,
+     "endSec": 3.76
+    }
+   ],
+   "linking": [
+    {
+     "span": "May I",
+     "type": "intrusion",
+     "ipa": "/meɪ‿j‿aɪ/",
+     "noteJa": "母音で終わる May の後ろに軽い /j/ が挟まって I につながり、「メイ アイ」ではなく「メイヤイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "female",
+   "startSec": 4.84,
+   "endSec": 8.738,
+   "text": "Of course. Take your time. Do you have a color in mind?",
+   "translationJa": "どうぞごゆっくり。色のご希望はありますか。",
+   "chunks": [
+    {
+     "text": "Of course.",
+     "startSec": 4.84,
+     "endSec": 5.22
+    },
+    {
+     "text": "Take your time.",
+     "startSec": 5.78,
+     "endSec": 6.62
+    },
+    {
+     "text": "Do you have a color in mind?",
+     "startSec": 6.62,
+     "endSec": 8.08
+    }
+   ],
+   "words": [
+    {
+     "text": "Of",
+     "startSec": 4.84,
+     "endSec": 4.98
+    },
+    {
+     "text": "course.",
+     "startSec": 4.98,
+     "endSec": 5.22
+    },
+    {
+     "text": "Take",
+     "startSec": 5.78,
+     "endSec": 6.02
+    },
+    {
+     "text": "your",
+     "startSec": 6.02,
+     "endSec": 6.22
+    },
+    {
+     "text": "time.",
+     "startSec": 6.22,
+     "endSec": 6.62
+    },
+    {
+     "text": "Do",
+     "startSec": 6.62,
+     "endSec": 7.06
+    },
+    {
+     "text": "you",
+     "startSec": 7.06,
+     "endSec": 7.18
+    },
+    {
+     "text": "have",
+     "startSec": 7.18,
+     "endSec": 7.34
+    },
+    {
+     "text": "a",
+     "startSec": 7.34,
+     "endSec": 7.42
+    },
+    {
+     "text": "color",
+     "startSec": 7.42,
+     "endSec": 7.68
+    },
+    {
+     "text": "in",
+     "startSec": 7.68,
+     "endSec": 7.9
+    },
+    {
+     "text": "mind?",
+     "startSec": 7.9,
+     "endSec": 8.08
+    }
+   ],
+   "linking": [
+    {
+     "span": "Do you",
+     "type": "palatalization",
+     "ipa": "/dʒu/",
+     "noteJa": "Do の /d/ が you の /j/ と混ざって「ドゥ ユー」ではなく「ジュ」と一語のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "startSec": 9.238,
+   "endSec": 12.953,
+   "text": "She loves pink and yellow. Can I see if you have any roses?",
+   "translationJa": "母はピンクと黄色が好きなんです。バラがあるか見てもいいですか。",
+   "chunks": [
+    {
+     "text": "She loves pink and yellow.",
+     "startSec": 9.238,
+     "endSec": 10.458
+    },
+    {
+     "text": "Can I see if you have any roses?",
+     "startSec": 10.458,
+     "endSec": 12.238
+    }
+   ],
+   "words": [
+    {
+     "text": "She",
+     "startSec": 9.238,
+     "endSec": 9.398
+    },
+    {
+     "text": "loves",
+     "startSec": 9.398,
+     "endSec": 9.638
+    },
+    {
+     "text": "pink",
+     "startSec": 9.638,
+     "endSec": 9.958
+    },
+    {
+     "text": "and",
+     "startSec": 9.958,
+     "endSec": 10.198
+    },
+    {
+     "text": "yellow.",
+     "startSec": 10.198,
+     "endSec": 10.458
+    },
+    {
+     "text": "Can",
+     "startSec": 10.458,
+     "endSec": 11.198
+    },
+    {
+     "text": "I",
+     "startSec": 11.198,
+     "endSec": 11.318
+    },
+    {
+     "text": "see",
+     "startSec": 11.318,
+     "endSec": 11.498
+    },
+    {
+     "text": "if",
+     "startSec": 11.498,
+     "endSec": 11.618
+    },
+    {
+     "text": "you",
+     "startSec": 11.618,
+     "endSec": 11.718
+    },
+    {
+     "text": "have",
+     "startSec": 11.718,
+     "endSec": 11.878
+    },
+    {
+     "text": "any",
+     "startSec": 11.878,
+     "endSec": 11.998
+    },
+    {
+     "text": "roses?",
+     "startSec": 11.998,
+     "endSec": 12.238
+    }
+   ],
+   "linking": [
+    {
+     "span": "see if",
+     "type": "intrusion",
+     "ipa": "/siː‿j‿ɪf/",
+     "noteJa": "母音で終わる see と母音で始まる if の間に /j/ が挟まり、「シー イフ」ではなく「シーユィフ」のようにつながります。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "startSec": 13.453,
+   "endSec": 17.745,
+   "text": "We are out of pink roses, but these tulips are very popular.",
+   "translationJa": "ピンクのバラは売り切れですが、このチューリップがとても人気ですよ。",
+   "chunks": [
+    {
+     "text": "We are out of pink roses,",
+     "startSec": 13.453,
+     "endSec": 14.673
+    },
+    {
+     "text": "but these tulips are very popular.",
+     "startSec": 15.113,
+     "endSec": 16.813
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 13.453,
+     "endSec": 13.593
+    },
+    {
+     "text": "are",
+     "startSec": 13.593,
+     "endSec": 13.713
+    },
+    {
+     "text": "out",
+     "startSec": 13.713,
+     "endSec": 13.893
+    },
+    {
+     "text": "of",
+     "startSec": 13.893,
+     "endSec": 14.013
+    },
+    {
+     "text": "pink",
+     "startSec": 14.013,
+     "endSec": 14.173
+    },
+    {
+     "text": "roses,",
+     "startSec": 14.173,
+     "endSec": 14.673
+    },
+    {
+     "text": "but",
+     "startSec": 15.113,
+     "endSec": 15.213
+    },
+    {
+     "text": "these",
+     "startSec": 15.213,
+     "endSec": 15.393
+    },
+    {
+     "text": "tulips",
+     "startSec": 15.393,
+     "endSec": 15.893
+    },
+    {
+     "text": "are",
+     "startSec": 15.893,
+     "endSec": 16.093
+    },
+    {
+     "text": "very",
+     "startSec": 16.093,
+     "endSec": 16.273
+    },
+    {
+     "text": "popular.",
+     "startSec": 16.273,
+     "endSec": 16.813
+    }
+   ],
+   "linking": [
+    {
+     "span": "We are",
+     "type": "intrusion",
+     "ipa": "/wi‿jɑr/",
+     "noteJa": "We の母音 /i/ の後ろに /j/ が滑り込んで are につながり、「ウィ アー」ではなく「ウィヤー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "startSec": 18.245,
+   "endSec": 22.521,
+   "text": "They are lovely. How much are they? I do not want to go over fifty dollars.",
+   "translationJa": "素敵ですね。いくらですか。50ドルを超えたくないんです。",
+   "chunks": [
+    {
+     "text": "They are lovely.",
+     "startSec": 18.245,
+     "endSec": 18.785
+    },
+    {
+     "text": "How much are they?",
+     "startSec": 19.225,
+     "endSec": 19.905
+    },
+    {
+     "text": "I do not want to go over fifty dollars.",
+     "startSec": 19.905,
+     "endSec": 21.585
+    }
+   ],
+   "words": [
+    {
+     "text": "They",
+     "startSec": 18.245,
+     "endSec": 18.365
+    },
+    {
+     "text": "are",
+     "startSec": 18.365,
+     "endSec": 18.425
+    },
+    {
+     "text": "lovely.",
+     "startSec": 18.425,
+     "endSec": 18.785
+    },
+    {
+     "text": "How",
+     "startSec": 19.225,
+     "endSec": 19.385
+    },
+    {
+     "text": "much",
+     "startSec": 19.385,
+     "endSec": 19.525
+    },
+    {
+     "text": "are",
+     "startSec": 19.525,
+     "endSec": 19.705
+    },
+    {
+     "text": "they?",
+     "startSec": 19.705,
+     "endSec": 19.905
+    },
+    {
+     "text": "I",
+     "startSec": 19.905,
+     "endSec": 20.265
+    },
+    {
+     "text": "do",
+     "startSec": 20.265,
+     "endSec": 20.385
+    },
+    {
+     "text": "not",
+     "startSec": 20.385,
+     "endSec": 20.545
+    },
+    {
+     "text": "want",
+     "startSec": 20.545,
+     "endSec": 20.685
+    },
+    {
+     "text": "to",
+     "startSec": 20.685,
+     "endSec": 20.825
+    },
+    {
+     "text": "go",
+     "startSec": 20.825,
+     "endSec": 20.965
+    },
+    {
+     "text": "over",
+     "startSec": 20.965,
+     "endSec": 21.165
+    },
+    {
+     "text": "fifty",
+     "startSec": 21.165,
+     "endSec": 21.327
+    },
+    {
+     "text": "dollars.",
+     "startSec": 21.327,
+     "endSec": 21.585
+    }
+   ],
+   "linking": [
+    {
+     "span": "They are",
+     "type": "intrusion",
+     "ipa": "/ðeɪ‿jɑr/",
+     "noteJa": "They の二重母音の後ろに /j/ が挟まって are につながり、「ゼイ アー」ではなく「ゼイヤー」のように聞こえます。"
+    },
+    {
+     "span": "go over",
+     "type": "intrusion",
+     "ipa": "/ɡoʊ‿w‿ˈoʊvər/",
+     "noteJa": "go の母音 /oʊ/ の後ろに /w/ が滑り込み、over とつながって「ゴー オーバー」ではなく「ゴウウォーバー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "startSec": 23.021,
+   "endSec": 27.268,
+   "text": "This bunch is forty dollars. We can wrap it and add a free card.",
+   "translationJa": "この花束は40ドルです。ラッピングと無料のカードをお付けできますよ。",
+   "chunks": [
+    {
+     "text": "This bunch is forty dollars.",
+     "startSec": 23.021,
+     "endSec": 24.161
+    },
+    {
+     "text": "We can wrap it and add a free card.",
+     "startSec": 24.921,
+     "endSec": 26.721
+    }
+   ],
+   "words": [
+    {
+     "text": "This",
+     "startSec": 23.021,
+     "endSec": 23.201
+    },
+    {
+     "text": "bunch",
+     "startSec": 23.201,
+     "endSec": 23.481
+    },
+    {
+     "text": "is",
+     "startSec": 23.481,
+     "endSec": 23.741
+    },
+    {
+     "text": "forty",
+     "startSec": 23.741,
+     "endSec": 23.903
+    },
+    {
+     "text": "dollars.",
+     "startSec": 23.903,
+     "endSec": 24.161
+    },
+    {
+     "text": "We",
+     "startSec": 24.921,
+     "endSec": 25.201
+    },
+    {
+     "text": "can",
+     "startSec": 25.201,
+     "endSec": 25.361
+    },
+    {
+     "text": "wrap",
+     "startSec": 25.361,
+     "endSec": 25.581
+    },
+    {
+     "text": "it",
+     "startSec": 25.581,
+     "endSec": 25.781
+    },
+    {
+     "text": "and",
+     "startSec": 25.781,
+     "endSec": 25.921
+    },
+    {
+     "text": "add",
+     "startSec": 25.921,
+     "endSec": 26.101
+    },
+    {
+     "text": "a",
+     "startSec": 26.101,
+     "endSec": 26.201
+    },
+    {
+     "text": "free",
+     "startSec": 26.201,
+     "endSec": 26.421
+    },
+    {
+     "text": "card.",
+     "startSec": 26.421,
+     "endSec": 26.721
+    }
+   ],
+   "linking": [
+    {
+     "span": "wrap it",
+     "type": "linking",
+     "ipa": "/ræp‿ɪt/",
+     "noteJa": "wrap の語尾の /p/ が it の母音につながって、「ラップ イット」が「ラッピット」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "startSec": 27.768,
+   "endSec": 31.917,
+   "text": "Great. Could you throw in a ribbon? I want to say it is from both of us.",
+   "translationJa": "いいですね。リボンを1本付けてもらえますか。私たち二人からの贈り物だと伝えたいんです。",
+   "chunks": [
+    {
+     "text": "Great.",
+     "startSec": 27.768,
+     "endSec": 28.048
+    },
+    {
+     "text": "Could you throw in a ribbon?",
+     "startSec": 28.428,
+     "endSec": 29.288
+    },
+    {
+     "text": "I want to say it is from both of us.",
+     "startSec": 29.768,
+     "endSec": 31.408
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 27.768,
+     "endSec": 28.048
+    },
+    {
+     "text": "Could",
+     "startSec": 28.428,
+     "endSec": 28.528
+    },
+    {
+     "text": "you",
+     "startSec": 28.528,
+     "endSec": 28.648
+    },
+    {
+     "text": "throw",
+     "startSec": 28.648,
+     "endSec": 28.848
+    },
+    {
+     "text": "in",
+     "startSec": 28.848,
+     "endSec": 29.008
+    },
+    {
+     "text": "a",
+     "startSec": 29.008,
+     "endSec": 29.088
+    },
+    {
+     "text": "ribbon?",
+     "startSec": 29.088,
+     "endSec": 29.288
+    },
+    {
+     "text": "I",
+     "startSec": 29.768,
+     "endSec": 29.868
+    },
+    {
+     "text": "want",
+     "startSec": 29.868,
+     "endSec": 30.008
+    },
+    {
+     "text": "to",
+     "startSec": 30.008,
+     "endSec": 30.148
+    },
+    {
+     "text": "say",
+     "startSec": 30.148,
+     "endSec": 30.348
+    },
+    {
+     "text": "it",
+     "startSec": 30.348,
+     "endSec": 30.528
+    },
+    {
+     "text": "is",
+     "startSec": 30.528,
+     "endSec": 30.628
+    },
+    {
+     "text": "from",
+     "startSec": 30.628,
+     "endSec": 30.788
+    },
+    {
+     "text": "both",
+     "startSec": 30.788,
+     "endSec": 31.028
+    },
+    {
+     "text": "of",
+     "startSec": 31.028,
+     "endSec": 31.188
+    },
+    {
+     "text": "us.",
+     "startSec": 31.188,
+     "endSec": 31.408
+    }
+   ],
+   "linking": [
+    {
+     "span": "throw in",
+     "type": "intrusion",
+     "ipa": "/θroʊ‿w‿ɪn/",
+     "noteJa": "throw の母音 /oʊ/ の後ろに /w/ が挟まって in につながり、「スロー イン」ではなく「スロウウィン」のように聞こえます。"
+    },
+    {
+     "span": "say it",
+     "type": "intrusion",
+     "ipa": "/seɪ‿j‿ɪt/",
+     "noteJa": "say の二重母音の後ろに /j/ が挟まって it につながり、「セイ イット」ではなく「セイィット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "startSec": 32.417,
+   "endSec": 37.092,
+   "text": "Sure. A red ribbon looks nice on it. What do you want to say on the card?",
+   "translationJa": "かしこまりました。赤いリボンが合いますね。カードには何と書きましょうか。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 32.417,
+     "endSec": 32.717
+    },
+    {
+     "text": "A red ribbon looks nice on it.",
+     "startSec": 33.077,
+     "endSec": 34.717
+    },
+    {
+     "text": "What do you want to say on the card?",
+     "startSec": 35.137,
+     "endSec": 36.537
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 32.417,
+     "endSec": 32.717
+    },
+    {
+     "text": "A",
+     "startSec": 33.077,
+     "endSec": 33.177
+    },
+    {
+     "text": "red",
+     "startSec": 33.177,
+     "endSec": 33.357
+    },
+    {
+     "text": "ribbon",
+     "startSec": 33.357,
+     "endSec": 33.677
+    },
+    {
+     "text": "looks",
+     "startSec": 33.677,
+     "endSec": 33.917
+    },
+    {
+     "text": "nice",
+     "startSec": 33.917,
+     "endSec": 34.177
+    },
+    {
+     "text": "on",
+     "startSec": 34.177,
+     "endSec": 34.497
+    },
+    {
+     "text": "it.",
+     "startSec": 34.497,
+     "endSec": 34.717
+    },
+    {
+     "text": "What",
+     "startSec": 35.137,
+     "endSec": 35.297
+    },
+    {
+     "text": "do",
+     "startSec": 35.297,
+     "endSec": 35.457
+    },
+    {
+     "text": "you",
+     "startSec": 35.457,
+     "endSec": 35.537
+    },
+    {
+     "text": "want",
+     "startSec": 35.537,
+     "endSec": 35.677
+    },
+    {
+     "text": "to",
+     "startSec": 35.677,
+     "endSec": 35.837
+    },
+    {
+     "text": "say",
+     "startSec": 35.837,
+     "endSec": 35.997
+    },
+    {
+     "text": "on",
+     "startSec": 35.997,
+     "endSec": 36.197
+    },
+    {
+     "text": "the",
+     "startSec": 36.197,
+     "endSec": 36.297
+    },
+    {
+     "text": "card?",
+     "startSec": 36.297,
+     "endSec": 36.537
+    }
+   ],
+   "linking": [
+    {
+     "span": "What do",
+     "type": "reduction",
+     "ipa": "/wʌɾə/",
+     "noteJa": "What do が /wʌt du/ から /wʌɾə/ に縮まり、「ホワット ドゥ」ではなく「ワッダ」のように聞こえます。"
+    },
+    {
+     "span": "say on",
+     "type": "intrusion",
+     "ipa": "/seɪ‿w‿ɑn/",
+     "noteJa": "say の後ろに /w/ が滑り込んで on につながり、「セイ オン」ではなく「セイウォン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "startSec": 37.592,
+   "endSec": 41.264,
+   "text": "Please write, \"Happy birthday. We are always thinking of you.\"",
+   "translationJa": "「お誕生日おめでとう。私たちはいつもあなたのことを考えています」と書いてください。",
+   "chunks": [
+    {
+     "text": "Please write,",
+     "startSec": 37.592,
+     "endSec": 37.992
+    },
+    {
+     "text": "\"Happy birthday.",
+     "startSec": 38.292,
+     "endSec": 38.852
+    },
+    {
+     "text": "We are always thinking of you.\"",
+     "startSec": 39.492,
+     "endSec": 40.772
+    }
+   ],
+   "words": [
+    {
+     "text": "Please",
+     "startSec": 37.592,
+     "endSec": 37.752
+    },
+    {
+     "text": "write,",
+     "startSec": 37.752,
+     "endSec": 37.992
+    },
+    {
+     "text": "\"Happy",
+     "startSec": 38.292,
+     "endSec": 38.472
+    },
+    {
+     "text": "birthday.",
+     "startSec": 38.472,
+     "endSec": 38.852
+    },
+    {
+     "text": "We",
+     "startSec": 39.492,
+     "endSec": 39.632
+    },
+    {
+     "text": "are",
+     "startSec": 39.632,
+     "endSec": 39.732
+    },
+    {
+     "text": "always",
+     "startSec": 39.732,
+     "endSec": 40.012
+    },
+    {
+     "text": "thinking",
+     "startSec": 40.012,
+     "endSec": 40.332
+    },
+    {
+     "text": "of",
+     "startSec": 40.332,
+     "endSec": 40.612
+    },
+    {
+     "text": "you.\"",
+     "startSec": 40.612,
+     "endSec": 40.772
+    }
+   ],
+   "linking": [
+    {
+     "span": "We are",
+     "type": "intrusion",
+     "ipa": "/wi‿jɑr/",
+     "noteJa": "We の後ろに /j/ が挟まって are につながり、「ウィ アー」ではなく「ウィヤー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "startSec": 41.764,
+   "endSec": 47.082,
+   "text": "It will be ready by two. You are the first customer today, so it is on us.",
+   "translationJa": "2時までに用意します。本日お客様第一号なので、カードはサービスしますね。",
+   "chunks": [
+    {
+     "text": "It will be ready by two.",
+     "startSec": 41.764,
+     "endSec": 42.884
+    },
+    {
+     "text": "You are the first customer today,",
+     "startSec": 43.304,
+     "endSec": 44.984
+    },
+    {
+     "text": "so it is on us.",
+     "startSec": 45.324,
+     "endSec": 46.144
+    }
+   ],
+   "words": [
+    {
+     "text": "It",
+     "startSec": 41.764,
+     "endSec": 41.884
+    },
+    {
+     "text": "will",
+     "startSec": 41.884,
+     "endSec": 42.024
+    },
+    {
+     "text": "be",
+     "startSec": 42.024,
+     "endSec": 42.164
+    },
+    {
+     "text": "ready",
+     "startSec": 42.164,
+     "endSec": 42.324
+    },
+    {
+     "text": "by",
+     "startSec": 42.324,
+     "endSec": 42.624
+    },
+    {
+     "text": "two.",
+     "startSec": 42.624,
+     "endSec": 42.884
+    },
+    {
+     "text": "You",
+     "startSec": 43.304,
+     "endSec": 43.544
+    },
+    {
+     "text": "are",
+     "startSec": 43.544,
+     "endSec": 43.664
+    },
+    {
+     "text": "the",
+     "startSec": 43.664,
+     "endSec": 43.764
+    },
+    {
+     "text": "first",
+     "startSec": 43.764,
+     "endSec": 44.004
+    },
+    {
+     "text": "customer",
+     "startSec": 44.004,
+     "endSec": 44.364
+    },
+    {
+     "text": "today,",
+     "startSec": 44.364,
+     "endSec": 44.984
+    },
+    {
+     "text": "so",
+     "startSec": 45.324,
+     "endSec": 45.464
+    },
+    {
+     "text": "it",
+     "startSec": 45.464,
+     "endSec": 45.604
+    },
+    {
+     "text": "is",
+     "startSec": 45.604,
+     "endSec": 45.724
+    },
+    {
+     "text": "on",
+     "startSec": 45.724,
+     "endSec": 45.904
+    },
+    {
+     "text": "us.",
+     "startSec": 45.904,
+     "endSec": 46.144
+    }
+   ],
+   "linking": [
+    {
+     "span": "You are",
+     "type": "intrusion",
+     "ipa": "/ju‿wɑr/",
+     "noteJa": "You の母音 /u/ の後ろに /w/ が挟まって are につながり、「ユー アー」ではなく「ユーワー」のように聞こえます。"
+    },
+    {
+     "span": "so it",
+     "type": "intrusion",
+     "ipa": "/soʊ‿w‿ɪt/",
+     "noteJa": "so の母音 /oʊ/ の後ろに /w/ が挟まって it につながり、「ソー イット」ではなく「ソウウィット」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

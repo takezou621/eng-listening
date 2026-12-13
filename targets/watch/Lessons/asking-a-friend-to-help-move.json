@@ -1,0 +1,1168 @@
+{
+ "id": "asking-a-friend-to-help-move",
+ "title": "Asking a Friend to Help Move",
+ "titleJa": "引っ越しの手伝いをお願いする",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "moving",
+ "audio": "audio.m4a",
+ "durationSec": 52.487,
+ "speakerNames": {
+  "female": "Yuki",
+  "male": "Dan"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-13T18:12:15Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "female",
+   "startSec": 0.0,
+   "endSec": 5.055,
+   "text": "Hi, Dan. Are you free on Sunday? I wanna ask you a big favor.",
+   "translationJa": "ダン、こんにちは。日曜は空いてる?ちょっと大きなお願いがあるんだけど。",
+   "chunks": [
+    {
+     "text": "Hi, Dan.",
+     "startSec": 0.0,
+     "endSec": 0.88
+    },
+    {
+     "text": "Are you free on Sunday?",
+     "startSec": 1.28,
+     "endSec": 2.34
+    },
+    {
+     "text": "I wanna ask you a big favor.",
+     "startSec": 2.98,
+     "endSec": 4.48
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi,",
+     "startSec": 0.0,
+     "endSec": 0.34
+    },
+    {
+     "text": "Dan.",
+     "startSec": 0.6,
+     "endSec": 0.88
+    },
+    {
+     "text": "Are",
+     "startSec": 1.28,
+     "endSec": 1.44
+    },
+    {
+     "text": "you",
+     "startSec": 1.44,
+     "endSec": 1.58
+    },
+    {
+     "text": "free",
+     "startSec": 1.58,
+     "endSec": 1.8
+    },
+    {
+     "text": "on",
+     "startSec": 1.8,
+     "endSec": 2.02
+    },
+    {
+     "text": "Sunday?",
+     "startSec": 2.02,
+     "endSec": 2.34
+    },
+    {
+     "text": "I",
+     "startSec": 2.98,
+     "endSec": 3.08
+    },
+    {
+     "text": "wanna",
+     "startSec": 3.08,
+     "endSec": 3.36
+    },
+    {
+     "text": "ask",
+     "startSec": 3.36,
+     "endSec": 3.64
+    },
+    {
+     "text": "you",
+     "startSec": 3.64,
+     "endSec": 3.82
+    },
+    {
+     "text": "a",
+     "startSec": 3.82,
+     "endSec": 3.92
+    },
+    {
+     "text": "big",
+     "startSec": 3.92,
+     "endSec": 4.1
+    },
+    {
+     "text": "favor.",
+     "startSec": 4.1,
+     "endSec": 4.48
+    }
+   ],
+   "linking": [
+    {
+     "span": "wanna",
+     "type": "reduction",
+     "ipa": "/ˈwɑnə/",
+     "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "male",
+   "startSec": 5.555,
+   "endSec": 9.091,
+   "text": "Hi, Yuki. I am free in the morning. What do you need?",
+   "translationJa": "ゆき、こんにちは。午前中は空いてるよ。何が必要なの?",
+   "chunks": [
+    {
+     "text": "Hi, Yuki.",
+     "startSec": 5.555,
+     "endSec": 6.335
+    },
+    {
+     "text": "I am free in the morning.",
+     "startSec": 6.335,
+     "endSec": 7.655
+    },
+    {
+     "text": "What do you need?",
+     "startSec": 8.195,
+     "endSec": 8.675
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi,",
+     "startSec": 5.555,
+     "endSec": 5.835
+    },
+    {
+     "text": "Yuki.",
+     "startSec": 6.055,
+     "endSec": 6.335
+    },
+    {
+     "text": "I",
+     "startSec": 6.335,
+     "endSec": 6.815
+    },
+    {
+     "text": "am",
+     "startSec": 6.815,
+     "endSec": 6.915
+    },
+    {
+     "text": "free",
+     "startSec": 6.915,
+     "endSec": 7.135
+    },
+    {
+     "text": "in",
+     "startSec": 7.135,
+     "endSec": 7.295
+    },
+    {
+     "text": "the",
+     "startSec": 7.295,
+     "endSec": 7.375
+    },
+    {
+     "text": "morning.",
+     "startSec": 7.375,
+     "endSec": 7.655
+    },
+    {
+     "text": "What",
+     "startSec": 8.195,
+     "endSec": 8.275
+    },
+    {
+     "text": "do",
+     "startSec": 8.275,
+     "endSec": 8.395
+    },
+    {
+     "text": "you",
+     "startSec": 8.395,
+     "endSec": 8.495
+    },
+    {
+     "text": "need?",
+     "startSec": 8.495,
+     "endSec": 8.675
+    }
+   ],
+   "linking": [
+    {
+     "span": "What do",
+     "type": "reduction",
+     "ipa": "/wʌɾə/",
+     "noteJa": "What do が /wʌt du/ から /wʌɾə/ に縮まり、「ホワット ドゥ」ではなく「ワッダ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "startSec": 9.591,
+   "endSec": 14.27,
+   "text": "I am gonna move to a new apartment, and I gotta carry some heavy boxes.",
+   "translationJa": "新しいアパートに引っ越すことになって、重い段ボールを運ばなきゃいけないの。",
+   "chunks": [
+    {
+     "text": "I am gonna move to a new apartment,",
+     "startSec": 9.591,
+     "endSec": 11.031
+    },
+    {
+     "text": "and I gotta carry some heavy boxes.",
+     "startSec": 11.551,
+     "endSec": 13.151
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 9.591,
+     "endSec": 9.691
+    },
+    {
+     "text": "am",
+     "startSec": 9.691,
+     "endSec": 9.791
+    },
+    {
+     "text": "gonna",
+     "startSec": 9.791,
+     "endSec": 9.971
+    },
+    {
+     "text": "move",
+     "startSec": 9.971,
+     "endSec": 10.231
+    },
+    {
+     "text": "to",
+     "startSec": 10.231,
+     "endSec": 10.411
+    },
+    {
+     "text": "a",
+     "startSec": 10.411,
+     "endSec": 10.511
+    },
+    {
+     "text": "new",
+     "startSec": 10.511,
+     "endSec": 10.631
+    },
+    {
+     "text": "apartment,",
+     "startSec": 10.631,
+     "endSec": 11.031
+    },
+    {
+     "text": "and",
+     "startSec": 11.551,
+     "endSec": 11.631
+    },
+    {
+     "text": "I",
+     "startSec": 11.631,
+     "endSec": 11.751
+    },
+    {
+     "text": "gotta",
+     "startSec": 11.751,
+     "endSec": 11.931
+    },
+    {
+     "text": "carry",
+     "startSec": 11.931,
+     "endSec": 12.291
+    },
+    {
+     "text": "some",
+     "startSec": 12.291,
+     "endSec": 12.551
+    },
+    {
+     "text": "heavy",
+     "startSec": 12.551,
+     "endSec": 12.831
+    },
+    {
+     "text": "boxes.",
+     "startSec": 12.831,
+     "endSec": 13.151
+    }
+   ],
+   "linking": [
+    {
+     "span": "gonna",
+     "type": "reduction",
+     "ipa": "/ˈɡənə/",
+     "noteJa": "going to が /ˈɡoʊɪŋ tu/ から /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+    },
+    {
+     "span": "gotta",
+     "type": "reduction",
+     "ipa": "/ˈɡɑɾə/",
+     "noteJa": "got to が /ɡɑt tu/ から /ˈɡɑɾə/ に縮まり、「ガット トゥ」ではなく「ガラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "startSec": 14.77,
+   "endSec": 19.5,
+   "text": "No problem. I have to visit my grandma at noon, but I can help until then.",
+   "translationJa": "いいよ。正午におばあちゃんのところに行かないといけないけど、それまでは手伝えるよ。",
+   "chunks": [
+    {
+     "text": "No problem.",
+     "startSec": 14.77,
+     "endSec": 15.35
+    },
+    {
+     "text": "I have to visit my grandma at noon,",
+     "startSec": 15.35,
+     "endSec": 17.25
+    },
+    {
+     "text": "but I can help until then.",
+     "startSec": 17.25,
+     "endSec": 18.65
+    }
+   ],
+   "words": [
+    {
+     "text": "No",
+     "startSec": 14.77,
+     "endSec": 14.93
+    },
+    {
+     "text": "problem.",
+     "startSec": 14.93,
+     "endSec": 15.35
+    },
+    {
+     "text": "I",
+     "startSec": 15.35,
+     "endSec": 15.79
+    },
+    {
+     "text": "have",
+     "startSec": 15.79,
+     "endSec": 15.91
+    },
+    {
+     "text": "to",
+     "startSec": 15.91,
+     "endSec": 16.05
+    },
+    {
+     "text": "visit",
+     "startSec": 16.05,
+     "endSec": 16.21
+    },
+    {
+     "text": "my",
+     "startSec": 16.21,
+     "endSec": 16.47
+    },
+    {
+     "text": "grandma",
+     "startSec": 16.47,
+     "endSec": 16.71
+    },
+    {
+     "text": "at",
+     "startSec": 16.71,
+     "endSec": 17.03
+    },
+    {
+     "text": "noon,",
+     "startSec": 17.03,
+     "endSec": 17.25
+    },
+    {
+     "text": "but",
+     "startSec": 17.25,
+     "endSec": 17.67
+    },
+    {
+     "text": "I",
+     "startSec": 17.67,
+     "endSec": 17.75
+    },
+    {
+     "text": "can",
+     "startSec": 17.75,
+     "endSec": 17.89
+    },
+    {
+     "text": "help",
+     "startSec": 17.89,
+     "endSec": 18.09
+    },
+    {
+     "text": "until",
+     "startSec": 18.09,
+     "endSec": 18.33
+    },
+    {
+     "text": "then.",
+     "startSec": 18.33,
+     "endSec": 18.65
+    }
+   ],
+   "linking": [
+    {
+     "span": "have to",
+     "type": "reduction",
+     "ipa": "/ˈhæftə/",
+     "noteJa": "have to が /hæv tu/ から /ˈhæftə/ に縮まり、「ハヴ トゥ」ではなく「ハフタ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "startSec": 20.0,
+   "endSec": 24.983,
+   "text": "That is enough. It is kind of a small place, so it should not take long.",
+   "translationJa": "それで十分よ。わりと小さい部屋だから、そんなにかからないと思うの。",
+   "chunks": [
+    {
+     "text": "That is enough.",
+     "startSec": 20.0,
+     "endSec": 20.66
+    },
+    {
+     "text": "It is kind of a small place,",
+     "startSec": 21.06,
+     "endSec": 22.56
+    },
+    {
+     "text": "so it should not take long.",
+     "startSec": 22.86,
+     "endSec": 24.08
+    }
+   ],
+   "words": [
+    {
+     "text": "That",
+     "startSec": 20.0,
+     "endSec": 20.18
+    },
+    {
+     "text": "is",
+     "startSec": 20.18,
+     "endSec": 20.32
+    },
+    {
+     "text": "enough.",
+     "startSec": 20.32,
+     "endSec": 20.66
+    },
+    {
+     "text": "It",
+     "startSec": 21.06,
+     "endSec": 21.24
+    },
+    {
+     "text": "is",
+     "startSec": 21.24,
+     "endSec": 21.34
+    },
+    {
+     "text": "kind",
+     "startSec": 21.34,
+     "endSec": 21.54
+    },
+    {
+     "text": "of",
+     "startSec": 21.54,
+     "endSec": 21.74
+    },
+    {
+     "text": "a",
+     "startSec": 21.74,
+     "endSec": 21.82
+    },
+    {
+     "text": "small",
+     "startSec": 21.82,
+     "endSec": 22.04
+    },
+    {
+     "text": "place,",
+     "startSec": 22.04,
+     "endSec": 22.56
+    },
+    {
+     "text": "so",
+     "startSec": 22.86,
+     "endSec": 23.04
+    },
+    {
+     "text": "it",
+     "startSec": 23.04,
+     "endSec": 23.16
+    },
+    {
+     "text": "should",
+     "startSec": 23.16,
+     "endSec": 23.32
+    },
+    {
+     "text": "not",
+     "startSec": 23.32,
+     "endSec": 23.5
+    },
+    {
+     "text": "take",
+     "startSec": 23.5,
+     "endSec": 23.78
+    },
+    {
+     "text": "long.",
+     "startSec": 23.78,
+     "endSec": 24.08
+    }
+   ],
+   "linking": [
+    {
+     "span": "kind of",
+     "type": "reduction",
+     "ipa": "/ˈkaɪndə/",
+     "noteJa": "kind of の of が /əv/ から /ə/ に弱って kind にくっつき、「カインド オブ」ではなく「カインダ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "startSec": 25.483,
+   "endSec": 30.158,
+   "text": "Sounds good. How many boxes are there? I don't know if my car is big enough.",
+   "translationJa": "いいね。段ボールはいくつあるの?僕の車で足りるかどうか分からないや。",
+   "chunks": [
+    {
+     "text": "Sounds good.",
+     "startSec": 25.483,
+     "endSec": 26.123
+    },
+    {
+     "text": "How many boxes are there?",
+     "startSec": 26.423,
+     "endSec": 27.523
+    },
+    {
+     "text": "I don't know if my car is big enough.",
+     "startSec": 27.523,
+     "endSec": 29.603
+    }
+   ],
+   "words": [
+    {
+     "text": "Sounds",
+     "startSec": 25.483,
+     "endSec": 25.723
+    },
+    {
+     "text": "good.",
+     "startSec": 25.723,
+     "endSec": 26.123
+    },
+    {
+     "text": "How",
+     "startSec": 26.423,
+     "endSec": 26.563
+    },
+    {
+     "text": "many",
+     "startSec": 26.563,
+     "endSec": 26.703
+    },
+    {
+     "text": "boxes",
+     "startSec": 26.703,
+     "endSec": 27.063
+    },
+    {
+     "text": "are",
+     "startSec": 27.063,
+     "endSec": 27.303
+    },
+    {
+     "text": "there?",
+     "startSec": 27.303,
+     "endSec": 27.523
+    },
+    {
+     "text": "I",
+     "startSec": 27.523,
+     "endSec": 28.063
+    },
+    {
+     "text": "don't",
+     "startSec": 28.063,
+     "endSec": 28.263
+    },
+    {
+     "text": "know",
+     "startSec": 28.263,
+     "endSec": 28.383
+    },
+    {
+     "text": "if",
+     "startSec": 28.383,
+     "endSec": 28.523
+    },
+    {
+     "text": "my",
+     "startSec": 28.523,
+     "endSec": 28.683
+    },
+    {
+     "text": "car",
+     "startSec": 28.683,
+     "endSec": 28.923
+    },
+    {
+     "text": "is",
+     "startSec": 28.923,
+     "endSec": 29.123
+    },
+    {
+     "text": "big",
+     "startSec": 29.123,
+     "endSec": 29.283
+    },
+    {
+     "text": "enough.",
+     "startSec": 29.283,
+     "endSec": 29.603
+    }
+   ],
+   "linking": [
+    {
+     "span": "How many",
+     "type": "linking",
+     "ipa": "/haʊ‿ˈmɛni/",
+     "noteJa": "How の母音と many がつながって一息で聞こえ、「ハウ メニー」が「ハウメニー」のようになります。"
+    },
+    {
+     "span": "don't know",
+     "type": "reduction",
+     "ipa": "/dəˈnoʊ/",
+     "noteJa": "don't know の /t/ が落ちて /dənoʊ/ に縮まり、「ドント ノウ」ではなく「ダノウ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "startSec": 30.658,
+   "endSec": 36.44,
+   "text": "About twenty. My kind neighbor will let me use his truck, so one trip may be enough.",
+   "translationJa": "20個くらい。親切な隣人がトラックを貸してくれるから、1回で足りるかも。",
+   "chunks": [
+    {
+     "text": "About twenty.",
+     "startSec": 30.658,
+     "endSec": 31.278
+    },
+    {
+     "text": "My kind neighbor will let me use his truck,",
+     "startSec": 31.738,
+     "endSec": 33.698
+    },
+    {
+     "text": "so one trip may be enough.",
+     "startSec": 34.058,
+     "endSec": 35.518
+    }
+   ],
+   "words": [
+    {
+     "text": "About",
+     "startSec": 30.658,
+     "endSec": 30.898
+    },
+    {
+     "text": "twenty.",
+     "startSec": 30.898,
+     "endSec": 31.278
+    },
+    {
+     "text": "My",
+     "startSec": 31.738,
+     "endSec": 31.918
+    },
+    {
+     "text": "kind",
+     "startSec": 31.918,
+     "endSec": 32.098
+    },
+    {
+     "text": "neighbor",
+     "startSec": 32.098,
+     "endSec": 32.498
+    },
+    {
+     "text": "will",
+     "startSec": 32.498,
+     "endSec": 32.738
+    },
+    {
+     "text": "let",
+     "startSec": 32.738,
+     "endSec": 32.918
+    },
+    {
+     "text": "me",
+     "startSec": 32.918,
+     "endSec": 33.038
+    },
+    {
+     "text": "use",
+     "startSec": 33.038,
+     "endSec": 33.258
+    },
+    {
+     "text": "his",
+     "startSec": 33.258,
+     "endSec": 33.398
+    },
+    {
+     "text": "truck,",
+     "startSec": 33.398,
+     "endSec": 33.698
+    },
+    {
+     "text": "so",
+     "startSec": 34.058,
+     "endSec": 34.298
+    },
+    {
+     "text": "one",
+     "startSec": 34.298,
+     "endSec": 34.538
+    },
+    {
+     "text": "trip",
+     "startSec": 34.538,
+     "endSec": 34.818
+    },
+    {
+     "text": "may",
+     "startSec": 34.818,
+     "endSec": 35.078
+    },
+    {
+     "text": "be",
+     "startSec": 35.078,
+     "endSec": 35.238
+    },
+    {
+     "text": "enough.",
+     "startSec": 35.238,
+     "endSec": 35.518
+    }
+   ],
+   "linking": [
+    {
+     "span": "neighbor will",
+     "type": "linking",
+     "ipa": "/ˈneɪbər‿wɪl/",
+     "noteJa": "neighbor の語尾の /r/ が will につながって、「ネイバー ウィル」が「ネイバーウィル」のように一息で聞こえます。"
+    },
+    {
+     "span": "let me",
+     "type": "reduction",
+     "ipa": "/ˈlɛmi/",
+     "noteJa": "let me の /t/ が落ちて /ˈlɛmi/ に縮まり、「レット ミー」ではなく「レミー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "startSec": 36.94,
+   "endSec": 41.67,
+   "text": "Great. Give me the address, and I will be there by nine with gloves and tape.",
+   "translationJa": "いいね。住所を教えて。9時までに手袋とガムテープを持って行くよ。",
+   "chunks": [
+    {
+     "text": "Great.",
+     "startSec": 36.94,
+     "endSec": 37.22
+    },
+    {
+     "text": "Give me the address,",
+     "startSec": 37.58,
+     "endSec": 38.38
+    },
+    {
+     "text": "and I will be there by nine with gloves and tape.",
+     "startSec": 38.38,
+     "endSec": 40.8
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 36.94,
+     "endSec": 37.22
+    },
+    {
+     "text": "Give",
+     "startSec": 37.58,
+     "endSec": 37.74
+    },
+    {
+     "text": "me",
+     "startSec": 37.74,
+     "endSec": 37.88
+    },
+    {
+     "text": "the",
+     "startSec": 37.88,
+     "endSec": 38.02
+    },
+    {
+     "text": "address,",
+     "startSec": 38.02,
+     "endSec": 38.38
+    },
+    {
+     "text": "and",
+     "startSec": 38.38,
+     "endSec": 38.78
+    },
+    {
+     "text": "I",
+     "startSec": 38.78,
+     "endSec": 38.9
+    },
+    {
+     "text": "will",
+     "startSec": 38.9,
+     "endSec": 39.02
+    },
+    {
+     "text": "be",
+     "startSec": 39.02,
+     "endSec": 39.16
+    },
+    {
+     "text": "there",
+     "startSec": 39.16,
+     "endSec": 39.32
+    },
+    {
+     "text": "by",
+     "startSec": 39.32,
+     "endSec": 39.5
+    },
+    {
+     "text": "nine",
+     "startSec": 39.5,
+     "endSec": 39.76
+    },
+    {
+     "text": "with",
+     "startSec": 39.76,
+     "endSec": 40.04
+    },
+    {
+     "text": "gloves",
+     "startSec": 40.04,
+     "endSec": 40.26
+    },
+    {
+     "text": "and",
+     "startSec": 40.26,
+     "endSec": 40.54
+    },
+    {
+     "text": "tape.",
+     "startSec": 40.54,
+     "endSec": 40.8
+    }
+   ],
+   "linking": [
+    {
+     "span": "Give me",
+     "type": "reduction",
+     "ipa": "/ˈɡɪmi/",
+     "noteJa": "give me の /v/ が落ちて /ˈɡɪmi/ に縮まり、「ギヴ ミー」ではなく「ギミー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "startSec": 42.17,
+   "endSec": 47.261,
+   "text": "Thank you! I will make lunch for us. I wanna pay you back with pizza and salad.",
+   "translationJa": "ありがとう!昼ごはんは私が作るね。ピザとサラダでお礼がしたいの。",
+   "chunks": [
+    {
+     "text": "Thank you!",
+     "startSec": 42.17,
+     "endSec": 42.61
+    },
+    {
+     "text": "I will make lunch for us.",
+     "startSec": 42.89,
+     "endSec": 44.19
+    },
+    {
+     "text": "I wanna pay you back with pizza and salad.",
+     "startSec": 44.69,
+     "endSec": 46.73
+    }
+   ],
+   "words": [
+    {
+     "text": "Thank",
+     "startSec": 42.17,
+     "endSec": 42.37
+    },
+    {
+     "text": "you!",
+     "startSec": 42.37,
+     "endSec": 42.61
+    },
+    {
+     "text": "I",
+     "startSec": 42.89,
+     "endSec": 43.07
+    },
+    {
+     "text": "will",
+     "startSec": 43.07,
+     "endSec": 43.21
+    },
+    {
+     "text": "make",
+     "startSec": 43.21,
+     "endSec": 43.39
+    },
+    {
+     "text": "lunch",
+     "startSec": 43.39,
+     "endSec": 43.67
+    },
+    {
+     "text": "for",
+     "startSec": 43.67,
+     "endSec": 43.93
+    },
+    {
+     "text": "us.",
+     "startSec": 43.93,
+     "endSec": 44.19
+    },
+    {
+     "text": "I",
+     "startSec": 44.69,
+     "endSec": 44.81
+    },
+    {
+     "text": "wanna",
+     "startSec": 44.81,
+     "endSec": 45.01
+    },
+    {
+     "text": "pay",
+     "startSec": 45.01,
+     "endSec": 45.25
+    },
+    {
+     "text": "you",
+     "startSec": 45.25,
+     "endSec": 45.43
+    },
+    {
+     "text": "back",
+     "startSec": 45.43,
+     "endSec": 45.61
+    },
+    {
+     "text": "with",
+     "startSec": 45.61,
+     "endSec": 45.79
+    },
+    {
+     "text": "pizza",
+     "startSec": 45.79,
+     "endSec": 46.07
+    },
+    {
+     "text": "and",
+     "startSec": 46.07,
+     "endSec": 46.37
+    },
+    {
+     "text": "salad.",
+     "startSec": 46.37,
+     "endSec": 46.73
+    }
+   ],
+   "linking": [
+    {
+     "span": "wanna",
+     "type": "reduction",
+     "ipa": "/ˈwɑnə/",
+     "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "startSec": 47.761,
+   "endSec": 52.487,
+   "text": "Pizza is the best payment. See you at nine. I gotta run to my class now.",
+   "translationJa": "ピザは最高の報酬だね。じゃあ9時に。今は授業に走らないといけないんだ。",
+   "chunks": [
+    {
+     "text": "Pizza is the best payment.",
+     "startSec": 47.761,
+     "endSec": 49.061
+    },
+    {
+     "text": "See you at nine.",
+     "startSec": 49.541,
+     "endSec": 50.221
+    },
+    {
+     "text": "I gotta run to my class now.",
+     "startSec": 50.561,
+     "endSec": 51.981
+    }
+   ],
+   "words": [
+    {
+     "text": "Pizza",
+     "startSec": 47.761,
+     "endSec": 47.941
+    },
+    {
+     "text": "is",
+     "startSec": 47.941,
+     "endSec": 48.261
+    },
+    {
+     "text": "the",
+     "startSec": 48.261,
+     "endSec": 48.401
+    },
+    {
+     "text": "best",
+     "startSec": 48.401,
+     "endSec": 48.601
+    },
+    {
+     "text": "payment.",
+     "startSec": 48.601,
+     "endSec": 49.061
+    },
+    {
+     "text": "See",
+     "startSec": 49.541,
+     "endSec": 49.701
+    },
+    {
+     "text": "you",
+     "startSec": 49.701,
+     "endSec": 49.861
+    },
+    {
+     "text": "at",
+     "startSec": 49.861,
+     "endSec": 49.961
+    },
+    {
+     "text": "nine.",
+     "startSec": 49.961,
+     "endSec": 50.221
+    },
+    {
+     "text": "I",
+     "startSec": 50.561,
+     "endSec": 50.661
+    },
+    {
+     "text": "gotta",
+     "startSec": 50.661,
+     "endSec": 50.841
+    },
+    {
+     "text": "run",
+     "startSec": 50.841,
+     "endSec": 51.081
+    },
+    {
+     "text": "to",
+     "startSec": 51.081,
+     "endSec": 51.241
+    },
+    {
+     "text": "my",
+     "startSec": 51.241,
+     "endSec": 51.341
+    },
+    {
+     "text": "class",
+     "startSec": 51.341,
+     "endSec": 51.601
+    },
+    {
+     "text": "now.",
+     "startSec": 51.601,
+     "endSec": 51.981
+    }
+   ],
+   "linking": [
+    {
+     "span": "Pizza is",
+     "type": "intrusion",
+     "ipa": "/ˈpiːtsə‿j‿ɪz/",
+     "noteJa": "Pizza の母音の後ろに /j/ が挟まって is につながり、「ピザ イズ」ではなく「ピザィズ」のように聞こえます。"
+    },
+    {
+     "span": "gotta",
+     "type": "reduction",
+     "ipa": "/ˈɡɑɾə/",
+     "noteJa": "got to が /ɡɑt tu/ から /ˈɡɑɾə/ に縮まり、「ガット トゥ」ではなく「ガラ」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,225 @@
+{
+  "id": "at-the-flower-shop",
+  "title": "At the Flower Shop",
+  "titleJa": "花屋で花を買う",
+  "type": "conversation",
+  "level": "beginner",
+  "category": "flower-shop",
+  "speakerNames": {
+    "female": "Florist",
+    "male": "Customer"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "male",
+      "text": "Hi. I want to buy some flowers for my mother. May I look around first?",
+      "translationJa": "こんにちは。母に贈る花を買いたいのですが。少し見て回ってもいいですか。",
+      "chunks": [
+        "Hi.",
+        "I want to buy some flowers for my mother.",
+        "May I look around first?"
+      ],
+      "linking": [
+        {
+          "span": "May I",
+          "type": "intrusion",
+          "ipa": "/meɪ‿j‿aɪ/",
+          "noteJa": "母音で終わる May の後ろに軽い /j/ が挟まって I につながり、「メイ アイ」ではなく「メイヤイ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "female",
+      "text": "Of course. Take your time. Do you have a color in mind?",
+      "translationJa": "どうぞごゆっくり。色のご希望はありますか。",
+      "chunks": [
+        "Of course.",
+        "Take your time.",
+        "Do you have a color in mind?"
+      ],
+      "linking": [
+        {
+          "span": "Do you",
+          "type": "palatalization",
+          "ipa": "/dʒu/",
+          "noteJa": "Do の /d/ が you の /j/ と混ざって「ドゥ ユー」ではなく「ジュ」と一語のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "male",
+      "text": "She loves pink and yellow. Can I see if you have any roses?",
+      "translationJa": "母はピンクと黄色が好きなんです。バラがあるか見てもいいですか。",
+      "chunks": [
+        "She loves pink and yellow.",
+        "Can I see if you have any roses?"
+      ],
+      "linking": [
+        {
+          "span": "see if",
+          "type": "intrusion",
+          "ipa": "/siː‿j‿ɪf/",
+          "noteJa": "母音で終わる see と母音で始まる if の間に /j/ が挟まり、「シー イフ」ではなく「シーユィフ」のようにつながります。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "female",
+      "text": "We are out of pink roses, but these tulips are very popular.",
+      "translationJa": "ピンクのバラは売り切れですが、このチューリップがとても人気ですよ。",
+      "chunks": [
+        "We are out of pink roses,",
+        "but these tulips are very popular."
+      ],
+      "linking": [
+        {
+          "span": "We are",
+          "type": "intrusion",
+          "ipa": "/wi‿jɑr/",
+          "noteJa": "We の母音 /i/ の後ろに /j/ が滑り込んで are につながり、「ウィ アー」ではなく「ウィヤー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "male",
+      "text": "They are lovely. How much are they? I do not want to go over fifty dollars.",
+      "translationJa": "素敵ですね。いくらですか。50ドルを超えたくないんです。",
+      "chunks": [
+        "They are lovely.",
+        "How much are they?",
+        "I do not want to go over fifty dollars."
+      ],
+      "linking": [
+        {
+          "span": "They are",
+          "type": "intrusion",
+          "ipa": "/ðeɪ‿jɑr/",
+          "noteJa": "They の二重母音の後ろに /j/ が挟まって are につながり、「ゼイ アー」ではなく「ゼイヤー」のように聞こえます。"
+        },
+        {
+          "span": "go over",
+          "type": "intrusion",
+          "ipa": "/ɡoʊ‿w‿ˈoʊvər/",
+          "noteJa": "go の母音 /oʊ/ の後ろに /w/ が滑り込み、over とつながって「ゴー オーバー」ではなく「ゴウウォーバー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "female",
+      "text": "This bunch is forty dollars. We can wrap it and add a free card.",
+      "translationJa": "この花束は40ドルです。ラッピングと無料のカードをお付けできますよ。",
+      "chunks": [
+        "This bunch is forty dollars.",
+        "We can wrap it and add a free card."
+      ],
+      "linking": [
+        {
+          "span": "wrap it",
+          "type": "linking",
+          "ipa": "/ræp‿ɪt/",
+          "noteJa": "wrap の語尾の /p/ が it の母音につながって、「ラップ イット」が「ラッピット」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "male",
+      "text": "Great. Could you throw in a ribbon? I want to say it is from both of us.",
+      "translationJa": "いいですね。リボンを1本付けてもらえますか。私たち二人からの贈り物だと伝えたいんです。",
+      "chunks": [
+        "Great.",
+        "Could you throw in a ribbon?",
+        "I want to say it is from both of us."
+      ],
+      "linking": [
+        {
+          "span": "throw in",
+          "type": "intrusion",
+          "ipa": "/θroʊ‿w‿ɪn/",
+          "noteJa": "throw の母音 /oʊ/ の後ろに /w/ が挟まって in につながり、「スロー イン」ではなく「スロウウィン」のように聞こえます。"
+        },
+        {
+          "span": "say it",
+          "type": "intrusion",
+          "ipa": "/seɪ‿j‿ɪt/",
+          "noteJa": "say の二重母音の後ろに /j/ が挟まって it につながり、「セイ イット」ではなく「セイィット」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "female",
+      "text": "Sure. A red ribbon looks nice on it. What do you want to say on the card?",
+      "translationJa": "かしこまりました。赤いリボンが合いますね。カードには何と書きましょうか。",
+      "chunks": [
+        "Sure.",
+        "A red ribbon looks nice on it.",
+        "What do you want to say on the card?"
+      ],
+      "linking": [
+        {
+          "span": "What do",
+          "type": "reduction",
+          "ipa": "/wʌɾə/",
+          "noteJa": "What do が /wʌt du/ から /wʌɾə/ に縮まり、「ホワット ドゥ」ではなく「ワッダ」のように聞こえます。"
+        },
+        {
+          "span": "say on",
+          "type": "intrusion",
+          "ipa": "/seɪ‿w‿ɑn/",
+          "noteJa": "say の後ろに /w/ が滑り込んで on につながり、「セイ オン」ではなく「セイウォン」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "male",
+      "text": "Please write, \"Happy birthday. We are always thinking of you.\"",
+      "translationJa": "「お誕生日おめでとう。私たちはいつもあなたのことを考えています」と書いてください。",
+      "chunks": [
+        "Please write,",
+        "\"Happy birthday.",
+        "We are always thinking of you.\""
+      ],
+      "linking": [
+        {
+          "span": "We are",
+          "type": "intrusion",
+          "ipa": "/wi‿jɑr/",
+          "noteJa": "We の後ろに /j/ が挟まって are につながり、「ウィ アー」ではなく「ウィヤー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "female",
+      "text": "It will be ready by two. You are the first customer today, so it is on us.",
+      "translationJa": "2時までに用意します。本日お客様第一号なので、カードはサービスしますね。",
+      "chunks": [
+        "It will be ready by two.",
+        "You are the first customer today,",
+        "so it is on us."
+      ],
+      "linking": [
+        {
+          "span": "You are",
+          "type": "intrusion",
+          "ipa": "/ju‿wɑr/",
+          "noteJa": "You の母音 /u/ の後ろに /w/ が挟まって are につながり、「ユー アー」ではなく「ユーワー」のように聞こえます。"
+        },
+        {
+          "span": "so it",
+          "type": "intrusion",
+          "ipa": "/soʊ‿w‿ɪt/",
+          "noteJa": "so の母音 /oʊ/ の後ろに /w/ が挟まって it につながり、「ソー イット」ではなく「ソウウィット」のように聞こえます。"
+        }
+      ]
+    }
+  ]
+}

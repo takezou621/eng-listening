@@ -1,0 +1,1323 @@
+{
+ "id": "a-morning-at-the-market",
+ "title": "A Morning at the Farmers Market",
+ "titleJa": "朝の農産物直売市で",
+ "type": "monologue",
+ "level": "intermediate",
+ "category": "farmers-market",
+ "audio": "audio.m4a",
+ "durationSec": 62.799,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-13T18:12:06Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 5.353,
+   "text": "Last Saturday was my day off, so I went out to the farmers market near my house.",
+   "translationJa": "先週の土曜は休みだったので、家の近くの農産物直売市へ出かけました。",
+   "chunks": [
+    {
+     "text": "Last Saturday was my day off,",
+     "startSec": 0.0,
+     "endSec": 1.74
+    },
+    {
+     "text": "so I went out to the farmers market near my house.",
+     "startSec": 2.02,
+     "endSec": 4.36
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.2
+    },
+    {
+     "text": "Saturday",
+     "startSec": 0.2,
+     "endSec": 0.62
+    },
+    {
+     "text": "was",
+     "startSec": 0.62,
+     "endSec": 0.98
+    },
+    {
+     "text": "my",
+     "startSec": 0.98,
+     "endSec": 1.2
+    },
+    {
+     "text": "day",
+     "startSec": 1.2,
+     "endSec": 1.38
+    },
+    {
+     "text": "off,",
+     "startSec": 1.38,
+     "endSec": 1.74
+    },
+    {
+     "text": "so",
+     "startSec": 2.02,
+     "endSec": 2.16
+    },
+    {
+     "text": "I",
+     "startSec": 2.16,
+     "endSec": 2.3
+    },
+    {
+     "text": "went",
+     "startSec": 2.3,
+     "endSec": 2.46
+    },
+    {
+     "text": "out",
+     "startSec": 2.46,
+     "endSec": 2.66
+    },
+    {
+     "text": "to",
+     "startSec": 2.66,
+     "endSec": 2.8
+    },
+    {
+     "text": "the",
+     "startSec": 2.8,
+     "endSec": 2.88
+    },
+    {
+     "text": "farmers",
+     "startSec": 2.88,
+     "endSec": 3.34
+    },
+    {
+     "text": "market",
+     "startSec": 3.34,
+     "endSec": 3.56
+    },
+    {
+     "text": "near",
+     "startSec": 3.56,
+     "endSec": 3.88
+    },
+    {
+     "text": "my",
+     "startSec": 3.88,
+     "endSec": 4.06
+    },
+    {
+     "text": "house.",
+     "startSec": 4.06,
+     "endSec": 4.36
+    }
+   ],
+   "linking": [
+    {
+     "span": "day off,",
+     "type": "intrusion",
+     "ipa": "/deɪ‿j‿ɔf/",
+     "noteJa": "day の二重母音の後ろに /j/ が挟まって off につながり、「デイ オフ」ではなく「デイヨフ」のように聞こえます。"
+    },
+    {
+     "span": "so I",
+     "type": "intrusion",
+     "ipa": "/soʊ‿w‿aɪ/",
+     "noteJa": "so の母音 /oʊ/ の後ろに /w/ が挟まって I につながり、「ソー アイ」ではなく「ソウワイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 5.853,
+   "endSec": 11.342,
+   "text": "The idea was simple: buy fresh vegetables and try something I had never eaten.",
+   "translationJa": "ねらいは単純で、新鮮な野菜を買って、食べたことのないものを試してみることでした。",
+   "chunks": [
+    {
+     "text": "The idea was simple:",
+     "startSec": 5.853,
+     "endSec": 6.893
+    },
+    {
+     "text": "buy fresh vegetables and try something I had never eaten.",
+     "startSec": 7.513,
+     "endSec": 10.433
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 5.853,
+     "endSec": 5.933
+    },
+    {
+     "text": "idea",
+     "startSec": 5.933,
+     "endSec": 6.213
+    },
+    {
+     "text": "was",
+     "startSec": 6.213,
+     "endSec": 6.513
+    },
+    {
+     "text": "simple:",
+     "startSec": 6.513,
+     "endSec": 6.893
+    },
+    {
+     "text": "buy",
+     "startSec": 7.513,
+     "endSec": 7.673
+    },
+    {
+     "text": "fresh",
+     "startSec": 7.673,
+     "endSec": 8.093
+    },
+    {
+     "text": "vegetables",
+     "startSec": 8.093,
+     "endSec": 8.613
+    },
+    {
+     "text": "and",
+     "startSec": 8.613,
+     "endSec": 8.973
+    },
+    {
+     "text": "try",
+     "startSec": 8.973,
+     "endSec": 9.173
+    },
+    {
+     "text": "something",
+     "startSec": 9.173,
+     "endSec": 9.513
+    },
+    {
+     "text": "I",
+     "startSec": 9.513,
+     "endSec": 9.733
+    },
+    {
+     "text": "had",
+     "startSec": 9.733,
+     "endSec": 9.893
+    },
+    {
+     "text": "never",
+     "startSec": 9.893,
+     "endSec": 10.213
+    },
+    {
+     "text": "eaten.",
+     "startSec": 10.213,
+     "endSec": 10.433
+    }
+   ],
+   "linking": [
+    {
+     "span": "The idea",
+     "type": "intrusion",
+     "ipa": "/ði‿j‿aɪˈdiːə/",
+     "noteJa": "The が /ði/ に弱まり、その母音の後ろに /j/ が挟まって idea につながり、「ジ アイディア」ではなく「ジヤイディア」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 11.842,
+   "endSec": 16.7,
+   "text": "The market opens at seven, but many people go early to get the best fruit.",
+   "translationJa": "市場は7時に開きますが、一番いい果物を手に入れるために大勢が早く来ます。",
+   "chunks": [
+    {
+     "text": "The market opens at seven,",
+     "startSec": 11.842,
+     "endSec": 13.202
+    },
+    {
+     "text": "but many people go early to get the best fruit.",
+     "startSec": 13.502,
+     "endSec": 15.782
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 11.842,
+     "endSec": 11.922
+    },
+    {
+     "text": "market",
+     "startSec": 11.922,
+     "endSec": 12.202
+    },
+    {
+     "text": "opens",
+     "startSec": 12.202,
+     "endSec": 12.542
+    },
+    {
+     "text": "at",
+     "startSec": 12.542,
+     "endSec": 12.862
+    },
+    {
+     "text": "seven,",
+     "startSec": 12.862,
+     "endSec": 13.202
+    },
+    {
+     "text": "but",
+     "startSec": 13.502,
+     "endSec": 13.622
+    },
+    {
+     "text": "many",
+     "startSec": 13.622,
+     "endSec": 13.802
+    },
+    {
+     "text": "people",
+     "startSec": 13.802,
+     "endSec": 14.242
+    },
+    {
+     "text": "go",
+     "startSec": 14.242,
+     "endSec": 14.442
+    },
+    {
+     "text": "early",
+     "startSec": 14.442,
+     "endSec": 14.682
+    },
+    {
+     "text": "to",
+     "startSec": 14.682,
+     "endSec": 14.962
+    },
+    {
+     "text": "get",
+     "startSec": 14.962,
+     "endSec": 15.102
+    },
+    {
+     "text": "the",
+     "startSec": 15.102,
+     "endSec": 15.242
+    },
+    {
+     "text": "best",
+     "startSec": 15.242,
+     "endSec": 15.442
+    },
+    {
+     "text": "fruit.",
+     "startSec": 15.442,
+     "endSec": 15.782
+    }
+   ],
+   "linking": [
+    {
+     "span": "go early",
+     "type": "intrusion",
+     "ipa": "/ɡoʊ‿w‿ˈɜrli/",
+     "noteJa": "go の母音 /oʊ/ の後ろに /w/ が滑り込んで early につながり、「ゴー アーリー」ではなく「ゴウワーリー」のように聞こえます。"
+    },
+    {
+     "span": "best fruit.",
+     "type": "elision",
+     "ipa": "/bɛs‿fɹuːt/",
+     "noteJa": "best の語尾の /t/ が次の子音 /f/ の前で落ち、「ベスト フルート」ではなく「ベス フルート」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 17.2,
+   "endSec": 22.322,
+   "text": "I saw a long line in front of a small stand that sold sweet strawberries.",
+   "translationJa": "甘いイチゴを売る小さな露店の前に、長い列ができているのが見えました。",
+   "chunks": [
+    {
+     "text": "I saw a long line in front of a small stand",
+     "startSec": 17.2,
+     "endSec": 19.8
+    },
+    {
+     "text": "that sold sweet strawberries.",
+     "startSec": 19.8,
+     "endSec": 21.12
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 17.2,
+     "endSec": 17.28
+    },
+    {
+     "text": "saw",
+     "startSec": 17.28,
+     "endSec": 17.56
+    },
+    {
+     "text": "a",
+     "startSec": 17.56,
+     "endSec": 17.74
+    },
+    {
+     "text": "long",
+     "startSec": 17.74,
+     "endSec": 17.94
+    },
+    {
+     "text": "line",
+     "startSec": 17.94,
+     "endSec": 18.28
+    },
+    {
+     "text": "in",
+     "startSec": 18.28,
+     "endSec": 18.54
+    },
+    {
+     "text": "front",
+     "startSec": 18.54,
+     "endSec": 18.8
+    },
+    {
+     "text": "of",
+     "startSec": 18.8,
+     "endSec": 19.0
+    },
+    {
+     "text": "a",
+     "startSec": 19.0,
+     "endSec": 19.1
+    },
+    {
+     "text": "small",
+     "startSec": 19.1,
+     "endSec": 19.36
+    },
+    {
+     "text": "stand",
+     "startSec": 19.36,
+     "endSec": 19.8
+    },
+    {
+     "text": "that",
+     "startSec": 19.8,
+     "endSec": 20.08
+    },
+    {
+     "text": "sold",
+     "startSec": 20.08,
+     "endSec": 20.3
+    },
+    {
+     "text": "sweet",
+     "startSec": 20.3,
+     "endSec": 20.68
+    },
+    {
+     "text": "strawberries.",
+     "startSec": 20.68,
+     "endSec": 21.12
+    }
+   ],
+   "linking": [
+    {
+     "span": "saw a",
+     "type": "intrusion",
+     "ipa": "/sɔː‿w‿ə/",
+     "noteJa": "saw の母音の後ろに /w/ が挟まって a につながり、「ソー ア」ではなく「ソーワ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 22.822,
+   "endSec": 27.052,
+   "text": "A farmer handed me a sample and told me to try it, so I did.",
+   "translationJa": "農家の人が試食用をくれて、「食べてみて」と言ったので、食べてみました。",
+   "chunks": [
+    {
+     "text": "A farmer handed me a sample",
+     "startSec": 22.822,
+     "endSec": 24.262
+    },
+    {
+     "text": "and told me to try it, so I did.",
+     "startSec": 24.262,
+     "endSec": 26.222
+    }
+   ],
+   "words": [
+    {
+     "text": "A",
+     "startSec": 22.822,
+     "endSec": 22.902
+    },
+    {
+     "text": "farmer",
+     "startSec": 22.902,
+     "endSec": 23.182
+    },
+    {
+     "text": "handed",
+     "startSec": 23.182,
+     "endSec": 23.582
+    },
+    {
+     "text": "me",
+     "startSec": 23.582,
+     "endSec": 23.822
+    },
+    {
+     "text": "a",
+     "startSec": 23.822,
+     "endSec": 23.942
+    },
+    {
+     "text": "sample",
+     "startSec": 23.942,
+     "endSec": 24.262
+    },
+    {
+     "text": "and",
+     "startSec": 24.262,
+     "endSec": 24.582
+    },
+    {
+     "text": "told",
+     "startSec": 24.582,
+     "endSec": 24.782
+    },
+    {
+     "text": "me",
+     "startSec": 24.782,
+     "endSec": 24.962
+    },
+    {
+     "text": "to",
+     "startSec": 24.962,
+     "endSec": 25.102
+    },
+    {
+     "text": "try",
+     "startSec": 25.102,
+     "endSec": 25.342
+    },
+    {
+     "text": "it,",
+     "startSec": 25.342,
+     "endSec": 25.522
+    },
+    {
+     "text": "so",
+     "startSec": 25.722,
+     "endSec": 25.862
+    },
+    {
+     "text": "I",
+     "startSec": 25.862,
+     "endSec": 26.002
+    },
+    {
+     "text": "did.",
+     "startSec": 26.002,
+     "endSec": 26.222
+    }
+   ],
+   "linking": [
+    {
+     "span": "handed me",
+     "type": "elision",
+     "ipa": "/ˈhændɪ mi/",
+     "noteJa": "handed の語尾の /d/ が次の /m/ の前で落ち、「ハンディド ミー」ではなく「ハンディ ミー」のように聞こえます。"
+    },
+    {
+     "span": "try it,",
+     "type": "intrusion",
+     "ipa": "/traɪ‿w‿ɪt/",
+     "noteJa": "try の二重母音の後ろに /w/ が挟まって it につながり、「トライ イット」ではなく「トライウィット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 27.552,
+   "endSec": 31.315,
+   "text": "They were so sweet that I bought two boxes on the spot.",
+   "translationJa": "とても甘かったので、その場で2箱買ってしまいました。",
+   "chunks": [
+    {
+     "text": "They were so sweet",
+     "startSec": 27.552,
+     "endSec": 28.552
+    },
+    {
+     "text": "that I bought two boxes on the spot.",
+     "startSec": 28.552,
+     "endSec": 30.372
+    }
+   ],
+   "words": [
+    {
+     "text": "They",
+     "startSec": 27.552,
+     "endSec": 27.692
+    },
+    {
+     "text": "were",
+     "startSec": 27.692,
+     "endSec": 27.832
+    },
+    {
+     "text": "so",
+     "startSec": 27.832,
+     "endSec": 28.092
+    },
+    {
+     "text": "sweet",
+     "startSec": 28.092,
+     "endSec": 28.552
+    },
+    {
+     "text": "that",
+     "startSec": 28.552,
+     "endSec": 28.792
+    },
+    {
+     "text": "I",
+     "startSec": 28.792,
+     "endSec": 28.912
+    },
+    {
+     "text": "bought",
+     "startSec": 28.912,
+     "endSec": 29.092
+    },
+    {
+     "text": "two",
+     "startSec": 29.092,
+     "endSec": 29.392
+    },
+    {
+     "text": "boxes",
+     "startSec": 29.392,
+     "endSec": 29.752
+    },
+    {
+     "text": "on",
+     "startSec": 29.752,
+     "endSec": 30.052
+    },
+    {
+     "text": "the",
+     "startSec": 30.052,
+     "endSec": 30.152
+    },
+    {
+     "text": "spot.",
+     "startSec": 30.152,
+     "endSec": 30.372
+    }
+   ],
+   "linking": [
+    {
+     "span": "bought two",
+     "type": "elision",
+     "ipa": "/bɔt tu/",
+     "noteJa": "bought の語尾の /t/ が次の two の /t/ と重なって落ち、「ボート トゥー」ではなく「ボットゥー」のように短く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 31.815,
+   "endSec": 37.203,
+   "text": "Next to the fruit stand, an old man was selling bread, cheese, and fresh eggs.",
+   "translationJa": "果物屋の隣では、お年寄りの男性がパン、チーズ、新鮮な卵を売っていました。",
+   "chunks": [
+    {
+     "text": "Next to the fruit stand,",
+     "startSec": 31.815,
+     "endSec": 32.935
+    },
+    {
+     "text": "an old man was selling bread, cheese, and fresh eggs.",
+     "startSec": 32.935,
+     "endSec": 36.255
+    }
+   ],
+   "words": [
+    {
+     "text": "Next",
+     "startSec": 31.815,
+     "endSec": 32.015
+    },
+    {
+     "text": "to",
+     "startSec": 32.015,
+     "endSec": 32.235
+    },
+    {
+     "text": "the",
+     "startSec": 32.235,
+     "endSec": 32.315
+    },
+    {
+     "text": "fruit",
+     "startSec": 32.315,
+     "endSec": 32.535
+    },
+    {
+     "text": "stand,",
+     "startSec": 32.535,
+     "endSec": 32.935
+    },
+    {
+     "text": "an",
+     "startSec": 32.935,
+     "endSec": 33.295
+    },
+    {
+     "text": "old",
+     "startSec": 33.295,
+     "endSec": 33.475
+    },
+    {
+     "text": "man",
+     "startSec": 33.475,
+     "endSec": 33.755
+    },
+    {
+     "text": "was",
+     "startSec": 33.755,
+     "endSec": 33.995
+    },
+    {
+     "text": "selling",
+     "startSec": 33.995,
+     "endSec": 34.275
+    },
+    {
+     "text": "bread,",
+     "startSec": 34.275,
+     "endSec": 34.595
+    },
+    {
+     "text": "cheese,",
+     "startSec": 34.935,
+     "endSec": 35.155
+    },
+    {
+     "text": "and",
+     "startSec": 35.515,
+     "endSec": 35.635
+    },
+    {
+     "text": "fresh",
+     "startSec": 35.635,
+     "endSec": 35.895
+    },
+    {
+     "text": "eggs.",
+     "startSec": 35.895,
+     "endSec": 36.255
+    }
+   ],
+   "linking": [
+    {
+     "span": "cheese, and",
+     "type": "intrusion",
+     "ipa": "/tʃiːz‿j‿ənd/",
+     "noteJa": "cheese の母音 /i/ の後ろに /j/ が挟まって and につながり、「チーズ アンド」ではなく「チーズヤンド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 37.703,
+   "endSec": 41.891,
+   "text": "I know his son from work, so we talked for a while about the weather.",
+   "translationJa": "息子さんが職場の知り合いなので、少しの間天気の話をしました。",
+   "chunks": [
+    {
+     "text": "I know his son from work,",
+     "startSec": 37.703,
+     "endSec": 38.943
+    },
+    {
+     "text": "so we talked for a while about the weather.",
+     "startSec": 39.243,
+     "endSec": 41.003
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 37.703,
+     "endSec": 37.783
+    },
+    {
+     "text": "know",
+     "startSec": 37.783,
+     "endSec": 37.963
+    },
+    {
+     "text": "his",
+     "startSec": 37.963,
+     "endSec": 38.163
+    },
+    {
+     "text": "son",
+     "startSec": 38.163,
+     "endSec": 38.383
+    },
+    {
+     "text": "from",
+     "startSec": 38.383,
+     "endSec": 38.623
+    },
+    {
+     "text": "work,",
+     "startSec": 38.623,
+     "endSec": 38.943
+    },
+    {
+     "text": "so",
+     "startSec": 39.243,
+     "endSec": 39.363
+    },
+    {
+     "text": "we",
+     "startSec": 39.363,
+     "endSec": 39.483
+    },
+    {
+     "text": "talked",
+     "startSec": 39.483,
+     "endSec": 39.703
+    },
+    {
+     "text": "for",
+     "startSec": 39.703,
+     "endSec": 39.983
+    },
+    {
+     "text": "a",
+     "startSec": 39.983,
+     "endSec": 40.083
+    },
+    {
+     "text": "while",
+     "startSec": 40.083,
+     "endSec": 40.283
+    },
+    {
+     "text": "about",
+     "startSec": 40.283,
+     "endSec": 40.543
+    },
+    {
+     "text": "the",
+     "startSec": 40.543,
+     "endSec": 40.743
+    },
+    {
+     "text": "weather.",
+     "startSec": 40.743,
+     "endSec": 41.003
+    }
+   ],
+   "linking": [
+    {
+     "span": "so we",
+     "type": "intrusion",
+     "ipa": "/soʊ‿w‿wi/",
+     "noteJa": "so の母音 /oʊ/ の後ろに /w/ が挟まって we につながり、「ソー ウィー」ではなく「ソウウィー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 42.391,
+   "endSec": 46.675,
+   "text": "He told me that they open early every weekend, in rain or in sun.",
+   "translationJa": "雨でも晴れでも、毎週末早くから店を出していると教えてくれました。",
+   "chunks": [
+    {
+     "text": "He told me that they open early every weekend,",
+     "startSec": 42.391,
+     "endSec": 44.551
+    },
+    {
+     "text": "in rain or in sun.",
+     "startSec": 44.791,
+     "endSec": 45.731
+    }
+   ],
+   "words": [
+    {
+     "text": "He",
+     "startSec": 42.391,
+     "endSec": 42.491
+    },
+    {
+     "text": "told",
+     "startSec": 42.491,
+     "endSec": 42.671
+    },
+    {
+     "text": "me",
+     "startSec": 42.671,
+     "endSec": 42.931
+    },
+    {
+     "text": "that",
+     "startSec": 42.931,
+     "endSec": 43.111
+    },
+    {
+     "text": "they",
+     "startSec": 43.111,
+     "endSec": 43.231
+    },
+    {
+     "text": "open",
+     "startSec": 43.231,
+     "endSec": 43.471
+    },
+    {
+     "text": "early",
+     "startSec": 43.471,
+     "endSec": 43.771
+    },
+    {
+     "text": "every",
+     "startSec": 43.771,
+     "endSec": 44.131
+    },
+    {
+     "text": "weekend,",
+     "startSec": 44.131,
+     "endSec": 44.551
+    },
+    {
+     "text": "in",
+     "startSec": 44.791,
+     "endSec": 44.891
+    },
+    {
+     "text": "rain",
+     "startSec": 44.891,
+     "endSec": 45.131
+    },
+    {
+     "text": "or",
+     "startSec": 45.131,
+     "endSec": 45.371
+    },
+    {
+     "text": "in",
+     "startSec": 45.371,
+     "endSec": 45.511
+    },
+    {
+     "text": "sun.",
+     "startSec": 45.511,
+     "endSec": 45.731
+    }
+   ],
+   "linking": [
+    {
+     "span": "open early",
+     "type": "intrusion",
+     "ipa": "/ˈoʊpən‿j‿ˈɜrli/",
+     "noteJa": "open の母音の後ろに /j/ が挟まって early につながり、「オープン アーリー」ではなく「オープンヤーリー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 47.175,
+   "endSec": 51.956,
+   "text": "I bought a loaf of bread, three apples, and some honey for my breakfast.",
+   "translationJa": "朝食用に、パンを1斤、リンゴを3個、それに蜂蜜を少し買いました。",
+   "chunks": [
+    {
+     "text": "I bought a loaf of bread,",
+     "startSec": 47.175,
+     "endSec": 48.315
+    },
+    {
+     "text": "three apples, and some honey for my breakfast.",
+     "startSec": 48.695,
+     "endSec": 50.895
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 47.175,
+     "endSec": 47.255
+    },
+    {
+     "text": "bought",
+     "startSec": 47.255,
+     "endSec": 47.475
+    },
+    {
+     "text": "a",
+     "startSec": 47.475,
+     "endSec": 47.635
+    },
+    {
+     "text": "loaf",
+     "startSec": 47.635,
+     "endSec": 47.835
+    },
+    {
+     "text": "of",
+     "startSec": 47.835,
+     "endSec": 48.015
+    },
+    {
+     "text": "bread,",
+     "startSec": 48.015,
+     "endSec": 48.315
+    },
+    {
+     "text": "three",
+     "startSec": 48.695,
+     "endSec": 48.855
+    },
+    {
+     "text": "apples,",
+     "startSec": 48.855,
+     "endSec": 49.255
+    },
+    {
+     "text": "and",
+     "startSec": 49.615,
+     "endSec": 49.715
+    },
+    {
+     "text": "some",
+     "startSec": 49.715,
+     "endSec": 49.875
+    },
+    {
+     "text": "honey",
+     "startSec": 49.875,
+     "endSec": 50.215
+    },
+    {
+     "text": "for",
+     "startSec": 50.215,
+     "endSec": 50.415
+    },
+    {
+     "text": "my",
+     "startSec": 50.415,
+     "endSec": 50.555
+    },
+    {
+     "text": "breakfast.",
+     "startSec": 50.555,
+     "endSec": 50.895
+    }
+   ],
+   "linking": [
+    {
+     "span": "three apples,",
+     "type": "intrusion",
+     "ipa": "/θriː‿j‿ˈæpəlz/",
+     "noteJa": "three の母音 /i/ の後ろに /j/ が挟まって apples につながり、「スリー アップルズ」ではなく「スリーヤップルズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 52.456,
+   "endSec": 57.366,
+   "text": "On the way home, I ate an apple, and it was the best one I have ever had.",
+   "translationJa": "帰り道にリンゴを1個食べましたが、今まで食べた中で一番おいしいリンゴでした。",
+   "chunks": [
+    {
+     "text": "On the way home, I ate an apple,",
+     "startSec": 52.456,
+     "endSec": 54.276
+    },
+    {
+     "text": "and it was the best one I have ever had.",
+     "startSec": 54.276,
+     "endSec": 56.536
+    }
+   ],
+   "words": [
+    {
+     "text": "On",
+     "startSec": 52.456,
+     "endSec": 52.576
+    },
+    {
+     "text": "the",
+     "startSec": 52.576,
+     "endSec": 52.696
+    },
+    {
+     "text": "way",
+     "startSec": 52.696,
+     "endSec": 52.896
+    },
+    {
+     "text": "home,",
+     "startSec": 52.896,
+     "endSec": 53.236
+    },
+    {
+     "text": "I",
+     "startSec": 53.236,
+     "endSec": 53.616
+    },
+    {
+     "text": "ate",
+     "startSec": 53.616,
+     "endSec": 53.816
+    },
+    {
+     "text": "an",
+     "startSec": 53.816,
+     "endSec": 53.936
+    },
+    {
+     "text": "apple,",
+     "startSec": 53.936,
+     "endSec": 54.276
+    },
+    {
+     "text": "and",
+     "startSec": 54.276,
+     "endSec": 54.716
+    },
+    {
+     "text": "it",
+     "startSec": 54.716,
+     "endSec": 54.816
+    },
+    {
+     "text": "was",
+     "startSec": 54.816,
+     "endSec": 54.976
+    },
+    {
+     "text": "the",
+     "startSec": 54.976,
+     "endSec": 55.116
+    },
+    {
+     "text": "best",
+     "startSec": 55.116,
+     "endSec": 55.396
+    },
+    {
+     "text": "one",
+     "startSec": 55.396,
+     "endSec": 55.656
+    },
+    {
+     "text": "I",
+     "startSec": 55.656,
+     "endSec": 55.796
+    },
+    {
+     "text": "have",
+     "startSec": 55.796,
+     "endSec": 55.976
+    },
+    {
+     "text": "ever",
+     "startSec": 55.976,
+     "endSec": 56.236
+    },
+    {
+     "text": "had.",
+     "startSec": 56.236,
+     "endSec": 56.536
+    }
+   ],
+   "linking": [
+    {
+     "span": "I ate",
+     "type": "intrusion",
+     "ipa": "/aɪ‿j‿eɪt/",
+     "noteJa": "I の二重母音の後ろに /j/ が挟まって ate につながり、「アイ エイト」ではなく「アイェイト」のように聞こえます。"
+    },
+    {
+     "span": "apple, and",
+     "type": "intrusion",
+     "ipa": "/ˈæpəl‿j‿ənd/",
+     "noteJa": "apple の母音の後ろに /j/ が挟まって and につながり、「アップル アンド」ではなく「アップルヤンド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 57.866,
+   "endSec": 62.799,
+   "text": "Now I want to go every week because I know everyone there is friendly early in the morning.",
+   "translationJa": "今は毎週行きたいと思っています。朝早くは、あそこにいるみんなが親切だと分かったからです。",
+   "chunks": [
+    {
+     "text": "Now I want to go every week",
+     "startSec": 57.866,
+     "endSec": 59.226
+    },
+    {
+     "text": "because I know everyone there is friendly early in the morning.",
+     "startSec": 59.226,
+     "endSec": 61.926
+    }
+   ],
+   "words": [
+    {
+     "text": "Now",
+     "startSec": 57.866,
+     "endSec": 58.026
+    },
+    {
+     "text": "I",
+     "startSec": 58.026,
+     "endSec": 58.186
+    },
+    {
+     "text": "want",
+     "startSec": 58.186,
+     "endSec": 58.346
+    },
+    {
+     "text": "to",
+     "startSec": 58.346,
+     "endSec": 58.506
+    },
+    {
+     "text": "go",
+     "startSec": 58.506,
+     "endSec": 58.666
+    },
+    {
+     "text": "every",
+     "startSec": 58.666,
+     "endSec": 58.946
+    },
+    {
+     "text": "week",
+     "startSec": 58.946,
+     "endSec": 59.226
+    },
+    {
+     "text": "because",
+     "startSec": 59.226,
+     "endSec": 59.546
+    },
+    {
+     "text": "I",
+     "startSec": 59.546,
+     "endSec": 59.766
+    },
+    {
+     "text": "know",
+     "startSec": 59.766,
+     "endSec": 59.926
+    },
+    {
+     "text": "everyone",
+     "startSec": 59.926,
+     "endSec": 60.246
+    },
+    {
+     "text": "there",
+     "startSec": 60.246,
+     "endSec": 60.526
+    },
+    {
+     "text": "is",
+     "startSec": 60.526,
+     "endSec": 60.686
+    },
+    {
+     "text": "friendly",
+     "startSec": 60.686,
+     "endSec": 60.886
+    },
+    {
+     "text": "early",
+     "startSec": 60.886,
+     "endSec": 61.286
+    },
+    {
+     "text": "in",
+     "startSec": 61.286,
+     "endSec": 61.586
+    },
+    {
+     "text": "the",
+     "startSec": 61.586,
+     "endSec": 61.666
+    },
+    {
+     "text": "morning.",
+     "startSec": 61.666,
+     "endSec": 61.926
+    }
+   ],
+   "linking": [
+    {
+     "span": "know everyone",
+     "type": "intrusion",
+     "ipa": "/noʊ‿w‿ˈɛvriwʌn/",
+     "noteJa": "know の母音 /oʊ/ の後ろに /w/ が挟まって everyone につながり、「ノー エブリワン」ではなく「ノウウェブリワン」のように聞こえます。"
+    },
+    {
+     "span": "friendly early",
+     "type": "intrusion",
+     "ipa": "/ˈfrɛndli‿j‿ˈɜrli/",
+     "noteJa": "friendly の母音 /i/ の後ろに /j/ が挟まって early につながり、「フレンドリー アーリー」ではなく「フレンドリーヤーリー」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "at-the-flower-shop",
+ "lines": {
+  "L01_male.wav": {
+   "index": 1,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Hi. I want to buy some flowers for my mother. May I look around first?",
+   "chars": 70,
+   "durationSec": 4.34,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_female.wav": {
+   "index": 2,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Of course. Take your time. Do you have a color in mind?",
+   "chars": 55,
+   "durationSec": 3.898,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_male.wav": {
+   "index": 3,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "She loves pink and yellow. Can I see if you have any roses?",
+   "chars": 59,
+   "durationSec": 3.715,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_female.wav": {
+   "index": 4,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "We are out of pink roses, but these tulips are very popular.",
+   "chars": 60,
+   "durationSec": 4.292,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_male.wav": {
+   "index": 5,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "They are lovely. How much are they? I do not want to go over fifty dollars.",
+   "chars": 75,
+   "durationSec": 4.276,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_female.wav": {
+   "index": 6,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "This bunch is forty dollars. We can wrap it and add a free card.",
+   "chars": 64,
+   "durationSec": 4.247,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_male.wav": {
+   "index": 7,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Great. Could you throw in a ribbon? I want to say it is from both of us.",
+   "chars": 72,
+   "durationSec": 4.15,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_female.wav": {
+   "index": 8,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Sure. A red ribbon looks nice on it. What do you want to say on the card?",
+   "chars": 73,
+   "durationSec": 4.675,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_male.wav": {
+   "index": 9,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Please write, \"Happy birthday. We are always thinking of you.\"",
+   "chars": 62,
+   "durationSec": 3.671,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_female.wav": {
+   "index": 10,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "It will be ready by two. You are the first customer today, so it is on us.",
+   "chars": 74,
+   "durationSec": 5.318,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 664,
+  "lessonRequests": 10,
+  "monthChars": 29242,
+  "monthRequests": 435,
+  "monthlyStopChars": 900000
+ }
+}
