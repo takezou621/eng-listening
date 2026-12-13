@@ -39,12 +39,16 @@ import shoppingJson from '@/assets/lessons/shopping-clothes/lesson.json';
 import cookingJson from '@/assets/lessons/taking-a-cooking-class/lesson.json';
 import smallTalkJson from '@/assets/lessons/small-talk-coworker/lesson.json';
 import ticketJson from '@/assets/lessons/buying-a-train-ticket/lesson.json';
+import busStopJson from '@/assets/lessons/at-the-bus-stop/lesson.json';
+import photoClubJson from '@/assets/lessons/joining-a-photography-club/lesson.json';
+import aquariumJson from '@/assets/lessons/a-day-at-the-aquarium/lesson.json';
+import guitarJson from '@/assets/lessons/learning-to-play-the-guitar/lesson.json';
 import { assertValidLesson, type LessonData } from '@/features/lesson/types';
 
 /**
- * パイプライン生成レッスンの登録表 (v1.0 12 本 + v1.2 希少音変化特化 3 本 + v1.22 第 2 波 3 本 + v1.23 第 3 波 3 本 + v1.26 第 4 波 4 本 + v1.27 第 5 波 4 本 + v1.28 第 6 波 4 本 + v1.29 第 7 波 4 本 + v1.30 第 8 波 4 本 = 41 本)。
+ * パイプライン生成レッスンの登録表 (v1.0 12 本 + v1.2 希少音変化特化 3 本 + v1.22 第 2 波 3 本 + v1.23 第 3 波 3 本 + v1.26 第 4 波 4 本 + v1.27 第 5 波 4 本 + v1.28 第 6 波 4 本 + v1.29 第 7 波 4 本 + v1.30 第 8 波 4 本 + v1.31 第 9 波 4 本 = 45 本)。
  *
- * - CATALOG が計画の全 41 本。BUNDLES は音声付きで同梱済みのもの。
+ * - CATALOG が計画の全 45 本。BUNDLES は音声付きで同梱済みのもの。
  * - BUNDLES に無いレッスンは「準備中」表示になり、クラッシュしない
  *   (音声の生成は tools/content/ のパイプラインで行う。docs/content-pipeline.md)。
  * - Metro がアセットを静的に解決するため、require のパスはリテラルで書く。
@@ -88,6 +92,8 @@ export const LESSON_CATALOG: CatalogEntry[] = [
   { id: 'buying-groceries', title: 'Shopping for Groceries', titleJa: 'スーパーで食料品を買う', type: 'conversation', level: 'beginner' },
   { id: 'ordering-ice-cream', title: 'Ordering at an Ice Cream Shop', titleJa: 'アイスクリームショップで注文する', type: 'conversation', level: 'beginner' },
   { id: 'booking-a-tennis-court', title: 'Booking a Tennis Court', titleJa: 'テニスコートを予約する', type: 'conversation', level: 'intermediate' },
+  { id: 'at-the-bus-stop', title: 'At the Bus Stop', titleJa: 'バス停でバスの乗り方を聞く', type: 'conversation', level: 'beginner' },
+  { id: 'joining-a-photography-club', title: 'Joining a Photography Club', titleJa: '写真サークルに入る', type: 'conversation', level: 'intermediate' },
   { id: 'my-morning-routine', title: 'My Morning Routine', titleJa: '朝の習慣', type: 'monologue', level: 'beginner' },
   { id: 'weekend-in-kyoto', title: 'A Weekend Trip to Kyoto', titleJa: '週末の京都旅行', type: 'monologue', level: 'intermediate' },
   { id: 'introducing-my-hometown', title: 'Introducing My Hometown', titleJa: '故郷の紹介', type: 'monologue', level: 'intermediate' },
@@ -101,6 +107,8 @@ export const LESSON_CATALOG: CatalogEntry[] = [
   { id: 'my-first-class-presentation', title: 'My First Class Presentation', titleJa: 'はじめてのクラス発表', type: 'monologue', level: 'beginner' },
   { id: 'running-my-first-marathon', title: 'Running My First Marathon', titleJa: 'はじめてのマラソン', type: 'monologue', level: 'intermediate' },
   { id: 'my-vegetable-garden', title: 'My Small Vegetable Garden', titleJa: '家庭菜園ではじめた野菜づくり', type: 'monologue', level: 'intermediate' },
+  { id: 'a-day-at-the-aquarium', title: 'A Day at the Aquarium', titleJa: '水族館での一日', type: 'monologue', level: 'beginner' },
+  { id: 'learning-to-play-the-guitar', title: 'Learning to Play the Guitar', titleJa: 'ギターをはじめた半年', type: 'monologue', level: 'intermediate' },
 ];
 
 function loadLesson(json: unknown, id: string): LessonData {
@@ -283,6 +291,22 @@ export const BUNDLES: Record<string, LessonBundle> = {
     data: loadLesson(gardenJson, 'my-vegetable-garden'),
     audio: require('@/assets/lessons/my-vegetable-garden/audio.m4a') as number,
   },
+  'at-the-bus-stop': {
+    data: loadLesson(busStopJson, 'at-the-bus-stop'),
+    audio: require('@/assets/lessons/at-the-bus-stop/audio.m4a') as number,
+  },
+  'joining-a-photography-club': {
+    data: loadLesson(photoClubJson, 'joining-a-photography-club'),
+    audio: require('@/assets/lessons/joining-a-photography-club/audio.m4a') as number,
+  },
+  'a-day-at-the-aquarium': {
+    data: loadLesson(aquariumJson, 'a-day-at-the-aquarium'),
+    audio: require('@/assets/lessons/a-day-at-the-aquarium/audio.m4a') as number,
+  },
+  'learning-to-play-the-guitar': {
+    data: loadLesson(guitarJson, 'learning-to-play-the-guitar'),
+    audio: require('@/assets/lessons/learning-to-play-the-guitar/audio.m4a') as number,
+  },
 };
 
 export const DEFAULT_LESSON_ID = 'cafe-ordering';
@@ -293,7 +317,7 @@ export interface LessonListItem {
   bundle: LessonBundle | null;
 }
 
-/** 計画 41 本の一覧。音声の有無を含めて返す */
+/** 計画 45 本の一覧。音声の有無を含めて返す */
 export function getLessonList(): LessonListItem[] {
   return LESSON_CATALOG.map((entry) => ({
     entry,

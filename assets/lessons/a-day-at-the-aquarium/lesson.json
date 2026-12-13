@@ -1,0 +1,1590 @@
+{
+ "id": "a-day-at-the-aquarium",
+ "title": "A Day at the Aquarium",
+ "titleJa": "水族館での一日",
+ "type": "monologue",
+ "level": "beginner",
+ "category": "aquarium",
+ "audio": "audio.m4a",
+ "durationSec": 79.11,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-13T00:40:09Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 4.74,
+   "text": "Last Saturday, my friend and I spent the whole day at the city aquarium.",
+   "translationJa": "先週の土曜日、友達と一日中、市の水族館で過ごしました。",
+   "chunks": [
+    {
+     "text": "Last Saturday,",
+     "startSec": 0.0,
+     "endSec": 0.66
+    },
+    {
+     "text": "my friend and I spent the whole day at the city aquarium.",
+     "startSec": 1.02,
+     "endSec": 3.88
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.24
+    },
+    {
+     "text": "Saturday,",
+     "startSec": 0.24,
+     "endSec": 0.66
+    },
+    {
+     "text": "my",
+     "startSec": 1.02,
+     "endSec": 1.14
+    },
+    {
+     "text": "friend",
+     "startSec": 1.14,
+     "endSec": 1.44
+    },
+    {
+     "text": "and",
+     "startSec": 1.44,
+     "endSec": 1.72
+    },
+    {
+     "text": "I",
+     "startSec": 1.72,
+     "endSec": 1.88
+    },
+    {
+     "text": "spent",
+     "startSec": 1.88,
+     "endSec": 2.14
+    },
+    {
+     "text": "the",
+     "startSec": 2.14,
+     "endSec": 2.34
+    },
+    {
+     "text": "whole",
+     "startSec": 2.34,
+     "endSec": 2.52
+    },
+    {
+     "text": "day",
+     "startSec": 2.52,
+     "endSec": 2.84
+    },
+    {
+     "text": "at",
+     "startSec": 2.84,
+     "endSec": 3.04
+    },
+    {
+     "text": "the",
+     "startSec": 3.04,
+     "endSec": 3.14
+    },
+    {
+     "text": "city",
+     "startSec": 3.14,
+     "endSec": 3.32
+    },
+    {
+     "text": "aquarium.",
+     "startSec": 3.32,
+     "endSec": 3.88
+    }
+   ],
+   "linking": [
+    {
+     "span": "friend and",
+     "type": "linking",
+     "ipa": "/frɛnd‿ən/",
+     "noteJa": "friend の語尾の /d/ が and の母音につながって、「フレンド アンド」ではなく「フレンダン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 5.24,
+   "endSec": 12.209,
+   "text": "The ticket machine was confusing, so a kind worker at the help desk said, \"Hi — did you buy tickets online?\"",
+   "translationJa": "チケットの機械はわかりにくかったので、ヘルプデスクの親切なスタッフが「こんにちは。チケットはオンラインで買いましたか？」と言ってくれました。",
+   "chunks": [
+    {
+     "text": "The ticket machine was confusing,",
+     "startSec": 5.24,
+     "endSec": 6.88
+    },
+    {
+     "text": "so a kind worker at the help desk said,",
+     "startSec": 7.18,
+     "endSec": 9.14
+    },
+    {
+     "text": "\"Hi — did you buy tickets online?\"",
+     "startSec": 9.48,
+     "endSec": 11.16
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 5.24,
+     "endSec": 5.34
+    },
+    {
+     "text": "ticket",
+     "startSec": 5.34,
+     "endSec": 5.54
+    },
+    {
+     "text": "machine",
+     "startSec": 5.54,
+     "endSec": 6.02
+    },
+    {
+     "text": "was",
+     "startSec": 6.02,
+     "endSec": 6.24
+    },
+    {
+     "text": "confusing,",
+     "startSec": 6.24,
+     "endSec": 6.88
+    },
+    {
+     "text": "so",
+     "startSec": 7.18,
+     "endSec": 7.32
+    },
+    {
+     "text": "a",
+     "startSec": 7.32,
+     "endSec": 7.44
+    },
+    {
+     "text": "kind",
+     "startSec": 7.44,
+     "endSec": 7.62
+    },
+    {
+     "text": "worker",
+     "startSec": 7.62,
+     "endSec": 7.96
+    },
+    {
+     "text": "at",
+     "startSec": 7.96,
+     "endSec": 8.26
+    },
+    {
+     "text": "the",
+     "startSec": 8.26,
+     "endSec": 8.34
+    },
+    {
+     "text": "help",
+     "startSec": 8.34,
+     "endSec": 8.52
+    },
+    {
+     "text": "desk",
+     "startSec": 8.52,
+     "endSec": 8.78
+    },
+    {
+     "text": "said,",
+     "startSec": 8.78,
+     "endSec": 9.14
+    },
+    {
+     "text": "\"Hi",
+     "startSec": 9.48,
+     "endSec": 9.76
+    },
+    {
+     "text": "—",
+     "startSec": 9.76,
+     "endSec": 9.76
+    },
+    {
+     "text": "did",
+     "startSec": 10.1,
+     "endSec": 10.24
+    },
+    {
+     "text": "you",
+     "startSec": 10.24,
+     "endSec": 10.38
+    },
+    {
+     "text": "buy",
+     "startSec": 10.38,
+     "endSec": 10.54
+    },
+    {
+     "text": "tickets",
+     "startSec": 10.54,
+     "endSec": 10.82
+    },
+    {
+     "text": "online?\"",
+     "startSec": 10.82,
+     "endSec": 11.16
+    }
+   ],
+   "linking": [
+    {
+     "span": "did you",
+     "type": "palatalization",
+     "ipa": "/dɪdʒuː/",
+     "noteJa": "did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジュ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 12.709,
+   "endSec": 19.715,
+   "text": "The dolphin show was the first thing on our list, and we got there early, because last year the seats filled up fast.",
+   "translationJa": "イルカのショーが一番の楽しみだったので、昨年は席がすぐ埋まったことを思い出し、早めに向かいました。",
+   "chunks": [
+    {
+     "text": "The dolphin show was the first thing on our list,",
+     "startSec": 12.709,
+     "endSec": 14.949
+    },
+    {
+     "text": "and we got there early,",
+     "startSec": 15.369,
+     "endSec": 16.349
+    },
+    {
+     "text": "because last year the seats filled up fast.",
+     "startSec": 16.349,
+     "endSec": 18.729
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 12.709,
+     "endSec": 12.789
+    },
+    {
+     "text": "dolphin",
+     "startSec": 12.789,
+     "endSec": 13.069
+    },
+    {
+     "text": "show",
+     "startSec": 13.069,
+     "endSec": 13.509
+    },
+    {
+     "text": "was",
+     "startSec": 13.509,
+     "endSec": 13.729
+    },
+    {
+     "text": "the",
+     "startSec": 13.729,
+     "endSec": 13.869
+    },
+    {
+     "text": "first",
+     "startSec": 13.869,
+     "endSec": 14.109
+    },
+    {
+     "text": "thing",
+     "startSec": 14.109,
+     "endSec": 14.409
+    },
+    {
+     "text": "on",
+     "startSec": 14.409,
+     "endSec": 14.549
+    },
+    {
+     "text": "our",
+     "startSec": 14.549,
+     "endSec": 14.689
+    },
+    {
+     "text": "list,",
+     "startSec": 14.689,
+     "endSec": 14.949
+    },
+    {
+     "text": "and",
+     "startSec": 15.369,
+     "endSec": 15.469
+    },
+    {
+     "text": "we",
+     "startSec": 15.469,
+     "endSec": 15.589
+    },
+    {
+     "text": "got",
+     "startSec": 15.589,
+     "endSec": 15.789
+    },
+    {
+     "text": "there",
+     "startSec": 15.789,
+     "endSec": 16.009
+    },
+    {
+     "text": "early,",
+     "startSec": 16.009,
+     "endSec": 16.349
+    },
+    {
+     "text": "because",
+     "startSec": 16.349,
+     "endSec": 16.809
+    },
+    {
+     "text": "last",
+     "startSec": 16.809,
+     "endSec": 17.089
+    },
+    {
+     "text": "year",
+     "startSec": 17.089,
+     "endSec": 17.409
+    },
+    {
+     "text": "the",
+     "startSec": 17.409,
+     "endSec": 17.589
+    },
+    {
+     "text": "seats",
+     "startSec": 17.589,
+     "endSec": 17.809
+    },
+    {
+     "text": "filled",
+     "startSec": 17.809,
+     "endSec": 18.149
+    },
+    {
+     "text": "up",
+     "startSec": 18.149,
+     "endSec": 18.369
+    },
+    {
+     "text": "fast.",
+     "startSec": 18.369,
+     "endSec": 18.729
+    }
+   ],
+   "linking": [
+    {
+     "span": "first thing",
+     "type": "elision",
+     "ipa": "/fɜrs θɪŋ/",
+     "noteJa": "first の語尾の /t/ が、次の thing の /θ/ の前で落ちて、「ファースト シング」ではなく「ファース シング」のように聞こえます。"
+    },
+    {
+     "span": "last year",
+     "type": "palatalization",
+     "ipa": "/læʃ jɪr/",
+     "noteJa": "last の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ラスト イヤー」ではなく「ラシュ イヤー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 20.215,
+   "endSec": 26.843,
+   "text": "The trainer saw us in the back and said, \"Come on, don't you want to sit closer?\" We moved right up front.",
+   "translationJa": "トレーナーが後ろに立つ私たちを見つけて、「もっと近くに座りたくない？」と言ってくれたので、一番前へ移動しました。",
+   "chunks": [
+    {
+     "text": "The trainer saw us in the back and said,",
+     "startSec": 20.215,
+     "endSec": 22.095
+    },
+    {
+     "text": "\"Come on, don't you want to sit closer?\"",
+     "startSec": 22.415,
+     "endSec": 24.135
+    },
+    {
+     "text": "We moved right up front.",
+     "startSec": 25.055,
+     "endSec": 26.255
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 20.215,
+     "endSec": 20.295
+    },
+    {
+     "text": "trainer",
+     "startSec": 20.295,
+     "endSec": 20.535
+    },
+    {
+     "text": "saw",
+     "startSec": 20.535,
+     "endSec": 20.975
+    },
+    {
+     "text": "us",
+     "startSec": 20.975,
+     "endSec": 21.155
+    },
+    {
+     "text": "in",
+     "startSec": 21.155,
+     "endSec": 21.275
+    },
+    {
+     "text": "the",
+     "startSec": 21.275,
+     "endSec": 21.375
+    },
+    {
+     "text": "back",
+     "startSec": 21.375,
+     "endSec": 21.615
+    },
+    {
+     "text": "and",
+     "startSec": 21.615,
+     "endSec": 21.815
+    },
+    {
+     "text": "said,",
+     "startSec": 21.815,
+     "endSec": 22.095
+    },
+    {
+     "text": "\"Come",
+     "startSec": 22.415,
+     "endSec": 22.555
+    },
+    {
+     "text": "on,",
+     "startSec": 22.555,
+     "endSec": 22.835
+    },
+    {
+     "text": "don't",
+     "startSec": 23.075,
+     "endSec": 23.295
+    },
+    {
+     "text": "you",
+     "startSec": 23.295,
+     "endSec": 23.375
+    },
+    {
+     "text": "want",
+     "startSec": 23.375,
+     "endSec": 23.535
+    },
+    {
+     "text": "to",
+     "startSec": 23.535,
+     "endSec": 23.695
+    },
+    {
+     "text": "sit",
+     "startSec": 23.695,
+     "endSec": 23.855
+    },
+    {
+     "text": "closer?\"",
+     "startSec": 23.855,
+     "endSec": 24.135
+    },
+    {
+     "text": "We",
+     "startSec": 25.055,
+     "endSec": 25.195
+    },
+    {
+     "text": "moved",
+     "startSec": 25.195,
+     "endSec": 25.475
+    },
+    {
+     "text": "right",
+     "startSec": 25.475,
+     "endSec": 25.795
+    },
+    {
+     "text": "up",
+     "startSec": 25.795,
+     "endSec": 25.995
+    },
+    {
+     "text": "front.",
+     "startSec": 25.995,
+     "endSec": 26.255
+    }
+   ],
+   "linking": [
+    {
+     "span": "don't you",
+     "type": "palatalization",
+     "ipa": "/doʊntʃuː/",
+     "noteJa": "don't の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「ドント ユー」ではなく「ドンチュ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 27.343,
+   "endSec": 32.256,
+   "text": "It was my first time so close to the water, and the dolphins looked huge.",
+   "translationJa": "水辺のこんなに近くまで来たのは初めてで、イルカはとても大きく見えました。",
+   "chunks": [
+    {
+     "text": "It was my first time so close to the water,",
+     "startSec": 27.343,
+     "endSec": 29.623
+    },
+    {
+     "text": "and the dolphins looked huge.",
+     "startSec": 30.023,
+     "endSec": 31.343
+    }
+   ],
+   "words": [
+    {
+     "text": "It",
+     "startSec": 27.343,
+     "endSec": 27.423
+    },
+    {
+     "text": "was",
+     "startSec": 27.423,
+     "endSec": 27.583
+    },
+    {
+     "text": "my",
+     "startSec": 27.583,
+     "endSec": 27.783
+    },
+    {
+     "text": "first",
+     "startSec": 27.783,
+     "endSec": 28.083
+    },
+    {
+     "text": "time",
+     "startSec": 28.083,
+     "endSec": 28.443
+    },
+    {
+     "text": "so",
+     "startSec": 28.443,
+     "endSec": 28.703
+    },
+    {
+     "text": "close",
+     "startSec": 28.703,
+     "endSec": 29.023
+    },
+    {
+     "text": "to",
+     "startSec": 29.023,
+     "endSec": 29.243
+    },
+    {
+     "text": "the",
+     "startSec": 29.243,
+     "endSec": 29.323
+    },
+    {
+     "text": "water,",
+     "startSec": 29.323,
+     "endSec": 29.623
+    },
+    {
+     "text": "and",
+     "startSec": 30.023,
+     "endSec": 30.123
+    },
+    {
+     "text": "the",
+     "startSec": 30.123,
+     "endSec": 30.203
+    },
+    {
+     "text": "dolphins",
+     "startSec": 30.203,
+     "endSec": 30.543
+    },
+    {
+     "text": "looked",
+     "startSec": 30.543,
+     "endSec": 30.943
+    },
+    {
+     "text": "huge.",
+     "startSec": 30.943,
+     "endSec": 31.343
+    }
+   ],
+   "linking": [
+    {
+     "span": "first time",
+     "type": "elision",
+     "ipa": "/fɜrs taɪm/",
+     "noteJa": "first の語尾の /t/ が、次の time の /t/ と重なるため落ちて、「ファースト タイム」ではなく「ファース タイム」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 32.756,
+   "endSec": 39.698,
+   "text": "My favorite part was the penguins. I took a picture for my parents, as you always do at a place like this.",
+   "translationJa": "一番のお気に入りはペンギンでした。こういう場所でいつもするように、親のために写真を撮りました。",
+   "chunks": [
+    {
+     "text": "My favorite part was the penguins.",
+     "startSec": 32.756,
+     "endSec": 34.556
+    },
+    {
+     "text": "I took a picture for my parents,",
+     "startSec": 35.036,
+     "endSec": 36.636
+    },
+    {
+     "text": "as you always do at a place like this.",
+     "startSec": 36.636,
+     "endSec": 38.776
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 32.756,
+     "endSec": 32.876
+    },
+    {
+     "text": "favorite",
+     "startSec": 32.876,
+     "endSec": 33.276
+    },
+    {
+     "text": "part",
+     "startSec": 33.276,
+     "endSec": 33.596
+    },
+    {
+     "text": "was",
+     "startSec": 33.596,
+     "endSec": 33.856
+    },
+    {
+     "text": "the",
+     "startSec": 33.856,
+     "endSec": 34.016
+    },
+    {
+     "text": "penguins.",
+     "startSec": 34.016,
+     "endSec": 34.556
+    },
+    {
+     "text": "I",
+     "startSec": 35.036,
+     "endSec": 35.136
+    },
+    {
+     "text": "took",
+     "startSec": 35.136,
+     "endSec": 35.336
+    },
+    {
+     "text": "a",
+     "startSec": 35.336,
+     "endSec": 35.516
+    },
+    {
+     "text": "picture",
+     "startSec": 35.516,
+     "endSec": 35.796
+    },
+    {
+     "text": "for",
+     "startSec": 35.796,
+     "endSec": 36.036
+    },
+    {
+     "text": "my",
+     "startSec": 36.036,
+     "endSec": 36.196
+    },
+    {
+     "text": "parents,",
+     "startSec": 36.196,
+     "endSec": 36.636
+    },
+    {
+     "text": "as",
+     "startSec": 36.636,
+     "endSec": 37.056
+    },
+    {
+     "text": "you",
+     "startSec": 37.056,
+     "endSec": 37.196
+    },
+    {
+     "text": "always",
+     "startSec": 37.196,
+     "endSec": 37.436
+    },
+    {
+     "text": "do",
+     "startSec": 37.436,
+     "endSec": 37.796
+    },
+    {
+     "text": "at",
+     "startSec": 37.796,
+     "endSec": 37.916
+    },
+    {
+     "text": "a",
+     "startSec": 37.916,
+     "endSec": 37.996
+    },
+    {
+     "text": "place",
+     "startSec": 37.996,
+     "endSec": 38.216
+    },
+    {
+     "text": "like",
+     "startSec": 38.216,
+     "endSec": 38.496
+    },
+    {
+     "text": "this.",
+     "startSec": 38.496,
+     "endSec": 38.776
+    }
+   ],
+   "linking": [
+    {
+     "span": "favorite",
+     "type": "elision",
+     "ipa": "/ˈfeɪvrɪt/",
+     "noteJa": "favorite の真ん中の母音が抜けて、「フェイバリット」ではなく「フェイブリット」のように聞こえます。"
+    },
+    {
+     "span": "as you",
+     "type": "palatalization",
+     "ipa": "/æʒuː/",
+     "noteJa": "as の語尾の /z/ が次の you の /j/ と混ざって /ʒ/ になり、「アズ ユー」ではなく「アジュ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 40.198,
+   "endSec": 44.5,
+   "text": "Next year, the aquarium will open a new tank for sea turtles.",
+   "translationJa": "来年、水族館はウミガメのための新しい水槽を開くそうです。",
+   "chunks": [
+    {
+     "text": "Next year, the aquarium will open a new tank for sea turtles.",
+     "startSec": 40.198,
+     "endSec": 43.458
+    }
+   ],
+   "words": [
+    {
+     "text": "Next",
+     "startSec": 40.198,
+     "endSec": 40.458
+    },
+    {
+     "text": "year,",
+     "startSec": 40.458,
+     "endSec": 40.758
+    },
+    {
+     "text": "the",
+     "startSec": 40.758,
+     "endSec": 41.098
+    },
+    {
+     "text": "aquarium",
+     "startSec": 41.098,
+     "endSec": 41.418
+    },
+    {
+     "text": "will",
+     "startSec": 41.418,
+     "endSec": 41.858
+    },
+    {
+     "text": "open",
+     "startSec": 41.858,
+     "endSec": 42.158
+    },
+    {
+     "text": "a",
+     "startSec": 42.158,
+     "endSec": 42.318
+    },
+    {
+     "text": "new",
+     "startSec": 42.318,
+     "endSec": 42.458
+    },
+    {
+     "text": "tank",
+     "startSec": 42.458,
+     "endSec": 42.718
+    },
+    {
+     "text": "for",
+     "startSec": 42.718,
+     "endSec": 43.018
+    },
+    {
+     "text": "sea",
+     "startSec": 43.018,
+     "endSec": 43.178
+    },
+    {
+     "text": "turtles.",
+     "startSec": 43.178,
+     "endSec": 43.458
+    }
+   ],
+   "linking": [
+    {
+     "span": "Next year,",
+     "type": "palatalization",
+     "ipa": "/nɛkʃ jɪr/",
+     "noteJa": "Next の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ネクスト イヤー」ではなく「ネクシュ イヤー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 45.0,
+   "endSec": 50.742,
+   "text": "I loved the turtle tank we saw this year, but I will go again as soon as the new one opens.",
+   "translationJa": "今回見たウミガメの水槽がとても気に入りましたが、新しい水槽ができたらすぐにまた行きたいです。",
+   "chunks": [
+    {
+     "text": "I loved the turtle tank we saw this year,",
+     "startSec": 45.0,
+     "endSec": 47.06
+    },
+    {
+     "text": "but I will go again as soon as the new one opens.",
+     "startSec": 47.38,
+     "endSec": 49.76
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 45.0,
+     "endSec": 45.08
+    },
+    {
+     "text": "loved",
+     "startSec": 45.08,
+     "endSec": 45.32
+    },
+    {
+     "text": "the",
+     "startSec": 45.32,
+     "endSec": 45.52
+    },
+    {
+     "text": "turtle",
+     "startSec": 45.52,
+     "endSec": 45.74
+    },
+    {
+     "text": "tank",
+     "startSec": 45.74,
+     "endSec": 46.12
+    },
+    {
+     "text": "we",
+     "startSec": 46.12,
+     "endSec": 46.34
+    },
+    {
+     "text": "saw",
+     "startSec": 46.34,
+     "endSec": 46.56
+    },
+    {
+     "text": "this",
+     "startSec": 46.56,
+     "endSec": 46.8
+    },
+    {
+     "text": "year,",
+     "startSec": 46.8,
+     "endSec": 47.06
+    },
+    {
+     "text": "but",
+     "startSec": 47.38,
+     "endSec": 47.48
+    },
+    {
+     "text": "I",
+     "startSec": 47.48,
+     "endSec": 47.6
+    },
+    {
+     "text": "will",
+     "startSec": 47.6,
+     "endSec": 47.74
+    },
+    {
+     "text": "go",
+     "startSec": 47.74,
+     "endSec": 47.92
+    },
+    {
+     "text": "again",
+     "startSec": 47.92,
+     "endSec": 48.24
+    },
+    {
+     "text": "as",
+     "startSec": 48.24,
+     "endSec": 48.5
+    },
+    {
+     "text": "soon",
+     "startSec": 48.5,
+     "endSec": 48.74
+    },
+    {
+     "text": "as",
+     "startSec": 48.74,
+     "endSec": 48.9
+    },
+    {
+     "text": "the",
+     "startSec": 48.9,
+     "endSec": 49.04
+    },
+    {
+     "text": "new",
+     "startSec": 49.04,
+     "endSec": 49.2
+    },
+    {
+     "text": "one",
+     "startSec": 49.2,
+     "endSec": 49.42
+    },
+    {
+     "text": "opens.",
+     "startSec": 49.42,
+     "endSec": 49.76
+    }
+   ],
+   "linking": [
+    {
+     "span": "this year,",
+     "type": "palatalization",
+     "ipa": "/ðɪʃ jɪr/",
+     "noteJa": "this の語尾の /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ディス イヤー」ではなく「ディシ イヤー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 51.242,
+   "endSec": 58.75,
+   "text": "A guide explained that the old turtle was recovering slowly from an injury, and would you believe it, she let us see it up close!",
+   "translationJa": "ガイドさんが、年老いたウミガメがけがからゆっくり回復しているところだと説明し、しかも信じられないことに、間近で見せてくれました。",
+   "chunks": [
+    {
+     "text": "A guide explained that the old turtle was recovering slowly from an injury,",
+     "startSec": 51.242,
+     "endSec": 54.902
+    },
+    {
+     "text": "and would you believe it,",
+     "startSec": 55.322,
+     "endSec": 56.242
+    },
+    {
+     "text": "she let us see it up close!",
+     "startSec": 56.482,
+     "endSec": 57.722
+    }
+   ],
+   "words": [
+    {
+     "text": "A",
+     "startSec": 51.242,
+     "endSec": 51.322
+    },
+    {
+     "text": "guide",
+     "startSec": 51.322,
+     "endSec": 51.542
+    },
+    {
+     "text": "explained",
+     "startSec": 51.542,
+     "endSec": 52.022
+    },
+    {
+     "text": "that",
+     "startSec": 52.022,
+     "endSec": 52.382
+    },
+    {
+     "text": "the",
+     "startSec": 52.382,
+     "endSec": 52.482
+    },
+    {
+     "text": "old",
+     "startSec": 52.482,
+     "endSec": 52.662
+    },
+    {
+     "text": "turtle",
+     "startSec": 52.662,
+     "endSec": 52.962
+    },
+    {
+     "text": "was",
+     "startSec": 52.962,
+     "endSec": 53.282
+    },
+    {
+     "text": "recovering",
+     "startSec": 53.282,
+     "endSec": 53.622
+    },
+    {
+     "text": "slowly",
+     "startSec": 53.622,
+     "endSec": 54.142
+    },
+    {
+     "text": "from",
+     "startSec": 54.142,
+     "endSec": 54.462
+    },
+    {
+     "text": "an",
+     "startSec": 54.462,
+     "endSec": 54.582
+    },
+    {
+     "text": "injury,",
+     "startSec": 54.582,
+     "endSec": 54.902
+    },
+    {
+     "text": "and",
+     "startSec": 55.322,
+     "endSec": 55.422
+    },
+    {
+     "text": "would",
+     "startSec": 55.422,
+     "endSec": 55.562
+    },
+    {
+     "text": "you",
+     "startSec": 55.562,
+     "endSec": 55.682
+    },
+    {
+     "text": "believe",
+     "startSec": 55.682,
+     "endSec": 55.982
+    },
+    {
+     "text": "it,",
+     "startSec": 55.982,
+     "endSec": 56.242
+    },
+    {
+     "text": "she",
+     "startSec": 56.482,
+     "endSec": 56.642
+    },
+    {
+     "text": "let",
+     "startSec": 56.642,
+     "endSec": 56.822
+    },
+    {
+     "text": "us",
+     "startSec": 56.822,
+     "endSec": 56.922
+    },
+    {
+     "text": "see",
+     "startSec": 56.922,
+     "endSec": 57.162
+    },
+    {
+     "text": "it",
+     "startSec": 57.162,
+     "endSec": 57.302
+    },
+    {
+     "text": "up",
+     "startSec": 57.302,
+     "endSec": 57.402
+    },
+    {
+     "text": "close!",
+     "startSec": 57.402,
+     "endSec": 57.722
+    }
+   ],
+   "linking": [
+    {
+     "span": "would you",
+     "type": "palatalization",
+     "ipa": "/wʊdʒuː/",
+     "noteJa": "would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウッジュ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 59.25,
+   "endSec": 66.305,
+   "text": "The turtle swam gently past the glass, as usual, the guide said, but it seemed happy in its big tank.",
+   "translationJa": "ガイドさんによると、カメはいつもどおりガラスの前をゆったり泳いでいるそうで、大きな水槽で楽しそうに見えました。",
+   "chunks": [
+    {
+     "text": "The turtle swam gently past the glass, as usual, the guide said,",
+     "startSec": 59.25,
+     "endSec": 63.23
+    },
+    {
+     "text": "but it seemed happy in its big tank.",
+     "startSec": 63.61,
+     "endSec": 65.39
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 59.25,
+     "endSec": 59.33
+    },
+    {
+     "text": "turtle",
+     "startSec": 59.33,
+     "endSec": 59.59
+    },
+    {
+     "text": "swam",
+     "startSec": 59.59,
+     "endSec": 60.11
+    },
+    {
+     "text": "gently",
+     "startSec": 60.11,
+     "endSec": 60.49
+    },
+    {
+     "text": "past",
+     "startSec": 60.49,
+     "endSec": 60.83
+    },
+    {
+     "text": "the",
+     "startSec": 60.83,
+     "endSec": 61.09
+    },
+    {
+     "text": "glass,",
+     "startSec": 61.09,
+     "endSec": 61.37
+    },
+    {
+     "text": "as",
+     "startSec": 61.77,
+     "endSec": 61.91
+    },
+    {
+     "text": "usual,",
+     "startSec": 61.91,
+     "endSec": 62.29
+    },
+    {
+     "text": "the",
+     "startSec": 62.29,
+     "endSec": 62.65
+    },
+    {
+     "text": "guide",
+     "startSec": 62.65,
+     "endSec": 62.83
+    },
+    {
+     "text": "said,",
+     "startSec": 62.83,
+     "endSec": 63.23
+    },
+    {
+     "text": "but",
+     "startSec": 63.61,
+     "endSec": 63.73
+    },
+    {
+     "text": "it",
+     "startSec": 63.73,
+     "endSec": 63.85
+    },
+    {
+     "text": "seemed",
+     "startSec": 63.85,
+     "endSec": 64.05
+    },
+    {
+     "text": "happy",
+     "startSec": 64.05,
+     "endSec": 64.43
+    },
+    {
+     "text": "in",
+     "startSec": 64.43,
+     "endSec": 64.73
+    },
+    {
+     "text": "its",
+     "startSec": 64.73,
+     "endSec": 64.83
+    },
+    {
+     "text": "big",
+     "startSec": 64.83,
+     "endSec": 65.09
+    },
+    {
+     "text": "tank.",
+     "startSec": 65.09,
+     "endSec": 65.39
+    }
+   ],
+   "linking": [
+    {
+     "span": "as usual,",
+     "type": "palatalization",
+     "ipa": "/əˈʒuːʒuəl/",
+     "noteJa": "as の語尾の /z/ が次の usual の /j/ と混ざって /ʒ/ になり、「アズ ユージュアル」ではなく「アジュージュアル」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 66.805,
+   "endSec": 71.806,
+   "text": "On the way out, we stopped at the gift shop and bought postcards for our families.",
+   "translationJa": "帰り道にお土産屋に寄って、家族へ絵はがきを買いました。",
+   "chunks": [
+    {
+     "text": "On the way out,",
+     "startSec": 66.805,
+     "endSec": 67.585
+    },
+    {
+     "text": "we stopped at the gift shop",
+     "startSec": 67.765,
+     "endSec": 68.965
+    },
+    {
+     "text": "and bought postcards for our families.",
+     "startSec": 68.965,
+     "endSec": 70.805
+    }
+   ],
+   "words": [
+    {
+     "text": "On",
+     "startSec": 66.805,
+     "endSec": 66.945
+    },
+    {
+     "text": "the",
+     "startSec": 66.945,
+     "endSec": 67.045
+    },
+    {
+     "text": "way",
+     "startSec": 67.045,
+     "endSec": 67.225
+    },
+    {
+     "text": "out,",
+     "startSec": 67.225,
+     "endSec": 67.585
+    },
+    {
+     "text": "we",
+     "startSec": 67.765,
+     "endSec": 67.865
+    },
+    {
+     "text": "stopped",
+     "startSec": 67.865,
+     "endSec": 68.125
+    },
+    {
+     "text": "at",
+     "startSec": 68.125,
+     "endSec": 68.385
+    },
+    {
+     "text": "the",
+     "startSec": 68.385,
+     "endSec": 68.485
+    },
+    {
+     "text": "gift",
+     "startSec": 68.485,
+     "endSec": 68.665
+    },
+    {
+     "text": "shop",
+     "startSec": 68.665,
+     "endSec": 68.965
+    },
+    {
+     "text": "and",
+     "startSec": 68.965,
+     "endSec": 69.245
+    },
+    {
+     "text": "bought",
+     "startSec": 69.245,
+     "endSec": 69.425
+    },
+    {
+     "text": "postcards",
+     "startSec": 69.425,
+     "endSec": 70.025
+    },
+    {
+     "text": "for",
+     "startSec": 70.025,
+     "endSec": 70.285
+    },
+    {
+     "text": "our",
+     "startSec": 70.285,
+     "endSec": 70.445
+    },
+    {
+     "text": "families.",
+     "startSec": 70.445,
+     "endSec": 70.805
+    }
+   ],
+   "linking": [
+    {
+     "span": "stopped at",
+     "type": "linking",
+     "ipa": "/stɑpt‿ət/",
+     "noteJa": "stopped の語尾の /t/ が at の母音につながって、「ストップト アット」ではなく「ストップタット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 72.306,
+   "endSec": 79.11,
+   "text": "Won't you go there too, if you ever get the chance? I'm sure you'll love it as much as we did on Saturday.",
+   "translationJa": "機会があれば、あなたもぜひ行ってみませんか。きっと土曜日の私たちと同じくらい気に入ると思います。",
+   "chunks": [
+    {
+     "text": "Won't you go there too, if you ever get the chance?",
+     "startSec": 72.306,
+     "endSec": 74.786
+    },
+    {
+     "text": "I'm sure you'll love it as much as we did on Saturday.",
+     "startSec": 75.686,
+     "endSec": 78.066
+    }
+   ],
+   "words": [
+    {
+     "text": "Won't",
+     "startSec": 72.306,
+     "endSec": 72.546
+    },
+    {
+     "text": "you",
+     "startSec": 72.546,
+     "endSec": 72.666
+    },
+    {
+     "text": "go",
+     "startSec": 72.666,
+     "endSec": 72.866
+    },
+    {
+     "text": "there",
+     "startSec": 72.866,
+     "endSec": 73.086
+    },
+    {
+     "text": "too,",
+     "startSec": 73.086,
+     "endSec": 73.366
+    },
+    {
+     "text": "if",
+     "startSec": 73.666,
+     "endSec": 73.806
+    },
+    {
+     "text": "you",
+     "startSec": 73.806,
+     "endSec": 73.926
+    },
+    {
+     "text": "ever",
+     "startSec": 73.926,
+     "endSec": 74.126
+    },
+    {
+     "text": "get",
+     "startSec": 74.126,
+     "endSec": 74.366
+    },
+    {
+     "text": "the",
+     "startSec": 74.366,
+     "endSec": 74.526
+    },
+    {
+     "text": "chance?",
+     "startSec": 74.526,
+     "endSec": 74.786
+    },
+    {
+     "text": "I'm",
+     "startSec": 75.686,
+     "endSec": 75.906
+    },
+    {
+     "text": "sure",
+     "startSec": 75.906,
+     "endSec": 76.106
+    },
+    {
+     "text": "you'll",
+     "startSec": 76.106,
+     "endSec": 76.366
+    },
+    {
+     "text": "love",
+     "startSec": 76.366,
+     "endSec": 76.566
+    },
+    {
+     "text": "it",
+     "startSec": 76.566,
+     "endSec": 76.726
+    },
+    {
+     "text": "as",
+     "startSec": 76.726,
+     "endSec": 76.866
+    },
+    {
+     "text": "much",
+     "startSec": 76.866,
+     "endSec": 77.046
+    },
+    {
+     "text": "as",
+     "startSec": 77.046,
+     "endSec": 77.266
+    },
+    {
+     "text": "we",
+     "startSec": 77.266,
+     "endSec": 77.406
+    },
+    {
+     "text": "did",
+     "startSec": 77.406,
+     "endSec": 77.586
+    },
+    {
+     "text": "on",
+     "startSec": 77.586,
+     "endSec": 77.746
+    },
+    {
+     "text": "Saturday.",
+     "startSec": 77.746,
+     "endSec": 78.066
+    }
+   ],
+   "linking": [
+    {
+     "span": "Won't you",
+     "type": "palatalization",
+     "ipa": "/woʊntʃuː/",
+     "noteJa": "Won't の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「ウォント ユー」ではなく「ウォンチュー」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

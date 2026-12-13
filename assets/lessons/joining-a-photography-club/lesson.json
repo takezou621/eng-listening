@@ -1,0 +1,1381 @@
+{
+ "id": "joining-a-photography-club",
+ "title": "Joining a Photography Club",
+ "titleJa": "写真サークルに入る",
+ "type": "conversation",
+ "level": "intermediate",
+ "category": "photography-club",
+ "audio": "audio.m4a",
+ "durationSec": 65.913,
+ "speakerNames": {
+  "female": "Nina",
+  "male": "Mark"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-13T00:34:48Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "female",
+   "startSec": 0.0,
+   "endSec": 5.176,
+   "text": "Hi, I'm interested in joining the photography club. Would you tell me a little about it?",
+   "translationJa": "こんにちは、写真サークルに入りたいと思っています。少し教えてもらえますか。",
+   "chunks": [
+    {
+     "text": "Hi, I'm interested in joining the photography club.",
+     "startSec": 0.0,
+     "endSec": 2.78
+    },
+    {
+     "text": "Would you tell me a little about it?",
+     "startSec": 3.32,
+     "endSec": 4.68
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi,",
+     "startSec": 0.0,
+     "endSec": 0.28
+    },
+    {
+     "text": "I'm",
+     "startSec": 0.58,
+     "endSec": 0.82
+    },
+    {
+     "text": "interested",
+     "startSec": 0.82,
+     "endSec": 1.08
+    },
+    {
+     "text": "in",
+     "startSec": 1.08,
+     "endSec": 1.42
+    },
+    {
+     "text": "joining",
+     "startSec": 1.42,
+     "endSec": 1.64
+    },
+    {
+     "text": "the",
+     "startSec": 1.64,
+     "endSec": 1.9
+    },
+    {
+     "text": "photography",
+     "startSec": 1.9,
+     "endSec": 2.22
+    },
+    {
+     "text": "club.",
+     "startSec": 2.22,
+     "endSec": 2.78
+    },
+    {
+     "text": "Would",
+     "startSec": 3.32,
+     "endSec": 3.42
+    },
+    {
+     "text": "you",
+     "startSec": 3.42,
+     "endSec": 3.56
+    },
+    {
+     "text": "tell",
+     "startSec": 3.56,
+     "endSec": 3.78
+    },
+    {
+     "text": "me",
+     "startSec": 3.78,
+     "endSec": 3.92
+    },
+    {
+     "text": "a",
+     "startSec": 3.92,
+     "endSec": 4.02
+    },
+    {
+     "text": "little",
+     "startSec": 4.02,
+     "endSec": 4.2
+    },
+    {
+     "text": "about",
+     "startSec": 4.2,
+     "endSec": 4.48
+    },
+    {
+     "text": "it?",
+     "startSec": 4.48,
+     "endSec": 4.68
+    }
+   ],
+   "linking": [
+    {
+     "span": "Would you",
+     "type": "palatalization",
+     "ipa": "/wʊdʒuː/",
+     "noteJa": "Would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウッジュ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "male",
+   "startSec": 5.676,
+   "endSec": 12.588,
+   "text": "Of course. We meet on campus every Friday, and we shoot around the city. We can meet you at the main gate at five.",
+   "translationJa": "もちろん。毎週金曜日にキャンパスに集まって、街なかで撮影しています。五時に正門でお会いできますよ。",
+   "chunks": [
+    {
+     "text": "Of course.",
+     "startSec": 5.676,
+     "endSec": 5.996
+    },
+    {
+     "text": "We meet on campus every Friday,",
+     "startSec": 6.496,
+     "endSec": 8.136
+    },
+    {
+     "text": "and we shoot around the city.",
+     "startSec": 8.136,
+     "endSec": 9.436
+    },
+    {
+     "text": "We can meet you at the main gate at five.",
+     "startSec": 10.296,
+     "endSec": 11.976
+    }
+   ],
+   "words": [
+    {
+     "text": "Of",
+     "startSec": 5.676,
+     "endSec": 5.776
+    },
+    {
+     "text": "course.",
+     "startSec": 5.776,
+     "endSec": 5.996
+    },
+    {
+     "text": "We",
+     "startSec": 6.496,
+     "endSec": 6.656
+    },
+    {
+     "text": "meet",
+     "startSec": 6.656,
+     "endSec": 6.796
+    },
+    {
+     "text": "on",
+     "startSec": 6.796,
+     "endSec": 6.976
+    },
+    {
+     "text": "campus",
+     "startSec": 6.976,
+     "endSec": 7.276
+    },
+    {
+     "text": "every",
+     "startSec": 7.276,
+     "endSec": 7.656
+    },
+    {
+     "text": "Friday,",
+     "startSec": 7.656,
+     "endSec": 8.136
+    },
+    {
+     "text": "and",
+     "startSec": 8.136,
+     "endSec": 8.496
+    },
+    {
+     "text": "we",
+     "startSec": 8.496,
+     "endSec": 8.576
+    },
+    {
+     "text": "shoot",
+     "startSec": 8.576,
+     "endSec": 8.776
+    },
+    {
+     "text": "around",
+     "startSec": 8.776,
+     "endSec": 8.996
+    },
+    {
+     "text": "the",
+     "startSec": 8.996,
+     "endSec": 9.176
+    },
+    {
+     "text": "city.",
+     "startSec": 9.176,
+     "endSec": 9.436
+    },
+    {
+     "text": "We",
+     "startSec": 10.296,
+     "endSec": 10.396
+    },
+    {
+     "text": "can",
+     "startSec": 10.396,
+     "endSec": 10.536
+    },
+    {
+     "text": "meet",
+     "startSec": 10.536,
+     "endSec": 10.716
+    },
+    {
+     "text": "you",
+     "startSec": 10.716,
+     "endSec": 10.936
+    },
+    {
+     "text": "at",
+     "startSec": 10.936,
+     "endSec": 11.036
+    },
+    {
+     "text": "the",
+     "startSec": 11.036,
+     "endSec": 11.136
+    },
+    {
+     "text": "main",
+     "startSec": 11.136,
+     "endSec": 11.296
+    },
+    {
+     "text": "gate",
+     "startSec": 11.296,
+     "endSec": 11.556
+    },
+    {
+     "text": "at",
+     "startSec": 11.556,
+     "endSec": 11.736
+    },
+    {
+     "text": "five.",
+     "startSec": 11.736,
+     "endSec": 11.976
+    }
+   ],
+   "linking": [
+    {
+     "span": "meet on",
+     "type": "flapping",
+     "ipa": "/miːɾ‿ɑn/",
+     "noteJa": "meet の /t/ が母音をはさんで弾音になり、on の母音につながって、「ミート オン」ではなく「ミーラン」に近い軽い音で聞こえます。"
+    },
+    {
+     "span": "meet you",
+     "type": "palatalization",
+     "ipa": "/miːtʃuː/",
+     "noteJa": "meet の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「ミート ユー」ではなく「ミーチュー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "startSec": 13.088,
+   "endSec": 16.933,
+   "text": "That sounds fun. Did you go anywhere special last semester?",
+   "translationJa": "楽しそうですね。先学期はどこか特別な場所に行きましたか。",
+   "chunks": [
+    {
+     "text": "That sounds fun.",
+     "startSec": 13.088,
+     "endSec": 13.968
+    },
+    {
+     "text": "Did you go anywhere special last semester?",
+     "startSec": 14.408,
+     "endSec": 16.208
+    }
+   ],
+   "words": [
+    {
+     "text": "That",
+     "startSec": 13.088,
+     "endSec": 13.268
+    },
+    {
+     "text": "sounds",
+     "startSec": 13.268,
+     "endSec": 13.588
+    },
+    {
+     "text": "fun.",
+     "startSec": 13.588,
+     "endSec": 13.968
+    },
+    {
+     "text": "Did",
+     "startSec": 14.408,
+     "endSec": 14.488
+    },
+    {
+     "text": "you",
+     "startSec": 14.488,
+     "endSec": 14.628
+    },
+    {
+     "text": "go",
+     "startSec": 14.628,
+     "endSec": 14.788
+    },
+    {
+     "text": "anywhere",
+     "startSec": 14.788,
+     "endSec": 15.028
+    },
+    {
+     "text": "special",
+     "startSec": 15.028,
+     "endSec": 15.508
+    },
+    {
+     "text": "last",
+     "startSec": 15.508,
+     "endSec": 15.868
+    },
+    {
+     "text": "semester?",
+     "startSec": 15.868,
+     "endSec": 16.208
+    }
+   ],
+   "linking": [
+    {
+     "span": "Did you",
+     "type": "palatalization",
+     "ipa": "/dɪdʒuː/",
+     "noteJa": "Did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジュ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "startSec": 17.433,
+   "endSec": 22.311,
+   "text": "Yes, we went to the coast to shoot pictures of seabirds in their natural habitat.",
+   "translationJa": "はい。海鳥を自然の生息環境で撮るために、海岸へ行きました。",
+   "chunks": [
+    {
+     "text": "Yes, we went to the coast to shoot pictures of seabirds in their natural habitat.",
+     "startSec": 17.433,
+     "endSec": 21.353
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 17.433,
+     "endSec": 17.653
+    },
+    {
+     "text": "we",
+     "startSec": 17.953,
+     "endSec": 18.073
+    },
+    {
+     "text": "went",
+     "startSec": 18.073,
+     "endSec": 18.233
+    },
+    {
+     "text": "to",
+     "startSec": 18.233,
+     "endSec": 18.373
+    },
+    {
+     "text": "the",
+     "startSec": 18.373,
+     "endSec": 18.453
+    },
+    {
+     "text": "coast",
+     "startSec": 18.453,
+     "endSec": 18.713
+    },
+    {
+     "text": "to",
+     "startSec": 18.713,
+     "endSec": 18.973
+    },
+    {
+     "text": "shoot",
+     "startSec": 18.973,
+     "endSec": 19.133
+    },
+    {
+     "text": "pictures",
+     "startSec": 19.133,
+     "endSec": 19.493
+    },
+    {
+     "text": "of",
+     "startSec": 19.493,
+     "endSec": 19.733
+    },
+    {
+     "text": "seabirds",
+     "startSec": 19.733,
+     "endSec": 20.213
+    },
+    {
+     "text": "in",
+     "startSec": 20.213,
+     "endSec": 20.413
+    },
+    {
+     "text": "their",
+     "startSec": 20.413,
+     "endSec": 20.533
+    },
+    {
+     "text": "natural",
+     "startSec": 20.533,
+     "endSec": 20.853
+    },
+    {
+     "text": "habitat.",
+     "startSec": 20.853,
+     "endSec": 21.353
+    }
+   ],
+   "linking": []
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "startSec": 22.811,
+   "endSec": 27.577,
+   "text": "Nice. I don't have a camera yet. Does your club lend one to new members?",
+   "translationJa": "いいですね。私はまだカメラを持っていないんですが、サークルでは貸してくれますか。",
+   "chunks": [
+    {
+     "text": "Nice.",
+     "startSec": 22.811,
+     "endSec": 23.051
+    },
+    {
+     "text": "I don't have a camera yet.",
+     "startSec": 23.531,
+     "endSec": 24.891
+    },
+    {
+     "text": "Does your club lend one to new members?",
+     "startSec": 24.891,
+     "endSec": 26.931
+    }
+   ],
+   "words": [
+    {
+     "text": "Nice.",
+     "startSec": 22.811,
+     "endSec": 23.051
+    },
+    {
+     "text": "I",
+     "startSec": 23.531,
+     "endSec": 23.691
+    },
+    {
+     "text": "don't",
+     "startSec": 23.691,
+     "endSec": 23.971
+    },
+    {
+     "text": "have",
+     "startSec": 23.971,
+     "endSec": 24.111
+    },
+    {
+     "text": "a",
+     "startSec": 24.111,
+     "endSec": 24.211
+    },
+    {
+     "text": "camera",
+     "startSec": 24.211,
+     "endSec": 24.491
+    },
+    {
+     "text": "yet.",
+     "startSec": 24.491,
+     "endSec": 24.891
+    },
+    {
+     "text": "Does",
+     "startSec": 24.891,
+     "endSec": 25.471
+    },
+    {
+     "text": "your",
+     "startSec": 25.471,
+     "endSec": 25.611
+    },
+    {
+     "text": "club",
+     "startSec": 25.611,
+     "endSec": 25.871
+    },
+    {
+     "text": "lend",
+     "startSec": 25.871,
+     "endSec": 26.151
+    },
+    {
+     "text": "one",
+     "startSec": 26.151,
+     "endSec": 26.331
+    },
+    {
+     "text": "to",
+     "startSec": 26.331,
+     "endSec": 26.511
+    },
+    {
+     "text": "new",
+     "startSec": 26.511,
+     "endSec": 26.631
+    },
+    {
+     "text": "members?",
+     "startSec": 26.631,
+     "endSec": 26.931
+    }
+   ],
+   "linking": [
+    {
+     "span": "Does your",
+     "type": "palatalization",
+     "ipa": "/dʌʒər/",
+     "noteJa": "Does の語尾の /z/ が次の your の /j/ と混ざって /ʒ/ になり、「ダズ ヨア」ではなく「ダジャー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "startSec": 28.077,
+   "endSec": 33.266,
+   "text": "We do. In fact, did you know we have six cameras that members can borrow for free?",
+   "translationJa": "貸していますよ。実は、会員が無料で借りられるカメラが六台あるんです。",
+   "chunks": [
+    {
+     "text": "We do.",
+     "startSec": 28.077,
+     "endSec": 28.397
+    },
+    {
+     "text": "In fact, did you know we have six cameras that members can borrow for free?",
+     "startSec": 28.837,
+     "endSec": 32.417
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 28.077,
+     "endSec": 28.177
+    },
+    {
+     "text": "do.",
+     "startSec": 28.177,
+     "endSec": 28.397
+    },
+    {
+     "text": "In",
+     "startSec": 28.837,
+     "endSec": 28.917
+    },
+    {
+     "text": "fact,",
+     "startSec": 28.917,
+     "endSec": 29.137
+    },
+    {
+     "text": "did",
+     "startSec": 29.497,
+     "endSec": 29.597
+    },
+    {
+     "text": "you",
+     "startSec": 29.597,
+     "endSec": 29.717
+    },
+    {
+     "text": "know",
+     "startSec": 29.717,
+     "endSec": 29.837
+    },
+    {
+     "text": "we",
+     "startSec": 29.837,
+     "endSec": 29.997
+    },
+    {
+     "text": "have",
+     "startSec": 29.997,
+     "endSec": 30.137
+    },
+    {
+     "text": "six",
+     "startSec": 30.137,
+     "endSec": 30.377
+    },
+    {
+     "text": "cameras",
+     "startSec": 30.377,
+     "endSec": 30.817
+    },
+    {
+     "text": "that",
+     "startSec": 30.817,
+     "endSec": 31.097
+    },
+    {
+     "text": "members",
+     "startSec": 31.097,
+     "endSec": 31.357
+    },
+    {
+     "text": "can",
+     "startSec": 31.357,
+     "endSec": 31.637
+    },
+    {
+     "text": "borrow",
+     "startSec": 31.637,
+     "endSec": 31.857
+    },
+    {
+     "text": "for",
+     "startSec": 31.857,
+     "endSec": 32.177
+    },
+    {
+     "text": "free?",
+     "startSec": 32.177,
+     "endSec": 32.417
+    }
+   ],
+   "linking": [
+    {
+     "span": "did you",
+     "type": "palatalization",
+     "ipa": "/dɪdʒuː/",
+     "noteJa": "did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジュ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "startSec": 33.766,
+   "endSec": 37.048,
+   "text": "Great. Could you tell me how much the membership fee is?",
+   "translationJa": "よかった。会費はいくらですか。",
+   "chunks": [
+    {
+     "text": "Great.",
+     "startSec": 33.766,
+     "endSec": 34.066
+    },
+    {
+     "text": "Could you tell me how much the membership fee is?",
+     "startSec": 34.466,
+     "endSec": 36.486
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 33.766,
+     "endSec": 34.066
+    },
+    {
+     "text": "Could",
+     "startSec": 34.466,
+     "endSec": 34.646
+    },
+    {
+     "text": "you",
+     "startSec": 34.646,
+     "endSec": 34.786
+    },
+    {
+     "text": "tell",
+     "startSec": 34.786,
+     "endSec": 35.006
+    },
+    {
+     "text": "me",
+     "startSec": 35.006,
+     "endSec": 35.126
+    },
+    {
+     "text": "how",
+     "startSec": 35.126,
+     "endSec": 35.286
+    },
+    {
+     "text": "much",
+     "startSec": 35.286,
+     "endSec": 35.426
+    },
+    {
+     "text": "the",
+     "startSec": 35.426,
+     "endSec": 35.626
+    },
+    {
+     "text": "membership",
+     "startSec": 35.626,
+     "endSec": 35.926
+    },
+    {
+     "text": "fee",
+     "startSec": 35.926,
+     "endSec": 36.266
+    },
+    {
+     "text": "is?",
+     "startSec": 36.266,
+     "endSec": 36.486
+    }
+   ],
+   "linking": [
+    {
+     "span": "Could you",
+     "type": "palatalization",
+     "ipa": "/kʊdʒuː/",
+     "noteJa": "Could の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「クッド ユー」ではなく「クッジュ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "startSec": 37.548,
+   "endSec": 42.166,
+   "text": "It's thirty dollars a semester, and that covers the cost of most of our events.",
+   "translationJa": "学期ごとに30ドルで、ほとんどのイベントの費用がそれに含まれます。",
+   "chunks": [
+    {
+     "text": "It's thirty dollars a semester,",
+     "startSec": 37.548,
+     "endSec": 39.028
+    },
+    {
+     "text": "and that covers the cost of most of our events.",
+     "startSec": 39.028,
+     "endSec": 41.208
+    }
+   ],
+   "words": [
+    {
+     "text": "It's",
+     "startSec": 37.548,
+     "endSec": 37.728
+    },
+    {
+     "text": "thirty",
+     "startSec": 37.728,
+     "endSec": 37.885
+    },
+    {
+     "text": "dollars",
+     "startSec": 37.885,
+     "endSec": 38.068
+    },
+    {
+     "text": "a",
+     "startSec": 38.068,
+     "endSec": 38.508
+    },
+    {
+     "text": "semester,",
+     "startSec": 38.508,
+     "endSec": 39.028
+    },
+    {
+     "text": "and",
+     "startSec": 39.028,
+     "endSec": 39.388
+    },
+    {
+     "text": "that",
+     "startSec": 39.388,
+     "endSec": 39.488
+    },
+    {
+     "text": "covers",
+     "startSec": 39.488,
+     "endSec": 39.748
+    },
+    {
+     "text": "the",
+     "startSec": 39.748,
+     "endSec": 39.988
+    },
+    {
+     "text": "cost",
+     "startSec": 39.988,
+     "endSec": 40.248
+    },
+    {
+     "text": "of",
+     "startSec": 40.248,
+     "endSec": 40.468
+    },
+    {
+     "text": "most",
+     "startSec": 40.468,
+     "endSec": 40.668
+    },
+    {
+     "text": "of",
+     "startSec": 40.668,
+     "endSec": 40.828
+    },
+    {
+     "text": "our",
+     "startSec": 40.828,
+     "endSec": 40.908
+    },
+    {
+     "text": "events.",
+     "startSec": 40.908,
+     "endSec": 41.208
+    }
+   ],
+   "linking": [
+    {
+     "span": "cost of",
+     "type": "linking",
+     "ipa": "/kɔst‿əv/",
+     "noteJa": "cost の語尾の /t/ が of の母音につながって、「コスト オブ」ではなく「コストブ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "startSec": 42.666,
+   "endSec": 47.358,
+   "text": "That's reasonable. As you know, most students don't have much extra money.",
+   "translationJa": "それは手頃ですね。ご存じのとおり、学生はあまりお金に余裕がありませんから。",
+   "chunks": [
+    {
+     "text": "That's reasonable.",
+     "startSec": 42.666,
+     "endSec": 43.386
+    },
+    {
+     "text": "As you know, most students don't have much extra money.",
+     "startSec": 43.946,
+     "endSec": 46.786
+    }
+   ],
+   "words": [
+    {
+     "text": "That's",
+     "startSec": 42.666,
+     "endSec": 42.986
+    },
+    {
+     "text": "reasonable.",
+     "startSec": 42.986,
+     "endSec": 43.386
+    },
+    {
+     "text": "As",
+     "startSec": 43.946,
+     "endSec": 44.066
+    },
+    {
+     "text": "you",
+     "startSec": 44.066,
+     "endSec": 44.206
+    },
+    {
+     "text": "know,",
+     "startSec": 44.206,
+     "endSec": 44.426
+    },
+    {
+     "text": "most",
+     "startSec": 44.766,
+     "endSec": 44.946
+    },
+    {
+     "text": "students",
+     "startSec": 44.946,
+     "endSec": 45.406
+    },
+    {
+     "text": "don't",
+     "startSec": 45.406,
+     "endSec": 45.806
+    },
+    {
+     "text": "have",
+     "startSec": 45.806,
+     "endSec": 45.926
+    },
+    {
+     "text": "much",
+     "startSec": 45.926,
+     "endSec": 46.146
+    },
+    {
+     "text": "extra",
+     "startSec": 46.146,
+     "endSec": 46.526
+    },
+    {
+     "text": "money.",
+     "startSec": 46.526,
+     "endSec": 46.786
+    }
+   ],
+   "linking": [
+    {
+     "span": "As you",
+     "type": "palatalization",
+     "ipa": "/æʒuː/",
+     "noteJa": "As の語尾の /z/ が次の you の /j/ と混ざって /ʒ/ になり、「アズ ユー」ではなく「アジュ」のように聞こえます。"
+    },
+    {
+     "span": "most students",
+     "type": "elision",
+     "ipa": "/moʊs ˈstudənts/",
+     "noteJa": "most の語尾の /t/ が、次の students の /s/ の前で落ちて、「モースト スチューデンツ」ではなく「モウス スチューデンツ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "startSec": 47.858,
+   "endSec": 53.0,
+   "text": "Exactly. That's why we keep it low, and next year we hope to buy some new lenses.",
+   "translationJa": "そのとおりです。だから会費を低く抑えていて、来年は新しいレンズを買えたらと思っています。",
+   "chunks": [
+    {
+     "text": "Exactly.",
+     "startSec": 47.858,
+     "endSec": 48.218
+    },
+    {
+     "text": "That's why we keep it low,",
+     "startSec": 48.698,
+     "endSec": 49.878
+    },
+    {
+     "text": "and next year we hope to buy some new lenses.",
+     "startSec": 50.178,
+     "endSec": 51.938
+    }
+   ],
+   "words": [
+    {
+     "text": "Exactly.",
+     "startSec": 47.858,
+     "endSec": 48.218
+    },
+    {
+     "text": "That's",
+     "startSec": 48.698,
+     "endSec": 48.998
+    },
+    {
+     "text": "why",
+     "startSec": 48.998,
+     "endSec": 49.118
+    },
+    {
+     "text": "we",
+     "startSec": 49.118,
+     "endSec": 49.258
+    },
+    {
+     "text": "keep",
+     "startSec": 49.258,
+     "endSec": 49.438
+    },
+    {
+     "text": "it",
+     "startSec": 49.438,
+     "endSec": 49.598
+    },
+    {
+     "text": "low,",
+     "startSec": 49.598,
+     "endSec": 49.878
+    },
+    {
+     "text": "and",
+     "startSec": 50.178,
+     "endSec": 50.278
+    },
+    {
+     "text": "next",
+     "startSec": 50.278,
+     "endSec": 50.418
+    },
+    {
+     "text": "year",
+     "startSec": 50.418,
+     "endSec": 50.658
+    },
+    {
+     "text": "we",
+     "startSec": 50.658,
+     "endSec": 50.838
+    },
+    {
+     "text": "hope",
+     "startSec": 50.838,
+     "endSec": 51.018
+    },
+    {
+     "text": "to",
+     "startSec": 51.018,
+     "endSec": 51.178
+    },
+    {
+     "text": "buy",
+     "startSec": 51.178,
+     "endSec": 51.298
+    },
+    {
+     "text": "some",
+     "startSec": 51.298,
+     "endSec": 51.518
+    },
+    {
+     "text": "new",
+     "startSec": 51.518,
+     "endSec": 51.678
+    },
+    {
+     "text": "lenses.",
+     "startSec": 51.678,
+     "endSec": 51.938
+    }
+   ],
+   "linking": [
+    {
+     "span": "Exactly.",
+     "type": "elision",
+     "ipa": "/ɪɡˈzækli/",
+     "noteJa": "Exactly の途中の /t/ が発音されず、「イグザクトリー」ではなく「イグザクリ」のように聞こえます。"
+    },
+    {
+     "span": "next year",
+     "type": "palatalization",
+     "ipa": "/nɛkʃ jɪr/",
+     "noteJa": "next の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ネクスト イヤー」ではなく「ネクシュ イヤー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "startSec": 53.5,
+   "endSec": 59.098,
+   "text": "One more thing. I've never taken a class, but I bet you can teach me the basics.",
+   "translationJa": "もうひとつだけ。私は講習を受けたことがありませんが、基礎くらいは教えてもらえると思います。",
+   "chunks": [
+    {
+     "text": "One more thing.",
+     "startSec": 53.5,
+     "endSec": 54.32
+    },
+    {
+     "text": "I've never taken a class,",
+     "startSec": 54.64,
+     "endSec": 55.88
+    },
+    {
+     "text": "but I bet you can teach me the basics.",
+     "startSec": 56.32,
+     "endSec": 57.96
+    }
+   ],
+   "words": [
+    {
+     "text": "One",
+     "startSec": 53.5,
+     "endSec": 53.7
+    },
+    {
+     "text": "more",
+     "startSec": 53.7,
+     "endSec": 53.94
+    },
+    {
+     "text": "thing.",
+     "startSec": 53.94,
+     "endSec": 54.32
+    },
+    {
+     "text": "I've",
+     "startSec": 54.64,
+     "endSec": 54.88
+    },
+    {
+     "text": "never",
+     "startSec": 54.88,
+     "endSec": 55.06
+    },
+    {
+     "text": "taken",
+     "startSec": 55.06,
+     "endSec": 55.4
+    },
+    {
+     "text": "a",
+     "startSec": 55.4,
+     "endSec": 55.58
+    },
+    {
+     "text": "class,",
+     "startSec": 55.58,
+     "endSec": 55.88
+    },
+    {
+     "text": "but",
+     "startSec": 56.32,
+     "endSec": 56.48
+    },
+    {
+     "text": "I",
+     "startSec": 56.48,
+     "endSec": 56.6
+    },
+    {
+     "text": "bet",
+     "startSec": 56.6,
+     "endSec": 56.78
+    },
+    {
+     "text": "you",
+     "startSec": 56.78,
+     "endSec": 56.96
+    },
+    {
+     "text": "can",
+     "startSec": 56.96,
+     "endSec": 57.1
+    },
+    {
+     "text": "teach",
+     "startSec": 57.1,
+     "endSec": 57.3
+    },
+    {
+     "text": "me",
+     "startSec": 57.3,
+     "endSec": 57.56
+    },
+    {
+     "text": "the",
+     "startSec": 57.56,
+     "endSec": 57.66
+    },
+    {
+     "text": "basics.",
+     "startSec": 57.66,
+     "endSec": 57.96
+    }
+   ],
+   "linking": [
+    {
+     "span": "bet you",
+     "type": "palatalization",
+     "ipa": "/bɛtʃuː/",
+     "noteJa": "bet の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「ベット ユー」ではなく「ベッチュー」のように聞こえます。"
+    },
+    {
+     "span": "taken a",
+     "type": "linking",
+     "ipa": "/ˈteɪkən‿ə/",
+     "noteJa": "taken の語尾の /n/ が a の母音につながって、「テイカン ア」ではなく「テイカナ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "male",
+   "startSec": 59.598,
+   "endSec": 65.913,
+   "text": "Sure. We start with a short lesson on the basics, then we practice as a group. Could you come this Friday?",
+   "translationJa": "もちろんです。まず基礎の短い講習から始めて、そのあとグループで練習します。今週の金曜日に来られますか。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 59.598,
+     "endSec": 59.838
+    },
+    {
+     "text": "We start with a short lesson on the basics,",
+     "startSec": 60.158,
+     "endSec": 62.038
+    },
+    {
+     "text": "then we practice as a group.",
+     "startSec": 62.498,
+     "endSec": 63.598
+    },
+    {
+     "text": "Could you come this Friday?",
+     "startSec": 64.418,
+     "endSec": 65.238
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 59.598,
+     "endSec": 59.838
+    },
+    {
+     "text": "We",
+     "startSec": 60.158,
+     "endSec": 60.278
+    },
+    {
+     "text": "start",
+     "startSec": 60.278,
+     "endSec": 60.538
+    },
+    {
+     "text": "with",
+     "startSec": 60.538,
+     "endSec": 60.738
+    },
+    {
+     "text": "a",
+     "startSec": 60.738,
+     "endSec": 60.838
+    },
+    {
+     "text": "short",
+     "startSec": 60.838,
+     "endSec": 61.058
+    },
+    {
+     "text": "lesson",
+     "startSec": 61.058,
+     "endSec": 61.378
+    },
+    {
+     "text": "on",
+     "startSec": 61.378,
+     "endSec": 61.618
+    },
+    {
+     "text": "the",
+     "startSec": 61.618,
+     "endSec": 61.718
+    },
+    {
+     "text": "basics,",
+     "startSec": 61.718,
+     "endSec": 62.038
+    },
+    {
+     "text": "then",
+     "startSec": 62.498,
+     "endSec": 62.598
+    },
+    {
+     "text": "we",
+     "startSec": 62.598,
+     "endSec": 62.718
+    },
+    {
+     "text": "practice",
+     "startSec": 62.718,
+     "endSec": 62.998
+    },
+    {
+     "text": "as",
+     "startSec": 62.998,
+     "endSec": 63.238
+    },
+    {
+     "text": "a",
+     "startSec": 63.238,
+     "endSec": 63.338
+    },
+    {
+     "text": "group.",
+     "startSec": 63.338,
+     "endSec": 63.598
+    },
+    {
+     "text": "Could",
+     "startSec": 64.418,
+     "endSec": 64.558
+    },
+    {
+     "text": "you",
+     "startSec": 64.558,
+     "endSec": 64.658
+    },
+    {
+     "text": "come",
+     "startSec": 64.658,
+     "endSec": 64.838
+    },
+    {
+     "text": "this",
+     "startSec": 64.838,
+     "endSec": 64.998
+    },
+    {
+     "text": "Friday?",
+     "startSec": 64.998,
+     "endSec": 65.238
+    }
+   ],
+   "linking": [
+    {
+     "span": "Could you",
+     "type": "palatalization",
+     "ipa": "/kʊdʒuː/",
+     "noteJa": "Could の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「クッド ユー」ではなく「クッジュ」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

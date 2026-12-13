@@ -21,6 +21,17 @@
   - v1.29 (build 41) の承認・公開 (`2026-12-12T03:43:53Z` = `2026-12-12 12:43:53 JST`) を ASC API / iTunes Lookup で確認し、v1.29 節「承認・公開」へ転記した。
   - アプリバージョンを `src/config/appConfig.json` で `1.29 → 1.30` に更新。アプリ本体コード・権限・課金・計測イベント・画面構成の変更は無し (新規レッスンは既存プレイヤー画面をそのまま使用)。ストアの説明文・プロモーションテキスト・レビューノートは変更していない (非ゴール)。What's New (ja) のみ追加。advanced レベルは導入していない。
 
+### 承認・公開 (2026-12-13 08:39 JST 公開確認 / 2026-12-13 08:50 JST 記録)
+
+| 項目 | 値 | 取得元・時刻 |
+|---|---|---|
+| 公開日時 | **2026-12-12T23:04:41Z (= 2026-12-13 08:04:41 JST)** / version 1.30 | iTunes Lookup (`id=6837503600`、キャッシュバスター付き)。**jp・us とも 1.30 で一致** (jp は監督側の 08:39 JST 定期チェック、us は v1.31 セッション 08:50 JST) |
+| reviewSubmission | `ff13f0fd-d53f-4f74-a55d-6e6920393163` (IOS)、submittedDate `2026-12-12T08:32:21.141Z` (= `2026-12-12 17:32:21.141 JST`)、state = **COMPLETE**、item 1 件 = **APPROVED** | ASC API (`reviewSubmissions?filter[app]=6837503600` + `/items`) / 2026-12-13 08:50 JST |
+| ASC 版状態 | **v1.30 = READY_FOR_SALE** (version `ce691206-38f7-45bc-8d07-4ba7286e8fcf`、createdDate `2026-12-12T00:31:44-08:00` = `2026-12-12 17:31:44 JST`) / `appStoreState = READY_FOR_SALE` / `appVersionState = READY_FOR_DISTRIBUTION` | ASC API (`apps/6837503600/appStoreVersions?filter[versionString]=1.30`) / 2026-12-13 08:50 JST |
+| build | **42** (id `86938fc3-05f7-46a6-badd-41be4b4ba3e8`、`processingState = VALID`、`usesNonExemptEncryption = false`、uploadedDate `2026-12-12T00:15:26-08:00`) — v1.30 節「経路の記録」のとおり。ASC の最大 build = 42 → 次は **build 43** (本版の upload 時に ASC のビルド番号重複エラーが出ないことで確認) | ASC API (`builds?filter[app]=6837503600&sort=-uploadedDate`) / 2026-12-13 08:50 JST |
+| 申請記録 PR | **PR #189 マージ済み** (`29bcf6e`、mergedAt `2026-12-12T08:35:12Z` = `2026-12-12 17:35:12 JST`、`docs(appstore): v1.30 (build 42) 申請記録を追記`)。版上げ PR #188 マージ済み (`445a5e0`、mergedAt `2026-12-12T05:37:46Z` = `2026-12-12 14:37:46 JST`) | `gh pr view 189` / `gh pr view 188` / 2026-12-13 08:50 JST |
+| 所要 | 提出 `2026-12-12 17:32:21 JST` (`submittedDate`) → 公開 `2026-12-13 08:04:41 JST` = **約 14 時間 32 分** (前版 v1.29 は約 11 時間 52 分) | `submittedDate` (ASC API) と公開日時 (Lookup) から算出 |
+
 ### 経路の記録
 
 | 手順 | 経路 | 時刻 (JST) | 結果 |

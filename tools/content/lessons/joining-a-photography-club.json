@@ -1,0 +1,253 @@
+{
+  "title": "Joining a Photography Club",
+  "titleJa": "写真サークルに入る",
+  "type": "conversation",
+  "level": "intermediate",
+  "speakerNames": {
+    "female": "Nina",
+    "male": "Mark"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "female",
+      "text": "Hi, I'm interested in joining the photography club. Would you tell me a little about it?",
+      "chunks": [
+        "Hi, I'm interested in joining the photography club.",
+        "Would you tell me a little about it?"
+      ],
+      "translationJa": "こんにちは、写真サークルに入りたいと思っています。少し教えてもらえますか。",
+      "linking": [
+        {
+          "span": "Would you",
+          "type": "palatalization",
+          "ipa": "/wʊdʒuː/",
+          "noteJa": "Would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウッジュ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "male",
+      "text": "Of course. We meet on campus every Friday, and we shoot around the city. We can meet you at the main gate at five.",
+      "chunks": [
+        "Of course.",
+        "We meet on campus every Friday,",
+        "and we shoot around the city.",
+        "We can meet you at the main gate at five."
+      ],
+      "translationJa": "もちろん。毎週金曜日にキャンパスに集まって、街なかで撮影しています。五時に正門でお会いできますよ。",
+      "linking": [
+        {
+          "span": "meet on",
+          "type": "flapping",
+          "ipa": "/miːɾ‿ɑn/",
+          "noteJa": "meet の /t/ が母音をはさんで弾音になり、on の母音につながって、「ミート オン」ではなく「ミーラン」に近い軽い音で聞こえます。"
+        },
+        {
+          "span": "meet you",
+          "type": "palatalization",
+          "ipa": "/miːtʃuː/",
+          "noteJa": "meet の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「ミート ユー」ではなく「ミーチュー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "female",
+      "text": "That sounds fun. Did you go anywhere special last semester?",
+      "chunks": [
+        "That sounds fun.",
+        "Did you go anywhere special last semester?"
+      ],
+      "translationJa": "楽しそうですね。先学期はどこか特別な場所に行きましたか。",
+      "linking": [
+        {
+          "span": "Did you",
+          "type": "palatalization",
+          "ipa": "/dɪdʒuː/",
+          "noteJa": "Did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジュ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "male",
+      "text": "Yes, we went to the coast to shoot pictures of seabirds in their natural habitat.",
+      "chunks": [
+        "Yes, we went to the coast to shoot pictures of seabirds in their natural habitat."
+      ],
+      "translationJa": "はい。海鳥を自然の生息環境で撮るために、海岸へ行きました。",
+      "linking": []
+    },
+    {
+      "index": 5,
+      "speaker": "female",
+      "text": "Nice. I don't have a camera yet. Does your club lend one to new members?",
+      "chunks": [
+        "Nice.",
+        "I don't have a camera yet.",
+        "Does your club lend one to new members?"
+      ],
+      "translationJa": "いいですね。私はまだカメラを持っていないんですが、サークルでは貸してくれますか。",
+      "linking": [
+        {
+          "span": "Does your",
+          "type": "palatalization",
+          "ipa": "/dʌʒər/",
+          "noteJa": "Does の語尾の /z/ が次の your の /j/ と混ざって /ʒ/ になり、「ダズ ヨア」ではなく「ダジャー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "male",
+      "text": "We do. In fact, did you know we have six cameras that members can borrow for free?",
+      "chunks": [
+        "We do.",
+        "In fact, did you know we have six cameras that members can borrow for free?"
+      ],
+      "translationJa": "貸していますよ。実は、会員が無料で借りられるカメラが六台あるんです。",
+      "linking": [
+        {
+          "span": "did you",
+          "type": "palatalization",
+          "ipa": "/dɪdʒuː/",
+          "noteJa": "did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジュ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "female",
+      "text": "Great. Could you tell me how much the membership fee is?",
+      "chunks": [
+        "Great.",
+        "Could you tell me how much the membership fee is?"
+      ],
+      "translationJa": "よかった。会費はいくらですか。",
+      "linking": [
+        {
+          "span": "Could you",
+          "type": "palatalization",
+          "ipa": "/kʊdʒuː/",
+          "noteJa": "Could の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「クッド ユー」ではなく「クッジュ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "male",
+      "text": "It's thirty dollars a semester, and that covers the cost of most of our events.",
+      "chunks": [
+        "It's thirty dollars a semester,",
+        "and that covers the cost of most of our events."
+      ],
+      "translationJa": "学期ごとに30ドルで、ほとんどのイベントの費用がそれに含まれます。",
+      "linking": [
+        {
+          "span": "cost of",
+          "type": "linking",
+          "ipa": "/kɔst‿əv/",
+          "noteJa": "cost の語尾の /t/ が of の母音につながって、「コスト オブ」ではなく「コストブ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "female",
+      "text": "That's reasonable. As you know, most students don't have much extra money.",
+      "chunks": [
+        "That's reasonable.",
+        "As you know, most students don't have much extra money."
+      ],
+      "translationJa": "それは手頃ですね。ご存じのとおり、学生はあまりお金に余裕がありませんから。",
+      "linking": [
+        {
+          "span": "As you",
+          "type": "palatalization",
+          "ipa": "/æʒuː/",
+          "noteJa": "As の語尾の /z/ が次の you の /j/ と混ざって /ʒ/ になり、「アズ ユー」ではなく「アジュ」のように聞こえます。"
+        },
+        {
+          "span": "most students",
+          "type": "elision",
+          "ipa": "/moʊs ˈstudənts/",
+          "noteJa": "most の語尾の /t/ が、次の students の /s/ の前で落ちて、「モースト スチューデンツ」ではなく「モウス スチューデンツ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "male",
+      "text": "Exactly. That's why we keep it low, and next year we hope to buy some new lenses.",
+      "chunks": [
+        "Exactly.",
+        "That's why we keep it low,",
+        "and next year we hope to buy some new lenses."
+      ],
+      "translationJa": "そのとおりです。だから会費を低く抑えていて、来年は新しいレンズを買えたらと思っています。",
+      "linking": [
+        {
+          "span": "Exactly.",
+          "type": "elision",
+          "ipa": "/ɪɡˈzækli/",
+          "noteJa": "Exactly の途中の /t/ が発音されず、「イグザクトリー」ではなく「イグザクリ」のように聞こえます。"
+        },
+        {
+          "span": "next year",
+          "type": "palatalization",
+          "ipa": "/nɛkʃ jɪr/",
+          "noteJa": "next の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ネクスト イヤー」ではなく「ネクシュ イヤー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "female",
+      "text": "One more thing. I've never taken a class, but I bet you can teach me the basics.",
+      "chunks": [
+        "One more thing.",
+        "I've never taken a class,",
+        "but I bet you can teach me the basics."
+      ],
+      "translationJa": "もうひとつだけ。私は講習を受けたことがありませんが、基礎くらいは教えてもらえると思います。",
+      "linking": [
+        {
+          "span": "bet you",
+          "type": "palatalization",
+          "ipa": "/bɛtʃuː/",
+          "noteJa": "bet の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「ベット ユー」ではなく「ベッチュー」のように聞こえます。"
+        },
+        {
+          "span": "taken a",
+          "type": "linking",
+          "ipa": "/ˈteɪkən‿ə/",
+          "noteJa": "taken の語尾の /n/ が a の母音につながって、「テイカン ア」ではなく「テイカナ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "speaker": "male",
+      "text": "Sure. We start with a short lesson on the basics, then we practice as a group. Could you come this Friday?",
+      "chunks": [
+        "Sure.",
+        "We start with a short lesson on the basics,",
+        "then we practice as a group.",
+        "Could you come this Friday?"
+      ],
+      "translationJa": "もちろんです。まず基礎の短い講習から始めて、そのあとグループで練習します。今週の金曜日に来られますか。",
+      "linking": [
+        {
+          "span": "Could you",
+          "type": "palatalization",
+          "ipa": "/kʊdʒuː/",
+          "noteJa": "Could の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「クッド ユー」ではなく「クッジュ」のように聞こえます。"
+        }
+      ]
+    }
+  ],
+  "id": "joining-a-photography-club",
+  "category": "photography-club"
+}
