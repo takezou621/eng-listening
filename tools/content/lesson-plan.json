@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "noteJa": "v1.0 の 12 本計画 (GM 決定: 会話 8 本 + モノローグ 4 本、初級 6 + 中級 6)。シチュエーションは重複しない。行数の目安: 会話 8〜12 行、モノローグ 10〜14 行。speakerNames と lines は LLM 生成 (generate_scripts.py) が決めるため、ここには書かない。v1.2 (#104): 希少音変化タイプ (同化・侵入・弱形) に焦点を当てた 3 本を追加 (situation にタイプ別の注釈方針を記載)。 v1.22 (#104 第 2 波): 同タイプを焦点とする 3 本 (seeing-a-doctor 同化 / a-day-at-the-beach 侵入 / renting-a-bicycle 弱形) を追加。 v1.23 (#104 第 3 波): さらに薄い 3 種を焦点とする 3 本 (buying-a-train-ticket 脱落 / at-the-bank 縮約 / taking-a-cooking-class 口蓋化) を追加。各レッスンの focus {type, minCount} は generate_scripts.py の validate_script が強制する (不足時は再生成)。 v1.26 (#104 第 4 波): assimilation の分散解消を中心に 4 本 (at-the-pharmacy / mailing-a-package / my-first-camping-trip 同化、a-day-at-the-museum 侵入) を追加。 v1.27 (#104 第 5 波): 口蓋化 (palatalization) を焦点とする 3 本 (at-the-library / at-the-hair-salon / my-first-part-time-job) と縮約 (reduction) を焦点とする 1 本 (ordering-pizza-delivery) を追加。 v1.28 (#104 第 6 波): 脱落 (elision) を焦点とする 3 本 (ordering-at-a-food-truck / returning-a-broken-speaker / my-first-class-presentation) と弱形 (weak-form) を焦点とする 1 本 (buying-a-birthday-gift) を追加。 v1.29 (#104 第 7 波): 弾音化 (flapping) を焦点とする 2 本 (meeting-a-new-neighbor / running-my-first-marathon) と縮約 (reduction) を焦点とする 2 本 (inviting-a-friend-to-a-movie / at-the-car-repair-shop) を追加。 v1.30 (#104 第 8 波): 侵入 (intrusion) を焦点とする 2 本 (buying-groceries / my-vegetable-garden) と同化 (assimilation) を焦点とする 2 本 (ordering-ice-cream / booking-a-tennis-court) を追加。 v1.31 (#104 第 9 波): 脱落 (elision) を焦点とする 2 本 (at-the-bus-stop / learning-to-play-the-guitar) と口蓋化 (palatalization) を焦点とする 2 本 (joining-a-photography-club / a-day-at-the-aquarium) を追加。",
+  "noteJa": "v1.0 の 12 本計画 (GM 決定: 会話 8 本 + モノローグ 4 本、初級 6 + 中級 6)。シチュエーションは重複しない。行数の目安: 会話 8〜12 行、モノローグ 10〜14 行。speakerNames と lines は LLM 生成 (generate_scripts.py) が決めるため、ここには書かない。v1.2 (#104): 希少音変化タイプ (同化・侵入・弱形) に焦点を当てた 3 本を追加 (situation にタイプ別の注釈方針を記載)。 v1.22 (#104 第 2 波): 同タイプを焦点とする 3 本 (seeing-a-doctor 同化 / a-day-at-the-beach 侵入 / renting-a-bicycle 弱形) を追加。 v1.23 (#104 第 3 波): さらに薄い 3 種を焦点とする 3 本 (buying-a-train-ticket 脱落 / at-the-bank 縮約 / taking-a-cooking-class 口蓋化) を追加。各レッスンの focus {type, minCount} は generate_scripts.py の validate_script が強制する (不足時は再生成)。 v1.26 (#104 第 4 波): assimilation の分散解消を中心に 4 本 (at-the-pharmacy / mailing-a-package / my-first-camping-trip 同化、a-day-at-the-museum 侵入) を追加。 v1.27 (#104 第 5 波): 口蓋化 (palatalization) を焦点とする 3 本 (at-the-library / at-the-hair-salon / my-first-part-time-job) と縮約 (reduction) を焦点とする 1 本 (ordering-pizza-delivery) を追加。 v1.28 (#104 第 6 波): 脱落 (elision) を焦点とする 3 本 (ordering-at-a-food-truck / returning-a-broken-speaker / my-first-class-presentation) と弱形 (weak-form) を焦点とする 1 本 (buying-a-birthday-gift) を追加。 v1.29 (#104 第 7 波): 弾音化 (flapping) を焦点とする 2 本 (meeting-a-new-neighbor / running-my-first-marathon) と縮約 (reduction) を焦点とする 2 本 (inviting-a-friend-to-a-movie / at-the-car-repair-shop) を追加。 v1.30 (#104 第 8 波): 侵入 (intrusion) を焦点とする 2 本 (buying-groceries / my-vegetable-garden) と同化 (assimilation) を焦点とする 2 本 (ordering-ice-cream / booking-a-tennis-court) を追加。 v1.31 (#104 第 9 波): 脱落 (elision) を焦点とする 2 本 (at-the-bus-stop / learning-to-play-the-guitar) と口蓋化 (palatalization) を焦点とする 2 本 (joining-a-photography-club / a-day-at-the-aquarium) を追加。 v1.32 (#104 第 10 波): 侵入 (intrusion) を焦点とする 2 本 (at-the-flower-shop / a-morning-at-the-market) と縮約 (reduction) を焦点とする 2 本 (asking-a-friend-to-help-move / my-first-solo-trip) を追加。",
   "lessons": [
     {
       "id": "cafe-ordering",
@@ -689,6 +689,72 @@
       ],
       "focus": {
         "type": "palatalization",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "at-the-flower-shop",
+      "title": "At the Flower Shop",
+      "titleJa": "花屋で花を買う",
+      "type": "conversation",
+      "level": "beginner",
+      "category": "flower-shop",
+      "situation": "町の花屋で客と店員が話す。贈り相手と予算・花の色の希望・ラッピング・メッセージカード・受け取りの時刻を具体的に確認する。音変化注釈は侵入 (intrusion) を中心に配置する: en-US 音声で実際に起きる母音連続の渡り音 (/w/: so I / two apples / throw in / go out / go over。/j/: we are / they are / buy any / the idea / day off / may I)。en-US で通常入らない intrusive /r/ や子音で始まる語の前には intrusion を付けない。span は句読点を含めたトークン列と一字一句一致させる。レッスン全体で intrusion を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "female",
+        "male"
+      ],
+      "focus": {
+        "type": "intrusion",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "a-morning-at-the-market",
+      "title": "A Morning at the Farmers Market",
+      "titleJa": "朝の農産物直売市で",
+      "type": "monologue",
+      "level": "intermediate",
+      "category": "farmers-market",
+      "situation": "土曜の朝に近所の農産物直売市へ行った経験を、出かけた理由・並ぶ露店・試食・店主との短い会話・買った物とその後の朝食をまじえて話すモノローグ。音変化注釈は侵入 (intrusion) を中心に配置する: en-US 音声で実際に起きる母音連続の渡り音 (/w/: so I / two apples / throw in / go out / go over。/j/: we are / they are / buy any / the idea / day off / may I)。en-US で通常入らない intrusive /r/ や子音で始まる語の前には intrusion を付けない。span は句読点を含めたトークン列と一字一句一致させる。レッスン全体で intrusion を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "narrator"
+      ],
+      "focus": {
+        "type": "intrusion",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "asking-a-friend-to-help-move",
+      "title": "Asking a Friend to Help Move",
+      "titleJa": "引っ越しの手伝いをお願いする",
+      "type": "conversation",
+      "level": "beginner",
+      "category": "moving",
+      "situation": "来週末の引っ越しの前日に、友人に手伝いを電話で頼む。荷物の量・必要な人手・レンタカーの手配・昼食のお礼・集合時刻を具体的に話す。音変化注釈は縮約 (reduction) のみを中心に配置する: 複数の語が 1 語のように縮まるもの (want to → wanna / going to → gonna / got to → gotta / have to → hafta / let me → lemme / give me → gimme / don't know → dunno / kind of → kinda / sort of → sorta / a lot of → a lotta / out of → outta / what do you → whaddaya)。text は正規の綴りで書き、ipa と noteJa に縮約後の音を書く。弱形 (to / for / and など) や連結、弾音化、口蓋化とは混同しない。span は句読点を含めたトークン列と一字一句一致させる。レッスン全体で reduction を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "female",
+        "male"
+      ],
+      "focus": {
+        "type": "reduction",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "my-first-solo-trip",
+      "title": "My First Trip Alone",
+      "titleJa": "はじめての一人旅",
+      "type": "monologue",
+      "level": "intermediate",
+      "category": "solo-trip",
+      "situation": "初めて一人で日帰り旅行をした経験を、決意・電車での移動・道に迷ったこと・現地の人との会話・一人で食べた昼食・得た自信をまじえて話すモノローグ。音変化注釈は縮約 (reduction) のみを中心に配置する: 複数の語が 1 語のように縮まるもの (want to → wanna / going to → gonna / got to → gotta / have to → hafta / let me → lemme / give me → gimme / don't know → dunno / kind of → kinda / sort of → sorta / a lot of → a lotta / out of → outta / what do you → whaddaya)。text は正規の綴りで書き、ipa と noteJa に縮約後の音を書く。弱形 (to / for / and など) や連結、弾音化、口蓋化とは混同しない。span は句読点を含めたトークン列と一字一句一致させる。レッスン全体で reduction を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "narrator"
+      ],
+      "focus": {
+        "type": "reduction",
         "minCount": 8
       }
     }

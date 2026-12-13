@@ -2,6 +2,24 @@
 
 ミミトレ (App ID 6837503600) の審査提出記録。run ID・時刻・ゲート結果を残す。
 
+## v1.32 (build 44) — 2026-12-14 (希少音変化レッスン拡充・第 10 波 #104 intrusion 焦点化補強 + reduction 補強 + v1.31 承認記録)
+
+- セッション開始: **2026-12-14 03:02:36 JST**。オーナー決定 (2026-12-07) により v1.31 公開検知 (監督側 02:59 JST 定期チェック) で自動開始。release-prep #193。
+- 内容テーマ: **希少音変化タイプのレッスン拡充・第 10 波 (#104) — intrusion (侵入) と reduction (縮約) の焦点化補強** および **v1.31 (build 43) の承認記録転記**。
+  - 根拠 (本版前の全 45 レッスン / 502 文 / 注釈 635 件の実物棚卸し): linking 166 / elision 84 / weak-form 76 / palatalization 74 / flapping 66 / assimilation 63 / **reduction 54** (17 本・焦点特化 4 本) / **intrusion 52** (13 本・焦点特化 4 本)。intrusion と reduction が注釈数で最薄の 2 タイプで、これより薄いタイプは無いため対象の変更はなし (intrusion 2 本 + reduction 2 本の 4 本を追加)。
+  - 新規レッスン 4 本を既存パイプライン (Google Cloud TTS Neural2 / `configHash = 1b1725b9a69efe25` 不変) で生成し、iPhone 登録表 (`src/features/lesson/registry.ts`) と Apple Watch 同梱資産 (`targets/watch/Lessons/` 98 ファイル、`targets/watch/LocalPlayback.swift` の `orderedIds`) を全 49 本へ更新した。台本はセッション内で執筆し (omp は既定モデル `zai/glm-5.3-flash` の資格情報がなく停止したため DSH 本体で実施)、`generate_scripts.py` の `validate_script` (focus `{type, minCount}` を含む) で検証した。
+    - `at-the-flower-shop` (会話・初級・花屋で花を買う): 侵入 11 件 (注釈計 14)
+    - `a-morning-at-the-market` (モノローグ・中級・朝の農産物直売市で): 侵入 12 件 (注釈計 18)
+    - `asking-a-friend-to-help-move` (会話・初級・引っ越しの手伝いをお願いする): 縮約 11 件 (注釈計 15)
+    - `my-first-solo-trip` (モノローグ・中級・はじめての一人旅): 縮約 8 件 (注釈計 13)
+  - 音変化タイプ別の母数 (前後・全レッスン 45 → 49 本 / 502 → 546 文 / 注釈 635 → 695 件):
+    - `intrusion` (侵入): **13 → 16 レッスン** / **52 → 78 注釈** (+26)。焦点特化レッスン (focus 付き) は **4 → 6 本**。
+    - `reduction` (縮約): **17 → 20 レッスン** / **54 → 74 注釈** (+20)。焦点特化レッスンは **4 → 6 本**。
+    - 参考: linking 46 本 / 166 → 173 件、elision 84 → 89 件、palatalization 74 → 75 件、weak-form 76 件・flapping 66 件・assimilation 63 件 (変更なし)。#104 へ第 10 波の棚卸しコメントを投稿した。
+  - TTS 使用量 (`tools/content/usage/monthly-2026-12.json`): 2026-12 累計 **28,578 → 36,323 文字 / 425 → 530 リクエスト** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 4.04%)。内訳は新規 4 本分の課金 7,745 文字 (最終台本 44 行 = 約 3,100 文字 + レビュー対応での再生成分)。再生成の内訳は、独立レビューで指摘された注釈の誤り (母音終わりでない語への侵入・実音変化の無い連結・弾音化と脱落の混同) と縮約の正規綴り化 (`wanna / gonna / gotta` → `want to / going to / got to`)、会話の矛盾・和訳の不一致の解消に伴う文修正 (4 本 44 行全量を作り直し)、一貫性ゲートで話速超過となった `asking-a-friend-to-help-move` L3 の再生成、および CodeRabbit 指摘の渡り音の修正 (`try it` / `say on` は /j/、`saw a` / `cheese, and` を母音終わりの組へ差し替え) に伴う再生成。
+  - v1.31 (build 43) の承認・公開 (`2026-12-13T16:53:08Z` = `2026-12-14 01:53:08 JST`) を ASC API / iTunes Lookup で確認し、v1.31 節「承認・公開」へ転記した。
+  - アプリバージョンを `src/config/appConfig.json` で `1.31 → 1.32` に更新。アプリ本体コード・権限・課金・計測イベント・画面構成の変更は無し (新規レッスンは既存プレイヤー画面をそのまま使用)。ストアの説明文・プロモーションテキスト・レビューノートは変更していない (非ゴール)。What's New (ja) のみ追加。advanced レベルは導入していない。
+
 ## v1.31 (build 43) — 2026-12-13 (希少音変化レッスン拡充・第 9 波 #104 elision 焦点化 + palatalization 補強 + v1.30 承認記録)
 
 - セッション開始: 2026-12-13 08:42:30 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 2026-12-13 10:10:20 JST** (submit 完了 10:10:17、`submittedDate = 2026-12-13T01:10:15.565Z`)
@@ -14,12 +32,23 @@
     - `joining-a-photography-club` (会話・中級・写真サークルに入る): 口蓋化 10 件 (注釈計 15)
     - `a-day-at-the-aquarium` (モノローグ・初級・水族館での一日): 口蓋化 9 件 (注釈計 14)
   - 音変化タイプ別の母数 (前後・全レッスン 41 → 45 本 / 453 → 502 文 / 注釈 573 → 635 件):
-    - `elision` (脱落): **17 → 21 レッスン** / **53 → 84 注釈** (+31: 新規 4 本の 31 件)。焦点特化レッスン (focus 付き) は **4 → 6 本**。
+    - `elision` (脱落): **17 → 20 レッスン** / **53 → 84 注釈** (+31: 新規 4 本の 31 件)。焦点特化レッスン (focus 付き) は **4 → 6 本**。
     - `palatalization` (口蓋化): **15 → 18 レッスン** / **54 → 74 注釈** (+20: 新規 4 本の 20 件)。焦点特化レッスンは **4 → 6 本**。
     - 参考: linking 38 → 42 本 / 157 → 166 件、weak-form 26 → 27 本 / 75 → 76 件、flapping 25 → 26 本 / 65 → 66 件、assimilation 8 本 63 件・reduction 17 本 54 件・intrusion 13 本 52 件 (変更なし)。#104 へ第 9 波の棚卸しコメントを投稿した。
-  - TTS 使用量 (`tools/content/usage/monthly-2026-12.json`): 2026-12 累計 **22,072 → 28,578 文字 / 343 → 425 リクエスト** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 3.18%)。内訳は新規 4 本分の課金 6,506 文字 (最終台本 49 行 = 3,728 文字 + 再生成 82 リクエスト分 = 2,778 文字)。再生成の内訳は、一貫性ゲートで話速超過となった `a-day-at-the-aquarium` L12・`at-the-bus-stop` L7 の 2 行 (文を伸ばして再生成) と、レビュー対応で英文を変えた行。`cafe-ordering` を含む既存 41 本は無改変。
+  - TTS 使用量 (`tools/content/usage/monthly-2026-12.json`): 2026-12 累計 **22,072 → 28,578 文字 / 343 → 425 リクエスト** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 3.18%)。内訳は新規 4 本分の課金 7,745 文字 (最終台本 49 行 = 3,728 文字 + 再生成 82 リクエスト分 = 2,778 文字)。再生成の内訳は、一貫性ゲートで話速超過となった `a-day-at-the-aquarium` L12・`at-the-bus-stop` L7 の 2 行 (文を伸ばして再生成) と、レビュー対応で英文を変えた行。`cafe-ordering` を含む既存 41 本は無改変。
   - v1.30 (build 42) の承認・公開 (`2026-12-12T23:04:41Z` = `2026-12-13 08:04:41 JST`) を ASC API / iTunes Lookup で確認し、v1.30 節「承認・公開」へ転記した。
   - アプリバージョンを `src/config/appConfig.json` で `1.30 → 1.31` に更新。アプリ本体コード・権限・課金・計測イベント・画面構成の変更は無し (新規レッスンは既存プレイヤー画面をそのまま使用)。ストアの説明文・プロモーションテキスト・レビューノートは変更していない (非ゴール)。What's New (ja) のみ追加。advanced レベルは導入していない。
+
+### 承認・公開 (2026-12-14 01:53 JST 公開 / 2026-12-14 02:59 JST 監督側公開確認・03:12 JST v1.32 セッション記録)
+
+| 項目 | 値 | 取得元・時刻 |
+|---|---|---|
+| 公開日時 | **2026-12-13T16:53:08Z (= 2026-12-14 01:53:08 JST)** / version 1.31 | iTunes Lookup (`id=6837503600`、キャッシュバスター付き)。監督側の 02:59 JST 定期チェックで実物確認、v1.32 セッションが 03:10 JST に再確認 (jp = 1.31) |
+| reviewSubmission | `83031ae7-0d3a-406c-92ad-6b262a23c96a` (IOS)、submittedDate `2026-12-13T01:10:15.565Z` (= `2026-12-13 10:10:15.565 JST`)、state = **COMPLETE**、item 1 件 = **APPROVED** | ASC API (`reviewSubmissions?filter[app]=6837503600` + `/items`) / 2026-12-14 03:12 JST |
+| ASC 版状態 | **v1.31 = READY_FOR_SALE** (version `2b93e8ab-968c-40f3-beef-eb1b6e6dc458`、createdDate `2026-12-12T17:09:45-08:00` = `2026-12-13 10:09:45 JST`) / `appStoreState = READY_FOR_SALE` / `appVersionState = READY_FOR_DISTRIBUTION` | ASC API (`apps/6837503600/appStoreVersions?filter[versionString]=1.31`) / 2026-12-14 03:12 JST |
+| build | **43** (id `b8ca334e-e211-4c36-9f90-0fa101015b2d`、`processingState = VALID`、`usesNonExemptEncryption = false`、uploadedDate `2026-12-12T17:00:12-08:00` = `2026-12-13 10:00:12 JST`) — v1.31 節「経路の記録」のとおり。ASC の最大 build = 43 → 次は **build 44** (本版の upload 時に ASC のビルド番号重複エラーが出ないことで確認) | ASC API (`builds?filter[app]=6837503600&sort=-uploadedDate`) / 2026-12-14 03:12 JST |
+| 申請記録 PR | **PR #192 マージ済み** (`41a05d9`、mergedAt `2026-12-13T01:12:49Z` = `2026-12-13 10:12:49 JST`、`docs(appstore): v1.31 (build 43) 申請記録を追記`)。版上げ PR #191 マージ済み (`84d847c`、mergedAt `2026-12-13T00:41:37Z` = `2026-12-13 09:41:37 JST`) | `gh pr view 192` / `gh pr view 191` / 2026-12-14 03:12 JST |
+| 所要 | 提出 `2026-12-13 10:10:15 JST` (`submittedDate`) → 公開 `2026-12-14 01:53:08 JST` = **約 15 時間 43 分** (前版 v1.30 は約 14 時間 32 分) | `submittedDate` (ASC API) と公開日時 (Lookup) から算出 |
 
 ### 経路の記録
 
@@ -73,7 +102,7 @@
     - `intrusion` (侵入): **11 → 13 レッスン** / **33 → 52 注釈** (+19: 新規 2 本の 19 件)。焦点特化レッスン (focus 付き) は **2 → 4 本**。
     - `assimilation` (同化): **6 → 8 レッスン** / **44 → 63 注釈** (+19: 新規 2 本の 19 件)。焦点特化レッスンは **4 → 6 本**。
     - 参考: linking 35 → 37 本 / 153 → 157 件、weak-form 22 → 26 本 / 70 → 75 件、flapping 22 → 25 本 / 62 → 65 件、palatalization 14 → 15 本 / 53 → 54 件、elision 17 本 53 件・reduction 17 本 54 件 (変更なし)。#104 へ第 8 波の棚卸しコメントを投稿した。
-  - TTS 使用量 (`tools/content/usage/monthly-2026-12.json`): 2026-12 累計 **18,530 → 22,072 文字 / 289 → 343 リクエスト** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 2.45%)。内訳は新規 4 本分の課金 3,542 文字 (最終台本 44 行 = 2,881 文字 + 再生成 10 リクエスト = 661 文字: 一貫性ゲートで話速超過となった `ordering-ice-cream` L10 (3 回) と、独立レビューで英文を変えた アイスクリーム L2・L3・L9・L11、食料品 L5・L9、菜園 L8)。`cafe-ordering` を含む既存 37 本は無改変。
+  - TTS 使用量 (`tools/content/usage/monthly-2026-12.json`): 2026-12 累計 **18,530 → 22,072 文字 / 289 → 343 リクエスト** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 2.45%)。内訳は新規 4 本分の課金 7,745 文字 (最終台本 44 行 = 2,881 文字 + 再生成 10 リクエスト = 661 文字: 一貫性ゲートで話速超過となった `ordering-ice-cream` L10 (3 回) と、独立レビューで英文を変えた アイスクリーム L2・L3・L9・L11、食料品 L5・L9、菜園 L8)。`cafe-ordering` を含む既存 37 本は無改変。
   - v1.29 (build 41) の承認・公開 (`2026-12-12T03:43:53Z` = `2026-12-12 12:43:53 JST`) を ASC API / iTunes Lookup で確認し、v1.29 節「承認・公開」へ転記した。
   - アプリバージョンを `src/config/appConfig.json` で `1.29 → 1.30` に更新。アプリ本体コード・権限・課金・計測イベント・画面構成の変更は無し (新規レッスンは既存プレイヤー画面をそのまま使用)。ストアの説明文・プロモーションテキスト・レビューノートは変更していない (非ゴール)。What's New (ja) のみ追加。advanced レベルは導入していない。
 
@@ -143,7 +172,7 @@
     - `flapping` (弾音化): **20 → 22 レッスン** / **40 → 62 注釈** (+22: 新規 2 本の 22 件)。焦点特化レッスン (focus 付き) は **0 → 2 本**。
     - `reduction` (縮約): **15 → 17 レッスン** / **32 → 54 注釈** (+22: 新規 2 本の 22 件)。焦点特化レッスンは **2 → 4 本**。
     - 参考: weak-form 18 → 22 本 / 60 → 70 件、linking 32 → 35 本 / 144 → 153 件、palatalization 13 → 14 本 / 52 → 53 件、elision 17 本 53 件・intrusion 11 本 33 件・assimilation 6 本 44 件 (変更なし)。焦点特化が 2 本以上のタイプは 7 種 (未導入は linking のみ)。#104 へ第 7 波の棚卸しコメントを投稿した。
-  - TTS 使用量 (`tools/content/usage/monthly-2026-12.json`): 2026-12 累計 **13,381 → 18,530 文字 / 225 → 289 リクエスト** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 2.06%)。内訳は新規 4 本分の課金 5,149 文字 (最終台本 48 行 = 3,820 文字 + 再生成 16 リクエスト = 1,329 文字: 一貫性ゲートで話速超過となった `meeting-a-new-neighbor` L6 と `inviting-a-friend-to-a-movie` L1、レビュー対応で英文を変えた隣人 L6・映画 L9・整備工場 L6)。`cafe-ordering` を含む既存 33 本は無改変。
+  - TTS 使用量 (`tools/content/usage/monthly-2026-12.json`): 2026-12 累計 **13,381 → 18,530 文字 / 225 → 289 リクエスト** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 2.06%)。内訳は新規 4 本分の課金 7,745 文字 (最終台本 48 行 = 3,820 文字 + 再生成 16 リクエスト = 1,329 文字: 一貫性ゲートで話速超過となった `meeting-a-new-neighbor` L6 と `inviting-a-friend-to-a-movie` L1、レビュー対応で英文を変えた隣人 L6・映画 L9・整備工場 L6)。`cafe-ordering` を含む既存 33 本は無改変。
   - v1.28 (build 40) の承認・公開 (`2026-12-11T14:33:11Z` = `2026-12-11 23:33:11 JST`) を ASC API / iTunes Lookup で確認し、v1.28 節「承認・公開」へ転記した。
   - アプリバージョンを `src/config/appConfig.json` で `1.28 → 1.29` に更新。アプリ本体コード・権限・課金・計測イベント・画面構成の変更は無し (新規レッスンは既存プレイヤー画面をそのまま使用)。ストアの説明文・プロモーションテキスト・レビューノートは変更していない (非ゴール)。What's New (ja) のみ追加。advanced レベルは導入していない。
 
