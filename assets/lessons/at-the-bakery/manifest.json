@@ -1,0 +1,118 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "at-the-bakery",
+ "lines": {
+  "L01_female.wav": {
+   "index": 1,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Good morning! Welcome to Sunny Bakery. Our bagels came out of the oven ten minutes ago.",
+   "chars": 87,
+   "durationSec": 5.561,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_male.wav": {
+   "index": 2,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "They smell great. I would like four plain bagels and two more with cheese on top.",
+   "chars": 81,
+   "durationSec": 5.16,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_female.wav": {
+   "index": 3,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Of course. That makes six bagels in all. Shall I put them in one bag or in two bags?",
+   "chars": 84,
+   "durationSec": 5.934,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_male.wav": {
+   "index": 4,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Two bags, please. Could you put the plain ones in a big bag, and put both of the cheese ones in a small bag?",
+   "chars": 108,
+   "durationSec": 6.624,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_female.wav": {
+   "index": 5,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Good plan. The big bag holds four, and the small bag holds two. We also have white bread and banana bread today.",
+   "chars": 112,
+   "durationSec": 7.762,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_male.wav": {
+   "index": 6,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Then one loaf of white bread for me. How much is that in all? I can pay by card.",
+   "chars": 80,
+   "durationSec": 5.123,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_female.wav": {
+   "index": 7,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "The bagels are three dollars each, so that is eighteen. The bread is four dollars, so the total is twenty-two dollars.",
+   "chars": 118,
+   "durationSec": 7.669,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_male.wav": {
+   "index": 8,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Great. Can I also get one cup of coffee? Then I can go straight to my office.",
+   "chars": 77,
+   "durationSec": 4.792,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_female.wav": {
+   "index": 9,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Sure. One coffee is three dollars, so the new total is twenty-five dollars. Just tap your card right here.",
+   "chars": 106,
+   "durationSec": 7.318,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_male.wav": {
+   "index": 10,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Done. Can I get a receipt? I will share the bagels with my team at ten.",
+   "chars": 71,
+   "durationSec": 4.292,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_female.wav": {
+   "index": 11,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Here you are. The small bag has two cheese bagels, so enjoy them with your team. Have a good day!",
+   "chars": 97,
+   "durationSec": 6.684,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 108,
+  "lessonRequests": 1,
+  "monthChars": 43646,
+  "monthRequests": 614,
+  "monthlyStopChars": 900000
+ }
+}

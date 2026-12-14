@@ -1,0 +1,247 @@
+{
+  "id": "at-the-bakery",
+  "title": "At the Bakery",
+  "titleJa": "パン屋でパンを買う",
+  "type": "conversation",
+  "level": "beginner",
+  "category": "bakery",
+  "speakerNames": {
+    "female": "Mia",
+    "male": "Tom"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "female",
+      "text": "Good morning! Welcome to Sunny Bakery. Our bagels came out of the oven ten minutes ago.",
+      "chunks": [
+        "Good morning!",
+        "Welcome to Sunny Bakery.",
+        "Our bagels came out of the oven",
+        "ten minutes ago."
+      ],
+      "translationJa": "おはようございます！サニー ベーカリーへようこそ。ベーグルは 10 分前にオーブンから出たばかりですよ。",
+      "linking": [
+        {
+          "span": "Good morning!",
+          "type": "assimilation",
+          "ipa": "/ɡʊb ˈmɔrnɪŋ/",
+          "noteJa": "Good の語尾の /d/ が次の両唇音の影響で唇を閉じる /b/ に近づき、破裂せずに次へ移るため、「グッドモーニング」ではなく「グッモーニング」のように聞こえます。"
+        },
+        {
+          "span": "ten minutes",
+          "type": "assimilation",
+          "ipa": "/tɛm ˈmɪnɪts/",
+          "noteJa": "ten の語尾の /n/ が次の /m/ (両唇音) に合わせて /m/ に変わり、「テンミニッツ」ではなく「テムミニッツ」のように唇を閉じて聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "male",
+      "text": "They smell great. I would like four plain bagels and two more with cheese on top.",
+      "chunks": [
+        "They smell great.",
+        "I would like four plain bagels",
+        "and two more with cheese on top."
+      ],
+      "translationJa": "いい匂いですね。プレーンのベーグルを 4 個と、チーズがのったものを 2 個ください。",
+      "linking": []
+    },
+    {
+      "index": 3,
+      "speaker": "female",
+      "text": "Of course. That makes six bagels in all. Shall I put them in one bag or in two bags?",
+      "chunks": [
+        "Of course.",
+        "That makes six bagels in all.",
+        "Shall I put them in one bag or in two bags?"
+      ],
+      "translationJa": "かしこまりました。全部で 6 個になります。袋は 1 つにしましょうか、それとも 2 つに分けましょうか。",
+      "linking": [
+        {
+          "span": "bagels in",
+          "type": "linking",
+          "ipa": "/ˈbeɪɡəlz‿ɪn/",
+          "noteJa": "bagels の語尾の /z/ が次の in の母音につながって、「ベーグルズ イン」ではなく「ベーグルズィン」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "male",
+      "text": "Two bags, please. Could you put the plain ones in a big bag, and put both of the cheese ones in a small bag?",
+      "chunks": [
+        "Two bags, please.",
+        "Could you put the plain ones in a big bag,",
+        "and put both of the cheese ones in a small bag?"
+      ],
+      "translationJa": "2 つでお願いします。プレーンは大きい袋に、チーズのベーグルは 2 つとも小さい袋に入れてくれますか。",
+      "linking": [
+        {
+          "span": "put both",
+          "type": "assimilation",
+          "ipa": "/pʊp boʊθ/",
+          "noteJa": "put の語尾の /t/ が次の両唇音の影響で唇を閉じる /p/ に近づき、破裂せずに次へ移るため、「プット ボース」ではなく「プッボース」のように聞こえます。"
+        },
+        {
+          "span": "in a",
+          "type": "linking",
+          "ipa": "/ɪn‿ə/",
+          "noteJa": "in の語尾の /n/ が次の a の母音につながって、「イン ア」ではなく「イナ」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "female",
+      "text": "Good plan. The big bag holds four, and the small bag holds two. We also have white bread and banana bread today.",
+      "chunks": [
+        "Good plan.",
+        "The big bag holds four,",
+        "and the small bag holds two.",
+        "We also have white bread",
+        "and banana bread today."
+      ],
+      "translationJa": "いいですね。大きい袋に 4 個、小さい袋に 2 個入ります。今日は食パンとバナナブレッドもありますよ。",
+      "linking": [
+        {
+          "span": "Good plan.",
+          "type": "assimilation",
+          "ipa": "/ɡʊb plæn/",
+          "noteJa": "Good の語尾の /d/ が次の両唇音の影響で唇を閉じる /b/ に近づき、破裂せずに次へ移るため、「グッドプラン」ではなく「グップラン」のように聞こえます。"
+        },
+        {
+          "span": "white bread",
+          "type": "assimilation",
+          "ipa": "/waɪp brɛd/",
+          "noteJa": "white の語尾の /t/ が次の両唇音の影響で唇を閉じる /p/ に近づき、破裂せずに次へ移るため、「ホワイトブレッド」ではなく「ホワイッブレッド」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "male",
+      "text": "Then one loaf of white bread for me. How much is that in all? I can pay by card.",
+      "chunks": [
+        "Then one loaf of white bread for me.",
+        "How much is that in all?",
+        "I can pay by card."
+      ],
+      "translationJa": "では食パンを 1 斤ください。全部でいくらですか。カードで払えますよ。",
+      "linking": [
+        {
+          "span": "can pay",
+          "type": "assimilation",
+          "ipa": "/kəm ˈpeɪ/",
+          "noteJa": "弱化した can (/kən/) の語尾の /n/ が次の /p/ (両唇音) に合わせて /m/ に変わり、「キャン ペイ」ではなく「カムペイ」のように唇を閉じて聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "female",
+      "text": "The bagels are three dollars each, so that is eighteen. The bread is four dollars, so the total is twenty-two dollars.",
+      "chunks": [
+        "The bagels are three dollars each,",
+        "so that is eighteen.",
+        "The bread is four dollars,",
+        "so the total is twenty-two dollars."
+      ],
+      "translationJa": "ベーグルは 1 個 3 ドルなので 18 ドルです。パンは 4 ドルですから、合計は 22 ドルになります。",
+      "linking": [
+        {
+          "span": "that is",
+          "type": "flapping",
+          "ipa": "/ðæɾ‿ɪz/",
+          "noteJa": "that の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「ザット イズ」ではなく「ザェリズ」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "male",
+      "text": "Great. Can I also get one cup of coffee? Then I can go straight to my office.",
+      "chunks": [
+        "Great.",
+        "Can I also get one cup of coffee?",
+        "Then I can go straight to my office."
+      ],
+      "translationJa": "わかりました。コーヒーを 1 杯いただけますか。そうしたらオフィスにまっすぐ行けますので。",
+      "linking": [
+        {
+          "span": "one cup",
+          "type": "assimilation",
+          "ipa": "/wʌŋ kʌp/",
+          "noteJa": "one の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「ワンカップ」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+        },
+        {
+          "span": "can go",
+          "type": "assimilation",
+          "ipa": "/kəŋ ˈɡoʊ/",
+          "noteJa": "弱化した can の語尾の /n/ が次の軟口蓋音 /ɡ/ に合わせて /ŋ/ に変わり、「カン ゴー」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "female",
+      "text": "Sure. One coffee is three dollars, so the new total is twenty-five dollars. Just tap your card right here.",
+      "chunks": [
+        "Sure.",
+        "One coffee is three dollars,",
+        "so the new total is twenty-five dollars.",
+        "Just tap your card right here."
+      ],
+      "translationJa": "もちろんです。コーヒーは 3 ドルですので、新しい合計は 25 ドルになります。ここでカードをタップしてください。",
+      "linking": [
+        {
+          "span": "Just tap",
+          "type": "elision",
+          "ipa": "/dʒʌs tæp/",
+          "noteJa": "Just の語尾の /t/ が次の /t/ と重なって落ちて、「ジャスト タップ」ではなく「ジャスタップ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "male",
+      "text": "Done. Can I get a receipt? I will share the bagels with my team at ten.",
+      "chunks": [
+        "Done.",
+        "Can I get a receipt?",
+        "I will share the bagels",
+        "with my team at ten."
+      ],
+      "translationJa": "できました。レシートをいただけますか。10 時にチームのみんなとベーグルを分け合うんです。",
+      "linking": [
+        {
+          "span": "get a",
+          "type": "flapping",
+          "ipa": "/ɡɛɾ‿ə/",
+          "noteJa": "get の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「ゲット ア」ではなく「ゲラ」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "female",
+      "text": "Here you are. The small bag has two cheese bagels, so enjoy them with your team. Have a good day!",
+      "chunks": [
+        "Here you are.",
+        "The small bag has two cheese bagels,",
+        "so enjoy them with your team.",
+        "Have a good day!"
+      ],
+      "linking": [
+        {
+          "span": "you are.",
+          "type": "intrusion",
+          "ipa": "/ju‿w‿ɑr/",
+          "noteJa": "you の母音 /u/ の後ろに /w/ が挟まって are につながり、「ユー アー」ではなく「ユーワー」のように聞こえます。"
+        }
+      ],
+      "translationJa": "どうぞ。小さい袋にはチーズのベーグルが 2 個入っていますので、チームのみんなで楽しんでください。よい一日を！"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "planning-a-study-group",
+ "lines": {
+  "L01_female.wav": {
+   "index": 1,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "That lecture was hard to follow. Do you want to study together before the economics final?",
+   "chars": 90,
+   "durationSec": 5.102,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_male.wav": {
+   "index": 2,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "I would love to. The final is next Friday, so we have nine days. Can we meet on Monday and Thursday?",
+   "chars": 100,
+   "durationSec": 6.208,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_female.wav": {
+   "index": 3,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "I have a part-time job on Monday and Thursday. Could we meet on Wednesday morning instead?",
+   "chars": 90,
+   "durationSec": 5.215,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_male.wav": {
+   "index": 4,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Wednesday is fine. Let's meet in front of the library at nine, and then we can go in together.",
+   "chars": 94,
+   "durationSec": 5.518,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_female.wav": {
+   "index": 5,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Nine is a bit early for me. Can we make it ten? Let's also check the second floor of the library, just in case the first floor is crowded. Then we can pick a quiet spot there.",
+   "chars": 175,
+   "durationSec": 11.143,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_male.wav": {
+   "index": 6,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Ten is fine. I can bring my notes from class. Would you make a short quiz for the key terms?",
+   "chars": 92,
+   "durationSec": 5.425,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_female.wav": {
+   "index": 7,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Sure. I made one for the last test, so I can update that and bring two copies. Studying with a quiz would be a good plan.",
+   "chars": 121,
+   "durationSec": 8.164,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_male.wav": {
+   "index": 8,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Two copies should be enough. I will bring a good marker and some snacks. How should we keep in touch?",
+   "chars": 101,
+   "durationSec": 5.909,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_female.wav": {
+   "index": 9,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Let's use the group chat. If something comes up, send a message by eight the night before, and we can move the day.",
+   "chars": 115,
+   "durationSec": 7.315,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_male.wav": {
+   "index": 10,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Got it. I will send a message by eight the night before if I cannot make it. Then we can pick another day when both of us are free.",
+   "chars": 131,
+   "durationSec": 7.681,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_female.wav": {
+   "index": 11,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Perfect. So, Wednesday at ten in front of the library. Bring your notes, and I will bring the quiz. See you then!",
+   "chars": 113,
+   "durationSec": 7.794,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 175,
+  "lessonRequests": 1,
+  "monthChars": 43821,
+  "monthRequests": 615,
+  "monthlyStopChars": 900000
+ }
+}

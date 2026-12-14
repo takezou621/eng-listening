@@ -1,0 +1,1506 @@
+{
+ "id": "at-the-bakery",
+ "title": "At the Bakery",
+ "titleJa": "パン屋でパンを買う",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "bakery",
+ "audio": "audio.m4a",
+ "durationSec": 71.92,
+ "speakerNames": {
+  "female": "Mia",
+  "male": "Tom"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-14T06:16:25Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "female",
+   "startSec": 0.0,
+   "endSec": 5.561,
+   "text": "Good morning! Welcome to Sunny Bakery. Our bagels came out of the oven ten minutes ago.",
+   "translationJa": "おはようございます！サニー ベーカリーへようこそ。ベーグルは 10 分前にオーブンから出たばかりですよ。",
+   "chunks": [
+    {
+     "text": "Good morning!",
+     "startSec": 0.0,
+     "endSec": 0.54
+    },
+    {
+     "text": "Welcome to Sunny Bakery.",
+     "startSec": 0.94,
+     "endSec": 2.24
+    },
+    {
+     "text": "Our bagels came out of the oven",
+     "startSec": 2.68,
+     "endSec": 4.08
+    },
+    {
+     "text": "ten minutes ago.",
+     "startSec": 4.08,
+     "endSec": 5.08
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 0.0,
+     "endSec": 0.16
+    },
+    {
+     "text": "morning!",
+     "startSec": 0.16,
+     "endSec": 0.54
+    },
+    {
+     "text": "Welcome",
+     "startSec": 0.94,
+     "endSec": 1.24
+    },
+    {
+     "text": "to",
+     "startSec": 1.24,
+     "endSec": 1.46
+    },
+    {
+     "text": "Sunny",
+     "startSec": 1.46,
+     "endSec": 1.68
+    },
+    {
+     "text": "Bakery.",
+     "startSec": 1.68,
+     "endSec": 2.24
+    },
+    {
+     "text": "Our",
+     "startSec": 2.68,
+     "endSec": 2.78
+    },
+    {
+     "text": "bagels",
+     "startSec": 2.78,
+     "endSec": 3.22
+    },
+    {
+     "text": "came",
+     "startSec": 3.22,
+     "endSec": 3.44
+    },
+    {
+     "text": "out",
+     "startSec": 3.44,
+     "endSec": 3.66
+    },
+    {
+     "text": "of",
+     "startSec": 3.66,
+     "endSec": 3.76
+    },
+    {
+     "text": "the",
+     "startSec": 3.76,
+     "endSec": 3.86
+    },
+    {
+     "text": "oven",
+     "startSec": 3.86,
+     "endSec": 4.08
+    },
+    {
+     "text": "ten",
+     "startSec": 4.08,
+     "endSec": 4.44
+    },
+    {
+     "text": "minutes",
+     "startSec": 4.44,
+     "endSec": 4.7
+    },
+    {
+     "text": "ago.",
+     "startSec": 4.7,
+     "endSec": 5.08
+    }
+   ],
+   "linking": [
+    {
+     "span": "Good morning!",
+     "type": "assimilation",
+     "ipa": "/ɡʊb ˈmɔrnɪŋ/",
+     "noteJa": "Good の語尾の /d/ が次の両唇音の影響で唇を閉じる /b/ に近づき、破裂せずに次へ移るため、「グッドモーニング」ではなく「グッモーニング」のように聞こえます。"
+    },
+    {
+     "span": "ten minutes",
+     "type": "assimilation",
+     "ipa": "/tɛm ˈmɪnɪts/",
+     "noteJa": "ten の語尾の /n/ が次の /m/ (両唇音) に合わせて /m/ に変わり、「テンミニッツ」ではなく「テムミニッツ」のように唇を閉じて聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "male",
+   "startSec": 6.061,
+   "endSec": 11.221,
+   "text": "They smell great. I would like four plain bagels and two more with cheese on top.",
+   "translationJa": "いい匂いですね。プレーンのベーグルを 4 個と、チーズがのったものを 2 個ください。",
+   "chunks": [
+    {
+     "text": "They smell great.",
+     "startSec": 6.061,
+     "endSec": 6.841
+    },
+    {
+     "text": "I would like four plain bagels",
+     "startSec": 7.241,
+     "endSec": 8.821
+    },
+    {
+     "text": "and two more with cheese on top.",
+     "startSec": 8.821,
+     "endSec": 10.341
+    }
+   ],
+   "words": [
+    {
+     "text": "They",
+     "startSec": 6.061,
+     "endSec": 6.181
+    },
+    {
+     "text": "smell",
+     "startSec": 6.181,
+     "endSec": 6.401
+    },
+    {
+     "text": "great.",
+     "startSec": 6.401,
+     "endSec": 6.841
+    },
+    {
+     "text": "I",
+     "startSec": 7.241,
+     "endSec": 7.321
+    },
+    {
+     "text": "would",
+     "startSec": 7.321,
+     "endSec": 7.421
+    },
+    {
+     "text": "like",
+     "startSec": 7.421,
+     "endSec": 7.561
+    },
+    {
+     "text": "four",
+     "startSec": 7.561,
+     "endSec": 7.881
+    },
+    {
+     "text": "plain",
+     "startSec": 7.881,
+     "endSec": 8.221
+    },
+    {
+     "text": "bagels",
+     "startSec": 8.221,
+     "endSec": 8.821
+    },
+    {
+     "text": "and",
+     "startSec": 8.821,
+     "endSec": 9.001
+    },
+    {
+     "text": "two",
+     "startSec": 9.001,
+     "endSec": 9.181
+    },
+    {
+     "text": "more",
+     "startSec": 9.181,
+     "endSec": 9.381
+    },
+    {
+     "text": "with",
+     "startSec": 9.381,
+     "endSec": 9.581
+    },
+    {
+     "text": "cheese",
+     "startSec": 9.581,
+     "endSec": 9.781
+    },
+    {
+     "text": "on",
+     "startSec": 9.781,
+     "endSec": 10.061
+    },
+    {
+     "text": "top.",
+     "startSec": 10.061,
+     "endSec": 10.341
+    }
+   ],
+   "linking": []
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "startSec": 11.721,
+   "endSec": 17.656,
+   "text": "Of course. That makes six bagels in all. Shall I put them in one bag or in two bags?",
+   "translationJa": "かしこまりました。全部で 6 個になります。袋は 1 つにしましょうか、それとも 2 つに分けましょうか。",
+   "chunks": [
+    {
+     "text": "Of course.",
+     "startSec": 11.721,
+     "endSec": 12.101
+    },
+    {
+     "text": "That makes six bagels in all.",
+     "startSec": 12.661,
+     "endSec": 14.401
+    },
+    {
+     "text": "Shall I put them in one bag or in two bags?",
+     "startSec": 14.841,
+     "endSec": 16.961
+    }
+   ],
+   "words": [
+    {
+     "text": "Of",
+     "startSec": 11.721,
+     "endSec": 11.861
+    },
+    {
+     "text": "course.",
+     "startSec": 11.861,
+     "endSec": 12.101
+    },
+    {
+     "text": "That",
+     "startSec": 12.661,
+     "endSec": 12.881
+    },
+    {
+     "text": "makes",
+     "startSec": 12.881,
+     "endSec": 13.081
+    },
+    {
+     "text": "six",
+     "startSec": 13.081,
+     "endSec": 13.441
+    },
+    {
+     "text": "bagels",
+     "startSec": 13.441,
+     "endSec": 14.001
+    },
+    {
+     "text": "in",
+     "startSec": 14.001,
+     "endSec": 14.181
+    },
+    {
+     "text": "all.",
+     "startSec": 14.181,
+     "endSec": 14.401
+    },
+    {
+     "text": "Shall",
+     "startSec": 14.841,
+     "endSec": 15.081
+    },
+    {
+     "text": "I",
+     "startSec": 15.081,
+     "endSec": 15.221
+    },
+    {
+     "text": "put",
+     "startSec": 15.221,
+     "endSec": 15.401
+    },
+    {
+     "text": "them",
+     "startSec": 15.401,
+     "endSec": 15.581
+    },
+    {
+     "text": "in",
+     "startSec": 15.581,
+     "endSec": 15.701
+    },
+    {
+     "text": "one",
+     "startSec": 15.701,
+     "endSec": 15.901
+    },
+    {
+     "text": "bag",
+     "startSec": 15.901,
+     "endSec": 16.181
+    },
+    {
+     "text": "or",
+     "startSec": 16.181,
+     "endSec": 16.381
+    },
+    {
+     "text": "in",
+     "startSec": 16.381,
+     "endSec": 16.541
+    },
+    {
+     "text": "two",
+     "startSec": 16.541,
+     "endSec": 16.701
+    },
+    {
+     "text": "bags?",
+     "startSec": 16.701,
+     "endSec": 16.961
+    }
+   ],
+   "linking": [
+    {
+     "span": "bagels in",
+     "type": "linking",
+     "ipa": "/ˈbeɪɡəlz‿ɪn/",
+     "noteJa": "bagels の語尾の /z/ が次の in の母音につながって、「ベーグルズ イン」ではなく「ベーグルズィン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "startSec": 18.156,
+   "endSec": 24.779,
+   "text": "Two bags, please. Could you put the plain ones in a big bag, and put both of the cheese ones in a small bag?",
+   "translationJa": "2 つでお願いします。プレーンは大きい袋に、チーズのベーグルは 2 つとも小さい袋に入れてくれますか。",
+   "chunks": [
+    {
+     "text": "Two bags, please.",
+     "startSec": 18.156,
+     "endSec": 19.136
+    },
+    {
+     "text": "Could you put the plain ones in a big bag,",
+     "startSec": 19.596,
+     "endSec": 21.476
+    },
+    {
+     "text": "and put both of the cheese ones in a small bag?",
+     "startSec": 21.876,
+     "endSec": 23.916
+    }
+   ],
+   "words": [
+    {
+     "text": "Two",
+     "startSec": 18.156,
+     "endSec": 18.276
+    },
+    {
+     "text": "bags,",
+     "startSec": 18.276,
+     "endSec": 18.576
+    },
+    {
+     "text": "please.",
+     "startSec": 18.896,
+     "endSec": 19.136
+    },
+    {
+     "text": "Could",
+     "startSec": 19.596,
+     "endSec": 19.716
+    },
+    {
+     "text": "you",
+     "startSec": 19.716,
+     "endSec": 19.816
+    },
+    {
+     "text": "put",
+     "startSec": 19.816,
+     "endSec": 19.996
+    },
+    {
+     "text": "the",
+     "startSec": 19.996,
+     "endSec": 20.116
+    },
+    {
+     "text": "plain",
+     "startSec": 20.116,
+     "endSec": 20.376
+    },
+    {
+     "text": "ones",
+     "startSec": 20.376,
+     "endSec": 20.656
+    },
+    {
+     "text": "in",
+     "startSec": 20.656,
+     "endSec": 20.896
+    },
+    {
+     "text": "a",
+     "startSec": 20.896,
+     "endSec": 20.976
+    },
+    {
+     "text": "big",
+     "startSec": 20.976,
+     "endSec": 21.136
+    },
+    {
+     "text": "bag,",
+     "startSec": 21.136,
+     "endSec": 21.476
+    },
+    {
+     "text": "and",
+     "startSec": 21.876,
+     "endSec": 21.976
+    },
+    {
+     "text": "put",
+     "startSec": 21.976,
+     "endSec": 22.116
+    },
+    {
+     "text": "both",
+     "startSec": 22.116,
+     "endSec": 22.356
+    },
+    {
+     "text": "of",
+     "startSec": 22.356,
+     "endSec": 22.516
+    },
+    {
+     "text": "the",
+     "startSec": 22.516,
+     "endSec": 22.616
+    },
+    {
+     "text": "cheese",
+     "startSec": 22.616,
+     "endSec": 22.816
+    },
+    {
+     "text": "ones",
+     "startSec": 22.816,
+     "endSec": 23.136
+    },
+    {
+     "text": "in",
+     "startSec": 23.136,
+     "endSec": 23.336
+    },
+    {
+     "text": "a",
+     "startSec": 23.336,
+     "endSec": 23.436
+    },
+    {
+     "text": "small",
+     "startSec": 23.436,
+     "endSec": 23.656
+    },
+    {
+     "text": "bag?",
+     "startSec": 23.656,
+     "endSec": 23.916
+    }
+   ],
+   "linking": [
+    {
+     "span": "put both",
+     "type": "assimilation",
+     "ipa": "/pʊp boʊθ/",
+     "noteJa": "put の語尾の /t/ が次の両唇音の影響で唇を閉じる /p/ に近づき、破裂せずに次へ移るため、「プット ボース」ではなく「プッボース」のように聞こえます。"
+    },
+    {
+     "span": "in a",
+     "type": "linking",
+     "ipa": "/ɪn‿ə/",
+     "noteJa": "in の語尾の /n/ が次の a の母音につながって、「イン ア」ではなく「イナ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "startSec": 25.279,
+   "endSec": 33.041,
+   "text": "Good plan. The big bag holds four, and the small bag holds two. We also have white bread and banana bread today.",
+   "translationJa": "いいですね。大きい袋に 4 個、小さい袋に 2 個入ります。今日は食パンとバナナブレッドもありますよ。",
+   "chunks": [
+    {
+     "text": "Good plan.",
+     "startSec": 25.279,
+     "endSec": 25.779
+    },
+    {
+     "text": "The big bag holds four,",
+     "startSec": 26.199,
+     "endSec": 27.559
+    },
+    {
+     "text": "and the small bag holds two.",
+     "startSec": 27.859,
+     "endSec": 29.379
+    },
+    {
+     "text": "We also have white bread",
+     "startSec": 29.839,
+     "endSec": 31.359
+    },
+    {
+     "text": "and banana bread today.",
+     "startSec": 31.359,
+     "endSec": 32.499
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 25.279,
+     "endSec": 25.459
+    },
+    {
+     "text": "plan.",
+     "startSec": 25.459,
+     "endSec": 25.779
+    },
+    {
+     "text": "The",
+     "startSec": 26.199,
+     "endSec": 26.379
+    },
+    {
+     "text": "big",
+     "startSec": 26.379,
+     "endSec": 26.559
+    },
+    {
+     "text": "bag",
+     "startSec": 26.559,
+     "endSec": 26.799
+    },
+    {
+     "text": "holds",
+     "startSec": 26.799,
+     "endSec": 27.179
+    },
+    {
+     "text": "four,",
+     "startSec": 27.179,
+     "endSec": 27.559
+    },
+    {
+     "text": "and",
+     "startSec": 27.859,
+     "endSec": 27.999
+    },
+    {
+     "text": "the",
+     "startSec": 27.999,
+     "endSec": 28.079
+    },
+    {
+     "text": "small",
+     "startSec": 28.079,
+     "endSec": 28.239
+    },
+    {
+     "text": "bag",
+     "startSec": 28.239,
+     "endSec": 28.639
+    },
+    {
+     "text": "holds",
+     "startSec": 28.639,
+     "endSec": 28.979
+    },
+    {
+     "text": "two.",
+     "startSec": 28.979,
+     "endSec": 29.379
+    },
+    {
+     "text": "We",
+     "startSec": 29.839,
+     "endSec": 30.319
+    },
+    {
+     "text": "also",
+     "startSec": 30.319,
+     "endSec": 30.519
+    },
+    {
+     "text": "have",
+     "startSec": 30.519,
+     "endSec": 30.879
+    },
+    {
+     "text": "white",
+     "startSec": 30.879,
+     "endSec": 31.059
+    },
+    {
+     "text": "bread",
+     "startSec": 31.059,
+     "endSec": 31.359
+    },
+    {
+     "text": "and",
+     "startSec": 31.359,
+     "endSec": 31.579
+    },
+    {
+     "text": "banana",
+     "startSec": 31.579,
+     "endSec": 31.719
+    },
+    {
+     "text": "bread",
+     "startSec": 31.719,
+     "endSec": 32.199
+    },
+    {
+     "text": "today.",
+     "startSec": 32.199,
+     "endSec": 32.499
+    }
+   ],
+   "linking": [
+    {
+     "span": "Good plan.",
+     "type": "assimilation",
+     "ipa": "/ɡʊb plæn/",
+     "noteJa": "Good の語尾の /d/ が次の両唇音の影響で唇を閉じる /b/ に近づき、破裂せずに次へ移るため、「グッドプラン」ではなく「グップラン」のように聞こえます。"
+    },
+    {
+     "span": "white bread",
+     "type": "assimilation",
+     "ipa": "/waɪp brɛd/",
+     "noteJa": "white の語尾の /t/ が次の両唇音の影響で唇を閉じる /p/ に近づき、破裂せずに次へ移るため、「ホワイトブレッド」ではなく「ホワイッブレッド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "startSec": 33.541,
+   "endSec": 38.664,
+   "text": "Then one loaf of white bread for me. How much is that in all? I can pay by card.",
+   "translationJa": "では食パンを 1 斤ください。全部でいくらですか。カードで払えますよ。",
+   "chunks": [
+    {
+     "text": "Then one loaf of white bread for me.",
+     "startSec": 33.541,
+     "endSec": 35.261
+    },
+    {
+     "text": "How much is that in all?",
+     "startSec": 35.781,
+     "endSec": 36.761
+    },
+    {
+     "text": "I can pay by card.",
+     "startSec": 37.201,
+     "endSec": 38.121
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 33.541,
+     "endSec": 33.741
+    },
+    {
+     "text": "one",
+     "startSec": 33.741,
+     "endSec": 33.941
+    },
+    {
+     "text": "loaf",
+     "startSec": 33.941,
+     "endSec": 34.201
+    },
+    {
+     "text": "of",
+     "startSec": 34.201,
+     "endSec": 34.361
+    },
+    {
+     "text": "white",
+     "startSec": 34.361,
+     "endSec": 34.561
+    },
+    {
+     "text": "bread",
+     "startSec": 34.561,
+     "endSec": 34.841
+    },
+    {
+     "text": "for",
+     "startSec": 34.841,
+     "endSec": 35.081
+    },
+    {
+     "text": "me.",
+     "startSec": 35.081,
+     "endSec": 35.261
+    },
+    {
+     "text": "How",
+     "startSec": 35.781,
+     "endSec": 35.901
+    },
+    {
+     "text": "much",
+     "startSec": 35.901,
+     "endSec": 36.041
+    },
+    {
+     "text": "is",
+     "startSec": 36.041,
+     "endSec": 36.241
+    },
+    {
+     "text": "that",
+     "startSec": 36.241,
+     "endSec": 36.401
+    },
+    {
+     "text": "in",
+     "startSec": 36.401,
+     "endSec": 36.541
+    },
+    {
+     "text": "all?",
+     "startSec": 36.541,
+     "endSec": 36.761
+    },
+    {
+     "text": "I",
+     "startSec": 37.201,
+     "endSec": 37.301
+    },
+    {
+     "text": "can",
+     "startSec": 37.301,
+     "endSec": 37.441
+    },
+    {
+     "text": "pay",
+     "startSec": 37.441,
+     "endSec": 37.621
+    },
+    {
+     "text": "by",
+     "startSec": 37.621,
+     "endSec": 37.801
+    },
+    {
+     "text": "card.",
+     "startSec": 37.801,
+     "endSec": 38.121
+    }
+   ],
+   "linking": [
+    {
+     "span": "can pay",
+     "type": "assimilation",
+     "ipa": "/kəm ˈpeɪ/",
+     "noteJa": "弱化した can (/kən/) の語尾の /n/ が次の /p/ (両唇音) に合わせて /m/ に変わり、「キャン ペイ」ではなく「カムペイ」のように唇を閉じて聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "startSec": 39.164,
+   "endSec": 46.833,
+   "text": "The bagels are three dollars each, so that is eighteen. The bread is four dollars, so the total is twenty-two dollars.",
+   "translationJa": "ベーグルは 1 個 3 ドルなので 18 ドルです。パンは 4 ドルですから、合計は 22 ドルになります。",
+   "chunks": [
+    {
+     "text": "The bagels are three dollars each,",
+     "startSec": 39.164,
+     "endSec": 40.724
+    },
+    {
+     "text": "so that is eighteen.",
+     "startSec": 41.144,
+     "endSec": 41.964
+    },
+    {
+     "text": "The bread is four dollars,",
+     "startSec": 42.624,
+     "endSec": 43.444
+    },
+    {
+     "text": "so the total is twenty-two dollars.",
+     "startSec": 44.124,
+     "endSec": 45.564
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 39.164,
+     "endSec": 39.264
+    },
+    {
+     "text": "bagels",
+     "startSec": 39.264,
+     "endSec": 39.664
+    },
+    {
+     "text": "are",
+     "startSec": 39.664,
+     "endSec": 39.864
+    },
+    {
+     "text": "three",
+     "startSec": 39.864,
+     "endSec": 40.006
+    },
+    {
+     "text": "dollars",
+     "startSec": 40.006,
+     "endSec": 40.204
+    },
+    {
+     "text": "each,",
+     "startSec": 40.204,
+     "endSec": 40.724
+    },
+    {
+     "text": "so",
+     "startSec": 41.144,
+     "endSec": 41.344
+    },
+    {
+     "text": "that",
+     "startSec": 41.344,
+     "endSec": 41.504
+    },
+    {
+     "text": "is",
+     "startSec": 41.504,
+     "endSec": 41.624
+    },
+    {
+     "text": "eighteen.",
+     "startSec": 41.624,
+     "endSec": 41.964
+    },
+    {
+     "text": "The",
+     "startSec": 42.624,
+     "endSec": 42.744
+    },
+    {
+     "text": "bread",
+     "startSec": 42.744,
+     "endSec": 42.904
+    },
+    {
+     "text": "is",
+     "startSec": 42.904,
+     "endSec": 43.144
+    },
+    {
+     "text": "four",
+     "startSec": 43.144,
+     "endSec": 43.244
+    },
+    {
+     "text": "dollars,",
+     "startSec": 43.244,
+     "endSec": 43.444
+    },
+    {
+     "text": "so",
+     "startSec": 44.124,
+     "endSec": 44.364
+    },
+    {
+     "text": "the",
+     "startSec": 44.364,
+     "endSec": 44.484
+    },
+    {
+     "text": "total",
+     "startSec": 44.484,
+     "endSec": 44.724
+    },
+    {
+     "text": "is",
+     "startSec": 44.724,
+     "endSec": 45.004
+    },
+    {
+     "text": "twenty-two",
+     "startSec": 45.004,
+     "endSec": 45.315
+    },
+    {
+     "text": "dollars.",
+     "startSec": 45.315,
+     "endSec": 45.564
+    }
+   ],
+   "linking": [
+    {
+     "span": "that is",
+     "type": "flapping",
+     "ipa": "/ðæɾ‿ɪz/",
+     "noteJa": "that の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「ザット イズ」ではなく「ザェリズ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "startSec": 47.333,
+   "endSec": 52.125,
+   "text": "Great. Can I also get one cup of coffee? Then I can go straight to my office.",
+   "translationJa": "わかりました。コーヒーを 1 杯いただけますか。そうしたらオフィスにまっすぐ行けますので。",
+   "chunks": [
+    {
+     "text": "Great.",
+     "startSec": 47.333,
+     "endSec": 47.593
+    },
+    {
+     "text": "Can I also get one cup of coffee?",
+     "startSec": 47.993,
+     "endSec": 49.573
+    },
+    {
+     "text": "Then I can go straight to my office.",
+     "startSec": 50.113,
+     "endSec": 51.493
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 47.333,
+     "endSec": 47.593
+    },
+    {
+     "text": "Can",
+     "startSec": 47.993,
+     "endSec": 48.093
+    },
+    {
+     "text": "I",
+     "startSec": 48.093,
+     "endSec": 48.193
+    },
+    {
+     "text": "also",
+     "startSec": 48.193,
+     "endSec": 48.433
+    },
+    {
+     "text": "get",
+     "startSec": 48.433,
+     "endSec": 48.673
+    },
+    {
+     "text": "one",
+     "startSec": 48.673,
+     "endSec": 48.893
+    },
+    {
+     "text": "cup",
+     "startSec": 48.893,
+     "endSec": 49.113
+    },
+    {
+     "text": "of",
+     "startSec": 49.113,
+     "endSec": 49.273
+    },
+    {
+     "text": "coffee?",
+     "startSec": 49.273,
+     "endSec": 49.573
+    },
+    {
+     "text": "Then",
+     "startSec": 50.113,
+     "endSec": 50.213
+    },
+    {
+     "text": "I",
+     "startSec": 50.213,
+     "endSec": 50.313
+    },
+    {
+     "text": "can",
+     "startSec": 50.313,
+     "endSec": 50.453
+    },
+    {
+     "text": "go",
+     "startSec": 50.453,
+     "endSec": 50.593
+    },
+    {
+     "text": "straight",
+     "startSec": 50.593,
+     "endSec": 50.833
+    },
+    {
+     "text": "to",
+     "startSec": 50.833,
+     "endSec": 51.073
+    },
+    {
+     "text": "my",
+     "startSec": 51.073,
+     "endSec": 51.173
+    },
+    {
+     "text": "office.",
+     "startSec": 51.173,
+     "endSec": 51.493
+    }
+   ],
+   "linking": [
+    {
+     "span": "one cup",
+     "type": "assimilation",
+     "ipa": "/wʌŋ kʌp/",
+     "noteJa": "one の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「ワンカップ」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+    },
+    {
+     "span": "can go",
+     "type": "assimilation",
+     "ipa": "/kəŋ ˈɡoʊ/",
+     "noteJa": "弱化した can の語尾の /n/ が次の軟口蓋音 /ɡ/ に合わせて /ŋ/ に変わり、「カン ゴー」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "startSec": 52.625,
+   "endSec": 59.943,
+   "text": "Sure. One coffee is three dollars, so the new total is twenty-five dollars. Just tap your card right here.",
+   "translationJa": "もちろんです。コーヒーは 3 ドルですので、新しい合計は 25 ドルになります。ここでカードをタップしてください。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 52.625,
+     "endSec": 52.925
+    },
+    {
+     "text": "One coffee is three dollars,",
+     "startSec": 53.245,
+     "endSec": 54.425
+    },
+    {
+     "text": "so the new total is twenty-five dollars.",
+     "startSec": 55.085,
+     "endSec": 56.765
+    },
+    {
+     "text": "Just tap your card right here.",
+     "startSec": 57.885,
+     "endSec": 59.485
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 52.625,
+     "endSec": 52.925
+    },
+    {
+     "text": "One",
+     "startSec": 53.245,
+     "endSec": 53.485
+    },
+    {
+     "text": "coffee",
+     "startSec": 53.485,
+     "endSec": 53.785
+    },
+    {
+     "text": "is",
+     "startSec": 53.785,
+     "endSec": 54.105
+    },
+    {
+     "text": "three",
+     "startSec": 54.105,
+     "endSec": 54.228
+    },
+    {
+     "text": "dollars,",
+     "startSec": 54.228,
+     "endSec": 54.425
+    },
+    {
+     "text": "so",
+     "startSec": 55.085,
+     "endSec": 55.325
+    },
+    {
+     "text": "the",
+     "startSec": 55.325,
+     "endSec": 55.445
+    },
+    {
+     "text": "new",
+     "startSec": 55.445,
+     "endSec": 55.605
+    },
+    {
+     "text": "total",
+     "startSec": 55.605,
+     "endSec": 55.865
+    },
+    {
+     "text": "is",
+     "startSec": 55.865,
+     "endSec": 56.165
+    },
+    {
+     "text": "twenty-five",
+     "startSec": 56.165,
+     "endSec": 56.512
+    },
+    {
+     "text": "dollars.",
+     "startSec": 56.512,
+     "endSec": 56.765
+    },
+    {
+     "text": "Just",
+     "startSec": 57.885,
+     "endSec": 58.185
+    },
+    {
+     "text": "tap",
+     "startSec": 58.185,
+     "endSec": 58.525
+    },
+    {
+     "text": "your",
+     "startSec": 58.525,
+     "endSec": 58.705
+    },
+    {
+     "text": "card",
+     "startSec": 58.705,
+     "endSec": 58.925
+    },
+    {
+     "text": "right",
+     "startSec": 58.925,
+     "endSec": 59.185
+    },
+    {
+     "text": "here.",
+     "startSec": 59.185,
+     "endSec": 59.485
+    }
+   ],
+   "linking": [
+    {
+     "span": "Just tap",
+     "type": "elision",
+     "ipa": "/dʒʌs tæp/",
+     "noteJa": "Just の語尾の /t/ が次の /t/ と重なって落ちて、「ジャスト タップ」ではなく「ジャスタップ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "startSec": 60.443,
+   "endSec": 64.735,
+   "text": "Done. Can I get a receipt? I will share the bagels with my team at ten.",
+   "translationJa": "できました。レシートをいただけますか。10 時にチームのみんなとベーグルを分け合うんです。",
+   "chunks": [
+    {
+     "text": "Done.",
+     "startSec": 60.443,
+     "endSec": 60.663
+    },
+    {
+     "text": "Can I get a receipt?",
+     "startSec": 60.963,
+     "endSec": 61.683
+    },
+    {
+     "text": "I will share the bagels",
+     "startSec": 62.223,
+     "endSec": 63.203
+    },
+    {
+     "text": "with my team at ten.",
+     "startSec": 63.203,
+     "endSec": 64.183
+    }
+   ],
+   "words": [
+    {
+     "text": "Done.",
+     "startSec": 60.443,
+     "endSec": 60.663
+    },
+    {
+     "text": "Can",
+     "startSec": 60.963,
+     "endSec": 61.123
+    },
+    {
+     "text": "I",
+     "startSec": 61.123,
+     "endSec": 61.223
+    },
+    {
+     "text": "get",
+     "startSec": 61.223,
+     "endSec": 61.343
+    },
+    {
+     "text": "a",
+     "startSec": 61.343,
+     "endSec": 61.423
+    },
+    {
+     "text": "receipt?",
+     "startSec": 61.423,
+     "endSec": 61.683
+    },
+    {
+     "text": "I",
+     "startSec": 62.223,
+     "endSec": 62.323
+    },
+    {
+     "text": "will",
+     "startSec": 62.323,
+     "endSec": 62.443
+    },
+    {
+     "text": "share",
+     "startSec": 62.443,
+     "endSec": 62.663
+    },
+    {
+     "text": "the",
+     "startSec": 62.663,
+     "endSec": 62.803
+    },
+    {
+     "text": "bagels",
+     "startSec": 62.803,
+     "endSec": 63.203
+    },
+    {
+     "text": "with",
+     "startSec": 63.203,
+     "endSec": 63.383
+    },
+    {
+     "text": "my",
+     "startSec": 63.383,
+     "endSec": 63.543
+    },
+    {
+     "text": "team",
+     "startSec": 63.543,
+     "endSec": 63.743
+    },
+    {
+     "text": "at",
+     "startSec": 63.743,
+     "endSec": 63.943
+    },
+    {
+     "text": "ten.",
+     "startSec": 63.943,
+     "endSec": 64.183
+    }
+   ],
+   "linking": [
+    {
+     "span": "get a",
+     "type": "flapping",
+     "ipa": "/ɡɛɾ‿ə/",
+     "noteJa": "get の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「ゲット ア」ではなく「ゲラ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "startSec": 65.235,
+   "endSec": 71.92,
+   "text": "Here you are. The small bag has two cheese bagels, so enjoy them with your team. Have a good day!",
+   "translationJa": "どうぞ。小さい袋にはチーズのベーグルが 2 個入っていますので、チームのみんなで楽しんでください。よい一日を！",
+   "chunks": [
+    {
+     "text": "Here you are.",
+     "startSec": 65.235,
+     "endSec": 65.855
+    },
+    {
+     "text": "The small bag has two cheese bagels,",
+     "startSec": 66.135,
+     "endSec": 68.295
+    },
+    {
+     "text": "so enjoy them with your team.",
+     "startSec": 68.595,
+     "endSec": 69.895
+    },
+    {
+     "text": "Have a good day!",
+     "startSec": 70.775,
+     "endSec": 71.535
+    }
+   ],
+   "words": [
+    {
+     "text": "Here",
+     "startSec": 65.235,
+     "endSec": 65.415
+    },
+    {
+     "text": "you",
+     "startSec": 65.415,
+     "endSec": 65.575
+    },
+    {
+     "text": "are.",
+     "startSec": 65.575,
+     "endSec": 65.855
+    },
+    {
+     "text": "The",
+     "startSec": 66.135,
+     "endSec": 66.295
+    },
+    {
+     "text": "small",
+     "startSec": 66.295,
+     "endSec": 66.475
+    },
+    {
+     "text": "bag",
+     "startSec": 66.475,
+     "endSec": 66.835
+    },
+    {
+     "text": "has",
+     "startSec": 66.835,
+     "endSec": 67.155
+    },
+    {
+     "text": "two",
+     "startSec": 67.155,
+     "endSec": 67.435
+    },
+    {
+     "text": "cheese",
+     "startSec": 67.435,
+     "endSec": 67.635
+    },
+    {
+     "text": "bagels,",
+     "startSec": 67.635,
+     "endSec": 68.295
+    },
+    {
+     "text": "so",
+     "startSec": 68.595,
+     "endSec": 68.795
+    },
+    {
+     "text": "enjoy",
+     "startSec": 68.795,
+     "endSec": 69.015
+    },
+    {
+     "text": "them",
+     "startSec": 69.015,
+     "endSec": 69.355
+    },
+    {
+     "text": "with",
+     "startSec": 69.355,
+     "endSec": 69.455
+    },
+    {
+     "text": "your",
+     "startSec": 69.455,
+     "endSec": 69.615
+    },
+    {
+     "text": "team.",
+     "startSec": 69.615,
+     "endSec": 69.895
+    },
+    {
+     "text": "Have",
+     "startSec": 70.775,
+     "endSec": 70.935
+    },
+    {
+     "text": "a",
+     "startSec": 70.935,
+     "endSec": 71.075
+    },
+    {
+     "text": "good",
+     "startSec": 71.075,
+     "endSec": 71.255
+    },
+    {
+     "text": "day!",
+     "startSec": 71.255,
+     "endSec": 71.535
+    }
+   ],
+   "linking": [
+    {
+     "span": "you are.",
+     "type": "intrusion",
+     "ipa": "/ju‿w‿ɑr/",
+     "noteJa": "you の母音 /u/ の後ろに /w/ が挟まって are につながり、「ユー アー」ではなく「ユーワー」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}
