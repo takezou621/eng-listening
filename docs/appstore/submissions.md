@@ -5,7 +5,7 @@
 ## v1.33 (build 45) — 2026-12-14 (希少音変化レッスン拡充・第 11 波 #104 assimilation 焦点化補強 + intrusion 補強 + v1.32 承認記録)
 
 - セッション開始: 2026-12-14 14:13:12 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 2026-12-14 18:08:49 JST** (submit 完了 18:08:41、`submittedDate = 2026-12-14T09:08:39.373Z` = `2026-12-14 18:08:39.373 JST`)
-  (所要 **約 3 時間 56 分**、厳密には 3 時間 55 分 37 秒 — 目標期限 17:13:12 JST を **約 56 分超過**。超過の原因は下記「経路の記録」「期限超過の記録」参照)。オーナー決定 (2026-12-07「自動開始」、2026-12-14「保留を理由に次バージョン対応を止めることを禁止」) により v1.32 公開検知 (監督側 14:10 JST 定期チェック) で自動開始。release-prep #196。
+  (所要 **約 3 時間 56 分**、厳密には 3 時間 55 分 37 秒 (WAITING_FOR_REVIEW 確認基準。submittedDate 基準では 3 時間 55 分 27 秒) — 目標期限 17:13:12 JST を **約 56 分超過** (submittedDate 基準では 55 分 27 秒超過)。超過の原因は下記「経路の記録」「期限超過の記録」参照)。オーナー決定 (2026-12-07「自動開始」、2026-12-14「保留を理由に次バージョン対応を止めることを禁止」) により v1.32 公開検知 (監督側 14:10 JST 定期チェック) で自動開始。release-prep #196。
 - 内容テーマ: **希少音変化タイプのレッスン拡充・第 11 波 (#104) — assimilation (同化) の焦点化補強と intrusion (侵入) の補強** および **v1.32 (build 44) の承認記録転記**。
   - 根拠 (本版前の全 49 レッスン / 546 文 / 注釈 695 件の実物棚卸し): linking 173 / elision 89 / intrusion 78 (16 本・焦点特化 6 本) / weak-form 76 / palatalization 75 / reduction 74 / flapping 67 / **assimilation 63 (8 本・焦点特化 6 本)**。assimilation が注釈数・登場レッスン数で最薄、intrusion が次点。これより薄いタイプは無いため対象の変更はなし (assimilation 3 本 + intrusion 1 本の 4 本を追加)。
   - 新規レッスン 4 本を既存パイプライン (Google Cloud TTS Neural2 / `configHash = 1b1725b9a69efe25` 不変) で生成し、iPhone 登録表 (`src/features/lesson/registry.ts`) と Apple Watch 同梱資産 (`targets/watch/Lessons/` 106 ファイル、`targets/watch/LocalPlayback.swift` の `orderedIds`) を全 53 本へ更新した。台本はセッション内で執筆し (omp は既定モデル `zai/glm-5.3-flash` の資格情報がなく Gemini Neon への自動 fallback となるため、モデル方針上 DSH 本体で実施)、`generate_scripts.py` の `validate_script` (focus `{type, minCount}` を含む) で検証した。
