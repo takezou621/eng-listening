@@ -336,7 +336,7 @@ function OnboardingScreen({
       if (lessonToOpen) {
         // レッスンへ直接進む導線はオンボーディングを完了させてから遷移する
         finish();
-        router.push(`/lesson?lesson=${lessonToOpen}`);
+        router.push(`/lesson?lesson=${lessonToOpen}&from=diagnosis_result`);
       } else if (goToReminderStep) {
         setPhase('reminder');
       } else {

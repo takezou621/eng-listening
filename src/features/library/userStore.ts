@@ -1,7 +1,7 @@
 import { Paths, File } from 'expo-file-system';
 import { useEffect, useState } from 'react';
 
-import { logEvent } from '../analytics/analyticsStore';
+import { logEvent, type WeakPhraseMethod } from '../analytics/analyticsStore';
 import {
   CURRICULUM_FOCUS_TYPES,
   MAX_CURRICULUM_FOCUS_TYPES,
@@ -403,7 +403,7 @@ export function useUserData() {
         };
       });
     },
-    toggleWeakSentence: (lessonId: string, sentenceIndex: number) => {
+    toggleWeakSentence: (lessonId: string, sentenceIndex: number, method: WeakPhraseMethod = 'manual') => {
       // 追加か削除かは現在の状態で判定し、計測イベントを分ける
       const isWeak = data.weakSentences.some(
         (s) => s.lessonId === lessonId && s.sentenceIndex === sentenceIndex
@@ -431,7 +431,7 @@ export function useUserData() {
               ],
         };
       });
-      logEvent(isWeak ? 'weak_phrase_removed' : 'weak_phrase_added', { lessonId });
+      logEvent(isWeak ? 'weak_phrase_removed' : 'weak_phrase_added', { lessonId, method });
     },
     /** 復習キューでの自己想起判定 (聞き取れた / もう一度) を記録する */
     recordWeakSentenceReview: (

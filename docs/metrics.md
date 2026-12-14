@@ -28,7 +28,7 @@ v1 で実装した 9 イベントに、計測計画 v2 と v1.1〜v1.7・v1.25 �
 | `diagnostic_answered` | `question_index`, `correct`, `sound_change_type` | どの音変化でつまずくか（問題別の正答率） |
 | `onboarding_completed` | 種別ごとの correct/missed（`linking` / `reduction` / `flapping` の 3 種。残り 5 種の内訳は `diagnostic_answered` で見る）、`score`, `total`, `accuracy_percent`, `mode`, `level` | Aha 到達。全 8 種診断スコア分布 |
 | `rediagnosis_completed` | `mode`, `score`, `total`, `accuracy_percent`, `delta_accuracy` | 学習後の再診断実施と前回比の伸長計測 |
-| `lesson_started` | `lesson_id` | レッスン別の開始数 |
+| `lesson_started` | `lesson_id`, `source`（入口。v1.34 で追加: `todays_lesson` / `library` / `curriculum` / `weak_phrase` / `recommendation` / `diagnosis_result` / `next_lesson`） | レッスン別の開始数と入口別の内訳 |
 | `lesson_completed` | `lesson_id`, `seconds` | 完了率・North Star の分子 |
 | `lesson_abandoned` | `lesson_id`, `progress_bucket`（0-25/25-50/50-75/75-99） | **離脱箇所**: どこまで進めて辞めたか |
 | `lesson_resume_offered` | `lesson_id`, `sentence_index`（1 始点の文番号） | ホームから再開選択ダイアログを表示した回数（#97 前半） |
@@ -36,13 +36,13 @@ v1 で実装した 9 イベントに、計測計画 v2 と v1.1〜v1.7・v1.25 �
 | `lesson_mode_changed` | `lesson_id`, `mode`（listen/read/speak/script） | コア機能（3モード）の利用動向 |
 | `linking_note_opened` | `lesson_id`, `sound_change_type` | 差別化機能（音変化の解説）が使われているか |
 | `playback_control` | `lesson_id`, `action`（speed/jump/replay/ab_repeat） | 再生操作の利用動向 |
-| `shadowing_recorded` | `lesson_id` | シャドーイング実施 |
+| `shadowing_recorded` | `lesson_id`, `source`（実施場所。v1.34 で追加: `lesson` / `playlist`） | シャドーイング実施 (レッスン内・復習プレイリスト内の別) |
 | `shadowing_compared` | `lesson_id` | 聞き比べ（お手本⇔自分の録音）の利用 |
-| `weak_phrase_added` / `weak_phrase_removed` | `lesson_id` | 苦手フレーズ帳の利用動向 |
+| `weak_phrase_added` / `weak_phrase_removed` | `lesson_id`, `method`（登録・解除の経路。v1.34 で追加: `manual` / `quiz`） | 苦手フレーズ帳の利用動向 (手動登録とクイズ経由の別) |
 | `paywall_viewed` | `from` | 課金ファネルの入口と流入元 |
 | `paywall_plan_selected` | `plan`（monthly/annual） | プラン選好 |
-| `purchase_started` | `product_id` | 購入フローの開始 |
-| `purchase_completed` | `product_id`, `value`, `currency`（JPY）, `premium_active`, `restored`（復元による発火時のみ `true`。このとき `product_id` は `restored`） | 収益（LTV・ファネル）。復元時も発火するため集計では `restored: true` を除外 |
+| `purchase_started` | `product_id`, `from`（ペイウォールの流入元。v1.34 で追加）, `plan`（`monthly` / `annual`。v1.34 で追加） | 購入フローの開始 (流入元・プラン別) |
+| `purchase_completed` | `product_id`, `value`, `currency`（JPY）, `premium_active`, `restored`（復元による発火時のみ `true`。このとき `product_id` は `restored`）, `from`（v1.34 で追加。購入・復元の両方）, `plan`（v1.34 で追加。購入時のみ。復元時は省略） | 収益（LTV・ファネル）。復元時も発火するため集計では `restored: true` を除外。v1.34 以降は `from` 別のファネルが取れる (旧定義との対応は `docs/metrics-map.md` §7) |
 | `purchase_failed` | `product_id`, `reason`（user_cancelled/network/store_error/unknown） | 購入失敗の内訳（生のエラー文は送らない） |
 | `restore_completed` | `result`（restored/nothing） | 復元の成否 |
 | `subscription_manage_tapped` | — | 設定のプラン導線タップ = **解約意図のシグナル** |

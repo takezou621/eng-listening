@@ -25,7 +25,7 @@ import {
   STATUS_UPDATE_INTERVAL_MILLIS,
   type PlaybackRate,
 } from '@/config/appConfig';
-import { logEvent } from '@/features/analytics/analyticsStore';
+import { logEvent, parseLessonStartSource, type LessonStartSource } from '@/features/analytics/analyticsStore';
 import { recordError } from '@/features/analytics/crash';
 import {
   claimWatchPlayback,
@@ -359,6 +359,7 @@ function TransportBar({
 function LessonPlayerScreen({
   bundle,
   demoParam,
+  startSource,
   initialSentenceIndex,
   initialMode,
   initialSheet,
@@ -368,6 +369,8 @@ function LessonPlayerScreen({
 }: {
   bundle: LessonBundle;
   demoParam: boolean;
+  /** レッスンを開いた入口 (`lesson_started` の `source`)。ルートの `from` から判定できないときは null */
+  startSource: LessonStartSource | null;
   initialSentenceIndex: number | null;
   initialMode: LessonMode | null;
   initialSheet: 'linking' | 'tools' | 'legend' | null;
@@ -422,8 +425,11 @@ function LessonPlayerScreen({
 
   const prefs = getPlayerPrefs();
   useEffect(() => {
-    logEvent('lesson_started', { lessonId: lesson.id });
-  }, [lesson.id]);
+    logEvent('lesson_started', {
+      lessonId: lesson.id,
+      ...(startSource ? { source: startSource } : {}),
+    });
+  }, [lesson.id, startSource]);
 
   const clampedInitialPos =
     initialSentenceIndex !== null &&
@@ -1182,7 +1188,7 @@ function LessonPlayerScreen({
       if (focusType) {
         markOvercomingStep('speak');
       }
-      logEvent('shadowing_recorded', { lessonId: lesson.id });
+      logEvent('shadowing_recorded', { lessonId: lesson.id, source: 'lesson' });
       append(`録音完了: 文${sentenceIndex + 1} ${duration.toFixed(1)} 秒`);
     } finally {
       recordBusyRef.current = false;
@@ -1290,7 +1296,7 @@ function LessonPlayerScreen({
     if (isSentenceWeak(lesson.id, question.sentenceIndex)) {
       recordWeakSentenceReview(lesson.id, question.sentenceIndex, correct);
     } else if (!correct) {
-      toggleWeakSentence(lesson.id, question.sentenceIndex);
+      toggleWeakSentence(lesson.id, question.sentenceIndex, 'quiz');
       recordWeakSentenceReview(lesson.id, question.sentenceIndex, false);
     }
     recordMasteryQuiz([{ type: question.soundChangeType, correct }]);
@@ -2161,6 +2167,7 @@ function LessonPlayerScreen({
             pathname: '/lesson',
             params: {
               lesson: nextLessonPick.item.entry.id,
+              from: 'next_lesson',
               ...(focusType ? { focus: focusType } : {}),
             },
           });
@@ -2618,12 +2625,13 @@ const styles = StyleSheet.create({
 });
 
 /**
- * ルート: ?lesson=<id>&sentence=<n>&mode=listen|read|speak|script&sheet=linking|tools|legend&focus=<soundType>
+ * ルート: ?lesson=<id>&sentence=<n>&mode=listen|read|speak|script&sheet=linking|tools|legend&focus=<soundType>&from=<source>
  */
 export default function LessonRoute() {
   const params = useLocalSearchParams<{
     demo?: string;
     lesson?: string | string[];
+    from?: string | string[];
     sentence?: string | string[];
     mode?: string | string[];
     sheet?: string | string[];
@@ -2632,6 +2640,7 @@ export default function LessonRoute() {
     focus?: string | string[];
   }>();
   const lessonParam = Array.isArray(params.lesson) ? params.lesson[0] : params.lesson;
+  const fromParam = Array.isArray(params.from) ? params.from[0] : params.from;
   const sentenceParam = Array.isArray(params.sentence) ? params.sentence[0] : params.sentence;
   const modeParam = Array.isArray(params.mode) ? params.mode[0] : params.mode;
   const sheetParam = Array.isArray(params.sheet) ? params.sheet[0] : params.sheet;
@@ -2648,12 +2657,14 @@ export default function LessonRoute() {
     ? (sheetParam as 'linking' | 'tools' | 'legend')
     : null;
   const focusType = parseFocusType(focusParam);
+  const startSource = parseLessonStartSource(fromParam);
 
   return (
     <LessonPlayerScreen
       key={`${bundle.data.id}-${modeParam ?? ''}-${sheetParam ?? ''}-${sentenceParam ?? ''}-${focusParam ?? ''}`}
       bundle={bundle}
       demoParam={params.demo === '1'}
+      startSource={startSource}
       initialSentenceIndex={Number.isFinite(sentenceNumber) ? sentenceNumber - 1 : null}
       initialMode={initialMode}
       initialSheet={initialSheet}

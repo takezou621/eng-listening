@@ -212,3 +212,30 @@ export function useAnalyticsLog() {
 
   return log;
 }
+/**
+ * `lesson_started` の `source` (レッスンを開いた入口) の値。v1.34 で追加。
+ * レッスンルートの `from` クエリと同じ値を使う (docs/metrics.md §2)。
+ */
+export const LESSON_START_SOURCES = [
+  'todays_lesson',
+  'library',
+  'curriculum',
+  'weak_phrase',
+  'recommendation',
+  'diagnosis_result',
+  'next_lesson',
+] as const;
+export type LessonStartSource = (typeof LESSON_START_SOURCES)[number];
+
+/** 与えられた文字列が `LessonStartSource` ならそのまま、それ以外は null */
+export function parseLessonStartSource(value: string | undefined): LessonStartSource | null {
+  return LESSON_START_SOURCES.includes(value as LessonStartSource)
+    ? (value as LessonStartSource)
+    : null;
+}
+
+/** `shadowing_recorded` の `source` (録音を実施した場所)。v1.34 で追加 */
+export type ShadowingSource = 'lesson' | 'playlist';
+
+/** `weak_phrase_added` / `weak_phrase_removed` の `method` (登録・解除の経路)。v1.34 で追加 */
+export type WeakPhraseMethod = 'manual' | 'quiz';

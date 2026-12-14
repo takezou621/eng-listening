@@ -540,7 +540,7 @@ export function PhrasePlaylistSheet({
         recordedUriRef.current = uri;
         setRecordedUri(uri);
         markPlayed(itemIndex);
-        logEvent('shadowing_recorded', { lessonId: item.lessonId });
+        logEvent('shadowing_recorded', { lessonId: item.lessonId, source: 'playlist' });
         playUserRecording(uri);
       } finally {
         recordBusyRef.current = false;

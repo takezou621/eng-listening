@@ -121,7 +121,7 @@ export default function PaywallScreen() {
     // 結果メッセージは 1 つの state で管理するため、開始時に前回の結果を消す
     setResultMessage('');
     setPurchasing(true);
-    logEvent('purchase_started', { productId: selectedProductId });
+    logEvent('purchase_started', { productId: selectedProductId, from: fromParam ?? 'settings', plan: selectedPlan });
     const result: PurchaseResult = await purchaseAsync(selectedProductId);
     setPurchasing(false);
     if (result.purchased) {
@@ -129,6 +129,8 @@ export default function PaywallScreen() {
       const selectedPrice = selectedPlan === 'monthly' ? monthlyPrice : annualPrice;
       logEvent('purchase_completed', {
         productId: selectedProductId,
+        from: fromParam ?? 'settings',
+        plan: selectedPlan,
         ...(selectedPrice !== null ? { value: selectedPrice } : {}),
         currency: 'JPY',
         premium_active: result.premium,
@@ -168,6 +170,7 @@ export default function PaywallScreen() {
       // 復元成功かつプレミアムが有効な場合のみ購入完了として記録する
       logEvent('purchase_completed', {
         productId: 'restored',
+        from: fromParam ?? 'settings',
         restored: true,
         premium_active: true,
       });

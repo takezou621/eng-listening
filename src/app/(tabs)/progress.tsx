@@ -216,7 +216,7 @@ export default function ProgressScreen() {
 
         {hasData && todaysLesson ? (
           <Pressable
-            onPress={() => router.push(`/lesson?lesson=${todaysLesson.item.entry.id}`)}
+            onPress={() => router.push(`/lesson?lesson=${todaysLesson.item.entry.id}&from=todays_lesson`)}
             style={[styles.todayCta, { backgroundColor: colors.primary }]}
             accessibilityRole="button"
           >
@@ -235,7 +235,7 @@ export default function ProgressScreen() {
               <Pressable
                 onPress={() =>
                   router.push(
-                    `/lesson?lesson=${weakestPick.lessonId}&focus=${weakestPick.type}`,
+                    `/lesson?lesson=${weakestPick.lessonId}&focus=${weakestPick.type}&from=recommendation`,
                   )
                 }
                 style={styles.goalLinkRow}
@@ -589,7 +589,9 @@ export default function ProgressScreen() {
                     </ThemedText>
                     {starterId ? (
                       <Pressable
-                        onPress={() => router.push(`/lesson?lesson=${starterId}&focus=${entry.type}`)}
+                        onPress={() =>
+                          router.push(`/lesson?lesson=${starterId}&focus=${entry.type}&from=recommendation`)
+                        }
                         hitSlop={{ top: 8, bottom: 8, left: 6, right: 6 }}
                         accessibilityRole="button"
                       >
