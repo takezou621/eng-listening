@@ -6,8 +6,10 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const root = new URL('../../src/', import.meta.url).pathname;
+// チェックアウト先に空白・日本語を含んでも良いように pathname (パーセントエンコード付き) を使わない
+const root = fileURLToPath(new URL('../../src/', import.meta.url));
 
 function sourceFiles(dir) {
   return readdirSync(dir).flatMap((name) => {

@@ -38,7 +38,7 @@
 
 | イベント | 発火箇所 | 発火タイミング | パラメータ | KPI |
 |---|---|---|---|---|
-| `lesson_started` | `src/app/lesson.tsx:428` | レッスン画面のマウントごと (再開・続きからも含む)。**v1.34 から入口を `source` で識別** (ルートの `from` を `parseLessonStartSource` で検証。未定義の値や `from` 無しではパラメータ自体を送らない) | `lesson_id`, `source` (`todays_lesson` / `library` / `curriculum` / `weak_phrase` / `recommendation` / `diagnosis_result` / `next_lesson`。v1.34 で追加) | K1 補助、入口別の開始数 |
+| `lesson_started` | `src/app/lesson.tsx:428` | レッスン画面のマウントごと (再開・続きからも含む)。**v1.34 から入口を `source` で識別** (ルートの `from` を `parseLessonStartSource` で検証。未定義の値や `from` 無しではパラメータ自体を送らない) | `lesson_id`, `source` (`todays_lesson` / `library` / `curriculum` / `weak_phrase` / `recommendation` / `diagnosis_result` / `next_lesson`。v1.34 で追加) | K1 補助、**入口別の開始数** (`source` は `lesson_started` にだけ付く。`lesson_completed` / `lesson_abandoned` には付かないため、入口別の完走率はイベント集計だけでは読めない → §7.2) |
 | `lesson_completed` | `src/app/lesson.tsx:980` | 最終文の再生完了時 (セッションごとに 1 回) | `lesson_id`, `seconds` (今回のセッションの累計再生秒を四捨五入) | **K1**、North Star |
 | `lesson_abandoned` | `src/app/lesson.tsx:1216` | 未完了のままレッスン画面をアンマウントしたとき | `lesson_id`, `progress_bucket` (`0-25` / `25-50` / `50-75` / `75-99`) | **K1**、離脱箇所 |
 | `lesson_resume_offered` | `src/features/player/lessonResumeCore.ts:214` | 保存された再開位置があるレッスンをホームから開き、ダイアログを表示したとき | `lesson_id`, `sentence_index` (1 始点) | **K2** 分母 |
@@ -125,7 +125,7 @@
 | v1.7 | レッスン中断位置の永続化と「続きから再開」導線 (#97 前半 / #125) | `lesson_resume_offered` / `lesson_resume_chosen` | **K2 再開利用率** |
 | v1.8 | 計測定義と実装の棚卸し・突合 (本書。挙動変更なし) | なし | — |
 | v1.25 | 学習リマインダー通知 (時刻指定の端末内ローカル通知、#92 / PR #173) | `reminder_primer_accepted` / `reminder_permission_result` / `reminder_enabled` / `reminder_time_changed` / `reminder_disabled` / `reminder_os_settings_tapped` | **K8 リマインダー設定率**、**K9 通知許諾率**、K1 完走率と K6 D1/D7 の設定者 / 未設定者の差 |
-| v1.34 | 計測の識別可能性解消 (D-8・D-9・D-10・D-12。イベント追加・改名は無し) | 既存イベントへのパラメータ追加: `lesson_started.source` / `shadowing_recorded.source` / `weak_phrase_added.method` / `weak_phrase_removed.method` / `purchase_started.from`+`plan` / `purchase_completed.from`+`plan` | 入口別のレッスン開始と完走、クイズ経由の苦手フレーズ登録数、プレイリスト内シャドーイング数、**K5** の流入元別・プラン別 (§4 K5・§7) |
+| v1.34 | 計測の識別可能性解消 (D-8・D-9・D-10・D-12。イベント追加・改名は無し) | 既存イベントへのパラメータ追加: `lesson_started.source` / `shadowing_recorded.source` / `weak_phrase_added.method` / `weak_phrase_removed.method` / `purchase_started.from`+`plan` / `purchase_completed.from`+`plan` | **入口別のレッスン開始数** (完走は §7.2 の結合手順参照)、クイズ経由の苦手フレーズ登録数、プレイリスト内シャドーイング数、**K5** の流入元別・プラン別 (§4 K5・§7) |
 
 **#97 は前半のみ完了**。後半の「聞くだけ／ハンズフリー連続再生モード」は未実装 (#97 は OPEN のまま)。後半を実装する際はバックグラウンド再生の実機確認と、連続再生の開始・終了を計るイベントの新規定義 (`docs/metrics.md` を先に更新) が必要。
 
@@ -183,14 +183,16 @@ v1.34 で既存イベントにパラメータを追加した (イベントの追
 
 | # | イベント | v1.33 まで (旧定義) | v1.34 以降 (新定義) | 旧データの読み方 |
 |---|---|---|---|---|
-| D-8 | `lesson_started` | `lesson_id` のみ。入口は識別不可 | `lesson_id` + `source` (`todays_lesson` = ホームと進捗の「今日の1本」、`library` = ホームのレッスンカード、`curriculum` = カリキュラムシート、`weak_phrase` = 苦手フレーズ (復習キュー) 画面、`recommendation` = 進捗タブの最弱タイプ克服 (weakestPick / starter)、`diagnosis_result` = オンボーディング診断結果、`next_lesson` = 完了画面の「次のレッスン」) | `source` が無い `lesson_started` は **v1.33 以前のビルド** (または `from` を渡さない遷移)。入口別の率は `source` を持つイベントだけで計算し、分母に旧データを混ぜない |
+| D-8 | `lesson_started` | `lesson_id` のみ。入口は識別不可 | `lesson_id` + `source` (`todays_lesson` = ホームと進捗の「今日の1本」、`library` = ホームのレッスンカード、`curriculum` = カリキュラムシート、`weak_phrase` = 苦手フレーズ (復習キュー) 画面、`recommendation` = 進捗タブの最弱タイプ克服 (weakestPick / starter)、`diagnosis_result` = オンボーディング診断結果、`next_lesson` = 完了画面の「次のレッスン」) | `source` が無い `lesson_started` は **v1.33 以前のビルド**、または v1.34 以降で `from` を渡さない遷移 (本書 §2.2 の 12 箇所以外から開いた場合。現行コードには無い)。ビルドの判定は `source` の有無ではなく GA4 のアプリバージョンで行う。入口別の率は `source` を持つイベントだけで計算する |
 | D-9 | `weak_phrase_added` / `weak_phrase_removed` | `lesson_id` のみ。手動登録とクイズ経由の区別不可 | `lesson_id` + `method` (`manual` / `quiz`)。クイズ不正解による自動登録は `quiz`。`quiz` で発火するのは追加 (`weak_phrase_added`) のみ | 旧データの「クイズ経由」は従来どおり近似値 (`lesson_quiz_answered` の `correct = false` かつ `was_weak = false`) で補う |
 | D-10 | `shadowing_recorded` | `lesson_id` のみ。レッスン内とプレイリスト内の区別不可 | `lesson_id` + `source` (`lesson` / `playlist`) | `source` が無いものは旧ビルド。プレイリスト内の実施数は v1.34 以降のみ単独で読める |
 | D-12 | `purchase_started` / `purchase_completed` | `product_id` など。`from` と `plan` は無い (`paywall_viewed` にだけ `from`) | `from` (`settings` / `progress`。`from` パラメータが無い遷移では `settings`。レッスン完了画面からの流入も `from` 未指定のため `settings` に合算される) と `plan` (`monthly` / `annual`) を両イベントに追加。`purchase_completed` の復元 (`restored: true`) は `from` のみで `plan` は省略 | K5 の `from` 別は **GA4 のアプリバージョンを `1.34` 以上に絞って** `paywall_viewed` (分母) と `purchase_completed` (分子) を揃えて計算する (§7.2)。`plan` は `product_id` からも判定できるため、旧データは `product_id` で読み替える |
 
 ### 7.2 月次判定での扱い (2026-12 月分 / 2027-01 月次以降・旧定義との混同防止)
 
-- `source` / `method` / `from` / `plan` が **無いイベントは v1.33 以前のビルド** として扱い、新定義の率の分母・分子に含めない。
+- **ビルドの判定は GA4 のアプリバージョンで行う** (`1.34` 以上 = 新定義)。パラメータの欠落だけで旧ビルドと判定しないこと — v1.34 以降でも (a) `from` を渡さない遷移で開いた `lesson_started` は `source` を、(b) 復元による `purchase_completed` (`restored: true`) は `plan` を、それぞれ正しく省略する (§2.2・§7.1)。
+- 属性別の集計は「その属性を持つイベントだけ」を分母・分子に使う (入口別の開始数 = `source` ありの `lesson_started`、プラン別の購入 = `plan` ありの `purchase_completed`)。
+- **入口別の完走率を読むとき**: `source` は `lesson_started` にだけ付く。同じユーザーの `lesson_started` (`source` 付き) と直後の `lesson_completed` / `lesson_abandoned` を GA4 の探索 (ユーザー・セッション・時刻順) または BigQuery で結合する必要があり、イベント集計だけでは読めない。同一セッションで複数入口から開いた場合は結合が曖昧になるため、目安として読む。
 - **移行期の注意**: v1.34 公開後も旧ビルドのユーザーが残る。K5 の `from` 別 CVR は `paywall_viewed` (旧ビルドも `from` を持つ) を分母にすると、購入完了 (`purchase_completed`) に `from` が付かない旧ビルド分だけ過小評価される。**分母も分子も GA4 のアプリバージョンを `1.34` 以上に絞って揃える** (`paywall_viewed` には新パラメータが無いため、パラメータの有無では旧ビルドを除外できない)。
 - 旧定義の KPI (K1〜K9 の集計式) は **変更していない**。追加パラメータは分割軸が増えるだけで、既存の集計式の結果は変わらない。
 - GA4 のカスタム定義 (イベント スコープのディメンション) に `source` / `method` / `from` / `plan` を登録していないと、レポートや探索で分割して表示できない (§6 の 2 と同じ)。BigQuery エクスポートには登録なしで出る。
