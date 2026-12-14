@@ -5,7 +5,7 @@
 ## v1.34 (build 46) — 2026-12-15 (計測の識別可能性解消 metrics-map D-8 / D-9 / D-10 / D-12 + v1.33 承認記録)
 
 - セッション開始: 2026-12-15 04:21:53 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 2026-12-15 05:26:30 JST** (submit 完了 05:26:25、`submittedDate = 2026-12-14T20:26:23.168Z` = `2026-12-15 05:26:23.168 JST`)
-  (所要 **約 1 時間 5 分**、厳密には 1 時間 4 分 37 秒 (submittedDate 基準)。目標期限 07:21:53 JST に対し **約 1 時間 55 分の余裕**)。v1.33 (build 45) の公開検知 (iTunes Lookup jp = 1.33 @ `2026-12-14T18:43:35Z`、監督側 04:19 JST 定期チェック) により自動開始 (オーナー決定 2026-12-07 / 2026-12-14)。release-prep #199、版上げ PR #200。
+  (所要 **約 1 時間 5 分**、厳密には 1 時間 4 分 37 秒 (WAITING_FOR_REVIEW 確認基準。submittedDate 基準では 1 時間 4 分 30 秒)。目標期限 07:21:53 JST に対し **約 1 時間 55 分の余裕**)。v1.33 (build 45) の公開検知 (iTunes Lookup jp = 1.33 @ `2026-12-14T18:43:35Z`、監督側 04:19 JST 定期チェック) により自動開始 (オーナー決定 2026-12-07 / 2026-12-14)。release-prep #199、版上げ PR #200。
 - 内容テーマ: **計測の識別可能性解消** — `docs/metrics-map.md` §5 の D-8 / D-9 / D-10 / D-12 を既存イベントへのパラメータ追加で解消 (イベントの追加・削除・改名、送信先の追加、個人情報の新規収集は無し → App Privacy 申告への影響なし)。
   - D-8: `lesson_started` に `source` (入口) を追加。レッスンルートの `from` を 12 箇所の遷移元から渡す (`todays_lesson` / `library` / `curriculum` / `weak_phrase` / `recommendation` / `diagnosis_result` / `next_lesson`)。
   - D-9: `weak_phrase_added` / `weak_phrase_removed` に `method` (`manual` / `quiz`) を追加。
@@ -24,7 +24,7 @@
 | release-prep issue | #199 (スコープ・受け入れ条件・非ゴール・実物確認結果を転記) | 04:29 | 作成 (マージでクローズ) |
 | PR | PR #200 → **squash マージ `12adb5d`** (`mergedAt = 2026-12-14T20:10:42Z` = `2026-12-15 05:10:42 JST`)。release-prep #199 はマージでクローズ | 04:38–05:10 | GitGuardian: PASS / cubic: neutral (指摘なし) / CodeRabbit: 3 スレッド (Minor 3 件 → すべて対応のうえ回答・resolve、未解決 0 件)。独立レビュー: Gemini Neon (agy) 4 回 (1〜3 回目「要修正」→ 修正、4 回目「Merge 可」・Nit 3 件は対応)。最終 head (`3ff63bc`) の check runs 完了と `mergeStateStatus = CLEAN` を確認してマージ。主な修正: 再開導線 (`openLessonWithResume`) の「先頭から」「文 N から再開」の全経路で `from` が引き継がれることを完全一致で検証、遷移元ガードテスト (`lessonStartSource.test.mjs`) を全 12 遷移の検証に強化 (typo / `from` 付け忘れ / `openLessonWithResume` 直呼びで source 省略時に落ちることを確認)、完了画面から `/paywall` への遷移が `from` 未指定で `settings` に合算される旨を文書化 (既存 `paywall_viewed` の値域は変更せず)、K5 の `from` 別は GA4 のアプリバージョン `1.34` 以上に絞って分母・分子を揃える旨を §4・§5・§7 に統一、入口別に読める対象を「開始数」に限定 (`lesson_completed` には `source` が付かない) |
 | upload | Mac mini ローカル `bash scripts/release/appstore-upload.sh --version 1.34 --build 46 --upload` (GUI セッション一時 LaunchAgent `com.kawai.el-upload-v134` 経由、worktree `~/dev/el-v1.34-wt`、マージ後の `origin/main` = `12adb5d` に detached、クリーンな derived data から実行) | 05:10:55–05:19:05 (8 分 10 秒、1 回で成功) | **build 46** アップロード成功 (altool `No errors uploading archive`、.ipa 66,701,009 B)。`** ARCHIVE SUCCEEDED **` (05:16 頃)。`CFBundleVersion = 46 (1.34)`。用途文字列ゲート `[4/7]` PASS。LaunchAgent は完了後に bootout・削除済み |
-| VALID 確認 | ASC API (`builds?filter[app]=6837503600&filter[version]=46`) | 05:25:38 (初観測) | **build 46 = VALID** (id `edba4c73-cab8-4296-a7c6-ffac0ce01318`、`uploadedDate = 2026-12-14T12:20:15-08:00` = `2026-12-15 05:20:15 JST`)。アップロード完了 (05:19:05) から約 6 分 |
+| VALID 確認 | ASC API (`builds?filter[app]=6837503600&filter[version]=46`) | 05:25:38 (初観測) | **build 46 = VALID** (id `edba4c73-cab8-4296-a7c6-ffac0ce01318`、`uploadedDate = 2026-12-14T12:20:15-08:00` = `2026-12-15 05:20:15 JST`)。アップロード完了 (05:19:05) から約 6 分 33 秒 |
 | 暗号申告 | ASC API PATCH (`builds/edba4c73-…`) | 05:25:43–05:25:44 | build 46 は `usesNonExemptEncryption` 未設定 (null) → PATCH で `false` を設定し、応答で `false` を確認 (`docs/operations.md` §1.0.1 手順 7) |
 | apply | ローカル `asc-submit run` (run `20261215-052551-3e91`、`dist/appstore/release-1.34.json`。`asc-submit validate` で `no issues found`) | 05:25:51–05:26:07 | version `1.34` 作成 (`095ed411-ae42-4908-9290-bac5b4eedf99`、`PREPARE_FOR_SUBMISSION`、createdDate `2026-12-14T12:25:52-08:00` = `2026-12-15 05:25:52 JST`) + build 46 割当 + メタデータ (What's New ja / 説明 / キーワード / サブタイトル / 審査メモ / phased release) 反映 |
 | submit | ローカル `asc-submit submit 6837503600 --version 1.34` | 05:26:11–05:26:25 | **提出成功 (1 回目で通過)** (`version 1.34 submitted for review`)。`reviewSubmission` `ff8042fd-a2ae-4eaf-aeb4-b03b830b6c31` (`IOS`) = `WAITING_FOR_REVIEW` (`submittedDate = 2026-12-14T20:26:23.168Z` = `2026-12-15 05:26:23.168 JST`)、item 1 件 = `READY_FOR_REVIEW`。サブスク (Premium Annual / Monthly) は IAP 変更なしのため提出対象外 |
@@ -33,7 +33,7 @@
 - **upload 経路**: 運用正本 (`docs/operations.md` §1) の正規経路は GitHub Actions (self-hosted m1 ランナー)。本版の実施指示 (m4 ローカル経路を第一候補とする) により、フォールバックの §1.0.1 Mac mini ローカル経路を実行し 1 回で成功した (切り替えは不要だった)。build 46 のコードはマージ後の `origin/main` (`12adb5d`) そのもの。`.env` の RevenueCat キーは設定済み (値は未記録)。前版 (v1.33) のように他プロセスの高負荷でアーカイブが停滞することは無く (開始時 load average 約 6、アーカイブ中のピーク約 71)、8 分で完了した。
 - **CI**: PR 向け GitHub Actions ワークフローは無し (App Store ワークフローのみ、self-hosted 専用・ホステッドへは切り替えない)。ローカル `npm run typecheck` / `npm run lint` / `npm run test` (91 件) PASS。`node_modules` が 12-01 以降更新されておらず `expo-notifications` などが欠けていて型チェックが通らなかったため、作業前に `npm ci` で整合させたうえで確認した (main と同じ 23 件の e2e 関連エラーは解消済み)。
 - **レビュー (自己点検)**: `ocr review --from origin/main --audience agent` を 2 回実行 (1 回目 2 件 → 対応: paywall の `from` 既定値を 1 箇所に集約、遷移元リテラルのガードテストを追加。2 回目 5 件 (medium) → うち型付き定数の利用は上記ガードテストで担保する判断、`source?: LessonStartSource` の型 import は `lessonResumeCore` を計測モジュール非依存に保つ設計を優先して見送り、正規表現の行折返しは誤検知方向 (落ちる) のため許容、として記録)。
-- What's New (1.34) = 「・アプリの改善につなげるための内部の計測を整備しました\n・レッスンや機能の内容に変更はありません」。
+- What's New (1.34) = 「・アプリの改善につなげるための内部の計測を整備しました / ・レッスンや機能の内容に変更はありません」。
 - spec: `dist/appstore/release-1.34.json` (version 1.34 / build 46 / `AFTER_APPROVAL` / `phasedRelease: false`)。
 - **KPI**: 識別可能になったイベントの取得率と判定で読める指標の数は、実施後最初の月次 (2026-12 月分 / 2027-01 月次) で読む。分母 100 未満の率は判定不可と明記し絶対数で読む。GA4 側のカスタム定義への `source` / `method` / `from` / `plan` の登録はオーナー作業 (`docs/metrics-map.md` §6)。
 
@@ -43,7 +43,7 @@
   - `app.app/Info.plist` `NSMicrophoneUsageDescription` = 「シャドーイング練習であなたの発音を録音し、この端末の中でお手本の音声と聞き比べるために使用します。録音した音声が外部に送信されることはありません。」— 確定文を維持 (本版は新規権限を要求しない)
   - `app.app/Info.plist` `NSLocalNetworkUsageDescription` = `"Expo Dev Launcher uses the local network to discover and connect to development servers running on your computer."` — expo-dev-client の既定文 (v1.1〜v1.33 と同一条件、審査通過実績ありの既知の例外)
   - 上記 2 件のみ。プラグイン初期文 (`Allow ... to access` / `access your` / `App needs` / `$(…)`) は **0 件**。同梱 Watch バンドルは `NS*UsageDescription` 0 件。スクリプト内のゲート (`[4/7]`) も PASS。
-- **Watch ターゲット (最終バイナリ)**: `app.app/Watch/watch.app/Info.plist` で version `1.34` / build `46`、同梱音声 `.m4a` **53 本** (前版と同一)。
+- **Watch ターゲット (最終バイナリ)**: `app.app/Watch/watch.app/Info.plist` で `CFBundleDisplayName = ミミトレ` / version `1.34` / build `46`、同梱音声 `.m4a` **53 本** (前版と同一)。
 - **Light/Dark (W7)・iPhone Duo・W8**: UI レイアウト・テーマ配色・画面構成・文言・設問の変更は無し (コード変更は計測パラメータとルートのクエリのみ)。本版では新規の撮影は行わず前版までの確認を踏襲した。**ゲート逸脱の記録: `docs/ui-design-rules.md` の W7 は提出前に全画面を両モードで撮影することを要求しており、本版は撮影をしていないため提出前ゲートとしては未達である** (v1.26〜v1.33 と同じ扱い、本セッションの判断)。オーナーが撮影を必要と判断した場合は提出後に補う。
 - **App Privacy・課金・法務申告**: 変更なし。新パラメータは既存の GA4 (Firebase Analytics) イベントに付くもので、新規の個人情報収集・外部送信先の追加は無い。
 
