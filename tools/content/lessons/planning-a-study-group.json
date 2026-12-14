@@ -95,26 +95,26 @@
     {
       "index": 5,
       "speaker": "female",
-      "text": "Nine is a bit early for me. Can we make it ten? In case the room is full, we can get a table on the second floor.",
+      "text": "Nine is a bit early for me. Can we make it ten? Let's get there early in case the good tables are taken. Then we can pick another spot.",
       "chunks": [
         "Nine is a bit early for me.",
         "Can we make it ten?",
-        "In case the room is full,",
-        "we can get a table on the second floor."
+        "Let's get there early in case the good tables are taken.",
+        "Then we can pick another spot."
       ],
-      "translationJa": "9 時は私には少し早いな。10 時にできる？部屋がいっぱいだった場合に備えて、2 階のテーブルを取れるから。",
+      "translationJa": "9 時は私には少し早いな。10 時にできる？いい席が取られてしまわないように早めに行こう。そうしたら別の場所を選べるから。",
       "linking": [
         {
-          "span": "In case",
+          "span": "in case",
           "type": "assimilation",
           "ipa": "/ɪŋ keɪs/",
-          "noteJa": "In の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「イン ケイス」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+          "noteJa": "in の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「イン ケイス」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
         },
         {
-          "span": "can get",
+          "span": "can pick",
           "type": "assimilation",
-          "ipa": "/kəŋ ɡɛt/",
-          "noteJa": "弱化した can の語尾の /n/ が次の軟口蓋音 /ɡ/ に合わせて /ŋ/ に変わり、「カン ゲット」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+          "ipa": "/kəm pɪk/",
+          "noteJa": "弱化した can (/kən/) の語尾の /n/ が次の /p/ (両唇音) に合わせて /m/ に変わり、「カン ピック」ではなく唇を閉じた「カムピック」のように聞こえます。"
         }
       ]
     },
@@ -154,7 +154,7 @@
           "span": "would be",
           "type": "assimilation",
           "ipa": "/wʊb bi/",
-          "noteJa": "would の語尾の /d/ が次の /b/ (両唇音) の影響で /b/ になり、「ウッドビー」ではなく「ウッビー」のように聞こえます。"
+          "noteJa": "would の語尾の /d/ が次の両唇音の影響で唇を閉じる /b/ に近づき、破裂せずに次へ移るため、「ウッドビー」ではなく「ウッビー」のように聞こえます。"
         }
       ]
     },
@@ -173,7 +173,7 @@
           "span": "good marker",
           "type": "assimilation",
           "ipa": "/ɡʊb ˈmɑrkər/",
-          "noteJa": "good の語尾の /d/ が次の /m/ (両唇音) に引きずられて /b/ に変わり、「グッドマーカー」ではなく「グッブマーカー」のように聞こえます。"
+          "noteJa": "good の語尾の /d/ が次の両唇音の影響で唇を閉じる /b/ に近づき、破裂せずに次へ移るため、「グッドマーカー」ではなく「グッマーカー」のように聞こえます。"
         }
       ]
     },
@@ -194,32 +194,33 @@
           "type": "linking",
           "ipa": "/kʌmz‿ʌp/",
           "noteJa": "comes の語尾の /z/ が次の up の母音につながって、「カムズ アップ」ではなく「カムザップ」のように一息で聞こえます。"
+        },
+        {
+          "span": "can move",
+          "type": "assimilation",
+          "ipa": "/kəm muːv/",
+          "noteJa": "弱化した can (/kən/) の語尾の /n/ が次の /m/ (両唇音) に合わせて /m/ に変わり、「カン ムーブ」ではなく「カムムーブ」のように唇を閉じて聞こえます。"
         }
       ]
     },
     {
       "index": 10,
       "speaker": "male",
-      "text": "Got it. I will call you by seven in case I cannot make it. Then we can pick another day when both of us are free.",
+      "text": "Got it. I will send a message by seven the night before if I cannot make it. Then we can pick another day when both of us are free.",
       "chunks": [
         "Got it.",
-        "I will call you by seven in case I cannot make it.",
+        "I will send a message by seven the night before",
+        "if I cannot make it.",
         "Then we can pick another day",
         "when both of us are free."
       ],
-      "translationJa": "わかった。もし行けなくなった場合に備えて 7 時までに電話するよ。そうしたら二人とも空いている別の日にしよう。",
+      "translationJa": "わかった。もし行けなくなったら、前日の 7 時までにメッセージを送るよ。そうしたら二人とも空いている別の日にしよう。",
       "linking": [
         {
-          "span": "cannot make",
+          "span": "can pick",
           "type": "assimilation",
-          "ipa": "/ˈkænɑp meɪk/",
-          "noteJa": "cannot の語尾の /t/ が次の /m/ (両唇音) に合わせて /p/ に変わり、「キャノット メイク」ではなく「キャノップ メイク」のように聞こえます。"
-        },
-        {
-          "span": "in case",
-          "type": "assimilation",
-          "ipa": "/ɪŋ keɪs/",
-          "noteJa": "in の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「イン ケイス」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+          "ipa": "/kəm pɪk/",
+          "noteJa": "弱化した can (/kən/) の語尾の /n/ が次の /p/ (両唇音) に合わせて /m/ に変わり、「カン ピック」ではなく唇を閉じた「カムピック」のように聞こえます。"
         }
       ]
     },

@@ -6,7 +6,7 @@
  "level": "intermediate",
  "category": "internet-provider",
  "audio": "audio.m4a",
- "durationSec": 63.813,
+ "durationSec": 64.394,
  "speakerNames": {
   "female": "Caller",
   "male": "Agent"
@@ -18,7 +18,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-14T05:38:33Z",
+ "generatedAtUtc": "2026-12-14T05:46:16Z",
  "sentences": [
   {
    "index": 0,
@@ -868,7 +868,7 @@
    "startSec": 40.116,
    "endSec": 44.433,
    "text": "No, that is fine. I will ask a technician to visit you tomorrow morning.",
-   "translationJa": "いえ、そのまま結構です。明日の朝、技術者がご自宅を訪問するよう手配します。",
+   "translationJa": "いえ、その必要はありません。明日の朝、技術者がご自宅を訪問するよう手配します。",
    "chunks": [
     {
      "text": "No, that is fine.",
@@ -1071,111 +1071,116 @@
    "index": 9,
    "speaker": "male",
    "startSec": 49.564,
-   "endSec": 53.994,
-   "text": "He can come by any time between eight and ten. You do not need to wait all day.",
-   "translationJa": "8 時から 10 時の間ならいつでも来られます。一日中待つ必要はありませんよ。",
+   "endSec": 54.575,
+   "text": "The technician can come by any time between eight and ten. You do not need to wait all day.",
+   "translationJa": "8 時から 10 時の間ならいつでも技術者が伺えます。一日中待つ必要はありませんよ。",
    "chunks": [
     {
-     "text": "He can come by any time between eight and ten.",
+     "text": "The technician can come by any time between eight and ten.",
      "startSec": 49.564,
-     "endSec": 51.624
+     "endSec": 52.184
     },
     {
      "text": "You do not need to wait all day.",
-     "startSec": 52.004,
-     "endSec": 53.444
+     "startSec": 52.624,
+     "endSec": 54.024
     }
    ],
    "words": [
     {
-     "text": "He",
+     "text": "The",
      "startSec": 49.564,
      "endSec": 49.664
     },
     {
-     "text": "can",
+     "text": "technician",
      "startSec": 49.664,
-     "endSec": 49.784
+     "endSec": 50.004
+    },
+    {
+     "text": "can",
+     "startSec": 50.004,
+     "endSec": 50.344
     },
     {
      "text": "come",
-     "startSec": 49.784,
-     "endSec": 49.964
+     "startSec": 50.344,
+     "endSec": 50.544
     },
     {
      "text": "by",
-     "startSec": 49.964,
-     "endSec": 50.124
+     "startSec": 50.544,
+     "endSec": 50.704
     },
     {
      "text": "any",
-     "startSec": 50.124,
-     "endSec": 50.304
-    },
-    {
-     "text": "time",
-     "startSec": 50.304,
-     "endSec": 50.644
-    },
-    {
-     "text": "between",
-     "startSec": 50.644,
+     "startSec": 50.704,
      "endSec": 50.884
     },
     {
-     "text": "eight",
+     "text": "time",
      "startSec": 50.884,
-     "endSec": 51.164
+     "endSec": 51.224
+    },
+    {
+     "text": "between",
+     "startSec": 51.224,
+     "endSec": 51.504
+    },
+    {
+     "text": "eight",
+     "startSec": 51.504,
+     "endSec": 51.764
     },
     {
      "text": "and",
-     "startSec": 51.164,
-     "endSec": 51.344
+     "startSec": 51.764,
+     "endSec": 51.924
     },
     {
      "text": "ten.",
-     "startSec": 51.344,
-     "endSec": 51.624
+     "startSec": 51.924,
+     "endSec": 52.184
     },
     {
      "text": "You",
-     "startSec": 52.004,
-     "endSec": 52.204
+     "startSec": 52.624,
+     "endSec": 52.784
     },
     {
      "text": "do",
-     "startSec": 52.204,
-     "endSec": 52.324
+     "startSec": 52.784,
+     "endSec": 52.904
     },
     {
      "text": "not",
-     "startSec": 52.324,
-     "endSec": 52.484
+     "startSec": 52.904,
+     "endSec": 53.064
     },
     {
      "text": "need",
-     "startSec": 52.484,
-     "endSec": 52.664
+     "startSec": 53.064,
+     "endSec": 53.244
     },
     {
      "text": "to",
-     "startSec": 52.664,
-     "endSec": 52.824
+     "startSec": 53.244,
+     "endSec": 53.404
     },
     {
      "text": "wait",
-     "startSec": 52.824,
-     "endSec": 52.984
+     "startSec": 53.404,
+     "endSec": 53.564
     },
     {
      "text": "all",
-     "startSec": 52.984,
-     "endSec": 53.184
+     "startSec": 53.564,
+     "endSec": 53.764
     },
     {
      "text": "day.",
-     "startSec": 53.184,
-     "endSec": 53.444
+     "startSec": 53.764,
+     "endSec": 54.024
     }
    ],
    "linking": [
@@ -1196,92 +1201,92 @@
   {
    "index": 10,
    "speaker": "female",
-   "startSec": 54.494,
-   "endSec": 59.149,
+   "startSec": 55.075,
+   "endSec": 59.73,
    "text": "That works for me, and thank you for going through every step so patiently.",
    "translationJa": "それなら大丈夫です。一つ一つの手順を根気よく確認してくれてありがとうございます。",
    "chunks": [
     {
      "text": "That works for me,",
-     "startSec": 54.494,
-     "endSec": 55.374
+     "startSec": 55.075,
+     "endSec": 55.955
     },
     {
      "text": "and thank you for going through every step so patiently.",
-     "startSec": 55.614,
-     "endSec": 58.034
+     "startSec": 56.195,
+     "endSec": 58.615
     }
    ],
    "words": [
     {
      "text": "That",
-     "startSec": 54.494,
-     "endSec": 54.674
+     "startSec": 55.075,
+     "endSec": 55.255
     },
     {
      "text": "works",
-     "startSec": 54.674,
-     "endSec": 54.854
+     "startSec": 55.255,
+     "endSec": 55.435
     },
     {
      "text": "for",
-     "startSec": 54.854,
-     "endSec": 55.134
+     "startSec": 55.435,
+     "endSec": 55.715
     },
     {
      "text": "me,",
-     "startSec": 55.134,
-     "endSec": 55.374
+     "startSec": 55.715,
+     "endSec": 55.955
     },
     {
      "text": "and",
-     "startSec": 55.614,
-     "endSec": 55.754
+     "startSec": 56.195,
+     "endSec": 56.335
     },
     {
      "text": "thank",
-     "startSec": 55.754,
-     "endSec": 55.954
+     "startSec": 56.335,
+     "endSec": 56.535
     },
     {
      "text": "you",
-     "startSec": 55.954,
-     "endSec": 56.174
+     "startSec": 56.535,
+     "endSec": 56.755
     },
     {
      "text": "for",
-     "startSec": 56.174,
-     "endSec": 56.294
+     "startSec": 56.755,
+     "endSec": 56.875
     },
     {
      "text": "going",
-     "startSec": 56.294,
-     "endSec": 56.494
+     "startSec": 56.875,
+     "endSec": 57.075
     },
     {
      "text": "through",
-     "startSec": 56.494,
-     "endSec": 56.734
+     "startSec": 57.075,
+     "endSec": 57.315
     },
     {
      "text": "every",
-     "startSec": 56.734,
-     "endSec": 57.014
+     "startSec": 57.315,
+     "endSec": 57.595
     },
     {
      "text": "step",
-     "startSec": 57.014,
-     "endSec": 57.374
+     "startSec": 57.595,
+     "endSec": 57.955
     },
     {
      "text": "so",
-     "startSec": 57.374,
-     "endSec": 57.654
+     "startSec": 57.955,
+     "endSec": 58.235
     },
     {
      "text": "patiently.",
-     "startSec": 57.654,
-     "endSec": 58.034
+     "startSec": 58.235,
+     "endSec": 58.615
     }
    ],
    "linking": [
@@ -1302,97 +1307,97 @@
   {
    "index": 11,
    "speaker": "male",
-   "startSec": 59.649,
-   "endSec": 63.813,
+   "startSec": 60.23,
+   "endSec": 64.394,
    "text": "You are welcome, and please call us again if you have any other questions.",
    "translationJa": "どういたしまして。ほかにもご不明な点があれば、いつでもまたお電話ください。",
    "chunks": [
     {
      "text": "You are welcome,",
-     "startSec": 59.649,
-     "endSec": 60.209
+     "startSec": 60.23,
+     "endSec": 60.79
     },
     {
      "text": "and please call us again",
-     "startSec": 60.509,
-     "endSec": 61.549
+     "startSec": 61.09,
+     "endSec": 62.13
     },
     {
      "text": "if you have any other questions.",
-     "startSec": 61.549,
-     "endSec": 62.709
+     "startSec": 62.13,
+     "endSec": 63.29
     }
    ],
    "words": [
     {
      "text": "You",
-     "startSec": 59.649,
-     "endSec": 59.769
+     "startSec": 60.23,
+     "endSec": 60.35
     },
     {
      "text": "are",
-     "startSec": 59.769,
-     "endSec": 59.849
+     "startSec": 60.35,
+     "endSec": 60.43
     },
     {
      "text": "welcome,",
-     "startSec": 59.849,
-     "endSec": 60.209
+     "startSec": 60.43,
+     "endSec": 60.79
     },
     {
      "text": "and",
-     "startSec": 60.509,
-     "endSec": 60.609
+     "startSec": 61.09,
+     "endSec": 61.19
     },
     {
      "text": "please",
-     "startSec": 60.609,
-     "endSec": 60.809
+     "startSec": 61.19,
+     "endSec": 61.39
     },
     {
      "text": "call",
-     "startSec": 60.809,
-     "endSec": 61.069
+     "startSec": 61.39,
+     "endSec": 61.65
     },
     {
      "text": "us",
-     "startSec": 61.069,
-     "endSec": 61.269
+     "startSec": 61.65,
+     "endSec": 61.85
     },
     {
      "text": "again",
-     "startSec": 61.269,
-     "endSec": 61.549
+     "startSec": 61.85,
+     "endSec": 62.13
     },
     {
      "text": "if",
-     "startSec": 61.549,
-     "endSec": 61.769
+     "startSec": 62.13,
+     "endSec": 62.35
     },
     {
      "text": "you",
-     "startSec": 61.769,
-     "endSec": 61.889
+     "startSec": 62.35,
+     "endSec": 62.47
     },
     {
      "text": "have",
-     "startSec": 61.889,
-     "endSec": 62.029
+     "startSec": 62.47,
+     "endSec": 62.61
     },
     {
      "text": "any",
-     "startSec": 62.029,
-     "endSec": 62.149
+     "startSec": 62.61,
+     "endSec": 62.73
     },
     {
      "text": "other",
-     "startSec": 62.149,
-     "endSec": 62.389
+     "startSec": 62.73,
+     "endSec": 62.97
     },
     {
      "text": "questions.",
-     "startSec": 62.389,
-     "endSec": 62.709
+     "startSec": 62.97,
+     "endSec": 63.29
     }
    ],
    "linking": [

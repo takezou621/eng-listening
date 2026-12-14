@@ -6,7 +6,7 @@
  "level": "intermediate",
  "category": "animal-shelter",
  "audio": "audio.m4a",
- "durationSec": 66.276,
+ "durationSec": 67.063,
  "speakerNames": {
   "narrator": "Narrator"
  },
@@ -17,7 +17,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-14T05:31:03Z",
+ "generatedAtUtc": "2026-12-14T05:46:03Z",
  "sentences": [
   {
    "index": 0,
@@ -203,7 +203,7 @@
      "span": "had made",
      "type": "assimilation",
      "ipa": "/həb meɪd/",
-     "noteJa": "had の語尾の /d/ が次の両唇音 /m/ の影響で /b/ に変わり、「ハッドメイド」ではなく「ハッブメイド」のように聞こえます。"
+     "noteJa": "弱化した had (/həd/) の語尾の /d/ が次の両唇音の影響で唇を閉じる /b/ に近づき、破裂せずに次へ移るため、「ハッドメイド」ではなく「ハッメイド」のように短く聞こえます。"
     }
    ]
   },
@@ -491,19 +491,19 @@
    "index": 5,
    "speaker": "narrator",
    "startSec": 24.156,
-   "endSec": 29.355,
-   "text": "After that, we put more fresh water in every cage before we take them outside.",
-   "translationJa": "そのあと、犬たちを外に連れ出す前に、すべてのケージに新鮮な水を足して回ります。",
+   "endSec": 29.6,
+   "text": "After that, we put more fresh water in every bowl before we take the dogs outside.",
+   "translationJa": "そのあと、犬たちを外に連れ出す前に、すべての水入れに新鮮な水を足して回ります。",
    "chunks": [
     {
-     "text": "After that, we put more fresh water in every cage",
+     "text": "After that, we put more fresh water in every bowl",
      "startSec": 24.156,
-     "endSec": 26.936
+     "endSec": 26.896
     },
     {
-     "text": "before we take them outside.",
-     "startSec": 26.936,
-     "endSec": 28.436
+     "text": "before we take the dogs outside.",
+     "startSec": 26.896,
+     "endSec": 28.656
     }
    ],
    "words": [
@@ -515,7 +515,7 @@
     {
      "text": "that,",
      "startSec": 24.396,
-     "endSec": 24.676
+     "endSec": 24.696
     },
     {
      "text": "we",
@@ -535,11 +535,11 @@
     {
      "text": "fresh",
      "startSec": 25.476,
-     "endSec": 25.816
+     "endSec": 25.836
     },
     {
      "text": "water",
-     "startSec": 25.816,
+     "startSec": 25.836,
      "endSec": 26.116
     },
     {
@@ -553,34 +553,39 @@
      "endSec": 26.616
     },
     {
-     "text": "cage",
+     "text": "bowl",
      "startSec": 26.616,
-     "endSec": 26.936
+     "endSec": 26.896
     },
     {
      "text": "before",
-     "startSec": 26.936,
-     "endSec": 27.336
+     "startSec": 26.896,
+     "endSec": 27.296
     },
     {
      "text": "we",
-     "startSec": 27.336,
-     "endSec": 27.636
+     "startSec": 27.296,
+     "endSec": 27.556
     },
     {
      "text": "take",
-     "startSec": 27.636,
-     "endSec": 27.836
+     "startSec": 27.556,
+     "endSec": 27.756
     },
     {
-     "text": "them",
-     "startSec": 27.836,
-     "endSec": 28.036
+     "text": "the",
+     "startSec": 27.756,
+     "endSec": 27.916
+    },
+    {
+     "text": "dogs",
+     "startSec": 27.916,
+     "endSec": 28.156
     },
     {
      "text": "outside.",
-     "startSec": 28.036,
-     "endSec": 28.436
+     "startSec": 28.156,
+     "endSec": 28.656
     }
    ],
    "linking": [
@@ -588,104 +593,104 @@
      "span": "put more",
      "type": "assimilation",
      "ipa": "/pʊp mɔr/",
-     "noteJa": "put の語尾の /t/ が次の両唇音 /m/ の影響で /p/ に変わり、「プットモア」ではなく「プップモア」のように聞こえます。"
+     "noteJa": "put の語尾の /t/ が次の両唇音の影響で唇を閉じる /p/ に近づき、破裂せずに次へ移るため、「プットモア」ではなく「プッモア」のように聞こえます。"
     }
    ]
   },
   {
    "index": 6,
    "speaker": "narrator",
-   "startSec": 29.855,
-   "endSec": 34.041,
+   "startSec": 30.1,
+   "endSec": 34.286,
    "text": "Then I take the dogs out for a walk in the park behind the shelter.",
    "translationJa": "それから犬たちを施設の裏の公園へ散歩に連れて行きます。",
    "chunks": [
     {
      "text": "Then I take the dogs out for a walk",
-     "startSec": 29.855,
-     "endSec": 31.655
+     "startSec": 30.1,
+     "endSec": 31.9
     },
     {
      "text": "in the park behind the shelter.",
-     "startSec": 31.655,
-     "endSec": 33.075
+     "startSec": 31.9,
+     "endSec": 33.32
     }
    ],
    "words": [
     {
      "text": "Then",
-     "startSec": 29.855,
-     "endSec": 30.015
+     "startSec": 30.1,
+     "endSec": 30.26
     },
     {
      "text": "I",
-     "startSec": 30.015,
-     "endSec": 30.155
+     "startSec": 30.26,
+     "endSec": 30.4
     },
     {
      "text": "take",
-     "startSec": 30.155,
-     "endSec": 30.395
+     "startSec": 30.4,
+     "endSec": 30.64
     },
     {
      "text": "the",
-     "startSec": 30.395,
-     "endSec": 30.555
+     "startSec": 30.64,
+     "endSec": 30.8
     },
     {
      "text": "dogs",
-     "startSec": 30.555,
-     "endSec": 30.795
+     "startSec": 30.8,
+     "endSec": 31.04
     },
     {
      "text": "out",
-     "startSec": 30.795,
-     "endSec": 31.095
+     "startSec": 31.04,
+     "endSec": 31.34
     },
     {
      "text": "for",
-     "startSec": 31.095,
-     "endSec": 31.335
+     "startSec": 31.34,
+     "endSec": 31.58
     },
     {
      "text": "a",
-     "startSec": 31.335,
-     "endSec": 31.435
+     "startSec": 31.58,
+     "endSec": 31.68
     },
     {
      "text": "walk",
-     "startSec": 31.435,
-     "endSec": 31.655
+     "startSec": 31.68,
+     "endSec": 31.9
     },
     {
      "text": "in",
-     "startSec": 31.655,
-     "endSec": 31.835
+     "startSec": 31.9,
+     "endSec": 32.08
     },
     {
      "text": "the",
-     "startSec": 31.835,
-     "endSec": 31.915
+     "startSec": 32.08,
+     "endSec": 32.16
     },
     {
      "text": "park",
-     "startSec": 31.915,
-     "endSec": 32.175
+     "startSec": 32.16,
+     "endSec": 32.42
     },
     {
      "text": "behind",
-     "startSec": 32.175,
-     "endSec": 32.575
+     "startSec": 32.42,
+     "endSec": 32.82
     },
     {
      "text": "the",
-     "startSec": 32.575,
-     "endSec": 32.815
+     "startSec": 32.82,
+     "endSec": 33.06
     },
     {
      "text": "shelter.",
-     "startSec": 32.815,
-     "endSec": 33.075
+     "startSec": 33.06,
+     "endSec": 33.32
     }
    ],
    "linking": [
@@ -700,92 +705,97 @@
   {
    "index": 7,
    "speaker": "narrator",
-   "startSec": 34.541,
-   "endSec": 38.709,
-   "text": "Walking ten minutes with a happy dog is the best part of my day.",
+   "startSec": 34.786,
+   "endSec": 39.101,
+   "text": "Walking for ten minutes with a happy dog is the best part of my day.",
    "translationJa": "元気な犬と 10 分散歩するのは、一日で一番いい時間です。",
    "chunks": [
     {
-     "text": "Walking ten minutes with a happy dog",
-     "startSec": 34.541,
-     "endSec": 36.401
+     "text": "Walking for ten minutes with a happy dog",
+     "startSec": 34.786,
+     "endSec": 36.806
     },
     {
      "text": "is the best part of my day.",
-     "startSec": 36.401,
-     "endSec": 37.841
+     "startSec": 36.806,
+     "endSec": 38.246
     }
    ],
    "words": [
     {
      "text": "Walking",
-     "startSec": 34.541,
-     "endSec": 34.841
+     "startSec": 34.786,
+     "endSec": 35.026
+    },
+    {
+     "text": "for",
+     "startSec": 35.026,
+     "endSec": 35.306
     },
     {
      "text": "ten",
-     "startSec": 34.841,
-     "endSec": 35.141
+     "startSec": 35.306,
+     "endSec": 35.566
     },
     {
      "text": "minutes",
-     "startSec": 35.141,
-     "endSec": 35.441
+     "startSec": 35.566,
+     "endSec": 35.866
     },
     {
      "text": "with",
-     "startSec": 35.441,
-     "endSec": 35.701
+     "startSec": 35.866,
+     "endSec": 36.126
     },
     {
      "text": "a",
-     "startSec": 35.701,
-     "endSec": 35.781
+     "startSec": 36.126,
+     "endSec": 36.206
     },
     {
      "text": "happy",
-     "startSec": 35.781,
-     "endSec": 36.001
+     "startSec": 36.206,
+     "endSec": 36.446
     },
     {
      "text": "dog",
-     "startSec": 36.001,
-     "endSec": 36.401
+     "startSec": 36.446,
+     "endSec": 36.806
     },
     {
      "text": "is",
-     "startSec": 36.401,
-     "endSec": 36.661
+     "startSec": 36.806,
+     "endSec": 37.066
     },
     {
      "text": "the",
-     "startSec": 36.661,
-     "endSec": 36.801
+     "startSec": 37.066,
+     "endSec": 37.206
     },
     {
      "text": "best",
-     "startSec": 36.801,
-     "endSec": 37.041
+     "startSec": 37.206,
+     "endSec": 37.446
     },
     {
      "text": "part",
-     "startSec": 37.041,
-     "endSec": 37.341
+     "startSec": 37.446,
+     "endSec": 37.746
     },
     {
      "text": "of",
-     "startSec": 37.341,
-     "endSec": 37.481
+     "startSec": 37.746,
+     "endSec": 37.866
     },
     {
      "text": "my",
-     "startSec": 37.481,
-     "endSec": 37.621
+     "startSec": 37.866,
+     "endSec": 38.006
     },
     {
      "text": "day.",
-     "startSec": 37.621,
-     "endSec": 37.841
+     "startSec": 38.006,
+     "endSec": 38.246
     }
    ],
    "linking": [
@@ -806,97 +816,97 @@
   {
    "index": 8,
    "speaker": "narrator",
-   "startSec": 39.209,
-   "endSec": 43.425,
+   "startSec": 39.601,
+   "endSec": 43.817,
    "text": "At noon I take pictures of the new dogs to help them find a home.",
    "translationJa": "正午には、里親が見つかるように、新しく来た犬の写真を撮ります。",
    "chunks": [
     {
      "text": "At noon I take pictures of the new dogs",
-     "startSec": 39.209,
-     "endSec": 41.249
+     "startSec": 39.601,
+     "endSec": 41.641
     },
     {
      "text": "to help them find a home.",
-     "startSec": 41.249,
-     "endSec": 42.589
+     "startSec": 41.641,
+     "endSec": 42.981
     }
    ],
    "words": [
     {
      "text": "At",
-     "startSec": 39.209,
-     "endSec": 39.329
+     "startSec": 39.601,
+     "endSec": 39.721
     },
     {
      "text": "noon",
-     "startSec": 39.329,
-     "endSec": 39.549
+     "startSec": 39.721,
+     "endSec": 39.941
     },
     {
      "text": "I",
-     "startSec": 39.549,
-     "endSec": 39.869
+     "startSec": 39.941,
+     "endSec": 40.261
     },
     {
      "text": "take",
-     "startSec": 39.869,
-     "endSec": 40.069
+     "startSec": 40.261,
+     "endSec": 40.461
     },
     {
      "text": "pictures",
-     "startSec": 40.069,
-     "endSec": 40.449
+     "startSec": 40.461,
+     "endSec": 40.841
     },
     {
      "text": "of",
-     "startSec": 40.449,
-     "endSec": 40.689
+     "startSec": 40.841,
+     "endSec": 41.081
     },
     {
      "text": "the",
-     "startSec": 40.689,
-     "endSec": 40.789
+     "startSec": 41.081,
+     "endSec": 41.181
     },
     {
      "text": "new",
-     "startSec": 40.789,
-     "endSec": 40.929
+     "startSec": 41.181,
+     "endSec": 41.321
     },
     {
      "text": "dogs",
-     "startSec": 40.929,
-     "endSec": 41.249
+     "startSec": 41.321,
+     "endSec": 41.641
     },
     {
      "text": "to",
-     "startSec": 41.249,
-     "endSec": 41.609
+     "startSec": 41.641,
+     "endSec": 42.001
     },
     {
      "text": "help",
-     "startSec": 41.609,
-     "endSec": 41.769
+     "startSec": 42.001,
+     "endSec": 42.161
     },
     {
      "text": "them",
-     "startSec": 41.769,
-     "endSec": 41.969
+     "startSec": 42.161,
+     "endSec": 42.361
     },
     {
      "text": "find",
-     "startSec": 41.969,
-     "endSec": 42.209
+     "startSec": 42.361,
+     "endSec": 42.601
     },
     {
      "text": "a",
-     "startSec": 42.209,
-     "endSec": 42.349
+     "startSec": 42.601,
+     "endSec": 42.741
     },
     {
      "text": "home.",
-     "startSec": 42.349,
-     "endSec": 42.589
+     "startSec": 42.741,
+     "endSec": 42.981
     }
    ],
    "linking": [
@@ -911,92 +921,92 @@
   {
    "index": 9,
    "speaker": "narrator",
-   "startSec": 43.925,
-   "endSec": 48.645,
+   "startSec": 44.317,
+   "endSec": 49.038,
    "text": "Good pictures matter, because a shy dog can look friendly in the right light.",
    "translationJa": "いい写真は大切です。おく病な犬でも、光の当て方次第で人懐こく見えるからです。",
    "chunks": [
     {
      "text": "Good pictures matter,",
-     "startSec": 43.925,
-     "endSec": 44.945
+     "startSec": 44.317,
+     "endSec": 45.337
     },
     {
      "text": "because a shy dog can look friendly in the right light.",
-     "startSec": 44.945,
-     "endSec": 47.745
+     "startSec": 45.337,
+     "endSec": 48.137
     }
    ],
    "words": [
     {
      "text": "Good",
-     "startSec": 43.925,
-     "endSec": 44.125
+     "startSec": 44.317,
+     "endSec": 44.517
     },
     {
      "text": "pictures",
-     "startSec": 44.125,
-     "endSec": 44.425
+     "startSec": 44.517,
+     "endSec": 44.817
     },
     {
      "text": "matter,",
-     "startSec": 44.425,
-     "endSec": 44.945
+     "startSec": 44.817,
+     "endSec": 45.337
     },
     {
      "text": "because",
-     "startSec": 44.945,
-     "endSec": 45.325
+     "startSec": 45.337,
+     "endSec": 45.717
     },
     {
      "text": "a",
-     "startSec": 45.325,
-     "endSec": 45.525
+     "startSec": 45.717,
+     "endSec": 45.917
     },
     {
      "text": "shy",
-     "startSec": 45.525,
-     "endSec": 45.725
+     "startSec": 45.917,
+     "endSec": 46.117
     },
     {
      "text": "dog",
-     "startSec": 45.725,
-     "endSec": 46.105
+     "startSec": 46.117,
+     "endSec": 46.497
     },
     {
      "text": "can",
-     "startSec": 46.105,
-     "endSec": 46.405
+     "startSec": 46.497,
+     "endSec": 46.797
     },
     {
      "text": "look",
-     "startSec": 46.405,
-     "endSec": 46.565
+     "startSec": 46.797,
+     "endSec": 46.957
     },
     {
      "text": "friendly",
-     "startSec": 46.565,
-     "endSec": 46.885
+     "startSec": 46.957,
+     "endSec": 47.277
     },
     {
      "text": "in",
-     "startSec": 46.885,
-     "endSec": 47.205
+     "startSec": 47.277,
+     "endSec": 47.597
     },
     {
      "text": "the",
-     "startSec": 47.205,
-     "endSec": 47.285
+     "startSec": 47.597,
+     "endSec": 47.677
     },
     {
      "text": "right",
-     "startSec": 47.285,
-     "endSec": 47.465
+     "startSec": 47.677,
+     "endSec": 47.857
     },
     {
      "text": "light.",
-     "startSec": 47.465,
-     "endSec": 47.745
+     "startSec": 47.857,
+     "endSec": 48.137
     }
    ],
    "linking": [
@@ -1004,7 +1014,7 @@
      "span": "Good pictures",
      "type": "assimilation",
      "ipa": "/ɡʊb ˈpɪktʃərz/",
-     "noteJa": "Good の語尾の /d/ が次の両唇音 /p/ の影響で /b/ になり、「グッドピクチャーズ」ではなく「グッブピクチャーズ」のように聞こえます。"
+     "noteJa": "Good の語尾の /d/ が次の両唇音の影響で唇を閉じる /b/ に近づき、破裂せずに次へ移るため、「グッドピクチャーズ」ではなく「グッピクチャーズ」のように聞こえます。"
     },
     {
      "span": "can look",
@@ -1017,87 +1027,87 @@
   {
    "index": 10,
    "speaker": "narrator",
-   "startSec": 49.145,
-   "endSec": 53.371,
+   "startSec": 49.538,
+   "endSec": 53.763,
    "text": "Last month a family saw my photo of an old dog named Bear.",
    "translationJa": "先月、ある家族が、私が撮ったベアという名の老犬の写真を見てくれました。",
    "chunks": [
     {
      "text": "Last month a family saw my photo",
-     "startSec": 49.145,
-     "endSec": 50.965
+     "startSec": 49.538,
+     "endSec": 51.358
     },
     {
      "text": "of an old dog named Bear.",
-     "startSec": 50.965,
-     "endSec": 52.445
+     "startSec": 51.358,
+     "endSec": 52.838
     }
    ],
    "words": [
     {
      "text": "Last",
-     "startSec": 49.145,
-     "endSec": 49.365
+     "startSec": 49.538,
+     "endSec": 49.758
     },
     {
      "text": "month",
-     "startSec": 49.365,
-     "endSec": 49.645
+     "startSec": 49.758,
+     "endSec": 50.038
     },
     {
      "text": "a",
-     "startSec": 49.645,
-     "endSec": 49.845
+     "startSec": 50.038,
+     "endSec": 50.238
     },
     {
      "text": "family",
-     "startSec": 49.845,
-     "endSec": 50.105
+     "startSec": 50.238,
+     "endSec": 50.498
     },
     {
      "text": "saw",
-     "startSec": 50.105,
-     "endSec": 50.505
+     "startSec": 50.498,
+     "endSec": 50.898
     },
     {
      "text": "my",
-     "startSec": 50.505,
-     "endSec": 50.685
+     "startSec": 50.898,
+     "endSec": 51.078
     },
     {
      "text": "photo",
-     "startSec": 50.685,
-     "endSec": 50.965
+     "startSec": 51.078,
+     "endSec": 51.358
     },
     {
      "text": "of",
-     "startSec": 50.965,
-     "endSec": 51.225
+     "startSec": 51.358,
+     "endSec": 51.618
     },
     {
      "text": "an",
-     "startSec": 51.225,
-     "endSec": 51.325
+     "startSec": 51.618,
+     "endSec": 51.718
     },
     {
      "text": "old",
-     "startSec": 51.325,
-     "endSec": 51.465
+     "startSec": 51.718,
+     "endSec": 51.858
     },
     {
      "text": "dog",
-     "startSec": 51.465,
-     "endSec": 51.765
+     "startSec": 51.858,
+     "endSec": 52.158
     },
     {
      "text": "named",
-     "startSec": 51.765,
-     "endSec": 52.125
+     "startSec": 52.158,
+     "endSec": 52.518
     },
     {
      "text": "Bear.",
-     "startSec": 52.125,
-     "endSec": 52.445
+     "startSec": 52.518,
+     "endSec": 52.838
     }
    ],
    "linking": []
@@ -1105,87 +1115,97 @@
   {
    "index": 11,
    "speaker": "narrator",
-   "startSec": 53.871,
-   "endSec": 57.616,
-   "text": "They came on Monday and took him home with a new green bed.",
-   "translationJa": "家族は月曜日に来て、新しい緑のベッドと一緒に彼を家に連れて帰りました。",
+   "startSec": 54.263,
+   "endSec": 58.404,
+   "text": "I heard they came on Monday and took him home with a new green bed.",
+   "translationJa": "家族は月曜日に来て、新しい緑のベッドと一緒に彼を家に連れて帰ったと聞きました。",
    "chunks": [
     {
-     "text": "They came on Monday",
-     "startSec": 53.871,
-     "endSec": 54.731
+     "text": "I heard they came on Monday",
+     "startSec": 54.263,
+     "endSec": 55.503
     },
     {
      "text": "and took him home with a new green bed.",
-     "startSec": 54.731,
-     "endSec": 56.751
+     "startSec": 55.503,
+     "endSec": 57.523
     }
    ],
    "words": [
     {
-     "text": "They",
-     "startSec": 53.871,
-     "endSec": 53.991
+     "text": "I",
+     "startSec": 54.263,
+     "endSec": 54.343
+    },
+    {
+     "text": "heard",
+     "startSec": 54.343,
+     "endSec": 54.583
+    },
+    {
+     "text": "they",
+     "startSec": 54.583,
+     "endSec": 54.783
     },
     {
      "text": "came",
-     "startSec": 53.991,
-     "endSec": 54.211
+     "startSec": 54.783,
+     "endSec": 54.983
     },
     {
      "text": "on",
-     "startSec": 54.211,
-     "endSec": 54.431
+     "startSec": 54.983,
+     "endSec": 55.203
     },
     {
      "text": "Monday",
-     "startSec": 54.431,
-     "endSec": 54.731
+     "startSec": 55.203,
+     "endSec": 55.503
     },
     {
      "text": "and",
-     "startSec": 54.731,
-     "endSec": 55.131
+     "startSec": 55.503,
+     "endSec": 55.903
     },
     {
      "text": "took",
-     "startSec": 55.131,
-     "endSec": 55.291
+     "startSec": 55.903,
+     "endSec": 56.063
     },
     {
      "text": "him",
-     "startSec": 55.291,
-     "endSec": 55.471
+     "startSec": 56.063,
+     "endSec": 56.243
     },
     {
      "text": "home",
-     "startSec": 55.471,
-     "endSec": 55.671
+     "startSec": 56.243,
+     "endSec": 56.483
     },
     {
      "text": "with",
-     "startSec": 55.671,
-     "endSec": 55.951
+     "startSec": 56.483,
+     "endSec": 56.723
     },
     {
      "text": "a",
-     "startSec": 55.951,
-     "endSec": 56.051
+     "startSec": 56.723,
+     "endSec": 56.803
     },
     {
      "text": "new",
-     "startSec": 56.051,
-     "endSec": 56.191
+     "startSec": 56.803,
+     "endSec": 56.983
     },
     {
      "text": "green",
-     "startSec": 56.191,
-     "endSec": 56.431
+     "startSec": 56.983,
+     "endSec": 57.223
     },
     {
      "text": "bed.",
-     "startSec": 56.431,
-     "endSec": 56.751
+     "startSec": 57.223,
+     "endSec": 57.523
     }
    ],
    "linking": [
@@ -1200,72 +1220,72 @@
   {
    "index": 12,
    "speaker": "narrator",
-   "startSec": 58.116,
-   "endSec": 61.408,
+   "startSec": 58.904,
+   "endSec": 62.195,
    "text": "I actually cried a little, but they were happy tears.",
    "translationJa": "思わず少し泣いてしまいましたが、嬉しい涙でした。",
    "chunks": [
     {
      "text": "I actually cried a little,",
-     "startSec": 58.116,
-     "endSec": 59.396
+     "startSec": 58.904,
+     "endSec": 60.184
     },
     {
      "text": "but they were happy tears.",
-     "startSec": 59.696,
-     "endSec": 60.696
+     "startSec": 60.184,
+     "endSec": 61.484
     }
    ],
    "words": [
     {
      "text": "I",
-     "startSec": 58.116,
-     "endSec": 58.196
+     "startSec": 58.904,
+     "endSec": 58.984
     },
     {
      "text": "actually",
-     "startSec": 58.196,
-     "endSec": 58.476
+     "startSec": 58.984,
+     "endSec": 59.264
     },
     {
      "text": "cried",
-     "startSec": 58.476,
-     "endSec": 58.916
+     "startSec": 59.264,
+     "endSec": 59.704
     },
     {
      "text": "a",
-     "startSec": 58.916,
-     "endSec": 59.156
+     "startSec": 59.704,
+     "endSec": 59.944
     },
     {
      "text": "little,",
-     "startSec": 59.156,
-     "endSec": 59.396
+     "startSec": 59.944,
+     "endSec": 60.184
     },
     {
      "text": "but",
-     "startSec": 59.696,
-     "endSec": 59.776
+     "startSec": 60.184,
+     "endSec": 60.564
     },
     {
      "text": "they",
-     "startSec": 59.776,
-     "endSec": 59.896
+     "startSec": 60.564,
+     "endSec": 60.684
     },
     {
      "text": "were",
-     "startSec": 59.896,
-     "endSec": 60.056
+     "startSec": 60.684,
+     "endSec": 60.844
     },
     {
      "text": "happy",
-     "startSec": 60.056,
-     "endSec": 60.316
+     "startSec": 60.844,
+     "endSec": 61.104
     },
     {
      "text": "tears.",
-     "startSec": 60.316,
-     "endSec": 60.696
+     "startSec": 61.104,
+     "endSec": 61.484
     }
    ],
    "linking": []
@@ -1273,97 +1293,97 @@
   {
    "index": 13,
    "speaker": "narrator",
-   "startSec": 61.908,
-   "endSec": 66.276,
+   "startSec": 62.695,
+   "endSec": 67.063,
    "text": "That is why I go back every Saturday, and I would be sad to stop.",
    "translationJa": "だから毎週土曜にまた通うのです。やめたら寂しいでしょう。",
    "chunks": [
     {
      "text": "That is why I go back every Saturday,",
-     "startSec": 61.908,
-     "endSec": 63.728
+     "startSec": 62.695,
+     "endSec": 64.515
     },
     {
      "text": "and I would be sad to stop.",
-     "startSec": 63.728,
-     "endSec": 65.408
+     "startSec": 64.515,
+     "endSec": 66.195
     }
    ],
    "words": [
     {
      "text": "That",
-     "startSec": 61.908,
-     "endSec": 62.088
+     "startSec": 62.695,
+     "endSec": 62.875
     },
     {
      "text": "is",
-     "startSec": 62.088,
-     "endSec": 62.208
+     "startSec": 62.875,
+     "endSec": 62.995
     },
     {
      "text": "why",
-     "startSec": 62.208,
-     "endSec": 62.428
+     "startSec": 62.995,
+     "endSec": 63.215
     },
     {
      "text": "I",
-     "startSec": 62.428,
-     "endSec": 62.608
+     "startSec": 63.215,
+     "endSec": 63.395
     },
     {
      "text": "go",
-     "startSec": 62.608,
-     "endSec": 62.768
+     "startSec": 63.395,
+     "endSec": 63.555
     },
     {
      "text": "back",
-     "startSec": 62.768,
-     "endSec": 63.008
+     "startSec": 63.555,
+     "endSec": 63.795
     },
     {
      "text": "every",
-     "startSec": 63.008,
-     "endSec": 63.308
+     "startSec": 63.795,
+     "endSec": 64.095
     },
     {
      "text": "Saturday,",
-     "startSec": 63.308,
-     "endSec": 63.728
+     "startSec": 64.095,
+     "endSec": 64.515
     },
     {
      "text": "and",
-     "startSec": 63.728,
-     "endSec": 64.208
+     "startSec": 64.515,
+     "endSec": 64.995
     },
     {
      "text": "I",
-     "startSec": 64.208,
-     "endSec": 64.328
+     "startSec": 64.995,
+     "endSec": 65.115
     },
     {
      "text": "would",
-     "startSec": 64.328,
-     "endSec": 64.468
+     "startSec": 65.115,
+     "endSec": 65.255
     },
     {
      "text": "be",
-     "startSec": 64.468,
-     "endSec": 64.608
+     "startSec": 65.255,
+     "endSec": 65.395
     },
     {
      "text": "sad",
-     "startSec": 64.608,
-     "endSec": 64.868
+     "startSec": 65.395,
+     "endSec": 65.655
     },
     {
      "text": "to",
-     "startSec": 64.868,
-     "endSec": 65.088
+     "startSec": 65.655,
+     "endSec": 65.875
     },
     {
      "text": "stop.",
-     "startSec": 65.088,
-     "endSec": 65.408
+     "startSec": 65.875,
+     "endSec": 66.195
     }
    ],
    "linking": [
@@ -1377,7 +1397,7 @@
      "span": "would be",
      "type": "assimilation",
      "ipa": "/wʊb bi/",
-     "noteJa": "would の語尾の /d/ が次の両唇音 /b/ の影響で /b/ になり、「ウッドビー」ではなく「ウッビー」のように聞こえます。"
+     "noteJa": "would の語尾の /d/ が次の両唇音の影響で唇を閉じる /b/ に近づき、破裂せずに次へ移るため、「ウッドビー」ではなく「ウッビー」のように聞こえます。"
     }
    ]
   }
