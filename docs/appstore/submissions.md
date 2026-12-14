@@ -2,6 +2,19 @@
 
 ミミトレ (App ID 6837503600) の審査提出記録。run ID・時刻・ゲート結果を残す。
 
+## v1.34 (build 46) — 2026-12-15 (計測の識別可能性解消 metrics-map D-8 / D-9 / D-10 / D-12 + v1.33 承認記録)
+
+- セッション開始: **2026-12-15 04:21:53 JST**。v1.33 (build 45) の公開検知 (iTunes Lookup jp = 1.33 @ `2026-12-14T18:43:35Z`、監督側 04:19 JST 定期チェック) により自動開始 (オーナー決定 2026-12-07 / 2026-12-14)。release-prep #199、版上げ PR #200。
+- 内容テーマ: **計測の識別可能性解消** — `docs/metrics-map.md` §5 の D-8 / D-9 / D-10 / D-12 を既存イベントへのパラメータ追加で解消 (イベントの追加・削除・改名、送信先の追加、個人情報の新規収集は無し → App Privacy 申告への影響なし)。
+  - D-8: `lesson_started` に `source` (入口) を追加。レッスンルートの `from` を 12 箇所の遷移元から渡す (`todays_lesson` / `library` / `curriculum` / `weak_phrase` / `recommendation` / `diagnosis_result` / `next_lesson`)。
+  - D-9: `weak_phrase_added` / `weak_phrase_removed` に `method` (`manual` / `quiz`) を追加。
+  - D-10: `shadowing_recorded` に `source` (`lesson` / `playlist`) を追加。
+  - D-12: `purchase_started` / `purchase_completed` に `from` と `plan` を追加 (復元時は `from` のみ)。
+  - 旧定義との対応表: `docs/metrics-map.md` §7 (v1.33 以前のビルドには新パラメータが無いため、切り替わり前後を混ぜない読み方を明記)。
+- v1.33 (build 45) の承認・公開 (`2026-12-14T18:43:35Z` = `2026-12-15 03:43:35 JST`) を ASC API / iTunes Lookup で確認し、v1.33 節「承認・公開」へ転記した。
+- アプリバージョンを `src/config/appConfig.json` で `1.33 → 1.34` に更新。画面・権限・課金・ストアの説明文・プロモーションテキスト・レビューノートは変更していない。What's New (ja) のみ追加。
+- 申請記録 (経路・build VALID・提出時刻・ASC 状態) は提出後に追記する。
+
 ## v1.33 (build 45) — 2026-12-14 (希少音変化レッスン拡充・第 11 波 #104 assimilation 焦点化補強 + intrusion 補強 + v1.32 承認記録)
 
 - セッション開始: 2026-12-14 14:13:12 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 2026-12-14 18:08:49 JST** (submit 完了 18:08:41、`submittedDate = 2026-12-14T09:08:39.373Z` = `2026-12-14 18:08:39.373 JST`)
@@ -63,6 +76,17 @@
 - **Light/Dark (W7)・iPhone Duo**: UI レイアウト・テーマ配色・画面構成・文言の変更は無いため、コンテンツ追加の前例 (v1.22〜v1.32) と同じ扱いとし、本版では新規の撮影は行わず前版までの確認を踏襲した (ペイウォールのレッスン数表記は `LESSON_CATALOG.length` から自動反映)。**ゲート逸脱の記録: `docs/ui-design-rules.md` の W7 は提出前に全画面を両モードで撮影することを要求しており、本版は新規レッスン 4 本が表示される画面 (ライブラリ一覧・プレイヤー) を含め提出前の撮影をしていないため、提出前ゲートとしては未達である** (v1.26〜v1.32 と同じ扱い、本セッションの判断)。オーナーが撮影を必要と判断した場合は提出後に補う。
 - **設問確認 (W8)**: 初期診断 16 問の変更は無し (前版踏襲)。新規 4 レッスンから生成されるミニクイズは 58 注釈のうち 57 注釈が設問文を作成可能 (span が全件トークン一致するため)。`at-the-bakery` L4 の `in a` (連結) は同文に `in a` が 2 回出るため `sentenceToPrompt` が重複検出で null を返し、設問対象外 (注釈表示は正常。既存レッスンにも同様の例はある)。本版は実装上の出題を一覧で目視していない (前版も未実施)。
 - **留保の記録**: `audit_word_timings.py` の「TOTAL 10 件」は既存レッスンのスリバーで、本版では対象外 (既存レッスン無改変のため)。新規レッスン 4 本の音声は実聴していない (ゲートは F0・話速の統計値のみ)。独立レビューの最終ラウンドで残った「推奨」 (`dogs and` の IPA、`group chat` の表記など) は未対応。
+
+### 承認・公開 (2026-12-15 03:43 JST 公開 / 2026-12-15 04:19 JST 監督側公開確認・04:37 JST v1.34 セッション記録)
+
+| 項目 | 値 | 取得元・時刻 |
+|---|---|---|
+| 公開日時 | **2026-12-14T18:43:35Z (= 2026-12-15 03:43:35 JST)** / version 1.33 | iTunes Lookup (`id=6837503600&country=jp`、キャッシュバスター付き、`currentVersionReleaseDate`)。監督側の 04:19 JST 定期チェックで App Store ページに version 1.33 を実物確認、v1.34 セッションが 04:37:31 JST に再確認 (jp = 1.33) |
+| reviewSubmission | `fceda246-6215-49c2-abac-000ee705f10c` (IOS)、submittedDate `2026-12-14T09:08:39.373Z` (= `2026-12-14 18:08:39.373 JST`)、state = **COMPLETE**、item 1 件 = **APPROVED** | ASC API (`reviewSubmissions?filter[app]=6837503600` + `/items`) / 2026-12-15 04:37 JST |
+| ASC 版状態 | **v1.33 = READY_FOR_SALE** (version `87c13738-bf8e-4c18-a207-c2cc56095766`、createdDate `2026-12-14T01:08:07-08:00` = `2026-12-14 18:08:07 JST`、`releaseType = AFTER_APPROVAL`) / `appStoreState = READY_FOR_SALE` / `appVersionState = READY_FOR_DISTRIBUTION` | ASC API (`apps/6837503600/appStoreVersions?filter[versionString]=1.33`) / 2026-12-15 04:37 JST |
+| build | **45** (id `468eebbc-af51-4e6d-a140-0fe631065b1d`、`processingState = VALID`、`usesNonExemptEncryption = false`、uploadedDate `2026-12-14T01:04:56-08:00` = `2026-12-14 18:04:56 JST`)。ASC の最大 build = 45 (`sort=-uploadedDate` の先頭が 45、`filter[version]=46` は 0 件) → 次は **build 46** | ASC API (`builds?filter[app]=6837503600`) / 2026-12-15 04:37–04:38 JST |
+| 申請記録 PR | **PR #198 マージ済み** (`7d01147`、`docs(appstore): v1.33 (build 45) 申請記録を追記`)。版上げ PR #197 マージ済み (`265bcb2`) | `git log origin/main` / 2026-12-15 04:22 JST |
+| 所要 | 提出 `2026-12-14 18:08:39 JST` (`submittedDate`) → 公開 `2026-12-15 03:43:35 JST` = **約 9 時間 35 分** (前版 v1.32 は約 9 時間 51 分) | `submittedDate` (ASC API) と公開日時 (Lookup) から算出 |
 
 ## v1.32 (build 44) — 2026-12-14 (希少音変化レッスン拡充・第 10 波 #104 intrusion 焦点化補強 + reduction 補強 + v1.31 承認記録)
 

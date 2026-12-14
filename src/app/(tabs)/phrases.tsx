@@ -452,7 +452,7 @@ export default function PhrasesScreen() {
                   onPress={() => {
                     stopPlayback();
                     router.push(
-                      `/lesson?lesson=${firstActiveTarget.lessonId}&sentence=${firstActiveTarget.sentenceIndex + 1}&mode=speak`
+                      `/lesson?lesson=${firstActiveTarget.lessonId}&sentence=${firstActiveTarget.sentenceIndex + 1}&mode=speak&from=weak_phrase`
                     );
                   }}
                   accessibilityRole="button"
@@ -552,7 +552,7 @@ export default function PhrasesScreen() {
                 onPress={() => {
                   stopPlayback();
                   router.push(
-                    `/lesson?lesson=${item.lessonId}&sentence=${item.sentenceIndex + 1}`
+                    `/lesson?lesson=${item.lessonId}&sentence=${item.sentenceIndex + 1}&from=weak_phrase`
                   );
                 }}
                 accessibilityRole="button"
@@ -666,7 +666,7 @@ export default function PhrasesScreen() {
                     onPress={() => {
                       stopPlayback();
                       router.push(
-                        `/lesson?lesson=${item.lessonId}&sentence=${item.sentenceIndex + 1}&mode=speak`
+                        `/lesson?lesson=${item.lessonId}&sentence=${item.sentenceIndex + 1}&mode=speak&from=weak_phrase`
                       );
                     }}
                     style={[
@@ -752,7 +752,7 @@ export default function PhrasesScreen() {
         onPracticeSpeak={(lessonId, sentenceIndex) => {
           setAutoReviewPending(false);
           setReviewSheetVisible(false);
-          router.push(`/lesson?lesson=${lessonId}&sentence=${sentenceIndex + 1}&mode=speak`);
+          router.push(`/lesson?lesson=${lessonId}&sentence=${sentenceIndex + 1}&mode=speak&from=weak_phrase`);
         }}
         onClose={() => {
           setAutoReviewPending(false);

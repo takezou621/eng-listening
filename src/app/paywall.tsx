@@ -42,6 +42,8 @@ const FREE_FEATURES_JA = [
 export default function PaywallScreen() {
   const params = useLocalSearchParams<{ from?: string | string[] }>();
   const fromParam = Array.isArray(params.from) ? params.from[0] : params.from;
+  // 計測 (paywall_viewed / purchase_*) の from。遷移元が付けていないときは「設定」既定とみなす
+  const paywallFrom = fromParam || 'settings';
   const router = useRouter();
   const { colors } = useTheme();
   const { isAvailable, isPremium, isLoading } = useEntitlement();
@@ -66,8 +68,8 @@ export default function PaywallScreen() {
   useEffect(() => {
     void initBillingAsync();
     // ペイウォール表示を分析ログに記録 (端末内のみ)
-    logEvent('paywall_viewed', { from: fromParam ?? 'settings' });
-  }, [fromParam]);
+    logEvent('paywall_viewed', { from: paywallFrom });
+  }, [paywallFrom]);
 
   // Offerings から購入可能な商品を取得する (ストア側に実商品がある場合のみ商品が返る)
   useEffect(() => {
@@ -121,7 +123,7 @@ export default function PaywallScreen() {
     // 結果メッセージは 1 つの state で管理するため、開始時に前回の結果を消す
     setResultMessage('');
     setPurchasing(true);
-    logEvent('purchase_started', { productId: selectedProductId });
+    logEvent('purchase_started', { productId: selectedProductId, from: paywallFrom, plan: selectedPlan });
     const result: PurchaseResult = await purchaseAsync(selectedProductId);
     setPurchasing(false);
     if (result.purchased) {
@@ -129,6 +131,8 @@ export default function PaywallScreen() {
       const selectedPrice = selectedPlan === 'monthly' ? monthlyPrice : annualPrice;
       logEvent('purchase_completed', {
         productId: selectedProductId,
+        from: paywallFrom,
+        plan: selectedPlan,
         ...(selectedPrice !== null ? { value: selectedPrice } : {}),
         currency: 'JPY',
         premium_active: result.premium,
@@ -168,6 +172,7 @@ export default function PaywallScreen() {
       // 復元成功かつプレミアムが有効な場合のみ購入完了として記録する
       logEvent('purchase_completed', {
         productId: 'restored',
+        from: paywallFrom,
         restored: true,
         premium_active: true,
       });

@@ -17,7 +17,7 @@ import {
 import { summarizeReviewQueue } from '@/features/learning/spacedRepetition';
 import { getLessonList, getTodaysLesson } from '@/features/lesson/registry';
 import { isOnboardingDone, loadUserDataAsync, useUserData } from '@/features/library/userStore';
-import { logEvent } from '@/features/analytics/analyticsStore';
+import { logEvent, type LessonStartSource } from '@/features/analytics/analyticsStore';
 import { openLessonWithResume, useLessonResumeData } from '@/features/player/lessonResumeStore';
 import { useTheme } from '@/theme/AppThemeProvider';
 import {
@@ -57,9 +57,10 @@ export default function LibraryScreen() {
   const [showFavoritesOnly, setShowFavoritesOnly] = useState(false);
   // レッスンごとの再開位置 (#97)。ホームの 3 箇所 (今日の1本 / レッスンカード / カリキュラム) で使う
   const lessonResume = useLessonResumeData();
-  const openLesson = (lessonId: string) =>
+  const openLesson = (lessonId: string, source: LessonStartSource) =>
     openLessonWithResume({
       lessonId,
+      source,
       resumeAt: lessonResume[lessonId] ?? null,
       push: (path) => router.push(path as Href),
       alert: Alert.alert,
@@ -294,7 +295,7 @@ export default function LibraryScreen() {
       {isFilterDefault && todaysLesson ? (
         <View style={styles.heroStack}>
           <Pressable
-            onPress={() => openLesson(todaysLesson.item.entry.id)}
+            onPress={() => openLesson(todaysLesson.item.entry.id, 'todays_lesson')}
             accessibilityRole="button"
             accessibilityLabel={`${todaysLesson.isReview ? '復習におすすめ' : '今日の1本'}: ${todayBundle?.data.titleJa ?? todaysLesson.item.entry.title}。今日の目標は ${goalStatus.todayMinutes} 分 / ${goalStatus.goalMinutes} 分${goalStatus.achieved ? '、目標達成' : ''}`}
             accessibilityHint="タップでレッスンをはじめる"
@@ -461,7 +462,7 @@ export default function LibraryScreen() {
           return (
             <Pressable
               disabled={bundle === null}
-              onPress={() => openLesson(entry.id)}
+              onPress={() => openLesson(entry.id, 'library')}
               accessibilityRole="button"
               accessibilityState={{ disabled: bundle === null }}
               accessibilityLabel={`${entry.titleJa}（${CONTENT_TYPE_LABELS[entry.type]}・${entry.level === 'beginner' ? '初級' : '中級'}${completedLessonIds.has(entry.id) ? '・完了済み' : ''}）${bundle ? `、約 ${bundle.data.durationSec.toFixed(0)} 秒・${bundle.data.sentences.length} 文` : '、準備中'}`}
@@ -539,7 +540,7 @@ export default function LibraryScreen() {
       <CurriculumSheet
         visible={curriculumVisible}
         curriculum={curriculum}
-        onSelectLesson={(lessonId) => openLesson(lessonId)}
+        onSelectLesson={(lessonId) => openLesson(lessonId, 'curriculum')}
         onClose={() => setCurriculumVisible(false)}
         isCustomized={curriculum.isCustomizedManually}
         onOpenCustomize={() => {

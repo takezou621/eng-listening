@@ -135,6 +135,11 @@ export type ResumeEventName = 'lesson_resume_offered' | 'lesson_resume_chosen';
 
 export interface OpenLessonWithResumeParams {
   lessonId: string;
+  /**
+   * レッスンルートの `from` に渡す入口 (`lesson_started` の `source`)。v1.34 で追加。
+   * 渡すと再開・先頭のどちらでもパスに `&from=` が付く。省略時は従来どおり付かない
+   */
+  source?: string;
   /** 再開位置 (0 始点の文インデックス)。null なら従来どおり直接開く */
   resumeAt: number | null;
   /** 遷移 (例: router.push) */
@@ -177,9 +182,10 @@ export function buildResumeAlert(
 export function resolveLessonPath(
   lessonId: string,
   choiceOrNone: ResumeChoice | null,
-  sentenceNumber: number
+  sentenceNumber: number,
+  source?: string
 ): string {
-  const startPath = `/lesson?lesson=${lessonId}`;
+  const startPath = `/lesson?lesson=${lessonId}${source ? `&from=${source}` : ''}`;
   return choiceOrNone === 'resume' ? `${startPath}&sentence=${sentenceNumber}` : startPath;
 }
 
@@ -189,6 +195,7 @@ export function resolveLessonPath(
  */
 export function openLessonWithResume({
   lessonId,
+  source,
   resumeAt,
   push,
   alert,
@@ -196,12 +203,12 @@ export function openLessonWithResume({
 }: OpenLessonWithResumeParams): void {
   if (resumeAt === null || resumeAt < 1) {
     // sentenceNumber は resume のときだけ使う
-    push(resolveLessonPath(lessonId, null, 0));
+    push(resolveLessonPath(lessonId, null, 0, source));
     return;
   }
   const choose = (choice: ResumeChoice, sentenceNumber: number) => {
     onEvent?.('lesson_resume_chosen', { lessonId, sentenceIndex: sentenceNumber, choice });
-    push(resolveLessonPath(lessonId, choice, sentenceNumber));
+    push(resolveLessonPath(lessonId, choice, sentenceNumber, source));
   };
   const { sentenceNumber, buttons } = buildResumeAlert(resumeAt, choose);
   onEvent?.('lesson_resume_offered', { lessonId, sentenceIndex: sentenceNumber });
