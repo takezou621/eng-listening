@@ -1,0 +1,267 @@
+{
+  "id": "calling-the-internet-provider",
+  "title": "Calling the Internet Provider",
+  "titleJa": "インターネット会社に電話をかける",
+  "type": "conversation",
+  "level": "intermediate",
+  "category": "internet-provider",
+  "speakerNames": {
+    "female": "Caller",
+    "male": "Agent"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "female",
+      "text": "Hi, my Wi-Fi is down and I cannot get online at all.",
+      "translationJa": "もしもし、うちの Wi-Fi がつながらなくなって、まったくネットにつなげません。",
+      "chunks": [
+        "Hi, my Wi-Fi is down",
+        "and I cannot get online at all."
+      ],
+      "linking": [
+        {
+          "span": "get online",
+          "type": "flapping",
+          "ipa": "/ɡɛɾ‿ɑnˈlaɪn/",
+          "noteJa": "get の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「ゲット オンライン」ではなく「ゲロンライン」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "male",
+      "text": "I am sorry to hear that. Let me check your line first. Do you see any lights on your modem right now?",
+      "translationJa": "それは困りましたね。まず回線を確認します。今、モデムにライトは見えますか？",
+      "chunks": [
+        "I am sorry to hear that.",
+        "Let me check your line first.",
+        "Do you see any lights",
+        "on your modem right now?"
+      ],
+      "linking": [
+        {
+          "span": "I am",
+          "type": "intrusion",
+          "ipa": "/aɪ‿j‿æm/",
+          "noteJa": "I の二重母音の後ろに /j/ が挟まって am につながり、「アイ アム」ではなく「アイヤム」のように聞こえます。"
+        },
+        {
+          "span": "see any",
+          "type": "intrusion",
+          "ipa": "/siː‿j‿ˈɛni/",
+          "noteJa": "see の母音 /iː/ の後ろに /j/ が挟まって any につながり、「シー エニー」ではなく「シーイェニー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "female",
+      "text": "There are three lights on it, and two of them are orange.",
+      "translationJa": "ライトは 3 つあって、そのうち 2 つがオレンジ色です。",
+      "chunks": [
+        "There are three lights on it,",
+        "and two of them are orange."
+      ],
+      "linking": [
+        {
+          "span": "two of",
+          "type": "intrusion",
+          "ipa": "/tuː‿w‿əv/",
+          "noteJa": "two の母音 /uː/ の後ろに /w/ が挟まって of につながり、「トゥー オブ」ではなく「トゥーウォブ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "male",
+      "text": "I see, thank you for checking. When did the connection go out, and was everything fine last night?",
+      "translationJa": "なるほど、ご確認ありがとうございます。接続はいつ切れましたか？ そして昨夜はすべて正常でしたか？",
+      "chunks": [
+        "I see, thank you for checking.",
+        "When did the connection go out,",
+        "and was everything fine last night?"
+      ],
+      "linking": [
+        {
+          "span": "go out,",
+          "type": "intrusion",
+          "ipa": "/ɡoʊ‿w‿aʊt/",
+          "noteJa": "go の母音 /oʊ/ の後ろに /w/ が挟まって out につながり、「ゴー アウト」ではなく「ゴウワウト」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "female",
+      "text": "It went out around nine this morning, just as I was trying to send an email.",
+      "translationJa": "今朝 9 時ごろ、メールを送ろうとしていたちょうどそのときに切れました。",
+      "chunks": [
+        "It went out around nine this morning,",
+        "just as I was trying to send an email."
+      ],
+      "linking": [
+        {
+          "span": "trying to",
+          "type": "weak-form",
+          "ipa": "/ˈtraɪɪŋ tə/",
+          "noteJa": "to が弱化して /tə/ になり、「トライイング トゥー」ではなく「トライイング タ」のように軽く短く聞こえます。"
+        },
+        {
+          "span": "send an",
+          "type": "linking",
+          "ipa": "/sɛnd‿ən/",
+          "noteJa": "send の語尾の /d/ が an の母音につながって、「センド アン」が「センダン」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "male",
+      "text": "Please unplug the modem, wait thirty seconds, and then plug it back in.",
+      "translationJa": "モデムのプラグを抜いて、30 秒待ってから、もう一度差し込んでください。",
+      "chunks": [
+        "Please unplug the modem, wait thirty seconds,",
+        "and then plug it back in."
+      ],
+      "linking": [
+        {
+          "span": "plug it",
+          "type": "linking",
+          "ipa": "/plʌɡ‿ɪt/",
+          "noteJa": "plug の語尾の /ɡ/ が it の母音につながって、「プラグ イット」が「プラギット」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "female",
+      "text": "I already tried that before I called, and it still does not work. The same two lights are still orange. Should I try it once more?",
+      "translationJa": "電話する前にすでに試したのですが、まだ直りません。同じ 2 つのライトがオレンジのままです。もう一度試してみましょうか？",
+      "chunks": [
+        "I already tried that before I called,",
+        "and it still does not work.",
+        "The same two lights are still orange.",
+        "Should I try it once more?"
+      ],
+      "linking": [
+        {
+          "span": "try it",
+          "type": "intrusion",
+          "ipa": "/traɪ‿j‿ɪt/",
+          "noteJa": "try の二重母音 /aɪ/ の後ろに /j/ が挟まって it につながり、「トライ イット」ではなく「トライイット」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "male",
+      "text": "No, that is fine. I will ask a technician to visit you tomorrow morning.",
+      "translationJa": "いえ、そのまま結構です。明日の朝、技術者がご自宅を訪問するよう手配します。",
+      "chunks": [
+        "No, that is fine.",
+        "I will ask a technician",
+        "to visit you tomorrow morning."
+      ],
+      "linking": [
+        {
+          "span": "visit you",
+          "type": "palatalization",
+          "ipa": "/ˈvɪzɪtʃu/",
+          "noteJa": "visit の語尾の /t/ が you の /j/ と混ざって「チ」のような音になり、「ビジット ユー」ではなく「ビジチュー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "female",
+      "text": "May I ask when the technician will arrive? I leave the house at eleven.",
+      "translationJa": "技術者は何時に到着するか教えてもらえますか？ 私は 11 時に家を出るのですが。",
+      "chunks": [
+        "May I ask when the technician will arrive?",
+        "I leave the house at eleven."
+      ],
+      "linking": [
+        {
+          "span": "May I",
+          "type": "intrusion",
+          "ipa": "/meɪ‿j‿aɪ/",
+          "noteJa": "May の二重母音の後ろに /j/ が挟まって I につながり、「メイ アイ」ではなく「メイヤイ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "male",
+      "text": "He can come by any time between eight and ten. You do not need to wait all day.",
+      "translationJa": "8 時から 10 時の間ならいつでも来られます。一日中待つ必要はありませんよ。",
+      "chunks": [
+        "He can come by any time between eight and ten.",
+        "You do not need to wait all day."
+      ],
+      "linking": [
+        {
+          "span": "by any",
+          "type": "intrusion",
+          "ipa": "/baɪ‿j‿ˈɛni/",
+          "noteJa": "by の二重母音 /aɪ/ の後ろに /j/ が挟まれて any につながり、「バイ エニー」ではなく「バイイェニー」のように聞こえます。"
+        },
+        {
+          "span": "need to",
+          "type": "elision",
+          "ipa": "/niː‿tə/",
+          "noteJa": "need の語尾の /d/ が次の to の /t/ の前で落ちて、「ニード トゥー」ではなく「ニートゥ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "female",
+      "text": "That works for me, and thank you for going through every step so patiently.",
+      "translationJa": "それなら大丈夫です。一つ一つの手順を根気よく確認してくれてありがとうございます。",
+      "chunks": [
+        "That works for me,",
+        "and thank you for going through every step so patiently."
+      ],
+      "linking": [
+        {
+          "span": "for going",
+          "type": "weak-form",
+          "ipa": "/fər ˈɡoʊɪŋ/",
+          "noteJa": "for が弱化して /fər/ になり、「フォー ゴーイング」ではなく「ファゴーイング」のように短く軽く聞こえます。"
+        },
+        {
+          "span": "through every",
+          "type": "intrusion",
+          "ipa": "/θruː‿w‿ˈɛvri/",
+          "noteJa": "through の母音 /uː/ の後ろに /w/ が挟まれて every につながり、「スルー エブリ」ではなく「スルーウェブリ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "speaker": "male",
+      "text": "You are welcome, and please call us again if you have any other questions.",
+      "translationJa": "どういたしまして。ほかにもご不明な点があれば、いつでもまたお電話ください。",
+      "chunks": [
+        "You are welcome,",
+        "and please call us again",
+        "if you have any other questions."
+      ],
+      "linking": [
+        {
+          "span": "You are",
+          "type": "intrusion",
+          "ipa": "/ju‿w‿ər/",
+          "noteJa": "You の母音 /u/ の後ろに /w/ が挟まって弱化した are (/ər/) につながり、「ユー アー」ではなく「ユワー」のように短くなめらかに聞こえます。"
+        },
+        {
+          "span": "us again",
+          "type": "linking",
+          "ipa": "/əs‿əˈɡɛn/",
+          "noteJa": "us の語尾の /s/ が again の母音につながって、「アス アゲイン」が「アサゲイン」のように一息で聞こえます。"
+        }
+      ]
+    }
+  ]
+}

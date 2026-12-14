@@ -1,0 +1,249 @@
+{
+  "id": "planning-a-study-group",
+  "title": "Planning a Study Group",
+  "titleJa": "勉強会の計画を立てる",
+  "type": "conversation",
+  "level": "intermediate",
+  "category": "study-group",
+  "speakerNames": {
+    "female": "Mia",
+    "male": "Tom"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "female",
+      "text": "That lecture was hard to follow. Do you want to study together before the economics final?",
+      "chunks": [
+        "That lecture was hard to follow.",
+        "Do you want to study together",
+        "before the economics final?"
+      ],
+      "translationJa": "あの講義はついていくのが大変だったね。経済学の期末試験の前に、一緒に勉強しない？",
+      "linking": [
+        {
+          "span": "want to",
+          "type": "elision",
+          "ipa": "/wɑn‿tə/",
+          "noteJa": "want の語尾の /t/ が次の to の /t/ と重なって落ちて、「ウォント トゥ」ではなく「ウォントゥ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "male",
+      "text": "I would love to. The final is next Friday, so we have nine days. Can we meet on Monday and Thursday?",
+      "chunks": [
+        "I would love to.",
+        "The final is next Friday,",
+        "so we have nine days.",
+        "Can we meet on Monday and Thursday?"
+      ],
+      "translationJa": "ぜひそうしたいよ。期末は来週の金曜日だから、あと 9 日ある。月曜と木曜に会えるかな？",
+      "linking": [
+        {
+          "span": "on Monday",
+          "type": "assimilation",
+          "ipa": "/ɑm ˈmʌndeɪ/",
+          "noteJa": "on の語尾の /n/ が次の /m/ (両唇音) に合わせて /m/ に変わり、「オン マンデイ」ではなく「オムマンデイ」のように唇を閉じて聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "female",
+      "text": "I have a part-time job on Monday and Thursday. Could we meet on Wednesday morning instead?",
+      "chunks": [
+        "I have a part-time job on Monday and Thursday.",
+        "Could we meet on Wednesday morning instead?"
+      ],
+      "translationJa": "月曜と木曜はアルバイトがあるの。代わりに水曜の朝にできる？",
+      "linking": [
+        {
+          "span": "job on",
+          "type": "linking",
+          "ipa": "/dʒɑb‿ɑn/",
+          "noteJa": "job の語尾の /b/ が次の on の母音につながって、「ジョブ オン」ではなく「ジョボン」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "male",
+      "text": "Wednesday is fine. Let's meet in front of the library at nine, and then we can go in together.",
+      "chunks": [
+        "Wednesday is fine.",
+        "Let's meet in front of the library at nine,",
+        "and then we can go in together."
+      ],
+      "translationJa": "水曜ならいいよ。9 時に図書館の前で会って、それから一緒に入ろう。",
+      "linking": [
+        {
+          "span": "meet in",
+          "type": "flapping",
+          "ipa": "/miːɾ‿ɪn/",
+          "noteJa": "meet の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「ミート イン」ではなく「ミーリン」のように一息で聞こえます。"
+        },
+        {
+          "span": "can go",
+          "type": "assimilation",
+          "ipa": "/kəŋ ˈɡoʊ/",
+          "noteJa": "弱化した can の語尾の /n/ が次の軟口蓋音 /ɡ/ に合わせて /ŋ/ に変わり、「カン ゴー」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "female",
+      "text": "Nine is a bit early for me. Can we make it ten? In case the room is full, we can get a table on the second floor.",
+      "chunks": [
+        "Nine is a bit early for me.",
+        "Can we make it ten?",
+        "In case the room is full,",
+        "we can get a table on the second floor."
+      ],
+      "translationJa": "9 時は私には少し早いな。10 時にできる？部屋がいっぱいだった場合に備えて、2 階のテーブルを取れるから。",
+      "linking": [
+        {
+          "span": "In case",
+          "type": "assimilation",
+          "ipa": "/ɪŋ keɪs/",
+          "noteJa": "In の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「イン ケイス」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+        },
+        {
+          "span": "can get",
+          "type": "assimilation",
+          "ipa": "/kəŋ ɡɛt/",
+          "noteJa": "弱化した can の語尾の /n/ が次の軟口蓋音 /ɡ/ に合わせて /ŋ/ に変わり、「カン ゲット」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "male",
+      "text": "Ten is fine. I can bring my notes from class. Would you make a short quiz for the key terms?",
+      "chunks": [
+        "Ten is fine.",
+        "I can bring my notes from class.",
+        "Would you make a short quiz",
+        "for the key terms?"
+      ],
+      "translationJa": "10 時でいいよ。僕は授業のノートを持っていける。キーワードの短いクイズを作ってくれる？",
+      "linking": [
+        {
+          "span": "Would you",
+          "type": "palatalization",
+          "ipa": "/ˈwʊdʒu/",
+          "noteJa": "Would の語尾の /d/ が次の you の /j/ とくっついて /ʤ/ になり、「ウッド ユー」ではなく「ウジュ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "female",
+      "text": "Sure. I made one for the last test, so I can update that and bring two copies. Studying with a quiz would be a good plan.",
+      "chunks": [
+        "Sure.",
+        "I made one for the last test,",
+        "so I can update that and bring two copies.",
+        "Studying with a quiz would be a good plan."
+      ],
+      "translationJa": "いいよ。前回のテスト用に 1 つ作ったから、それを更新して 2 部持っていくね。クイズを使って勉強するのはいい案だと思う。",
+      "linking": [
+        {
+          "span": "would be",
+          "type": "assimilation",
+          "ipa": "/wʊb bi/",
+          "noteJa": "would の語尾の /d/ が次の /b/ (両唇音) の影響で /b/ になり、「ウッドビー」ではなく「ウッビー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "male",
+      "text": "Two copies should be enough. I will bring a good marker and some snacks. How should we keep in touch?",
+      "chunks": [
+        "Two copies should be enough.",
+        "I will bring a good marker and some snacks.",
+        "How should we keep in touch?"
+      ],
+      "translationJa": "2 部あれば十分だろう。いいマーカーとおやつを持っていくよ。連絡はどうやって取ろうか？",
+      "linking": [
+        {
+          "span": "good marker",
+          "type": "assimilation",
+          "ipa": "/ɡʊb ˈmɑrkər/",
+          "noteJa": "good の語尾の /d/ が次の /m/ (両唇音) に引きずられて /b/ に変わり、「グッドマーカー」ではなく「グッブマーカー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "female",
+      "text": "Let's use the group chat. If something comes up, send a message by eight the night before, and we can move the day.",
+      "chunks": [
+        "Let's use the group chat.",
+        "If something comes up,",
+        "send a message by eight the night before,",
+        "and we can move the day."
+      ],
+      "translationJa": "グループチャットを使おう。何かあったら前日の夜 8 時までにメッセージを送って。そうしたら日を動かせるから。",
+      "linking": [
+        {
+          "span": "comes up,",
+          "type": "linking",
+          "ipa": "/kʌmz‿ʌp/",
+          "noteJa": "comes の語尾の /z/ が次の up の母音につながって、「カムズ アップ」ではなく「カムザップ」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "male",
+      "text": "Got it. I will call you by seven in case I cannot make it. Then we can pick another day when both of us are free.",
+      "chunks": [
+        "Got it.",
+        "I will call you by seven in case I cannot make it.",
+        "Then we can pick another day",
+        "when both of us are free."
+      ],
+      "translationJa": "わかった。もし行けなくなった場合に備えて 7 時までに電話するよ。そうしたら二人とも空いている別の日にしよう。",
+      "linking": [
+        {
+          "span": "cannot make",
+          "type": "assimilation",
+          "ipa": "/ˈkænɑp meɪk/",
+          "noteJa": "cannot の語尾の /t/ が次の /m/ (両唇音) に合わせて /p/ に変わり、「キャノット メイク」ではなく「キャノップ メイク」のように聞こえます。"
+        },
+        {
+          "span": "in case",
+          "type": "assimilation",
+          "ipa": "/ɪŋ keɪs/",
+          "noteJa": "in の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「イン ケイス」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "female",
+      "text": "Perfect. So, Wednesday at ten in front of the library. Bring your notes, and I will bring the quiz. See you then!",
+      "chunks": [
+        "Perfect.",
+        "So, Wednesday at ten",
+        "in front of the library.",
+        "Bring your notes,",
+        "and I will bring the quiz.",
+        "See you then!"
+      ],
+      "translationJa": "完璧。じゃあ水曜の 10 時に図書館の前で。ノートを持ってきてね。クイズは私が持っていく。それじゃまたね！",
+      "linking": [
+        {
+          "span": "front of",
+          "type": "linking",
+          "ipa": "/frʌnt‿əv/",
+          "noteJa": "front の語尾の /t/ が次の of の母音につながって、「フロント オブ」ではなく「フロンタヴ」のように一息で聞こえます。"
+        }
+      ]
+    }
+  ]
+}

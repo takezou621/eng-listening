@@ -1,0 +1,1414 @@
+{
+ "id": "calling-the-internet-provider",
+ "title": "Calling the Internet Provider",
+ "titleJa": "インターネット会社に電話をかける",
+ "type": "conversation",
+ "level": "intermediate",
+ "category": "internet-provider",
+ "audio": "audio.m4a",
+ "durationSec": 63.813,
+ "speakerNames": {
+  "female": "Caller",
+  "male": "Agent"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-14T05:38:33Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "female",
+   "startSec": 0.0,
+   "endSec": 4.269,
+   "text": "Hi, my Wi-Fi is down and I cannot get online at all.",
+   "translationJa": "もしもし、うちの Wi-Fi がつながらなくなって、まったくネットにつなげません。",
+   "chunks": [
+    {
+     "text": "Hi, my Wi-Fi is down",
+     "startSec": 0.0,
+     "endSec": 1.7
+    },
+    {
+     "text": "and I cannot get online at all.",
+     "startSec": 1.7,
+     "endSec": 3.46
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi,",
+     "startSec": 0.0,
+     "endSec": 0.32
+    },
+    {
+     "text": "my",
+     "startSec": 0.62,
+     "endSec": 0.76
+    },
+    {
+     "text": "Wi-Fi",
+     "startSec": 0.76,
+     "endSec": 1.28
+    },
+    {
+     "text": "is",
+     "startSec": 1.28,
+     "endSec": 1.48
+    },
+    {
+     "text": "down",
+     "startSec": 1.48,
+     "endSec": 1.7
+    },
+    {
+     "text": "and",
+     "startSec": 1.7,
+     "endSec": 1.96
+    },
+    {
+     "text": "I",
+     "startSec": 1.96,
+     "endSec": 2.08
+    },
+    {
+     "text": "cannot",
+     "startSec": 2.08,
+     "endSec": 2.32
+    },
+    {
+     "text": "get",
+     "startSec": 2.32,
+     "endSec": 2.6
+    },
+    {
+     "text": "online",
+     "startSec": 2.6,
+     "endSec": 2.86
+    },
+    {
+     "text": "at",
+     "startSec": 2.86,
+     "endSec": 3.22
+    },
+    {
+     "text": "all.",
+     "startSec": 3.22,
+     "endSec": 3.46
+    }
+   ],
+   "linking": [
+    {
+     "span": "get online",
+     "type": "flapping",
+     "ipa": "/ɡɛɾ‿ɑnˈlaɪn/",
+     "noteJa": "get の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「ゲット オンライン」ではなく「ゲロンライン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "male",
+   "startSec": 4.769,
+   "endSec": 10.425,
+   "text": "I am sorry to hear that. Let me check your line first. Do you see any lights on your modem right now?",
+   "translationJa": "それは困りましたね。まず回線を確認します。今、モデムにライトは見えますか？",
+   "chunks": [
+    {
+     "text": "I am sorry to hear that.",
+     "startSec": 4.769,
+     "endSec": 5.849
+    },
+    {
+     "text": "Let me check your line first.",
+     "startSec": 6.289,
+     "endSec": 7.409
+    },
+    {
+     "text": "Do you see any lights",
+     "startSec": 8.029,
+     "endSec": 8.829
+    },
+    {
+     "text": "on your modem right now?",
+     "startSec": 8.829,
+     "endSec": 9.909
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 4.769,
+     "endSec": 4.849
+    },
+    {
+     "text": "am",
+     "startSec": 4.849,
+     "endSec": 4.929
+    },
+    {
+     "text": "sorry",
+     "startSec": 4.929,
+     "endSec": 5.229
+    },
+    {
+     "text": "to",
+     "startSec": 5.229,
+     "endSec": 5.409
+    },
+    {
+     "text": "hear",
+     "startSec": 5.409,
+     "endSec": 5.589
+    },
+    {
+     "text": "that.",
+     "startSec": 5.589,
+     "endSec": 5.849
+    },
+    {
+     "text": "Let",
+     "startSec": 6.289,
+     "endSec": 6.389
+    },
+    {
+     "text": "me",
+     "startSec": 6.389,
+     "endSec": 6.489
+    },
+    {
+     "text": "check",
+     "startSec": 6.489,
+     "endSec": 6.689
+    },
+    {
+     "text": "your",
+     "startSec": 6.689,
+     "endSec": 6.869
+    },
+    {
+     "text": "line",
+     "startSec": 6.869,
+     "endSec": 7.069
+    },
+    {
+     "text": "first.",
+     "startSec": 7.069,
+     "endSec": 7.409
+    },
+    {
+     "text": "Do",
+     "startSec": 8.029,
+     "endSec": 8.129
+    },
+    {
+     "text": "you",
+     "startSec": 8.129,
+     "endSec": 8.209
+    },
+    {
+     "text": "see",
+     "startSec": 8.209,
+     "endSec": 8.349
+    },
+    {
+     "text": "any",
+     "startSec": 8.349,
+     "endSec": 8.529
+    },
+    {
+     "text": "lights",
+     "startSec": 8.529,
+     "endSec": 8.829
+    },
+    {
+     "text": "on",
+     "startSec": 8.829,
+     "endSec": 9.049
+    },
+    {
+     "text": "your",
+     "startSec": 9.049,
+     "endSec": 9.149
+    },
+    {
+     "text": "modem",
+     "startSec": 9.149,
+     "endSec": 9.349
+    },
+    {
+     "text": "right",
+     "startSec": 9.349,
+     "endSec": 9.689
+    },
+    {
+     "text": "now?",
+     "startSec": 9.689,
+     "endSec": 9.909
+    }
+   ],
+   "linking": [
+    {
+     "span": "I am",
+     "type": "intrusion",
+     "ipa": "/aɪ‿j‿æm/",
+     "noteJa": "I の二重母音の後ろに /j/ が挟まって am につながり、「アイ アム」ではなく「アイヤム」のように聞こえます。"
+    },
+    {
+     "span": "see any",
+     "type": "intrusion",
+     "ipa": "/siː‿j‿ˈɛni/",
+     "noteJa": "see の母音 /iː/ の後ろに /j/ が挟まって any につながり、「シー エニー」ではなく「シーイェニー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "startSec": 10.925,
+   "endSec": 14.524,
+   "text": "There are three lights on it, and two of them are orange.",
+   "translationJa": "ライトは 3 つあって、そのうち 2 つがオレンジ色です。",
+   "chunks": [
+    {
+     "text": "There are three lights on it,",
+     "startSec": 10.925,
+     "endSec": 12.225
+    },
+    {
+     "text": "and two of them are orange.",
+     "startSec": 12.445,
+     "endSec": 13.565
+    }
+   ],
+   "words": [
+    {
+     "text": "There",
+     "startSec": 10.925,
+     "endSec": 11.065
+    },
+    {
+     "text": "are",
+     "startSec": 11.065,
+     "endSec": 11.165
+    },
+    {
+     "text": "three",
+     "startSec": 11.165,
+     "endSec": 11.405
+    },
+    {
+     "text": "lights",
+     "startSec": 11.405,
+     "endSec": 11.705
+    },
+    {
+     "text": "on",
+     "startSec": 11.705,
+     "endSec": 12.045
+    },
+    {
+     "text": "it,",
+     "startSec": 12.045,
+     "endSec": 12.225
+    },
+    {
+     "text": "and",
+     "startSec": 12.445,
+     "endSec": 12.625
+    },
+    {
+     "text": "two",
+     "startSec": 12.625,
+     "endSec": 12.825
+    },
+    {
+     "text": "of",
+     "startSec": 12.825,
+     "endSec": 12.945
+    },
+    {
+     "text": "them",
+     "startSec": 12.945,
+     "endSec": 13.085
+    },
+    {
+     "text": "are",
+     "startSec": 13.085,
+     "endSec": 13.225
+    },
+    {
+     "text": "orange.",
+     "startSec": 13.225,
+     "endSec": 13.565
+    }
+   ],
+   "linking": [
+    {
+     "span": "two of",
+     "type": "intrusion",
+     "ipa": "/tuː‿w‿əv/",
+     "noteJa": "two の母音 /uː/ の後ろに /w/ が挟まって of につながり、「トゥー オブ」ではなく「トゥーウォブ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "startSec": 15.024,
+   "endSec": 20.746,
+   "text": "I see, thank you for checking. When did the connection go out, and was everything fine last night?",
+   "translationJa": "なるほど、ご確認ありがとうございます。接続はいつ切れましたか？ そして昨夜はすべて正常でしたか？",
+   "chunks": [
+    {
+     "text": "I see, thank you for checking.",
+     "startSec": 15.024,
+     "endSec": 16.364
+    },
+    {
+     "text": "When did the connection go out,",
+     "startSec": 16.864,
+     "endSec": 18.144
+    },
+    {
+     "text": "and was everything fine last night?",
+     "startSec": 18.144,
+     "endSec": 19.864
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 15.024,
+     "endSec": 15.104
+    },
+    {
+     "text": "see,",
+     "startSec": 15.104,
+     "endSec": 15.304
+    },
+    {
+     "text": "thank",
+     "startSec": 15.624,
+     "endSec": 15.764
+    },
+    {
+     "text": "you",
+     "startSec": 15.764,
+     "endSec": 15.924
+    },
+    {
+     "text": "for",
+     "startSec": 15.924,
+     "endSec": 16.044
+    },
+    {
+     "text": "checking.",
+     "startSec": 16.044,
+     "endSec": 16.364
+    },
+    {
+     "text": "When",
+     "startSec": 16.864,
+     "endSec": 17.004
+    },
+    {
+     "text": "did",
+     "startSec": 17.004,
+     "endSec": 17.144
+    },
+    {
+     "text": "the",
+     "startSec": 17.144,
+     "endSec": 17.264
+    },
+    {
+     "text": "connection",
+     "startSec": 17.264,
+     "endSec": 17.584
+    },
+    {
+     "text": "go",
+     "startSec": 17.584,
+     "endSec": 17.924
+    },
+    {
+     "text": "out,",
+     "startSec": 17.924,
+     "endSec": 18.144
+    },
+    {
+     "text": "and",
+     "startSec": 18.144,
+     "endSec": 18.504
+    },
+    {
+     "text": "was",
+     "startSec": 18.504,
+     "endSec": 18.604
+    },
+    {
+     "text": "everything",
+     "startSec": 18.604,
+     "endSec": 18.924
+    },
+    {
+     "text": "fine",
+     "startSec": 18.924,
+     "endSec": 19.304
+    },
+    {
+     "text": "last",
+     "startSec": 19.304,
+     "endSec": 19.544
+    },
+    {
+     "text": "night?",
+     "startSec": 19.544,
+     "endSec": 19.864
+    }
+   ],
+   "linking": [
+    {
+     "span": "go out,",
+     "type": "intrusion",
+     "ipa": "/ɡoʊ‿w‿aʊt/",
+     "noteJa": "go の母音 /oʊ/ の後ろに /w/ が挟まって out につながり、「ゴー アウト」ではなく「ゴウワウト」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "startSec": 21.246,
+   "endSec": 25.881,
+   "text": "It went out around nine this morning, just as I was trying to send an email.",
+   "translationJa": "今朝 9 時ごろ、メールを送ろうとしていたちょうどそのときに切れました。",
+   "chunks": [
+    {
+     "text": "It went out around nine this morning,",
+     "startSec": 21.246,
+     "endSec": 22.866
+    },
+    {
+     "text": "just as I was trying to send an email.",
+     "startSec": 23.186,
+     "endSec": 24.866
+    }
+   ],
+   "words": [
+    {
+     "text": "It",
+     "startSec": 21.246,
+     "endSec": 21.366
+    },
+    {
+     "text": "went",
+     "startSec": 21.366,
+     "endSec": 21.506
+    },
+    {
+     "text": "out",
+     "startSec": 21.506,
+     "endSec": 21.746
+    },
+    {
+     "text": "around",
+     "startSec": 21.746,
+     "endSec": 21.966
+    },
+    {
+     "text": "nine",
+     "startSec": 21.966,
+     "endSec": 22.286
+    },
+    {
+     "text": "this",
+     "startSec": 22.286,
+     "endSec": 22.486
+    },
+    {
+     "text": "morning,",
+     "startSec": 22.486,
+     "endSec": 22.866
+    },
+    {
+     "text": "just",
+     "startSec": 23.186,
+     "endSec": 23.466
+    },
+    {
+     "text": "as",
+     "startSec": 23.466,
+     "endSec": 23.606
+    },
+    {
+     "text": "I",
+     "startSec": 23.606,
+     "endSec": 23.726
+    },
+    {
+     "text": "was",
+     "startSec": 23.726,
+     "endSec": 23.866
+    },
+    {
+     "text": "trying",
+     "startSec": 23.866,
+     "endSec": 24.086
+    },
+    {
+     "text": "to",
+     "startSec": 24.086,
+     "endSec": 24.306
+    },
+    {
+     "text": "send",
+     "startSec": 24.306,
+     "endSec": 24.506
+    },
+    {
+     "text": "an",
+     "startSec": 24.506,
+     "endSec": 24.666
+    },
+    {
+     "text": "email.",
+     "startSec": 24.666,
+     "endSec": 24.866
+    }
+   ],
+   "linking": [
+    {
+     "span": "trying to",
+     "type": "weak-form",
+     "ipa": "/ˈtraɪɪŋ tə/",
+     "noteJa": "to が弱化して /tə/ になり、「トライイング トゥー」ではなく「トライイング タ」のように軽く短く聞こえます。"
+    },
+    {
+     "span": "send an",
+     "type": "linking",
+     "ipa": "/sɛnd‿ən/",
+     "noteJa": "send の語尾の /d/ が an の母音につながって、「センド アン」が「センダン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "startSec": 26.381,
+   "endSec": 30.86,
+   "text": "Please unplug the modem, wait thirty seconds, and then plug it back in.",
+   "translationJa": "モデムのプラグを抜いて、30 秒待ってから、もう一度差し込んでください。",
+   "chunks": [
+    {
+     "text": "Please unplug the modem, wait thirty seconds,",
+     "startSec": 26.381,
+     "endSec": 28.721
+    },
+    {
+     "text": "and then plug it back in.",
+     "startSec": 29.001,
+     "endSec": 30.021
+    }
+   ],
+   "words": [
+    {
+     "text": "Please",
+     "startSec": 26.381,
+     "endSec": 26.581
+    },
+    {
+     "text": "unplug",
+     "startSec": 26.581,
+     "endSec": 27.021
+    },
+    {
+     "text": "the",
+     "startSec": 27.021,
+     "endSec": 27.241
+    },
+    {
+     "text": "modem,",
+     "startSec": 27.241,
+     "endSec": 27.481
+    },
+    {
+     "text": "wait",
+     "startSec": 27.861,
+     "endSec": 28.021
+    },
+    {
+     "text": "thirty",
+     "startSec": 28.021,
+     "endSec": 28.281
+    },
+    {
+     "text": "seconds,",
+     "startSec": 28.281,
+     "endSec": 28.721
+    },
+    {
+     "text": "and",
+     "startSec": 29.001,
+     "endSec": 29.101
+    },
+    {
+     "text": "then",
+     "startSec": 29.101,
+     "endSec": 29.201
+    },
+    {
+     "text": "plug",
+     "startSec": 29.201,
+     "endSec": 29.421
+    },
+    {
+     "text": "it",
+     "startSec": 29.421,
+     "endSec": 29.561
+    },
+    {
+     "text": "back",
+     "startSec": 29.561,
+     "endSec": 29.761
+    },
+    {
+     "text": "in.",
+     "startSec": 29.761,
+     "endSec": 30.021
+    }
+   ],
+   "linking": [
+    {
+     "span": "plug it",
+     "type": "linking",
+     "ipa": "/plʌɡ‿ɪt/",
+     "noteJa": "plug の語尾の /ɡ/ が it の母音につながって、「プラグ イット」が「プラギット」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "startSec": 31.36,
+   "endSec": 39.616,
+   "text": "I already tried that before I called, and it still does not work. The same two lights are still orange. Should I try it once more?",
+   "translationJa": "電話する前にすでに試したのですが、まだ直りません。同じ 2 つのライトがオレンジのままです。もう一度試してみましょうか？",
+   "chunks": [
+    {
+     "text": "I already tried that before I called,",
+     "startSec": 31.36,
+     "endSec": 33.06
+    },
+    {
+     "text": "and it still does not work.",
+     "startSec": 33.06,
+     "endSec": 34.64
+    },
+    {
+     "text": "The same two lights are still orange.",
+     "startSec": 35.54,
+     "endSec": 37.28
+    },
+    {
+     "text": "Should I try it once more?",
+     "startSec": 37.28,
+     "endSec": 39.12
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 31.36,
+     "endSec": 31.46
+    },
+    {
+     "text": "already",
+     "startSec": 31.46,
+     "endSec": 31.74
+    },
+    {
+     "text": "tried",
+     "startSec": 31.74,
+     "endSec": 32.06
+    },
+    {
+     "text": "that",
+     "startSec": 32.06,
+     "endSec": 32.3
+    },
+    {
+     "text": "before",
+     "startSec": 32.3,
+     "endSec": 32.56
+    },
+    {
+     "text": "I",
+     "startSec": 32.56,
+     "endSec": 32.76
+    },
+    {
+     "text": "called,",
+     "startSec": 32.76,
+     "endSec": 33.06
+    },
+    {
+     "text": "and",
+     "startSec": 33.06,
+     "endSec": 33.54
+    },
+    {
+     "text": "it",
+     "startSec": 33.54,
+     "endSec": 33.64
+    },
+    {
+     "text": "still",
+     "startSec": 33.64,
+     "endSec": 33.9
+    },
+    {
+     "text": "does",
+     "startSec": 33.9,
+     "endSec": 34.1
+    },
+    {
+     "text": "not",
+     "startSec": 34.1,
+     "endSec": 34.32
+    },
+    {
+     "text": "work.",
+     "startSec": 34.32,
+     "endSec": 34.64
+    },
+    {
+     "text": "The",
+     "startSec": 35.54,
+     "endSec": 35.64
+    },
+    {
+     "text": "same",
+     "startSec": 35.64,
+     "endSec": 35.86
+    },
+    {
+     "text": "two",
+     "startSec": 35.86,
+     "endSec": 36.16
+    },
+    {
+     "text": "lights",
+     "startSec": 36.16,
+     "endSec": 36.42
+    },
+    {
+     "text": "are",
+     "startSec": 36.42,
+     "endSec": 36.7
+    },
+    {
+     "text": "still",
+     "startSec": 36.7,
+     "endSec": 36.92
+    },
+    {
+     "text": "orange.",
+     "startSec": 36.92,
+     "endSec": 37.28
+    },
+    {
+     "text": "Should",
+     "startSec": 37.28,
+     "endSec": 38.12
+    },
+    {
+     "text": "I",
+     "startSec": 38.12,
+     "endSec": 38.24
+    },
+    {
+     "text": "try",
+     "startSec": 38.24,
+     "endSec": 38.42
+    },
+    {
+     "text": "it",
+     "startSec": 38.42,
+     "endSec": 38.58
+    },
+    {
+     "text": "once",
+     "startSec": 38.58,
+     "endSec": 38.8
+    },
+    {
+     "text": "more?",
+     "startSec": 38.8,
+     "endSec": 39.12
+    }
+   ],
+   "linking": [
+    {
+     "span": "try it",
+     "type": "intrusion",
+     "ipa": "/traɪ‿j‿ɪt/",
+     "noteJa": "try の二重母音 /aɪ/ の後ろに /j/ が挟まって it につながり、「トライ イット」ではなく「トライイット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "startSec": 40.116,
+   "endSec": 44.433,
+   "text": "No, that is fine. I will ask a technician to visit you tomorrow morning.",
+   "translationJa": "いえ、そのまま結構です。明日の朝、技術者がご自宅を訪問するよう手配します。",
+   "chunks": [
+    {
+     "text": "No, that is fine.",
+     "startSec": 40.116,
+     "endSec": 41.116
+    },
+    {
+     "text": "I will ask a technician",
+     "startSec": 41.116,
+     "endSec": 42.516
+    },
+    {
+     "text": "to visit you tomorrow morning.",
+     "startSec": 42.516,
+     "endSec": 43.956
+    }
+   ],
+   "words": [
+    {
+     "text": "No,",
+     "startSec": 40.116,
+     "endSec": 40.316
+    },
+    {
+     "text": "that",
+     "startSec": 40.576,
+     "endSec": 40.696
+    },
+    {
+     "text": "is",
+     "startSec": 40.696,
+     "endSec": 40.796
+    },
+    {
+     "text": "fine.",
+     "startSec": 40.796,
+     "endSec": 41.116
+    },
+    {
+     "text": "I",
+     "startSec": 41.116,
+     "endSec": 41.696
+    },
+    {
+     "text": "will",
+     "startSec": 41.696,
+     "endSec": 41.816
+    },
+    {
+     "text": "ask",
+     "startSec": 41.816,
+     "endSec": 42.076
+    },
+    {
+     "text": "a",
+     "startSec": 42.076,
+     "endSec": 42.196
+    },
+    {
+     "text": "technician",
+     "startSec": 42.196,
+     "endSec": 42.516
+    },
+    {
+     "text": "to",
+     "startSec": 42.516,
+     "endSec": 42.876
+    },
+    {
+     "text": "visit",
+     "startSec": 42.876,
+     "endSec": 42.996
+    },
+    {
+     "text": "you",
+     "startSec": 42.996,
+     "endSec": 43.296
+    },
+    {
+     "text": "tomorrow",
+     "startSec": 43.296,
+     "endSec": 43.516
+    },
+    {
+     "text": "morning.",
+     "startSec": 43.516,
+     "endSec": 43.956
+    }
+   ],
+   "linking": [
+    {
+     "span": "visit you",
+     "type": "palatalization",
+     "ipa": "/ˈvɪzɪtʃu/",
+     "noteJa": "visit の語尾の /t/ が you の /j/ と混ざって「チ」のような音になり、「ビジット ユー」ではなく「ビジチュー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "startSec": 44.933,
+   "endSec": 49.064,
+   "text": "May I ask when the technician will arrive? I leave the house at eleven.",
+   "translationJa": "技術者は何時に到着するか教えてもらえますか？ 私は 11 時に家を出るのですが。",
+   "chunks": [
+    {
+     "text": "May I ask when the technician will arrive?",
+     "startSec": 44.933,
+     "endSec": 46.713
+    },
+    {
+     "text": "I leave the house at eleven.",
+     "startSec": 47.253,
+     "endSec": 48.473
+    }
+   ],
+   "words": [
+    {
+     "text": "May",
+     "startSec": 44.933,
+     "endSec": 45.053
+    },
+    {
+     "text": "I",
+     "startSec": 45.053,
+     "endSec": 45.173
+    },
+    {
+     "text": "ask",
+     "startSec": 45.173,
+     "endSec": 45.493
+    },
+    {
+     "text": "when",
+     "startSec": 45.493,
+     "endSec": 45.673
+    },
+    {
+     "text": "the",
+     "startSec": 45.673,
+     "endSec": 45.793
+    },
+    {
+     "text": "technician",
+     "startSec": 45.793,
+     "endSec": 46.053
+    },
+    {
+     "text": "will",
+     "startSec": 46.053,
+     "endSec": 46.413
+    },
+    {
+     "text": "arrive?",
+     "startSec": 46.413,
+     "endSec": 46.713
+    },
+    {
+     "text": "I",
+     "startSec": 47.253,
+     "endSec": 47.353
+    },
+    {
+     "text": "leave",
+     "startSec": 47.353,
+     "endSec": 47.533
+    },
+    {
+     "text": "the",
+     "startSec": 47.533,
+     "endSec": 47.713
+    },
+    {
+     "text": "house",
+     "startSec": 47.713,
+     "endSec": 47.953
+    },
+    {
+     "text": "at",
+     "startSec": 47.953,
+     "endSec": 48.173
+    },
+    {
+     "text": "eleven.",
+     "startSec": 48.173,
+     "endSec": 48.473
+    }
+   ],
+   "linking": [
+    {
+     "span": "May I",
+     "type": "intrusion",
+     "ipa": "/meɪ‿j‿aɪ/",
+     "noteJa": "May の二重母音の後ろに /j/ が挟まって I につながり、「メイ アイ」ではなく「メイヤイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "startSec": 49.564,
+   "endSec": 53.994,
+   "text": "He can come by any time between eight and ten. You do not need to wait all day.",
+   "translationJa": "8 時から 10 時の間ならいつでも来られます。一日中待つ必要はありませんよ。",
+   "chunks": [
+    {
+     "text": "He can come by any time between eight and ten.",
+     "startSec": 49.564,
+     "endSec": 51.624
+    },
+    {
+     "text": "You do not need to wait all day.",
+     "startSec": 52.004,
+     "endSec": 53.444
+    }
+   ],
+   "words": [
+    {
+     "text": "He",
+     "startSec": 49.564,
+     "endSec": 49.664
+    },
+    {
+     "text": "can",
+     "startSec": 49.664,
+     "endSec": 49.784
+    },
+    {
+     "text": "come",
+     "startSec": 49.784,
+     "endSec": 49.964
+    },
+    {
+     "text": "by",
+     "startSec": 49.964,
+     "endSec": 50.124
+    },
+    {
+     "text": "any",
+     "startSec": 50.124,
+     "endSec": 50.304
+    },
+    {
+     "text": "time",
+     "startSec": 50.304,
+     "endSec": 50.644
+    },
+    {
+     "text": "between",
+     "startSec": 50.644,
+     "endSec": 50.884
+    },
+    {
+     "text": "eight",
+     "startSec": 50.884,
+     "endSec": 51.164
+    },
+    {
+     "text": "and",
+     "startSec": 51.164,
+     "endSec": 51.344
+    },
+    {
+     "text": "ten.",
+     "startSec": 51.344,
+     "endSec": 51.624
+    },
+    {
+     "text": "You",
+     "startSec": 52.004,
+     "endSec": 52.204
+    },
+    {
+     "text": "do",
+     "startSec": 52.204,
+     "endSec": 52.324
+    },
+    {
+     "text": "not",
+     "startSec": 52.324,
+     "endSec": 52.484
+    },
+    {
+     "text": "need",
+     "startSec": 52.484,
+     "endSec": 52.664
+    },
+    {
+     "text": "to",
+     "startSec": 52.664,
+     "endSec": 52.824
+    },
+    {
+     "text": "wait",
+     "startSec": 52.824,
+     "endSec": 52.984
+    },
+    {
+     "text": "all",
+     "startSec": 52.984,
+     "endSec": 53.184
+    },
+    {
+     "text": "day.",
+     "startSec": 53.184,
+     "endSec": 53.444
+    }
+   ],
+   "linking": [
+    {
+     "span": "by any",
+     "type": "intrusion",
+     "ipa": "/baɪ‿j‿ˈɛni/",
+     "noteJa": "by の二重母音 /aɪ/ の後ろに /j/ が挟まれて any につながり、「バイ エニー」ではなく「バイイェニー」のように聞こえます。"
+    },
+    {
+     "span": "need to",
+     "type": "elision",
+     "ipa": "/niː‿tə/",
+     "noteJa": "need の語尾の /d/ が次の to の /t/ の前で落ちて、「ニード トゥー」ではなく「ニートゥ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "startSec": 54.494,
+   "endSec": 59.149,
+   "text": "That works for me, and thank you for going through every step so patiently.",
+   "translationJa": "それなら大丈夫です。一つ一つの手順を根気よく確認してくれてありがとうございます。",
+   "chunks": [
+    {
+     "text": "That works for me,",
+     "startSec": 54.494,
+     "endSec": 55.374
+    },
+    {
+     "text": "and thank you for going through every step so patiently.",
+     "startSec": 55.614,
+     "endSec": 58.034
+    }
+   ],
+   "words": [
+    {
+     "text": "That",
+     "startSec": 54.494,
+     "endSec": 54.674
+    },
+    {
+     "text": "works",
+     "startSec": 54.674,
+     "endSec": 54.854
+    },
+    {
+     "text": "for",
+     "startSec": 54.854,
+     "endSec": 55.134
+    },
+    {
+     "text": "me,",
+     "startSec": 55.134,
+     "endSec": 55.374
+    },
+    {
+     "text": "and",
+     "startSec": 55.614,
+     "endSec": 55.754
+    },
+    {
+     "text": "thank",
+     "startSec": 55.754,
+     "endSec": 55.954
+    },
+    {
+     "text": "you",
+     "startSec": 55.954,
+     "endSec": 56.174
+    },
+    {
+     "text": "for",
+     "startSec": 56.174,
+     "endSec": 56.294
+    },
+    {
+     "text": "going",
+     "startSec": 56.294,
+     "endSec": 56.494
+    },
+    {
+     "text": "through",
+     "startSec": 56.494,
+     "endSec": 56.734
+    },
+    {
+     "text": "every",
+     "startSec": 56.734,
+     "endSec": 57.014
+    },
+    {
+     "text": "step",
+     "startSec": 57.014,
+     "endSec": 57.374
+    },
+    {
+     "text": "so",
+     "startSec": 57.374,
+     "endSec": 57.654
+    },
+    {
+     "text": "patiently.",
+     "startSec": 57.654,
+     "endSec": 58.034
+    }
+   ],
+   "linking": [
+    {
+     "span": "for going",
+     "type": "weak-form",
+     "ipa": "/fər ˈɡoʊɪŋ/",
+     "noteJa": "for が弱化して /fər/ になり、「フォー ゴーイング」ではなく「ファゴーイング」のように短く軽く聞こえます。"
+    },
+    {
+     "span": "through every",
+     "type": "intrusion",
+     "ipa": "/θruː‿w‿ˈɛvri/",
+     "noteJa": "through の母音 /uː/ の後ろに /w/ が挟まれて every につながり、「スルー エブリ」ではなく「スルーウェブリ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "male",
+   "startSec": 59.649,
+   "endSec": 63.813,
+   "text": "You are welcome, and please call us again if you have any other questions.",
+   "translationJa": "どういたしまして。ほかにもご不明な点があれば、いつでもまたお電話ください。",
+   "chunks": [
+    {
+     "text": "You are welcome,",
+     "startSec": 59.649,
+     "endSec": 60.209
+    },
+    {
+     "text": "and please call us again",
+     "startSec": 60.509,
+     "endSec": 61.549
+    },
+    {
+     "text": "if you have any other questions.",
+     "startSec": 61.549,
+     "endSec": 62.709
+    }
+   ],
+   "words": [
+    {
+     "text": "You",
+     "startSec": 59.649,
+     "endSec": 59.769
+    },
+    {
+     "text": "are",
+     "startSec": 59.769,
+     "endSec": 59.849
+    },
+    {
+     "text": "welcome,",
+     "startSec": 59.849,
+     "endSec": 60.209
+    },
+    {
+     "text": "and",
+     "startSec": 60.509,
+     "endSec": 60.609
+    },
+    {
+     "text": "please",
+     "startSec": 60.609,
+     "endSec": 60.809
+    },
+    {
+     "text": "call",
+     "startSec": 60.809,
+     "endSec": 61.069
+    },
+    {
+     "text": "us",
+     "startSec": 61.069,
+     "endSec": 61.269
+    },
+    {
+     "text": "again",
+     "startSec": 61.269,
+     "endSec": 61.549
+    },
+    {
+     "text": "if",
+     "startSec": 61.549,
+     "endSec": 61.769
+    },
+    {
+     "text": "you",
+     "startSec": 61.769,
+     "endSec": 61.889
+    },
+    {
+     "text": "have",
+     "startSec": 61.889,
+     "endSec": 62.029
+    },
+    {
+     "text": "any",
+     "startSec": 62.029,
+     "endSec": 62.149
+    },
+    {
+     "text": "other",
+     "startSec": 62.149,
+     "endSec": 62.389
+    },
+    {
+     "text": "questions.",
+     "startSec": 62.389,
+     "endSec": 62.709
+    }
+   ],
+   "linking": [
+    {
+     "span": "You are",
+     "type": "intrusion",
+     "ipa": "/ju‿w‿ər/",
+     "noteJa": "You の母音 /u/ の後ろに /w/ が挟まって弱化した are (/ər/) につながり、「ユー アー」ではなく「ユワー」のように短くなめらかに聞こえます。"
+    },
+    {
+     "span": "us again",
+     "type": "linking",
+     "ipa": "/əs‿əˈɡɛn/",
+     "noteJa": "us の語尾の /s/ が again の母音につながって、「アス アゲイン」が「アサゲイン」のように一息で聞こえます。"
+    }
+   ]
+  }
+ ]
+}

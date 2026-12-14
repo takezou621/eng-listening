@@ -1,0 +1,1647 @@
+{
+ "id": "planning-a-study-group",
+ "title": "Planning a Study Group",
+ "titleJa": "勉強会の計画を立てる",
+ "type": "conversation",
+ "level": "intermediate",
+ "category": "study-group",
+ "audio": "audio.m4a",
+ "durationSec": 76.315,
+ "speakerNames": {
+  "female": "Mia",
+  "male": "Tom"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-14T05:37:57Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "female",
+   "startSec": 0.0,
+   "endSec": 5.102,
+   "text": "That lecture was hard to follow. Do you want to study together before the economics final?",
+   "translationJa": "あの講義はついていくのが大変だったね。経済学の期末試験の前に、一緒に勉強しない？",
+   "chunks": [
+    {
+     "text": "That lecture was hard to follow.",
+     "startSec": 0.0,
+     "endSec": 1.5
+    },
+    {
+     "text": "Do you want to study together",
+     "startSec": 2.04,
+     "endSec": 3.14
+    },
+    {
+     "text": "before the economics final?",
+     "startSec": 3.14,
+     "endSec": 4.44
+    }
+   ],
+   "words": [
+    {
+     "text": "That",
+     "startSec": 0.0,
+     "endSec": 0.18
+    },
+    {
+     "text": "lecture",
+     "startSec": 0.18,
+     "endSec": 0.5
+    },
+    {
+     "text": "was",
+     "startSec": 0.5,
+     "endSec": 0.76
+    },
+    {
+     "text": "hard",
+     "startSec": 0.76,
+     "endSec": 1.02
+    },
+    {
+     "text": "to",
+     "startSec": 1.02,
+     "endSec": 1.18
+    },
+    {
+     "text": "follow.",
+     "startSec": 1.18,
+     "endSec": 1.5
+    },
+    {
+     "text": "Do",
+     "startSec": 2.04,
+     "endSec": 2.14
+    },
+    {
+     "text": "you",
+     "startSec": 2.14,
+     "endSec": 2.24
+    },
+    {
+     "text": "want",
+     "startSec": 2.24,
+     "endSec": 2.38
+    },
+    {
+     "text": "to",
+     "startSec": 2.38,
+     "endSec": 2.52
+    },
+    {
+     "text": "study",
+     "startSec": 2.52,
+     "endSec": 2.76
+    },
+    {
+     "text": "together",
+     "startSec": 2.76,
+     "endSec": 3.14
+    },
+    {
+     "text": "before",
+     "startSec": 3.14,
+     "endSec": 3.52
+    },
+    {
+     "text": "the",
+     "startSec": 3.52,
+     "endSec": 3.7
+    },
+    {
+     "text": "economics",
+     "startSec": 3.7,
+     "endSec": 4.08
+    },
+    {
+     "text": "final?",
+     "startSec": 4.08,
+     "endSec": 4.44
+    }
+   ],
+   "linking": [
+    {
+     "span": "want to",
+     "type": "elision",
+     "ipa": "/wɑn‿tə/",
+     "noteJa": "want の語尾の /t/ が次の to の /t/ と重なって落ちて、「ウォント トゥ」ではなく「ウォントゥ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "male",
+   "startSec": 5.602,
+   "endSec": 11.81,
+   "text": "I would love to. The final is next Friday, so we have nine days. Can we meet on Monday and Thursday?",
+   "translationJa": "ぜひそうしたいよ。期末は来週の金曜日だから、あと 9 日ある。月曜と木曜に会えるかな？",
+   "chunks": [
+    {
+     "text": "I would love to.",
+     "startSec": 5.602,
+     "endSec": 6.282
+    },
+    {
+     "text": "The final is next Friday,",
+     "startSec": 6.282,
+     "endSec": 7.862
+    },
+    {
+     "text": "so we have nine days.",
+     "startSec": 8.222,
+     "endSec": 9.122
+    },
+    {
+     "text": "Can we meet on Monday and Thursday?",
+     "startSec": 9.122,
+     "endSec": 11.122
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 5.602,
+     "endSec": 5.682
+    },
+    {
+     "text": "would",
+     "startSec": 5.682,
+     "endSec": 5.782
+    },
+    {
+     "text": "love",
+     "startSec": 5.782,
+     "endSec": 6.002
+    },
+    {
+     "text": "to.",
+     "startSec": 6.002,
+     "endSec": 6.282
+    },
+    {
+     "text": "The",
+     "startSec": 6.282,
+     "endSec": 6.742
+    },
+    {
+     "text": "final",
+     "startSec": 6.742,
+     "endSec": 6.982
+    },
+    {
+     "text": "is",
+     "startSec": 6.982,
+     "endSec": 7.282
+    },
+    {
+     "text": "next",
+     "startSec": 7.282,
+     "endSec": 7.442
+    },
+    {
+     "text": "Friday,",
+     "startSec": 7.442,
+     "endSec": 7.862
+    },
+    {
+     "text": "so",
+     "startSec": 8.222,
+     "endSec": 8.322
+    },
+    {
+     "text": "we",
+     "startSec": 8.322,
+     "endSec": 8.442
+    },
+    {
+     "text": "have",
+     "startSec": 8.442,
+     "endSec": 8.582
+    },
+    {
+     "text": "nine",
+     "startSec": 8.582,
+     "endSec": 8.782
+    },
+    {
+     "text": "days.",
+     "startSec": 8.782,
+     "endSec": 9.122
+    },
+    {
+     "text": "Can",
+     "startSec": 9.122,
+     "endSec": 9.842
+    },
+    {
+     "text": "we",
+     "startSec": 9.842,
+     "endSec": 9.962
+    },
+    {
+     "text": "meet",
+     "startSec": 9.962,
+     "endSec": 10.142
+    },
+    {
+     "text": "on",
+     "startSec": 10.142,
+     "endSec": 10.282
+    },
+    {
+     "text": "Monday",
+     "startSec": 10.282,
+     "endSec": 10.482
+    },
+    {
+     "text": "and",
+     "startSec": 10.482,
+     "endSec": 10.862
+    },
+    {
+     "text": "Thursday?",
+     "startSec": 10.862,
+     "endSec": 11.122
+    }
+   ],
+   "linking": [
+    {
+     "span": "on Monday",
+     "type": "assimilation",
+     "ipa": "/ɑm ˈmʌndeɪ/",
+     "noteJa": "on の語尾の /n/ が次の /m/ (両唇音) に合わせて /m/ に変わり、「オン マンデイ」ではなく「オムマンデイ」のように唇を閉じて聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "startSec": 12.31,
+   "endSec": 17.526,
+   "text": "I have a part-time job on Monday and Thursday. Could we meet on Wednesday morning instead?",
+   "translationJa": "月曜と木曜はアルバイトがあるの。代わりに水曜の朝にできる？",
+   "chunks": [
+    {
+     "text": "I have a part-time job on Monday and Thursday.",
+     "startSec": 12.31,
+     "endSec": 14.49
+    },
+    {
+     "text": "Could we meet on Wednesday morning instead?",
+     "startSec": 15.27,
+     "endSec": 16.95
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 12.31,
+     "endSec": 12.39
+    },
+    {
+     "text": "have",
+     "startSec": 12.39,
+     "endSec": 12.57
+    },
+    {
+     "text": "a",
+     "startSec": 12.57,
+     "endSec": 12.67
+    },
+    {
+     "text": "part-time",
+     "startSec": 12.67,
+     "endSec": 13.21
+    },
+    {
+     "text": "job",
+     "startSec": 13.21,
+     "endSec": 13.45
+    },
+    {
+     "text": "on",
+     "startSec": 13.45,
+     "endSec": 13.67
+    },
+    {
+     "text": "Monday",
+     "startSec": 13.67,
+     "endSec": 13.99
+    },
+    {
+     "text": "and",
+     "startSec": 13.99,
+     "endSec": 14.23
+    },
+    {
+     "text": "Thursday.",
+     "startSec": 14.23,
+     "endSec": 14.49
+    },
+    {
+     "text": "Could",
+     "startSec": 15.27,
+     "endSec": 15.37
+    },
+    {
+     "text": "we",
+     "startSec": 15.37,
+     "endSec": 15.49
+    },
+    {
+     "text": "meet",
+     "startSec": 15.49,
+     "endSec": 15.69
+    },
+    {
+     "text": "on",
+     "startSec": 15.69,
+     "endSec": 15.85
+    },
+    {
+     "text": "Wednesday",
+     "startSec": 15.85,
+     "endSec": 16.03
+    },
+    {
+     "text": "morning",
+     "startSec": 16.03,
+     "endSec": 16.51
+    },
+    {
+     "text": "instead?",
+     "startSec": 16.51,
+     "endSec": 16.95
+    }
+   ],
+   "linking": [
+    {
+     "span": "job on",
+     "type": "linking",
+     "ipa": "/dʒɑb‿ɑn/",
+     "noteJa": "job の語尾の /b/ が次の on の母音につながって、「ジョブ オン」ではなく「ジョボン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "startSec": 18.026,
+   "endSec": 23.544,
+   "text": "Wednesday is fine. Let's meet in front of the library at nine, and then we can go in together.",
+   "translationJa": "水曜ならいいよ。9 時に図書館の前で会って、それから一緒に入ろう。",
+   "chunks": [
+    {
+     "text": "Wednesday is fine.",
+     "startSec": 18.026,
+     "endSec": 18.946
+    },
+    {
+     "text": "Let's meet in front of the library at nine,",
+     "startSec": 19.266,
+     "endSec": 21.166
+    },
+    {
+     "text": "and then we can go in together.",
+     "startSec": 21.506,
+     "endSec": 22.586
+    }
+   ],
+   "words": [
+    {
+     "text": "Wednesday",
+     "startSec": 18.026,
+     "endSec": 18.326
+    },
+    {
+     "text": "is",
+     "startSec": 18.326,
+     "endSec": 18.606
+    },
+    {
+     "text": "fine.",
+     "startSec": 18.606,
+     "endSec": 18.946
+    },
+    {
+     "text": "Let's",
+     "startSec": 19.266,
+     "endSec": 19.526
+    },
+    {
+     "text": "meet",
+     "startSec": 19.526,
+     "endSec": 19.686
+    },
+    {
+     "text": "in",
+     "startSec": 19.686,
+     "endSec": 19.846
+    },
+    {
+     "text": "front",
+     "startSec": 19.846,
+     "endSec": 20.046
+    },
+    {
+     "text": "of",
+     "startSec": 20.046,
+     "endSec": 20.206
+    },
+    {
+     "text": "the",
+     "startSec": 20.206,
+     "endSec": 20.306
+    },
+    {
+     "text": "library",
+     "startSec": 20.306,
+     "endSec": 20.586
+    },
+    {
+     "text": "at",
+     "startSec": 20.586,
+     "endSec": 20.926
+    },
+    {
+     "text": "nine,",
+     "startSec": 20.926,
+     "endSec": 21.166
+    },
+    {
+     "text": "and",
+     "startSec": 21.506,
+     "endSec": 21.606
+    },
+    {
+     "text": "then",
+     "startSec": 21.606,
+     "endSec": 21.706
+    },
+    {
+     "text": "we",
+     "startSec": 21.706,
+     "endSec": 21.846
+    },
+    {
+     "text": "can",
+     "startSec": 21.846,
+     "endSec": 21.966
+    },
+    {
+     "text": "go",
+     "startSec": 21.966,
+     "endSec": 22.146
+    },
+    {
+     "text": "in",
+     "startSec": 22.146,
+     "endSec": 22.266
+    },
+    {
+     "text": "together.",
+     "startSec": 22.266,
+     "endSec": 22.586
+    }
+   ],
+   "linking": [
+    {
+     "span": "meet in",
+     "type": "flapping",
+     "ipa": "/miːɾ‿ɪn/",
+     "noteJa": "meet の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「ミート イン」ではなく「ミーリン」のように一息で聞こえます。"
+    },
+    {
+     "span": "can go",
+     "type": "assimilation",
+     "ipa": "/kəŋ ˈɡoʊ/",
+     "noteJa": "弱化した can の語尾の /n/ が次の軟口蓋音 /ɡ/ に合わせて /ŋ/ に変わり、「カン ゴー」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "startSec": 24.044,
+   "endSec": 31.683,
+   "text": "Nine is a bit early for me. Can we make it ten? In case the room is full, we can get a table on the second floor.",
+   "translationJa": "9 時は私には少し早いな。10 時にできる？部屋がいっぱいだった場合に備えて、2 階のテーブルを取れるから。",
+   "chunks": [
+    {
+     "text": "Nine is a bit early for me.",
+     "startSec": 24.044,
+     "endSec": 25.484
+    },
+    {
+     "text": "Can we make it ten?",
+     "startSec": 25.964,
+     "endSec": 26.844
+    },
+    {
+     "text": "In case the room is full,",
+     "startSec": 27.364,
+     "endSec": 28.564
+    },
+    {
+     "text": "we can get a table on the second floor.",
+     "startSec": 28.984,
+     "endSec": 30.824
+    }
+   ],
+   "words": [
+    {
+     "text": "Nine",
+     "startSec": 24.044,
+     "endSec": 24.244
+    },
+    {
+     "text": "is",
+     "startSec": 24.244,
+     "endSec": 24.484
+    },
+    {
+     "text": "a",
+     "startSec": 24.484,
+     "endSec": 24.584
+    },
+    {
+     "text": "bit",
+     "startSec": 24.584,
+     "endSec": 24.724
+    },
+    {
+     "text": "early",
+     "startSec": 24.724,
+     "endSec": 25.004
+    },
+    {
+     "text": "for",
+     "startSec": 25.004,
+     "endSec": 25.284
+    },
+    {
+     "text": "me.",
+     "startSec": 25.284,
+     "endSec": 25.484
+    },
+    {
+     "text": "Can",
+     "startSec": 25.964,
+     "endSec": 26.104
+    },
+    {
+     "text": "we",
+     "startSec": 26.104,
+     "endSec": 26.224
+    },
+    {
+     "text": "make",
+     "startSec": 26.224,
+     "endSec": 26.424
+    },
+    {
+     "text": "it",
+     "startSec": 26.424,
+     "endSec": 26.584
+    },
+    {
+     "text": "ten?",
+     "startSec": 26.584,
+     "endSec": 26.844
+    },
+    {
+     "text": "In",
+     "startSec": 27.364,
+     "endSec": 27.524
+    },
+    {
+     "text": "case",
+     "startSec": 27.524,
+     "endSec": 27.704
+    },
+    {
+     "text": "the",
+     "startSec": 27.704,
+     "endSec": 27.944
+    },
+    {
+     "text": "room",
+     "startSec": 27.944,
+     "endSec": 28.144
+    },
+    {
+     "text": "is",
+     "startSec": 28.144,
+     "endSec": 28.284
+    },
+    {
+     "text": "full,",
+     "startSec": 28.284,
+     "endSec": 28.564
+    },
+    {
+     "text": "we",
+     "startSec": 28.984,
+     "endSec": 29.124
+    },
+    {
+     "text": "can",
+     "startSec": 29.124,
+     "endSec": 29.264
+    },
+    {
+     "text": "get",
+     "startSec": 29.264,
+     "endSec": 29.424
+    },
+    {
+     "text": "a",
+     "startSec": 29.424,
+     "endSec": 29.524
+    },
+    {
+     "text": "table",
+     "startSec": 29.524,
+     "endSec": 29.864
+    },
+    {
+     "text": "on",
+     "startSec": 29.864,
+     "endSec": 30.064
+    },
+    {
+     "text": "the",
+     "startSec": 30.064,
+     "endSec": 30.164
+    },
+    {
+     "text": "second",
+     "startSec": 30.164,
+     "endSec": 30.484
+    },
+    {
+     "text": "floor.",
+     "startSec": 30.484,
+     "endSec": 30.824
+    }
+   ],
+   "linking": [
+    {
+     "span": "In case",
+     "type": "assimilation",
+     "ipa": "/ɪŋ keɪs/",
+     "noteJa": "In の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「イン ケイス」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+    },
+    {
+     "span": "can get",
+     "type": "assimilation",
+     "ipa": "/kəŋ ɡɛt/",
+     "noteJa": "弱化した can の語尾の /n/ が次の軟口蓋音 /ɡ/ に合わせて /ŋ/ に変わり、「カン ゲット」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "startSec": 32.183,
+   "endSec": 37.608,
+   "text": "Ten is fine. I can bring my notes from class. Would you make a short quiz for the key terms?",
+   "translationJa": "10 時でいいよ。僕は授業のノートを持っていける。キーワードの短いクイズを作ってくれる？",
+   "chunks": [
+    {
+     "text": "Ten is fine.",
+     "startSec": 32.183,
+     "endSec": 32.903
+    },
+    {
+     "text": "I can bring my notes from class.",
+     "startSec": 33.203,
+     "endSec": 34.523
+    },
+    {
+     "text": "Would you make a short quiz",
+     "startSec": 34.523,
+     "endSec": 36.203
+    },
+    {
+     "text": "for the key terms?",
+     "startSec": 36.203,
+     "endSec": 37.023
+    }
+   ],
+   "words": [
+    {
+     "text": "Ten",
+     "startSec": 32.183,
+     "endSec": 32.363
+    },
+    {
+     "text": "is",
+     "startSec": 32.363,
+     "endSec": 32.543
+    },
+    {
+     "text": "fine.",
+     "startSec": 32.543,
+     "endSec": 32.903
+    },
+    {
+     "text": "I",
+     "startSec": 33.203,
+     "endSec": 33.343
+    },
+    {
+     "text": "can",
+     "startSec": 33.343,
+     "endSec": 33.463
+    },
+    {
+     "text": "bring",
+     "startSec": 33.463,
+     "endSec": 33.623
+    },
+    {
+     "text": "my",
+     "startSec": 33.623,
+     "endSec": 33.803
+    },
+    {
+     "text": "notes",
+     "startSec": 33.803,
+     "endSec": 34.003
+    },
+    {
+     "text": "from",
+     "startSec": 34.003,
+     "endSec": 34.263
+    },
+    {
+     "text": "class.",
+     "startSec": 34.263,
+     "endSec": 34.523
+    },
+    {
+     "text": "Would",
+     "startSec": 34.523,
+     "endSec": 35.323
+    },
+    {
+     "text": "you",
+     "startSec": 35.323,
+     "endSec": 35.443
+    },
+    {
+     "text": "make",
+     "startSec": 35.443,
+     "endSec": 35.563
+    },
+    {
+     "text": "a",
+     "startSec": 35.563,
+     "endSec": 35.683
+    },
+    {
+     "text": "short",
+     "startSec": 35.683,
+     "endSec": 35.883
+    },
+    {
+     "text": "quiz",
+     "startSec": 35.883,
+     "endSec": 36.203
+    },
+    {
+     "text": "for",
+     "startSec": 36.203,
+     "endSec": 36.463
+    },
+    {
+     "text": "the",
+     "startSec": 36.463,
+     "endSec": 36.563
+    },
+    {
+     "text": "key",
+     "startSec": 36.563,
+     "endSec": 36.723
+    },
+    {
+     "text": "terms?",
+     "startSec": 36.723,
+     "endSec": 37.023
+    }
+   ],
+   "linking": [
+    {
+     "span": "Would you",
+     "type": "palatalization",
+     "ipa": "/ˈwʊdʒu/",
+     "noteJa": "Would の語尾の /d/ が次の you の /j/ とくっついて /ʤ/ になり、「ウッド ユー」ではなく「ウジュ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "startSec": 38.108,
+   "endSec": 46.272,
+   "text": "Sure. I made one for the last test, so I can update that and bring two copies. Studying with a quiz would be a good plan.",
+   "translationJa": "いいよ。前回のテスト用に 1 つ作ったから、それを更新して 2 部持っていくね。クイズを使って勉強するのはいい案だと思う。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 38.108,
+     "endSec": 38.388
+    },
+    {
+     "text": "I made one for the last test,",
+     "startSec": 38.688,
+     "endSec": 40.208
+    },
+    {
+     "text": "so I can update that and bring two copies.",
+     "startSec": 40.588,
+     "endSec": 42.768
+    },
+    {
+     "text": "Studying with a quiz would be a good plan.",
+     "startSec": 43.748,
+     "endSec": 45.728
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 38.108,
+     "endSec": 38.388
+    },
+    {
+     "text": "I",
+     "startSec": 38.688,
+     "endSec": 38.888
+    },
+    {
+     "text": "made",
+     "startSec": 38.888,
+     "endSec": 39.028
+    },
+    {
+     "text": "one",
+     "startSec": 39.028,
+     "endSec": 39.308
+    },
+    {
+     "text": "for",
+     "startSec": 39.308,
+     "endSec": 39.488
+    },
+    {
+     "text": "the",
+     "startSec": 39.488,
+     "endSec": 39.608
+    },
+    {
+     "text": "last",
+     "startSec": 39.608,
+     "endSec": 39.788
+    },
+    {
+     "text": "test,",
+     "startSec": 39.788,
+     "endSec": 40.208
+    },
+    {
+     "text": "so",
+     "startSec": 40.588,
+     "endSec": 40.788
+    },
+    {
+     "text": "I",
+     "startSec": 40.788,
+     "endSec": 40.928
+    },
+    {
+     "text": "can",
+     "startSec": 40.928,
+     "endSec": 41.068
+    },
+    {
+     "text": "update",
+     "startSec": 41.068,
+     "endSec": 41.288
+    },
+    {
+     "text": "that",
+     "startSec": 41.288,
+     "endSec": 41.668
+    },
+    {
+     "text": "and",
+     "startSec": 41.668,
+     "endSec": 41.848
+    },
+    {
+     "text": "bring",
+     "startSec": 41.848,
+     "endSec": 42.048
+    },
+    {
+     "text": "two",
+     "startSec": 42.048,
+     "endSec": 42.308
+    },
+    {
+     "text": "copies.",
+     "startSec": 42.308,
+     "endSec": 42.768
+    },
+    {
+     "text": "Studying",
+     "startSec": 43.748,
+     "endSec": 44.168
+    },
+    {
+     "text": "with",
+     "startSec": 44.168,
+     "endSec": 44.328
+    },
+    {
+     "text": "a",
+     "startSec": 44.328,
+     "endSec": 44.408
+    },
+    {
+     "text": "quiz",
+     "startSec": 44.408,
+     "endSec": 44.648
+    },
+    {
+     "text": "would",
+     "startSec": 44.648,
+     "endSec": 44.928
+    },
+    {
+     "text": "be",
+     "startSec": 44.928,
+     "endSec": 45.088
+    },
+    {
+     "text": "a",
+     "startSec": 45.088,
+     "endSec": 45.188
+    },
+    {
+     "text": "good",
+     "startSec": 45.188,
+     "endSec": 45.348
+    },
+    {
+     "text": "plan.",
+     "startSec": 45.348,
+     "endSec": 45.728
+    }
+   ],
+   "linking": [
+    {
+     "span": "would be",
+     "type": "assimilation",
+     "ipa": "/wʊb bi/",
+     "noteJa": "would の語尾の /d/ が次の /b/ (両唇音) の影響で /b/ になり、「ウッドビー」ではなく「ウッビー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "startSec": 46.772,
+   "endSec": 52.681,
+   "text": "Two copies should be enough. I will bring a good marker and some snacks. How should we keep in touch?",
+   "translationJa": "2 部あれば十分だろう。いいマーカーとおやつを持っていくよ。連絡はどうやって取ろうか？",
+   "chunks": [
+    {
+     "text": "Two copies should be enough.",
+     "startSec": 46.772,
+     "endSec": 48.072
+    },
+    {
+     "text": "I will bring a good marker and some snacks.",
+     "startSec": 48.612,
+     "endSec": 50.452
+    },
+    {
+     "text": "How should we keep in touch?",
+     "startSec": 51.052,
+     "endSec": 52.052
+    }
+   ],
+   "words": [
+    {
+     "text": "Two",
+     "startSec": 46.772,
+     "endSec": 46.912
+    },
+    {
+     "text": "copies",
+     "startSec": 46.912,
+     "endSec": 47.312
+    },
+    {
+     "text": "should",
+     "startSec": 47.312,
+     "endSec": 47.592
+    },
+    {
+     "text": "be",
+     "startSec": 47.592,
+     "endSec": 47.752
+    },
+    {
+     "text": "enough.",
+     "startSec": 47.752,
+     "endSec": 48.072
+    },
+    {
+     "text": "I",
+     "startSec": 48.612,
+     "endSec": 48.712
+    },
+    {
+     "text": "will",
+     "startSec": 48.712,
+     "endSec": 48.832
+    },
+    {
+     "text": "bring",
+     "startSec": 48.832,
+     "endSec": 48.992
+    },
+    {
+     "text": "a",
+     "startSec": 48.992,
+     "endSec": 49.132
+    },
+    {
+     "text": "good",
+     "startSec": 49.132,
+     "endSec": 49.312
+    },
+    {
+     "text": "marker",
+     "startSec": 49.312,
+     "endSec": 49.572
+    },
+    {
+     "text": "and",
+     "startSec": 49.572,
+     "endSec": 49.892
+    },
+    {
+     "text": "some",
+     "startSec": 49.892,
+     "endSec": 50.072
+    },
+    {
+     "text": "snacks.",
+     "startSec": 50.072,
+     "endSec": 50.452
+    },
+    {
+     "text": "How",
+     "startSec": 51.052,
+     "endSec": 51.172
+    },
+    {
+     "text": "should",
+     "startSec": 51.172,
+     "endSec": 51.332
+    },
+    {
+     "text": "we",
+     "startSec": 51.332,
+     "endSec": 51.472
+    },
+    {
+     "text": "keep",
+     "startSec": 51.472,
+     "endSec": 51.632
+    },
+    {
+     "text": "in",
+     "startSec": 51.632,
+     "endSec": 51.792
+    },
+    {
+     "text": "touch?",
+     "startSec": 51.792,
+     "endSec": 52.052
+    }
+   ],
+   "linking": [
+    {
+     "span": "good marker",
+     "type": "assimilation",
+     "ipa": "/ɡʊb ˈmɑrkər/",
+     "noteJa": "good の語尾の /d/ が次の /m/ (両唇音) に引きずられて /b/ に変わり、「グッドマーカー」ではなく「グッブマーカー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "startSec": 53.181,
+   "endSec": 60.495,
+   "text": "Let's use the group chat. If something comes up, send a message by eight the night before, and we can move the day.",
+   "translationJa": "グループチャットを使おう。何かあったら前日の夜 8 時までにメッセージを送って。そうしたら日を動かせるから。",
+   "chunks": [
+    {
+     "text": "Let's use the group chat.",
+     "startSec": 53.181,
+     "endSec": 54.301
+    },
+    {
+     "text": "If something comes up,",
+     "startSec": 54.301,
+     "endSec": 55.981
+    },
+    {
+     "text": "send a message by eight the night before,",
+     "startSec": 56.341,
+     "endSec": 58.221
+    },
+    {
+     "text": "and we can move the day.",
+     "startSec": 58.661,
+     "endSec": 59.621
+    }
+   ],
+   "words": [
+    {
+     "text": "Let's",
+     "startSec": 53.181,
+     "endSec": 53.461
+    },
+    {
+     "text": "use",
+     "startSec": 53.461,
+     "endSec": 53.601
+    },
+    {
+     "text": "the",
+     "startSec": 53.601,
+     "endSec": 53.781
+    },
+    {
+     "text": "group",
+     "startSec": 53.781,
+     "endSec": 53.981
+    },
+    {
+     "text": "chat.",
+     "startSec": 53.981,
+     "endSec": 54.301
+    },
+    {
+     "text": "If",
+     "startSec": 54.301,
+     "endSec": 55.041
+    },
+    {
+     "text": "something",
+     "startSec": 55.041,
+     "endSec": 55.361
+    },
+    {
+     "text": "comes",
+     "startSec": 55.361,
+     "endSec": 55.701
+    },
+    {
+     "text": "up,",
+     "startSec": 55.701,
+     "endSec": 55.981
+    },
+    {
+     "text": "send",
+     "startSec": 56.341,
+     "endSec": 56.561
+    },
+    {
+     "text": "a",
+     "startSec": 56.561,
+     "endSec": 56.741
+    },
+    {
+     "text": "message",
+     "startSec": 56.741,
+     "endSec": 57.001
+    },
+    {
+     "text": "by",
+     "startSec": 57.001,
+     "endSec": 57.281
+    },
+    {
+     "text": "eight",
+     "startSec": 57.281,
+     "endSec": 57.481
+    },
+    {
+     "text": "the",
+     "startSec": 57.481,
+     "endSec": 57.681
+    },
+    {
+     "text": "night",
+     "startSec": 57.681,
+     "endSec": 57.841
+    },
+    {
+     "text": "before,",
+     "startSec": 57.841,
+     "endSec": 58.221
+    },
+    {
+     "text": "and",
+     "startSec": 58.661,
+     "endSec": 58.821
+    },
+    {
+     "text": "we",
+     "startSec": 58.821,
+     "endSec": 58.921
+    },
+    {
+     "text": "can",
+     "startSec": 58.921,
+     "endSec": 59.081
+    },
+    {
+     "text": "move",
+     "startSec": 59.081,
+     "endSec": 59.281
+    },
+    {
+     "text": "the",
+     "startSec": 59.281,
+     "endSec": 59.441
+    },
+    {
+     "text": "day.",
+     "startSec": 59.441,
+     "endSec": 59.621
+    }
+   ],
+   "linking": [
+    {
+     "span": "comes up,",
+     "type": "linking",
+     "ipa": "/kʌmz‿ʌp/",
+     "noteJa": "comes の語尾の /z/ が次の up の母音につながって、「カムズ アップ」ではなく「カムザップ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "startSec": 60.995,
+   "endSec": 68.021,
+   "text": "Got it. I will call you by seven in case I cannot make it. Then we can pick another day when both of us are free.",
+   "translationJa": "わかった。もし行けなくなった場合に備えて 7 時までに電話するよ。そうしたら二人とも空いている別の日にしよう。",
+   "chunks": [
+    {
+     "text": "Got it.",
+     "startSec": 60.995,
+     "endSec": 61.335
+    },
+    {
+     "text": "I will call you by seven in case I cannot make it.",
+     "startSec": 61.575,
+     "endSec": 64.075
+    },
+    {
+     "text": "Then we can pick another day",
+     "startSec": 64.795,
+     "endSec": 65.975
+    },
+    {
+     "text": "when both of us are free.",
+     "startSec": 65.975,
+     "endSec": 67.095
+    }
+   ],
+   "words": [
+    {
+     "text": "Got",
+     "startSec": 60.995,
+     "endSec": 61.195
+    },
+    {
+     "text": "it.",
+     "startSec": 61.195,
+     "endSec": 61.335
+    },
+    {
+     "text": "I",
+     "startSec": 61.575,
+     "endSec": 61.695
+    },
+    {
+     "text": "will",
+     "startSec": 61.695,
+     "endSec": 61.815
+    },
+    {
+     "text": "call",
+     "startSec": 61.815,
+     "endSec": 62.015
+    },
+    {
+     "text": "you",
+     "startSec": 62.015,
+     "endSec": 62.195
+    },
+    {
+     "text": "by",
+     "startSec": 62.195,
+     "endSec": 62.335
+    },
+    {
+     "text": "seven",
+     "startSec": 62.335,
+     "endSec": 62.615
+    },
+    {
+     "text": "in",
+     "startSec": 62.615,
+     "endSec": 62.895
+    },
+    {
+     "text": "case",
+     "startSec": 62.895,
+     "endSec": 63.095
+    },
+    {
+     "text": "I",
+     "startSec": 63.095,
+     "endSec": 63.315
+    },
+    {
+     "text": "cannot",
+     "startSec": 63.315,
+     "endSec": 63.555
+    },
+    {
+     "text": "make",
+     "startSec": 63.555,
+     "endSec": 63.835
+    },
+    {
+     "text": "it.",
+     "startSec": 63.835,
+     "endSec": 64.075
+    },
+    {
+     "text": "Then",
+     "startSec": 64.795,
+     "endSec": 64.955
+    },
+    {
+     "text": "we",
+     "startSec": 64.955,
+     "endSec": 65.075
+    },
+    {
+     "text": "can",
+     "startSec": 65.075,
+     "endSec": 65.215
+    },
+    {
+     "text": "pick",
+     "startSec": 65.215,
+     "endSec": 65.395
+    },
+    {
+     "text": "another",
+     "startSec": 65.395,
+     "endSec": 65.675
+    },
+    {
+     "text": "day",
+     "startSec": 65.675,
+     "endSec": 65.975
+    },
+    {
+     "text": "when",
+     "startSec": 65.975,
+     "endSec": 66.195
+    },
+    {
+     "text": "both",
+     "startSec": 66.195,
+     "endSec": 66.415
+    },
+    {
+     "text": "of",
+     "startSec": 66.415,
+     "endSec": 66.595
+    },
+    {
+     "text": "us",
+     "startSec": 66.595,
+     "endSec": 66.715
+    },
+    {
+     "text": "are",
+     "startSec": 66.715,
+     "endSec": 66.835
+    },
+    {
+     "text": "free.",
+     "startSec": 66.835,
+     "endSec": 67.095
+    }
+   ],
+   "linking": [
+    {
+     "span": "cannot make",
+     "type": "assimilation",
+     "ipa": "/ˈkænɑp meɪk/",
+     "noteJa": "cannot の語尾の /t/ が次の /m/ (両唇音) に合わせて /p/ に変わり、「キャノット メイク」ではなく「キャノップ メイク」のように聞こえます。"
+    },
+    {
+     "span": "in case",
+     "type": "assimilation",
+     "ipa": "/ɪŋ keɪs/",
+     "noteJa": "in の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「イン ケイス」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "startSec": 68.521,
+   "endSec": 76.315,
+   "text": "Perfect. So, Wednesday at ten in front of the library. Bring your notes, and I will bring the quiz. See you then!",
+   "translationJa": "完璧。じゃあ水曜の 10 時に図書館の前で。ノートを持ってきてね。クイズは私が持っていく。それじゃまたね！",
+   "chunks": [
+    {
+     "text": "Perfect.",
+     "startSec": 68.521,
+     "endSec": 68.921
+    },
+    {
+     "text": "So, Wednesday at ten",
+     "startSec": 69.241,
+     "endSec": 70.861
+    },
+    {
+     "text": "in front of the library.",
+     "startSec": 70.861,
+     "endSec": 71.921
+    },
+    {
+     "text": "Bring your notes,",
+     "startSec": 71.921,
+     "endSec": 73.261
+    },
+    {
+     "text": "and I will bring the quiz.",
+     "startSec": 73.581,
+     "endSec": 74.601
+    },
+    {
+     "text": "See you then!",
+     "startSec": 75.301,
+     "endSec": 75.921
+    }
+   ],
+   "words": [
+    {
+     "text": "Perfect.",
+     "startSec": 68.521,
+     "endSec": 68.921
+    },
+    {
+     "text": "So,",
+     "startSec": 69.241,
+     "endSec": 69.661
+    },
+    {
+     "text": "Wednesday",
+     "startSec": 69.961,
+     "endSec": 70.221
+    },
+    {
+     "text": "at",
+     "startSec": 70.221,
+     "endSec": 70.641
+    },
+    {
+     "text": "ten",
+     "startSec": 70.641,
+     "endSec": 70.861
+    },
+    {
+     "text": "in",
+     "startSec": 70.861,
+     "endSec": 71.121
+    },
+    {
+     "text": "front",
+     "startSec": 71.121,
+     "endSec": 71.321
+    },
+    {
+     "text": "of",
+     "startSec": 71.321,
+     "endSec": 71.521
+    },
+    {
+     "text": "the",
+     "startSec": 71.521,
+     "endSec": 71.621
+    },
+    {
+     "text": "library.",
+     "startSec": 71.621,
+     "endSec": 71.921
+    },
+    {
+     "text": "Bring",
+     "startSec": 71.921,
+     "endSec": 72.781
+    },
+    {
+     "text": "your",
+     "startSec": 72.781,
+     "endSec": 72.961
+    },
+    {
+     "text": "notes,",
+     "startSec": 72.961,
+     "endSec": 73.261
+    },
+    {
+     "text": "and",
+     "startSec": 73.581,
+     "endSec": 73.721
+    },
+    {
+     "text": "I",
+     "startSec": 73.721,
+     "endSec": 73.861
+    },
+    {
+     "text": "will",
+     "startSec": 73.861,
+     "endSec": 74.021
+    },
+    {
+     "text": "bring",
+     "startSec": 74.021,
+     "endSec": 74.201
+    },
+    {
+     "text": "the",
+     "startSec": 74.201,
+     "endSec": 74.381
+    },
+    {
+     "text": "quiz.",
+     "startSec": 74.381,
+     "endSec": 74.601
+    },
+    {
+     "text": "See",
+     "startSec": 75.301,
+     "endSec": 75.461
+    },
+    {
+     "text": "you",
+     "startSec": 75.461,
+     "endSec": 75.681
+    },
+    {
+     "text": "then!",
+     "startSec": 75.681,
+     "endSec": 75.921
+    }
+   ],
+   "linking": [
+    {
+     "span": "front of",
+     "type": "linking",
+     "ipa": "/frʌnt‿əv/",
+     "noteJa": "front の語尾の /t/ が次の of の母音につながって、「フロント オブ」ではなく「フロンタヴ」のように一息で聞こえます。"
+    }
+   ]
+  }
+ ]
+}
