@@ -346,17 +346,21 @@ test('resolveLessonPath: source を渡すと再開・先頭のどちらにも fr
   assert.equal(resolveLessonPath('L', 'resume', 6), '/lesson?lesson=L&sentence=6');
 });
 
-test('openLessonWithResume: source は直接遷移・再開選択のどちらのパスにも引き継がれる', () => {
-  for (const resumeAt of [null, 3]) {
+test('openLessonWithResume: source は直接遷移・「先頭から」・「文 N から再開」のすべてに引き継がれる', () => {
+  const cases = [
+    { resumeAt: null, pick: null, expected: '/lesson?lesson=L&from=weak_phrase' },
+    { resumeAt: 3, pick: (b) => b.text === '先頭から', expected: '/lesson?lesson=L&from=weak_phrase' },
+    { resumeAt: 3, pick: (b) => b.style === 'default', expected: '/lesson?lesson=L&from=weak_phrase&sentence=4' },
+  ];
+  for (const { resumeAt, pick, expected } of cases) {
     const pushed = [];
     openLessonWithResume({
       lessonId: 'L',
       source: 'weak_phrase',
       resumeAt,
       push: (path) => pushed.push(path),
-      alert: (_t, _m, buttons) => buttons.find((b) => b.style !== 'cancel')?.onPress?.(),
+      alert: (_t, _m, buttons) => buttons.find(pick)?.onPress?.(),
     });
-    assert.equal(pushed.length, 1);
-    assert.equal(pushed[0].startsWith('/lesson?lesson=L&from=weak_phrase'), true, pushed[0]);
+    assert.deepEqual(pushed, [expected]);
   }
 });

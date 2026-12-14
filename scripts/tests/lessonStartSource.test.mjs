@@ -47,17 +47,43 @@ function findLessonTransitions() {
       const from = m[0].match(new RegExp(`(?:[?&])from=${value}`));
       found.push({ file: rel, line: lineOf(text, m.index), from: from ? from[1] : null });
     }
-    // (b) オブジェクト記法 `pathname: '/lesson'` — 直後の params ブロックから from を探す
-    for (const m of text.matchAll(/pathname:\s*'\/lesson'/g)) {
-      const block = text.slice(m.index, m.index + 400);
-      const from = block.match(/from:\s*'([^']+)'/);
+    // (b) オブジェクト記法 `pathname: '/lesson'` — `params: { ... }` をブレース深さで切り出して from を探す (別オブジェクトの from を拾わない)
+    for (const m of text.matchAll(/pathname:\s*['"]\/lesson['"]/g)) {
+      const rest = text.slice(m.index, m.index + 800);
+      const paramsIdx = rest.indexOf('params');
+      const start = paramsIdx >= 0 ? rest.indexOf('{', paramsIdx) : -1;
+      let depth = 0;
+      let end = -1;
+      for (let i = start; i >= 0 && i < rest.length; i++) {
+        if (rest[i] === '{') depth++;
+        else if (rest[i] === '}' && --depth === 0) {
+          end = i;
+          break;
+        }
+      }
+      const block = end > 0 ? rest.slice(start, end) : '';
+      const from = block.match(/from:\s*['"]([^'"]+)['"]/);
       found.push({ file: rel, line: lineOf(text, m.index), from: from ? from[1] : null });
     }
-    // (c) ホームの openLesson(id, source) (lessonResumeStore.openLessonWithResume 経由)
-    for (const m of text.matchAll(/openLesson\(([^()]*(?:\([^()]*\)[^()]*)*)\)/g)) {
-      const args = m[1];
-      const from = args.match(/,\s*'([^']+)'\s*$/);
-      found.push({ file: rel, line: lineOf(text, m.index), from: from ? from[1] : null });
+    // (c) ホームのローカルラッパー openLesson(id, source) と、openLessonWithResume({ ... }) の直接呼び出し
+    //     (openLessonWithResume は source が省略可能なため、型チェックでは抜けを検出できない)
+    for (const m of text.matchAll(/(?:openLesson|openLessonWithResume)\(([^()]*(?:\([^()]*\)[^()]*)*)\)/g)) {
+      const args = m[1].trim();
+      let from = null;
+      if (args.startsWith('{')) {
+        // オブジェクト引数: `source: 'x'` のリテラルか、ラッパー本体の `source,` ショートハンド (呼び出し側で検証済みの値をそのまま渡す)
+        const lit = args.match(/[{,\s]source:\s*['"]([^'"]+)['"]/);
+        const shorthand = /[{,\s]source\s*,\s*[\w}]/.test(args) || /[{,\s]source\s*,\s*$/.test(args);
+        if (shorthand) continue; // ラッパー本体は呼び出し側のリテラルをそのまま渡すだけ (値の検証は呼び出し側で)
+        from = lit ? lit[1] : null;
+      } else if (!/^[A-Za-z_]+\s*:\s*[A-Za-z]/.test(args)) {
+        // 位置引数: ラッパーの定義 `(lessonId: string, source: LessonStartSource) =>` と関数宣言は呼び出しではない
+        const lit = args.match(/,\s*['"]([^'"]+)['"]\s*$/);
+        from = lit ? lit[1] : null;
+      } else {
+        continue;
+      }
+      found.push({ file: rel, line: lineOf(text, m.index), from });
     }
   }
   return found;

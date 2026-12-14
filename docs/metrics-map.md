@@ -76,12 +76,12 @@
 | イベント | 発火箇所 | 発火タイミング | パラメータ | KPI |
 |---|---|---|---|---|
 | `paywall_viewed` | `src/app/paywall.tsx:71` | ペイウォール画面の表示時 | `from` (`settings` 既定 / `progress`)。**`settings` にはレッスン完了画面 (`src/app/lesson.tsx:2177` の `/paywall`) からの流入も含まれる** (遷移元が `from` を付けていないため既定値になる) | **K5** 分母 |
-| `paywall_plan_selected` | `src/app/paywall.tsx:95` | プランを選んだとき | `plan` (`monthly` / `annual`) | **K5** |
+| `paywall_plan_selected` | `src/app/paywall.tsx:97` | プランを選んだとき | `plan` (`monthly` / `annual`) | **K5** |
 | `purchase_started` | `src/app/paywall.tsx:126` | 購入ボタンを押したとき | `product_id`, `from` (`settings` / `progress`。v1.34 で追加。空文字・未指定は `settings`), `plan` (`monthly` / `annual`。v1.34 で追加) | **K5** (流入元・プラン別) |
 | `purchase_completed` | `src/app/paywall.tsx:132` (購入), `:173` (復元でプレミアムが有効になったとき) | 購入完了時。復元時は `product_id = "restored"`, `restored: true` | `product_id`, `from` (購入・復元とも。v1.34 で追加), `plan` (購入時のみ。v1.34 で追加), `value` (復元時は省略), `currency` (復元時は省略), `premium_active`, `restored` (復元時のみ) | **K5** (v1.34 から `from` 別・`plan` 別)、収益 |
-| `purchase_failed` | `src/app/paywall.tsx:146` | 購入が完了しなかったとき | `product_id`, `reason` (`user_cancelled` / `network` / `store_error` / `unknown`) | K5 内訳 |
-| `restore_completed` | `src/app/paywall.tsx:165`, `src/app/(tabs)/settings.tsx:119` | 復元処理が成功したとき (購入が見つからない場合も含む) | `result` (`restored` / `nothing`) | サポート状況 |
-| `subscription_manage_tapped` | `src/app/(tabs)/settings.tsx:143` | 設定のプラン導線を押したとき | — | 解約意図シグナル |
+| `purchase_failed` | `src/app/paywall.tsx:150` | 購入が完了しなかったとき | `product_id`, `reason` (`user_cancelled` / `network` / `store_error` / `unknown`) | K5 内訳 |
+| `restore_completed` | `src/app/paywall.tsx:169`, `src/app/(tabs)/settings.tsx:125` | 復元処理が成功したとき (購入が見つからない場合も含む) | `result` (`restored` / `nothing`) | サポート状況 |
+| `subscription_manage_tapped` | `src/app/(tabs)/settings.tsx:149` | 設定のプラン導線を押したとき | — | 解約意図シグナル |
 
 ### 2.6 Watch
 
@@ -139,7 +139,7 @@
 | K2 | 再開利用率 | `lesson_resume_chosen` (`choice` = `resume`) ÷ `lesson_resume_offered` | 「先頭から」率は `choice` = `restart`。再開提案の出現率 = `lesson_resume_offered` ÷ `lesson_started` |
 | K3 | 復習完走率 | `weak_phrase_playlist_finished` (`completed` = `true`) ÷ `weak_phrase_playlist_finished` (全体) | 到達度の補助に `played_count ÷ item_count`。定着は `weak_phrase_graduated` 件数、自己想起正答は `weak_phrase_reviewed` (`remembered` = `true`) ÷ 全体 |
 | K4 | クイズ正答率 | `lesson_quiz_answered` (`correct` = `true`) ÷ `lesson_quiz_answered` (全体) | `sound_change_type` 別、`was_weak` 別に分ける。スキップ率 = `lesson_quiz_skipped` ÷ `lesson_quiz_shown` |
-| K5 | ペイウォール CVR | `purchase_completed` (`product_id` ≠ `restored`) ÷ `paywall_viewed`。単位は **ユーザー単位** (期間内にペイウォールを見たユーザー数を分母に、そのうち購入完了イベントを持つユーザー数を分子にする GA4 のユーザー数指標)。イベント数の比は同じユーザーの複数回閲覧で過小評価になる | プランは `product_id` で判定する (`com.takezou.englistening.premium.monthly` = 月額、`…premium.annual` = 年額)。中間に `paywall_plan_selected`、`purchase_started`。`from` 別 (流入元別) の CVR は **v1.34 以降の `purchase_completed` にだけ `from` が乗っている**ため、v1.34 リリース以降に発生したイベントに限定すればユーザー単位でも分離できる。v1.33 以前の `purchase_completed` には `from` が無く、期間をまたぐ集計では分母 (ユーザー数) のほうに旧データが混ざるため、**v1.34 リリース日を開始日にした範囲で見る**こと (§7)。`plan` 別も同様 (復元 `restored: true` には `plan` が無い)。`paywall_plan_selected` はユーザーがタップしたときだけ発火し、既定の年額のまま購入した場合は出ない。収益は `purchase_completed` の `value` 合計。トライアル開始と有料購入は区別できない (`trial_started` 未実装) |
+| K5 | ペイウォール CVR | `purchase_completed` (`product_id` ≠ `restored`) ÷ `paywall_viewed`。単位は **ユーザー単位** (期間内にペイウォールを見たユーザー数を分母に、そのうち購入完了イベントを持つユーザー数を分子にする GA4 のユーザー数指標)。イベント数の比は同じユーザーの複数回閲覧で過小評価になる | プランは `product_id` で判定する (`com.takezou.englistening.premium.monthly` = 月額、`…premium.annual` = 年額)。中間に `paywall_plan_selected`、`purchase_started`。`from` 別 (流入元別) の CVR は **v1.34 以降の `purchase_completed` にだけ `from` が乗っている**ため、v1.34 リリース以降に発生したイベントに限定すればユーザー単位でも分離できる。v1.33 以前の `purchase_completed` には `from` が無く、期間をまたぐ集計では分母 (ユーザー数) のほうに旧データが混ざるため、**GA4 のアプリバージョンを `1.34` 以上に絞って**分母・分子を揃えること (§7.2)。`plan` 別も同様 (復元 `restored: true` には `plan` が無い)。`paywall_plan_selected` はユーザーがタップしたときだけ発火し、既定の年額のまま購入した場合は出ない。収益は `purchase_completed` の `value` 合計。トライアル開始と有料購入は区別できない (`trial_started` 未実装) |
 | K6 | D1 / D7 継続 | GA4 の継続レポート (初回起動日 `first_open` を起点に 1 日後・7 日後にイベントのあるユーザーの割合) | アプリ独自イベントは使わない (GA4 の自動収集が正)。`diagnostic_level`・`lessons_completed_bucket`・`premium_status` で分割する |
 | K7 | Aha 到達率 | **初回起動ユーザーのコホート** (初回起動日ごと) のうち、`onboarding_completed` を持つユーザーの割合。GA4 では探索で `app_first_open` を持つユーザーを軸に `onboarding_completed` の有無で分ける | `docs/metrics.md` §6 の目標 60%。スキップ率も同じコホート基準 (`onboarding_skipped` を持つユーザー ÷ コホート)。同じ期間のイベント数の比は、期間前に初回起動したユーザーが分子だけに入り 100% を超え得るため使わない |
 | K8 | リマインダー設定率 | **同一の初回起動コホート内で** `reminder_enabled` を持つユーザー数 ÷ `app_first_open` のユーザー数 (分子・分母とも初回起動日で絞る) | v1.25 で新設。`source` 別 (onboarding / settings) はユーザー単位で分離できないためイベント数の比で見る。`hour` の分布で選ばれやすい時刻を把握 |
@@ -163,7 +163,7 @@ v1.8 時点ではコードを変更していない。以下は `docs/metrics.md`
 | D-9 | 識別不能 | `weak_phrase_added` は手動登録とクイズ不正解による自動登録が同じ関数から発火し、区別できなかった | **v1.34 で解消**。`method` (`manual` / `quiz`) を `weak_phrase_added` / `weak_phrase_removed` の両方に追加 (§7) |
 | D-10 | 識別不能 | `shadowing_recorded` はレッスン内と復習プレイリスト内の両方から発火し、同じ `lesson_id` のみだった | **v1.34 で解消**。`source` (`lesson` / `playlist`) を追加 (§7) |
 | D-11 | コメントの古さ | `analyticsStore.ts` の `logEvent` にある JSDoc に「課金関連イベントの呼び出し箇所は現状存在しない」とあるが、`paywall.tsx` で発火している | 挙動への影響なし。次にコードに触れる版でコメントを直す |
-| D-12 | 識別不能 | `purchase_completed` / `purchase_started` に `from` (ペイウォールの流入元) と `plan` が無かった | **v1.34 で解消**。両イベントに `from` と `plan` を追加 (`purchase_completed` の復元時は `from` のみ)。K5 の `from` 別は §4 K5 のとおり v1.34 以降の範囲で読む (§7) |
+| D-12 | 識別不能 | `purchase_completed` / `purchase_started` に `from` (ペイウォールの流入元) と `plan` が無かった | **v1.34 で解消**。両イベントに `from` と `plan` を追加 (`purchase_completed` の復元時は `from` のみ)。K5 の `from` 別は §4 K5 のとおり GA4 のアプリバージョン `1.34` 以上に絞って読む (§7.2) |
 | D-13 | 手順の未整備 | 週次判断シートを生成するスクリプトが存在しない (`scripts/` は `generate-icon.swift` / `release/` / `tests/` のみ、asc-submit にも GA4 連携なし)。GA4 Data API の認証も 2026-11-30 時点で失効 (ADC `invalid_grant`)・スコープ不足 | v1.11 で手作業手順を `docs/monthly-review.md` §3 に固定。Data API → CSV / Markdown のスクリプト化は次版候補 (`docs/monthly-review.md` §4 のイベント集合を `inListFilter` で指定する形)。2026-11-30 23:44 JST の再確認 (v1.12) でもスクリプトは追加されておらず、ADC は失効したまま (`docs/monthly-review.md` §8)。2026-12-01 08:35 JST の再確認 (v1.13) でも `scripts/` は 5 ファイルのまま (最終変更 `bdf520c`)、GA4 連携は 0 件 (`docs/monthly-review.md` §9)。2026-12-02 00:13 JST の再確認 (v1.14) でも `scripts/` は 5 ファイルのまま (最終変更 `bdf520c`)、GA4 連携は 0 件、ADC は失効したまま (`docs/monthly-review.md` §10) |
 
 ## 6. GA4 側の確認事項 (オーナー作業)
@@ -171,13 +171,13 @@ v1.8 時点ではコードを変更していない。以下は `docs/metrics.md`
 アプリ外の設定で済む項目。12月の実測判断の前に確認する。月次手順全体は `docs/monthly-review.md`。
 
 1. **キーイベント**: `purchase_completed` / `onboarding_completed` / `lesson_completed` をキーイベントに設定する (`docs/metrics.md` §1 の保留事項。各イベントが一度でもプロパティに到達している必要がある)。
-2. **カスタム定義 (イベント スコープのディメンション)**: 2026-11-22 時点で 13 件のみ登録。v1.4〜v1.7 で増えたパラメータのうち、**レポートや探索で分割して使うもの** は登録が要る可能性がある (未登録のパラメータは BigQuery エクスポートにしか出ない)。対象: v1.34 で追加した `source` / `method` / `from` / `plan` (§7)。既存: `choice`, `sentence_index`, `question_count`, `question_index`, `was_weak`, `answered_count`, `played_count`, `completed`, `item_count`, `delta_accuracy`, `progress_bucket`, `from`, `plan`, `reason`, `action`, `level`。登録状況は GA4 コンソールで確認する。
+2. **カスタム定義 (イベント スコープのディメンション)**: 2026-11-22 時点で 13 件のみ登録。v1.4〜v1.7 で増えたパラメータのうち、**レポートや探索で分割して使うもの** は登録が要る可能性がある (未登録のパラメータは BigQuery エクスポートにしか出ない)。対象: v1.34 で追加した `source` / `method` (§7。`from` / `plan` は下記の既存対象に含む)。既存: `from`, `plan`, `choice`, `sentence_index`, `question_count`, `question_index`, `was_weak`, `answered_count`, `played_count`, `completed`, `item_count`, `delta_accuracy`, `progress_bucket`, `reason`, `action`, `level`。登録状況は GA4 コンソールで確認する。
 3. **真偽値の文字列化**: `correct` / `completed` / `remembered` / `was_weak` / `premium_active` は GA4 上で文字列 `true` / `false`。探索の条件式は文字列で指定する。
 4. **トライアル**: `trial_started` は未実装のため、K5 の `purchase_completed` にはトライアル開始が含まれる。純粋な有料転換は RevenueCat / App Store Connect の数値を正とする。
 
 ## 7. v1.34 の計測定義変更と旧定義との対応表
 
-v1.34 で既存イベントにパラメータを追加した (イベントの追加・削除・改名、送信先の変更は無し。個人を特定する情報は増えていない)。**v1.33 以前のビルドから送られたイベントには新パラメータが無い**ため、切り替わり前後のデータを混ぜないように読むときの対応表。v1.34 は 2026-12-15 に提出したため、公開は 12 月中となる見込み。月次判断 (`docs/monthly-review.md`) で 2026-12 月分 (2027-01 月次) 以降を読むときは、v1.34 の公開日を境に両定義が混在することに注意する。
+v1.34 で既存イベントにパラメータを追加した (イベントの追加・削除・改名、送信先の変更は無し。個人を特定する情報は増えていない)。**v1.33 以前のビルドから送られたイベントには新パラメータが無い**ため、切り替わり前後のデータを混ぜないように読むときの対応表。v1.34 は 2026-12-15 に提出するため、公開は 12 月中となる見込み。月次判断 (`docs/monthly-review.md`) で 2026-12 月分 (2027-01 月次) 以降を読むときは、v1.34 の公開日を境に両定義が混在することに注意する。
 
 ### 7.1 項目ごとの前後
 
@@ -186,12 +186,12 @@ v1.34 で既存イベントにパラメータを追加した (イベントの追
 | D-8 | `lesson_started` | `lesson_id` のみ。入口は識別不可 | `lesson_id` + `source` (`todays_lesson` = ホームと進捗の「今日の1本」、`library` = ホームのレッスンカード、`curriculum` = カリキュラムシート、`weak_phrase` = 苦手フレーズ (復習キュー) 画面、`recommendation` = 進捗タブの最弱タイプ克服 (weakestPick / starter)、`diagnosis_result` = オンボーディング診断結果、`next_lesson` = 完了画面の「次のレッスン」) | `source` が無い `lesson_started` は **v1.33 以前のビルド** (または `from` を渡さない遷移)。入口別の率は `source` を持つイベントだけで計算し、分母に旧データを混ぜない |
 | D-9 | `weak_phrase_added` / `weak_phrase_removed` | `lesson_id` のみ。手動登録とクイズ経由の区別不可 | `lesson_id` + `method` (`manual` / `quiz`)。クイズ不正解による自動登録は `quiz`。`quiz` で発火するのは追加 (`weak_phrase_added`) のみ | 旧データの「クイズ経由」は従来どおり近似値 (`lesson_quiz_answered` の `correct = false` かつ `was_weak = false`) で補う |
 | D-10 | `shadowing_recorded` | `lesson_id` のみ。レッスン内とプレイリスト内の区別不可 | `lesson_id` + `source` (`lesson` / `playlist`) | `source` が無いものは旧ビルド。プレイリスト内の実施数は v1.34 以降のみ単独で読める |
-| D-12 | `purchase_started` / `purchase_completed` | `product_id` など。`from` と `plan` は無い (`paywall_viewed` にだけ `from`) | `from` (`settings` / `progress`。`from` パラメータが無い遷移では `settings`。レッスン完了画面からの流入も `from` 未指定のため `settings` に合算される) と `plan` (`monthly` / `annual`) を両イベントに追加。`purchase_completed` の復元 (`restored: true`) は `from` のみで `plan` は省略 | K5 の `from` 別は **v1.34 リリース以降に発生した `purchase_completed` だけ**で計算する。`plan` は `product_id` からも判定できるため、旧データは `product_id` で読み替える |
+| D-12 | `purchase_started` / `purchase_completed` | `product_id` など。`from` と `plan` は無い (`paywall_viewed` にだけ `from`) | `from` (`settings` / `progress`。`from` パラメータが無い遷移では `settings`。レッスン完了画面からの流入も `from` 未指定のため `settings` に合算される) と `plan` (`monthly` / `annual`) を両イベントに追加。`purchase_completed` の復元 (`restored: true`) は `from` のみで `plan` は省略 | K5 の `from` 別は **GA4 のアプリバージョンを `1.34` 以上に絞って** `paywall_viewed` (分母) と `purchase_completed` (分子) を揃えて計算する (§7.2)。`plan` は `product_id` からも判定できるため、旧データは `product_id` で読み替える |
 
-### 7.2 月次判定での扱い (2027-02-01 判定以降・旧定義との混同防止)
+### 7.2 月次判定での扱い (2026-12 月分 / 2027-01 月次以降・旧定義との混同防止)
 
 - `source` / `method` / `from` / `plan` が **無いイベントは v1.33 以前のビルド** として扱い、新定義の率の分母・分子に含めない。
-- **移行期の注意**: v1.34 公開後も旧ビルドのユーザーが残る。K5 の `from` 別 CVR は `paywall_viewed` (旧ビルドも `from` を持つ) を分母にすると、購入完了 (`purchase_completed`) に `from` が付かない旧ビルド分だけ過小評価される。**分母も分子も新パラメータを持つイベントだけで揃える** (GA4 のアプリバージョンで `1.34` 以上に絞るのが確実)。
+- **移行期の注意**: v1.34 公開後も旧ビルドのユーザーが残る。K5 の `from` 別 CVR は `paywall_viewed` (旧ビルドも `from` を持つ) を分母にすると、購入完了 (`purchase_completed`) に `from` が付かない旧ビルド分だけ過小評価される。**分母も分子も GA4 のアプリバージョンを `1.34` 以上に絞って揃える** (`paywall_viewed` には新パラメータが無いため、パラメータの有無では旧ビルドを除外できない)。
 - 旧定義の KPI (K1〜K9 の集計式) は **変更していない**。追加パラメータは分割軸が増えるだけで、既存の集計式の結果は変わらない。
 - GA4 のカスタム定義 (イベント スコープのディメンション) に `source` / `method` / `from` / `plan` を登録していないと、レポートや探索で分割して表示できない (§6 の 2 と同じ)。BigQuery エクスポートには登録なしで出る。
 - 分母が 100 未満の率は判定不可として絶対数で読む (`docs/metrics.md` §6)。
