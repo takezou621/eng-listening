@@ -136,8 +136,8 @@ export type ResumeEventName = 'lesson_resume_offered' | 'lesson_resume_chosen';
 export interface OpenLessonWithResumeParams {
   lessonId: string;
   /**
-    * レッスンルートの `from` に渡す入口 (`lesson_started` の `source`)。v1.34 で追加。
-   * 渡すと再開・先頭のどちらでもパスに `&from=` が付く。省略時は従来どおり付かない
+     * レッスンルートの `from` に渡す入口 (`lesson_started` の `source`)。v1.34 で追加。
+     * 渡すと再開・先頭のどちらでもパスに `&from=` が付く。省略時は従来どおり付かない
    */
   source?: string;
   /** 再開位置 (0 始点の文インデックス)。null なら従来どおり直接開く */

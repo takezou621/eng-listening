@@ -43,7 +43,7 @@ export default function PaywallScreen() {
   const params = useLocalSearchParams<{ from?: string | string[] }>();
   const fromParam = Array.isArray(params.from) ? params.from[0] : params.from;
   // 計測 (paywall_viewed / purchase_*) の from。遷移元が付けていないときは「設定」既定とみなす
-  const paywallFrom = fromParam ?? 'settings';
+  const paywallFrom = fromParam || 'settings';
   const router = useRouter();
   const { colors } = useTheme();
   const { isAvailable, isPremium, isLoading } = useEntitlement();

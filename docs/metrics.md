@@ -1,6 +1,6 @@
 # ミミトレ 計測設計
 
-最終更新: 2026-12-08（v1.25: 学習リマインダー通知 (`reminder_*` 6 種) を追加。v1.8: イベント ↔ 発火箇所 ↔ KPI の対応表を `docs/metrics-map.md` に新設。v1.7: `lesson_resume_*` を追加。計測計画 v2: イベント拡充・ユーザープロパティ・Crashlytics）
+最終更新: 2026-12-15（v1.34: `lesson_started` に `source`、`shadowing_recorded` に `source`、`weak_phrase_added` / `weak_phrase_removed` に `method`、`purchase_started` / `purchase_completed` に `from` と `plan` を追加 (旧定義との対応は `docs/metrics-map.md` §7)。v1.25: 学習リマインダー通知 (`reminder_*` 6 種) を追加。v1.8: イベント ↔ 発火箇所 ↔ KPI の対応表を `docs/metrics-map.md` に新設。v1.7: `lesson_resume_*` を追加。計測計画 v2: イベント拡充・ユーザープロパティ・Crashlytics）
 
 事業の最重要目的は「リリース」ではなく、インストールしたユーザーが使い続け、課金につながることです。その判断に使う指標と、アプリが記録するイベントを定義します。本書が計測の正であり、イベント名・意味を変更するときは本書を先に更新します。
 

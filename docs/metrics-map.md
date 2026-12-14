@@ -38,17 +38,17 @@
 
 | イベント | 発火箇所 | 発火タイミング | パラメータ | KPI |
 |---|---|---|---|---|
-| `lesson_started` | `src/app/lesson.tsx:425` | レッスン画面のマウントごと (再開・続きからも含む)。**v1.34 から入口を `source` で識別** (ルートの `from` を `parseLessonStartSource` で検証。未定義の値や `from` 無しではパラメータ自体を送らない) | `lesson_id`, `source` (`todays_lesson` / `library` / `curriculum` / `weak_phrase` / `recommendation` / `diagnosis_result` / `next_lesson`。v1.34 で追加) | K1 補助、入口別の開始数 |
+| `lesson_started` | `src/app/lesson.tsx:428` | レッスン画面のマウントごと (再開・続きからも含む)。**v1.34 から入口を `source` で識別** (ルートの `from` を `parseLessonStartSource` で検証。未定義の値や `from` 無しではパラメータ自体を送らない) | `lesson_id`, `source` (`todays_lesson` / `library` / `curriculum` / `weak_phrase` / `recommendation` / `diagnosis_result` / `next_lesson`。v1.34 で追加) | K1 補助、入口別の開始数 |
 | `lesson_completed` | `src/app/lesson.tsx:980` | 最終文の再生完了時 (セッションごとに 1 回) | `lesson_id`, `seconds` (今回のセッションの累計再生秒を四捨五入) | **K1**、North Star |
 | `lesson_abandoned` | `src/app/lesson.tsx:1216` | 未完了のままレッスン画面をアンマウントしたとき | `lesson_id`, `progress_bucket` (`0-25` / `25-50` / `50-75` / `75-99`) | **K1**、離脱箇所 |
-| `lesson_resume_offered` | `src/features/player/lessonResumeCore.ts:207` | 保存された再開位置があるレッスンをホームから開き、ダイアログを表示したとき | `lesson_id`, `sentence_index` (1 始点) | **K2** 分母 |
-| `lesson_resume_chosen` | `src/features/player/lessonResumeCore.ts:203` | ダイアログで「文 N から再開」/「先頭から」を選んだとき | `lesson_id`, `sentence_index`, `choice` (`resume` / `restart`) | **K2** 分子 |
+| `lesson_resume_offered` | `src/features/player/lessonResumeCore.ts:214` | 保存された再開位置があるレッスンをホームから開き、ダイアログを表示したとき | `lesson_id`, `sentence_index` (1 始点) | **K2** 分母 |
+| `lesson_resume_chosen` | `src/features/player/lessonResumeCore.ts:210` | ダイアログで「文 N から再開」/「先頭から」を選んだとき | `lesson_id`, `sentence_index`, `choice` (`resume` / `restart`) | **K2** 分子 |
 | `lesson_mode_changed` | `src/app/lesson.tsx:848` | モードを切り替えたとき (同じモードへの再タップは除く) | `lesson_id`, `mode` (`listen` / `read` / `speak` / `script`) | 機能利用 |
 | `playback_control` | `src/app/lesson.tsx:621` (speed), `:632` (replay), `:800` `:815` `:827` (jump = 文送り・文戻し), `:862` `:878` (ab_repeat) | 各再生操作ごと | `lesson_id`, `action` | 機能利用 |
 | `linking_note_opened` | `src/app/lesson.tsx:1399`, `:1675`, `:1873` | 音変化解説 (リンキングノート) を開いたとき | `lesson_id`, `sound_change_type` | 差別化機能の利用 |
 | `key_phrase_opened` | `src/app/lesson.tsx:1545` | レッスン冒頭の「今日のキーフレーズ」を開いたとき | `lesson_id`, `sound_change_type` | 差別化機能の利用 |
 | `overcoming_step_completed` | `src/app/lesson.tsx:430` | 弱点克服パスの各ステップを、セッション内で初めて完了したとき | `lesson_id`, `sound_change_type`, `step` (`listen` / `read` / `speak`) | 克服パスの進捗 |
-| `shadowing_recorded` | `src/app/lesson.tsx:1185` (lesson), `src/features/learning/components/PhrasePlaylistSheet.tsx:543` (playlist) | 録音を完了したとき。**v1.34 から実施場所を `source` で識別** | `lesson_id`, `source` (`lesson` / `playlist`。v1.34 で追加) | 機能利用 (レッスン内・プレイリスト内の別) |
+| `shadowing_recorded` | `src/app/lesson.tsx:1191` (lesson), `src/features/learning/components/PhrasePlaylistSheet.tsx:543` (playlist) | 録音を完了したとき。**v1.34 から実施場所を `source` で識別** | `lesson_id`, `source` (`lesson` / `playlist`。v1.34 で追加) | 機能利用 (レッスン内・プレイリスト内の別) |
 | `shadowing_compared` | `src/app/lesson.tsx:767` | お手本と自分の録音を聞き比べたとき | `lesson_id` | 機能利用 |
 
 ### 2.3 苦手フレーズ・復習・クイズ
@@ -75,10 +75,10 @@
 
 | イベント | 発火箇所 | 発火タイミング | パラメータ | KPI |
 |---|---|---|---|---|
-| `paywall_viewed` | `src/app/paywall.tsx:69` | ペイウォール画面の表示時 | `from` (`settings` 既定 / `progress`) | **K5** 分母 |
+| `paywall_viewed` | `src/app/paywall.tsx:71` | ペイウォール画面の表示時 | `from` (`settings` 既定 / `progress`)。**`settings` にはレッスン完了画面 (`src/app/lesson.tsx:2177` の `/paywall`) からの流入も含まれる** (遷移元が `from` を付けていないため既定値になる) | **K5** 分母 |
 | `paywall_plan_selected` | `src/app/paywall.tsx:95` | プランを選んだとき | `plan` (`monthly` / `annual`) | **K5** |
-| `purchase_started` | `src/app/paywall.tsx:124` | 購入ボタンを押したとき | `product_id`, `from` (`settings` / `progress`。v1.34 で追加), `plan` (`monthly` / `annual`。v1.34 で追加) | **K5** (流入元・プラン別) |
-| `purchase_completed` | `src/app/paywall.tsx:130` (購入), `:169` (復元でプレミアムが有効になったとき) | 購入完了時。復元時は `product_id = "restored"`, `restored: true` | `product_id`, `from` (購入・復元とも。v1.34 で追加), `plan` (購入時のみ。v1.34 で追加), `value` (復元時は省略), `currency` (復元時は省略), `premium_active`, `restored` (復元時のみ) | **K5** (v1.34 から `from` 別・`plan` 別)、収益 |
+| `purchase_started` | `src/app/paywall.tsx:126` | 購入ボタンを押したとき | `product_id`, `from` (`settings` / `progress`。v1.34 で追加。空文字・未指定は `settings`), `plan` (`monthly` / `annual`。v1.34 で追加) | **K5** (流入元・プラン別) |
+| `purchase_completed` | `src/app/paywall.tsx:132` (購入), `:173` (復元でプレミアムが有効になったとき) | 購入完了時。復元時は `product_id = "restored"`, `restored: true` | `product_id`, `from` (購入・復元とも。v1.34 で追加), `plan` (購入時のみ。v1.34 で追加), `value` (復元時は省略), `currency` (復元時は省略), `premium_active`, `restored` (復元時のみ) | **K5** (v1.34 から `from` 別・`plan` 別)、収益 |
 | `purchase_failed` | `src/app/paywall.tsx:146` | 購入が完了しなかったとき | `product_id`, `reason` (`user_cancelled` / `network` / `store_error` / `unknown`) | K5 内訳 |
 | `restore_completed` | `src/app/paywall.tsx:165`, `src/app/(tabs)/settings.tsx:119` | 復元処理が成功したとき (購入が見つからない場合も含む) | `result` (`restored` / `nothing`) | サポート状況 |
 | `subscription_manage_tapped` | `src/app/(tabs)/settings.tsx:143` | 設定のプラン導線を押したとき | — | 解約意図シグナル |
@@ -120,12 +120,12 @@
 | v1.2 | 希少音変化レッスン (同化・挿入・弱読) の追加 | なし | `lesson_completed` の `lesson_id` 別分布、`diagnostic_answered` の `sound_change_type` 別正答 |
 | v1.3 | カリキュラムの手動カスタマイズ (#106) | `curriculum_customized` | `curriculum_viewed` → `curriculum_customized` の転換、`action` 別・重点タイプ別の分布 |
 | v1.4 | 診断結果の推薦レッスンを「今日の1本」・復習キューへ接続 (#93 / #119) | なし (v1.33 までは推薦経由を識別するパラメータが無かった。**v1.34 で `lesson_started` の `source` で識別可能**に → §7) | 推薦レッスンの `lesson_completed` 数 (v1.33 まではレッスン ID 照合のみ。v1.34 からは入口別にも読める) |
-| v1.34 | 計測の識別可能性解消 (D-8・D-9・D-10・D-12。イベント追加・改名は無し) | 既存イベントへのパラメータ追加: `lesson_started.source` / `shadowing_recorded.source` / `weak_phrase_added.method` / `weak_phrase_removed.method` / `purchase_started.from`+`plan` / `purchase_completed.from`+`plan` | 入口別のレッスン開始と完走、クイズ経由の苦手フレーズ登録数、プレイリスト内シャドーイング数、**K5** の流入元別・プラン別 (§4 K5・§7) |
 | v1.5 | 苦手フレーズの連続復習プレイリストと音変化タイプ別フィルタ (#95 / #121) | `weak_phrase_playlist_started` / `weak_phrase_playlist_finished` | **K3 復習完走率**、`played_count ÷ item_count` |
 | v1.6 | レッスン完了直後のミニ聞き分けクイズ (#103 / #123) | `lesson_quiz_shown` / `lesson_quiz_answered` / `lesson_quiz_skipped` | **K4 クイズ正答率**、スキップ率、`was_weak` 別の差 |
 | v1.7 | レッスン中断位置の永続化と「続きから再開」導線 (#97 前半 / #125) | `lesson_resume_offered` / `lesson_resume_chosen` | **K2 再開利用率** |
 | v1.8 | 計測定義と実装の棚卸し・突合 (本書。挙動変更なし) | なし | — |
 | v1.25 | 学習リマインダー通知 (時刻指定の端末内ローカル通知、#92 / PR #173) | `reminder_primer_accepted` / `reminder_permission_result` / `reminder_enabled` / `reminder_time_changed` / `reminder_disabled` / `reminder_os_settings_tapped` | **K8 リマインダー設定率**、**K9 通知許諾率**、K1 完走率と K6 D1/D7 の設定者 / 未設定者の差 |
+| v1.34 | 計測の識別可能性解消 (D-8・D-9・D-10・D-12。イベント追加・改名は無し) | 既存イベントへのパラメータ追加: `lesson_started.source` / `shadowing_recorded.source` / `weak_phrase_added.method` / `weak_phrase_removed.method` / `purchase_started.from`+`plan` / `purchase_completed.from`+`plan` | 入口別のレッスン開始と完走、クイズ経由の苦手フレーズ登録数、プレイリスト内シャドーイング数、**K5** の流入元別・プラン別 (§4 K5・§7) |
 
 **#97 は前半のみ完了**。後半の「聞くだけ／ハンズフリー連続再生モード」は未実装 (#97 は OPEN のまま)。後半を実装する際はバックグラウンド再生の実機確認と、連続再生の開始・終了を計るイベントの新規定義 (`docs/metrics.md` を先に更新) が必要。
 
@@ -171,13 +171,13 @@ v1.8 時点ではコードを変更していない。以下は `docs/metrics.md`
 アプリ外の設定で済む項目。12月の実測判断の前に確認する。月次手順全体は `docs/monthly-review.md`。
 
 1. **キーイベント**: `purchase_completed` / `onboarding_completed` / `lesson_completed` をキーイベントに設定する (`docs/metrics.md` §1 の保留事項。各イベントが一度でもプロパティに到達している必要がある)。
-2. **カスタム定義 (イベント スコープのディメンション)**: 2026-11-22 時点で 13 件のみ登録。v1.4〜v1.7 で増えたパラメータのうち、**レポートや探索で分割して使うもの** は登録が要る可能性がある (未登録のパラメータは BigQuery エクスポートにしか出ない)。対象: `choice`, `sentence_index`, `question_count`, `question_index`, `was_weak`, `answered_count`, `played_count`, `completed`, `item_count`, `delta_accuracy`, `progress_bucket`, `from`, `plan`, `reason`, `action`, `level`。登録状況は GA4 コンソールで確認する。
+2. **カスタム定義 (イベント スコープのディメンション)**: 2026-11-22 時点で 13 件のみ登録。v1.4〜v1.7 で増えたパラメータのうち、**レポートや探索で分割して使うもの** は登録が要る可能性がある (未登録のパラメータは BigQuery エクスポートにしか出ない)。対象: v1.34 で追加した `source` / `method` / `from` / `plan` (§7)。既存: `choice`, `sentence_index`, `question_count`, `question_index`, `was_weak`, `answered_count`, `played_count`, `completed`, `item_count`, `delta_accuracy`, `progress_bucket`, `from`, `plan`, `reason`, `action`, `level`。登録状況は GA4 コンソールで確認する。
 3. **真偽値の文字列化**: `correct` / `completed` / `remembered` / `was_weak` / `premium_active` は GA4 上で文字列 `true` / `false`。探索の条件式は文字列で指定する。
 4. **トライアル**: `trial_started` は未実装のため、K5 の `purchase_completed` にはトライアル開始が含まれる。純粋な有料転換は RevenueCat / App Store Connect の数値を正とする。
 
 ## 7. v1.34 の計測定義変更と旧定義との対応表
 
-v1.34 で既存イベントにパラメータを追加した (イベントの追加・削除・改名、送信先の変更は無し。個人を特定する情報は増えていない)。**v1.33 以前のビルドから送られたイベントには新パラメータが無い**ため、切り替わり前後のデータを混ぜないように読むときの対応表。月次判断 (`docs/monthly-review.md`) で 2027-02 以降に 1 月分を読むときは、1 月中の v1.34 リリース日を境に両定義が混在することに注意する。
+v1.34 で既存イベントにパラメータを追加した (イベントの追加・削除・改名、送信先の変更は無し。個人を特定する情報は増えていない)。**v1.33 以前のビルドから送られたイベントには新パラメータが無い**ため、切り替わり前後のデータを混ぜないように読むときの対応表。v1.34 は 2026-12-15 に提出したため、公開は 12 月中となる見込み。月次判断 (`docs/monthly-review.md`) で 2026-12 月分 (2027-01 月次) 以降を読むときは、v1.34 の公開日を境に両定義が混在することに注意する。
 
 ### 7.1 項目ごとの前後
 
@@ -186,11 +186,12 @@ v1.34 で既存イベントにパラメータを追加した (イベントの追
 | D-8 | `lesson_started` | `lesson_id` のみ。入口は識別不可 | `lesson_id` + `source` (`todays_lesson` = ホームと進捗の「今日の1本」、`library` = ホームのレッスンカード、`curriculum` = カリキュラムシート、`weak_phrase` = 苦手フレーズ (復習キュー) 画面、`recommendation` = 進捗タブの最弱タイプ克服 (weakestPick / starter)、`diagnosis_result` = オンボーディング診断結果、`next_lesson` = 完了画面の「次のレッスン」) | `source` が無い `lesson_started` は **v1.33 以前のビルド** (または `from` を渡さない遷移)。入口別の率は `source` を持つイベントだけで計算し、分母に旧データを混ぜない |
 | D-9 | `weak_phrase_added` / `weak_phrase_removed` | `lesson_id` のみ。手動登録とクイズ経由の区別不可 | `lesson_id` + `method` (`manual` / `quiz`)。クイズ不正解による自動登録は `quiz`。`quiz` で発火するのは追加 (`weak_phrase_added`) のみ | 旧データの「クイズ経由」は従来どおり近似値 (`lesson_quiz_answered` の `correct = false` かつ `was_weak = false`) で補う |
 | D-10 | `shadowing_recorded` | `lesson_id` のみ。レッスン内とプレイリスト内の区別不可 | `lesson_id` + `source` (`lesson` / `playlist`) | `source` が無いものは旧ビルド。プレイリスト内の実施数は v1.34 以降のみ単独で読める |
-| D-12 | `purchase_started` / `purchase_completed` | `product_id` など。`from` と `plan` は無い (`paywall_viewed` にだけ `from`) | `from` (`settings` / `progress`。`from` パラメータが無い遷移では `settings`) と `plan` (`monthly` / `annual`) を両イベントに追加。`purchase_completed` の復元 (`restored: true`) は `from` のみで `plan` は省略 | K5 の `from` 別は **v1.34 リリース以降に発生した `purchase_completed` だけ**で計算する。`plan` は `product_id` からも判定できるため、旧データは `product_id` で読み替える |
+| D-12 | `purchase_started` / `purchase_completed` | `product_id` など。`from` と `plan` は無い (`paywall_viewed` にだけ `from`) | `from` (`settings` / `progress`。`from` パラメータが無い遷移では `settings`。レッスン完了画面からの流入も `from` 未指定のため `settings` に合算される) と `plan` (`monthly` / `annual`) を両イベントに追加。`purchase_completed` の復元 (`restored: true`) は `from` のみで `plan` は省略 | K5 の `from` 別は **v1.34 リリース以降に発生した `purchase_completed` だけ**で計算する。`plan` は `product_id` からも判定できるため、旧データは `product_id` で読み替える |
 
-### 7.2 v1.32 判定 (2027-02-01 月次) での扱い
+### 7.2 月次判定での扱い (2027-02-01 判定以降・旧定義との混同防止)
 
 - `source` / `method` / `from` / `plan` が **無いイベントは v1.33 以前のビルド** として扱い、新定義の率の分母・分子に含めない。
+- **移行期の注意**: v1.34 公開後も旧ビルドのユーザーが残る。K5 の `from` 別 CVR は `paywall_viewed` (旧ビルドも `from` を持つ) を分母にすると、購入完了 (`purchase_completed`) に `from` が付かない旧ビルド分だけ過小評価される。**分母も分子も新パラメータを持つイベントだけで揃える** (GA4 のアプリバージョンで `1.34` 以上に絞るのが確実)。
 - 旧定義の KPI (K1〜K9 の集計式) は **変更していない**。追加パラメータは分割軸が増えるだけで、既存の集計式の結果は変わらない。
 - GA4 のカスタム定義 (イベント スコープのディメンション) に `source` / `method` / `from` / `plan` を登録していないと、レポートや探索で分割して表示できない (§6 の 2 と同じ)。BigQuery エクスポートには登録なしで出る。
 - 分母が 100 未満の率は判定不可として絶対数で読む (`docs/metrics.md` §6)。

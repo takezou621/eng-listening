@@ -337,3 +337,26 @@ test('resumePositionOnLeave: 離脱時の文位置が 1 以上なら保存する
   assert.equal(resumePositionOnLeave(NaN), null);
   assert.equal(resumePositionOnLeave(Infinity), null);
 });
+
+// v1.34 (metrics-map D-8): レッスンルートの from = lesson_started の source を再開導線でも持ち回す
+test('resolveLessonPath: source を渡すと再開・先頭のどちらにも from が付く (省略時は従来どおり)', () => {
+  assert.equal(resolveLessonPath('L', 'resume', 6, 'todays_lesson'), '/lesson?lesson=L&from=todays_lesson&sentence=6');
+  assert.equal(resolveLessonPath('L', 'restart', 6, 'library'), '/lesson?lesson=L&from=library');
+  assert.equal(resolveLessonPath('L', null, 0, 'curriculum'), '/lesson?lesson=L&from=curriculum');
+  assert.equal(resolveLessonPath('L', 'resume', 6), '/lesson?lesson=L&sentence=6');
+});
+
+test('openLessonWithResume: source は直接遷移・再開選択のどちらのパスにも引き継がれる', () => {
+  for (const resumeAt of [null, 3]) {
+    const pushed = [];
+    openLessonWithResume({
+      lessonId: 'L',
+      source: 'weak_phrase',
+      resumeAt,
+      push: (path) => pushed.push(path),
+      alert: (_t, _m, buttons) => buttons.find((b) => b.style !== 'cancel')?.onPress?.(),
+    });
+    assert.equal(pushed.length, 1);
+    assert.equal(pushed[0].startsWith('/lesson?lesson=L&from=weak_phrase'), true, pushed[0]);
+  }
+});
