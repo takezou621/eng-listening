@@ -6,7 +6,7 @@
  "level": "beginner",
  "category": "bakery",
  "audio": "audio.m4a",
- "durationSec": 71.389,
+ "durationSec": 71.92,
  "speakerNames": {
   "female": "Mia",
   "male": "Tom"
@@ -18,7 +18,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-14T05:45:28Z",
+ "generatedAtUtc": "2026-12-14T06:16:25Z",
  "sentences": [
   {
    "index": 0,
@@ -388,9 +388,9 @@
    "index": 3,
    "speaker": "male",
    "startSec": 18.156,
-   "endSec": 24.249,
-   "text": "Two bags, please. Put the plain ones in a big bag, and put my cheese ones in a small bag.",
-   "translationJa": "2 つでお願いします。プレーンは大きい袋に、チーズのベーグルは小さい袋に入れてください。",
+   "endSec": 24.779,
+   "text": "Two bags, please. Could you put the plain ones in a big bag, and put both of the cheese ones in a small bag?",
+   "translationJa": "2 つでお願いします。プレーンは大きい袋に、チーズのベーグルは 2 つとも小さい袋に入れてくれますか。",
    "chunks": [
     {
      "text": "Two bags, please.",
@@ -398,25 +398,25 @@
      "endSec": 19.136
     },
     {
-     "text": "Put the plain ones in a big bag,",
+     "text": "Could you put the plain ones in a big bag,",
      "startSec": 19.596,
-     "endSec": 21.276
+     "endSec": 21.476
     },
     {
-     "text": "and put my cheese ones in a small bag.",
-     "startSec": 21.276,
-     "endSec": 23.356
+     "text": "and put both of the cheese ones in a small bag?",
+     "startSec": 21.876,
+     "endSec": 23.916
     }
    ],
    "words": [
     {
      "text": "Two",
      "startSec": 18.156,
-     "endSec": 18.296
+     "endSec": 18.276
     },
     {
      "text": "bags,",
-     "startSec": 18.296,
+     "startSec": 18.276,
      "endSec": 18.576
     },
     {
@@ -425,97 +425,117 @@
      "endSec": 19.136
     },
     {
-     "text": "Put",
+     "text": "Could",
      "startSec": 19.596,
-     "endSec": 19.736
+     "endSec": 19.716
     },
     {
-     "text": "the",
-     "startSec": 19.736,
-     "endSec": 19.876
-    },
-    {
-     "text": "plain",
-     "startSec": 19.876,
-     "endSec": 20.116
-    },
-    {
-     "text": "ones",
-     "startSec": 20.116,
-     "endSec": 20.416
-    },
-    {
-     "text": "in",
-     "startSec": 20.416,
-     "endSec": 20.636
-    },
-    {
-     "text": "a",
-     "startSec": 20.636,
-     "endSec": 20.736
-    },
-    {
-     "text": "big",
-     "startSec": 20.736,
-     "endSec": 20.916
-    },
-    {
-     "text": "bag,",
-     "startSec": 20.916,
-     "endSec": 21.276
-    },
-    {
-     "text": "and",
-     "startSec": 21.276,
-     "endSec": 21.676
+     "text": "you",
+     "startSec": 19.716,
+     "endSec": 19.816
     },
     {
      "text": "put",
-     "startSec": 21.676,
-     "endSec": 21.816
+     "startSec": 19.816,
+     "endSec": 19.996
     },
     {
-     "text": "my",
-     "startSec": 21.816,
-     "endSec": 21.976
+     "text": "the",
+     "startSec": 19.996,
+     "endSec": 20.116
     },
     {
-     "text": "cheese",
-     "startSec": 21.976,
-     "endSec": 22.216
+     "text": "plain",
+     "startSec": 20.116,
+     "endSec": 20.376
     },
     {
      "text": "ones",
-     "startSec": 22.216,
-     "endSec": 22.496
+     "startSec": 20.376,
+     "endSec": 20.656
     },
     {
      "text": "in",
-     "startSec": 22.496,
-     "endSec": 22.736
+     "startSec": 20.656,
+     "endSec": 20.896
     },
     {
      "text": "a",
-     "startSec": 22.736,
+     "startSec": 20.896,
+     "endSec": 20.976
+    },
+    {
+     "text": "big",
+     "startSec": 20.976,
+     "endSec": 21.136
+    },
+    {
+     "text": "bag,",
+     "startSec": 21.136,
+     "endSec": 21.476
+    },
+    {
+     "text": "and",
+     "startSec": 21.876,
+     "endSec": 21.976
+    },
+    {
+     "text": "put",
+     "startSec": 21.976,
+     "endSec": 22.116
+    },
+    {
+     "text": "both",
+     "startSec": 22.116,
+     "endSec": 22.356
+    },
+    {
+     "text": "of",
+     "startSec": 22.356,
+     "endSec": 22.516
+    },
+    {
+     "text": "the",
+     "startSec": 22.516,
+     "endSec": 22.616
+    },
+    {
+     "text": "cheese",
+     "startSec": 22.616,
      "endSec": 22.816
     },
     {
-     "text": "small",
+     "text": "ones",
      "startSec": 22.816,
-     "endSec": 23.016
+     "endSec": 23.136
     },
     {
-     "text": "bag.",
-     "startSec": 23.016,
-     "endSec": 23.356
+     "text": "in",
+     "startSec": 23.136,
+     "endSec": 23.336
+    },
+    {
+     "text": "a",
+     "startSec": 23.336,
+     "endSec": 23.436
+    },
+    {
+     "text": "small",
+     "startSec": 23.436,
+     "endSec": 23.656
+    },
+    {
+     "text": "bag?",
+     "startSec": 23.656,
+     "endSec": 23.916
     }
    ],
    "linking": [
     {
-     "span": "put my",
+     "span": "put both",
      "type": "assimilation",
-     "ipa": "/pʊp maɪ/",
-     "noteJa": "put の語尾の /t/ が次の /m/ (両唇音) に合わせて唇を閉じる /p/ に近づき、「プット マイ」ではなく「プッマイ」のように聞こえます。"
+     "ipa": "/pʊp boʊθ/",
+     "noteJa": "put の語尾の /t/ が次の両唇音の影響で唇を閉じる /p/ に近づき、破裂せずに次へ移るため、「プット ボース」ではなく「プッボース」のように聞こえます。"
     },
     {
      "span": "in a",
@@ -528,147 +548,147 @@
   {
    "index": 4,
    "speaker": "female",
-   "startSec": 24.749,
-   "endSec": 32.511,
+   "startSec": 25.279,
+   "endSec": 33.041,
    "text": "Good plan. The big bag holds four, and the small bag holds two. We also have white bread and banana bread today.",
    "translationJa": "いいですね。大きい袋に 4 個、小さい袋に 2 個入ります。今日は食パンとバナナブレッドもありますよ。",
    "chunks": [
     {
      "text": "Good plan.",
-     "startSec": 24.749,
-     "endSec": 25.249
+     "startSec": 25.279,
+     "endSec": 25.779
     },
     {
      "text": "The big bag holds four,",
-     "startSec": 25.669,
-     "endSec": 27.029
+     "startSec": 26.199,
+     "endSec": 27.559
     },
     {
      "text": "and the small bag holds two.",
-     "startSec": 27.329,
-     "endSec": 28.849
+     "startSec": 27.859,
+     "endSec": 29.379
     },
     {
      "text": "We also have white bread",
-     "startSec": 29.309,
-     "endSec": 30.829
+     "startSec": 29.839,
+     "endSec": 31.359
     },
     {
      "text": "and banana bread today.",
-     "startSec": 30.829,
-     "endSec": 31.969
+     "startSec": 31.359,
+     "endSec": 32.499
     }
    ],
    "words": [
     {
      "text": "Good",
-     "startSec": 24.749,
-     "endSec": 24.929
+     "startSec": 25.279,
+     "endSec": 25.459
     },
     {
      "text": "plan.",
-     "startSec": 24.929,
-     "endSec": 25.249
+     "startSec": 25.459,
+     "endSec": 25.779
     },
     {
      "text": "The",
-     "startSec": 25.669,
-     "endSec": 25.849
+     "startSec": 26.199,
+     "endSec": 26.379
     },
     {
      "text": "big",
-     "startSec": 25.849,
-     "endSec": 26.029
+     "startSec": 26.379,
+     "endSec": 26.559
     },
     {
      "text": "bag",
-     "startSec": 26.029,
-     "endSec": 26.269
+     "startSec": 26.559,
+     "endSec": 26.799
     },
     {
      "text": "holds",
-     "startSec": 26.269,
-     "endSec": 26.649
+     "startSec": 26.799,
+     "endSec": 27.179
     },
     {
      "text": "four,",
-     "startSec": 26.649,
-     "endSec": 27.029
+     "startSec": 27.179,
+     "endSec": 27.559
     },
     {
      "text": "and",
-     "startSec": 27.329,
-     "endSec": 27.469
+     "startSec": 27.859,
+     "endSec": 27.999
     },
     {
      "text": "the",
-     "startSec": 27.469,
-     "endSec": 27.549
+     "startSec": 27.999,
+     "endSec": 28.079
     },
     {
      "text": "small",
-     "startSec": 27.549,
-     "endSec": 27.709
+     "startSec": 28.079,
+     "endSec": 28.239
     },
     {
      "text": "bag",
-     "startSec": 27.709,
-     "endSec": 28.109
+     "startSec": 28.239,
+     "endSec": 28.639
     },
     {
      "text": "holds",
-     "startSec": 28.109,
-     "endSec": 28.449
+     "startSec": 28.639,
+     "endSec": 28.979
     },
     {
      "text": "two.",
-     "startSec": 28.449,
-     "endSec": 28.849
+     "startSec": 28.979,
+     "endSec": 29.379
     },
     {
      "text": "We",
-     "startSec": 29.309,
-     "endSec": 29.789
+     "startSec": 29.839,
+     "endSec": 30.319
     },
     {
      "text": "also",
-     "startSec": 29.789,
-     "endSec": 29.989
+     "startSec": 30.319,
+     "endSec": 30.519
     },
     {
      "text": "have",
-     "startSec": 29.989,
-     "endSec": 30.349
+     "startSec": 30.519,
+     "endSec": 30.879
     },
     {
      "text": "white",
-     "startSec": 30.349,
-     "endSec": 30.529
+     "startSec": 30.879,
+     "endSec": 31.059
     },
     {
      "text": "bread",
-     "startSec": 30.529,
-     "endSec": 30.829
+     "startSec": 31.059,
+     "endSec": 31.359
     },
     {
      "text": "and",
-     "startSec": 30.829,
-     "endSec": 31.049
+     "startSec": 31.359,
+     "endSec": 31.579
     },
     {
      "text": "banana",
-     "startSec": 31.049,
-     "endSec": 31.189
+     "startSec": 31.579,
+     "endSec": 31.719
     },
     {
      "text": "bread",
-     "startSec": 31.189,
-     "endSec": 31.669
+     "startSec": 31.719,
+     "endSec": 32.199
     },
     {
      "text": "today.",
-     "startSec": 31.669,
-     "endSec": 31.969
+     "startSec": 32.199,
+     "endSec": 32.499
     }
    ],
    "linking": [
@@ -689,122 +709,122 @@
   {
    "index": 5,
    "speaker": "male",
-   "startSec": 33.011,
-   "endSec": 38.134,
+   "startSec": 33.541,
+   "endSec": 38.664,
    "text": "Then one loaf of white bread for me. How much is that in all? I can pay by card.",
    "translationJa": "では食パンを 1 斤ください。全部でいくらですか。カードで払えますよ。",
    "chunks": [
     {
      "text": "Then one loaf of white bread for me.",
-     "startSec": 33.011,
-     "endSec": 34.731
+     "startSec": 33.541,
+     "endSec": 35.261
     },
     {
      "text": "How much is that in all?",
-     "startSec": 35.251,
-     "endSec": 36.231
+     "startSec": 35.781,
+     "endSec": 36.761
     },
     {
      "text": "I can pay by card.",
-     "startSec": 36.671,
-     "endSec": 37.591
+     "startSec": 37.201,
+     "endSec": 38.121
     }
    ],
    "words": [
     {
      "text": "Then",
-     "startSec": 33.011,
-     "endSec": 33.211
+     "startSec": 33.541,
+     "endSec": 33.741
     },
     {
      "text": "one",
-     "startSec": 33.211,
-     "endSec": 33.411
+     "startSec": 33.741,
+     "endSec": 33.941
     },
     {
      "text": "loaf",
-     "startSec": 33.411,
-     "endSec": 33.671
+     "startSec": 33.941,
+     "endSec": 34.201
     },
     {
      "text": "of",
-     "startSec": 33.671,
-     "endSec": 33.831
+     "startSec": 34.201,
+     "endSec": 34.361
     },
     {
      "text": "white",
-     "startSec": 33.831,
-     "endSec": 34.031
+     "startSec": 34.361,
+     "endSec": 34.561
     },
     {
      "text": "bread",
-     "startSec": 34.031,
-     "endSec": 34.311
+     "startSec": 34.561,
+     "endSec": 34.841
     },
     {
      "text": "for",
-     "startSec": 34.311,
-     "endSec": 34.551
+     "startSec": 34.841,
+     "endSec": 35.081
     },
     {
      "text": "me.",
-     "startSec": 34.551,
-     "endSec": 34.731
+     "startSec": 35.081,
+     "endSec": 35.261
     },
     {
      "text": "How",
-     "startSec": 35.251,
-     "endSec": 35.371
+     "startSec": 35.781,
+     "endSec": 35.901
     },
     {
      "text": "much",
-     "startSec": 35.371,
-     "endSec": 35.511
+     "startSec": 35.901,
+     "endSec": 36.041
     },
     {
      "text": "is",
-     "startSec": 35.511,
-     "endSec": 35.711
+     "startSec": 36.041,
+     "endSec": 36.241
     },
     {
      "text": "that",
-     "startSec": 35.711,
-     "endSec": 35.871
+     "startSec": 36.241,
+     "endSec": 36.401
     },
     {
      "text": "in",
-     "startSec": 35.871,
-     "endSec": 36.011
+     "startSec": 36.401,
+     "endSec": 36.541
     },
     {
      "text": "all?",
-     "startSec": 36.011,
-     "endSec": 36.231
+     "startSec": 36.541,
+     "endSec": 36.761
     },
     {
      "text": "I",
-     "startSec": 36.671,
-     "endSec": 36.771
+     "startSec": 37.201,
+     "endSec": 37.301
     },
     {
      "text": "can",
-     "startSec": 36.771,
-     "endSec": 36.911
+     "startSec": 37.301,
+     "endSec": 37.441
     },
     {
      "text": "pay",
-     "startSec": 36.911,
-     "endSec": 37.091
+     "startSec": 37.441,
+     "endSec": 37.621
     },
     {
      "text": "by",
-     "startSec": 37.091,
-     "endSec": 37.271
+     "startSec": 37.621,
+     "endSec": 37.801
     },
     {
      "text": "card.",
-     "startSec": 37.271,
-     "endSec": 37.591
+     "startSec": 37.801,
+     "endSec": 38.121
     }
    ],
    "linking": [
@@ -819,137 +839,137 @@
   {
    "index": 6,
    "speaker": "female",
-   "startSec": 38.634,
-   "endSec": 46.302,
+   "startSec": 39.164,
+   "endSec": 46.833,
    "text": "The bagels are three dollars each, so that is eighteen. The bread is four dollars, so the total is twenty-two dollars.",
    "translationJa": "ベーグルは 1 個 3 ドルなので 18 ドルです。パンは 4 ドルですから、合計は 22 ドルになります。",
    "chunks": [
     {
      "text": "The bagels are three dollars each,",
-     "startSec": 38.634,
-     "endSec": 40.194
+     "startSec": 39.164,
+     "endSec": 40.724
     },
     {
      "text": "so that is eighteen.",
-     "startSec": 40.614,
-     "endSec": 41.434
+     "startSec": 41.144,
+     "endSec": 41.964
     },
     {
      "text": "The bread is four dollars,",
-     "startSec": 42.094,
-     "endSec": 42.914
+     "startSec": 42.624,
+     "endSec": 43.444
     },
     {
      "text": "so the total is twenty-two dollars.",
-     "startSec": 43.594,
-     "endSec": 45.034
+     "startSec": 44.124,
+     "endSec": 45.564
     }
    ],
    "words": [
     {
      "text": "The",
-     "startSec": 38.634,
-     "endSec": 38.734
+     "startSec": 39.164,
+     "endSec": 39.264
     },
     {
      "text": "bagels",
-     "startSec": 38.734,
-     "endSec": 39.134
+     "startSec": 39.264,
+     "endSec": 39.664
     },
     {
      "text": "are",
-     "startSec": 39.134,
-     "endSec": 39.334
+     "startSec": 39.664,
+     "endSec": 39.864
     },
     {
      "text": "three",
-     "startSec": 39.334,
-     "endSec": 39.476
+     "startSec": 39.864,
+     "endSec": 40.006
     },
     {
      "text": "dollars",
-     "startSec": 39.476,
-     "endSec": 39.674
+     "startSec": 40.006,
+     "endSec": 40.204
     },
     {
      "text": "each,",
-     "startSec": 39.674,
-     "endSec": 40.194
+     "startSec": 40.204,
+     "endSec": 40.724
     },
     {
      "text": "so",
-     "startSec": 40.614,
-     "endSec": 40.814
+     "startSec": 41.144,
+     "endSec": 41.344
     },
     {
      "text": "that",
-     "startSec": 40.814,
-     "endSec": 40.974
+     "startSec": 41.344,
+     "endSec": 41.504
     },
     {
      "text": "is",
-     "startSec": 40.974,
-     "endSec": 41.094
+     "startSec": 41.504,
+     "endSec": 41.624
     },
     {
      "text": "eighteen.",
-     "startSec": 41.094,
-     "endSec": 41.434
+     "startSec": 41.624,
+     "endSec": 41.964
     },
     {
      "text": "The",
-     "startSec": 42.094,
-     "endSec": 42.214
+     "startSec": 42.624,
+     "endSec": 42.744
     },
     {
      "text": "bread",
-     "startSec": 42.214,
-     "endSec": 42.374
+     "startSec": 42.744,
+     "endSec": 42.904
     },
     {
      "text": "is",
-     "startSec": 42.374,
-     "endSec": 42.614
+     "startSec": 42.904,
+     "endSec": 43.144
     },
     {
      "text": "four",
-     "startSec": 42.614,
-     "endSec": 42.714
+     "startSec": 43.144,
+     "endSec": 43.244
     },
     {
      "text": "dollars,",
-     "startSec": 42.714,
-     "endSec": 42.914
+     "startSec": 43.244,
+     "endSec": 43.444
     },
     {
      "text": "so",
-     "startSec": 43.594,
-     "endSec": 43.834
+     "startSec": 44.124,
+     "endSec": 44.364
     },
     {
      "text": "the",
-     "startSec": 43.834,
-     "endSec": 43.954
+     "startSec": 44.364,
+     "endSec": 44.484
     },
     {
      "text": "total",
-     "startSec": 43.954,
-     "endSec": 44.194
+     "startSec": 44.484,
+     "endSec": 44.724
     },
     {
      "text": "is",
-     "startSec": 44.194,
-     "endSec": 44.474
+     "startSec": 44.724,
+     "endSec": 45.004
     },
     {
      "text": "twenty-two",
-     "startSec": 44.474,
-     "endSec": 44.785
+     "startSec": 45.004,
+     "endSec": 45.315
     },
     {
      "text": "dollars.",
-     "startSec": 44.785,
-     "endSec": 45.034
+     "startSec": 45.315,
+     "endSec": 45.564
     }
    ],
    "linking": [
@@ -964,112 +984,112 @@
   {
    "index": 7,
    "speaker": "male",
-   "startSec": 46.802,
-   "endSec": 51.595,
+   "startSec": 47.333,
+   "endSec": 52.125,
    "text": "Great. Can I also get one cup of coffee? Then I can go straight to my office.",
    "translationJa": "わかりました。コーヒーを 1 杯いただけますか。そうしたらオフィスにまっすぐ行けますので。",
    "chunks": [
     {
      "text": "Great.",
-     "startSec": 46.802,
-     "endSec": 47.062
+     "startSec": 47.333,
+     "endSec": 47.593
     },
     {
      "text": "Can I also get one cup of coffee?",
-     "startSec": 47.462,
-     "endSec": 49.042
+     "startSec": 47.993,
+     "endSec": 49.573
     },
     {
      "text": "Then I can go straight to my office.",
-     "startSec": 49.582,
-     "endSec": 50.962
+     "startSec": 50.113,
+     "endSec": 51.493
     }
    ],
    "words": [
     {
      "text": "Great.",
-     "startSec": 46.802,
-     "endSec": 47.062
+     "startSec": 47.333,
+     "endSec": 47.593
     },
     {
      "text": "Can",
-     "startSec": 47.462,
-     "endSec": 47.562
+     "startSec": 47.993,
+     "endSec": 48.093
     },
     {
      "text": "I",
-     "startSec": 47.562,
-     "endSec": 47.662
+     "startSec": 48.093,
+     "endSec": 48.193
     },
     {
      "text": "also",
-     "startSec": 47.662,
-     "endSec": 47.902
+     "startSec": 48.193,
+     "endSec": 48.433
     },
     {
      "text": "get",
-     "startSec": 47.902,
-     "endSec": 48.142
+     "startSec": 48.433,
+     "endSec": 48.673
     },
     {
      "text": "one",
-     "startSec": 48.142,
-     "endSec": 48.362
+     "startSec": 48.673,
+     "endSec": 48.893
     },
     {
      "text": "cup",
-     "startSec": 48.362,
-     "endSec": 48.582
+     "startSec": 48.893,
+     "endSec": 49.113
     },
     {
      "text": "of",
-     "startSec": 48.582,
-     "endSec": 48.742
+     "startSec": 49.113,
+     "endSec": 49.273
     },
     {
      "text": "coffee?",
-     "startSec": 48.742,
-     "endSec": 49.042
+     "startSec": 49.273,
+     "endSec": 49.573
     },
     {
      "text": "Then",
-     "startSec": 49.582,
-     "endSec": 49.682
+     "startSec": 50.113,
+     "endSec": 50.213
     },
     {
      "text": "I",
-     "startSec": 49.682,
-     "endSec": 49.782
+     "startSec": 50.213,
+     "endSec": 50.313
     },
     {
      "text": "can",
-     "startSec": 49.782,
-     "endSec": 49.922
+     "startSec": 50.313,
+     "endSec": 50.453
     },
     {
      "text": "go",
-     "startSec": 49.922,
-     "endSec": 50.062
+     "startSec": 50.453,
+     "endSec": 50.593
     },
     {
      "text": "straight",
-     "startSec": 50.062,
-     "endSec": 50.302
+     "startSec": 50.593,
+     "endSec": 50.833
     },
     {
      "text": "to",
-     "startSec": 50.302,
-     "endSec": 50.542
+     "startSec": 50.833,
+     "endSec": 51.073
     },
     {
      "text": "my",
-     "startSec": 50.542,
-     "endSec": 50.642
+     "startSec": 51.073,
+     "endSec": 51.173
     },
     {
      "text": "office.",
-     "startSec": 50.642,
-     "endSec": 50.962
+     "startSec": 51.173,
+     "endSec": 51.493
     }
    ],
    "linking": [
@@ -1090,127 +1110,127 @@
   {
    "index": 8,
    "speaker": "female",
-   "startSec": 52.095,
-   "endSec": 59.413,
+   "startSec": 52.625,
+   "endSec": 59.943,
    "text": "Sure. One coffee is three dollars, so the new total is twenty-five dollars. Just tap your card right here.",
    "translationJa": "もちろんです。コーヒーは 3 ドルですので、新しい合計は 25 ドルになります。ここでカードをタップしてください。",
    "chunks": [
     {
      "text": "Sure.",
-     "startSec": 52.095,
-     "endSec": 52.395
+     "startSec": 52.625,
+     "endSec": 52.925
     },
     {
      "text": "One coffee is three dollars,",
-     "startSec": 52.715,
-     "endSec": 53.895
+     "startSec": 53.245,
+     "endSec": 54.425
     },
     {
      "text": "so the new total is twenty-five dollars.",
-     "startSec": 54.555,
-     "endSec": 56.235
+     "startSec": 55.085,
+     "endSec": 56.765
     },
     {
      "text": "Just tap your card right here.",
-     "startSec": 57.355,
-     "endSec": 58.955
+     "startSec": 57.885,
+     "endSec": 59.485
     }
    ],
    "words": [
     {
      "text": "Sure.",
-     "startSec": 52.095,
-     "endSec": 52.395
+     "startSec": 52.625,
+     "endSec": 52.925
     },
     {
      "text": "One",
-     "startSec": 52.715,
-     "endSec": 52.955
+     "startSec": 53.245,
+     "endSec": 53.485
     },
     {
      "text": "coffee",
-     "startSec": 52.955,
-     "endSec": 53.255
+     "startSec": 53.485,
+     "endSec": 53.785
     },
     {
      "text": "is",
-     "startSec": 53.255,
-     "endSec": 53.575
+     "startSec": 53.785,
+     "endSec": 54.105
     },
     {
      "text": "three",
-     "startSec": 53.575,
-     "endSec": 53.698
+     "startSec": 54.105,
+     "endSec": 54.228
     },
     {
      "text": "dollars,",
-     "startSec": 53.698,
-     "endSec": 53.895
+     "startSec": 54.228,
+     "endSec": 54.425
     },
     {
      "text": "so",
-     "startSec": 54.555,
-     "endSec": 54.795
+     "startSec": 55.085,
+     "endSec": 55.325
     },
     {
      "text": "the",
-     "startSec": 54.795,
-     "endSec": 54.915
+     "startSec": 55.325,
+     "endSec": 55.445
     },
     {
      "text": "new",
-     "startSec": 54.915,
-     "endSec": 55.075
+     "startSec": 55.445,
+     "endSec": 55.605
     },
     {
      "text": "total",
-     "startSec": 55.075,
-     "endSec": 55.335
+     "startSec": 55.605,
+     "endSec": 55.865
     },
     {
      "text": "is",
-     "startSec": 55.335,
-     "endSec": 55.635
+     "startSec": 55.865,
+     "endSec": 56.165
     },
     {
      "text": "twenty-five",
-     "startSec": 55.635,
-     "endSec": 55.982
+     "startSec": 56.165,
+     "endSec": 56.512
     },
     {
      "text": "dollars.",
-     "startSec": 55.982,
-     "endSec": 56.235
+     "startSec": 56.512,
+     "endSec": 56.765
     },
     {
      "text": "Just",
-     "startSec": 57.355,
-     "endSec": 57.655
+     "startSec": 57.885,
+     "endSec": 58.185
     },
     {
      "text": "tap",
-     "startSec": 57.655,
-     "endSec": 57.995
+     "startSec": 58.185,
+     "endSec": 58.525
     },
     {
      "text": "your",
-     "startSec": 57.995,
-     "endSec": 58.175
+     "startSec": 58.525,
+     "endSec": 58.705
     },
     {
      "text": "card",
-     "startSec": 58.175,
-     "endSec": 58.395
+     "startSec": 58.705,
+     "endSec": 58.925
     },
     {
      "text": "right",
-     "startSec": 58.395,
-     "endSec": 58.655
+     "startSec": 58.925,
+     "endSec": 59.185
     },
     {
      "text": "here.",
-     "startSec": 58.655,
-     "endSec": 58.955
+     "startSec": 59.185,
+     "endSec": 59.485
     }
    ],
    "linking": [
@@ -1225,112 +1245,112 @@
   {
    "index": 9,
    "speaker": "male",
-   "startSec": 59.913,
-   "endSec": 64.205,
+   "startSec": 60.443,
+   "endSec": 64.735,
    "text": "Done. Can I get a receipt? I will share the bagels with my team at ten.",
    "translationJa": "できました。レシートをいただけますか。10 時にチームのみんなとベーグルを分け合うんです。",
    "chunks": [
     {
      "text": "Done.",
-     "startSec": 59.913,
-     "endSec": 60.133
+     "startSec": 60.443,
+     "endSec": 60.663
     },
     {
      "text": "Can I get a receipt?",
-     "startSec": 60.433,
-     "endSec": 61.153
+     "startSec": 60.963,
+     "endSec": 61.683
     },
     {
      "text": "I will share the bagels",
-     "startSec": 61.693,
-     "endSec": 62.673
+     "startSec": 62.223,
+     "endSec": 63.203
     },
     {
      "text": "with my team at ten.",
-     "startSec": 62.673,
-     "endSec": 63.653
+     "startSec": 63.203,
+     "endSec": 64.183
     }
    ],
    "words": [
     {
      "text": "Done.",
-     "startSec": 59.913,
-     "endSec": 60.133
+     "startSec": 60.443,
+     "endSec": 60.663
     },
     {
      "text": "Can",
-     "startSec": 60.433,
-     "endSec": 60.593
+     "startSec": 60.963,
+     "endSec": 61.123
     },
     {
      "text": "I",
-     "startSec": 60.593,
-     "endSec": 60.693
+     "startSec": 61.123,
+     "endSec": 61.223
     },
     {
      "text": "get",
-     "startSec": 60.693,
-     "endSec": 60.813
+     "startSec": 61.223,
+     "endSec": 61.343
     },
     {
      "text": "a",
-     "startSec": 60.813,
-     "endSec": 60.893
+     "startSec": 61.343,
+     "endSec": 61.423
     },
     {
      "text": "receipt?",
-     "startSec": 60.893,
-     "endSec": 61.153
+     "startSec": 61.423,
+     "endSec": 61.683
     },
     {
      "text": "I",
-     "startSec": 61.693,
-     "endSec": 61.793
+     "startSec": 62.223,
+     "endSec": 62.323
     },
     {
      "text": "will",
-     "startSec": 61.793,
-     "endSec": 61.913
+     "startSec": 62.323,
+     "endSec": 62.443
     },
     {
      "text": "share",
-     "startSec": 61.913,
-     "endSec": 62.133
+     "startSec": 62.443,
+     "endSec": 62.663
     },
     {
      "text": "the",
-     "startSec": 62.133,
-     "endSec": 62.273
+     "startSec": 62.663,
+     "endSec": 62.803
     },
     {
      "text": "bagels",
-     "startSec": 62.273,
-     "endSec": 62.673
+     "startSec": 62.803,
+     "endSec": 63.203
     },
     {
      "text": "with",
-     "startSec": 62.673,
-     "endSec": 62.853
+     "startSec": 63.203,
+     "endSec": 63.383
     },
     {
      "text": "my",
-     "startSec": 62.853,
-     "endSec": 63.013
+     "startSec": 63.383,
+     "endSec": 63.543
     },
     {
      "text": "team",
-     "startSec": 63.013,
-     "endSec": 63.213
+     "startSec": 63.543,
+     "endSec": 63.743
     },
     {
      "text": "at",
-     "startSec": 63.213,
-     "endSec": 63.413
+     "startSec": 63.743,
+     "endSec": 63.943
     },
     {
      "text": "ten.",
-     "startSec": 63.413,
-     "endSec": 63.653
+     "startSec": 63.943,
+     "endSec": 64.183
     }
    ],
    "linking": [
@@ -1345,132 +1365,132 @@
   {
    "index": 10,
    "speaker": "female",
-   "startSec": 64.705,
-   "endSec": 71.389,
+   "startSec": 65.235,
+   "endSec": 71.92,
    "text": "Here you are. The small bag has two cheese bagels, so enjoy them with your team. Have a good day!",
    "translationJa": "どうぞ。小さい袋にはチーズのベーグルが 2 個入っていますので、チームのみんなで楽しんでください。よい一日を！",
    "chunks": [
     {
      "text": "Here you are.",
-     "startSec": 64.705,
-     "endSec": 65.325
+     "startSec": 65.235,
+     "endSec": 65.855
     },
     {
      "text": "The small bag has two cheese bagels,",
-     "startSec": 65.605,
-     "endSec": 67.765
+     "startSec": 66.135,
+     "endSec": 68.295
     },
     {
      "text": "so enjoy them with your team.",
-     "startSec": 68.065,
-     "endSec": 69.365
+     "startSec": 68.595,
+     "endSec": 69.895
     },
     {
      "text": "Have a good day!",
-     "startSec": 70.245,
-     "endSec": 71.005
+     "startSec": 70.775,
+     "endSec": 71.535
     }
    ],
    "words": [
     {
      "text": "Here",
-     "startSec": 64.705,
-     "endSec": 64.885
+     "startSec": 65.235,
+     "endSec": 65.415
     },
     {
      "text": "you",
-     "startSec": 64.885,
-     "endSec": 65.045
+     "startSec": 65.415,
+     "endSec": 65.575
     },
     {
      "text": "are.",
-     "startSec": 65.045,
-     "endSec": 65.325
+     "startSec": 65.575,
+     "endSec": 65.855
     },
     {
      "text": "The",
-     "startSec": 65.605,
-     "endSec": 65.765
+     "startSec": 66.135,
+     "endSec": 66.295
     },
     {
      "text": "small",
-     "startSec": 65.765,
-     "endSec": 65.945
+     "startSec": 66.295,
+     "endSec": 66.475
     },
     {
      "text": "bag",
-     "startSec": 65.945,
-     "endSec": 66.305
+     "startSec": 66.475,
+     "endSec": 66.835
     },
     {
      "text": "has",
-     "startSec": 66.305,
-     "endSec": 66.625
+     "startSec": 66.835,
+     "endSec": 67.155
     },
     {
      "text": "two",
-     "startSec": 66.625,
-     "endSec": 66.905
+     "startSec": 67.155,
+     "endSec": 67.435
     },
     {
      "text": "cheese",
-     "startSec": 66.905,
-     "endSec": 67.105
+     "startSec": 67.435,
+     "endSec": 67.635
     },
     {
      "text": "bagels,",
-     "startSec": 67.105,
-     "endSec": 67.765
+     "startSec": 67.635,
+     "endSec": 68.295
     },
     {
      "text": "so",
-     "startSec": 68.065,
-     "endSec": 68.265
+     "startSec": 68.595,
+     "endSec": 68.795
     },
     {
      "text": "enjoy",
-     "startSec": 68.265,
-     "endSec": 68.485
+     "startSec": 68.795,
+     "endSec": 69.015
     },
     {
      "text": "them",
-     "startSec": 68.485,
-     "endSec": 68.825
+     "startSec": 69.015,
+     "endSec": 69.355
     },
     {
      "text": "with",
-     "startSec": 68.825,
-     "endSec": 68.925
+     "startSec": 69.355,
+     "endSec": 69.455
     },
     {
      "text": "your",
-     "startSec": 68.925,
-     "endSec": 69.085
+     "startSec": 69.455,
+     "endSec": 69.615
     },
     {
      "text": "team.",
-     "startSec": 69.085,
-     "endSec": 69.365
+     "startSec": 69.615,
+     "endSec": 69.895
     },
     {
      "text": "Have",
-     "startSec": 70.245,
-     "endSec": 70.405
+     "startSec": 70.775,
+     "endSec": 70.935
     },
     {
      "text": "a",
-     "startSec": 70.405,
-     "endSec": 70.545
+     "startSec": 70.935,
+     "endSec": 71.075
     },
     {
      "text": "good",
-     "startSec": 70.545,
-     "endSec": 70.725
+     "startSec": 71.075,
+     "endSec": 71.255
     },
     {
      "text": "day!",
-     "startSec": 70.725,
-     "endSec": 71.005
+     "startSec": 71.255,
+     "endSec": 71.535
     }
    ],
    "linking": [
