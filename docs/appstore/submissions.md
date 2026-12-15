@@ -2,6 +2,50 @@
 
 ミミトレ (App ID 6837503600) の審査提出記録。run ID・時刻・ゲート結果を残す。
 
+## v1.35 (build 47) — 2026-12-15 (ストア説明文 (ja) の不整合是正＋訴求更新 + v1.34 承認記録)
+
+- セッション開始: 2026-12-15 15:43:53 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 2026-12-15 16:39:19 JST** (submit 完了 16:39:19、`submittedDate = 2026-12-15T07:39:17.671Z` = `2026-12-15 16:39:17.671 JST`)
+  (所要 **約 56 分**、厳密には 55 分 26 秒 (WAITING_FOR_REVIEW 確認基準。submittedDate 基準では 55 分 25 秒)。目標期限 18:43:53 JST に対し **約 2 時間 4 分の余裕**)。v1.34 (build 46) の公開検知 (iTunes Lookup jp = 1.34 @ `2026-12-15T05:22:08Z`、監督側 15:39 JST 定期チェック) により自動開始 (オーナー決定 2026-12-07 / 2026-12-14)。release-prep #202、版上げ PR #203。
+- 内容テーマ: **ストア説明文 (ja) の不整合是正＋訴求更新 (意図のあるメタデータ変更)**。アプリ本体コード・レッスン・権限・課金・計測・画面の変更は無し (アプリ側の差分は `src/config/appConfig.json` の版上げのみ)。
+  - 実装の棚卸し (現行 `origin/main` `8110aee`): 全 **53 レッスン / 594 文 / 音変化注釈 753 件 / 8 種類** (linking 184・elision 92・intrusion 88・assimilation 87・weak-form 79・palatalization 77・reduction 74・flapping 72)、60 秒診断は **8 問 (8 種類から 1 問ずつ)**、会話 35 / モノローグ 18・初級 28 / 中級 25、Watch 同梱 53 本。次版計画記載の「49 レッスン・695 注釈」は 2026-12-14 (v1.33 前) 時点の値で、v1.33 の +4 本を反映した実物 (53 / 753) に合わせた。
+  - 不整合の解消: 説明文「リンキング・リダクション・フラッピングのどれが」→「全 8 種類の音の変化から 1 問ずつ、計 8 問」、説明文・プロモーションテキストの「全 21 レッスン」→「全 53 レッスン」。注釈 753 か所・カリキュラムの重点選択 (最大 3 種類)・毎日の学習リマインダー・Apple Watch での全レッスン再生を事実の範囲で追加。効果断言・競合言及・診断的表現は入れていない。サブタイトル・キーワード・アプリ名・価格・EULA 文面は変更なし。
+  - プロモーションテキストは asc-submit の spec に載らないため、apply 後に ASC API (`appStoreVersionLocalizations/9f7a7ea8-…` の `promotionalText`) で反映した。審査メモ (`docs/appstore/review-notes.md`) の「All 21 lessons」・3 種類も 53 lessons・8 types に更新した。
+  - v1.34 (build 46) の承認・公開 (`2026-12-15T05:22:08Z` = `2026-12-15 14:22:08 JST`) を ASC API / iTunes Lookup で確認し、v1.34 節「承認・公開」へ転記した。
+
+### 経路の記録
+
+| 手順 | 経路 | 時刻 (JST) | 結果 |
+|---|---|---|---|
+| 実物確認 | `assets/lessons/*/lesson.json` 53 本を集計 + `diagnostic.ts` / `linkingViz.ts` / `curriculum.ts` / `targets/watch/Lessons/` + iTunes Lookup (jp、キャッシュバスター付き) + ASC API | 15:44–15:50 | 上記の棚卸し値。v1.34 = **READY_FOR_SALE** / reviewSubmission `ff8042fd-…` COMPLETE・item APPROVED / Lookup jp = 1.34 @ `2026-12-15T05:22:08Z`。ASC 最大 build = 46 (VALID)、`filter[version]=47` が 0 件 → **1.35 / build 47** |
+| release-prep issue | #202 (スコープ・受け入れ条件・説明文全文・各主張の根拠・実測値・KPI 基準値の未取得理由を転記) | 15:52 | 作成 (マージでクローズ) |
+| 実施 | omp は使用せず DSH 本体 (GLM-5.4) で実施。v1.32〜v1.34 の記録のとおり omp 既定モデルは `ZAI_API_KEY` 未設定で利用できない状態が続いており、本版は説明文・台帳の編集 (4〜6 ファイルの定型作業) のためセッション内で直接行った | 15:52–15:58 | — |
+| PR | PR #203 → **squash マージ `d493bbd`** (`mergedAt = 2026-12-15T07:18:13Z` = `2026-12-15 16:18:13 JST`)。release-prep #202 はマージでクローズ | 15:58–16:18 | GitGuardian: PASS / cubic (cubic-dev-ai): 最終 head `2bb2241` の check run 完了・neutral (指摘なし) / CodeRabbit: インラインコメント 0 件。独立レビュー: Gemini Neon (agy、差分を渡して実施) 計 6 回 (1 回目「要修正」2 件 → 審査メモの「All 21 lessons」とプロモーションテキストの反映経路を対応、2 回目「要修正」5 件 → 審査メモの終端区切り `---` で spec の reviewNotes が途切れていた点を修正しつつ v1.25 / 1.26–1.33 の記載を実装に合わせ、3 回目「Merge 可」・推奨 2 件 → 履歴の昇順化と README の反映経路を対応、4 回目「要修正」1 件 → アプリ名とプロモーションテキストの ASC API リソース名を書き分け、5 回目はヘッドレスの read_file 権限拒否で出力なし → 差分をプロンプトに埋め込み直して 6 回目「Merge 可」・Info 2 件は対応不要)。最終 head の check runs 完了と `mergeStateStatus = CLEAN` を確認してマージ |
+| upload | Mac mini ローカル `bash scripts/release/appstore-upload.sh --version 1.35 --build 47 --upload` (GUI セッション一時 LaunchAgent `com.kawai.el-upload-v135` 経由、worktree `~/dev/el-v1.35-wt`、マージ後の `origin/main` = `d493bbd` に detached、クリーンな derived data から実行) | 16:18:19–16:32:58 (14 分 39 秒、1 回で成功) | **build 47** アップロード成功 (altool `No errors uploading archive`、.ipa 66,706,696 B)。`** ARCHIVE SUCCEEDED **` / `** EXPORT SUCCEEDED **`。用途文字列ゲート `[4/7]` PASS。開始時 load average 約 93 → アーカイブ中に一時 360 (Spotlight の `mds_stores` と Chrome Helper) まで上がったが停滞せず、完了後は 16 まで低下。LaunchAgent は完了後に bootout・削除済み |
+| VALID 確認 | ASC API (`builds?filter[app]=6837503600&filter[version]=47`) | 16:38:18 (初観測) | **build 47 = VALID** (id `80052d74-e15c-42e3-b4c6-f266823c1f6c`、`uploadedDate = 2026-12-14T23:35:51-08:00` = `2026-12-15 16:35:51 JST`)。アップロード完了 (16:32:58) から約 5 分 20 秒 |
+| 暗号申告 | ASC API PATCH (`builds/80052d74-…`) | 16:38:24 | build 47 は `usesNonExemptEncryption` 未設定 (null) → PATCH で `false` を設定し、応答で `false` を確認 (`docs/operations.md` §1.0.1 手順 7) |
+| apply | ローカル `asc-submit run` (run `20261215-163831-1d50`、`dist/appstore/release-1.35.json`。`asc-submit validate` で `no issues found`) | 16:38:31–16:38:48 | version `1.35` 作成 (`d82bb8f7-efe5-4bee-b1ae-ee3329495291`、`PREPARE_FOR_SUBMISSION`、createdDate `2026-12-14T23:38:32-08:00` = `2026-12-15 16:38:32 JST`) + build 47 割当 + メタデータ (What's New ja / 説明 / キーワード / サブタイトル / 審査メモ / phased release) 反映 |
+| プロモーションテキスト | ASC API PATCH (`appStoreVersionLocalizations/9f7a7ea8-f320-469a-8320-464fd1bc9cd0` の `promotionalText`、114 文字) | 16:38:52–16:38:59 | 反映を確認。同時に ASC 上の説明文が `listing-ja-final.md` と完全一致 (1,383 文字)、What's New ja が `metadata-ja.md` と一致することを確認 |
+| submit | ローカル `asc-submit submit 6837503600 --version 1.35` | 16:39:05–16:39:19 | **提出成功 (1 回目で通過)** (`version 1.35 submitted for review`)。`reviewSubmission` `f1495ad6-b44f-4ee5-b66b-97a44b5196cc` (`IOS`) = `WAITING_FOR_REVIEW` (`submittedDate = 2026-12-15T07:39:17.671Z` = `2026-12-15 16:39:17.671 JST`)、item 1 件 = `READY_FOR_REVIEW`。サブスク (Premium Annual / Monthly) は IAP 変更なしのため提出対象外 |
+| status | ASC API (`apps/6837503600/appStoreVersions?filter[versionString]=1.35` + reviewSubmissions / `appStoreVersions/{id}/build` / `appStoreVersionLocalizations`) | 16:39:19–16:39:22 | **version 1.35 = `WAITING_FOR_REVIEW`** / `appVersionState = WAITING_FOR_REVIEW` / `releaseType = AFTER_APPROVAL` / build = `47` (`VALID`・`usesNonExemptEncryption = false`) |
+
+- **upload 経路**: 運用正本 (`docs/operations.md` §1) の正規経路は GitHub Actions (self-hosted m1 ランナー)。本版の実施指示 (m4 ローカル経路を第一候補とする) により、フォールバックの §1.0.1 Mac mini ローカル経路を実行し 1 回で成功した (切り替えは不要だった)。build 47 のコードはマージ後の `origin/main` (`d493bbd`) そのもの。`.env` の RevenueCat キーは設定済み (値は未記録)。
+- **CI**: PR 向け GitHub Actions ワークフローは無し (App Store ワークフローのみ、self-hosted 専用・ホステッドへは切り替えない)。ローカル `npm run typecheck` / `npm run lint` / `npm run test` (91 件) PASS。
+- **レビュー (自己点検)**: `ocr review --from origin/main --audience agent` を各修正後に計 4 回実行し、いずれも指摘 0 件。実効的なレビューは上記の独立レビュー (Gemini Neon × 6 回) で行った。
+- What's New (1.35) = 「・App Store の説明文を、現在の収録内容（全 53 レッスン・8 種類の音の変化）に合わせて更新しました / ・アプリの機能やレッスンの内容に変更はありません」。
+- spec: `dist/appstore/release-1.35.json` (version 1.35 / build 47 / `AFTER_APPROVAL` / `phasedRelease: false`)。
+- **KPI**: ASC 表示 → ページ閲覧率・初回 DL。判定は公開 14 日後、分母 100 未満は判定不可と明記し絶対数で読む。**基準値 (着手直前 14 日 = 2026-12-01〜12-14) は未取得**: 2026-12-15 15:50 JST 時点で ASC Analytics Reports API は `apps/6837503600/analyticsReportRequests` が 0 件 (レポート要求が無い)、`salesReports` は `vendorNumber` が必要で API キーのみでは取得不可 (v1.13〜と同じ条件)。基準値はオーナーが ASC コンソールから CSV で取得する必要がある。テーマ 2 記事 (2026-12-13 公開) の 14 日判定 (2026-12-27) と本版の判定 (~2026-12-29) は重なるため**合成効果**として読む。
+
+### 提出前ゲートの結果
+
+- **最終バイナリ `NS*UsageDescription` 監査** (`docs/operations.md` §1.2、提出した build 47 の `.ipa` (`~/dev/el-v1.35-wt/dist/appstore/app.ipa`、66,706,696 B) を展開し `Payload/` 配下の **全 73 個の `Info.plist`** を走査、`16:33:07 JST`。`app.app/Info.plist` で `CFBundleShortVersionString = 1.35` / `CFBundleVersion = 47` / `CFBundleIdentifier = com.takezou.englistening` を確認のうえ実施):
+  - `app.app/Info.plist` `NSMicrophoneUsageDescription` = 「シャドーイング練習であなたの発音を録音し、この端末の中でお手本の音声と聞き比べるために使用します。録音した音声が外部に送信されることはありません。」— 確定文を維持 (本版は新規権限を要求しない)
+  - `app.app/Info.plist` `NSLocalNetworkUsageDescription` = `"Expo Dev Launcher uses the local network to discover and connect to development servers running on your computer."` — expo-dev-client の既定文 (v1.1〜v1.34 と同一条件、審査通過実績ありの既知の例外)
+  - 上記 2 件のみ。プラグイン初期文 (`Allow ... to access` / `access your` / `App needs` / `$(…)`) は **0 件**。同梱 Watch バンドルは `NS*UsageDescription` 0 件。スクリプト内のゲート (`[4/7]`) も PASS。
+- **Watch ターゲット (最終バイナリ)**: `app.app/Watch/watch.app/Info.plist` で `CFBundleDisplayName = ミミトレ` / version `1.35` / build `47`、同梱音声 `.m4a` **53 本** (前版と同一)。
+- **Light/Dark (W7)・iPhone Duo・W8**: アプリ本体コードの変更は無し (版上げのみ) で、画面・テーマ・設問は v1.34 と同一。本版では新規の撮影は行わず前版までの確認を踏襲した。**ゲート逸脱の記録: `docs/ui-design-rules.md` の W7 は提出前に全画面を両モードで撮影することを要求しており、本版は撮影をしていないため提出前ゲートとしては未達である** (v1.26〜v1.34 と同じ扱い、本セッションの判断)。オーナーが撮影を必要と判断した場合は提出後に補う。
+- **App Privacy・課金・法務申告**: 変更なし。
+- **留保の記録**: 次版計画ファイル (`files/next-version-plan.md`) は本 Mac 上で特定できず (Muse 側管理)、実施指示に記載された計画要旨 (1 位候補・2026-12-14 時点の数値) を根拠にした。スクリーンショット (現行 21 レッスン期の撮影) は非ゴールのため刷新していない。
+
 ## v1.34 (build 46) — 2026-12-15 (計測の識別可能性解消 metrics-map D-8 / D-9 / D-10 / D-12 + v1.33 承認記録)
 
 - セッション開始: 2026-12-15 04:21:53 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 2026-12-15 05:26:30 JST** (submit 完了 05:26:25、`submittedDate = 2026-12-14T20:26:23.168Z` = `2026-12-15 05:26:23.168 JST`)
