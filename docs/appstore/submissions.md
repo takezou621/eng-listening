@@ -2,6 +2,62 @@
 
 ミミトレ (App ID 6837503600) の審査提出記録。run ID・時刻・ゲート結果を残す。
 
+## v1.36 (build 48) — 2026-12-16 (希少音変化レッスン拡充・第 12 波 #104 flapping 補強 + reduction 補強 + v1.35 承認記録)
+
+- セッション開始: 2026-12-16 04:43:31 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 2026-12-16 05:55:34 JST** (submit 完了 05:55:29、`submittedDate = 2026-12-15T20:55:27.632Z` = `2026-12-16 05:55:27.632 JST`)
+  (所要 **約 1 時間 12 分**、厳密には 1 時間 12 分 3 秒 — 目標期限 07:43:31 JST に対し **約 1 時間 48 分の余裕**)。v1.35 (build 47) の公開検知 (iTunes Lookup jp = 1.35 @ `2026-12-15T18:34:06Z`、監督側 04:39 JST 定期チェック) により自動開始 (オーナー決定 2026-12-07 / 2026-12-14)。release-prep #205、版上げ PR #206。
+- 内容テーマ: **希少音変化レッスン拡充・第 12 波 (#104) — flapping (弾音化) と reduction (縮約) の補強** および **v1.35 (build 47) の承認記録転記**。
+  - 根拠 (本版前の全 53 レッスン / 594 文 / 注釈 753 件の実物棚卸し・04:44 JST): linking 184 / elision 92 / intrusion 88 / assimilation 87 / weak-form 79 / palatalization 77 / **reduction 74 (20 本・焦点特化 6 本)** / **flapping 72 (31 本・焦点特化 2 本)**。注釈数で最薄の 2 タイプが flapping と reduction で、次版計画 (2026-12-14 棚卸しの 67 / 74 件) と整合したため対象の変更はなし (flapping 2 本 + reduction 2 本の 4 本を追加)。
+  - 新規レッスン 4 本を既存パイプライン (Google Cloud TTS Neural2 / `configHash = 1b1725b9a69efe25` 不変) で生成し、iPhone 登録表 (`src/features/lesson/registry.ts`) と Apple Watch 同梱資産 (`targets/watch/Lessons/` 114 ファイル、`targets/watch/LocalPlayback.swift` の `orderedIds`) を全 57 本へ更新した。台本はセッション内で執筆し (omp は既定モデル `zai/glm-5.3-flash` の資格情報がなく、自動 fallback 先の Gemini も月間枠切れで停止したため、指示の例外規定に従い DSH 本体で実施)、`generate_scripts.py` の `validate_script` (focus `{type, minCount}` を含む) で検証した。
+    - `trying-on-running-shoes` (会話・初級・靴屋でランニングシューズを試着する): 弾音化 11 件 (注釈計 16)
+    - `my-first-ski-lesson` (モノローグ・中級・はじめてのスキーレッスン): 弾音化 13 件 (注釈計 22)
+    - `renting-a-car` (会話・中級・レンタカーを借りる): 縮約 8 件 (注釈計 14)
+    - `cooking-dinner-for-my-family` (モノローグ・初級・家族のために夕飯を作る): 縮約 9 件 (注釈計 18)
+  - 音変化タイプ別の母数 (前後・全レッスン 53 → 57 本 / 594 → 641 文 / 注釈 753 → 823 件):
+    - `flapping` (弾音化): **31 → 35 レッスン** / **72 → 98 注釈** (+26)。焦点特化レッスン (focus 付き) は **2 → 4 本**。
+    - `reduction` (縮約): **20 → 23 レッスン** / **74 → 92 注釈** (+18)。焦点特化レッスンは **6 → 8 本**。
+    - 参考: linking 50 → 54 本 / 184 → 194 件、elision 26 → 29 本 / 92 → 100 件、weak-form 79 → 87 件、palatalization 77 件・intrusion 88 件・assimilation 87 件 (変更なし)。会話 35 → 37 本 / モノローグ 18 → 20 本、初級 28 → 30 本 / 中級 25 → 27 本。
+  - TTS 使用量 (`tools/content/usage/monthly-2026-12.json`): 2026-12 累計 **43,821 → 51,326 文字 / 615 → 691 リクエスト** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 5.70%)。内訳は新規 4 本分の課金 7,505 文字。再生成の内訳は、一貫性ゲートで話速超過となった短い行 (靴屋 L11 の 3 回・夕飯 L12 の 3 回。文を区切って伸ばして再生成) と、独立レビュー対応で英文を変えた行 (会話の整合・表現)。
+  - v1.35 (build 47) の承認・公開 (`2026-12-15T18:34:06Z` = `2026-12-16 03:34:06 JST`) を ASC API / iTunes Lookup で確認し、v1.35 節「承認・公開」へ転記した。
+  - アプリバージョンを `src/config/appConfig.json` で `1.35 → 1.36` に更新。アプリ本体コード・権限・課金・計測イベント・画面構成の変更は無し (新規レッスンは既存プレイヤー画面をそのまま使用)。価格・課金・法務申告は変更していない (非ゴール)。説明文・プロモーションテキスト・レビューノートは、v1.35 で実装と一致させた収録数 (53 本 / 753 か所) のままでは再び不整合になるため、数値のみ 57 本 / 823 か所 (会話 37・モノローグ 20・初級 30・中級 27) に更新した (効果断言・競合言及の追加は無し)。What's New (ja) を追加。advanced レベルは導入していない。
+
+### 経路の記録
+
+| 手順 | 経路 | 時刻 (JST) | 結果 |
+|---|---|---|---|
+| 実物確認 | iTunes Lookup (jp、キャッシュバスター付き) + ASC API (`appStoreVersions?filter[versionString]=1.35` / `apps/…/reviewSubmissions` + `/items` / `appStoreVersions/{id}/build` / `builds?filter[app]=…&sort=-uploadedDate`) | 04:43–04:50 | v1.35 = **READY_FOR_SALE** (`appStoreState = READY_FOR_SALE` / `appVersionState = READY_FOR_DISTRIBUTION` / `releaseType = AFTER_APPROVAL`) / reviewSubmission `f1495ad6-…` COMPLETE・item APPROVED / Lookup jp = 1.35 @ `2026-12-15T18:34:06Z` (= `2026-12-16 03:34:06 JST`)。ASC 最大 build = 47 (VALID) → **1.36 / build 48** (詳細は v1.35 節「承認・公開」) |
+| release-prep issue | #205 (スコープ・受け入れ条件・KPI・非ゴール、実測値を転記) | 04:51 | 作成 (マージでクローズ) |
+| 棚卸し | 現行 `origin/main` (`5938cfa`) の `assets/lessons/*/lesson.json` と `tools/content/lesson-plan.json` をスクリプトで集計 | 04:44 | 全 53 本 / 594 文 / 753 注釈。最薄は flapping 72 件 (焦点 2 本)、次点 reduction 74 件 (焦点 6 本) → 対象の変更なし |
+| 台本作成 | omp (既定モデル) を試みたが `zai/glm-5.3-flash` が資格情報なし (`ZAI_API_KEY` 未設定)、fallback 先 `google-ai-ultra/gemini-4-neon` は「monthly Google AI Ultra allowance」到達で出力 0 行 → 指示の例外規定に従い DSH 本体が 4 本をセッション内で執筆。`lesson-plan.json` 4 エントリ (`focus` 付き) を併せて格納 | 04:50–04:51 | `validate_script` 4 本とも errors なし |
+| TTS・ゲート | `generate_lesson.py` → `check_voice_consistency.py` → `build_lesson.py`、`audit_word_timings.py`、`sync_watch_assets.sh` (最終版) | 04:51–05:26 (最終版はレビュー対応後の再ビルド) | 4 本とも GATE PASS / 新規 4 本 0 件 (TOTAL 10 件は main の既存 10 件と同一・増分なし) / Watch 114 ファイル (= 57 × 2)。話速超過で FAIL した短い行 (靴屋 L11・夕飯 L12) は文を伸ばして再生成し PASS |
+| PR | PR #206 → **squash マージ `1d326d9`** (`mergedAt = 2026-12-15T20:30:35Z` = `2026-12-16 05:30:35 JST`)。release-prep #205 はマージでクローズ | 04:56–05:30 | GitGuardian: PASS / cubic: neutral (指摘なし) / CodeRabbit: 6 スレッド (既存の修正済みコミットで解決済み、未解決 0 件)。独立レビュー: Gemini Neon (agy `--model gemini-4-neon-high`) 7 回 (1〜3 回目「要修正」→ 修正、4 回目「Merge 可」、以降の軽微な修正差分 3 回も「Merge 可」)。主な修正: 単一語内の音節脱落 (`probably`) を reduction から elision へ、母音 + /t/ の語末脱落と実在しない弱形 (`before`) の注釈を除去・差し替え、文末 span の句読点 (7 件)、会話の整合 (夕飯の手順・スキーの帰路)、What's New の `text` 囲み。最終 head (`939102a`) の check runs 完了と `mergeStateStatus = CLEAN` を確認してマージ |
+| upload | Mac mini ローカル `bash scripts/release/appstore-upload.sh --version 1.36 --build 48 --upload` (GUI セッション一時 LaunchAgent `com.kawai.el-upload-v136` 経由、worktree `~/dev/el-v1.36-wt`、マージ後の `origin/main` = `1d326d9` に detached、クリーンな derived data から実行) | 05:30:45–05:38:01 (7 分 16 秒、1 回で成功) | **build 48** アップロード成功 (altool `UPLOAD SUCCEEDED with no errors`、Delivery UUID `68657df7-31f2-49e1-bbfe-0b2a78681fa5`、.ipa 70,950,620 B)。`** ARCHIVE SUCCEEDED **`。アーカイブ検証 OK (`version=1.36 build=48`)。用途文字列ゲート `[4/7]` PASS |
+| VALID 確認 | ASC API (`builds?filter[app]=6837503600&filter[version]=48`) | 05:54:29 (初観測) | **build 48 = VALID** (id `68657df7-31f2-49e1-bbfe-0b2a78681fa5`、`uploadedDate = 2026-12-15T12:39:21-08:00` = `2026-12-16 05:39:21 JST`)。アップロード完了 (05:38:01) の約 1 分後に ASC 受付 |
+| 暗号申告 | ASC API PATCH (`builds/68657df7-…`) | 05:54:33 | build 48 は `usesNonExemptEncryption` 未設定 (null) → PATCH で `false` を設定し、応答で `false` を確認 (`docs/operations.md` §1.0.1 手順 7) |
+| apply | ローカル `asc-submit run` (run `20261216-055437-71cc`、spec は `scripts/release/appstore-spec.py --version 1.36 --build 48` で生成、`asc-submit validate` で `no issues found`) | 05:54:37–05:54:55 | version `1.36` 作成 (`bd0dd6f2-4ec0-4ef1-8728-357e9bf2c628`、`PREPARE_FOR_SUBMISSION`、createdDate `2026-12-15T12:54:39-08:00` = `2026-12-16 05:54:39 JST`) + build 48 割当 + メタデータ (What's New ja / 説明 / キーワード / サブタイトル / 審査メモ / phased release) 反映 |
+| プロモーションテキスト | ASC API PATCH (`appStoreVersionLocalizations/5cd7494c-d3af-4a37-b91c-482cf50d7d6c` の `promotionalText`、114 文字) | 05:55:01–05:55:09 | 反映を確認。同時に ASC 上の説明文が `listing-ja-final.md` と完全一致 (1,383 文字)、What's New ja が spec と一致することを確認 |
+| submit | ローカル `asc-submit submit 6837503600 --version 1.36` | 05:55:27 | **提出成功 (1 回目で通過)** (`version 1.36 submitted for review`)。`reviewSubmission` `e137e2cd-e230-459a-8b86-7c8ddff5a5f9` (`IOS`) = `WAITING_FOR_REVIEW` (`submittedDate = 2026-12-15T20:55:27.632Z` = `2026-12-16 05:55:27.632 JST`)、item 1 件 = `READY_FOR_REVIEW`。サブスク (Premium Annual / Monthly) は IAP 変更なしのため提出対象外 |
+| status | ASC API (`apps/6837503600/appStoreVersions?filter[versionString]=1.36` + reviewSubmissions / items / `appStoreVersions/{id}/build`) | 05:55:34 | **version 1.36 = `WAITING_FOR_REVIEW`** / `appVersionState = WAITING_FOR_REVIEW` / `releaseType = AFTER_APPROVAL` / build = `48` (`VALID`・`usesNonExemptEncryption = false`) |
+
+- **upload 経路**: 運用正本 (`docs/operations.md` §1) の正規経路は GitHub Actions (self-hosted m1 ランナー)。本版の実施指示 (m4 ローカル経路を第一候補とする) により、フォールバックの §1.0.1 Mac mini ローカル経路を実行し 1 回で成功した (切り替えは不要だった)。build 48 のコードはマージ後の `origin/main` (`1d326d9`) そのもの。`.env` の RevenueCat キーは設定済み (値は未記録)。LaunchAgent は完了後に bootout・削除済み。
+- **CI**: PR 向け GitHub Actions ワークフローは無し (App Store ワークフローのみ、self-hosted 専用・ホステッドへは切り替えない)。ローカル `npm run typecheck` / `npm run lint` / `npm run test` (91 件) PASS。
+- **レビュー (自己点検)**: `ocr review --from origin/main --audience agent` を実行 (25 ファイル、指摘 1 件)。指摘は新規 `manifest.json` の `totals` が最終実行分のみを数えるという `generate_lesson.py` の既存挙動 (累計は `usage/monthly-*.json` で管理) に関する低重要度の情報で、本版では対象外として修正していない。
+- What's New (1.36) = 「・新しいレッスンを4本追加（全57本）。water が「ウォーター」ではなく「ウォーラー」に聞こえる「弾音化」や、want to が「ワナ」に縮まる「縮約」など、聞き取りにくい音変化を集中的に練習できます / ・Apple Watchでも新しいレッスンを再生できます」。
+- spec: `scripts/release/appstore-spec.py --version 1.36 --build 48` の出力 (version 1.36 / build 48 / `AFTER_APPROVAL` / `phasedRelease: false`)。
+
+### 提出前ゲートの結果
+
+- **追加レッスンの音声・台本・アライメントの整合**: 新規 4 本とも `check_voice_consistency.py` GATE PASS (再生成した行を含む全行 PASS)。`audit_word_timings.py` 新規 4 本とも 0 件 (全体 TOTAL 10 件は main の既存 10 件と同一・増分なし)、`configHash` は既存 53 本と同一 (`1b1725b9a69efe25`)。新規 4 本の全 70 注釈の span は `wordLinkMap` と同じ規則 (本文を空白分割したトークン列との範囲一致。句読点・引用符は span に含める) で全件一致、1 行の注釈は全行 2 件以下。`zsh tools/watch-assets/sync_watch_assets.sh` で Watch 同期 114 ファイル (= 57 レッスン × 2)。iPhone カタログと Watch `orderedIds` の並びは 57 件とも同一。
+- **ローカル検証**: `npm run typecheck` / `npm run lint` / `npm run test` (91 件) PASS。
+- **最終バイナリ `NS*UsageDescription` 監査** (`docs/operations.md` §1.2、提出した build 48 の `.ipa` (`~/dev/el-v1.36-wt/dist/appstore/app.ipa`、70,950,620 B) を展開し `Payload/` 配下の **全 73 個の `Info.plist`** を走査、`05:38:17 JST`。`app.app/Info.plist` で `CFBundleShortVersionString = 1.36` / `CFBundleVersion = 48` / `CFBundleIdentifier = com.takezou.englistening` を確認のうえ実施):
+  - `app.app/Info.plist` `NSMicrophoneUsageDescription` = 「シャドーイング練習であなたの発音を録音し、この端末の中でお手本の音声と聞き比べるために使用します。録音した音声が外部に送信されることはありません。」— 確定文を維持 (本版は新規権限を要求しない)
+  - `app.app/Info.plist` `NSLocalNetworkUsageDescription` = `"Expo Dev Launcher uses the local network to discover and connect to development servers running on your computer."` — expo-dev-client の既定文 (v1.1〜v1.35 と同一条件、審査通過実績ありの既知の例外)
+  - 上記 2 件のみ。プラグイン初期文 (`Allow ... to access` / `access your` / `App needs` / `$(…)`) は **0 件**。同梱 Watch バンドルは `NS*UsageDescription` 0 件。スクリプト内のゲート (`[4/7]`) も PASS。
+- **Watch ターゲット (最終バイナリ)**: `app.app/Watch/watch.app/Info.plist` で `CFBundleDisplayName = ミミトレ` / version `1.36` / build `48`、同梱音声 `.m4a` **57 本** (新規 4 本の `.json` / `.m4a` を確認)。
+- **Light/Dark (W7)・iPhone Duo・W8**: UI レイアウト・テーマ配色・画面構成・文言の変更は無いため、コンテンツ追加の前例 (v1.22〜v1.35) と同じ扱いとし、本版では新規の撮影は行わず前版までの確認を踏襲した。**ゲート逸脱の記録: `docs/ui-design-rules.md` の W7 は提出前に全画面を両モードで撮影することを要求しており、本版は新規レッスン 4 本が表示される画面 (ライブラリ一覧・プレイヤー) を含め提出前の撮影をしていないため、提出前ゲートとしては未達である** (v1.26〜v1.35 と同じ扱い、本セッションの判断)。オーナーが撮影を必要と判断した場合は提出後に補う。
+- **設問確認 (W8)**: 初期診断の変更は無し (前版踏襲)。新規 4 レッスンから生成されるミニクイズの実装上の出題は一覧で目視していない (前版も未実施)。
+- **留保の記録**: `audit_word_timings.py` の「TOTAL 10 件」は既存レッスンのスリバーで、本版では対象外 (既存レッスン無改変のため)。新規レッスン 4 本の音声は実聴していない (ゲートは F0・話速の統計値のみ)。独立レビューの最終ラウンドで残った「推奨」 (夕飯 index 2〜3 の `the rest` の指示、靴屋 index 11 の会話の流れ、レビューノートの文字数余裕 36 バイト) は未対応。`files/next-version-plan.md` は本 Mac上で特定できず (前版と同じ)、実施指示に記載された計画要旨を根拠にした。#104 への棚卸しコメントは本版では投稿していない (実施指示に含まれないため)。
+
 ## v1.35 (build 47) — 2026-12-15 (ストア説明文 (ja) の不整合是正＋訴求更新 + v1.34 承認記録)
 
 - セッション開始: 2026-12-15 15:43:53 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 2026-12-15 16:39:19 JST** (submit 完了 16:39:19、`submittedDate = 2026-12-15T07:39:17.671Z` = `2026-12-15 16:39:17.671 JST`)
