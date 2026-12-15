@@ -9,7 +9,7 @@ asc-submit で転記する**。
 - 説明文・キーワード・サブタイトルは `docs/store/listing-ja-final.md` の現行文面を
   正とする（ここでは転記するだけ。勝手に書き換えない）。
 - アプリ名（ミミトレ - 英語の音が見える）とプロモーションテキストは spec に載せない
-  （asc-submit は spec に無い項目へ触れない。変更時は ASC 画面で手動反映する）。
+  （asc-submit は spec に無い項目へ触れない。変更時は ASC 画面または ASC API (`appStoreVersionLocalizations`) で手動反映する）。
 - スクリーンショットは spec に含めない（ASC が前バージョンから引き継ぐ）。
 
 ## サブタイトル (≤30)
