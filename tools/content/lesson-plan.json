@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "noteJa": "v1.0 の 12 本計画 (GM 決定: 会話 8 本 + モノローグ 4 本、初級 6 + 中級 6)。シチュエーションは重複しない。行数の目安: 会話 8〜12 行、モノローグ 10〜14 行。speakerNames と lines は LLM 生成 (generate_scripts.py) が決めるため、ここには書かない。v1.2 (#104): 希少音変化タイプ (同化・侵入・弱形) に焦点を当てた 3 本を追加 (situation にタイプ別の注釈方針を記載)。 v1.22 (#104 第 2 波): 同タイプを焦点とする 3 本 (seeing-a-doctor 同化 / a-day-at-the-beach 侵入 / renting-a-bicycle 弱形) を追加。 v1.23 (#104 第 3 波): さらに薄い 3 種を焦点とする 3 本 (buying-a-train-ticket 脱落 / at-the-bank 縮約 / taking-a-cooking-class 口蓋化) を追加。各レッスンの focus {type, minCount} は generate_scripts.py の validate_script が強制する (不足時は再生成)。 v1.26 (#104 第 4 波): assimilation の分散解消を中心に 4 本 (at-the-pharmacy / mailing-a-package / my-first-camping-trip 同化、a-day-at-the-museum 侵入) を追加。 v1.27 (#104 第 5 波): 口蓋化 (palatalization) を焦点とする 3 本 (at-the-library / at-the-hair-salon / my-first-part-time-job) と縮約 (reduction) を焦点とする 1 本 (ordering-pizza-delivery) を追加。 v1.28 (#104 第 6 波): 脱落 (elision) を焦点とする 3 本 (ordering-at-a-food-truck / returning-a-broken-speaker / my-first-class-presentation) と弱形 (weak-form) を焦点とする 1 本 (buying-a-birthday-gift) を追加。 v1.29 (#104 第 7 波): 弾音化 (flapping) を焦点とする 2 本 (meeting-a-new-neighbor / running-my-first-marathon) と縮約 (reduction) を焦点とする 2 本 (inviting-a-friend-to-a-movie / at-the-car-repair-shop) を追加。 v1.30 (#104 第 8 波): 侵入 (intrusion) を焦点とする 2 本 (buying-groceries / my-vegetable-garden) と同化 (assimilation) を焦点とする 2 本 (ordering-ice-cream / booking-a-tennis-court) を追加。 v1.31 (#104 第 9 波): 脱落 (elision) を焦点とする 2 本 (at-the-bus-stop / learning-to-play-the-guitar) と口蓋化 (palatalization) を焦点とする 2 本 (joining-a-photography-club / a-day-at-the-aquarium) を追加。 v1.32 (#104 第 10 波): 侵入 (intrusion) を焦点とする 2 本 (at-the-flower-shop / a-morning-at-the-market) と縮約 (reduction) を焦点とする 2 本 (asking-a-friend-to-help-move / my-first-solo-trip) を追加。 v1.33 (#104 第 11 波): 同化 (assimilation) を焦点とする 3 本 (at-the-bakery / planning-a-study-group / volunteering-at-an-animal-shelter) と侵入 (intrusion) を焦点とする 1 本 (calling-the-internet-provider) を追加。",
+  "noteJa": "v1.0 の 12 本計画 (GM 決定: 会話 8 本 + モノローグ 4 本、初級 6 + 中級 6)。シチュエーションは重複しない。行数の目安: 会話 8〜12 行、モノローグ 10〜14 行。speakerNames と lines は LLM 生成 (generate_scripts.py) が決めるため、ここには書かない。v1.2 (#104): 希少音変化タイプ (同化・侵入・弱形) に焦点を当てた 3 本を追加 (situation にタイプ別の注釈方針を記載)。 v1.22 (#104 第 2 波): 同タイプを焦点とする 3 本 (seeing-a-doctor 同化 / a-day-at-the-beach 侵入 / renting-a-bicycle 弱形) を追加。 v1.23 (#104 第 3 波): さらに薄い 3 種を焦点とする 3 本 (buying-a-train-ticket 脱落 / at-the-bank 縮約 / taking-a-cooking-class 口蓋化) を追加。各レッスンの focus {type, minCount} は generate_scripts.py の validate_script が強制する (不足時は再生成)。 v1.26 (#104 第 4 波): assimilation の分散解消を中心に 4 本 (at-the-pharmacy / mailing-a-package / my-first-camping-trip 同化、a-day-at-the-museum 侵入) を追加。 v1.27 (#104 第 5 波): 口蓋化 (palatalization) を焦点とする 3 本 (at-the-library / at-the-hair-salon / my-first-part-time-job) と縮約 (reduction) を焦点とする 1 本 (ordering-pizza-delivery) を追加。 v1.28 (#104 第 6 波): 脱落 (elision) を焦点とする 3 本 (ordering-at-a-food-truck / returning-a-broken-speaker / my-first-class-presentation) と弱形 (weak-form) を焦点とする 1 本 (buying-a-birthday-gift) を追加。 v1.29 (#104 第 7 波): 弾音化 (flapping) を焦点とする 2 本 (meeting-a-new-neighbor / running-my-first-marathon) と縮約 (reduction) を焦点とする 2 本 (inviting-a-friend-to-a-movie / at-the-car-repair-shop) を追加。 v1.30 (#104 第 8 波): 侵入 (intrusion) を焦点とする 2 本 (buying-groceries / my-vegetable-garden) と同化 (assimilation) を焦点とする 2 本 (ordering-ice-cream / booking-a-tennis-court) を追加。 v1.31 (#104 第 9 波): 脱落 (elision) を焦点とする 2 本 (at-the-bus-stop / learning-to-play-the-guitar) と口蓋化 (palatalization) を焦点とする 2 本 (joining-a-photography-club / a-day-at-the-aquarium) を追加。 v1.32 (#104 第 10 波): 侵入 (intrusion) を焦点とする 2 本 (at-the-flower-shop / a-morning-at-the-market) と縮約 (reduction) を焦点とする 2 本 (asking-a-friend-to-help-move / my-first-solo-trip) を追加。 v1.33 (#104 第 11 波): 同化 (assimilation) を焦点とする 3 本 (at-the-bakery / planning-a-study-group / volunteering-at-an-animal-shelter) と侵入 (intrusion) を焦点とする 1 本 (calling-the-internet-provider) を追加。 v1.36 (#104 第 12 波): 最薄の 2 種を焦点とする 4 本 (trying-on-running-shoes 弾音化 / my-first-ski-lesson 弾音化 / renting-a-car 縮約 / cooking-dinner-for-my-family 縮約) を追加。",
   "lessons": [
     {
       "id": "cafe-ordering",
@@ -822,6 +822,72 @@
       ],
       "focus": {
         "type": "intrusion",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "trying-on-running-shoes",
+      "title": "Trying On Running Shoes",
+      "titleJa": "靴屋でランニングシューズを試着する",
+      "type": "conversation",
+      "level": "beginner",
+      "category": "shoe-store",
+      "situation": "靴屋で、かかとが痛くなった客が店員にランニングシューズを選ぶ相談をする。幅広の足向きのブランド・青いモデルの軽さ・試着・試着後のレジでの支払い・履いて帰るかを確認する。音変化注釈は弾音化 (flapping) を中心に配置する: 母音に挟まれた /t/ /d/ が弾音 /ɾ/ になる語や語組 (got a / What a / better / What about / water / later / at all / Got it)。強勢のある母音の前の /t/ (return など) や子音の前の /t/、語末の /t/ には flapping を付けない。レッスン全体で flapping を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "female",
+        "male"
+      ],
+      "focus": {
+        "type": "flapping",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "my-first-ski-lesson",
+      "title": "My First Ski Lesson",
+      "titleJa": "はじめてのスキーレッスン",
+      "type": "monologue",
+      "level": "intermediate",
+      "category": "ski-lesson",
+      "situation": "昨年の冬に初めてスキーを習った人が、インストラクターのケイトとの一日を振り返る。ブーツの硬さ・ふもとでの練習・転倒・リフトの怖さ・初めて滑り降りた感覚・翌日の筋肉痛を語る。音変化注釈は弾音化 (flapping) を中心に配置する: 母音に挟まれた /t/ /d/ が弾音 /ɾ/ になる語や語組 (a little / about it / at all / bottom / Getting / getting a little / matters / pretty / Later / Riding a / beating / What a / better)。強勢のある母音の前の /t/ や子音の前の /t/ には flapping を付けない。レッスン全体で flapping を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "narrator"
+      ],
+      "focus": {
+        "type": "flapping",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "renting-a-car",
+      "title": "Renting a Car",
+      "titleJa": "レンタカーを借りる",
+      "type": "conversation",
+      "level": "intermediate",
+      "category": "car-rental",
+      "situation": "空港のレンタカー窓口で、北に住む両親を訪ねる客が 3 日間の借用を申し込む。車種・燃費・返却時の満タン・保険・契約に必要な書類を確認する。音変化注釈は縮約 (reduction) を中心に配置する: 複数の語が弱って 1 つにつながる語組 (kind of / want to / going to / a lot of / have to / sort of / What do you / let me)。綴りは正規の綴り (wanna / gonna 等は使わない) で書き、縮約前の形と縮約後の形を注釈に書く。レッスン全体で reduction を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "female",
+        "male"
+      ],
+      "focus": {
+        "type": "reduction",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "cooking-dinner-for-my-family",
+      "title": "Cooking Dinner for My Family",
+      "titleJa": "家族のために夕飯を作る",
+      "type": "monologue",
+      "level": "beginner",
+      "category": "family-dinner",
+      "situation": "毎月 1 料理を覚えたい人が、初めて家族の夕飯 (カレーライス) を作った土曜日を振り返る。買い物・下ごしらえ・煮込み・家族の反応・妹の助け・続けたい気持ちを語る。音変化注釈は縮約 (reduction) を中心に配置する: 複数の語が弱って 1 つにつながる語組 (want to / had to / kind of / let me / what are you / sort of / out of / have to / going to)。綴りは正規の綴り (wanna / gonna 等は使わない) で書き、縮約前の形と縮約後の形を注釈に書く。レッスン全体で reduction を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "narrator"
+      ],
+      "focus": {
+        "type": "reduction",
         "minCount": 8
       }
     }

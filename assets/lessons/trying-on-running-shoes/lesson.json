@@ -1,0 +1,1414 @@
+{
+ "id": "trying-on-running-shoes",
+ "title": "Trying On Running Shoes",
+ "titleJa": "靴屋でランニングシューズを試着する",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "shoe-store",
+ "audio": "audio.m4a",
+ "durationSec": 60.422,
+ "speakerNames": {
+  "female": "Lily",
+  "male": "Ben"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-15T20:29:22Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "male",
+   "startSec": 0.0,
+   "endSec": 4.436,
+   "text": "Good morning! Are you looking for a better pair today, or are you just browsing?",
+   "translationJa": "おはようございます！今日はもっといい靴をお探しですか、それともただ見ているだけですか。",
+   "chunks": [
+    {
+     "text": "Good morning!",
+     "startSec": 0.0,
+     "endSec": 0.46
+    },
+    {
+     "text": "Are you looking for a better pair today,",
+     "startSec": 0.46,
+     "endSec": 2.3
+    },
+    {
+     "text": "or are you just browsing?",
+     "startSec": 2.66,
+     "endSec": 3.44
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 0.0,
+     "endSec": 0.12
+    },
+    {
+     "text": "morning!",
+     "startSec": 0.12,
+     "endSec": 0.46
+    },
+    {
+     "text": "Are",
+     "startSec": 0.46,
+     "endSec": 0.86
+    },
+    {
+     "text": "you",
+     "startSec": 0.86,
+     "endSec": 0.98
+    },
+    {
+     "text": "looking",
+     "startSec": 0.98,
+     "endSec": 1.18
+    },
+    {
+     "text": "for",
+     "startSec": 1.18,
+     "endSec": 1.42
+    },
+    {
+     "text": "a",
+     "startSec": 1.42,
+     "endSec": 1.52
+    },
+    {
+     "text": "better",
+     "startSec": 1.52,
+     "endSec": 1.72
+    },
+    {
+     "text": "pair",
+     "startSec": 1.72,
+     "endSec": 1.98
+    },
+    {
+     "text": "today,",
+     "startSec": 1.98,
+     "endSec": 2.3
+    },
+    {
+     "text": "or",
+     "startSec": 2.66,
+     "endSec": 2.76
+    },
+    {
+     "text": "are",
+     "startSec": 2.76,
+     "endSec": 2.86
+    },
+    {
+     "text": "you",
+     "startSec": 2.86,
+     "endSec": 2.94
+    },
+    {
+     "text": "just",
+     "startSec": 2.94,
+     "endSec": 3.14
+    },
+    {
+     "text": "browsing?",
+     "startSec": 3.14,
+     "endSec": 3.44
+    }
+   ],
+   "linking": [
+    {
+     "span": "better",
+     "type": "flapping",
+     "ipa": "/ˈbɛɾər/",
+     "noteJa": "better の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ベター」ではなく「ベラー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "female",
+   "startSec": 4.936,
+   "endSec": 10.069,
+   "text": "I need a new pair of running shoes. I got a blister on my heel during my last run.",
+   "translationJa": "新しいランニングシューズが欲しいんです。前回走ったときに、かかとに水ぶくれができてしまって。",
+   "chunks": [
+    {
+     "text": "I need a new pair of running shoes.",
+     "startSec": 4.936,
+     "endSec": 6.476
+    },
+    {
+     "text": "I got a blister on my heel",
+     "startSec": 7.156,
+     "endSec": 8.456
+    },
+    {
+     "text": "during my last run.",
+     "startSec": 8.456,
+     "endSec": 9.556
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 4.936,
+     "endSec": 5.036
+    },
+    {
+     "text": "need",
+     "startSec": 5.036,
+     "endSec": 5.196
+    },
+    {
+     "text": "a",
+     "startSec": 5.196,
+     "endSec": 5.336
+    },
+    {
+     "text": "new",
+     "startSec": 5.336,
+     "endSec": 5.476
+    },
+    {
+     "text": "pair",
+     "startSec": 5.476,
+     "endSec": 5.736
+    },
+    {
+     "text": "of",
+     "startSec": 5.736,
+     "endSec": 5.916
+    },
+    {
+     "text": "running",
+     "startSec": 5.916,
+     "endSec": 6.136
+    },
+    {
+     "text": "shoes.",
+     "startSec": 6.136,
+     "endSec": 6.476
+    },
+    {
+     "text": "I",
+     "startSec": 7.156,
+     "endSec": 7.236
+    },
+    {
+     "text": "got",
+     "startSec": 7.236,
+     "endSec": 7.396
+    },
+    {
+     "text": "a",
+     "startSec": 7.396,
+     "endSec": 7.516
+    },
+    {
+     "text": "blister",
+     "startSec": 7.516,
+     "endSec": 7.756
+    },
+    {
+     "text": "on",
+     "startSec": 7.756,
+     "endSec": 8.096
+    },
+    {
+     "text": "my",
+     "startSec": 8.096,
+     "endSec": 8.236
+    },
+    {
+     "text": "heel",
+     "startSec": 8.236,
+     "endSec": 8.456
+    },
+    {
+     "text": "during",
+     "startSec": 8.456,
+     "endSec": 8.756
+    },
+    {
+     "text": "my",
+     "startSec": 8.756,
+     "endSec": 8.976
+    },
+    {
+     "text": "last",
+     "startSec": 8.976,
+     "endSec": 9.176
+    },
+    {
+     "text": "run.",
+     "startSec": 9.176,
+     "endSec": 9.556
+    }
+   ],
+   "linking": [
+    {
+     "span": "got a",
+     "type": "flapping",
+     "ipa": "/ˈɡɑɾə/",
+     "noteJa": "got a の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ガット ア」ではなく「ガラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "startSec": 10.569,
+   "endSec": 15.991,
+   "text": "Oh, that sounds painful. What a rough run! Let's find a pair with more room around the heel.",
+   "translationJa": "それは痛かったですね。つらいランニングでしたね。かかと周りにゆとりのあるものを探しましょう。",
+   "chunks": [
+    {
+     "text": "Oh, that sounds painful.",
+     "startSec": 10.569,
+     "endSec": 11.729
+    },
+    {
+     "text": "What a rough run!",
+     "startSec": 12.409,
+     "endSec": 13.109
+    },
+    {
+     "text": "Let's find a pair",
+     "startSec": 13.469,
+     "endSec": 14.189
+    },
+    {
+     "text": "with more room around the heel.",
+     "startSec": 14.189,
+     "endSec": 15.449
+    }
+   ],
+   "words": [
+    {
+     "text": "Oh,",
+     "startSec": 10.569,
+     "endSec": 10.729
+    },
+    {
+     "text": "that",
+     "startSec": 10.929,
+     "endSec": 11.069
+    },
+    {
+     "text": "sounds",
+     "startSec": 11.069,
+     "endSec": 11.309
+    },
+    {
+     "text": "painful.",
+     "startSec": 11.309,
+     "endSec": 11.729
+    },
+    {
+     "text": "What",
+     "startSec": 12.409,
+     "endSec": 12.509
+    },
+    {
+     "text": "a",
+     "startSec": 12.509,
+     "endSec": 12.609
+    },
+    {
+     "text": "rough",
+     "startSec": 12.609,
+     "endSec": 12.809
+    },
+    {
+     "text": "run!",
+     "startSec": 12.809,
+     "endSec": 13.109
+    },
+    {
+     "text": "Let's",
+     "startSec": 13.469,
+     "endSec": 13.669
+    },
+    {
+     "text": "find",
+     "startSec": 13.669,
+     "endSec": 13.829
+    },
+    {
+     "text": "a",
+     "startSec": 13.829,
+     "endSec": 13.969
+    },
+    {
+     "text": "pair",
+     "startSec": 13.969,
+     "endSec": 14.189
+    },
+    {
+     "text": "with",
+     "startSec": 14.189,
+     "endSec": 14.389
+    },
+    {
+     "text": "more",
+     "startSec": 14.389,
+     "endSec": 14.589
+    },
+    {
+     "text": "room",
+     "startSec": 14.589,
+     "endSec": 14.849
+    },
+    {
+     "text": "around",
+     "startSec": 14.849,
+     "endSec": 15.069
+    },
+    {
+     "text": "the",
+     "startSec": 15.069,
+     "endSec": 15.229
+    },
+    {
+     "text": "heel.",
+     "startSec": 15.229,
+     "endSec": 15.449
+    }
+   ],
+   "linking": [
+    {
+     "span": "What a",
+     "type": "flapping",
+     "ipa": "/wʌɾə/",
+     "noteJa": "What a の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ホワット ア」ではなく「ワラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "startSec": 16.491,
+   "endSec": 20.723,
+   "text": "That would be great. My friend says this brand is better for wide feet.",
+   "translationJa": "それがいいですね。友達が、このブランドは幅広の足に合うと言っていました。",
+   "chunks": [
+    {
+     "text": "That would be great.",
+     "startSec": 16.491,
+     "endSec": 17.311
+    },
+    {
+     "text": "My friend says this brand",
+     "startSec": 17.711,
+     "endSec": 18.911
+    },
+    {
+     "text": "is better for wide feet.",
+     "startSec": 18.911,
+     "endSec": 20.111
+    }
+   ],
+   "words": [
+    {
+     "text": "That",
+     "startSec": 16.491,
+     "endSec": 16.671
+    },
+    {
+     "text": "would",
+     "startSec": 16.671,
+     "endSec": 16.831
+    },
+    {
+     "text": "be",
+     "startSec": 16.831,
+     "endSec": 17.011
+    },
+    {
+     "text": "great.",
+     "startSec": 17.011,
+     "endSec": 17.311
+    },
+    {
+     "text": "My",
+     "startSec": 17.711,
+     "endSec": 17.871
+    },
+    {
+     "text": "friend",
+     "startSec": 17.871,
+     "endSec": 18.151
+    },
+    {
+     "text": "says",
+     "startSec": 18.151,
+     "endSec": 18.431
+    },
+    {
+     "text": "this",
+     "startSec": 18.431,
+     "endSec": 18.671
+    },
+    {
+     "text": "brand",
+     "startSec": 18.671,
+     "endSec": 18.911
+    },
+    {
+     "text": "is",
+     "startSec": 18.911,
+     "endSec": 19.151
+    },
+    {
+     "text": "better",
+     "startSec": 19.151,
+     "endSec": 19.411
+    },
+    {
+     "text": "for",
+     "startSec": 19.411,
+     "endSec": 19.611
+    },
+    {
+     "text": "wide",
+     "startSec": 19.611,
+     "endSec": 19.831
+    },
+    {
+     "text": "feet.",
+     "startSec": 19.831,
+     "endSec": 20.111
+    }
+   ],
+   "linking": [
+    {
+     "span": "would be",
+     "type": "weak-form",
+     "ipa": "/wəd bi/",
+     "noteJa": "would が弱形になって /wʊd/ から /wəd/ に弱り、「ウッド ビ」ではなく「ワド ビ」のように軽く聞こえます。"
+    },
+    {
+     "span": "better",
+     "type": "flapping",
+     "ipa": "/ˈbɛɾər/",
+     "noteJa": "better の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ベター」ではなく「ベラー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "startSec": 21.223,
+   "endSec": 26.05,
+   "text": "It is. I wear them too, and my feet feel a lot better after a long run.",
+   "translationJa": "その通りです。私も履いていますが、長く走ったあとも足がずいぶん楽ですよ。",
+   "chunks": [
+    {
+     "text": "It is.",
+     "startSec": 21.223,
+     "endSec": 21.563
+    },
+    {
+     "text": "I wear them too,",
+     "startSec": 21.903,
+     "endSec": 22.683
+    },
+    {
+     "text": "and my feet feel a lot better",
+     "startSec": 22.683,
+     "endSec": 24.223
+    },
+    {
+     "text": "after a long run.",
+     "startSec": 24.223,
+     "endSec": 25.203
+    }
+   ],
+   "words": [
+    {
+     "text": "It",
+     "startSec": 21.223,
+     "endSec": 21.343
+    },
+    {
+     "text": "is.",
+     "startSec": 21.343,
+     "endSec": 21.563
+    },
+    {
+     "text": "I",
+     "startSec": 21.903,
+     "endSec": 22.063
+    },
+    {
+     "text": "wear",
+     "startSec": 22.063,
+     "endSec": 22.243
+    },
+    {
+     "text": "them",
+     "startSec": 22.243,
+     "endSec": 22.423
+    },
+    {
+     "text": "too,",
+     "startSec": 22.423,
+     "endSec": 22.683
+    },
+    {
+     "text": "and",
+     "startSec": 22.683,
+     "endSec": 23.103
+    },
+    {
+     "text": "my",
+     "startSec": 23.103,
+     "endSec": 23.203
+    },
+    {
+     "text": "feet",
+     "startSec": 23.203,
+     "endSec": 23.423
+    },
+    {
+     "text": "feel",
+     "startSec": 23.423,
+     "endSec": 23.683
+    },
+    {
+     "text": "a",
+     "startSec": 23.683,
+     "endSec": 23.803
+    },
+    {
+     "text": "lot",
+     "startSec": 23.803,
+     "endSec": 23.963
+    },
+    {
+     "text": "better",
+     "startSec": 23.963,
+     "endSec": 24.223
+    },
+    {
+     "text": "after",
+     "startSec": 24.223,
+     "endSec": 24.583
+    },
+    {
+     "text": "a",
+     "startSec": 24.583,
+     "endSec": 24.743
+    },
+    {
+     "text": "long",
+     "startSec": 24.743,
+     "endSec": 24.943
+    },
+    {
+     "text": "run.",
+     "startSec": 24.943,
+     "endSec": 25.203
+    }
+   ],
+   "linking": [
+    {
+     "span": "better",
+     "type": "flapping",
+     "ipa": "/ˈbɛɾər/",
+     "noteJa": "better の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ベター」ではなく「ベラー」のように聞こえます。"
+    },
+    {
+     "span": "after a",
+     "type": "linking",
+     "ipa": "/ˈæftər‿ə/",
+     "noteJa": "after の語尾の /r/ が次の a の母音につながって、「アフター ア」ではなく「アフタラ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "startSec": 26.55,
+   "endSec": 30.837,
+   "text": "What about these blue ones? They look light, and I like the color.",
+   "translationJa": "この青いのはどうですか？軽そうだし、色も好きです。",
+   "chunks": [
+    {
+     "text": "What about these blue ones?",
+     "startSec": 26.55,
+     "endSec": 27.77
+    },
+    {
+     "text": "They look light,",
+     "startSec": 28.37,
+     "endSec": 29.01
+    },
+    {
+     "text": "and I like the color.",
+     "startSec": 29.41,
+     "endSec": 30.23
+    }
+   ],
+   "words": [
+    {
+     "text": "What",
+     "startSec": 26.55,
+     "endSec": 26.71
+    },
+    {
+     "text": "about",
+     "startSec": 26.71,
+     "endSec": 26.91
+    },
+    {
+     "text": "these",
+     "startSec": 26.91,
+     "endSec": 27.19
+    },
+    {
+     "text": "blue",
+     "startSec": 27.19,
+     "endSec": 27.43
+    },
+    {
+     "text": "ones?",
+     "startSec": 27.43,
+     "endSec": 27.77
+    },
+    {
+     "text": "They",
+     "startSec": 28.37,
+     "endSec": 28.49
+    },
+    {
+     "text": "look",
+     "startSec": 28.49,
+     "endSec": 28.71
+    },
+    {
+     "text": "light,",
+     "startSec": 28.71,
+     "endSec": 29.01
+    },
+    {
+     "text": "and",
+     "startSec": 29.41,
+     "endSec": 29.51
+    },
+    {
+     "text": "I",
+     "startSec": 29.51,
+     "endSec": 29.63
+    },
+    {
+     "text": "like",
+     "startSec": 29.63,
+     "endSec": 29.83
+    },
+    {
+     "text": "the",
+     "startSec": 29.83,
+     "endSec": 30.01
+    },
+    {
+     "text": "color.",
+     "startSec": 30.01,
+     "endSec": 30.23
+    }
+   ],
+   "linking": [
+    {
+     "span": "What about",
+     "type": "flapping",
+     "ipa": "/wʌɾəˈbaʊt/",
+     "noteJa": "What の語尾の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ホワット アバウト」ではなく「ワラバウト」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "startSec": 31.337,
+   "endSec": 36.285,
+   "text": "Good choice. That model is very light, and it also keeps rain water out.",
+   "translationJa": "いい選択です。そのモデルはとても軽くて、雨水も通しにくいんですよ。",
+   "chunks": [
+    {
+     "text": "Good choice.",
+     "startSec": 31.337,
+     "endSec": 31.857
+    },
+    {
+     "text": "That model is very light,",
+     "startSec": 32.337,
+     "endSec": 33.597
+    },
+    {
+     "text": "and it also keeps rain water out.",
+     "startSec": 33.597,
+     "endSec": 35.437
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 31.337,
+     "endSec": 31.497
+    },
+    {
+     "text": "choice.",
+     "startSec": 31.497,
+     "endSec": 31.857
+    },
+    {
+     "text": "That",
+     "startSec": 32.337,
+     "endSec": 32.437
+    },
+    {
+     "text": "model",
+     "startSec": 32.437,
+     "endSec": 32.697
+    },
+    {
+     "text": "is",
+     "startSec": 32.697,
+     "endSec": 32.997
+    },
+    {
+     "text": "very",
+     "startSec": 32.997,
+     "endSec": 33.257
+    },
+    {
+     "text": "light,",
+     "startSec": 33.257,
+     "endSec": 33.597
+    },
+    {
+     "text": "and",
+     "startSec": 33.597,
+     "endSec": 33.957
+    },
+    {
+     "text": "it",
+     "startSec": 33.957,
+     "endSec": 34.037
+    },
+    {
+     "text": "also",
+     "startSec": 34.037,
+     "endSec": 34.197
+    },
+    {
+     "text": "keeps",
+     "startSec": 34.197,
+     "endSec": 34.557
+    },
+    {
+     "text": "rain",
+     "startSec": 34.557,
+     "endSec": 34.815
+    },
+    {
+     "text": "water",
+     "startSec": 34.815,
+     "endSec": 35.137
+    },
+    {
+     "text": "out.",
+     "startSec": 35.137,
+     "endSec": 35.437
+    }
+   ],
+   "linking": [
+    {
+     "span": "water",
+     "type": "flapping",
+     "ipa": "/ˈwɔɾər/",
+     "noteJa": "water の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ウォーター」ではなく「ウォーラー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "startSec": 36.785,
+   "endSec": 41.29,
+   "text": "Perfect. Can I try them on for a minute? I want to walk around a little.",
+   "translationJa": "素晴らしい。少しの間試着してもいいですか？ちょっと歩いてみたいんです。",
+   "chunks": [
+    {
+     "text": "Perfect.",
+     "startSec": 36.785,
+     "endSec": 37.105
+    },
+    {
+     "text": "Can I try them on for a minute?",
+     "startSec": 37.545,
+     "endSec": 38.905
+    },
+    {
+     "text": "I want to walk around a little.",
+     "startSec": 39.445,
+     "endSec": 40.805
+    }
+   ],
+   "words": [
+    {
+     "text": "Perfect.",
+     "startSec": 36.785,
+     "endSec": 37.105
+    },
+    {
+     "text": "Can",
+     "startSec": 37.545,
+     "endSec": 37.765
+    },
+    {
+     "text": "I",
+     "startSec": 37.765,
+     "endSec": 37.885
+    },
+    {
+     "text": "try",
+     "startSec": 37.885,
+     "endSec": 38.105
+    },
+    {
+     "text": "them",
+     "startSec": 38.105,
+     "endSec": 38.285
+    },
+    {
+     "text": "on",
+     "startSec": 38.285,
+     "endSec": 38.425
+    },
+    {
+     "text": "for",
+     "startSec": 38.425,
+     "endSec": 38.605
+    },
+    {
+     "text": "a",
+     "startSec": 38.605,
+     "endSec": 38.725
+    },
+    {
+     "text": "minute?",
+     "startSec": 38.725,
+     "endSec": 38.905
+    },
+    {
+     "text": "I",
+     "startSec": 39.445,
+     "endSec": 39.545
+    },
+    {
+     "text": "want",
+     "startSec": 39.545,
+     "endSec": 39.725
+    },
+    {
+     "text": "to",
+     "startSec": 39.725,
+     "endSec": 39.905
+    },
+    {
+     "text": "walk",
+     "startSec": 39.905,
+     "endSec": 40.085
+    },
+    {
+     "text": "around",
+     "startSec": 40.085,
+     "endSec": 40.385
+    },
+    {
+     "text": "a",
+     "startSec": 40.385,
+     "endSec": 40.545
+    },
+    {
+     "text": "little.",
+     "startSec": 40.545,
+     "endSec": 40.805
+    }
+   ],
+   "linking": [
+    {
+     "span": "them on",
+     "type": "weak-form",
+     "ipa": "/ðəm ɑn/",
+     "noteJa": "them が弱形になって /ðɛm/ から /ðəm/ に弱り、「ゼム オン」ではなく「ザム オン」のように軽く聞こえます。"
+    },
+    {
+     "span": "around a",
+     "type": "linking",
+     "ipa": "/əˈraʊnd‿ə/",
+     "noteJa": "around の語尾の /d/ が次の a の母音につながって、「アラウンド ア」ではなく「アラウンダ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "startSec": 41.79,
+   "endSec": 46.166,
+   "text": "Of course. Take your time. You can pay later at the register over there.",
+   "translationJa": "もちろんです。ゆっくりどうぞ。お支払いはあちらのレジで後からで大丈夫ですよ。",
+   "chunks": [
+    {
+     "text": "Of course.",
+     "startSec": 41.79,
+     "endSec": 42.13
+    },
+    {
+     "text": "Take your time.",
+     "startSec": 42.61,
+     "endSec": 43.37
+    },
+    {
+     "text": "You can pay later",
+     "startSec": 43.61,
+     "endSec": 44.39
+    },
+    {
+     "text": "at the register over there.",
+     "startSec": 44.39,
+     "endSec": 45.65
+    }
+   ],
+   "words": [
+    {
+     "text": "Of",
+     "startSec": 41.79,
+     "endSec": 41.89
+    },
+    {
+     "text": "course.",
+     "startSec": 41.89,
+     "endSec": 42.13
+    },
+    {
+     "text": "Take",
+     "startSec": 42.61,
+     "endSec": 42.81
+    },
+    {
+     "text": "your",
+     "startSec": 42.81,
+     "endSec": 42.97
+    },
+    {
+     "text": "time.",
+     "startSec": 42.97,
+     "endSec": 43.37
+    },
+    {
+     "text": "You",
+     "startSec": 43.61,
+     "endSec": 43.75
+    },
+    {
+     "text": "can",
+     "startSec": 43.75,
+     "endSec": 43.87
+    },
+    {
+     "text": "pay",
+     "startSec": 43.87,
+     "endSec": 44.07
+    },
+    {
+     "text": "later",
+     "startSec": 44.07,
+     "endSec": 44.39
+    },
+    {
+     "text": "at",
+     "startSec": 44.39,
+     "endSec": 44.55
+    },
+    {
+     "text": "the",
+     "startSec": 44.55,
+     "endSec": 44.65
+    },
+    {
+     "text": "register",
+     "startSec": 44.65,
+     "endSec": 44.93
+    },
+    {
+     "text": "over",
+     "startSec": 44.93,
+     "endSec": 45.35
+    },
+    {
+     "text": "there.",
+     "startSec": 45.35,
+     "endSec": 45.65
+    }
+   ],
+   "linking": [
+    {
+     "span": "later",
+     "type": "flapping",
+     "ipa": "/ˈleɪɾər/",
+     "noteJa": "later の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「レイター」ではなく「レイラー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "startSec": 46.666,
+   "endSec": 51.612,
+   "text": "These feel a lot better than my old shoes. I will take them. Not bad at all!",
+   "translationJa": "これは古い靴よりずっといいです。これにします。なかなかいいですね！",
+   "chunks": [
+    {
+     "text": "These feel a lot better than my old shoes.",
+     "startSec": 46.666,
+     "endSec": 48.526
+    },
+    {
+     "text": "I will take them.",
+     "startSec": 49.146,
+     "endSec": 50.026
+    },
+    {
+     "text": "Not bad at all!",
+     "startSec": 50.326,
+     "endSec": 51.266
+    }
+   ],
+   "words": [
+    {
+     "text": "These",
+     "startSec": 46.666,
+     "endSec": 46.846
+    },
+    {
+     "text": "feel",
+     "startSec": 46.846,
+     "endSec": 47.086
+    },
+    {
+     "text": "a",
+     "startSec": 47.086,
+     "endSec": 47.226
+    },
+    {
+     "text": "lot",
+     "startSec": 47.226,
+     "endSec": 47.386
+    },
+    {
+     "text": "better",
+     "startSec": 47.386,
+     "endSec": 47.666
+    },
+    {
+     "text": "than",
+     "startSec": 47.666,
+     "endSec": 47.906
+    },
+    {
+     "text": "my",
+     "startSec": 47.906,
+     "endSec": 48.026
+    },
+    {
+     "text": "old",
+     "startSec": 48.026,
+     "endSec": 48.246
+    },
+    {
+     "text": "shoes.",
+     "startSec": 48.246,
+     "endSec": 48.526
+    },
+    {
+     "text": "I",
+     "startSec": 49.146,
+     "endSec": 49.306
+    },
+    {
+     "text": "will",
+     "startSec": 49.306,
+     "endSec": 49.466
+    },
+    {
+     "text": "take",
+     "startSec": 49.466,
+     "endSec": 49.726
+    },
+    {
+     "text": "them.",
+     "startSec": 49.726,
+     "endSec": 50.026
+    },
+    {
+     "text": "Not",
+     "startSec": 50.326,
+     "endSec": 50.566
+    },
+    {
+     "text": "bad",
+     "startSec": 50.566,
+     "endSec": 50.846
+    },
+    {
+     "text": "at",
+     "startSec": 50.846,
+     "endSec": 51.026
+    },
+    {
+     "text": "all!",
+     "startSec": 51.026,
+     "endSec": 51.266
+    }
+   ],
+   "linking": [
+    {
+     "span": "better",
+     "type": "flapping",
+     "ipa": "/ˈbɛɾər/",
+     "noteJa": "better の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ベター」ではなく「ベラー」のように聞こえます。"
+    },
+    {
+     "span": "at all!",
+     "type": "flapping",
+     "ipa": "/əˈɾɔl/",
+     "noteJa": "at all の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「アット オール」ではなく「ァロール」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "male",
+   "startSec": 52.112,
+   "endSec": 60.422,
+   "text": "Got it. I will put these in a box for you right away, so you can carry them easily. Do you want to wear them out, or will you carry the box instead?",
+   "translationJa": "かしこまりました。こちらはすぐ箱にお入れしますね。このまま履いて帰りますか、それとも箱でお持ち帰りですか？",
+   "chunks": [
+    {
+     "text": "Got it.",
+     "startSec": 52.112,
+     "endSec": 52.452
+    },
+    {
+     "text": "I will put these in a box for you right away,",
+     "startSec": 52.692,
+     "endSec": 54.612
+    },
+    {
+     "text": "so you can carry them easily.",
+     "startSec": 54.952,
+     "endSec": 55.932
+    },
+    {
+     "text": "Do you want to wear them out,",
+     "startSec": 56.972,
+     "endSec": 57.952
+    },
+    {
+     "text": "or will you carry the box instead?",
+     "startSec": 58.212,
+     "endSec": 59.572
+    }
+   ],
+   "words": [
+    {
+     "text": "Got",
+     "startSec": 52.112,
+     "endSec": 52.292
+    },
+    {
+     "text": "it.",
+     "startSec": 52.292,
+     "endSec": 52.452
+    },
+    {
+     "text": "I",
+     "startSec": 52.692,
+     "endSec": 52.812
+    },
+    {
+     "text": "will",
+     "startSec": 52.812,
+     "endSec": 52.932
+    },
+    {
+     "text": "put",
+     "startSec": 52.932,
+     "endSec": 53.132
+    },
+    {
+     "text": "these",
+     "startSec": 53.132,
+     "endSec": 53.312
+    },
+    {
+     "text": "in",
+     "startSec": 53.312,
+     "endSec": 53.492
+    },
+    {
+     "text": "a",
+     "startSec": 53.492,
+     "endSec": 53.572
+    },
+    {
+     "text": "box",
+     "startSec": 53.572,
+     "endSec": 53.792
+    },
+    {
+     "text": "for",
+     "startSec": 53.792,
+     "endSec": 54.052
+    },
+    {
+     "text": "you",
+     "startSec": 54.052,
+     "endSec": 54.192
+    },
+    {
+     "text": "right",
+     "startSec": 54.192,
+     "endSec": 54.352
+    },
+    {
+     "text": "away,",
+     "startSec": 54.352,
+     "endSec": 54.612
+    },
+    {
+     "text": "so",
+     "startSec": 54.952,
+     "endSec": 55.052
+    },
+    {
+     "text": "you",
+     "startSec": 55.052,
+     "endSec": 55.152
+    },
+    {
+     "text": "can",
+     "startSec": 55.152,
+     "endSec": 55.272
+    },
+    {
+     "text": "carry",
+     "startSec": 55.272,
+     "endSec": 55.512
+    },
+    {
+     "text": "them",
+     "startSec": 55.512,
+     "endSec": 55.712
+    },
+    {
+     "text": "easily.",
+     "startSec": 55.712,
+     "endSec": 55.932
+    },
+    {
+     "text": "Do",
+     "startSec": 56.972,
+     "endSec": 57.092
+    },
+    {
+     "text": "you",
+     "startSec": 57.092,
+     "endSec": 57.192
+    },
+    {
+     "text": "want",
+     "startSec": 57.192,
+     "endSec": 57.292
+    },
+    {
+     "text": "to",
+     "startSec": 57.292,
+     "endSec": 57.432
+    },
+    {
+     "text": "wear",
+     "startSec": 57.432,
+     "endSec": 57.572
+    },
+    {
+     "text": "them",
+     "startSec": 57.572,
+     "endSec": 57.732
+    },
+    {
+     "text": "out,",
+     "startSec": 57.732,
+     "endSec": 57.952
+    },
+    {
+     "text": "or",
+     "startSec": 58.212,
+     "endSec": 58.312
+    },
+    {
+     "text": "will",
+     "startSec": 58.312,
+     "endSec": 58.432
+    },
+    {
+     "text": "you",
+     "startSec": 58.432,
+     "endSec": 58.512
+    },
+    {
+     "text": "carry",
+     "startSec": 58.512,
+     "endSec": 58.692
+    },
+    {
+     "text": "the",
+     "startSec": 58.692,
+     "endSec": 58.912
+    },
+    {
+     "text": "box",
+     "startSec": 58.912,
+     "endSec": 59.112
+    },
+    {
+     "text": "instead?",
+     "startSec": 59.112,
+     "endSec": 59.572
+    }
+   ],
+   "linking": [
+    {
+     "span": "Got it.",
+     "type": "flapping",
+     "ipa": "/ˈɡɑɾɪt/",
+     "noteJa": "Got の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ゴット イット」ではなく「ガリット」のように聞こえます。"
+    },
+    {
+     "span": "want to",
+     "type": "reduction",
+     "ipa": "/ˈwɑnə/",
+     "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1511 @@
+{
+ "id": "renting-a-car",
+ "title": "Renting a Car",
+ "titleJa": "レンタカーを借りる",
+ "type": "conversation",
+ "level": "intermediate",
+ "category": "car-rental",
+ "audio": "audio.m4a",
+ "durationSec": 70.195,
+ "speakerNames": {
+  "female": "Grace",
+  "male": "Omar"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-15T20:29:35Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "male",
+   "startSec": 0.0,
+   "endSec": 4.977,
+   "text": "Good afternoon. Welcome to City Car Rental. What kind of car were you looking for today?",
+   "translationJa": "こんにちは。シティーレンタカーへようこそ。今日はどんな車をお探しですか？",
+   "chunks": [
+    {
+     "text": "Good afternoon.",
+     "startSec": 0.0,
+     "endSec": 0.52
+    },
+    {
+     "text": "Welcome to City Car Rental.",
+     "startSec": 1.04,
+     "endSec": 2.26
+    },
+    {
+     "text": "What kind of car",
+     "startSec": 2.72,
+     "endSec": 3.44
+    },
+    {
+     "text": "were you looking for today?",
+     "startSec": 3.44,
+     "endSec": 4.42
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 0.0,
+     "endSec": 0.14
+    },
+    {
+     "text": "afternoon.",
+     "startSec": 0.14,
+     "endSec": 0.52
+    },
+    {
+     "text": "Welcome",
+     "startSec": 1.04,
+     "endSec": 1.24
+    },
+    {
+     "text": "to",
+     "startSec": 1.24,
+     "endSec": 1.42
+    },
+    {
+     "text": "City",
+     "startSec": 1.42,
+     "endSec": 1.64
+    },
+    {
+     "text": "Car",
+     "startSec": 1.64,
+     "endSec": 1.94
+    },
+    {
+     "text": "Rental.",
+     "startSec": 1.94,
+     "endSec": 2.26
+    },
+    {
+     "text": "What",
+     "startSec": 2.72,
+     "endSec": 2.88
+    },
+    {
+     "text": "kind",
+     "startSec": 2.88,
+     "endSec": 3.06
+    },
+    {
+     "text": "of",
+     "startSec": 3.06,
+     "endSec": 3.24
+    },
+    {
+     "text": "car",
+     "startSec": 3.24,
+     "endSec": 3.44
+    },
+    {
+     "text": "were",
+     "startSec": 3.44,
+     "endSec": 3.62
+    },
+    {
+     "text": "you",
+     "startSec": 3.62,
+     "endSec": 3.74
+    },
+    {
+     "text": "looking",
+     "startSec": 3.74,
+     "endSec": 3.96
+    },
+    {
+     "text": "for",
+     "startSec": 3.96,
+     "endSec": 4.18
+    },
+    {
+     "text": "today?",
+     "startSec": 4.18,
+     "endSec": 4.42
+    }
+   ],
+   "linking": [
+    {
+     "span": "kind of",
+     "type": "reduction",
+     "ipa": "/ˈkaɪndə/",
+     "noteJa": "kind of が /kaɪnd əv/ から /ˈkaɪndə/ に縮まり、「カインド オブ」ではなく「カインダ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "female",
+   "startSec": 5.477,
+   "endSec": 10.825,
+   "text": "Hi. I want to rent a small car for three days, from Friday to Monday morning.",
+   "translationJa": "こんにちは。金曜日から月曜の朝までの 3 日間、小さい車を借りたいのですが。",
+   "chunks": [
+    {
+     "text": "Hi.",
+     "startSec": 5.477,
+     "endSec": 5.797
+    },
+    {
+     "text": "I want to rent a small car for three days,",
+     "startSec": 6.057,
+     "endSec": 8.097
+    },
+    {
+     "text": "from Friday to Monday morning.",
+     "startSec": 8.477,
+     "endSec": 9.917
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi.",
+     "startSec": 5.477,
+     "endSec": 5.797
+    },
+    {
+     "text": "I",
+     "startSec": 6.057,
+     "endSec": 6.197
+    },
+    {
+     "text": "want",
+     "startSec": 6.197,
+     "endSec": 6.397
+    },
+    {
+     "text": "to",
+     "startSec": 6.397,
+     "endSec": 6.537
+    },
+    {
+     "text": "rent",
+     "startSec": 6.537,
+     "endSec": 6.717
+    },
+    {
+     "text": "a",
+     "startSec": 6.717,
+     "endSec": 6.857
+    },
+    {
+     "text": "small",
+     "startSec": 6.857,
+     "endSec": 7.097
+    },
+    {
+     "text": "car",
+     "startSec": 7.097,
+     "endSec": 7.357
+    },
+    {
+     "text": "for",
+     "startSec": 7.357,
+     "endSec": 7.577
+    },
+    {
+     "text": "three",
+     "startSec": 7.577,
+     "endSec": 7.777
+    },
+    {
+     "text": "days,",
+     "startSec": 7.777,
+     "endSec": 8.097
+    },
+    {
+     "text": "from",
+     "startSec": 8.477,
+     "endSec": 8.637
+    },
+    {
+     "text": "Friday",
+     "startSec": 8.637,
+     "endSec": 8.937
+    },
+    {
+     "text": "to",
+     "startSec": 8.937,
+     "endSec": 9.257
+    },
+    {
+     "text": "Monday",
+     "startSec": 9.257,
+     "endSec": 9.437
+    },
+    {
+     "text": "morning.",
+     "startSec": 9.437,
+     "endSec": 9.917
+    }
+   ],
+   "linking": [
+    {
+     "span": "want to",
+     "type": "reduction",
+     "ipa": "/ˈwɑnə/",
+     "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "startSec": 11.325,
+   "endSec": 15.814,
+   "text": "Sure. We have a few compact cars left. Have you rented from us before?",
+   "translationJa": "かしこまりました。コンパクトカーが数台残っています。以前当社をご利用になったことはありますか？",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 11.325,
+     "endSec": 11.565
+    },
+    {
+     "text": "We have a few compact cars left.",
+     "startSec": 11.885,
+     "endSec": 13.505
+    },
+    {
+     "text": "Have you rented from us before?",
+     "startSec": 14.125,
+     "endSec": 15.285
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 11.325,
+     "endSec": 11.565
+    },
+    {
+     "text": "We",
+     "startSec": 11.885,
+     "endSec": 12.005
+    },
+    {
+     "text": "have",
+     "startSec": 12.005,
+     "endSec": 12.165
+    },
+    {
+     "text": "a",
+     "startSec": 12.165,
+     "endSec": 12.245
+    },
+    {
+     "text": "few",
+     "startSec": 12.245,
+     "endSec": 12.425
+    },
+    {
+     "text": "compact",
+     "startSec": 12.425,
+     "endSec": 12.805
+    },
+    {
+     "text": "cars",
+     "startSec": 12.805,
+     "endSec": 13.185
+    },
+    {
+     "text": "left.",
+     "startSec": 13.185,
+     "endSec": 13.505
+    },
+    {
+     "text": "Have",
+     "startSec": 14.125,
+     "endSec": 14.225
+    },
+    {
+     "text": "you",
+     "startSec": 14.225,
+     "endSec": 14.345
+    },
+    {
+     "text": "rented",
+     "startSec": 14.345,
+     "endSec": 14.565
+    },
+    {
+     "text": "from",
+     "startSec": 14.565,
+     "endSec": 14.845
+    },
+    {
+     "text": "us",
+     "startSec": 14.845,
+     "endSec": 14.965
+    },
+    {
+     "text": "before?",
+     "startSec": 14.965,
+     "endSec": 15.285
+    }
+   ],
+   "linking": [
+    {
+     "span": "from us",
+     "type": "weak-form",
+     "ipa": "/frəm ʌs/",
+     "noteJa": "from が弱形になって /frɑm/ から /frəm/ に弱り、「フロム アス」ではなく「フラム アス」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "startSec": 16.314,
+   "endSec": 23.409,
+   "text": "No, this is my first time. I am going to visit my parents up north, so I need something good on gas.",
+   "translationJa": "いいえ、初めてです。北に住む両親を訪ねるつもりなので、燃費のいい車がいいんです。",
+   "chunks": [
+    {
+     "text": "No, this is my first time.",
+     "startSec": 16.314,
+     "endSec": 18.014
+    },
+    {
+     "text": "I am going to visit my parents up north,",
+     "startSec": 18.554,
+     "endSec": 20.474
+    },
+    {
+     "text": "so I need something good on gas.",
+     "startSec": 20.954,
+     "endSec": 22.394
+    }
+   ],
+   "words": [
+    {
+     "text": "No,",
+     "startSec": 16.314,
+     "endSec": 16.514
+    },
+    {
+     "text": "this",
+     "startSec": 16.874,
+     "endSec": 17.094
+    },
+    {
+     "text": "is",
+     "startSec": 17.094,
+     "endSec": 17.214
+    },
+    {
+     "text": "my",
+     "startSec": 17.214,
+     "endSec": 17.374
+    },
+    {
+     "text": "first",
+     "startSec": 17.374,
+     "endSec": 17.674
+    },
+    {
+     "text": "time.",
+     "startSec": 17.674,
+     "endSec": 18.014
+    },
+    {
+     "text": "I",
+     "startSec": 18.554,
+     "endSec": 18.634
+    },
+    {
+     "text": "am",
+     "startSec": 18.634,
+     "endSec": 18.774
+    },
+    {
+     "text": "going",
+     "startSec": 18.774,
+     "endSec": 18.974
+    },
+    {
+     "text": "to",
+     "startSec": 18.974,
+     "endSec": 19.114
+    },
+    {
+     "text": "visit",
+     "startSec": 19.114,
+     "endSec": 19.294
+    },
+    {
+     "text": "my",
+     "startSec": 19.294,
+     "endSec": 19.574
+    },
+    {
+     "text": "parents",
+     "startSec": 19.574,
+     "endSec": 19.954
+    },
+    {
+     "text": "up",
+     "startSec": 19.954,
+     "endSec": 20.194
+    },
+    {
+     "text": "north,",
+     "startSec": 20.194,
+     "endSec": 20.474
+    },
+    {
+     "text": "so",
+     "startSec": 20.954,
+     "endSec": 21.074
+    },
+    {
+     "text": "I",
+     "startSec": 21.074,
+     "endSec": 21.214
+    },
+    {
+     "text": "need",
+     "startSec": 21.214,
+     "endSec": 21.354
+    },
+    {
+     "text": "something",
+     "startSec": 21.354,
+     "endSec": 21.634
+    },
+    {
+     "text": "good",
+     "startSec": 21.634,
+     "endSec": 21.994
+    },
+    {
+     "text": "on",
+     "startSec": 21.994,
+     "endSec": 22.154
+    },
+    {
+     "text": "gas.",
+     "startSec": 22.154,
+     "endSec": 22.394
+    }
+   ],
+   "linking": [
+    {
+     "span": "going to",
+     "type": "reduction",
+     "ipa": "/ˈɡənə/",
+     "noteJa": "going to が /ˈɡoʊɪŋ tu/ から /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "startSec": 23.909,
+   "endSec": 29.83,
+   "text": "Then I would recommend the blue hatchback. It uses less gas and it has a lot of room for bags.",
+   "translationJa": "では、あの青のハッチバックをおすすめします。燃費がよく、荷物もたっぷり積めますよ。",
+   "chunks": [
+    {
+     "text": "Then I would recommend the blue hatchback.",
+     "startSec": 23.909,
+     "endSec": 25.629
+    },
+    {
+     "text": "It uses less gas",
+     "startSec": 26.149,
+     "endSec": 27.129
+    },
+    {
+     "text": "and it has a lot of room for bags.",
+     "startSec": 27.129,
+     "endSec": 28.809
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 23.909,
+     "endSec": 24.069
+    },
+    {
+     "text": "I",
+     "startSec": 24.069,
+     "endSec": 24.169
+    },
+    {
+     "text": "would",
+     "startSec": 24.169,
+     "endSec": 24.329
+    },
+    {
+     "text": "recommend",
+     "startSec": 24.329,
+     "endSec": 24.669
+    },
+    {
+     "text": "the",
+     "startSec": 24.669,
+     "endSec": 24.929
+    },
+    {
+     "text": "blue",
+     "startSec": 24.929,
+     "endSec": 25.109
+    },
+    {
+     "text": "hatchback.",
+     "startSec": 25.109,
+     "endSec": 25.629
+    },
+    {
+     "text": "It",
+     "startSec": 26.149,
+     "endSec": 26.269
+    },
+    {
+     "text": "uses",
+     "startSec": 26.269,
+     "endSec": 26.489
+    },
+    {
+     "text": "less",
+     "startSec": 26.489,
+     "endSec": 26.829
+    },
+    {
+     "text": "gas",
+     "startSec": 26.829,
+     "endSec": 27.129
+    },
+    {
+     "text": "and",
+     "startSec": 27.129,
+     "endSec": 27.509
+    },
+    {
+     "text": "it",
+     "startSec": 27.509,
+     "endSec": 27.589
+    },
+    {
+     "text": "has",
+     "startSec": 27.589,
+     "endSec": 27.709
+    },
+    {
+     "text": "a",
+     "startSec": 27.709,
+     "endSec": 27.849
+    },
+    {
+     "text": "lot",
+     "startSec": 27.849,
+     "endSec": 28.009
+    },
+    {
+     "text": "of",
+     "startSec": 28.009,
+     "endSec": 28.129
+    },
+    {
+     "text": "room",
+     "startSec": 28.129,
+     "endSec": 28.309
+    },
+    {
+     "text": "for",
+     "startSec": 28.309,
+     "endSec": 28.529
+    },
+    {
+     "text": "bags.",
+     "startSec": 28.529,
+     "endSec": 28.809
+    }
+   ],
+   "linking": [
+    {
+     "span": "a lot of",
+     "type": "reduction",
+     "ipa": "/ə ˈlɑɾə/",
+     "noteJa": "a lot of が /ə lɑt əv/ から /ə ˈlɑɾə/ に縮まり、「ア ロット オブ」ではなく「ア ララ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "startSec": 30.33,
+   "endSec": 33.846,
+   "text": "That sounds good. Do I have to return it with a full tank?",
+   "translationJa": "それでお願いします。返却するときは満タンにして戻さないといけませんか？",
+   "chunks": [
+    {
+     "text": "That sounds good.",
+     "startSec": 30.33,
+     "endSec": 31.23
+    },
+    {
+     "text": "Do I have to return it",
+     "startSec": 31.57,
+     "endSec": 32.57
+    },
+    {
+     "text": "with a full tank?",
+     "startSec": 32.57,
+     "endSec": 33.23
+    }
+   ],
+   "words": [
+    {
+     "text": "That",
+     "startSec": 30.33,
+     "endSec": 30.51
+    },
+    {
+     "text": "sounds",
+     "startSec": 30.51,
+     "endSec": 30.85
+    },
+    {
+     "text": "good.",
+     "startSec": 30.85,
+     "endSec": 31.23
+    },
+    {
+     "text": "Do",
+     "startSec": 31.57,
+     "endSec": 31.69
+    },
+    {
+     "text": "I",
+     "startSec": 31.69,
+     "endSec": 31.81
+    },
+    {
+     "text": "have",
+     "startSec": 31.81,
+     "endSec": 31.99
+    },
+    {
+     "text": "to",
+     "startSec": 31.99,
+     "endSec": 32.11
+    },
+    {
+     "text": "return",
+     "startSec": 32.11,
+     "endSec": 32.29
+    },
+    {
+     "text": "it",
+     "startSec": 32.29,
+     "endSec": 32.57
+    },
+    {
+     "text": "with",
+     "startSec": 32.57,
+     "endSec": 32.67
+    },
+    {
+     "text": "a",
+     "startSec": 32.67,
+     "endSec": 32.77
+    },
+    {
+     "text": "full",
+     "startSec": 32.77,
+     "endSec": 32.97
+    },
+    {
+     "text": "tank?",
+     "startSec": 32.97,
+     "endSec": 33.23
+    }
+   ],
+   "linking": [
+    {
+     "span": "have to",
+     "type": "reduction",
+     "ipa": "/ˈhæftə/",
+     "noteJa": "have to が /hæv tu/ から /ˈhæftə/ に縮まり、「ハヴ トゥ」ではなく「ハフタ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "startSec": 34.346,
+   "endSec": 39.71,
+   "text": "Yes, please fill it up before you bring it back, or we will charge you for fuel at a higher rate.",
+   "translationJa": "はい、返却前に満タンにしてください。そうでない場合は、割高な料金で給油分を請求することになります。",
+   "chunks": [
+    {
+     "text": "Yes, please fill it up before you bring it back,",
+     "startSec": 34.346,
+     "endSec": 36.646
+    },
+    {
+     "text": "or we will charge you for fuel at a higher rate.",
+     "startSec": 36.926,
+     "endSec": 38.886
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 34.346,
+     "endSec": 34.546
+    },
+    {
+     "text": "please",
+     "startSec": 34.866,
+     "endSec": 35.086
+    },
+    {
+     "text": "fill",
+     "startSec": 35.086,
+     "endSec": 35.326
+    },
+    {
+     "text": "it",
+     "startSec": 35.326,
+     "endSec": 35.486
+    },
+    {
+     "text": "up",
+     "startSec": 35.486,
+     "endSec": 35.606
+    },
+    {
+     "text": "before",
+     "startSec": 35.606,
+     "endSec": 35.826
+    },
+    {
+     "text": "you",
+     "startSec": 35.826,
+     "endSec": 36.086
+    },
+    {
+     "text": "bring",
+     "startSec": 36.086,
+     "endSec": 36.226
+    },
+    {
+     "text": "it",
+     "startSec": 36.226,
+     "endSec": 36.366
+    },
+    {
+     "text": "back,",
+     "startSec": 36.366,
+     "endSec": 36.646
+    },
+    {
+     "text": "or",
+     "startSec": 36.926,
+     "endSec": 37.026
+    },
+    {
+     "text": "we",
+     "startSec": 37.026,
+     "endSec": 37.146
+    },
+    {
+     "text": "will",
+     "startSec": 37.146,
+     "endSec": 37.286
+    },
+    {
+     "text": "charge",
+     "startSec": 37.286,
+     "endSec": 37.526
+    },
+    {
+     "text": "you",
+     "startSec": 37.526,
+     "endSec": 37.706
+    },
+    {
+     "text": "for",
+     "startSec": 37.706,
+     "endSec": 37.826
+    },
+    {
+     "text": "fuel",
+     "startSec": 37.826,
+     "endSec": 38.066
+    },
+    {
+     "text": "at",
+     "startSec": 38.066,
+     "endSec": 38.326
+    },
+    {
+     "text": "a",
+     "startSec": 38.326,
+     "endSec": 38.346
+    },
+    {
+     "text": "higher",
+     "startSec": 38.346,
+     "endSec": 38.566
+    },
+    {
+     "text": "rate.",
+     "startSec": 38.566,
+     "endSec": 38.886
+    }
+   ],
+   "linking": [
+    {
+     "span": "fill it",
+     "type": "linking",
+     "ipa": "/ˈfɪl‿ɪt/",
+     "noteJa": "fill の語尾の /l/ が次の it の母音につながって、「フィル イット」ではなく「フィリット」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "startSec": 40.21,
+   "endSec": 46.676,
+   "text": "Got it. I probably will not use much fuel, since my parents live only about an hour from the airport.",
+   "translationJa": "わかりました。両親の家は空港から 1 時間ほどなので、ガソリンはあまり使わないと思います。",
+   "chunks": [
+    {
+     "text": "Got it.",
+     "startSec": 40.21,
+     "endSec": 40.61
+    },
+    {
+     "text": "I probably will not use much fuel,",
+     "startSec": 40.91,
+     "endSec": 42.71
+    },
+    {
+     "text": "since my parents live only about an hour from the airport.",
+     "startSec": 43.11,
+     "endSec": 45.57
+    }
+   ],
+   "words": [
+    {
+     "text": "Got",
+     "startSec": 40.21,
+     "endSec": 40.43
+    },
+    {
+     "text": "it.",
+     "startSec": 40.43,
+     "endSec": 40.61
+    },
+    {
+     "text": "I",
+     "startSec": 40.91,
+     "endSec": 41.09
+    },
+    {
+     "text": "probably",
+     "startSec": 41.09,
+     "endSec": 41.45
+    },
+    {
+     "text": "will",
+     "startSec": 41.45,
+     "endSec": 41.73
+    },
+    {
+     "text": "not",
+     "startSec": 41.73,
+     "endSec": 41.91
+    },
+    {
+     "text": "use",
+     "startSec": 41.91,
+     "endSec": 42.11
+    },
+    {
+     "text": "much",
+     "startSec": 42.11,
+     "endSec": 42.37
+    },
+    {
+     "text": "fuel,",
+     "startSec": 42.37,
+     "endSec": 42.71
+    },
+    {
+     "text": "since",
+     "startSec": 43.11,
+     "endSec": 43.27
+    },
+    {
+     "text": "my",
+     "startSec": 43.27,
+     "endSec": 43.47
+    },
+    {
+     "text": "parents",
+     "startSec": 43.47,
+     "endSec": 43.79
+    },
+    {
+     "text": "live",
+     "startSec": 43.79,
+     "endSec": 44.09
+    },
+    {
+     "text": "only",
+     "startSec": 44.09,
+     "endSec": 44.37
+    },
+    {
+     "text": "about",
+     "startSec": 44.37,
+     "endSec": 44.61
+    },
+    {
+     "text": "an",
+     "startSec": 44.61,
+     "endSec": 44.75
+    },
+    {
+     "text": "hour",
+     "startSec": 44.75,
+     "endSec": 44.99
+    },
+    {
+     "text": "from",
+     "startSec": 44.99,
+     "endSec": 45.25
+    },
+    {
+     "text": "the",
+     "startSec": 45.25,
+     "endSec": 45.35
+    },
+    {
+     "text": "airport.",
+     "startSec": 45.35,
+     "endSec": 45.57
+    }
+   ],
+   "linking": [
+    {
+     "span": "Got it.",
+     "type": "flapping",
+     "ipa": "/ˈɡɑɾɪt/",
+     "noteJa": "Got の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ゴット イット」ではなく「ガリット」のように聞こえます。"
+    },
+    {
+     "span": "probably",
+     "type": "elision",
+     "ipa": "/ˈprɑbli/",
+     "noteJa": "probably の真ん中の音節が抜けて /ˈprɑbəbli/ から /ˈprɑbli/ に短くなり、「プロバブリー」ではなく「プラブリ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "startSec": 47.176,
+   "endSec": 53.228,
+   "text": "One more thing. Insurance is sort of expensive here, but it covers scratches and small dents.",
+   "translationJa": "もう一点あります。保険はここではやや高めですが、傷や小さなへこみをカバーします。",
+   "chunks": [
+    {
+     "text": "One more thing.",
+     "startSec": 47.176,
+     "endSec": 47.856
+    },
+    {
+     "text": "Insurance is sort of expensive here,",
+     "startSec": 48.136,
+     "endSec": 50.136
+    },
+    {
+     "text": "but it covers scratches and small dents.",
+     "startSec": 50.396,
+     "endSec": 52.336
+    }
+   ],
+   "words": [
+    {
+     "text": "One",
+     "startSec": 47.176,
+     "endSec": 47.336
+    },
+    {
+     "text": "more",
+     "startSec": 47.336,
+     "endSec": 47.516
+    },
+    {
+     "text": "thing.",
+     "startSec": 47.516,
+     "endSec": 47.856
+    },
+    {
+     "text": "Insurance",
+     "startSec": 48.136,
+     "endSec": 48.516
+    },
+    {
+     "text": "is",
+     "startSec": 48.516,
+     "endSec": 48.856
+    },
+    {
+     "text": "sort",
+     "startSec": 48.856,
+     "endSec": 49.056
+    },
+    {
+     "text": "of",
+     "startSec": 49.056,
+     "endSec": 49.216
+    },
+    {
+     "text": "expensive",
+     "startSec": 49.216,
+     "endSec": 49.556
+    },
+    {
+     "text": "here,",
+     "startSec": 49.556,
+     "endSec": 50.136
+    },
+    {
+     "text": "but",
+     "startSec": 50.396,
+     "endSec": 50.516
+    },
+    {
+     "text": "it",
+     "startSec": 50.516,
+     "endSec": 50.596
+    },
+    {
+     "text": "covers",
+     "startSec": 50.596,
+     "endSec": 50.836
+    },
+    {
+     "text": "scratches",
+     "startSec": 50.836,
+     "endSec": 51.196
+    },
+    {
+     "text": "and",
+     "startSec": 51.196,
+     "endSec": 51.676
+    },
+    {
+     "text": "small",
+     "startSec": 51.676,
+     "endSec": 51.916
+    },
+    {
+     "text": "dents.",
+     "startSec": 51.916,
+     "endSec": 52.336
+    }
+   ],
+   "linking": [
+    {
+     "span": "sort of",
+     "type": "reduction",
+     "ipa": "/ˈsɔrɾə/",
+     "noteJa": "sort of が /sɔrt əv/ から /ˈsɔrɾə/ に縮まり、「ソート オブ」ではなく「ソーラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "startSec": 53.728,
+   "endSec": 58.615,
+   "text": "I will take it, just in case. What do you need from me to sign the contract?",
+   "translationJa": "念のためそれでお願いします。契約には何が必要ですか？",
+   "chunks": [
+    {
+     "text": "I will take it, just in case.",
+     "startSec": 53.728,
+     "endSec": 55.468
+    },
+    {
+     "text": "What do you need from me",
+     "startSec": 56.028,
+     "endSec": 57.028
+    },
+    {
+     "text": "to sign the contract?",
+     "startSec": 57.028,
+     "endSec": 57.888
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 53.728,
+     "endSec": 53.828
+    },
+    {
+     "text": "will",
+     "startSec": 53.828,
+     "endSec": 53.968
+    },
+    {
+     "text": "take",
+     "startSec": 53.968,
+     "endSec": 54.208
+    },
+    {
+     "text": "it,",
+     "startSec": 54.208,
+     "endSec": 54.448
+    },
+    {
+     "text": "just",
+     "startSec": 54.708,
+     "endSec": 54.928
+    },
+    {
+     "text": "in",
+     "startSec": 54.928,
+     "endSec": 55.188
+    },
+    {
+     "text": "case.",
+     "startSec": 55.188,
+     "endSec": 55.468
+    },
+    {
+     "text": "What",
+     "startSec": 56.028,
+     "endSec": 56.248
+    },
+    {
+     "text": "do",
+     "startSec": 56.248,
+     "endSec": 56.428
+    },
+    {
+     "text": "you",
+     "startSec": 56.428,
+     "endSec": 56.508
+    },
+    {
+     "text": "need",
+     "startSec": 56.508,
+     "endSec": 56.688
+    },
+    {
+     "text": "from",
+     "startSec": 56.688,
+     "endSec": 56.868
+    },
+    {
+     "text": "me",
+     "startSec": 56.868,
+     "endSec": 57.028
+    },
+    {
+     "text": "to",
+     "startSec": 57.028,
+     "endSec": 57.148
+    },
+    {
+     "text": "sign",
+     "startSec": 57.148,
+     "endSec": 57.328
+    },
+    {
+     "text": "the",
+     "startSec": 57.328,
+     "endSec": 57.508
+    },
+    {
+     "text": "contract?",
+     "startSec": 57.508,
+     "endSec": 57.888
+    }
+   ],
+   "linking": [
+    {
+     "span": "What do you",
+     "type": "reduction",
+     "ipa": "/wʌɾəjə/",
+     "noteJa": "What do you が /wʌt du ju/ から /wʌɾəjə/ に縮まり、「ホワット ドゥ ユー」ではなく「ワダヤ」のように聞こえます。"
+    },
+    {
+     "span": "from me",
+     "type": "weak-form",
+     "ipa": "/frəm mi/",
+     "noteJa": "from が弱形になって /frɑm/ から /frəm/ に弱り、「フロム ミー」ではなく「フラム ミー」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "male",
+   "startSec": 59.115,
+   "endSec": 64.303,
+   "text": "Just your license and a credit card. Let me print the agreement, and you can look it over.",
+   "translationJa": "運転免許証とクレジットカードだけで結構です。契約書を印刷しますので、ご確認ください。",
+   "chunks": [
+    {
+     "text": "Just your license and a credit card.",
+     "startSec": 59.115,
+     "endSec": 60.815
+    },
+    {
+     "text": "Let me print the agreement,",
+     "startSec": 61.255,
+     "endSec": 62.195
+    },
+    {
+     "text": "and you can look it over.",
+     "startSec": 62.195,
+     "endSec": 63.395
+    }
+   ],
+   "words": [
+    {
+     "text": "Just",
+     "startSec": 59.115,
+     "endSec": 59.295
+    },
+    {
+     "text": "your",
+     "startSec": 59.295,
+     "endSec": 59.475
+    },
+    {
+     "text": "license",
+     "startSec": 59.475,
+     "endSec": 59.775
+    },
+    {
+     "text": "and",
+     "startSec": 59.775,
+     "endSec": 60.135
+    },
+    {
+     "text": "a",
+     "startSec": 60.135,
+     "endSec": 60.215
+    },
+    {
+     "text": "credit",
+     "startSec": 60.215,
+     "endSec": 60.435
+    },
+    {
+     "text": "card.",
+     "startSec": 60.435,
+     "endSec": 60.815
+    },
+    {
+     "text": "Let",
+     "startSec": 61.255,
+     "endSec": 61.355
+    },
+    {
+     "text": "me",
+     "startSec": 61.355,
+     "endSec": 61.475
+    },
+    {
+     "text": "print",
+     "startSec": 61.475,
+     "endSec": 61.695
+    },
+    {
+     "text": "the",
+     "startSec": 61.695,
+     "endSec": 61.875
+    },
+    {
+     "text": "agreement,",
+     "startSec": 61.875,
+     "endSec": 62.195
+    },
+    {
+     "text": "and",
+     "startSec": 62.195,
+     "endSec": 62.615
+    },
+    {
+     "text": "you",
+     "startSec": 62.615,
+     "endSec": 62.735
+    },
+    {
+     "text": "can",
+     "startSec": 62.735,
+     "endSec": 62.855
+    },
+    {
+     "text": "look",
+     "startSec": 62.855,
+     "endSec": 63.015
+    },
+    {
+     "text": "it",
+     "startSec": 63.015,
+     "endSec": 63.135
+    },
+    {
+     "text": "over.",
+     "startSec": 63.135,
+     "endSec": 63.395
+    }
+   ],
+   "linking": [
+    {
+     "span": "Let me",
+     "type": "reduction",
+     "ipa": "/ˈlɛmi/",
+     "noteJa": "Let me が /lɛt mi/ から /ˈlɛmi/ に縮まり、「レット ミー」ではなく「レミ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "female",
+   "startSec": 64.803,
+   "endSec": 70.195,
+   "text": "Sounds good. I am sure I made the right choice. Thanks for walking me through all of it.",
+   "translationJa": "わかりました。良い選択をしたと思います。一つ一つ説明してくれてありがとう。",
+   "chunks": [
+    {
+     "text": "Sounds good.",
+     "startSec": 64.803,
+     "endSec": 65.523
+    },
+    {
+     "text": "I am sure I made the right choice.",
+     "startSec": 65.843,
+     "endSec": 67.383
+    },
+    {
+     "text": "Thanks for walking me through all of it.",
+     "startSec": 68.063,
+     "endSec": 69.743
+    }
+   ],
+   "words": [
+    {
+     "text": "Sounds",
+     "startSec": 64.803,
+     "endSec": 65.103
+    },
+    {
+     "text": "good.",
+     "startSec": 65.103,
+     "endSec": 65.523
+    },
+    {
+     "text": "I",
+     "startSec": 65.843,
+     "endSec": 66.003
+    },
+    {
+     "text": "am",
+     "startSec": 66.003,
+     "endSec": 66.123
+    },
+    {
+     "text": "sure",
+     "startSec": 66.123,
+     "endSec": 66.363
+    },
+    {
+     "text": "I",
+     "startSec": 66.363,
+     "endSec": 66.563
+    },
+    {
+     "text": "made",
+     "startSec": 66.563,
+     "endSec": 66.723
+    },
+    {
+     "text": "the",
+     "startSec": 66.723,
+     "endSec": 66.883
+    },
+    {
+     "text": "right",
+     "startSec": 66.883,
+     "endSec": 67.043
+    },
+    {
+     "text": "choice.",
+     "startSec": 67.043,
+     "endSec": 67.383
+    },
+    {
+     "text": "Thanks",
+     "startSec": 68.063,
+     "endSec": 68.263
+    },
+    {
+     "text": "for",
+     "startSec": 68.263,
+     "endSec": 68.463
+    },
+    {
+     "text": "walking",
+     "startSec": 68.463,
+     "endSec": 68.723
+    },
+    {
+     "text": "me",
+     "startSec": 68.723,
+     "endSec": 68.983
+    },
+    {
+     "text": "through",
+     "startSec": 68.983,
+     "endSec": 69.163
+    },
+    {
+     "text": "all",
+     "startSec": 69.163,
+     "endSec": 69.383
+    },
+    {
+     "text": "of",
+     "startSec": 69.383,
+     "endSec": 69.543
+    },
+    {
+     "text": "it.",
+     "startSec": 69.543,
+     "endSec": 69.743
+    }
+   ],
+   "linking": [
+    {
+     "span": "all of it.",
+     "type": "weak-form",
+     "ipa": "/ˈɔl əv ɪt/",
+     "noteJa": "of が弱形になって /ʌv/ から /əv/ に弱り、「オール オブ イット」ではなく「オーラヴィット」のように軽く聞こえます。"
+    }
+   ]
+  }
+ ]
+}
