@@ -358,7 +358,7 @@ https://www.apple.com/legal/internet-services/itunes/dev/stdeula (Apple 標準 E
 
 ## What's New (1.35)
 
-(ストア説明文 (ja) の不整合是正＋訴求更新。説明文を現在の収録内容 (全 53 レッスン・音の変化 8 種類・注釈 753 か所) に合わせて更新した版。アプリの機能・レッスン・権限・課金の変更は無し)
+(ストア説明文 (ja) の不整合是正＋訴求更新。説明文を現在の収録内容 (全 53 レッスン・音の変化 8 種類・注釈 753 か所) に合わせて更新した版。アプリの機能・レッスン・権限・課金の変更は無し。プロモーションテキストも同じ不整合 (「全 21 レッスン」) を解消するため `docs/store/listing-ja-final.md` で更新したが、asc-submit の spec には載らない (上記のとおり) ため、v1.35 の apply 後に ASC API (`appStoreVersionLocalizations` の `promotionalText`) で同じ文面を反映する)
 
 ```text
 ・App Store の説明文を、現在の収録内容（全 53 レッスン・8 種類の音の変化）に合わせて更新しました
