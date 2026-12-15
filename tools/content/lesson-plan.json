@@ -824,6 +824,72 @@
         "type": "intrusion",
         "minCount": 8
       }
+    },
+    {
+      "id": "trying-on-running-shoes",
+      "title": "Trying On Running Shoes",
+      "titleJa": "靴屋でランニングシューズを試着する",
+      "type": "conversation",
+      "level": "beginner",
+      "category": "shoe-store",
+      "situation": "靴屋で、かかとが痛くなった客が店員にランニングシューズを選ぶ相談をする。幅広の足向きのブランド・青いモデルの軽さ・試着・レジでの後払い・履いて帰るかを確認する。音変化注釈は弾音化 (flapping) を中心に配置する: 母音に挟まれた /t/ /d/ が弾音 /ɾ/ になる語や語組 (today / got a / What a / a little / better / What about / water / later / at all)。強勢のある母音の前の /t/ (return など) や子音の前の /t/、語末の /t/ には flapping を付けない。レッスン全体で flapping を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "female",
+        "male"
+      ],
+      "focus": {
+        "type": "flapping",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "my-first-ski-lesson",
+      "title": "My First Ski Lesson",
+      "titleJa": "はじめてのスキー レッスン",
+      "type": "monologue",
+      "level": "intermediate",
+      "category": "ski-lesson",
+      "situation": "昨年の冬に初めてスキーを習った人が、インストラクターのケイトとの一日を振り返る。ブーツの硬さ・ふもとでの練習・転倒・リフトの怖さ・初めて滑り降りた感覚・翌日の筋肉痛を語る。音変化注釈は弾音化 (flapping) を中心に配置する: 母音に挟まれた /t/ /d/ が弾音 /ɾ/ になる語や語組 (a little / about it / at all / bottom / Getting / getting a little / matters / pretty / Later / Riding a / beating / What a / better)。強勢のある母音の前の /t/ や子音の前の /t/ には flapping を付けない。レッスン全体で flapping を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "narrator"
+      ],
+      "focus": {
+        "type": "flapping",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "renting-a-car",
+      "title": "Renting a Car",
+      "titleJa": "レンタカーを借りる",
+      "type": "conversation",
+      "level": "intermediate",
+      "category": "car-rental",
+      "situation": "空港のレンタカー窓口で、北に住む両親を訪ねる客が 3 日間の借用を申し込む。車種・燃費・返却時の満タン・保険・契約に必要な書類を確認する。音変化注釈は縮約 (reduction) を中心に配置する: 複数の語が弱って 1 つにつながる語組 (kind of / want to / going to / a lot of / have to / probably / sort of / What do you / let me)。綴りは正規の綴り (wanna / gonna 等は使わない) で書き、縮約前の形と縮約後の形を注釈に書く。レッスン全体で reduction を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "female",
+        "male"
+      ],
+      "focus": {
+        "type": "reduction",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "cooking-dinner-for-my-family",
+      "title": "Cooking Dinner for My Family",
+      "titleJa": "家族のために夕飯を作る",
+      "type": "monologue",
+      "level": "beginner",
+      "category": "family-dinner",
+      "situation": "毎月 1 料理を覚えたい人が、初めて家族の夕飯 (カーライス) を作った土曜日を振り返る。買い物・下ごしらえ・煮込み・家族の反応・妹の助け・続けたい気持ちを語る。音変化注釈は縮約 (reduction) を中心に配置する: 複数の語が弱って 1 つにつながる語組 (want to / had to / kind of / let me / probably / what are you / sort of / out of / have to / going to)。綴りは正規の綴り (wanna / gonna 等は使わない) で書き、縮約前の形と縮約後の形を注釈に書く。レッスン全体で reduction を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "narrator"
+      ],
+      "focus": {
+        "type": "reduction",
+        "minCount": 8
+      }
     }
   ]
 }

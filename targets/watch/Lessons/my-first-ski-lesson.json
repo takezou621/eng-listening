@@ -1,0 +1,1903 @@
+{
+ "id": "my-first-ski-lesson",
+ "title": "My First Ski Lesson",
+ "titleJa": "はじめてのスキー レッスン",
+ "type": "monologue",
+ "level": "intermediate",
+ "category": "ski-lesson",
+ "audio": "audio.m4a",
+ "durationSec": 90.442,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-15T19:54:55Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 7.823,
+   "text": "Last winter I tried skiing for the first time. I was a little nervous before the lesson, but it turned out to be a great day.",
+   "translationJa": "昨年の冬、初めてスキーを試しました。レッスンの前は少し緊張していましたが、結果的には素晴らしい一日になりました。",
+   "chunks": [
+    {
+     "text": "Last winter I tried skiing for the first time.",
+     "startSec": 0.0,
+     "endSec": 2.52
+    },
+    {
+     "text": "I was a little nervous before the lesson,",
+     "startSec": 2.98,
+     "endSec": 4.96
+    },
+    {
+     "text": "but it turned out to be a great day.",
+     "startSec": 5.32,
+     "endSec": 6.94
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.26
+    },
+    {
+     "text": "winter",
+     "startSec": 0.26,
+     "endSec": 0.6
+    },
+    {
+     "text": "I",
+     "startSec": 0.6,
+     "endSec": 0.88
+    },
+    {
+     "text": "tried",
+     "startSec": 0.88,
+     "endSec": 1.18
+    },
+    {
+     "text": "skiing",
+     "startSec": 1.18,
+     "endSec": 1.48
+    },
+    {
+     "text": "for",
+     "startSec": 1.48,
+     "endSec": 1.8
+    },
+    {
+     "text": "the",
+     "startSec": 1.8,
+     "endSec": 1.9
+    },
+    {
+     "text": "first",
+     "startSec": 1.9,
+     "endSec": 2.12
+    },
+    {
+     "text": "time.",
+     "startSec": 2.12,
+     "endSec": 2.52
+    },
+    {
+     "text": "I",
+     "startSec": 2.98,
+     "endSec": 3.1
+    },
+    {
+     "text": "was",
+     "startSec": 3.1,
+     "endSec": 3.28
+    },
+    {
+     "text": "a",
+     "startSec": 3.28,
+     "endSec": 3.42
+    },
+    {
+     "text": "little",
+     "startSec": 3.42,
+     "endSec": 3.64
+    },
+    {
+     "text": "nervous",
+     "startSec": 3.64,
+     "endSec": 3.98
+    },
+    {
+     "text": "before",
+     "startSec": 3.98,
+     "endSec": 4.46
+    },
+    {
+     "text": "the",
+     "startSec": 4.46,
+     "endSec": 4.64
+    },
+    {
+     "text": "lesson,",
+     "startSec": 4.64,
+     "endSec": 4.96
+    },
+    {
+     "text": "but",
+     "startSec": 5.32,
+     "endSec": 5.44
+    },
+    {
+     "text": "it",
+     "startSec": 5.44,
+     "endSec": 5.54
+    },
+    {
+     "text": "turned",
+     "startSec": 5.54,
+     "endSec": 5.78
+    },
+    {
+     "text": "out",
+     "startSec": 5.78,
+     "endSec": 6.0
+    },
+    {
+     "text": "to",
+     "startSec": 6.0,
+     "endSec": 6.16
+    },
+    {
+     "text": "be",
+     "startSec": 6.16,
+     "endSec": 6.3
+    },
+    {
+     "text": "a",
+     "startSec": 6.3,
+     "endSec": 6.42
+    },
+    {
+     "text": "great",
+     "startSec": 6.42,
+     "endSec": 6.64
+    },
+    {
+     "text": "day.",
+     "startSec": 6.64,
+     "endSec": 6.94
+    }
+   ],
+   "linking": [
+    {
+     "span": "a little",
+     "type": "flapping",
+     "ipa": "/ə ˈlɪɾəl/",
+     "noteJa": "little の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「リトル」ではなく「リル」のように聞こえます。"
+    },
+    {
+     "span": "before the",
+     "type": "weak-form",
+     "ipa": "/bər ðə/",
+     "noteJa": "before が弱形になって /bɪˈfɔr/ から /bər/ に弱り、「ビフォー ザ」ではなく「バー ザ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 8.323,
+   "endSec": 16.928,
+   "text": "My instructor was a patient woman named Kate. She told me that falling is just a part of learning, so I should not worry about it too much.",
+   "translationJa": "インストラクターはケイトという辛抱強い女性でした。転ぶのは学習の一部だから、あまり気にするなと彼女は言いました。",
+   "chunks": [
+    {
+     "text": "My instructor was a patient woman named Kate.",
+     "startSec": 8.323,
+     "endSec": 10.723
+    },
+    {
+     "text": "She told me that falling is just a part of learning,",
+     "startSec": 11.383,
+     "endSec": 13.783
+    },
+    {
+     "text": "so I should not worry about it too much.",
+     "startSec": 14.163,
+     "endSec": 16.043
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 8.323,
+     "endSec": 8.443
+    },
+    {
+     "text": "instructor",
+     "startSec": 8.443,
+     "endSec": 8.843
+    },
+    {
+     "text": "was",
+     "startSec": 8.843,
+     "endSec": 9.283
+    },
+    {
+     "text": "a",
+     "startSec": 9.283,
+     "endSec": 9.423
+    },
+    {
+     "text": "patient",
+     "startSec": 9.423,
+     "endSec": 9.723
+    },
+    {
+     "text": "woman",
+     "startSec": 9.723,
+     "endSec": 10.103
+    },
+    {
+     "text": "named",
+     "startSec": 10.103,
+     "endSec": 10.423
+    },
+    {
+     "text": "Kate.",
+     "startSec": 10.423,
+     "endSec": 10.723
+    },
+    {
+     "text": "She",
+     "startSec": 11.383,
+     "endSec": 11.483
+    },
+    {
+     "text": "told",
+     "startSec": 11.483,
+     "endSec": 11.683
+    },
+    {
+     "text": "me",
+     "startSec": 11.683,
+     "endSec": 11.963
+    },
+    {
+     "text": "that",
+     "startSec": 11.963,
+     "endSec": 12.163
+    },
+    {
+     "text": "falling",
+     "startSec": 12.163,
+     "endSec": 12.423
+    },
+    {
+     "text": "is",
+     "startSec": 12.423,
+     "endSec": 12.783
+    },
+    {
+     "text": "just",
+     "startSec": 12.783,
+     "endSec": 13.023
+    },
+    {
+     "text": "a",
+     "startSec": 13.023,
+     "endSec": 13.183
+    },
+    {
+     "text": "part",
+     "startSec": 13.183,
+     "endSec": 13.363
+    },
+    {
+     "text": "of",
+     "startSec": 13.363,
+     "endSec": 13.503
+    },
+    {
+     "text": "learning,",
+     "startSec": 13.503,
+     "endSec": 13.783
+    },
+    {
+     "text": "so",
+     "startSec": 14.163,
+     "endSec": 14.303
+    },
+    {
+     "text": "I",
+     "startSec": 14.303,
+     "endSec": 14.443
+    },
+    {
+     "text": "should",
+     "startSec": 14.443,
+     "endSec": 14.643
+    },
+    {
+     "text": "not",
+     "startSec": 14.643,
+     "endSec": 14.823
+    },
+    {
+     "text": "worry",
+     "startSec": 14.823,
+     "endSec": 15.083
+    },
+    {
+     "text": "about",
+     "startSec": 15.083,
+     "endSec": 15.423
+    },
+    {
+     "text": "it",
+     "startSec": 15.423,
+     "endSec": 15.543
+    },
+    {
+     "text": "too",
+     "startSec": 15.543,
+     "endSec": 15.703
+    },
+    {
+     "text": "much.",
+     "startSec": 15.703,
+     "endSec": 16.043
+    }
+   ],
+   "linking": [
+    {
+     "span": "about it",
+     "type": "flapping",
+     "ipa": "/əˈbaʊɾɪt/",
+     "noteJa": "about の /t/ の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「アバウト イット」ではなく「アバウリット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 17.428,
+   "endSec": 24.433,
+   "text": "First, she showed me how to put the boots on. They were heavy and stiff, and I could not bend my ankles at all.",
+   "translationJa": "まず、ブーツの履き方を教えてくれました。ブーツは重くて硬く、足首がまったく曲がりませんでした。",
+   "chunks": [
+    {
+     "text": "First, she showed me how to put the boots on.",
+     "startSec": 17.428,
+     "endSec": 19.608
+    },
+    {
+     "text": "They were heavy and stiff,",
+     "startSec": 20.108,
+     "endSec": 21.388
+    },
+    {
+     "text": "and I could not bend my ankles at all.",
+     "startSec": 21.688,
+     "endSec": 23.588
+    }
+   ],
+   "words": [
+    {
+     "text": "First,",
+     "startSec": 17.428,
+     "endSec": 17.788
+    },
+    {
+     "text": "she",
+     "startSec": 18.028,
+     "endSec": 18.168
+    },
+    {
+     "text": "showed",
+     "startSec": 18.168,
+     "endSec": 18.408
+    },
+    {
+     "text": "me",
+     "startSec": 18.408,
+     "endSec": 18.568
+    },
+    {
+     "text": "how",
+     "startSec": 18.568,
+     "endSec": 18.728
+    },
+    {
+     "text": "to",
+     "startSec": 18.728,
+     "endSec": 18.828
+    },
+    {
+     "text": "put",
+     "startSec": 18.828,
+     "endSec": 18.988
+    },
+    {
+     "text": "the",
+     "startSec": 18.988,
+     "endSec": 19.108
+    },
+    {
+     "text": "boots",
+     "startSec": 19.108,
+     "endSec": 19.308
+    },
+    {
+     "text": "on.",
+     "startSec": 19.308,
+     "endSec": 19.608
+    },
+    {
+     "text": "They",
+     "startSec": 20.108,
+     "endSec": 20.248
+    },
+    {
+     "text": "were",
+     "startSec": 20.248,
+     "endSec": 20.428
+    },
+    {
+     "text": "heavy",
+     "startSec": 20.428,
+     "endSec": 20.688
+    },
+    {
+     "text": "and",
+     "startSec": 20.688,
+     "endSec": 20.988
+    },
+    {
+     "text": "stiff,",
+     "startSec": 20.988,
+     "endSec": 21.388
+    },
+    {
+     "text": "and",
+     "startSec": 21.688,
+     "endSec": 21.788
+    },
+    {
+     "text": "I",
+     "startSec": 21.788,
+     "endSec": 21.908
+    },
+    {
+     "text": "could",
+     "startSec": 21.908,
+     "endSec": 22.088
+    },
+    {
+     "text": "not",
+     "startSec": 22.088,
+     "endSec": 22.268
+    },
+    {
+     "text": "bend",
+     "startSec": 22.268,
+     "endSec": 22.548
+    },
+    {
+     "text": "my",
+     "startSec": 22.548,
+     "endSec": 22.788
+    },
+    {
+     "text": "ankles",
+     "startSec": 22.788,
+     "endSec": 23.048
+    },
+    {
+     "text": "at",
+     "startSec": 23.048,
+     "endSec": 23.348
+    },
+    {
+     "text": "all.",
+     "startSec": 23.348,
+     "endSec": 23.588
+    }
+   ],
+   "linking": [
+    {
+     "span": "heavy and",
+     "type": "linking",
+     "ipa": "/ˈhɛvi‿ən(d)/",
+     "noteJa": "heavy の語尾の母音が次の and の母音につながって、「ヘビー アンド」が「ヘビヤンド」のように一息で聞こえます。"
+    },
+    {
+     "span": "at all",
+     "type": "flapping",
+     "ipa": "/əˈɾɔl/",
+     "noteJa": "at all の /t/ の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「アット オール」ではなく「ァロール」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 24.933,
+   "endSec": 31.459,
+   "text": "Then she pointed at the bottom of the slope and said we would start there. The snow was softer than I expected.",
+   "translationJa": "それから彼女はゲレンデのふもとを指さし、そこから始めようと言いました。雪は思ったより柔らかかったです。",
+   "chunks": [
+    {
+     "text": "Then she pointed at the bottom of the slope",
+     "startSec": 24.933,
+     "endSec": 26.793
+    },
+    {
+     "text": "and said we would start there.",
+     "startSec": 26.793,
+     "endSec": 28.213
+    },
+    {
+     "text": "The snow was softer than I expected.",
+     "startSec": 28.993,
+     "endSec": 30.853
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 24.933,
+     "endSec": 25.133
+    },
+    {
+     "text": "she",
+     "startSec": 25.133,
+     "endSec": 25.333
+    },
+    {
+     "text": "pointed",
+     "startSec": 25.333,
+     "endSec": 25.673
+    },
+    {
+     "text": "at",
+     "startSec": 25.673,
+     "endSec": 25.913
+    },
+    {
+     "text": "the",
+     "startSec": 25.913,
+     "endSec": 26.013
+    },
+    {
+     "text": "bottom",
+     "startSec": 26.013,
+     "endSec": 26.253
+    },
+    {
+     "text": "of",
+     "startSec": 26.253,
+     "endSec": 26.453
+    },
+    {
+     "text": "the",
+     "startSec": 26.453,
+     "endSec": 26.553
+    },
+    {
+     "text": "slope",
+     "startSec": 26.553,
+     "endSec": 26.793
+    },
+    {
+     "text": "and",
+     "startSec": 26.793,
+     "endSec": 27.133
+    },
+    {
+     "text": "said",
+     "startSec": 27.133,
+     "endSec": 27.353
+    },
+    {
+     "text": "we",
+     "startSec": 27.353,
+     "endSec": 27.533
+    },
+    {
+     "text": "would",
+     "startSec": 27.533,
+     "endSec": 27.693
+    },
+    {
+     "text": "start",
+     "startSec": 27.693,
+     "endSec": 27.933
+    },
+    {
+     "text": "there.",
+     "startSec": 27.933,
+     "endSec": 28.213
+    },
+    {
+     "text": "The",
+     "startSec": 28.993,
+     "endSec": 29.113
+    },
+    {
+     "text": "snow",
+     "startSec": 29.113,
+     "endSec": 29.353
+    },
+    {
+     "text": "was",
+     "startSec": 29.353,
+     "endSec": 29.653
+    },
+    {
+     "text": "softer",
+     "startSec": 29.653,
+     "endSec": 30.033
+    },
+    {
+     "text": "than",
+     "startSec": 30.033,
+     "endSec": 30.333
+    },
+    {
+     "text": "I",
+     "startSec": 30.333,
+     "endSec": 30.453
+    },
+    {
+     "text": "expected.",
+     "startSec": 30.453,
+     "endSec": 30.853
+    }
+   ],
+   "linking": [
+    {
+     "span": "bottom",
+     "type": "flapping",
+     "ipa": "/ˈbɑɾəm/",
+     "noteJa": "bottom の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ボトム」ではなく「バラム」のように聞こえます。"
+    },
+    {
+     "span": "of the",
+     "type": "weak-form",
+     "ipa": "/əv ðə/",
+     "noteJa": "of が弱形になって /ʌv/ から /əv/ に弱り、「オブ ザ」ではなく「ァヴ ザ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 31.959,
+   "endSec": 37.615,
+   "text": "Getting up after a fall was harder than it looked. I fell about ten times in the first hour.",
+   "translationJa": "転んだあと立ち上がるのは、見た目より大変でした。最初の 1 時間で 10 回ほど転びました。",
+   "chunks": [
+    {
+     "text": "Getting up after a fall",
+     "startSec": 31.959,
+     "endSec": 33.139
+    },
+    {
+     "text": "was harder than it looked.",
+     "startSec": 33.139,
+     "endSec": 34.339
+    },
+    {
+     "text": "I fell about ten times in the first hour.",
+     "startSec": 34.819,
+     "endSec": 37.079
+    }
+   ],
+   "words": [
+    {
+     "text": "Getting",
+     "startSec": 31.959,
+     "endSec": 32.159
+    },
+    {
+     "text": "up",
+     "startSec": 32.159,
+     "endSec": 32.419
+    },
+    {
+     "text": "after",
+     "startSec": 32.419,
+     "endSec": 32.759
+    },
+    {
+     "text": "a",
+     "startSec": 32.759,
+     "endSec": 32.899
+    },
+    {
+     "text": "fall",
+     "startSec": 32.899,
+     "endSec": 33.139
+    },
+    {
+     "text": "was",
+     "startSec": 33.139,
+     "endSec": 33.419
+    },
+    {
+     "text": "harder",
+     "startSec": 33.419,
+     "endSec": 33.679
+    },
+    {
+     "text": "than",
+     "startSec": 33.679,
+     "endSec": 33.979
+    },
+    {
+     "text": "it",
+     "startSec": 33.979,
+     "endSec": 34.079
+    },
+    {
+     "text": "looked.",
+     "startSec": 34.079,
+     "endSec": 34.339
+    },
+    {
+     "text": "I",
+     "startSec": 34.819,
+     "endSec": 34.939
+    },
+    {
+     "text": "fell",
+     "startSec": 34.939,
+     "endSec": 35.159
+    },
+    {
+     "text": "about",
+     "startSec": 35.159,
+     "endSec": 35.459
+    },
+    {
+     "text": "ten",
+     "startSec": 35.459,
+     "endSec": 35.819
+    },
+    {
+     "text": "times",
+     "startSec": 35.819,
+     "endSec": 36.199
+    },
+    {
+     "text": "in",
+     "startSec": 36.199,
+     "endSec": 36.439
+    },
+    {
+     "text": "the",
+     "startSec": 36.439,
+     "endSec": 36.519
+    },
+    {
+     "text": "first",
+     "startSec": 36.519,
+     "endSec": 36.759
+    },
+    {
+     "text": "hour.",
+     "startSec": 36.759,
+     "endSec": 37.079
+    }
+   ],
+   "linking": [
+    {
+     "span": "Getting",
+     "type": "flapping",
+     "ipa": "/ˈɡɛɾɪŋ/",
+     "noteJa": "Getting の /t/ の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ゲティング」ではなく「ゲリン」のように聞こえます。"
+    },
+    {
+     "span": "after a",
+     "type": "linking",
+     "ipa": "/ˈæftər‿ə/",
+     "noteJa": "after の語尾の /r/ が次の a の母音につながって、「アフター ア」ではなく「アフタラ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 38.115,
+   "endSec": 43.337,
+   "text": "But I was getting a little better each time, and by eleven I could stop without falling.",
+   "translationJa": "しかし回を重ねるごとに少しずつ上達し、11 時頃には転ばずに止まれるようになりました。",
+   "chunks": [
+    {
+     "text": "But I was getting a little better each time,",
+     "startSec": 38.115,
+     "endSec": 40.175
+    },
+    {
+     "text": "and by eleven I could stop without falling.",
+     "startSec": 40.395,
+     "endSec": 42.475
+    }
+   ],
+   "words": [
+    {
+     "text": "But",
+     "startSec": 38.115,
+     "endSec": 38.215
+    },
+    {
+     "text": "I",
+     "startSec": 38.215,
+     "endSec": 38.375
+    },
+    {
+     "text": "was",
+     "startSec": 38.375,
+     "endSec": 38.535
+    },
+    {
+     "text": "getting",
+     "startSec": 38.535,
+     "endSec": 38.775
+    },
+    {
+     "text": "a",
+     "startSec": 38.775,
+     "endSec": 38.995
+    },
+    {
+     "text": "little",
+     "startSec": 38.995,
+     "endSec": 39.195
+    },
+    {
+     "text": "better",
+     "startSec": 39.195,
+     "endSec": 39.475
+    },
+    {
+     "text": "each",
+     "startSec": 39.475,
+     "endSec": 39.755
+    },
+    {
+     "text": "time,",
+     "startSec": 39.755,
+     "endSec": 40.175
+    },
+    {
+     "text": "and",
+     "startSec": 40.395,
+     "endSec": 40.515
+    },
+    {
+     "text": "by",
+     "startSec": 40.515,
+     "endSec": 40.695
+    },
+    {
+     "text": "eleven",
+     "startSec": 40.695,
+     "endSec": 40.975
+    },
+    {
+     "text": "I",
+     "startSec": 40.975,
+     "endSec": 41.275
+    },
+    {
+     "text": "could",
+     "startSec": 41.275,
+     "endSec": 41.435
+    },
+    {
+     "text": "stop",
+     "startSec": 41.435,
+     "endSec": 41.715
+    },
+    {
+     "text": "without",
+     "startSec": 41.715,
+     "endSec": 42.015
+    },
+    {
+     "text": "falling.",
+     "startSec": 42.015,
+     "endSec": 42.475
+    }
+   ],
+   "linking": [
+    {
+     "span": "getting a little",
+     "type": "flapping",
+     "ipa": "/ˈɡɛɾɪŋ ə ˈlɪɾəl/",
+     "noteJa": "getting a little の /t/ の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ゲティング ア リトル」ではなく「ゲリン ア リル」のように聞こえます。"
+    },
+    {
+     "span": "by eleven",
+     "type": "linking",
+     "ipa": "/baɪ‿ɪˈlɛvn/",
+     "noteJa": "by の語尾の母音が次の eleven の母音につながって、「バイ イレヴン」が「バイイレヴン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 43.837,
+   "endSec": 51.445,
+   "text": "Kate said that what matters is not speed but balance. She told me to look at the trees far away, not down at my feet.",
+   "translationJa": "ケイトは、大切なのはスピードではなくバランスだと言いました。足元ではなく遠くの木を見るようにと言われました。",
+   "chunks": [
+    {
+     "text": "Kate said that what matters",
+     "startSec": 43.837,
+     "endSec": 45.037
+    },
+    {
+     "text": "is not speed but balance.",
+     "startSec": 45.037,
+     "endSec": 46.497
+    },
+    {
+     "text": "She told me to look at the trees far away,",
+     "startSec": 46.497,
+     "endSec": 49.217
+    },
+    {
+     "text": "not down at my feet.",
+     "startSec": 49.577,
+     "endSec": 50.577
+    }
+   ],
+   "words": [
+    {
+     "text": "Kate",
+     "startSec": 43.837,
+     "endSec": 43.977
+    },
+    {
+     "text": "said",
+     "startSec": 43.977,
+     "endSec": 44.317
+    },
+    {
+     "text": "that",
+     "startSec": 44.317,
+     "endSec": 44.557
+    },
+    {
+     "text": "what",
+     "startSec": 44.557,
+     "endSec": 44.757
+    },
+    {
+     "text": "matters",
+     "startSec": 44.757,
+     "endSec": 45.037
+    },
+    {
+     "text": "is",
+     "startSec": 45.037,
+     "endSec": 45.297
+    },
+    {
+     "text": "not",
+     "startSec": 45.297,
+     "endSec": 45.537
+    },
+    {
+     "text": "speed",
+     "startSec": 45.537,
+     "endSec": 45.837
+    },
+    {
+     "text": "but",
+     "startSec": 45.837,
+     "endSec": 46.117
+    },
+    {
+     "text": "balance.",
+     "startSec": 46.117,
+     "endSec": 46.497
+    },
+    {
+     "text": "She",
+     "startSec": 46.497,
+     "endSec": 47.257
+    },
+    {
+     "text": "told",
+     "startSec": 47.257,
+     "endSec": 47.457
+    },
+    {
+     "text": "me",
+     "startSec": 47.457,
+     "endSec": 47.717
+    },
+    {
+     "text": "to",
+     "startSec": 47.717,
+     "endSec": 47.837
+    },
+    {
+     "text": "look",
+     "startSec": 47.837,
+     "endSec": 48.017
+    },
+    {
+     "text": "at",
+     "startSec": 48.017,
+     "endSec": 48.157
+    },
+    {
+     "text": "the",
+     "startSec": 48.157,
+     "endSec": 48.237
+    },
+    {
+     "text": "trees",
+     "startSec": 48.237,
+     "endSec": 48.477
+    },
+    {
+     "text": "far",
+     "startSec": 48.477,
+     "endSec": 48.877
+    },
+    {
+     "text": "away,",
+     "startSec": 48.877,
+     "endSec": 49.217
+    },
+    {
+     "text": "not",
+     "startSec": 49.577,
+     "endSec": 49.717
+    },
+    {
+     "text": "down",
+     "startSec": 49.717,
+     "endSec": 49.957
+    },
+    {
+     "text": "at",
+     "startSec": 49.957,
+     "endSec": 50.177
+    },
+    {
+     "text": "my",
+     "startSec": 50.177,
+     "endSec": 50.297
+    },
+    {
+     "text": "feet.",
+     "startSec": 50.297,
+     "endSec": 50.577
+    }
+   ],
+   "linking": [
+    {
+     "span": "matters",
+     "type": "flapping",
+     "ipa": "/ˈmæɾərz/",
+     "noteJa": "matters の /t/ の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「マッターズ」ではなく「マラーズ」のように聞こえます。"
+    },
+    {
+     "span": "not down",
+     "type": "elision",
+     "ipa": "/nɑ daʊn/",
+     "noteJa": "not の語尾の /t/ が次の /d/ と重なって落ち、「ノット ダウン」ではなく「ノ ダウン」のように短く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 51.945,
+   "endSec": 58.476,
+   "text": "At lunch we sat by the window with hot chocolate. I was pretty tired, but I was not ready to give up.",
+   "translationJa": "昼食は窓際でホットチョコレートを飲みながらでした。かなり疲れていましたが、まだ諦めるつもりはありませんでした。",
+   "chunks": [
+    {
+     "text": "At lunch we sat by the window",
+     "startSec": 51.945,
+     "endSec": 53.565
+    },
+    {
+     "text": "with hot chocolate.",
+     "startSec": 53.565,
+     "endSec": 54.385
+    },
+    {
+     "text": "I was pretty tired,",
+     "startSec": 54.385,
+     "endSec": 55.985
+    },
+    {
+     "text": "but I was not ready to give up.",
+     "startSec": 55.985,
+     "endSec": 57.665
+    }
+   ],
+   "words": [
+    {
+     "text": "At",
+     "startSec": 51.945,
+     "endSec": 52.065
+    },
+    {
+     "text": "lunch",
+     "startSec": 52.065,
+     "endSec": 52.285
+    },
+    {
+     "text": "we",
+     "startSec": 52.285,
+     "endSec": 52.625
+    },
+    {
+     "text": "sat",
+     "startSec": 52.625,
+     "endSec": 52.865
+    },
+    {
+     "text": "by",
+     "startSec": 52.865,
+     "endSec": 53.145
+    },
+    {
+     "text": "the",
+     "startSec": 53.145,
+     "endSec": 53.265
+    },
+    {
+     "text": "window",
+     "startSec": 53.265,
+     "endSec": 53.565
+    },
+    {
+     "text": "with",
+     "startSec": 53.565,
+     "endSec": 53.825
+    },
+    {
+     "text": "hot",
+     "startSec": 53.825,
+     "endSec": 53.985
+    },
+    {
+     "text": "chocolate.",
+     "startSec": 53.985,
+     "endSec": 54.385
+    },
+    {
+     "text": "I",
+     "startSec": 54.385,
+     "endSec": 55.045
+    },
+    {
+     "text": "was",
+     "startSec": 55.045,
+     "endSec": 55.205
+    },
+    {
+     "text": "pretty",
+     "startSec": 55.205,
+     "endSec": 55.445
+    },
+    {
+     "text": "tired,",
+     "startSec": 55.445,
+     "endSec": 55.985
+    },
+    {
+     "text": "but",
+     "startSec": 55.985,
+     "endSec": 56.345
+    },
+    {
+     "text": "I",
+     "startSec": 56.345,
+     "endSec": 56.485
+    },
+    {
+     "text": "was",
+     "startSec": 56.485,
+     "endSec": 56.625
+    },
+    {
+     "text": "not",
+     "startSec": 56.625,
+     "endSec": 56.825
+    },
+    {
+     "text": "ready",
+     "startSec": 56.825,
+     "endSec": 57.045
+    },
+    {
+     "text": "to",
+     "startSec": 57.045,
+     "endSec": 57.265
+    },
+    {
+     "text": "give",
+     "startSec": 57.265,
+     "endSec": 57.405
+    },
+    {
+     "text": "up.",
+     "startSec": 57.405,
+     "endSec": 57.665
+    }
+   ],
+   "linking": [
+    {
+     "span": "hot chocolate",
+     "type": "elision",
+     "ipa": "/hɑ ˈtʃɑklət/",
+     "noteJa": "hot の語尾の /t/ が次の /tʃ/ の前で落ち、「ホット チョコレート」ではなく「ハ チョコレート」のように聞こえます。"
+    },
+    {
+     "span": "pretty",
+     "type": "flapping",
+     "ipa": "/ˈprɪɾi/",
+     "noteJa": "pretty の /t/ の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「プリティ」ではなく「プリリ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 58.976,
+   "endSec": 67.384,
+   "text": "Later, we rode the lift to the top of the beginner hill. Riding a lift is scarier than it sounds, because your skis hang in the air.",
+   "translationJa": "午後はリフトで初級コースの頂上まで登りました。リフトに乗るのは、スキーが空中にぶら下がるので、思ったより怖いものです。",
+   "chunks": [
+    {
+     "text": "Later, we rode the lift",
+     "startSec": 58.976,
+     "endSec": 60.216
+    },
+    {
+     "text": "to the top of the beginner hill.",
+     "startSec": 60.216,
+     "endSec": 61.696
+    },
+    {
+     "text": "Riding a lift is scarier than it sounds,",
+     "startSec": 62.416,
+     "endSec": 64.676
+    },
+    {
+     "text": "because your skis hang in the air.",
+     "startSec": 65.036,
+     "endSec": 66.576
+    }
+   ],
+   "words": [
+    {
+     "text": "Later,",
+     "startSec": 58.976,
+     "endSec": 59.256
+    },
+    {
+     "text": "we",
+     "startSec": 59.476,
+     "endSec": 59.576
+    },
+    {
+     "text": "rode",
+     "startSec": 59.576,
+     "endSec": 59.796
+    },
+    {
+     "text": "the",
+     "startSec": 59.796,
+     "endSec": 59.976
+    },
+    {
+     "text": "lift",
+     "startSec": 59.976,
+     "endSec": 60.216
+    },
+    {
+     "text": "to",
+     "startSec": 60.216,
+     "endSec": 60.456
+    },
+    {
+     "text": "the",
+     "startSec": 60.456,
+     "endSec": 60.536
+    },
+    {
+     "text": "top",
+     "startSec": 60.536,
+     "endSec": 60.776
+    },
+    {
+     "text": "of",
+     "startSec": 60.776,
+     "endSec": 60.936
+    },
+    {
+     "text": "the",
+     "startSec": 60.936,
+     "endSec": 61.036
+    },
+    {
+     "text": "beginner",
+     "startSec": 61.036,
+     "endSec": 61.316
+    },
+    {
+     "text": "hill.",
+     "startSec": 61.316,
+     "endSec": 61.696
+    },
+    {
+     "text": "Riding",
+     "startSec": 62.416,
+     "endSec": 62.816
+    },
+    {
+     "text": "a",
+     "startSec": 62.816,
+     "endSec": 63.036
+    },
+    {
+     "text": "lift",
+     "startSec": 63.036,
+     "endSec": 63.276
+    },
+    {
+     "text": "is",
+     "startSec": 63.276,
+     "endSec": 63.536
+    },
+    {
+     "text": "scarier",
+     "startSec": 63.536,
+     "endSec": 64.036
+    },
+    {
+     "text": "than",
+     "startSec": 64.036,
+     "endSec": 64.236
+    },
+    {
+     "text": "it",
+     "startSec": 64.236,
+     "endSec": 64.376
+    },
+    {
+     "text": "sounds,",
+     "startSec": 64.376,
+     "endSec": 64.676
+    },
+    {
+     "text": "because",
+     "startSec": 65.036,
+     "endSec": 65.236
+    },
+    {
+     "text": "your",
+     "startSec": 65.236,
+     "endSec": 65.416
+    },
+    {
+     "text": "skis",
+     "startSec": 65.416,
+     "endSec": 65.836
+    },
+    {
+     "text": "hang",
+     "startSec": 65.836,
+     "endSec": 66.056
+    },
+    {
+     "text": "in",
+     "startSec": 66.056,
+     "endSec": 66.216
+    },
+    {
+     "text": "the",
+     "startSec": 66.216,
+     "endSec": 66.336
+    },
+    {
+     "text": "air.",
+     "startSec": 66.336,
+     "endSec": 66.576
+    }
+   ],
+   "linking": [
+    {
+     "span": "Later,",
+     "type": "flapping",
+     "ipa": "/ˈleɪɾər/",
+     "noteJa": "Later の /t/ の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「レイター」ではなく「レイラー」のように聞こえます。"
+    },
+    {
+     "span": "Riding a",
+     "type": "flapping",
+     "ipa": "/ˈraɪɾɪŋ ə/",
+     "noteJa": "Riding の /d/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ライディング ア」ではなく「ライリンガ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 67.884,
+   "endSec": 74.14,
+   "text": "From the top, the slope looked a lot steeper than it really was. My heart was beating fast.",
+   "translationJa": "頂上から見ると、コースは実際よりずっと急に見えました。心臓がドキドキしていました。",
+   "chunks": [
+    {
+     "text": "From the top, the slope looked a lot steeper",
+     "startSec": 67.884,
+     "endSec": 70.224
+    },
+    {
+     "text": "than it really was.",
+     "startSec": 70.224,
+     "endSec": 71.204
+    },
+    {
+     "text": "My heart was beating fast.",
+     "startSec": 72.084,
+     "endSec": 73.444
+    }
+   ],
+   "words": [
+    {
+     "text": "From",
+     "startSec": 67.884,
+     "endSec": 68.024
+    },
+    {
+     "text": "the",
+     "startSec": 68.024,
+     "endSec": 68.164
+    },
+    {
+     "text": "top,",
+     "startSec": 68.164,
+     "endSec": 68.464
+    },
+    {
+     "text": "the",
+     "startSec": 68.464,
+     "endSec": 68.784
+    },
+    {
+     "text": "slope",
+     "startSec": 68.784,
+     "endSec": 69.064
+    },
+    {
+     "text": "looked",
+     "startSec": 69.064,
+     "endSec": 69.384
+    },
+    {
+     "text": "a",
+     "startSec": 69.384,
+     "endSec": 69.544
+    },
+    {
+     "text": "lot",
+     "startSec": 69.544,
+     "endSec": 69.744
+    },
+    {
+     "text": "steeper",
+     "startSec": 69.744,
+     "endSec": 70.224
+    },
+    {
+     "text": "than",
+     "startSec": 70.224,
+     "endSec": 70.444
+    },
+    {
+     "text": "it",
+     "startSec": 70.444,
+     "endSec": 70.544
+    },
+    {
+     "text": "really",
+     "startSec": 70.544,
+     "endSec": 70.804
+    },
+    {
+     "text": "was.",
+     "startSec": 70.804,
+     "endSec": 71.204
+    },
+    {
+     "text": "My",
+     "startSec": 72.084,
+     "endSec": 72.244
+    },
+    {
+     "text": "heart",
+     "startSec": 72.244,
+     "endSec": 72.544
+    },
+    {
+     "text": "was",
+     "startSec": 72.544,
+     "endSec": 72.764
+    },
+    {
+     "text": "beating",
+     "startSec": 72.764,
+     "endSec": 73.044
+    },
+    {
+     "text": "fast.",
+     "startSec": 73.044,
+     "endSec": 73.444
+    }
+   ],
+   "linking": [
+    {
+     "span": "looked a",
+     "type": "elision",
+     "ipa": "/lʊk ə/",
+     "noteJa": "looked の語尾の /t/ が次の母音の前で落ちずに /k/ と重なり、「ルックト ア」ではなく「ルッカ」のように聞こえます。"
+    },
+    {
+     "span": "beating",
+     "type": "flapping",
+     "ipa": "/ˈbiɾɪŋ/",
+     "noteJa": "beating の /t/ の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ビーティング」ではなく「ビリン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 74.64,
+   "endSec": 81.15,
+   "text": "I took a deep breath, remembered what Kate taught me, and skied down without falling. What a feeling!",
+   "translationJa": "深呼吸をして、ケイトが教えてくれたことを思い出し、転ばずに滑り降りました。なんという気分でしょう！",
+   "chunks": [
+    {
+     "text": "I took a deep breath,",
+     "startSec": 74.64,
+     "endSec": 75.76
+    },
+    {
+     "text": "remembered what Kate taught me,",
+     "startSec": 76.08,
+     "endSec": 77.52
+    },
+    {
+     "text": "and skied down without falling.",
+     "startSec": 77.72,
+     "endSec": 79.2
+    },
+    {
+     "text": "What a feeling!",
+     "startSec": 79.9,
+     "endSec": 80.62
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 74.64,
+     "endSec": 74.74
+    },
+    {
+     "text": "took",
+     "startSec": 74.74,
+     "endSec": 74.96
+    },
+    {
+     "text": "a",
+     "startSec": 74.96,
+     "endSec": 75.12
+    },
+    {
+     "text": "deep",
+     "startSec": 75.12,
+     "endSec": 75.34
+    },
+    {
+     "text": "breath,",
+     "startSec": 75.34,
+     "endSec": 75.76
+    },
+    {
+     "text": "remembered",
+     "startSec": 76.08,
+     "endSec": 76.3
+    },
+    {
+     "text": "what",
+     "startSec": 76.3,
+     "endSec": 76.7
+    },
+    {
+     "text": "Kate",
+     "startSec": 76.7,
+     "endSec": 76.9
+    },
+    {
+     "text": "taught",
+     "startSec": 76.9,
+     "endSec": 77.26
+    },
+    {
+     "text": "me,",
+     "startSec": 77.26,
+     "endSec": 77.52
+    },
+    {
+     "text": "and",
+     "startSec": 77.72,
+     "endSec": 77.84
+    },
+    {
+     "text": "skied",
+     "startSec": 77.84,
+     "endSec": 78.18
+    },
+    {
+     "text": "down",
+     "startSec": 78.18,
+     "endSec": 78.46
+    },
+    {
+     "text": "without",
+     "startSec": 78.46,
+     "endSec": 78.68
+    },
+    {
+     "text": "falling.",
+     "startSec": 78.68,
+     "endSec": 79.2
+    },
+    {
+     "text": "What",
+     "startSec": 79.9,
+     "endSec": 80.18
+    },
+    {
+     "text": "a",
+     "startSec": 80.18,
+     "endSec": 80.3
+    },
+    {
+     "text": "feeling!",
+     "startSec": 80.3,
+     "endSec": 80.62
+    }
+   ],
+   "linking": [
+    {
+     "span": "What a",
+     "type": "flapping",
+     "ipa": "/wʌɾə/",
+     "noteJa": "What a の /t/ の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ホワット ア」ではなく「ワラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 81.65,
+   "endSec": 90.442,
+   "text": "On the lift going back down, I was already planning my next trip. I was sore the next day, but I was also a lot better than I had been.",
+   "translationJa": "下山のリフトの中で、私はもう次の旅行の計画を始めていました。翌日は筋肉痛でしたが、前日よりずっと上達していました。",
+   "chunks": [
+    {
+     "text": "On the lift going back down,",
+     "startSec": 81.65,
+     "endSec": 83.11
+    },
+    {
+     "text": "I was already planning my next trip.",
+     "startSec": 83.39,
+     "endSec": 85.21
+    },
+    {
+     "text": "I was sore the next day,",
+     "startSec": 85.79,
+     "endSec": 87.29
+    },
+    {
+     "text": "but I was also a lot better than I had been.",
+     "startSec": 87.51,
+     "endSec": 89.57
+    }
+   ],
+   "words": [
+    {
+     "text": "On",
+     "startSec": 81.65,
+     "endSec": 81.77
+    },
+    {
+     "text": "the",
+     "startSec": 81.77,
+     "endSec": 81.89
+    },
+    {
+     "text": "lift",
+     "startSec": 81.89,
+     "endSec": 82.13
+    },
+    {
+     "text": "going",
+     "startSec": 82.13,
+     "endSec": 82.39
+    },
+    {
+     "text": "back",
+     "startSec": 82.39,
+     "endSec": 82.71
+    },
+    {
+     "text": "down,",
+     "startSec": 82.71,
+     "endSec": 83.11
+    },
+    {
+     "text": "I",
+     "startSec": 83.39,
+     "endSec": 83.53
+    },
+    {
+     "text": "was",
+     "startSec": 83.53,
+     "endSec": 83.67
+    },
+    {
+     "text": "already",
+     "startSec": 83.67,
+     "endSec": 83.97
+    },
+    {
+     "text": "planning",
+     "startSec": 83.97,
+     "endSec": 84.35
+    },
+    {
+     "text": "my",
+     "startSec": 84.35,
+     "endSec": 84.63
+    },
+    {
+     "text": "next",
+     "startSec": 84.63,
+     "endSec": 84.79
+    },
+    {
+     "text": "trip.",
+     "startSec": 84.79,
+     "endSec": 85.21
+    },
+    {
+     "text": "I",
+     "startSec": 85.79,
+     "endSec": 86.11
+    },
+    {
+     "text": "was",
+     "startSec": 86.11,
+     "endSec": 86.29
+    },
+    {
+     "text": "sore",
+     "startSec": 86.29,
+     "endSec": 86.51
+    },
+    {
+     "text": "the",
+     "startSec": 86.51,
+     "endSec": 86.75
+    },
+    {
+     "text": "next",
+     "startSec": 86.75,
+     "endSec": 86.87
+    },
+    {
+     "text": "day,",
+     "startSec": 86.87,
+     "endSec": 87.29
+    },
+    {
+     "text": "but",
+     "startSec": 87.51,
+     "endSec": 87.63
+    },
+    {
+     "text": "I",
+     "startSec": 87.63,
+     "endSec": 87.75
+    },
+    {
+     "text": "was",
+     "startSec": 87.75,
+     "endSec": 87.89
+    },
+    {
+     "text": "also",
+     "startSec": 87.89,
+     "endSec": 88.23
+    },
+    {
+     "text": "a",
+     "startSec": 88.23,
+     "endSec": 88.39
+    },
+    {
+     "text": "lot",
+     "startSec": 88.39,
+     "endSec": 88.53
+    },
+    {
+     "text": "better",
+     "startSec": 88.53,
+     "endSec": 88.79
+    },
+    {
+     "text": "than",
+     "startSec": 88.79,
+     "endSec": 89.07
+    },
+    {
+     "text": "I",
+     "startSec": 89.07,
+     "endSec": 89.21
+    },
+    {
+     "text": "had",
+     "startSec": 89.21,
+     "endSec": 89.35
+    },
+    {
+     "text": "been.",
+     "startSec": 89.35,
+     "endSec": 89.57
+    }
+   ],
+   "linking": [
+    {
+     "span": "better",
+     "type": "flapping",
+     "ipa": "/ˈbɛɾər/",
+     "noteJa": "better の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ベター」ではなく「ベラー」のように聞こえます。"
+    },
+    {
+     "span": "next trip",
+     "type": "elision",
+     "ipa": "/nɛks trɪp/",
+     "noteJa": "next の語尾の /t/ が次の /t/ と重なって落ち、「ネクスト トリップ」ではなく「ネクス トリップ」のように短く聞こえます。"
+    }
+   ]
+  }
+ ]
+}

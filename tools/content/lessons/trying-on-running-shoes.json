@@ -1,0 +1,264 @@
+{
+  "id": "trying-on-running-shoes",
+  "title": "Trying On Running Shoes",
+  "titleJa": "靴屋でランニングシューズを試着する",
+  "type": "conversation",
+  "level": "beginner",
+  "speakerNames": {
+    "female": "Lily",
+    "male": "Ben"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "male",
+      "text": "Good morning! Are you looking for anything today, or are you just browsing?",
+      "chunks": [
+        "Good morning!",
+        "Are you looking for anything today,",
+        "or are you just browsing?"
+      ],
+      "translationJa": "おはようございます！今日は何かお探しですか、それともただ見ているだけですか。",
+      "linking": [
+        {
+          "span": "today,",
+          "type": "flapping",
+          "ipa": "/təˈɾeɪ/",
+          "noteJa": "today の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「トゥデイ」ではなく「トゥレイ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "female",
+      "text": "I need a new pair of running shoes. I got a blister on my heel during my last run.",
+      "chunks": [
+        "I need a new pair of running shoes.",
+        "I got a blister on my heel",
+        "during my last run."
+      ],
+      "translationJa": "新しいランニングシューズが欲しいんです。前回走ったときに、かかとに水ぶくれができてしまって。",
+      "linking": [
+        {
+          "span": "got a",
+          "type": "flapping",
+          "ipa": "/ˈɡɑɾə/",
+          "noteJa": "got a の /t/ の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ガット ア」ではなく「ガラ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "male",
+      "text": "Oh, that sounds painful. What a week! Let's find a pair with a little more room in the toe.",
+      "chunks": [
+        "Oh, that sounds painful.",
+        "What a week!",
+        "Let's find a pair",
+        "with a little more room in the toe."
+      ],
+      "translationJa": "それは痛かったですね。大変でしたね。つま先の部分がもう少し余裕のあるものを探しましょう。",
+      "linking": [
+        {
+          "span": "What a",
+          "type": "flapping",
+          "ipa": "/wʌɾə/",
+          "noteJa": "What a の /t/ の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ホワット ア」ではなく「ワラ」のように聞こえます。"
+        },
+        {
+          "span": "a little",
+          "type": "flapping",
+          "ipa": "/ə ˈlɪɾəl/",
+          "noteJa": "little の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「リトル」ではなく「リル」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "female",
+      "text": "That would be great. My friend says this brand is better for wide feet.",
+      "chunks": [
+        "That would be great.",
+        "My friend says this brand",
+        "is better for wide feet."
+      ],
+      "translationJa": "それがいいですね。友達が、このブランドは幅広の足に合うと言っていました。",
+      "linking": [
+        {
+          "span": "would be",
+          "type": "weak-form",
+          "ipa": "/wəd bi/",
+          "noteJa": "would が弱形になって /wʊd/ から /wəd/ に弱り、「ウッド ビ」ではなく「ワド ビ」のように軽く聞こえます。"
+        },
+        {
+          "span": "better",
+          "type": "flapping",
+          "ipa": "/ˈbɛɾər/",
+          "noteJa": "better の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ベター」ではなく「ベラー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "male",
+      "text": "It is. I wear them too, and my feet feel a lot better after a long run.",
+      "chunks": [
+        "It is.",
+        "I wear them too,",
+        "and my feet feel a lot better",
+        "after a long run."
+      ],
+      "translationJa": "その通りです。私も履いていますが、長く走ったあとも足がずいぶん楽ですよ。",
+      "linking": [
+        {
+          "span": "feet feel",
+          "type": "elision",
+          "ipa": "/fiː fiːl/",
+          "noteJa": "feet の語尾の /t/ が次の /f/ の前で落ち、「フィート フィール」ではなく「フィー フィール」のように聞こえます。"
+        },
+        {
+          "span": "better",
+          "type": "flapping",
+          "ipa": "/ˈbɛɾər/",
+          "noteJa": "better の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ベター」ではなく「ベラー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "female",
+      "text": "What about these blue ones? They look light, and I like the color.",
+      "chunks": [
+        "What about these blue ones?",
+        "They look light,",
+        "and I like the color."
+      ],
+      "translationJa": "この青いのはどうですか？軽そうだし、色も好きです。",
+      "linking": [
+        {
+          "span": "What about",
+          "type": "flapping",
+          "ipa": "/wʌɾəˈbaʊt/",
+          "noteJa": "What about の /t/ の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ホワット アバウト」ではなく「ワラバウト」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "male",
+      "text": "Good choice. That model is very light, and it also keeps rain water out.",
+      "chunks": [
+        "Good choice.",
+        "That model is very light,",
+        "and it also keeps rain water out."
+      ],
+      "translationJa": "いい選択です。そのモデルはとても軽くて、雨水も通しにくいんですよ。",
+      "linking": [
+        {
+          "span": "water",
+          "type": "flapping",
+          "ipa": "/ˈwɔɾər/",
+          "noteJa": "water の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ウォーター」ではなく「ウォーラー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "female",
+      "text": "Perfect. Can I try them on for a minute? I want to walk around a little.",
+      "chunks": [
+        "Perfect.",
+        "Can I try them on for a minute?",
+        "I want to walk around a little."
+      ],
+      "translationJa": "素晴らしい。少しの間試着してもいいですか？ちょっと歩いてみたいんです。",
+      "linking": [
+        {
+          "span": "them on",
+          "type": "weak-form",
+          "ipa": "/əm ɑn/",
+          "noteJa": "them が弱形になって /ðɛm/ から /əm/ に弱り、「ゼム オン」ではなく「アム オン」のように軽く聞こえます。"
+        },
+        {
+          "span": "around a",
+          "type": "linking",
+          "ipa": "/əˈraʊnd‿ə/",
+          "noteJa": "around の語尾の /d/ が次の a の母音につながって、「アラウンド ア」ではなく「アラウンダ」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "male",
+      "text": "Of course. Take your time. You can pay later at the register over there.",
+      "chunks": [
+        "Of course.",
+        "Take your time.",
+        "You can pay later",
+        "at the register over there."
+      ],
+      "translationJa": "もちろんです。ゆっくりどうぞ。お支払いはあちらのレジで後からで大丈夫ですよ。",
+      "linking": [
+        {
+          "span": "later",
+          "type": "flapping",
+          "ipa": "/ˈleɪɾər/",
+          "noteJa": "later の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「レイター」ではなく「レイラー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "female",
+      "text": "These feel a lot better than my old shoes. I will take them. Not bad at all!",
+      "chunks": [
+        "These feel a lot better than my old shoes.",
+        "I will take them.",
+        "Not bad at all!"
+      ],
+      "translationJa": "これは古い靴よりずっといいです。これにします。なかなかいいですね！",
+      "linking": [
+        {
+          "span": "better",
+          "type": "flapping",
+          "ipa": "/ˈbɛɾər/",
+          "noteJa": "better の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ベター」ではなく「ベラー」のように聞こえます。"
+        },
+        {
+          "span": "at all",
+          "type": "flapping",
+          "ipa": "/əˈɾɔl/",
+          "noteJa": "at all の /t/ の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「アット オール」ではなく「ァロール」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "male",
+      "text": "Great. I will put these in a box for you right away, so you can carry them easily. Do you want to wear them out today, or will you carry the box instead?",
+      "chunks": [
+        "Great.",
+        "I will put these in a box for you right away,",
+        "so you can carry them easily.",
+        "Do you want to wear them out today,",
+        "or will you carry the box instead?"
+      ],
+      "translationJa": "かしこまりました。持ち帰りやすいように、こちらはすぐ箱にお入れしますね。今日は履いて帰りますか、それとも箱に入れてお持ち帰りですか？",
+      "linking": [
+        {
+          "span": "want to",
+          "type": "reduction",
+          "ipa": "/ˈwɑnə/",
+          "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
+        },
+        {
+          "span": "today,",
+          "type": "flapping",
+          "ipa": "/təˈɾeɪ/",
+          "noteJa": "today の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「トゥデイ」ではなく「トゥレイ」のように聞こえます。"
+        }
+      ]
+    }
+  ],
+  "category": "shoe-store"
+}

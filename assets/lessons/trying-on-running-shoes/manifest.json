@@ -1,0 +1,118 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "trying-on-running-shoes",
+ "lines": {
+  "L01_male.wav": {
+   "index": 1,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Good morning! Are you looking for anything today, or are you just browsing?",
+   "chars": 75,
+   "durationSec": 4.1,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_female.wav": {
+   "index": 2,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "I need a new pair of running shoes. I got a blister on my heel during my last run.",
+   "chars": 82,
+   "durationSec": 5.134,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_male.wav": {
+   "index": 3,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Oh, that sounds painful. What a week! Let's find a pair with a little more room in the toe.",
+   "chars": 91,
+   "durationSec": 5.732,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_female.wav": {
+   "index": 4,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "That would be great. My friend says this brand is better for wide feet.",
+   "chars": 71,
+   "durationSec": 4.232,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_male.wav": {
+   "index": 5,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "It is. I wear them too, and my feet feel a lot better after a long run.",
+   "chars": 71,
+   "durationSec": 4.826,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_female.wav": {
+   "index": 6,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "What about these blue ones? They look light, and I like the color.",
+   "chars": 66,
+   "durationSec": 4.288,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_male.wav": {
+   "index": 7,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Good choice. That model is very light, and it also keeps rain water out.",
+   "chars": 72,
+   "durationSec": 4.948,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_female.wav": {
+   "index": 8,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Perfect. Can I try them on for a minute? I want to walk around a little.",
+   "chars": 72,
+   "durationSec": 4.504,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_male.wav": {
+   "index": 9,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Of course. Take your time. You can pay later at the register over there.",
+   "chars": 72,
+   "durationSec": 4.377,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_female.wav": {
+   "index": 10,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "These feel a lot better than my old shoes. I will take them. Not bad at all!",
+   "chars": 76,
+   "durationSec": 4.946,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_male.wav": {
+   "index": 11,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Great. I will put these in a box for you right away, so you can carry them easily. Do you want to wear them out today, or will you carry the box instead?",
+   "chars": 153,
+   "durationSec": 8.582,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 153,
+  "lessonRequests": 1,
+  "monthChars": 48552,
+  "monthRequests": 665,
+  "monthlyStopChars": 900000
+ }
+}

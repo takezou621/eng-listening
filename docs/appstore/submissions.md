@@ -12,6 +12,17 @@
   - プロモーションテキストは asc-submit の spec に載らないため、apply 後に ASC API (`appStoreVersionLocalizations/9f7a7ea8-…` の `promotionalText`) で反映した。審査メモ (`docs/appstore/review-notes.md`) の「All 21 lessons」・3 種類も 53 lessons・8 types に更新した。
   - v1.34 (build 46) の承認・公開 (`2026-12-15T05:22:08Z` = `2026-12-15 14:22:08 JST`) を ASC API / iTunes Lookup で確認し、v1.34 節「承認・公開」へ転記した。
 
+### 承認・公開 (2026-12-16 03:34 JST 公開 / 2026-12-16 04:39 JST 監督側公開確認・04:44 JST v1.36 セッション記録)
+
+| 項目 | 値 | 取得元・時刻 |
+|---|---|---|
+| 公開日時 | **2026-12-15T18:34:06Z (= 2026-12-16 03:34:06 JST)** / version 1.35 | iTunes Lookup (`id=6837503600&country=jp`、キャッシュバスター付き、`currentVersionReleaseDate`)。監督側の 04:39 JST 定期チェックで App Store ページに version 1.35 を実物確認、v1.36 セッションが 04:43–04:44 JST に再確認 (jp = 1.35) |
+| reviewSubmission | `f1495ad6-b44f-4ee5-b66b-97a44b5196cc` (IOS)、submittedDate `2026-12-15T07:39:17.671Z` (= `2026-12-15 16:39:17.671 JST`)、state = **COMPLETE**、item 1 件 = **APPROVED** | ASC API (`apps/6837503600/reviewSubmissions` + `/reviewSubmissions/{id}/items`) / 2026-12-16 04:44–04:50 JST |
+| ASC 版状態 | **v1.35 = READY_FOR_SALE** (version `d82bb8f7-efe5-4bee-b1ae-ee3329495291`、createdDate `2026-12-14T23:38:32-08:00` = `2026-12-15 16:38:32 JST`、`releaseType = AFTER_APPROVAL`) / `appStoreState = READY_FOR_SALE` / `appVersionState = READY_FOR_DISTRIBUTION` | ASC API (`apps/6837503600/appStoreVersions?filter[versionString]=1.35`) / 2026-12-16 04:44 JST |
+| build | **47** (id `80052d74-e15c-42e3-b4c6-f266823c1f6c`、`processingState = VALID`、`usesNonExemptEncryption = false`、uploadedDate `2026-12-14T23:35:51-08:00` = `2026-12-15 16:35:51 JST`)。版に割当たる build を `appStoreVersions/{id}/build` で確認。ASC の最大 build = 47 → 次は **build 48** | ASC API (`builds?filter[app]=6837503600&sort=-uploadedDate`・`appStoreVersions/…/build`) / 2026-12-16 04:44–04:50 JST |
+| 申請記録 PR | **PR #204 マージ済み** (`5938cfa`、`docs(appstore): v1.35 (build 47) 申請記録を追記`)。版上げ PR #203 マージ済み (`d493bbd`) | `git log origin/main` (`5938cfa`) / 2026-12-16 04:44 JST |
+| 所要 | 提出 `2026-12-15 16:39:17 JST` (`submittedDate`) → 公開 `2026-12-16 03:34:06 JST` = **約 10 時間 55 分** (前版 v1.34 は約 8 時間 56 分) | `submittedDate` (ASC API) と公開日時 (Lookup) から算出 |
+
 ### 経路の記録
 
 | 手順 | 経路 | 時刻 (JST) | 結果 |

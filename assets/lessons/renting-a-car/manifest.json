@@ -1,0 +1,127 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "renting-a-car",
+ "lines": {
+  "L01_male.wav": {
+   "index": 1,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Good afternoon. Welcome to City Car Rental. What kind of car were you looking for today?",
+   "chars": 88,
+   "durationSec": 4.977,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_female.wav": {
+   "index": 2,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Hi. I want to rent a small car for three days, from Friday to Monday morning.",
+   "chars": 77,
+   "durationSec": 5.348,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_male.wav": {
+   "index": 3,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Sure. We have a few compact cars left. Have you driven one of our cars before?",
+   "chars": 78,
+   "durationSec": 4.831,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_female.wav": {
+   "index": 4,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "No, this is my first time. I am going to visit my parents up north, so I need something good on gas.",
+   "chars": 100,
+   "durationSec": 7.095,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_male.wav": {
+   "index": 5,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Then I would recommend the blue hatchback. It uses less gas and it has a lot of room for bags.",
+   "chars": 94,
+   "durationSec": 5.922,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_female.wav": {
+   "index": 6,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "That sounds right. Do I have to return it with a full tank?",
+   "chars": 59,
+   "durationSec": 3.55,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_male.wav": {
+   "index": 7,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Yes, please fill it up before you bring it back, or we will charge you for fuel at a higher rate.",
+   "chars": 97,
+   "durationSec": 5.364,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_female.wav": {
+   "index": 8,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Got it. I probably will not use much, since my parents live only about an hour from the airport.",
+   "chars": 96,
+   "durationSec": 6.26,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_male.wav": {
+   "index": 9,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "One more thing. Insurance is sort of expensive here, but it covers scratches and small dents.",
+   "chars": 93,
+   "durationSec": 6.052,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_female.wav": {
+   "index": 10,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "I will take it, just in case. What do you need from me to sign the contract?",
+   "chars": 76,
+   "durationSec": 4.886,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_male.wav": {
+   "index": 11,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Just your license and a credit card. Let me print the agreement, and you can look it over.",
+   "chars": 90,
+   "durationSec": 5.188,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L12_female.wav": {
+   "index": 12,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Sounds good. I am sure I made the right choice. Thanks for walking me through all of it.",
+   "chars": 88,
+   "durationSec": 5.392,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 1036,
+  "lessonRequests": 12,
+  "monthChars": 47024,
+  "monthRequests": 650,
+  "monthlyStopChars": 900000
+ }
+}
