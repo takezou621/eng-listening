@@ -51,19 +51,19 @@
     {
       "index": 3,
       "speaker": "male",
-      "text": "Sure. We have a few compact cars left. Have you driven one of our cars before?",
+      "text": "Sure. We have a few compact cars left. Have you rented from us before?",
       "chunks": [
         "Sure.",
         "We have a few compact cars left.",
-        "Have you driven one of our cars before?"
+        "Have you rented from us before?"
       ],
-      "translationJa": "かしこまりました。コンパクトカーが数台残っています。当社の車に以前乗られたことはありますか？",
+      "translationJa": "かしこまりました。コンパクトカーが数台残っています。以前当社をご利用されたことはありますか？",
       "linking": [
         {
-          "span": "one of",
-          "type": "linking",
-          "ipa": "/ˈwʌn‿əv/",
-          "noteJa": "one の語尾の /n/ が次の of の母音につながって、「ワン オブ」ではなく「ワノヴ」のように一息で聞こえます。"
+          "span": "before?",
+          "type": "weak-form",
+          "ipa": "/bər/",
+          "noteJa": "before が疑問文の末尾で弱形になって /bɪˈfɔr/ から /bər/ に弱り、「ビフォー」ではなく「バー」のように軽く聞こえます。"
         }
       ]
     },
@@ -108,9 +108,9 @@
     {
       "index": 6,
       "speaker": "female",
-      "text": "That sounds right. Do I have to return it with a full tank?",
+      "text": "That sounds good. Do I have to return it with a full tank?",
       "chunks": [
-        "That sounds right.",
+        "That sounds good.",
         "Do I have to return it",
         "with a full tank?"
       ],
@@ -145,25 +145,25 @@
     {
       "index": 8,
       "speaker": "female",
-      "text": "Got it. I probably will not use much, since my parents live only about an hour from the airport.",
+      "text": "Got it. I probably will not use much fuel, since my parents live only about an hour from the airport.",
       "chunks": [
         "Got it.",
-        "I probably will not use much,",
+        "I probably will not use much fuel,",
         "since my parents live only about an hour from the airport."
       ],
-      "translationJa": "わかりました。両親の家は空港から 1 時間ほどなので、あまり乗らないと思います。",
+      "translationJa": "わかりました。両親の家は空港から 1 時間ほどなので、ガソリンはあまり使わないと思います。",
       "linking": [
         {
           "span": "Got it.",
           "type": "flapping",
           "ipa": "/ˈɡɑɾɪt/",
-          "noteJa": "Got の /t/ の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ゴット イット」ではなく「ガリット」のように聞こえます。"
+          "noteJa": "Got の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ゴット イット」ではなく「ガリット」のように聞こえます。"
         },
         {
           "span": "probably",
-          "type": "reduction",
+          "type": "elision",
           "ipa": "/ˈprɑbli/",
-          "noteJa": "probably が /ˈprɑbəbli/ から /ˈprɑbli/ に縮まり、「プロバブリー」ではなく「プラブリ」のように聞こえます。"
+          "noteJa": "probably の真ん中の音節が抜けて /ˈprɑbəbli/ から /ˈprɑbli/ に短くなり、「プロバブリー」ではなく「プラブリ」のように聞こえます。"
         }
       ]
     },

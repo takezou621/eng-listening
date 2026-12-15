@@ -17,7 +17,7 @@
         "I want to learn one new dish every month,",
         "so this time I made curry and rice."
       ],
-      "translationJa": "先週の土曜日、家族のために夕飯を作りました。毎月 1 つの新しい料理を覚えたいので、今回はカーライスにしました。",
+      "translationJa": "先週の土曜日、家族のために夕飯を作りました。毎月 1 つの新しい料理を覚えたいので、今回はカレーライスにしました。",
       "linking": [
         {
           "span": "want to",
@@ -55,13 +55,13 @@
     {
       "index": 3,
       "speaker": "narrator",
-      "text": "The store was kind of crowded, and it took me twenty minutes to find everything.",
+      "text": "The store was kind of crowded, and it took me twenty minutes to find the rest.",
       "chunks": [
         "The store was kind of crowded,",
         "and it took me twenty minutes",
-        "to find everything."
+        "to find the rest."
       ],
-      "translationJa": "店はやや混んでいて、全部見つけるのに 20 分ほどかかりました。",
+      "translationJa": "店はやや混んでいて、残りの材料を全部見つけるのに 20 分ほどかかりました。",
       "linking": [
         {
           "span": "kind of",
@@ -80,7 +80,7 @@
         "and cut them into small pieces.",
         "My mother let me use her sharp knife."
       ],
-      "translationJa": "家に帰って野菜を洗い、小さく切りました。母は私に鋭い包丁を使わせてくれました。",
+      "translationJa": "家に帰って野菜を洗い、小さく切りました。母は私によく切れる包丁を使わせてくれました。",
       "linking": [
         {
           "span": "washed the",
@@ -99,13 +99,14 @@
     {
       "index": 5,
       "speaker": "narrator",
-      "text": "Then I turned on the stove and heated some oil. I was worried, because I had probably used too much spice.",
+      "text": "Then I turned on the stove, heated some oil, and cooked the vegetables with spice. I was worried, because I had probably used too much.",
       "chunks": [
-        "Then I turned on the stove and heated some oil.",
+        "Then I turned on the stove, heated some oil,",
+        "and cooked the vegetables with spice.",
         "I was worried,",
-        "because I had probably used too much spice."
+        "because I had probably used too much."
       ],
-      "translationJa": "それからコンロをつけて油を熱しました。香辛料を入れすぎたかもしれないと、少し心配でした。",
+      "translationJa": "それからコンロをつけて油を熱し、香辛料と一緒に野菜を炒めました。入れすぎたかもしれないと、少し心配でした。",
       "linking": [
         {
           "span": "turned on",
@@ -115,9 +116,9 @@
         },
         {
           "span": "probably",
-          "type": "reduction",
+          "type": "elision",
           "ipa": "/ˈprɑbli/",
-          "noteJa": "probably が /ˈprɑbəbli/ から /ˈprɑbli/ に縮まり、「プロバブリー」ではなく「プラブリ」のように聞こえます。"
+          "noteJa": "probably の真ん中の音節が抜けて /ˈprɑbəbli/ から /ˈprɑbli/ に短くなり、「プロバブリー」ではなく「プラブリ」のように聞こえます。"
         }
       ]
     },
@@ -142,11 +143,10 @@
     {
       "index": 7,
       "speaker": "narrator",
-      "text": "While I waited, I set the table. My father came into the kitchen and asked, what are you making?",
+      "text": "My father came into the kitchen and asked, \"What are you making?\"",
       "chunks": [
-        "While I waited, I set the table.",
         "My father came into the kitchen and asked,",
-        "what are you making?"
+        "\"What are you making?\""
       ],
       "translationJa": "待っている間にテーブルをセットしました。父が台所に入ってきて、何を作っているのかと聞きました。",
       "linking": [
@@ -157,10 +157,10 @@
           "noteJa": "came の語尾の /m/ が次の into の母音につながって、「ケイム イントゥ」ではなく「ケイミントゥ」のように一息で聞こえます。"
         },
         {
-          "span": "what are you",
+          "span": "\"What are you",
           "type": "reduction",
-          "ipa": "/wʌɾərjə/",
-          "noteJa": "what are you が /wʌt ɑr ju/ から /wʌɾərjə/ に縮まり、「ホワット アー ユー」ではなく「ワダヤ」のように聞こえます。"
+          "ipa": "/wʌɾəjə/",
+          "noteJa": "What are you が /wʌt ɑr ju/ から /wʌɾəjə/ に縮まり、「ホワット アー ユー」ではなく「ワダヤ」のように聞こえます。"
         }
       ]
     },
@@ -211,7 +211,7 @@
         "My family said it tasted great,",
         "and my father asked for more."
       ],
-      "translationJa": "7 時を少し過ぎて全部できあがりました。家族はおいしいと言ってくれて、父はおかわりを求めました。",
+      "translationJa": "7 時を少し過ぎて全部できあがりました。家族はおいしいと言ってくれて、父はおかわりをしてくれました。",
       "linking": [
         {
           "span": "for more.",
@@ -242,7 +242,7 @@
           "span": "pretty",
           "type": "flapping",
           "ipa": "/ˈprɪɾi/",
-          "noteJa": "pretty の /t/ の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「プリティ」ではなく「プリリ」のように聞こえます。"
+          "noteJa": "pretty の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「プリティ」ではなく「プリリ」のように聞こえます。"
         }
       ]
     },

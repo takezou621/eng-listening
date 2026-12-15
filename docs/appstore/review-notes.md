@@ -52,6 +52,6 @@ New in versions 1.26-1.33: 32 additional pre-generated AI lessons (total 53) wer
 
 New in version 1.35: the App Store description and promotional text (Japanese) were updated to match the current content (53 lessons, 8 types of sound changes). No change to the app's features, lessons, permissions, billing, or analytics.
 
-New in version 1.36: four additional pre-generated AI lessons (total 57) expand practice for flapping and reduction on iPhone and Apple Watch. The Japanese description was updated to match (57 lessons, 824 annotations). No changes to permissions, billing, or analytics.
+New in version 1.36: four additional pre-generated AI lessons (total 57) expand practice for flapping and reduction on iPhone and Apple Watch. The Japanese description and promotional text were updated to match (57 lessons, 823 annotations). No changes to permissions, billing, or analytics.
 
 ---

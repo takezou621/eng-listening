@@ -12,19 +12,19 @@
     {
       "index": 1,
       "speaker": "male",
-      "text": "Good morning! Are you looking for anything today, or are you just browsing?",
+      "text": "Good morning! Are you looking for a better pair today, or are you just browsing?",
       "chunks": [
         "Good morning!",
-        "Are you looking for anything today,",
+        "Are you looking for a better pair today,",
         "or are you just browsing?"
       ],
-      "translationJa": "おはようございます！今日は何かお探しですか、それともただ見ているだけですか。",
+      "translationJa": "おはようございます！今日はもっといい靴をお探しですか、それともただ見ているだけですか。",
       "linking": [
         {
-          "span": "today,",
+          "span": "a better",
           "type": "flapping",
-          "ipa": "/təˈɾeɪ/",
-          "noteJa": "today の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「トゥデイ」ではなく「トゥレイ」のように聞こえます。"
+          "ipa": "/ə ˈbɛɾər/",
+          "noteJa": "better の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ベター」ではなく「ベラー」のように聞こえます。"
         }
       ]
     },
@@ -43,33 +43,27 @@
           "span": "got a",
           "type": "flapping",
           "ipa": "/ˈɡɑɾə/",
-          "noteJa": "got a の /t/ の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ガット ア」ではなく「ガラ」のように聞こえます。"
+          "noteJa": "got a の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ガット ア」ではなく「ガラ」のように聞こえます。"
         }
       ]
     },
     {
       "index": 3,
       "speaker": "male",
-      "text": "Oh, that sounds painful. What a week! Let's find a pair with a little more room in the toe.",
+      "text": "Oh, that sounds painful. What a run! Let's find a pair with more room around the heel.",
       "chunks": [
         "Oh, that sounds painful.",
-        "What a week!",
+        "What a run!",
         "Let's find a pair",
-        "with a little more room in the toe."
+        "with more room around the heel."
       ],
-      "translationJa": "それは痛かったですね。大変でしたね。つま先の部分がもう少し余裕のあるものを探しましょう。",
+      "translationJa": "それは痛かったですね。ひどいランニングでしたね。かかと周りにゆとりのあるものを探しましょう。",
       "linking": [
         {
           "span": "What a",
           "type": "flapping",
           "ipa": "/wʌɾə/",
-          "noteJa": "What a の /t/ の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ホワット ア」ではなく「ワラ」のように聞こえます。"
-        },
-        {
-          "span": "a little",
-          "type": "flapping",
-          "ipa": "/ə ˈlɪɾəl/",
-          "noteJa": "little の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「リトル」ではなく「リル」のように聞こえます。"
+          "noteJa": "What a の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ホワット ア」ではなく「ワラ」のように聞こえます。"
         }
       ]
     },
@@ -139,7 +133,7 @@
           "span": "What about",
           "type": "flapping",
           "ipa": "/wʌɾəˈbaʊt/",
-          "noteJa": "What about の /t/ の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ホワット アバウト」ではなく「ワラバウト」のように聞こえます。"
+          "noteJa": "What about の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ホワット アバウト」ではなく「ワラバウト」のように聞こえます。"
         }
       ]
     },
@@ -228,19 +222,19 @@
           "span": "at all!",
           "type": "flapping",
           "ipa": "/əˈɾɔl/",
-          "noteJa": "at all の /t/ の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「アット オール」ではなく「ァロール」のように聞こえます。"
+          "noteJa": "at all の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「アット オール」ではなく「ァロール」のように聞こえます。"
         }
       ]
     },
     {
       "index": 11,
       "speaker": "male",
-      "text": "Great. I will put these in a box for you right away, so you can carry them easily. Do you want to wear them out today, or will you carry the box instead?",
+      "text": "Got it. I will put these in a box for you right away, so you can carry them easily. Do you want to wear them out, or will you carry the box instead?",
       "chunks": [
-        "Great.",
+        "Got it.",
         "I will put these in a box for you right away,",
         "so you can carry them easily.",
-        "Do you want to wear them out today,",
+        "Do you want to wear them out,",
         "or will you carry the box instead?"
       ],
       "translationJa": "かしこまりました。持ち帰りやすいように、こちらはすぐ箱にお入れしますね。今日は履いて帰りますか、それとも箱に入れてお持ち帰りですか？",
@@ -252,10 +246,10 @@
           "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
         },
         {
-          "span": "today,",
+          "span": "Got it.",
           "type": "flapping",
-          "ipa": "/təˈɾeɪ/",
-          "noteJa": "today の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「トゥデイ」ではなく「トゥレイ」のように聞こえます。"
+          "ipa": "/ˈɡɑɾɪt/",
+          "noteJa": "Got の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ゴット イット」ではなく「ガリット」のように聞こえます。"
         }
       ]
     }

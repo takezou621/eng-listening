@@ -130,7 +130,7 @@ export const LESSON_CATALOG: CatalogEntry[] = [
   { id: 'my-first-solo-trip', title: 'My First Trip Alone', titleJa: 'はじめての一人旅', type: 'monologue', level: 'intermediate' },
   { id: 'volunteering-at-an-animal-shelter', title: 'Volunteering at an Animal Shelter', titleJa: '動物保護施設でボランティア', type: 'monologue', level: 'intermediate' },
   { id: 'trying-on-running-shoes', title: 'Trying On Running Shoes', titleJa: '靴屋でランニングシューズを試着する', type: 'conversation', level: 'beginner' },
-  { id: 'my-first-ski-lesson', title: 'My First Ski Lesson', titleJa: 'はじめてのスキー レッスン', type: 'monologue', level: 'intermediate' },
+  { id: 'my-first-ski-lesson', title: 'My First Ski Lesson', titleJa: 'はじめてのスキーレッスン', type: 'monologue', level: 'intermediate' },
   { id: 'renting-a-car', title: 'Renting a Car', titleJa: 'レンタカーを借りる', type: 'conversation', level: 'intermediate' },
   { id: 'cooking-dinner-for-my-family', title: 'Cooking Dinner for My Family', titleJa: '家族のために夕飯を作る', type: 'monologue', level: 'beginner' },
 ];
