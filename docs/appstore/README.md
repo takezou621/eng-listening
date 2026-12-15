@@ -108,7 +108,7 @@ PYTHONPATH=~/dev/asc-submit python3 -m asc_submit run 6837503600 --spec dist/app
 - **リリース方式**: spec は `releaseType: AFTER_APPROVAL` (審査通過後に自動公開)。
   MANUAL に戻すときは ASC 側で直接 PATCH する
 - **アプリ名・プロモーションテキスト**: spec に含めないため asc-submit は触らない。
-  変更時は ASC 画面または ASC API (`appStoreVersionLocalizations`) で手動反映する (現行名「ミミトレ - 英語の音が見える」)
+  変更時は ASC 画面または ASC API (アプリ名は `appInfoLocalizations`、プロモーションテキストは `appStoreVersionLocalizations`) で手動反映する (現行名「ミミトレ - 英語の音が見える」)
 - **提出時のサブスクリプション提出アイテム (v1.0 実測)**: 審査提出アイテムには
   サブスクリプション本体ではなく **subscriptionVersion**、グループは
   **subscriptionGroupVersion** を含める (本体 ID で POST すると 409 unknown
