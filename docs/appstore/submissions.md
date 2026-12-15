@@ -47,6 +47,17 @@
 - **Light/Dark (W7)・iPhone Duo・W8**: UI レイアウト・テーマ配色・画面構成・文言・設問の変更は無し (コード変更は計測パラメータとルートのクエリのみ)。本版では新規の撮影は行わず前版までの確認を踏襲した。**ゲート逸脱の記録: `docs/ui-design-rules.md` の W7 は提出前に全画面を両モードで撮影することを要求しており、本版は撮影をしていないため提出前ゲートとしては未達である** (v1.26〜v1.33 と同じ扱い、本セッションの判断)。オーナーが撮影を必要と判断した場合は提出後に補う。
 - **App Privacy・課金・法務申告**: 変更なし。新パラメータは既存の GA4 (Firebase Analytics) イベントに付くもので、新規の個人情報収集・外部送信先の追加は無い。
 
+### 承認・公開 (2026-12-15 14:22 JST 公開 / 2026-12-15 15:39 JST 監督側公開確認・15:49 JST v1.35 セッション記録)
+
+| 項目 | 値 | 取得元・時刻 |
+|---|---|---|
+| 公開日時 | **2026-12-15T05:22:08Z (= 2026-12-15 14:22:08 JST)** / version 1.34 | iTunes Lookup (`id=6837503600&country=jp`、キャッシュバスター付き、`currentVersionReleaseDate`)。監督側の 15:39 JST 定期チェックで App Store ページに version 1.34 を実物確認、v1.35 セッションが 15:49 JST に再確認 (jp = 1.34) |
+| reviewSubmission | `ff8042fd-a2ae-4eaf-aeb4-b03b830b6c31` (IOS)、submittedDate `2026-12-14T20:26:23.168Z` (= `2026-12-15 05:26:23.168 JST`)、state = **COMPLETE**、item 1 件 = **APPROVED** | ASC API (`reviewSubmissions?filter[app]=6837503600` + `include=items`) / 2026-12-15 15:49 JST |
+| ASC 版状態 | **v1.34 = READY_FOR_SALE** (version `095ed411-ae42-4908-9290-bac5b4eedf99`、createdDate `2026-12-14T12:25:52-08:00` = `2026-12-15 05:25:52 JST`、`releaseType = AFTER_APPROVAL`) / `appStoreState = READY_FOR_SALE` / `appVersionState = READY_FOR_DISTRIBUTION` | ASC API (`apps/6837503600/appStoreVersions?filter[versionString]=1.34`) / 2026-12-15 15:49 JST |
+| build | **46** (id `edba4c73-cab8-4296-a7c6-ffac0ce01318`、`processingState = VALID`、`usesNonExemptEncryption = false`、uploadedDate `2026-12-14T12:20:15-08:00` = `2026-12-15 05:20:15 JST`)。ASC の最大 build = 46 (`sort=-uploadedDate` の先頭が 46、`filter[version]=47` は 0 件) → 次は **build 47** | ASC API (`builds?filter[app]=6837503600`) / 2026-12-15 15:49 JST |
+| 申請記録 PR | **PR #201 マージ済み** (`8110aee`、`docs(appstore): v1.34 (build 46) 申請記録を追記`)。版上げ PR #200 マージ済み (`12adb5d`) | `git log origin/main` / 2026-12-15 15:44 JST |
+| 所要 | 提出 `2026-12-15 05:26:23 JST` (`submittedDate`) → 公開 `2026-12-15 14:22:08 JST` = **約 8 時間 56 分** (前版 v1.33 は約 9 時間 35 分) | `submittedDate` (ASC API) と公開日時 (Lookup) から算出 |
+
 ## v1.33 (build 45) — 2026-12-14 (希少音変化レッスン拡充・第 11 波 #104 assimilation 焦点化補強 + intrusion 補強 + v1.32 承認記録)
 
 - セッション開始: 2026-12-14 14:13:12 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 2026-12-14 18:08:49 JST** (submit 完了 18:08:41、`submittedDate = 2026-12-14T09:08:39.373Z` = `2026-12-14 18:08:39.373 JST`)

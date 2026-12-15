@@ -8,9 +8,10 @@
 
 Mimitore is an English listening practice app for Japanese speakers. Short
 (3-minute) lessons train learners to hear natural sound changes in spoken
-English (linking, reduction, flapping) with karaoke-style word highlighting.
+English (linking, reduction, flapping, assimilation, palatalization, elision,
+intrusion, and weak forms) with karaoke-style word highlighting.
 
-- No account or sign-in is required. All 21 lessons are free, with no limit on
+- No account or sign-in is required. All 53 lessons are free, with no limit on
   the number of lessons per day.
 - The premium subscription unlocks only the detailed weakness analysis on the
   Progress tab. Billing goes through Apple in-app purchases managed with
@@ -44,4 +45,11 @@ New in version 1.7: on-device resume prompt ("文 N から再開" / "先頭か�
 New in version 1.22: three new pre-generated AI lessons (total 18) expand practice for assimilation, intrusion, and weak forms on iPhone and Apple Watch. All lessons remain free, with no changes to permissions, billing, or analytics.
 
 New in version 1.23: three new pre-generated AI lessons (total 21) expand practice for elision, reduction, and palatalization on iPhone and Apple Watch. All lessons remain free, with no changes to permissions, billing, or analytics.
+
+New in version 1.25: an optional daily study reminder scheduled with local notifications on the device (no push server). Notification permission is requested only after an in-app explanation when the user opts in (no new Info.plist usage descriptions). Reminder usage events use existing Firebase Analytics with no changes to billing or App Privacy data categories.
+
+New in versions 1.26-1.33: 32 additional pre-generated AI lessons (total 53) were added on iPhone and Apple Watch. All lessons remain free, with no changes to permissions, billing, or analytics.
+
+New in version 1.35: the App Store description and promotional text (Japanese) were updated to match the current content (53 lessons, 8 types of sound changes). No change to the app's features, lessons, permissions, billing, or analytics.
+
 ---
