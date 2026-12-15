@@ -18,7 +18,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-15T20:05:11Z",
+ "generatedAtUtc": "2026-12-15T20:13:45Z",
  "sentences": [
   {
    "index": 0,
@@ -261,7 +261,7 @@
    "startSec": 11.325,
    "endSec": 15.814,
    "text": "Sure. We have a few compact cars left. Have you rented from us before?",
-   "translationJa": "かしこまりました。コンパクトカーが数台残っています。以前当社をご利用されたことはありますか？",
+   "translationJa": "かしこまりました。コンパクトカーが数台残っています。以前当社をご利用になったことはありますか？",
    "chunks": [
     {
      "text": "Sure.",
@@ -353,10 +353,10 @@
    ],
    "linking": [
     {
-     "span": "before?",
+     "span": "from us",
      "type": "weak-form",
-     "ipa": "/bər/",
-     "noteJa": "before が疑問文の末尾で弱形になって /bɪˈfɔr/ から /bər/ に弱り、「ビフォー」ではなく「バー」のように軽く聞こえます。"
+     "ipa": "/frəm ʌs/",
+     "noteJa": "from が弱形になって /frɑm/ から /frəm/ に弱り、「フロム アス」ではなく「フラム アス」のように軽く聞こえます。"
     }
    ]
   },
@@ -1022,7 +1022,7 @@
    "startSec": 47.176,
    "endSec": 53.228,
    "text": "One more thing. Insurance is sort of expensive here, but it covers scratches and small dents.",
-   "translationJa": "もう一点あります。保険はここではやや高めですが、傷や小さなくぼみをカバーします。",
+   "translationJa": "もう一点あります。保険はここではやや高めですが、傷や小さなへこみをカバーします。",
    "chunks": [
     {
      "text": "One more thing.",

@@ -6,7 +6,7 @@
  "level": "beginner",
  "category": "family-dinner",
  "audio": "audio.m4a",
- "durationSec": 83.352,
+ "durationSec": 85.554,
  "speakerNames": {
   "narrator": "Narrator"
  },
@@ -17,7 +17,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-15T20:04:36Z",
+ "generatedAtUtc": "2026-12-15T20:14:23Z",
  "sentences": [
   {
    "index": 0,
@@ -330,8 +330,8 @@
     {
      "span": "had to",
      "type": "reduction",
-     "ipa": "/ˈhæɾə/",
-     "noteJa": "had to が /hæd tu/ から /ˈhæɾə/ に縮まり、「ハッド トゥ」ではなく「ハラ」のように聞こえます。"
+     "ipa": "/ˈhætə/",
+     "noteJa": "had to が /hæd tu/ から /ˈhætə/ に縮まり、「ハッド トゥ」ではなく「ハタ」のように聞こえます。"
     }
    ]
   },
@@ -341,7 +341,7 @@
    "startSec": 15.706,
    "endSec": 20.399,
    "text": "The store was kind of crowded, and it took me twenty minutes to find the rest.",
-   "translationJa": "店はやや混んでいて、残りの材料を全部見つけるのに 20 分ほどかかりました。",
+   "translationJa": "店はやや混んでいて、残りを見つけるのに 20 分かかりました。",
    "chunks": [
     {
      "text": "The store was kind of crowded,",
@@ -886,81 +886,121 @@
    "index": 6,
    "speaker": "narrator",
    "startSec": 43.564,
-   "endSec": 47.506,
-   "text": "My father came into the kitchen and asked, \"What are you making?\"",
-   "translationJa": "待っている間にテーブルをセットしました。父が台所に入ってきて、何を作っているのかと聞きました。",
+   "endSec": 49.707,
+   "text": "While I waited, I set the table. My father came into the kitchen and asked, \"What are you making?\"",
+   "translationJa": "父が台所に入ってきて、「何を作っているの？」と聞きました。",
    "chunks": [
     {
-     "text": "My father came into the kitchen and asked,",
+     "text": "While I waited, I set the table.",
      "startSec": 43.564,
-     "endSec": 45.584
+     "endSec": 45.264
+    },
+    {
+     "text": "My father came into the kitchen and asked,",
+     "startSec": 45.744,
+     "endSec": 47.764
     },
     {
      "text": "\"What are you making?\"",
-     "startSec": 45.884,
-     "endSec": 46.584
+     "startSec": 48.124,
+     "endSec": 48.764
     }
    ],
    "words": [
     {
-     "text": "My",
+     "text": "While",
      "startSec": 43.564,
-     "endSec": 43.664
+     "endSec": 43.704
     },
     {
-     "text": "father",
-     "startSec": 43.664,
-     "endSec": 44.044
+     "text": "I",
+     "startSec": 43.704,
+     "endSec": 43.864
     },
     {
-     "text": "came",
-     "startSec": 44.044,
-     "endSec": 44.304
+     "text": "waited,",
+     "startSec": 43.864,
+     "endSec": 44.204
     },
     {
-     "text": "into",
-     "startSec": 44.304,
-     "endSec": 44.524
+     "text": "I",
+     "startSec": 44.204,
+     "endSec": 44.564
+    },
+    {
+     "text": "set",
+     "startSec": 44.564,
+     "endSec": 44.764
     },
     {
      "text": "the",
-     "startSec": 44.524,
-     "endSec": 44.684
+     "startSec": 44.764,
+     "endSec": 44.944
+    },
+    {
+     "text": "table.",
+     "startSec": 44.944,
+     "endSec": 45.264
+    },
+    {
+     "text": "My",
+     "startSec": 45.744,
+     "endSec": 45.864
+    },
+    {
+     "text": "father",
+     "startSec": 45.864,
+     "endSec": 46.224
+    },
+    {
+     "text": "came",
+     "startSec": 46.224,
+     "endSec": 46.504
+    },
+    {
+     "text": "into",
+     "startSec": 46.504,
+     "endSec": 46.724
+    },
+    {
+     "text": "the",
+     "startSec": 46.724,
+     "endSec": 46.884
     },
     {
      "text": "kitchen",
-     "startSec": 44.684,
-     "endSec": 44.904
+     "startSec": 46.884,
+     "endSec": 47.084
     },
     {
      "text": "and",
-     "startSec": 44.904,
-     "endSec": 45.224
+     "startSec": 47.084,
+     "endSec": 47.424
     },
     {
      "text": "asked,",
-     "startSec": 45.224,
-     "endSec": 45.584
+     "startSec": 47.424,
+     "endSec": 47.764
     },
     {
      "text": "\"What",
-     "startSec": 45.884,
-     "endSec": 46.084
+     "startSec": 48.124,
+     "endSec": 48.264
     },
     {
      "text": "are",
-     "startSec": 46.084,
-     "endSec": 46.184
+     "startSec": 48.264,
+     "endSec": 48.384
     },
     {
      "text": "you",
-     "startSec": 46.184,
-     "endSec": 46.304
+     "startSec": 48.384,
+     "endSec": 48.504
     },
     {
      "text": "making?\"",
-     "startSec": 46.304,
-     "endSec": 46.584
+     "startSec": 48.504,
+     "endSec": 48.764
     }
    ],
    "linking": [
@@ -981,112 +1021,112 @@
   {
    "index": 7,
    "speaker": "narrator",
-   "startSec": 48.006,
-   "endSec": 53.955,
+   "startSec": 50.207,
+   "endSec": 56.156,
    "text": "He said it smelled great. That made me feel better, and I sort of relaxed after that.",
    "translationJa": "父はいい匂いだと言いました。それで少し安心して、気持ちがいくぶん楽になりました。",
    "chunks": [
     {
      "text": "He said it smelled great.",
-     "startSec": 48.006,
-     "endSec": 49.306
+     "startSec": 50.207,
+     "endSec": 51.507
     },
     {
      "text": "That made me feel better,",
-     "startSec": 49.306,
-     "endSec": 51.086
+     "startSec": 51.507,
+     "endSec": 53.287
     },
     {
      "text": "and I sort of relaxed after that.",
-     "startSec": 51.086,
-     "endSec": 53.166
+     "startSec": 53.287,
+     "endSec": 55.367
     }
    ],
    "words": [
     {
      "text": "He",
-     "startSec": 48.006,
-     "endSec": 48.126
+     "startSec": 50.207,
+     "endSec": 50.327
     },
     {
      "text": "said",
-     "startSec": 48.126,
-     "endSec": 48.366
+     "startSec": 50.327,
+     "endSec": 50.567
     },
     {
      "text": "it",
-     "startSec": 48.366,
-     "endSec": 48.546
+     "startSec": 50.567,
+     "endSec": 50.747
     },
     {
      "text": "smelled",
-     "startSec": 48.546,
-     "endSec": 48.766
+     "startSec": 50.747,
+     "endSec": 50.967
     },
     {
      "text": "great.",
-     "startSec": 48.766,
-     "endSec": 49.306
+     "startSec": 50.967,
+     "endSec": 51.507
     },
     {
      "text": "That",
-     "startSec": 49.306,
-     "endSec": 50.046
+     "startSec": 51.507,
+     "endSec": 52.247
     },
     {
      "text": "made",
-     "startSec": 50.046,
-     "endSec": 50.266
+     "startSec": 52.247,
+     "endSec": 52.467
     },
     {
      "text": "me",
-     "startSec": 50.266,
-     "endSec": 50.466
+     "startSec": 52.467,
+     "endSec": 52.667
     },
     {
      "text": "feel",
-     "startSec": 50.466,
-     "endSec": 50.706
+     "startSec": 52.667,
+     "endSec": 52.907
     },
     {
      "text": "better,",
-     "startSec": 50.706,
-     "endSec": 51.086
+     "startSec": 52.907,
+     "endSec": 53.287
     },
     {
      "text": "and",
-     "startSec": 51.086,
-     "endSec": 51.446
+     "startSec": 53.287,
+     "endSec": 53.647
     },
     {
      "text": "I",
-     "startSec": 51.446,
-     "endSec": 51.566
+     "startSec": 53.647,
+     "endSec": 53.767
     },
     {
      "text": "sort",
-     "startSec": 51.566,
-     "endSec": 51.826
+     "startSec": 53.767,
+     "endSec": 54.027
     },
     {
      "text": "of",
-     "startSec": 51.826,
-     "endSec": 51.986
+     "startSec": 54.027,
+     "endSec": 54.187
     },
     {
      "text": "relaxed",
-     "startSec": 51.986,
-     "endSec": 52.346
+     "startSec": 54.187,
+     "endSec": 54.547
     },
     {
      "text": "after",
-     "startSec": 52.346,
-     "endSec": 52.726
+     "startSec": 54.547,
+     "endSec": 54.927
     },
     {
      "text": "that.",
-     "startSec": 52.726,
-     "endSec": 53.166
+     "startSec": 54.927,
+     "endSec": 55.367
     }
    ],
    "linking": [
@@ -1101,122 +1141,122 @@
   {
    "index": 8,
    "speaker": "narrator",
-   "startSec": 54.455,
-   "endSec": 59.889,
+   "startSec": 56.656,
+   "endSec": 62.09,
    "text": "When my sister got home, I was running out of time, so I asked her to make a salad.",
    "translationJa": "妹が帰ってきたとき、時間がなくなっていたので、サラダを作ってほしいと頼みました。",
    "chunks": [
     {
      "text": "When my sister got home,",
-     "startSec": 54.455,
-     "endSec": 55.835
+     "startSec": 56.656,
+     "endSec": 58.036
     },
     {
      "text": "I was running out of time,",
-     "startSec": 56.035,
-     "endSec": 57.235
+     "startSec": 58.236,
+     "endSec": 59.436
     },
     {
      "text": "so I asked her to make a salad.",
-     "startSec": 57.535,
-     "endSec": 59.055
+     "startSec": 59.736,
+     "endSec": 61.256
     }
    ],
    "words": [
     {
      "text": "When",
-     "startSec": 54.455,
-     "endSec": 54.595
+     "startSec": 56.656,
+     "endSec": 56.796
     },
     {
      "text": "my",
-     "startSec": 54.595,
-     "endSec": 54.735
+     "startSec": 56.796,
+     "endSec": 56.936
     },
     {
      "text": "sister",
-     "startSec": 54.735,
-     "endSec": 55.095
+     "startSec": 56.936,
+     "endSec": 57.296
     },
     {
      "text": "got",
-     "startSec": 55.095,
-     "endSec": 55.375
+     "startSec": 57.296,
+     "endSec": 57.576
     },
     {
      "text": "home,",
-     "startSec": 55.375,
-     "endSec": 55.835
+     "startSec": 57.576,
+     "endSec": 58.036
     },
     {
      "text": "I",
-     "startSec": 56.035,
-     "endSec": 56.155
+     "startSec": 58.236,
+     "endSec": 58.356
     },
     {
      "text": "was",
-     "startSec": 56.155,
-     "endSec": 56.295
+     "startSec": 58.356,
+     "endSec": 58.496
     },
     {
      "text": "running",
-     "startSec": 56.295,
-     "endSec": 56.515
+     "startSec": 58.496,
+     "endSec": 58.716
     },
     {
      "text": "out",
-     "startSec": 56.515,
-     "endSec": 56.775
+     "startSec": 58.716,
+     "endSec": 58.976
     },
     {
      "text": "of",
-     "startSec": 56.775,
-     "endSec": 56.875
+     "startSec": 58.976,
+     "endSec": 59.076
     },
     {
      "text": "time,",
-     "startSec": 56.875,
-     "endSec": 57.235
+     "startSec": 59.076,
+     "endSec": 59.436
     },
     {
      "text": "so",
-     "startSec": 57.535,
-     "endSec": 57.675
+     "startSec": 59.736,
+     "endSec": 59.876
     },
     {
      "text": "I",
-     "startSec": 57.675,
-     "endSec": 57.815
+     "startSec": 59.876,
+     "endSec": 60.016
     },
     {
      "text": "asked",
-     "startSec": 57.815,
-     "endSec": 58.115
+     "startSec": 60.016,
+     "endSec": 60.316
     },
     {
      "text": "her",
-     "startSec": 58.115,
-     "endSec": 58.295
+     "startSec": 60.316,
+     "endSec": 60.496
     },
     {
      "text": "to",
-     "startSec": 58.295,
-     "endSec": 58.455
+     "startSec": 60.496,
+     "endSec": 60.656
     },
     {
      "text": "make",
-     "startSec": 58.455,
-     "endSec": 58.615
+     "startSec": 60.656,
+     "endSec": 60.816
     },
     {
      "text": "a",
-     "startSec": 58.615,
-     "endSec": 58.735
+     "startSec": 60.816,
+     "endSec": 60.936
     },
     {
      "text": "salad.",
-     "startSec": 58.735,
-     "endSec": 59.055
+     "startSec": 60.936,
+     "endSec": 61.256
     }
    ],
    "linking": [
@@ -1231,122 +1271,122 @@
   {
    "index": 9,
    "speaker": "narrator",
-   "startSec": 60.389,
-   "endSec": 67.159,
+   "startSec": 62.59,
+   "endSec": 69.36,
    "text": "Everything was ready a little after seven. My family said it tasted great, and my father asked for more.",
    "translationJa": "7 時を少し過ぎて全部できあがりました。家族はおいしいと言ってくれて、父はおかわりをしてくれました。",
    "chunks": [
     {
      "text": "Everything was ready a little after seven.",
-     "startSec": 60.389,
-     "endSec": 62.369
+     "startSec": 62.59,
+     "endSec": 64.57
     },
     {
      "text": "My family said it tasted great,",
-     "startSec": 62.769,
-     "endSec": 64.609
+     "startSec": 64.97,
+     "endSec": 66.81
     },
     {
      "text": "and my father asked for more.",
-     "startSec": 64.909,
-     "endSec": 66.289
+     "startSec": 67.11,
+     "endSec": 68.49
     }
    ],
    "words": [
     {
      "text": "Everything",
-     "startSec": 60.389,
-     "endSec": 60.709
+     "startSec": 62.59,
+     "endSec": 62.91
     },
     {
      "text": "was",
-     "startSec": 60.709,
-     "endSec": 60.969
+     "startSec": 62.91,
+     "endSec": 63.17
     },
     {
      "text": "ready",
-     "startSec": 60.969,
-     "endSec": 61.249
+     "startSec": 63.17,
+     "endSec": 63.45
     },
     {
      "text": "a",
-     "startSec": 61.249,
-     "endSec": 61.489
+     "startSec": 63.45,
+     "endSec": 63.69
     },
     {
      "text": "little",
-     "startSec": 61.489,
-     "endSec": 61.669
+     "startSec": 63.69,
+     "endSec": 63.87
     },
     {
      "text": "after",
-     "startSec": 61.669,
-     "endSec": 62.009
+     "startSec": 63.87,
+     "endSec": 64.21
     },
     {
      "text": "seven.",
-     "startSec": 62.009,
-     "endSec": 62.369
+     "startSec": 64.21,
+     "endSec": 64.57
     },
     {
      "text": "My",
-     "startSec": 62.769,
-     "endSec": 62.969
+     "startSec": 64.97,
+     "endSec": 65.17
     },
     {
      "text": "family",
-     "startSec": 62.969,
-     "endSec": 63.289
+     "startSec": 65.17,
+     "endSec": 65.49
     },
     {
      "text": "said",
-     "startSec": 63.289,
-     "endSec": 63.689
+     "startSec": 65.49,
+     "endSec": 65.89
     },
     {
      "text": "it",
-     "startSec": 63.689,
-     "endSec": 63.849
+     "startSec": 65.89,
+     "endSec": 66.05
     },
     {
      "text": "tasted",
-     "startSec": 63.849,
-     "endSec": 64.069
+     "startSec": 66.05,
+     "endSec": 66.27
     },
     {
      "text": "great,",
-     "startSec": 64.069,
-     "endSec": 64.609
+     "startSec": 66.27,
+     "endSec": 66.81
     },
     {
      "text": "and",
-     "startSec": 64.909,
-     "endSec": 65.009
+     "startSec": 67.11,
+     "endSec": 67.21
     },
     {
      "text": "my",
-     "startSec": 65.009,
-     "endSec": 65.129
+     "startSec": 67.21,
+     "endSec": 67.33
     },
     {
      "text": "father",
-     "startSec": 65.129,
-     "endSec": 65.469
+     "startSec": 67.33,
+     "endSec": 67.67
     },
     {
      "text": "asked",
-     "startSec": 65.469,
-     "endSec": 65.749
+     "startSec": 67.67,
+     "endSec": 67.95
     },
     {
      "text": "for",
-     "startSec": 65.749,
-     "endSec": 66.049
+     "startSec": 67.95,
+     "endSec": 68.25
     },
     {
      "text": "more.",
-     "startSec": 66.049,
-     "endSec": 66.289
+     "startSec": 68.25,
+     "endSec": 68.49
     }
    ],
    "linking": [
@@ -1361,122 +1401,122 @@
   {
    "index": 10,
    "speaker": "narrator",
-   "startSec": 67.659,
-   "endSec": 73.12,
+   "startSec": 69.86,
+   "endSec": 75.321,
    "text": "I have to say, cooking is harder than it looks, but I did pretty well for a first try.",
    "translationJa": "正直なところ、料理は見た目より難しいですが、初めてにしてはなかなかよくできました。",
    "chunks": [
     {
      "text": "I have to say,",
-     "startSec": 67.659,
-     "endSec": 68.339
+     "startSec": 69.86,
+     "endSec": 70.54
     },
     {
      "text": "cooking is harder than it looks,",
-     "startSec": 68.599,
-     "endSec": 69.979
+     "startSec": 70.8,
+     "endSec": 72.18
     },
     {
      "text": "but I did pretty well for a first try.",
-     "startSec": 70.339,
-     "endSec": 72.279
+     "startSec": 72.54,
+     "endSec": 74.48
     }
    ],
    "words": [
     {
      "text": "I",
-     "startSec": 67.659,
-     "endSec": 67.739
+     "startSec": 69.86,
+     "endSec": 69.94
     },
     {
      "text": "have",
-     "startSec": 67.739,
-     "endSec": 67.899
+     "startSec": 69.94,
+     "endSec": 70.1
     },
     {
      "text": "to",
-     "startSec": 67.899,
-     "endSec": 68.079
+     "startSec": 70.1,
+     "endSec": 70.28
     },
     {
      "text": "say,",
-     "startSec": 68.079,
-     "endSec": 68.339
+     "startSec": 70.28,
+     "endSec": 70.54
     },
     {
      "text": "cooking",
-     "startSec": 68.599,
-     "endSec": 68.799
+     "startSec": 70.8,
+     "endSec": 71.0
     },
     {
      "text": "is",
-     "startSec": 68.799,
-     "endSec": 69.099
+     "startSec": 71.0,
+     "endSec": 71.3
     },
     {
      "text": "harder",
-     "startSec": 69.099,
-     "endSec": 69.339
+     "startSec": 71.3,
+     "endSec": 71.54
     },
     {
      "text": "than",
-     "startSec": 69.339,
-     "endSec": 69.639
+     "startSec": 71.54,
+     "endSec": 71.84
     },
     {
      "text": "it",
-     "startSec": 69.639,
-     "endSec": 69.739
+     "startSec": 71.84,
+     "endSec": 71.94
     },
     {
      "text": "looks,",
-     "startSec": 69.739,
-     "endSec": 69.979
+     "startSec": 71.94,
+     "endSec": 72.18
     },
     {
      "text": "but",
-     "startSec": 70.339,
-     "endSec": 70.479
+     "startSec": 72.54,
+     "endSec": 72.68
     },
     {
      "text": "I",
-     "startSec": 70.479,
-     "endSec": 70.579
+     "startSec": 72.68,
+     "endSec": 72.78
     },
     {
      "text": "did",
-     "startSec": 70.579,
-     "endSec": 70.739
+     "startSec": 72.78,
+     "endSec": 72.94
     },
     {
      "text": "pretty",
-     "startSec": 70.739,
-     "endSec": 70.979
+     "startSec": 72.94,
+     "endSec": 73.18
     },
     {
      "text": "well",
-     "startSec": 70.979,
-     "endSec": 71.319
+     "startSec": 73.18,
+     "endSec": 73.52
     },
     {
      "text": "for",
-     "startSec": 71.319,
-     "endSec": 71.579
+     "startSec": 73.52,
+     "endSec": 73.78
     },
     {
      "text": "a",
-     "startSec": 71.579,
-     "endSec": 71.659
+     "startSec": 73.78,
+     "endSec": 73.86
     },
     {
      "text": "first",
-     "startSec": 71.659,
-     "endSec": 71.899
+     "startSec": 73.86,
+     "endSec": 74.1
     },
     {
      "text": "try.",
-     "startSec": 71.899,
-     "endSec": 72.279
+     "startSec": 74.1,
+     "endSec": 74.48
     }
    ],
    "linking": [
@@ -1497,207 +1537,207 @@
   {
    "index": 11,
    "speaker": "narrator",
-   "startSec": 73.62,
-   "endSec": 83.352,
+   "startSec": 75.821,
+   "endSec": 85.554,
    "text": "My mother told me something nice. She said I do not have to cook every week. Still, I am going to make it a habit. It was a lot of fun, for all of us.",
    "translationJa": "母はいいことを言ってくれました。毎週作らなくていい、と。それでも私は習慣にするつもりです。みんなでとても楽しかったのです。",
    "chunks": [
     {
      "text": "My mother told me something nice.",
-     "startSec": 73.62,
-     "endSec": 75.24
+     "startSec": 75.821,
+     "endSec": 77.441
     },
     {
      "text": "She said I do not have to cook every week.",
-     "startSec": 75.88,
-     "endSec": 77.9
+     "startSec": 78.081,
+     "endSec": 80.101
     },
     {
      "text": "Still, I am going to make it a habit.",
-     "startSec": 78.38,
-     "endSec": 80.34
+     "startSec": 80.581,
+     "endSec": 82.541
     },
     {
      "text": "It was a lot of fun, for all of us.",
-     "startSec": 80.78,
-     "endSec": 82.92
+     "startSec": 82.981,
+     "endSec": 85.121
     }
    ],
    "words": [
     {
      "text": "My",
-     "startSec": 73.62,
-     "endSec": 73.72
+     "startSec": 75.821,
+     "endSec": 75.921
     },
     {
      "text": "mother",
-     "startSec": 73.72,
-     "endSec": 74.06
+     "startSec": 75.921,
+     "endSec": 76.261
     },
     {
      "text": "told",
-     "startSec": 74.06,
-     "endSec": 74.3
+     "startSec": 76.261,
+     "endSec": 76.501
     },
     {
      "text": "me",
-     "startSec": 74.3,
-     "endSec": 74.54
+     "startSec": 76.501,
+     "endSec": 76.741
     },
     {
      "text": "something",
-     "startSec": 74.54,
-     "endSec": 74.82
+     "startSec": 76.741,
+     "endSec": 77.021
     },
     {
      "text": "nice.",
-     "startSec": 74.82,
-     "endSec": 75.24
+     "startSec": 77.021,
+     "endSec": 77.441
     },
     {
      "text": "She",
-     "startSec": 75.88,
-     "endSec": 76.02
+     "startSec": 78.081,
+     "endSec": 78.221
     },
     {
      "text": "said",
-     "startSec": 76.02,
-     "endSec": 76.26
+     "startSec": 78.221,
+     "endSec": 78.461
     },
     {
      "text": "I",
-     "startSec": 76.26,
-     "endSec": 76.44
+     "startSec": 78.461,
+     "endSec": 78.641
     },
     {
      "text": "do",
-     "startSec": 76.44,
-     "endSec": 76.58
+     "startSec": 78.641,
+     "endSec": 78.781
     },
     {
      "text": "not",
-     "startSec": 76.58,
-     "endSec": 76.76
+     "startSec": 78.781,
+     "endSec": 78.961
     },
     {
      "text": "have",
-     "startSec": 76.76,
-     "endSec": 76.98
+     "startSec": 78.961,
+     "endSec": 79.181
     },
     {
      "text": "to",
-     "startSec": 76.98,
-     "endSec": 77.1
+     "startSec": 79.181,
+     "endSec": 79.301
     },
     {
      "text": "cook",
-     "startSec": 77.1,
-     "endSec": 77.3
+     "startSec": 79.301,
+     "endSec": 79.501
     },
     {
      "text": "every",
-     "startSec": 77.3,
-     "endSec": 77.62
+     "startSec": 79.501,
+     "endSec": 79.821
     },
     {
      "text": "week.",
-     "startSec": 77.62,
-     "endSec": 77.9
+     "startSec": 79.821,
+     "endSec": 80.101
     },
     {
      "text": "Still,",
-     "startSec": 78.38,
-     "endSec": 78.68
+     "startSec": 80.581,
+     "endSec": 80.881
     },
     {
      "text": "I",
-     "startSec": 78.98,
-     "endSec": 79.1
+     "startSec": 81.181,
+     "endSec": 81.301
     },
     {
      "text": "am",
-     "startSec": 79.1,
-     "endSec": 79.22
+     "startSec": 81.301,
+     "endSec": 81.421
     },
     {
      "text": "going",
-     "startSec": 79.22,
-     "endSec": 79.42
+     "startSec": 81.421,
+     "endSec": 81.621
     },
     {
      "text": "to",
-     "startSec": 79.42,
-     "endSec": 79.58
+     "startSec": 81.621,
+     "endSec": 81.781
     },
     {
      "text": "make",
-     "startSec": 79.58,
-     "endSec": 79.76
+     "startSec": 81.781,
+     "endSec": 81.961
     },
     {
      "text": "it",
-     "startSec": 79.76,
-     "endSec": 79.92
+     "startSec": 81.961,
+     "endSec": 82.121
     },
     {
      "text": "a",
-     "startSec": 79.92,
-     "endSec": 79.98
+     "startSec": 82.121,
+     "endSec": 82.181
     },
     {
      "text": "habit.",
-     "startSec": 79.98,
-     "endSec": 80.34
+     "startSec": 82.181,
+     "endSec": 82.541
     },
     {
      "text": "It",
-     "startSec": 80.78,
-     "endSec": 80.9
+     "startSec": 82.981,
+     "endSec": 83.101
     },
     {
      "text": "was",
-     "startSec": 80.9,
-     "endSec": 81.04
+     "startSec": 83.101,
+     "endSec": 83.241
     },
     {
      "text": "a",
-     "startSec": 81.04,
-     "endSec": 81.2
+     "startSec": 83.241,
+     "endSec": 83.401
     },
     {
      "text": "lot",
-     "startSec": 81.2,
-     "endSec": 81.38
+     "startSec": 83.401,
+     "endSec": 83.581
     },
     {
      "text": "of",
-     "startSec": 81.38,
-     "endSec": 81.52
+     "startSec": 83.581,
+     "endSec": 83.721
     },
     {
      "text": "fun,",
-     "startSec": 81.52,
-     "endSec": 81.82
+     "startSec": 83.721,
+     "endSec": 84.021
     },
     {
      "text": "for",
-     "startSec": 81.92,
-     "endSec": 82.24
+     "startSec": 84.121,
+     "endSec": 84.441
     },
     {
      "text": "all",
-     "startSec": 82.24,
-     "endSec": 82.44
+     "startSec": 84.441,
+     "endSec": 84.641
     },
     {
      "text": "of",
-     "startSec": 82.44,
-     "endSec": 82.58
+     "startSec": 84.641,
+     "endSec": 84.781
     },
     {
      "text": "us.",
-     "startSec": 82.58,
-     "endSec": 82.92
+     "startSec": 84.781,
+     "endSec": 85.121
     }
    ],
    "linking": [

@@ -6,7 +6,7 @@
  "level": "beginner",
  "category": "shoe-store",
  "audio": "audio.m4a",
- "durationSec": 60.133,
+ "durationSec": 60.422,
  "speakerNames": {
   "female": "Lily",
   "male": "Ben"
@@ -18,7 +18,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-15T20:04:58Z",
+ "generatedAtUtc": "2026-12-15T20:13:24Z",
  "sentences": [
   {
    "index": 0,
@@ -123,9 +123,9 @@
    ],
    "linking": [
     {
-     "span": "a better",
+     "span": "better",
      "type": "flapping",
-     "ipa": "/ə ˈbɛɾər/",
+     "ipa": "/ˈbɛɾər/",
      "noteJa": "better の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ベター」ではなく「ベラー」のように聞こえます。"
     }
    ]
@@ -264,29 +264,29 @@
    "index": 2,
    "speaker": "male",
    "startSec": 10.569,
-   "endSec": 15.702,
-   "text": "Oh, that sounds painful. What a run! Let's find a pair with more room around the heel.",
-   "translationJa": "それは痛かったですね。ひどいランニングでしたね。かかと周りにゆとりのあるものを探しましょう。",
+   "endSec": 15.991,
+   "text": "Oh, that sounds painful. What a rough run! Let's find a pair with more room around the heel.",
+   "translationJa": "それは痛かったですね。ひどい走りでしたね。かかと周りにゆとりのあるものを探しましょう。",
    "chunks": [
     {
      "text": "Oh, that sounds painful.",
      "startSec": 10.569,
-     "endSec": 11.749
+     "endSec": 11.729
     },
     {
-     "text": "What a run!",
-     "startSec": 12.389,
-     "endSec": 12.809
+     "text": "What a rough run!",
+     "startSec": 12.409,
+     "endSec": 13.109
     },
     {
      "text": "Let's find a pair",
-     "startSec": 13.169,
-     "endSec": 13.909
+     "startSec": 13.469,
+     "endSec": 14.189
     },
     {
      "text": "with more room around the heel.",
-     "startSec": 13.909,
-     "endSec": 15.129
+     "startSec": 14.189,
+     "endSec": 15.449
     }
    ],
    "words": [
@@ -308,72 +308,77 @@
     {
      "text": "painful.",
      "startSec": 11.309,
-     "endSec": 11.749
+     "endSec": 11.729
     },
     {
      "text": "What",
-     "startSec": 12.389,
+     "startSec": 12.409,
      "endSec": 12.509
     },
     {
      "text": "a",
      "startSec": 12.509,
-     "endSec": 12.589
+     "endSec": 12.609
     },
     {
-     "text": "run!",
-     "startSec": 12.589,
+     "text": "rough",
+     "startSec": 12.609,
      "endSec": 12.809
     },
     {
+     "text": "run!",
+     "startSec": 12.809,
+     "endSec": 13.109
+    },
+    {
      "text": "Let's",
-     "startSec": 13.169,
-     "endSec": 13.389
+     "startSec": 13.469,
+     "endSec": 13.669
     },
     {
      "text": "find",
-     "startSec": 13.389,
-     "endSec": 13.549
+     "startSec": 13.669,
+     "endSec": 13.829
     },
     {
      "text": "a",
-     "startSec": 13.549,
-     "endSec": 13.689
+     "startSec": 13.829,
+     "endSec": 13.969
     },
     {
      "text": "pair",
-     "startSec": 13.689,
-     "endSec": 13.909
+     "startSec": 13.969,
+     "endSec": 14.189
     },
     {
      "text": "with",
-     "startSec": 13.909,
-     "endSec": 14.109
+     "startSec": 14.189,
+     "endSec": 14.389
     },
     {
      "text": "more",
-     "startSec": 14.109,
-     "endSec": 14.309
+     "startSec": 14.389,
+     "endSec": 14.589
     },
     {
      "text": "room",
-     "startSec": 14.309,
-     "endSec": 14.549
+     "startSec": 14.589,
+     "endSec": 14.849
     },
     {
      "text": "around",
-     "startSec": 14.549,
-     "endSec": 14.769
+     "startSec": 14.849,
+     "endSec": 15.069
     },
     {
      "text": "the",
-     "startSec": 14.769,
-     "endSec": 14.929
+     "startSec": 15.069,
+     "endSec": 15.229
     },
     {
      "text": "heel.",
-     "startSec": 14.929,
-     "endSec": 15.129
+     "startSec": 15.229,
+     "endSec": 15.449
     }
    ],
    "linking": [
@@ -388,97 +393,97 @@
   {
    "index": 3,
    "speaker": "female",
-   "startSec": 16.202,
-   "endSec": 20.435,
+   "startSec": 16.491,
+   "endSec": 20.723,
    "text": "That would be great. My friend says this brand is better for wide feet.",
    "translationJa": "それがいいですね。友達が、このブランドは幅広の足に合うと言っていました。",
    "chunks": [
     {
      "text": "That would be great.",
-     "startSec": 16.202,
-     "endSec": 17.022
+     "startSec": 16.491,
+     "endSec": 17.311
     },
     {
      "text": "My friend says this brand",
-     "startSec": 17.422,
-     "endSec": 18.622
+     "startSec": 17.711,
+     "endSec": 18.911
     },
     {
      "text": "is better for wide feet.",
-     "startSec": 18.622,
-     "endSec": 19.822
+     "startSec": 18.911,
+     "endSec": 20.111
     }
    ],
    "words": [
     {
      "text": "That",
-     "startSec": 16.202,
-     "endSec": 16.382
+     "startSec": 16.491,
+     "endSec": 16.671
     },
     {
      "text": "would",
-     "startSec": 16.382,
-     "endSec": 16.542
+     "startSec": 16.671,
+     "endSec": 16.831
     },
     {
      "text": "be",
-     "startSec": 16.542,
-     "endSec": 16.722
+     "startSec": 16.831,
+     "endSec": 17.011
     },
     {
      "text": "great.",
-     "startSec": 16.722,
-     "endSec": 17.022
+     "startSec": 17.011,
+     "endSec": 17.311
     },
     {
      "text": "My",
-     "startSec": 17.422,
-     "endSec": 17.582
+     "startSec": 17.711,
+     "endSec": 17.871
     },
     {
      "text": "friend",
-     "startSec": 17.582,
-     "endSec": 17.862
+     "startSec": 17.871,
+     "endSec": 18.151
     },
     {
      "text": "says",
-     "startSec": 17.862,
-     "endSec": 18.142
+     "startSec": 18.151,
+     "endSec": 18.431
     },
     {
      "text": "this",
-     "startSec": 18.142,
-     "endSec": 18.382
+     "startSec": 18.431,
+     "endSec": 18.671
     },
     {
      "text": "brand",
-     "startSec": 18.382,
-     "endSec": 18.622
+     "startSec": 18.671,
+     "endSec": 18.911
     },
     {
      "text": "is",
-     "startSec": 18.622,
-     "endSec": 18.862
+     "startSec": 18.911,
+     "endSec": 19.151
     },
     {
      "text": "better",
-     "startSec": 18.862,
-     "endSec": 19.122
+     "startSec": 19.151,
+     "endSec": 19.411
     },
     {
      "text": "for",
-     "startSec": 19.122,
-     "endSec": 19.322
+     "startSec": 19.411,
+     "endSec": 19.611
     },
     {
      "text": "wide",
-     "startSec": 19.322,
-     "endSec": 19.542
+     "startSec": 19.611,
+     "endSec": 19.831
     },
     {
      "text": "feet.",
-     "startSec": 19.542,
-     "endSec": 19.822
+     "startSec": 19.831,
+     "endSec": 20.111
     }
    ],
    "linking": [
@@ -499,223 +504,223 @@
   {
    "index": 4,
    "speaker": "male",
-   "startSec": 20.935,
-   "endSec": 25.761,
+   "startSec": 21.223,
+   "endSec": 26.05,
    "text": "It is. I wear them too, and my feet feel a lot better after a long run.",
    "translationJa": "その通りです。私も履いていますが、長く走ったあとも足がずいぶん楽ですよ。",
    "chunks": [
     {
      "text": "It is.",
-     "startSec": 20.935,
-     "endSec": 21.275
+     "startSec": 21.223,
+     "endSec": 21.563
     },
     {
      "text": "I wear them too,",
-     "startSec": 21.615,
-     "endSec": 22.395
+     "startSec": 21.903,
+     "endSec": 22.683
     },
     {
      "text": "and my feet feel a lot better",
-     "startSec": 22.395,
-     "endSec": 23.935
+     "startSec": 22.683,
+     "endSec": 24.223
     },
     {
      "text": "after a long run.",
-     "startSec": 23.935,
-     "endSec": 24.915
+     "startSec": 24.223,
+     "endSec": 25.203
     }
    ],
    "words": [
     {
      "text": "It",
-     "startSec": 20.935,
-     "endSec": 21.055
+     "startSec": 21.223,
+     "endSec": 21.343
     },
     {
      "text": "is.",
-     "startSec": 21.055,
-     "endSec": 21.275
+     "startSec": 21.343,
+     "endSec": 21.563
     },
     {
      "text": "I",
-     "startSec": 21.615,
-     "endSec": 21.775
+     "startSec": 21.903,
+     "endSec": 22.063
     },
     {
      "text": "wear",
-     "startSec": 21.775,
-     "endSec": 21.955
+     "startSec": 22.063,
+     "endSec": 22.243
     },
     {
      "text": "them",
-     "startSec": 21.955,
-     "endSec": 22.135
+     "startSec": 22.243,
+     "endSec": 22.423
     },
     {
      "text": "too,",
-     "startSec": 22.135,
-     "endSec": 22.395
+     "startSec": 22.423,
+     "endSec": 22.683
     },
     {
      "text": "and",
-     "startSec": 22.395,
-     "endSec": 22.815
+     "startSec": 22.683,
+     "endSec": 23.103
     },
     {
      "text": "my",
-     "startSec": 22.815,
-     "endSec": 22.915
+     "startSec": 23.103,
+     "endSec": 23.203
     },
     {
      "text": "feet",
-     "startSec": 22.915,
-     "endSec": 23.135
+     "startSec": 23.203,
+     "endSec": 23.423
     },
     {
      "text": "feel",
-     "startSec": 23.135,
-     "endSec": 23.395
+     "startSec": 23.423,
+     "endSec": 23.683
     },
     {
      "text": "a",
-     "startSec": 23.395,
-     "endSec": 23.515
+     "startSec": 23.683,
+     "endSec": 23.803
     },
     {
      "text": "lot",
-     "startSec": 23.515,
-     "endSec": 23.675
+     "startSec": 23.803,
+     "endSec": 23.963
     },
     {
      "text": "better",
-     "startSec": 23.675,
-     "endSec": 23.935
+     "startSec": 23.963,
+     "endSec": 24.223
     },
     {
      "text": "after",
-     "startSec": 23.935,
-     "endSec": 24.295
+     "startSec": 24.223,
+     "endSec": 24.583
     },
     {
      "text": "a",
-     "startSec": 24.295,
-     "endSec": 24.455
+     "startSec": 24.583,
+     "endSec": 24.743
     },
     {
      "text": "long",
-     "startSec": 24.455,
-     "endSec": 24.655
+     "startSec": 24.743,
+     "endSec": 24.943
     },
     {
      "text": "run.",
-     "startSec": 24.655,
-     "endSec": 24.915
+     "startSec": 24.943,
+     "endSec": 25.203
     }
    ],
    "linking": [
-    {
-     "span": "feet feel",
-     "type": "elision",
-     "ipa": "/fiː fiːl/",
-     "noteJa": "feet の語尾の /t/ が次の /f/ の前で落ち、「フィート フィール」ではなく「フィー フィール」のように聞こえます。"
-    },
     {
      "span": "better",
      "type": "flapping",
      "ipa": "/ˈbɛɾər/",
      "noteJa": "better の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ベター」ではなく「ベラー」のように聞こえます。"
+    },
+    {
+     "span": "after a",
+     "type": "linking",
+     "ipa": "/ˈæftər‿ə/",
+     "noteJa": "after の語尾の /r/ が次の a の母音につながって、「アフター ア」ではなく「アフタラ」のように一息で聞こえます。"
     }
    ]
   },
   {
    "index": 5,
    "speaker": "female",
-   "startSec": 26.261,
-   "endSec": 30.549,
+   "startSec": 26.55,
+   "endSec": 30.837,
    "text": "What about these blue ones? They look light, and I like the color.",
    "translationJa": "この青いのはどうですか？軽そうだし、色も好きです。",
    "chunks": [
     {
      "text": "What about these blue ones?",
-     "startSec": 26.261,
-     "endSec": 27.481
+     "startSec": 26.55,
+     "endSec": 27.77
     },
     {
      "text": "They look light,",
-     "startSec": 28.081,
-     "endSec": 28.721
+     "startSec": 28.37,
+     "endSec": 29.01
     },
     {
      "text": "and I like the color.",
-     "startSec": 29.121,
-     "endSec": 29.941
+     "startSec": 29.41,
+     "endSec": 30.23
     }
    ],
    "words": [
     {
      "text": "What",
-     "startSec": 26.261,
-     "endSec": 26.421
+     "startSec": 26.55,
+     "endSec": 26.71
     },
     {
      "text": "about",
-     "startSec": 26.421,
-     "endSec": 26.621
+     "startSec": 26.71,
+     "endSec": 26.91
     },
     {
      "text": "these",
-     "startSec": 26.621,
-     "endSec": 26.901
+     "startSec": 26.91,
+     "endSec": 27.19
     },
     {
      "text": "blue",
-     "startSec": 26.901,
-     "endSec": 27.141
+     "startSec": 27.19,
+     "endSec": 27.43
     },
     {
      "text": "ones?",
-     "startSec": 27.141,
-     "endSec": 27.481
+     "startSec": 27.43,
+     "endSec": 27.77
     },
     {
      "text": "They",
-     "startSec": 28.081,
-     "endSec": 28.201
+     "startSec": 28.37,
+     "endSec": 28.49
     },
     {
      "text": "look",
-     "startSec": 28.201,
-     "endSec": 28.421
+     "startSec": 28.49,
+     "endSec": 28.71
     },
     {
      "text": "light,",
-     "startSec": 28.421,
-     "endSec": 28.721
+     "startSec": 28.71,
+     "endSec": 29.01
     },
     {
      "text": "and",
-     "startSec": 29.121,
-     "endSec": 29.221
+     "startSec": 29.41,
+     "endSec": 29.51
     },
     {
      "text": "I",
-     "startSec": 29.221,
-     "endSec": 29.341
+     "startSec": 29.51,
+     "endSec": 29.63
     },
     {
      "text": "like",
-     "startSec": 29.341,
-     "endSec": 29.541
+     "startSec": 29.63,
+     "endSec": 29.83
     },
     {
      "text": "the",
-     "startSec": 29.541,
-     "endSec": 29.721
+     "startSec": 29.83,
+     "endSec": 30.01
     },
     {
      "text": "color.",
-     "startSec": 29.721,
-     "endSec": 29.941
+     "startSec": 30.01,
+     "endSec": 30.23
     }
    ],
    "linking": [
@@ -723,104 +728,104 @@
      "span": "What about",
      "type": "flapping",
      "ipa": "/wʌɾəˈbaʊt/",
-     "noteJa": "What about の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ホワット アバウト」ではなく「ワラバウト」のように聞こえます。"
+     "noteJa": "What の語尾の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ホワット アバウト」ではなく「ワラバウト」のように聞こえます。"
     }
    ]
   },
   {
    "index": 6,
    "speaker": "male",
-   "startSec": 31.049,
-   "endSec": 35.997,
+   "startSec": 31.337,
+   "endSec": 36.285,
    "text": "Good choice. That model is very light, and it also keeps rain water out.",
    "translationJa": "いい選択です。そのモデルはとても軽くて、雨水も通しにくいんですよ。",
    "chunks": [
     {
      "text": "Good choice.",
-     "startSec": 31.049,
-     "endSec": 31.569
+     "startSec": 31.337,
+     "endSec": 31.857
     },
     {
      "text": "That model is very light,",
-     "startSec": 32.049,
-     "endSec": 33.309
+     "startSec": 32.337,
+     "endSec": 33.597
     },
     {
      "text": "and it also keeps rain water out.",
-     "startSec": 33.309,
-     "endSec": 35.149
+     "startSec": 33.597,
+     "endSec": 35.437
     }
    ],
    "words": [
     {
      "text": "Good",
-     "startSec": 31.049,
-     "endSec": 31.209
+     "startSec": 31.337,
+     "endSec": 31.497
     },
     {
      "text": "choice.",
-     "startSec": 31.209,
-     "endSec": 31.569
+     "startSec": 31.497,
+     "endSec": 31.857
     },
     {
      "text": "That",
-     "startSec": 32.049,
-     "endSec": 32.149
+     "startSec": 32.337,
+     "endSec": 32.437
     },
     {
      "text": "model",
-     "startSec": 32.149,
-     "endSec": 32.409
+     "startSec": 32.437,
+     "endSec": 32.697
     },
     {
      "text": "is",
-     "startSec": 32.409,
-     "endSec": 32.709
+     "startSec": 32.697,
+     "endSec": 32.997
     },
     {
      "text": "very",
-     "startSec": 32.709,
-     "endSec": 32.969
+     "startSec": 32.997,
+     "endSec": 33.257
     },
     {
      "text": "light,",
-     "startSec": 32.969,
-     "endSec": 33.309
+     "startSec": 33.257,
+     "endSec": 33.597
     },
     {
      "text": "and",
-     "startSec": 33.309,
-     "endSec": 33.669
+     "startSec": 33.597,
+     "endSec": 33.957
     },
     {
      "text": "it",
-     "startSec": 33.669,
-     "endSec": 33.749
+     "startSec": 33.957,
+     "endSec": 34.037
     },
     {
      "text": "also",
-     "startSec": 33.749,
-     "endSec": 33.909
+     "startSec": 34.037,
+     "endSec": 34.197
     },
     {
      "text": "keeps",
-     "startSec": 33.909,
-     "endSec": 34.269
+     "startSec": 34.197,
+     "endSec": 34.557
     },
     {
      "text": "rain",
-     "startSec": 34.269,
-     "endSec": 34.527
+     "startSec": 34.557,
+     "endSec": 34.815
     },
     {
      "text": "water",
-     "startSec": 34.527,
-     "endSec": 34.849
+     "startSec": 34.815,
+     "endSec": 35.137
     },
     {
      "text": "out.",
-     "startSec": 34.849,
-     "endSec": 35.149
+     "startSec": 35.137,
+     "endSec": 35.437
     }
    ],
    "linking": [
@@ -835,115 +840,115 @@
   {
    "index": 7,
    "speaker": "female",
-   "startSec": 36.497,
-   "endSec": 41.001,
+   "startSec": 36.785,
+   "endSec": 41.29,
    "text": "Perfect. Can I try them on for a minute? I want to walk around a little.",
    "translationJa": "素晴らしい。少しの間試着してもいいですか？ちょっと歩いてみたいんです。",
    "chunks": [
     {
      "text": "Perfect.",
-     "startSec": 36.497,
-     "endSec": 36.817
+     "startSec": 36.785,
+     "endSec": 37.105
     },
     {
      "text": "Can I try them on for a minute?",
-     "startSec": 37.257,
-     "endSec": 38.617
+     "startSec": 37.545,
+     "endSec": 38.905
     },
     {
      "text": "I want to walk around a little.",
-     "startSec": 39.157,
-     "endSec": 40.517
+     "startSec": 39.445,
+     "endSec": 40.805
     }
    ],
    "words": [
     {
      "text": "Perfect.",
-     "startSec": 36.497,
-     "endSec": 36.817
+     "startSec": 36.785,
+     "endSec": 37.105
     },
     {
      "text": "Can",
-     "startSec": 37.257,
-     "endSec": 37.477
+     "startSec": 37.545,
+     "endSec": 37.765
     },
     {
      "text": "I",
-     "startSec": 37.477,
-     "endSec": 37.597
+     "startSec": 37.765,
+     "endSec": 37.885
     },
     {
      "text": "try",
-     "startSec": 37.597,
-     "endSec": 37.817
+     "startSec": 37.885,
+     "endSec": 38.105
     },
     {
      "text": "them",
-     "startSec": 37.817,
-     "endSec": 37.997
+     "startSec": 38.105,
+     "endSec": 38.285
     },
     {
      "text": "on",
-     "startSec": 37.997,
-     "endSec": 38.137
+     "startSec": 38.285,
+     "endSec": 38.425
     },
     {
      "text": "for",
-     "startSec": 38.137,
-     "endSec": 38.317
+     "startSec": 38.425,
+     "endSec": 38.605
     },
     {
      "text": "a",
-     "startSec": 38.317,
-     "endSec": 38.437
+     "startSec": 38.605,
+     "endSec": 38.725
     },
     {
      "text": "minute?",
-     "startSec": 38.437,
-     "endSec": 38.617
+     "startSec": 38.725,
+     "endSec": 38.905
     },
     {
      "text": "I",
-     "startSec": 39.157,
-     "endSec": 39.257
+     "startSec": 39.445,
+     "endSec": 39.545
     },
     {
      "text": "want",
-     "startSec": 39.257,
-     "endSec": 39.437
+     "startSec": 39.545,
+     "endSec": 39.725
     },
     {
      "text": "to",
-     "startSec": 39.437,
-     "endSec": 39.617
+     "startSec": 39.725,
+     "endSec": 39.905
     },
     {
      "text": "walk",
-     "startSec": 39.617,
-     "endSec": 39.797
+     "startSec": 39.905,
+     "endSec": 40.085
     },
     {
      "text": "around",
-     "startSec": 39.797,
-     "endSec": 40.097
+     "startSec": 40.085,
+     "endSec": 40.385
     },
     {
      "text": "a",
-     "startSec": 40.097,
-     "endSec": 40.257
+     "startSec": 40.385,
+     "endSec": 40.545
     },
     {
      "text": "little.",
-     "startSec": 40.257,
-     "endSec": 40.517
+     "startSec": 40.545,
+     "endSec": 40.805
     }
    ],
    "linking": [
     {
      "span": "them on",
      "type": "weak-form",
-     "ipa": "/əm ɑn/",
-     "noteJa": "them が弱形になって /ðɛm/ から /əm/ に弱り、「ゼム オン」ではなく「アム オン」のように軽く聞こえます。"
+     "ipa": "/ðəm ɑn/",
+     "noteJa": "them が弱形になって /ðɛm/ から /ðəm/ に弱り、「ゼム オン」ではなく「ザム オン」のように軽く聞こえます。"
     },
     {
      "span": "around a",
@@ -956,102 +961,102 @@
   {
    "index": 8,
    "speaker": "male",
-   "startSec": 41.501,
-   "endSec": 45.877,
+   "startSec": 41.79,
+   "endSec": 46.166,
    "text": "Of course. Take your time. You can pay later at the register over there.",
    "translationJa": "もちろんです。ゆっくりどうぞ。お支払いはあちらのレジで後からで大丈夫ですよ。",
    "chunks": [
     {
      "text": "Of course.",
-     "startSec": 41.501,
-     "endSec": 41.841
+     "startSec": 41.79,
+     "endSec": 42.13
     },
     {
      "text": "Take your time.",
-     "startSec": 42.321,
-     "endSec": 43.081
+     "startSec": 42.61,
+     "endSec": 43.37
     },
     {
      "text": "You can pay later",
-     "startSec": 43.321,
-     "endSec": 44.101
+     "startSec": 43.61,
+     "endSec": 44.39
     },
     {
      "text": "at the register over there.",
-     "startSec": 44.101,
-     "endSec": 45.361
+     "startSec": 44.39,
+     "endSec": 45.65
     }
    ],
    "words": [
     {
      "text": "Of",
-     "startSec": 41.501,
-     "endSec": 41.601
+     "startSec": 41.79,
+     "endSec": 41.89
     },
     {
      "text": "course.",
-     "startSec": 41.601,
-     "endSec": 41.841
+     "startSec": 41.89,
+     "endSec": 42.13
     },
     {
      "text": "Take",
-     "startSec": 42.321,
-     "endSec": 42.521
+     "startSec": 42.61,
+     "endSec": 42.81
     },
     {
      "text": "your",
-     "startSec": 42.521,
-     "endSec": 42.681
+     "startSec": 42.81,
+     "endSec": 42.97
     },
     {
      "text": "time.",
-     "startSec": 42.681,
-     "endSec": 43.081
+     "startSec": 42.97,
+     "endSec": 43.37
     },
     {
      "text": "You",
-     "startSec": 43.321,
-     "endSec": 43.461
+     "startSec": 43.61,
+     "endSec": 43.75
     },
     {
      "text": "can",
-     "startSec": 43.461,
-     "endSec": 43.581
+     "startSec": 43.75,
+     "endSec": 43.87
     },
     {
      "text": "pay",
-     "startSec": 43.581,
-     "endSec": 43.781
+     "startSec": 43.87,
+     "endSec": 44.07
     },
     {
      "text": "later",
-     "startSec": 43.781,
-     "endSec": 44.101
+     "startSec": 44.07,
+     "endSec": 44.39
     },
     {
      "text": "at",
-     "startSec": 44.101,
-     "endSec": 44.261
+     "startSec": 44.39,
+     "endSec": 44.55
     },
     {
      "text": "the",
-     "startSec": 44.261,
-     "endSec": 44.361
+     "startSec": 44.55,
+     "endSec": 44.65
     },
     {
      "text": "register",
-     "startSec": 44.361,
-     "endSec": 44.641
+     "startSec": 44.65,
+     "endSec": 44.93
     },
     {
      "text": "over",
-     "startSec": 44.641,
-     "endSec": 45.061
+     "startSec": 44.93,
+     "endSec": 45.35
     },
     {
      "text": "there.",
-     "startSec": 45.061,
-     "endSec": 45.361
+     "startSec": 45.35,
+     "endSec": 45.65
     }
    ],
    "linking": [
@@ -1066,112 +1071,112 @@
   {
    "index": 9,
    "speaker": "female",
-   "startSec": 46.377,
-   "endSec": 51.323,
+   "startSec": 46.666,
+   "endSec": 51.612,
    "text": "These feel a lot better than my old shoes. I will take them. Not bad at all!",
    "translationJa": "これは古い靴よりずっといいです。これにします。なかなかいいですね！",
    "chunks": [
     {
      "text": "These feel a lot better than my old shoes.",
-     "startSec": 46.377,
-     "endSec": 48.237
+     "startSec": 46.666,
+     "endSec": 48.526
     },
     {
      "text": "I will take them.",
-     "startSec": 48.857,
-     "endSec": 49.737
+     "startSec": 49.146,
+     "endSec": 50.026
     },
     {
      "text": "Not bad at all!",
-     "startSec": 50.037,
-     "endSec": 50.977
+     "startSec": 50.326,
+     "endSec": 51.266
     }
    ],
    "words": [
     {
      "text": "These",
-     "startSec": 46.377,
-     "endSec": 46.557
+     "startSec": 46.666,
+     "endSec": 46.846
     },
     {
      "text": "feel",
-     "startSec": 46.557,
-     "endSec": 46.797
+     "startSec": 46.846,
+     "endSec": 47.086
     },
     {
      "text": "a",
-     "startSec": 46.797,
-     "endSec": 46.937
+     "startSec": 47.086,
+     "endSec": 47.226
     },
     {
      "text": "lot",
-     "startSec": 46.937,
-     "endSec": 47.097
+     "startSec": 47.226,
+     "endSec": 47.386
     },
     {
      "text": "better",
-     "startSec": 47.097,
-     "endSec": 47.377
+     "startSec": 47.386,
+     "endSec": 47.666
     },
     {
      "text": "than",
-     "startSec": 47.377,
-     "endSec": 47.617
+     "startSec": 47.666,
+     "endSec": 47.906
     },
     {
      "text": "my",
-     "startSec": 47.617,
-     "endSec": 47.737
+     "startSec": 47.906,
+     "endSec": 48.026
     },
     {
      "text": "old",
-     "startSec": 47.737,
-     "endSec": 47.957
+     "startSec": 48.026,
+     "endSec": 48.246
     },
     {
      "text": "shoes.",
-     "startSec": 47.957,
-     "endSec": 48.237
+     "startSec": 48.246,
+     "endSec": 48.526
     },
     {
      "text": "I",
-     "startSec": 48.857,
-     "endSec": 49.017
+     "startSec": 49.146,
+     "endSec": 49.306
     },
     {
      "text": "will",
-     "startSec": 49.017,
-     "endSec": 49.177
+     "startSec": 49.306,
+     "endSec": 49.466
     },
     {
      "text": "take",
-     "startSec": 49.177,
-     "endSec": 49.437
+     "startSec": 49.466,
+     "endSec": 49.726
     },
     {
      "text": "them.",
-     "startSec": 49.437,
-     "endSec": 49.737
+     "startSec": 49.726,
+     "endSec": 50.026
     },
     {
      "text": "Not",
-     "startSec": 50.037,
-     "endSec": 50.277
+     "startSec": 50.326,
+     "endSec": 50.566
     },
     {
      "text": "bad",
-     "startSec": 50.277,
-     "endSec": 50.557
+     "startSec": 50.566,
+     "endSec": 50.846
     },
     {
      "text": "at",
-     "startSec": 50.557,
-     "endSec": 50.737
+     "startSec": 50.846,
+     "endSec": 51.026
     },
     {
      "text": "all!",
-     "startSec": 50.737,
-     "endSec": 50.977
+     "startSec": 51.026,
+     "endSec": 51.266
     }
    ],
    "linking": [
@@ -1192,216 +1197,216 @@
   {
    "index": 10,
    "speaker": "male",
-   "startSec": 51.823,
-   "endSec": 60.133,
+   "startSec": 52.112,
+   "endSec": 60.422,
    "text": "Got it. I will put these in a box for you right away, so you can carry them easily. Do you want to wear them out, or will you carry the box instead?",
-   "translationJa": "かしこまりました。持ち帰りやすいように、こちらはすぐ箱にお入れしますね。今日は履いて帰りますか、それとも箱に入れてお持ち帰りですか？",
+   "translationJa": "かしこまりました。持ち帰りやすいように、こちらはすぐ箱にお入れしますね。履いて帰りますか、それとも箱に入れてお持ち帰りですか？",
    "chunks": [
     {
      "text": "Got it.",
-     "startSec": 51.823,
-     "endSec": 52.163
+     "startSec": 52.112,
+     "endSec": 52.452
     },
     {
      "text": "I will put these in a box for you right away,",
-     "startSec": 52.403,
-     "endSec": 54.323
+     "startSec": 52.692,
+     "endSec": 54.612
     },
     {
      "text": "so you can carry them easily.",
-     "startSec": 54.663,
-     "endSec": 55.643
+     "startSec": 54.952,
+     "endSec": 55.932
     },
     {
      "text": "Do you want to wear them out,",
-     "startSec": 56.683,
-     "endSec": 57.663
+     "startSec": 56.972,
+     "endSec": 57.952
     },
     {
      "text": "or will you carry the box instead?",
-     "startSec": 57.923,
-     "endSec": 59.283
+     "startSec": 58.212,
+     "endSec": 59.572
     }
    ],
    "words": [
     {
      "text": "Got",
-     "startSec": 51.823,
-     "endSec": 52.003
+     "startSec": 52.112,
+     "endSec": 52.292
     },
     {
      "text": "it.",
-     "startSec": 52.003,
-     "endSec": 52.163
+     "startSec": 52.292,
+     "endSec": 52.452
     },
     {
      "text": "I",
-     "startSec": 52.403,
-     "endSec": 52.523
+     "startSec": 52.692,
+     "endSec": 52.812
     },
     {
      "text": "will",
-     "startSec": 52.523,
-     "endSec": 52.643
+     "startSec": 52.812,
+     "endSec": 52.932
     },
     {
      "text": "put",
-     "startSec": 52.643,
-     "endSec": 52.843
+     "startSec": 52.932,
+     "endSec": 53.132
     },
     {
      "text": "these",
-     "startSec": 52.843,
-     "endSec": 53.023
+     "startSec": 53.132,
+     "endSec": 53.312
     },
     {
      "text": "in",
-     "startSec": 53.023,
-     "endSec": 53.203
+     "startSec": 53.312,
+     "endSec": 53.492
     },
     {
      "text": "a",
-     "startSec": 53.203,
-     "endSec": 53.283
+     "startSec": 53.492,
+     "endSec": 53.572
     },
     {
      "text": "box",
-     "startSec": 53.283,
-     "endSec": 53.503
+     "startSec": 53.572,
+     "endSec": 53.792
     },
     {
      "text": "for",
-     "startSec": 53.503,
-     "endSec": 53.763
+     "startSec": 53.792,
+     "endSec": 54.052
     },
     {
      "text": "you",
-     "startSec": 53.763,
-     "endSec": 53.903
+     "startSec": 54.052,
+     "endSec": 54.192
     },
     {
      "text": "right",
-     "startSec": 53.903,
-     "endSec": 54.063
+     "startSec": 54.192,
+     "endSec": 54.352
     },
     {
      "text": "away,",
-     "startSec": 54.063,
-     "endSec": 54.323
+     "startSec": 54.352,
+     "endSec": 54.612
     },
     {
      "text": "so",
-     "startSec": 54.663,
-     "endSec": 54.763
+     "startSec": 54.952,
+     "endSec": 55.052
     },
     {
      "text": "you",
-     "startSec": 54.763,
-     "endSec": 54.863
+     "startSec": 55.052,
+     "endSec": 55.152
     },
     {
      "text": "can",
-     "startSec": 54.863,
-     "endSec": 54.983
+     "startSec": 55.152,
+     "endSec": 55.272
     },
     {
      "text": "carry",
-     "startSec": 54.983,
-     "endSec": 55.223
+     "startSec": 55.272,
+     "endSec": 55.512
     },
     {
      "text": "them",
-     "startSec": 55.223,
-     "endSec": 55.423
+     "startSec": 55.512,
+     "endSec": 55.712
     },
     {
      "text": "easily.",
-     "startSec": 55.423,
-     "endSec": 55.643
+     "startSec": 55.712,
+     "endSec": 55.932
     },
     {
      "text": "Do",
-     "startSec": 56.683,
-     "endSec": 56.803
+     "startSec": 56.972,
+     "endSec": 57.092
     },
     {
      "text": "you",
-     "startSec": 56.803,
-     "endSec": 56.903
+     "startSec": 57.092,
+     "endSec": 57.192
     },
     {
      "text": "want",
-     "startSec": 56.903,
-     "endSec": 57.003
+     "startSec": 57.192,
+     "endSec": 57.292
     },
     {
      "text": "to",
-     "startSec": 57.003,
-     "endSec": 57.143
+     "startSec": 57.292,
+     "endSec": 57.432
     },
     {
      "text": "wear",
-     "startSec": 57.143,
-     "endSec": 57.283
+     "startSec": 57.432,
+     "endSec": 57.572
     },
     {
      "text": "them",
-     "startSec": 57.283,
-     "endSec": 57.443
+     "startSec": 57.572,
+     "endSec": 57.732
     },
     {
      "text": "out,",
-     "startSec": 57.443,
-     "endSec": 57.663
+     "startSec": 57.732,
+     "endSec": 57.952
     },
     {
      "text": "or",
-     "startSec": 57.923,
-     "endSec": 58.023
+     "startSec": 58.212,
+     "endSec": 58.312
     },
     {
      "text": "will",
-     "startSec": 58.023,
-     "endSec": 58.143
+     "startSec": 58.312,
+     "endSec": 58.432
     },
     {
      "text": "you",
-     "startSec": 58.143,
-     "endSec": 58.223
+     "startSec": 58.432,
+     "endSec": 58.512
     },
     {
      "text": "carry",
-     "startSec": 58.223,
-     "endSec": 58.403
+     "startSec": 58.512,
+     "endSec": 58.692
     },
     {
      "text": "the",
-     "startSec": 58.403,
-     "endSec": 58.623
+     "startSec": 58.692,
+     "endSec": 58.912
     },
     {
      "text": "box",
-     "startSec": 58.623,
-     "endSec": 58.823
+     "startSec": 58.912,
+     "endSec": 59.112
     },
     {
      "text": "instead?",
-     "startSec": 58.823,
-     "endSec": 59.283
+     "startSec": 59.112,
+     "endSec": 59.572
     }
    ],
    "linking": [
-    {
-     "span": "want to",
-     "type": "reduction",
-     "ipa": "/ˈwɑnə/",
-     "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
-    },
     {
      "span": "Got it.",
      "type": "flapping",
      "ipa": "/ˈɡɑɾɪt/",
      "noteJa": "Got の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ゴット イット」ではなく「ガリット」のように聞こえます。"
+    },
+    {
+     "span": "want to",
+     "type": "reduction",
+     "ipa": "/ˈwɑnə/",
+     "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
     }
    ]
   }

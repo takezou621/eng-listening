@@ -21,9 +21,9 @@
       "translationJa": "おはようございます！今日はもっといい靴をお探しですか、それともただ見ているだけですか。",
       "linking": [
         {
-          "span": "a better",
+          "span": "better",
           "type": "flapping",
-          "ipa": "/ə ˈbɛɾər/",
+          "ipa": "/ˈbɛɾər/",
           "noteJa": "better の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ベター」ではなく「ベラー」のように聞こえます。"
         }
       ]
@@ -50,14 +50,14 @@
     {
       "index": 3,
       "speaker": "male",
-      "text": "Oh, that sounds painful. What a run! Let's find a pair with more room around the heel.",
+      "text": "Oh, that sounds painful. What a rough run! Let's find a pair with more room around the heel.",
       "chunks": [
         "Oh, that sounds painful.",
-        "What a run!",
+        "What a rough run!",
         "Let's find a pair",
         "with more room around the heel."
       ],
-      "translationJa": "それは痛かったですね。ひどいランニングでしたね。かかと周りにゆとりのあるものを探しましょう。",
+      "translationJa": "それは痛かったですね。ひどい走りでしたね。かかと周りにゆとりのあるものを探しましょう。",
       "linking": [
         {
           "span": "What a",
@@ -105,16 +105,16 @@
       "translationJa": "その通りです。私も履いていますが、長く走ったあとも足がずいぶん楽ですよ。",
       "linking": [
         {
-          "span": "feet feel",
-          "type": "elision",
-          "ipa": "/fiː fiːl/",
-          "noteJa": "feet の語尾の /t/ が次の /f/ の前で落ち、「フィート フィール」ではなく「フィー フィール」のように聞こえます。"
-        },
-        {
           "span": "better",
           "type": "flapping",
           "ipa": "/ˈbɛɾər/",
           "noteJa": "better の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ベター」ではなく「ベラー」のように聞こえます。"
+        },
+        {
+          "span": "after a",
+          "type": "linking",
+          "ipa": "/ˈæftər‿ə/",
+          "noteJa": "after の語尾の /r/ が次の a の母音につながって、「アフター ア」ではなく「アフタラ」のように一息で聞こえます。"
         }
       ]
     },
@@ -133,7 +133,7 @@
           "span": "What about",
           "type": "flapping",
           "ipa": "/wʌɾəˈbaʊt/",
-          "noteJa": "What about の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ホワット アバウト」ではなく「ワラバウト」のように聞こえます。"
+          "noteJa": "What の語尾の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ホワット アバウト」ではなく「ワラバウト」のように聞こえます。"
         }
       ]
     },
@@ -170,8 +170,8 @@
         {
           "span": "them on",
           "type": "weak-form",
-          "ipa": "/əm ɑn/",
-          "noteJa": "them が弱形になって /ðɛm/ から /əm/ に弱り、「ゼム オン」ではなく「アム オン」のように軽く聞こえます。"
+          "ipa": "/ðəm ɑn/",
+          "noteJa": "them が弱形になって /ðɛm/ から /ðəm/ に弱り、「ゼム オン」ではなく「ザム オン」のように軽く聞こえます。"
         },
         {
           "span": "around a",
@@ -237,19 +237,19 @@
         "Do you want to wear them out,",
         "or will you carry the box instead?"
       ],
-      "translationJa": "かしこまりました。持ち帰りやすいように、こちらはすぐ箱にお入れしますね。今日は履いて帰りますか、それとも箱に入れてお持ち帰りですか？",
+      "translationJa": "かしこまりました。持ち帰りやすいように、こちらはすぐ箱にお入れしますね。履いて帰りますか、それとも箱に入れてお持ち帰りですか？",
       "linking": [
-        {
-          "span": "want to",
-          "type": "reduction",
-          "ipa": "/ˈwɑnə/",
-          "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
-        },
         {
           "span": "Got it.",
           "type": "flapping",
           "ipa": "/ˈɡɑɾɪt/",
           "noteJa": "Got の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ゴット イット」ではなく「ガリット」のように聞こえます。"
+        },
+        {
+          "span": "want to",
+          "type": "reduction",
+          "ipa": "/ˈwɑnə/",
+          "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
         }
       ]
     }
