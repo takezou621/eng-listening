@@ -1,0 +1,1610 @@
+{
+ "id": "at-the-lost-and-found",
+ "title": "At the Lost and Found",
+ "titleJa": "忘れ物取扱所で",
+ "type": "conversation",
+ "level": "intermediate",
+ "category": "lost-and-found",
+ "audio": "audio.m4a",
+ "durationSec": 68.859,
+ "speakerNames": {
+  "female": "Clerk",
+  "male": "Ken"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-16T06:58:08Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "male",
+   "startSec": 0.0,
+   "endSec": 5.468,
+   "text": "Excuse me. I was on the two o'clock train from the airport, and I think I left my bag on it.",
+   "translationJa": "すみません。空港発 2 時の電車に乗っていた者ですが、かばんを車内に忘れたと思うんです。",
+   "chunks": [
+    {
+     "text": "Excuse me.",
+     "startSec": 0.0,
+     "endSec": 0.62
+    },
+    {
+     "text": "I was on the two o'clock train from the airport,",
+     "startSec": 0.88,
+     "endSec": 2.84
+    },
+    {
+     "text": "and I think I left my bag on it.",
+     "startSec": 3.28,
+     "endSec": 4.7
+    }
+   ],
+   "words": [
+    {
+     "text": "Excuse",
+     "startSec": 0.0,
+     "endSec": 0.42
+    },
+    {
+     "text": "me.",
+     "startSec": 0.42,
+     "endSec": 0.62
+    },
+    {
+     "text": "I",
+     "startSec": 0.88,
+     "endSec": 1.0
+    },
+    {
+     "text": "was",
+     "startSec": 1.0,
+     "endSec": 1.12
+    },
+    {
+     "text": "on",
+     "startSec": 1.12,
+     "endSec": 1.28
+    },
+    {
+     "text": "the",
+     "startSec": 1.28,
+     "endSec": 1.38
+    },
+    {
+     "text": "two",
+     "startSec": 1.38,
+     "endSec": 1.548
+    },
+    {
+     "text": "o'clock",
+     "startSec": 1.548,
+     "endSec": 1.94
+    },
+    {
+     "text": "train",
+     "startSec": 1.94,
+     "endSec": 2.22
+    },
+    {
+     "text": "from",
+     "startSec": 2.22,
+     "endSec": 2.44
+    },
+    {
+     "text": "the",
+     "startSec": 2.44,
+     "endSec": 2.58
+    },
+    {
+     "text": "airport,",
+     "startSec": 2.58,
+     "endSec": 2.84
+    },
+    {
+     "text": "and",
+     "startSec": 3.28,
+     "endSec": 3.36
+    },
+    {
+     "text": "I",
+     "startSec": 3.36,
+     "endSec": 3.44
+    },
+    {
+     "text": "think",
+     "startSec": 3.44,
+     "endSec": 3.6
+    },
+    {
+     "text": "I",
+     "startSec": 3.6,
+     "endSec": 3.74
+    },
+    {
+     "text": "left",
+     "startSec": 3.74,
+     "endSec": 3.92
+    },
+    {
+     "text": "my",
+     "startSec": 3.92,
+     "endSec": 4.08
+    },
+    {
+     "text": "bag",
+     "startSec": 4.08,
+     "endSec": 4.32
+    },
+    {
+     "text": "on",
+     "startSec": 4.32,
+     "endSec": 4.54
+    },
+    {
+     "text": "it.",
+     "startSec": 4.54,
+     "endSec": 4.7
+    }
+   ],
+   "linking": [
+    {
+     "span": "was on",
+     "type": "weak-form",
+     "ipa": "/wəz ɑn/",
+     "noteJa": "was が弱形になって /wəz/ になり、「ワズ オン」ではなく「ワゾン」のように軽く聞こえます。"
+    },
+    {
+     "span": "from the",
+     "type": "weak-form",
+     "ipa": "/frəm ðə/",
+     "noteJa": "from が弱形になって /frəm/ になり、the も /ðə/ になって、「フロム ザ」ではなく「フラム ザ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "female",
+   "startSec": 5.968,
+   "endSec": 10.347,
+   "text": "I see. Can you tell me what it looks like, and where you were sitting?",
+   "translationJa": "承りました。どんな見た目のかばんで、どちらにお座りだったか教えていただけますか？",
+   "chunks": [
+    {
+     "text": "I see.",
+     "startSec": 5.968,
+     "endSec": 6.388
+    },
+    {
+     "text": "Can you tell me what it looks like,",
+     "startSec": 6.728,
+     "endSec": 8.208
+    },
+    {
+     "text": "and where you were sitting?",
+     "startSec": 8.488,
+     "endSec": 9.408
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 5.968,
+     "endSec": 6.088
+    },
+    {
+     "text": "see.",
+     "startSec": 6.088,
+     "endSec": 6.388
+    },
+    {
+     "text": "Can",
+     "startSec": 6.728,
+     "endSec": 6.948
+    },
+    {
+     "text": "you",
+     "startSec": 6.948,
+     "endSec": 7.068
+    },
+    {
+     "text": "tell",
+     "startSec": 7.068,
+     "endSec": 7.288
+    },
+    {
+     "text": "me",
+     "startSec": 7.288,
+     "endSec": 7.428
+    },
+    {
+     "text": "what",
+     "startSec": 7.428,
+     "endSec": 7.548
+    },
+    {
+     "text": "it",
+     "startSec": 7.548,
+     "endSec": 7.648
+    },
+    {
+     "text": "looks",
+     "startSec": 7.648,
+     "endSec": 7.848
+    },
+    {
+     "text": "like,",
+     "startSec": 7.848,
+     "endSec": 8.208
+    },
+    {
+     "text": "and",
+     "startSec": 8.488,
+     "endSec": 8.668
+    },
+    {
+     "text": "where",
+     "startSec": 8.668,
+     "endSec": 8.828
+    },
+    {
+     "text": "you",
+     "startSec": 8.828,
+     "endSec": 8.988
+    },
+    {
+     "text": "were",
+     "startSec": 8.988,
+     "endSec": 9.108
+    },
+    {
+     "text": "sitting?",
+     "startSec": 9.108,
+     "endSec": 9.408
+    }
+   ],
+   "linking": [
+    {
+     "span": "Can you",
+     "type": "weak-form",
+     "ipa": "/kən ju/",
+     "noteJa": "can が弱形になって /kən/ になり、「キャン ユー」ではなく「カンユ」のように軽く聞こえます。"
+    },
+    {
+     "span": "and where",
+     "type": "weak-form",
+     "ipa": "/ən wɛr/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド ウェア」ではなく「アン ウェア」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "startSec": 10.847,
+   "endSec": 17.043,
+   "text": "It's a small black backpack with a red tag. I was sitting near the door, but I had to run for my bus.",
+   "translationJa": "赤いタグの付いた小さな黒いバックパックです。ドアの近くに座っていましたが、バスに走らなければならなかったんです。",
+   "chunks": [
+    {
+     "text": "It's a small black backpack with a red tag.",
+     "startSec": 10.847,
+     "endSec": 13.087
+    },
+    {
+     "text": "I was sitting near the door,",
+     "startSec": 13.567,
+     "endSec": 14.687
+    },
+    {
+     "text": "but I had to run for my bus.",
+     "startSec": 14.947,
+     "endSec": 16.047
+    }
+   ],
+   "words": [
+    {
+     "text": "It's",
+     "startSec": 10.847,
+     "endSec": 11.007
+    },
+    {
+     "text": "a",
+     "startSec": 11.007,
+     "endSec": 11.067
+    },
+    {
+     "text": "small",
+     "startSec": 11.067,
+     "endSec": 11.367
+    },
+    {
+     "text": "black",
+     "startSec": 11.367,
+     "endSec": 11.707
+    },
+    {
+     "text": "backpack",
+     "startSec": 11.707,
+     "endSec": 12.227
+    },
+    {
+     "text": "with",
+     "startSec": 12.227,
+     "endSec": 12.487
+    },
+    {
+     "text": "a",
+     "startSec": 12.487,
+     "endSec": 12.567
+    },
+    {
+     "text": "red",
+     "startSec": 12.567,
+     "endSec": 12.727
+    },
+    {
+     "text": "tag.",
+     "startSec": 12.727,
+     "endSec": 13.087
+    },
+    {
+     "text": "I",
+     "startSec": 13.567,
+     "endSec": 13.667
+    },
+    {
+     "text": "was",
+     "startSec": 13.667,
+     "endSec": 13.787
+    },
+    {
+     "text": "sitting",
+     "startSec": 13.787,
+     "endSec": 13.987
+    },
+    {
+     "text": "near",
+     "startSec": 13.987,
+     "endSec": 14.267
+    },
+    {
+     "text": "the",
+     "startSec": 14.267,
+     "endSec": 14.407
+    },
+    {
+     "text": "door,",
+     "startSec": 14.407,
+     "endSec": 14.687
+    },
+    {
+     "text": "but",
+     "startSec": 14.947,
+     "endSec": 15.027
+    },
+    {
+     "text": "I",
+     "startSec": 15.027,
+     "endSec": 15.127
+    },
+    {
+     "text": "had",
+     "startSec": 15.127,
+     "endSec": 15.267
+    },
+    {
+     "text": "to",
+     "startSec": 15.267,
+     "endSec": 15.387
+    },
+    {
+     "text": "run",
+     "startSec": 15.387,
+     "endSec": 15.527
+    },
+    {
+     "text": "for",
+     "startSec": 15.527,
+     "endSec": 15.687
+    },
+    {
+     "text": "my",
+     "startSec": 15.687,
+     "endSec": 15.807
+    },
+    {
+     "text": "bus.",
+     "startSec": 15.807,
+     "endSec": 16.047
+    }
+   ],
+   "linking": [
+    {
+     "span": "was sitting",
+     "type": "weak-form",
+     "ipa": "/wəz ˈsɪtɪŋ/",
+     "noteJa": "was が弱形になって /wəz/ になり、「ワズ シッティング」ではなく「ワズシッティング」のように軽く聞こえます。"
+    },
+    {
+     "span": "but I",
+     "type": "weak-form",
+     "ipa": "/bət aɪ/",
+     "noteJa": "but が弱形になって /bət/ になり、次の I とつながって、「バット アイ」ではなく「バライ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "startSec": 17.543,
+   "endSec": 23.535,
+   "text": "We had a few bags from that train. There was one near the front door, and the driver brought it here.",
+   "translationJa": "その電車からかばんが数点届いています。前のドアの近くに一つあって、運転手がここへ持ってきましたよ。",
+   "chunks": [
+    {
+     "text": "We had a few bags from that train.",
+     "startSec": 17.543,
+     "endSec": 19.183
+    },
+    {
+     "text": "There was one near the front door,",
+     "startSec": 19.723,
+     "endSec": 21.123
+    },
+    {
+     "text": "and the driver brought it here.",
+     "startSec": 21.483,
+     "endSec": 22.723
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 17.543,
+     "endSec": 17.663
+    },
+    {
+     "text": "had",
+     "startSec": 17.663,
+     "endSec": 17.843
+    },
+    {
+     "text": "a",
+     "startSec": 17.843,
+     "endSec": 17.943
+    },
+    {
+     "text": "few",
+     "startSec": 17.943,
+     "endSec": 18.123
+    },
+    {
+     "text": "bags",
+     "startSec": 18.123,
+     "endSec": 18.343
+    },
+    {
+     "text": "from",
+     "startSec": 18.343,
+     "endSec": 18.663
+    },
+    {
+     "text": "that",
+     "startSec": 18.663,
+     "endSec": 18.863
+    },
+    {
+     "text": "train.",
+     "startSec": 18.863,
+     "endSec": 19.183
+    },
+    {
+     "text": "There",
+     "startSec": 19.723,
+     "endSec": 19.843
+    },
+    {
+     "text": "was",
+     "startSec": 19.843,
+     "endSec": 19.983
+    },
+    {
+     "text": "one",
+     "startSec": 19.983,
+     "endSec": 20.243
+    },
+    {
+     "text": "near",
+     "startSec": 20.243,
+     "endSec": 20.443
+    },
+    {
+     "text": "the",
+     "startSec": 20.443,
+     "endSec": 20.583
+    },
+    {
+     "text": "front",
+     "startSec": 20.583,
+     "endSec": 20.803
+    },
+    {
+     "text": "door,",
+     "startSec": 20.803,
+     "endSec": 21.123
+    },
+    {
+     "text": "and",
+     "startSec": 21.483,
+     "endSec": 21.583
+    },
+    {
+     "text": "the",
+     "startSec": 21.583,
+     "endSec": 21.663
+    },
+    {
+     "text": "driver",
+     "startSec": 21.663,
+     "endSec": 21.903
+    },
+    {
+     "text": "brought",
+     "startSec": 21.903,
+     "endSec": 22.283
+    },
+    {
+     "text": "it",
+     "startSec": 22.283,
+     "endSec": 22.483
+    },
+    {
+     "text": "here.",
+     "startSec": 22.483,
+     "endSec": 22.723
+    }
+   ],
+   "linking": [
+    {
+     "span": "There was",
+     "type": "weak-form",
+     "ipa": "/ðər wəz/",
+     "noteJa": "there が弱形の /ðər/、was も /wəz/ になって、「ゼア ワズ」のようにはっきりは発音されず軽く聞こえます。"
+    },
+    {
+     "span": "and the",
+     "type": "weak-form",
+     "ipa": "/ən ðə/",
+     "noteJa": "and が弱形になって /ən/ になり、the も /ðə/ になって、「アンド ザ」ではなく「アン ザ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "startSec": 24.035,
+   "endSec": 27.387,
+   "text": "That sounds like mine. Was there a blue notebook inside it?",
+   "translationJa": "それらしいですね。中に青いノートは入っていましたか？",
+   "chunks": [
+    {
+     "text": "That sounds like mine.",
+     "startSec": 24.035,
+     "endSec": 24.995
+    },
+    {
+     "text": "Was there a blue notebook inside it?",
+     "startSec": 25.375,
+     "endSec": 26.955
+    }
+   ],
+   "words": [
+    {
+     "text": "That",
+     "startSec": 24.035,
+     "endSec": 24.175
+    },
+    {
+     "text": "sounds",
+     "startSec": 24.175,
+     "endSec": 24.415
+    },
+    {
+     "text": "like",
+     "startSec": 24.415,
+     "endSec": 24.675
+    },
+    {
+     "text": "mine.",
+     "startSec": 24.675,
+     "endSec": 24.995
+    },
+    {
+     "text": "Was",
+     "startSec": 25.375,
+     "endSec": 25.475
+    },
+    {
+     "text": "there",
+     "startSec": 25.475,
+     "endSec": 25.655
+    },
+    {
+     "text": "a",
+     "startSec": 25.655,
+     "endSec": 25.775
+    },
+    {
+     "text": "blue",
+     "startSec": 25.775,
+     "endSec": 25.955
+    },
+    {
+     "text": "notebook",
+     "startSec": 25.955,
+     "endSec": 26.255
+    },
+    {
+     "text": "inside",
+     "startSec": 26.255,
+     "endSec": 26.735
+    },
+    {
+     "text": "it?",
+     "startSec": 26.735,
+     "endSec": 26.955
+    }
+   ],
+   "linking": [
+    {
+     "span": "Was there",
+     "type": "weak-form",
+     "ipa": "/wəz ðər/",
+     "noteJa": "was が弱形になって /wəz/、there も /ðər/ になって、「ワズ ゼア」ではなく「ワズァ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "startSec": 27.887,
+   "endSec": 34.755,
+   "text": "Let me check for you now. There are some keys and a wallet, and yes, a blue notebook is in the front pocket.",
+   "translationJa": "確認しますね。鍵と財布が入っていて……はい、青いノートが前のポケットに入っています。",
+   "chunks": [
+    {
+     "text": "Let me check for you now.",
+     "startSec": 27.887,
+     "endSec": 28.967
+    },
+    {
+     "text": "There are some keys and a wallet,",
+     "startSec": 28.967,
+     "endSec": 30.727
+    },
+    {
+     "text": "and yes, a blue notebook is in the front pocket.",
+     "startSec": 31.147,
+     "endSec": 33.887
+    }
+   ],
+   "words": [
+    {
+     "text": "Let",
+     "startSec": 27.887,
+     "endSec": 28.027
+    },
+    {
+     "text": "me",
+     "startSec": 28.027,
+     "endSec": 28.167
+    },
+    {
+     "text": "check",
+     "startSec": 28.167,
+     "endSec": 28.387
+    },
+    {
+     "text": "for",
+     "startSec": 28.387,
+     "endSec": 28.627
+    },
+    {
+     "text": "you",
+     "startSec": 28.627,
+     "endSec": 28.767
+    },
+    {
+     "text": "now.",
+     "startSec": 28.767,
+     "endSec": 28.967
+    },
+    {
+     "text": "There",
+     "startSec": 28.967,
+     "endSec": 29.607
+    },
+    {
+     "text": "are",
+     "startSec": 29.607,
+     "endSec": 29.707
+    },
+    {
+     "text": "some",
+     "startSec": 29.707,
+     "endSec": 29.947
+    },
+    {
+     "text": "keys",
+     "startSec": 29.947,
+     "endSec": 30.147
+    },
+    {
+     "text": "and",
+     "startSec": 30.147,
+     "endSec": 30.367
+    },
+    {
+     "text": "a",
+     "startSec": 30.367,
+     "endSec": 30.447
+    },
+    {
+     "text": "wallet,",
+     "startSec": 30.447,
+     "endSec": 30.727
+    },
+    {
+     "text": "and",
+     "startSec": 31.147,
+     "endSec": 31.267
+    },
+    {
+     "text": "yes,",
+     "startSec": 31.267,
+     "endSec": 31.527
+    },
+    {
+     "text": "a",
+     "startSec": 31.967,
+     "endSec": 32.127
+    },
+    {
+     "text": "blue",
+     "startSec": 32.127,
+     "endSec": 32.307
+    },
+    {
+     "text": "notebook",
+     "startSec": 32.307,
+     "endSec": 32.627
+    },
+    {
+     "text": "is",
+     "startSec": 32.627,
+     "endSec": 32.987
+    },
+    {
+     "text": "in",
+     "startSec": 32.987,
+     "endSec": 33.127
+    },
+    {
+     "text": "the",
+     "startSec": 33.127,
+     "endSec": 33.207
+    },
+    {
+     "text": "front",
+     "startSec": 33.207,
+     "endSec": 33.387
+    },
+    {
+     "text": "pocket.",
+     "startSec": 33.387,
+     "endSec": 33.887
+    }
+   ],
+   "linking": [
+    {
+     "span": "for you",
+     "type": "weak-form",
+     "ipa": "/fər ju/",
+     "noteJa": "for が弱形になって /fər/ になり、「フォー ユー」ではなく「ファーユ」のように軽く聞こえます。"
+    },
+    {
+     "span": "There are",
+     "type": "weak-form",
+     "ipa": "/ðər ər/",
+     "noteJa": "there が弱形の /ðər/、are も /ər/ になって、「ゼア アー」のようにはっきりは発音されず軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "startSec": 35.255,
+   "endSec": 40.707,
+   "text": "Oh, thank goodness. That notebook was a gift from my teacher, so I was worried about it.",
+   "translationJa": "ああ、よかった。あのノートは先生からの贈り物なので、心配していたんです。",
+   "chunks": [
+    {
+     "text": "Oh, thank goodness.",
+     "startSec": 35.255,
+     "endSec": 36.235
+    },
+    {
+     "text": "That notebook was a gift from my teacher,",
+     "startSec": 36.635,
+     "endSec": 38.555
+    },
+    {
+     "text": "so I was worried about it.",
+     "startSec": 38.855,
+     "endSec": 39.935
+    }
+   ],
+   "words": [
+    {
+     "text": "Oh,",
+     "startSec": 35.255,
+     "endSec": 35.435
+    },
+    {
+     "text": "thank",
+     "startSec": 35.635,
+     "endSec": 35.775
+    },
+    {
+     "text": "goodness.",
+     "startSec": 35.775,
+     "endSec": 36.235
+    },
+    {
+     "text": "That",
+     "startSec": 36.635,
+     "endSec": 36.835
+    },
+    {
+     "text": "notebook",
+     "startSec": 36.835,
+     "endSec": 37.075
+    },
+    {
+     "text": "was",
+     "startSec": 37.075,
+     "endSec": 37.475
+    },
+    {
+     "text": "a",
+     "startSec": 37.475,
+     "endSec": 37.595
+    },
+    {
+     "text": "gift",
+     "startSec": 37.595,
+     "endSec": 37.775
+    },
+    {
+     "text": "from",
+     "startSec": 37.775,
+     "endSec": 37.995
+    },
+    {
+     "text": "my",
+     "startSec": 37.995,
+     "endSec": 38.155
+    },
+    {
+     "text": "teacher,",
+     "startSec": 38.155,
+     "endSec": 38.555
+    },
+    {
+     "text": "so",
+     "startSec": 38.855,
+     "endSec": 38.955
+    },
+    {
+     "text": "I",
+     "startSec": 38.955,
+     "endSec": 39.055
+    },
+    {
+     "text": "was",
+     "startSec": 39.055,
+     "endSec": 39.175
+    },
+    {
+     "text": "worried",
+     "startSec": 39.175,
+     "endSec": 39.415
+    },
+    {
+     "text": "about",
+     "startSec": 39.415,
+     "endSec": 39.735
+    },
+    {
+     "text": "it.",
+     "startSec": 39.735,
+     "endSec": 39.935
+    }
+   ],
+   "linking": [
+    {
+     "span": "was a",
+     "type": "weak-form",
+     "ipa": "/wəz ə/",
+     "noteJa": "was が弱形になって /wəz/ になり、次の a とつながって、「ワズ ア」ではなく「ワザ」のように軽く聞こえます。"
+    },
+    {
+     "span": "from my",
+     "type": "weak-form",
+     "ipa": "/frəm maɪ/",
+     "noteJa": "from が弱形になって /frəm/ になり、「フロム マイ」ではなく「フラム マイ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "startSec": 41.207,
+   "endSec": 46.266,
+   "text": "I'm glad we have it. Could you show me some ID and tell me the address in the notebook?",
+   "translationJa": "見つかってよかったです。身分証をご提示いただいて、ノートに書かれた住所を教えていただけますか？",
+   "chunks": [
+    {
+     "text": "I'm glad we have it.",
+     "startSec": 41.207,
+     "endSec": 42.207
+    },
+    {
+     "text": "Could you show me some ID",
+     "startSec": 42.207,
+     "endSec": 43.687
+    },
+    {
+     "text": "and tell me the address in the notebook?",
+     "startSec": 43.687,
+     "endSec": 45.227
+    }
+   ],
+   "words": [
+    {
+     "text": "I'm",
+     "startSec": 41.207,
+     "endSec": 41.387
+    },
+    {
+     "text": "glad",
+     "startSec": 41.387,
+     "endSec": 41.567
+    },
+    {
+     "text": "we",
+     "startSec": 41.567,
+     "endSec": 41.807
+    },
+    {
+     "text": "have",
+     "startSec": 41.807,
+     "endSec": 42.047
+    },
+    {
+     "text": "it.",
+     "startSec": 42.047,
+     "endSec": 42.207
+    },
+    {
+     "text": "Could",
+     "startSec": 42.207,
+     "endSec": 42.827
+    },
+    {
+     "text": "you",
+     "startSec": 42.827,
+     "endSec": 42.967
+    },
+    {
+     "text": "show",
+     "startSec": 42.967,
+     "endSec": 43.187
+    },
+    {
+     "text": "me",
+     "startSec": 43.187,
+     "endSec": 43.307
+    },
+    {
+     "text": "some",
+     "startSec": 43.307,
+     "endSec": 43.467
+    },
+    {
+     "text": "ID",
+     "startSec": 43.467,
+     "endSec": 43.687
+    },
+    {
+     "text": "and",
+     "startSec": 43.687,
+     "endSec": 43.927
+    },
+    {
+     "text": "tell",
+     "startSec": 43.927,
+     "endSec": 44.087
+    },
+    {
+     "text": "me",
+     "startSec": 44.087,
+     "endSec": 44.247
+    },
+    {
+     "text": "the",
+     "startSec": 44.247,
+     "endSec": 44.347
+    },
+    {
+     "text": "address",
+     "startSec": 44.347,
+     "endSec": 44.627
+    },
+    {
+     "text": "in",
+     "startSec": 44.627,
+     "endSec": 44.887
+    },
+    {
+     "text": "the",
+     "startSec": 44.887,
+     "endSec": 44.987
+    },
+    {
+     "text": "notebook?",
+     "startSec": 44.987,
+     "endSec": 45.227
+    }
+   ],
+   "linking": [
+    {
+     "span": "Could you",
+     "type": "palatalization",
+     "ipa": "/ˈkʊdʒə/",
+     "noteJa": "Could の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「クッド ユー」ではなく「クッジャ」のように聞こえます。"
+    },
+    {
+     "span": "and tell",
+     "type": "weak-form",
+     "ipa": "/ən tɛl/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド テル」ではなく「アン テル」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "startSec": 46.766,
+   "endSec": 52.287,
+   "text": "Sure. Here's my passport, and the address is on the first page. Can you check it for me?",
+   "translationJa": "はい。これがパスポートです。住所は最初のページにあります。確認していただけますか？",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 46.766,
+     "endSec": 47.006
+    },
+    {
+     "text": "Here's my passport,",
+     "startSec": 47.346,
+     "endSec": 48.206
+    },
+    {
+     "text": "and the address is on the first page.",
+     "startSec": 48.206,
+     "endSec": 50.126
+    },
+    {
+     "text": "Can you check it for me?",
+     "startSec": 50.966,
+     "endSec": 51.826
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 46.766,
+     "endSec": 47.006
+    },
+    {
+     "text": "Here's",
+     "startSec": 47.346,
+     "endSec": 47.606
+    },
+    {
+     "text": "my",
+     "startSec": 47.606,
+     "endSec": 47.706
+    },
+    {
+     "text": "passport,",
+     "startSec": 47.706,
+     "endSec": 48.206
+    },
+    {
+     "text": "and",
+     "startSec": 48.206,
+     "endSec": 48.646
+    },
+    {
+     "text": "the",
+     "startSec": 48.646,
+     "endSec": 48.746
+    },
+    {
+     "text": "address",
+     "startSec": 48.746,
+     "endSec": 49.026
+    },
+    {
+     "text": "is",
+     "startSec": 49.026,
+     "endSec": 49.286
+    },
+    {
+     "text": "on",
+     "startSec": 49.286,
+     "endSec": 49.406
+    },
+    {
+     "text": "the",
+     "startSec": 49.406,
+     "endSec": 49.506
+    },
+    {
+     "text": "first",
+     "startSec": 49.506,
+     "endSec": 49.706
+    },
+    {
+     "text": "page.",
+     "startSec": 49.706,
+     "endSec": 50.126
+    },
+    {
+     "text": "Can",
+     "startSec": 50.966,
+     "endSec": 51.106
+    },
+    {
+     "text": "you",
+     "startSec": 51.106,
+     "endSec": 51.186
+    },
+    {
+     "text": "check",
+     "startSec": 51.186,
+     "endSec": 51.406
+    },
+    {
+     "text": "it",
+     "startSec": 51.406,
+     "endSec": 51.526
+    },
+    {
+     "text": "for",
+     "startSec": 51.526,
+     "endSec": 51.666
+    },
+    {
+     "text": "me?",
+     "startSec": 51.666,
+     "endSec": 51.826
+    }
+   ],
+   "linking": [
+    {
+     "span": "and the",
+     "type": "weak-form",
+     "ipa": "/ən ðə/",
+     "noteJa": "and が弱形になって /ən/ になり、the も /ðə/ になって、「アンド ザ」ではなく「アン ザ」のように軽く聞こえます。"
+    },
+    {
+     "span": "Can you",
+     "type": "weak-form",
+     "ipa": "/kən ju/",
+     "noteJa": "can が弱形になって /kən/ になり、「キャン ユー」ではなく「カンユ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "startSec": 52.787,
+   "endSec": 57.781,
+   "text": "Everything matches. Please sign here, and we can give you the bag right away.",
+   "translationJa": "一致しています。ここにご記入いただければ、すぐにかばんをお渡しします。",
+   "chunks": [
+    {
+     "text": "Everything matches.",
+     "startSec": 52.787,
+     "endSec": 53.747
+    },
+    {
+     "text": "Please sign here,",
+     "startSec": 54.187,
+     "endSec": 54.987
+    },
+    {
+     "text": "and we can give you the bag right away.",
+     "startSec": 55.307,
+     "endSec": 56.867
+    }
+   ],
+   "words": [
+    {
+     "text": "Everything",
+     "startSec": 52.787,
+     "endSec": 53.267
+    },
+    {
+     "text": "matches.",
+     "startSec": 53.267,
+     "endSec": 53.747
+    },
+    {
+     "text": "Please",
+     "startSec": 54.187,
+     "endSec": 54.387
+    },
+    {
+     "text": "sign",
+     "startSec": 54.387,
+     "endSec": 54.667
+    },
+    {
+     "text": "here,",
+     "startSec": 54.667,
+     "endSec": 54.987
+    },
+    {
+     "text": "and",
+     "startSec": 55.307,
+     "endSec": 55.407
+    },
+    {
+     "text": "we",
+     "startSec": 55.407,
+     "endSec": 55.527
+    },
+    {
+     "text": "can",
+     "startSec": 55.527,
+     "endSec": 55.667
+    },
+    {
+     "text": "give",
+     "startSec": 55.667,
+     "endSec": 55.847
+    },
+    {
+     "text": "you",
+     "startSec": 55.847,
+     "endSec": 56.007
+    },
+    {
+     "text": "the",
+     "startSec": 56.007,
+     "endSec": 56.107
+    },
+    {
+     "text": "bag",
+     "startSec": 56.107,
+     "endSec": 56.327
+    },
+    {
+     "text": "right",
+     "startSec": 56.327,
+     "endSec": 56.587
+    },
+    {
+     "text": "away.",
+     "startSec": 56.587,
+     "endSec": 56.867
+    }
+   ],
+   "linking": [
+    {
+     "span": "and we",
+     "type": "weak-form",
+     "ipa": "/ən wi/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド ウィー」ではなく「アン ウィ」のように軽く聞こえます。"
+    },
+    {
+     "span": "can give",
+     "type": "weak-form",
+     "ipa": "/kən ˈɡɪv/",
+     "noteJa": "can が弱形になって /kən/ になり、「キャン ギブ」ではなく「カン ギブ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "male",
+   "startSec": 58.281,
+   "endSec": 63.827,
+   "text": "Thank you so much for your help. I have a train to catch, but I was able to find it because of you.",
+   "translationJa": "本当にありがとうございます。次の電車があるので急ぐんですが、おかげで見つかりました。",
+   "chunks": [
+    {
+     "text": "Thank you so much for your help.",
+     "startSec": 58.281,
+     "endSec": 59.621
+    },
+    {
+     "text": "I have a train to catch,",
+     "startSec": 60.041,
+     "endSec": 61.041
+    },
+    {
+     "text": "but I was able to find it",
+     "startSec": 61.321,
+     "endSec": 62.341
+    },
+    {
+     "text": "because of you.",
+     "startSec": 62.341,
+     "endSec": 63.001
+    }
+   ],
+   "words": [
+    {
+     "text": "Thank",
+     "startSec": 58.281,
+     "endSec": 58.421
+    },
+    {
+     "text": "you",
+     "startSec": 58.421,
+     "endSec": 58.601
+    },
+    {
+     "text": "so",
+     "startSec": 58.601,
+     "endSec": 58.801
+    },
+    {
+     "text": "much",
+     "startSec": 58.801,
+     "endSec": 59.001
+    },
+    {
+     "text": "for",
+     "startSec": 59.001,
+     "endSec": 59.221
+    },
+    {
+     "text": "your",
+     "startSec": 59.221,
+     "endSec": 59.321
+    },
+    {
+     "text": "help.",
+     "startSec": 59.321,
+     "endSec": 59.621
+    },
+    {
+     "text": "I",
+     "startSec": 60.041,
+     "endSec": 60.141
+    },
+    {
+     "text": "have",
+     "startSec": 60.141,
+     "endSec": 60.261
+    },
+    {
+     "text": "a",
+     "startSec": 60.261,
+     "endSec": 60.361
+    },
+    {
+     "text": "train",
+     "startSec": 60.361,
+     "endSec": 60.541
+    },
+    {
+     "text": "to",
+     "startSec": 60.541,
+     "endSec": 60.761
+    },
+    {
+     "text": "catch,",
+     "startSec": 60.761,
+     "endSec": 61.041
+    },
+    {
+     "text": "but",
+     "startSec": 61.321,
+     "endSec": 61.401
+    },
+    {
+     "text": "I",
+     "startSec": 61.401,
+     "endSec": 61.501
+    },
+    {
+     "text": "was",
+     "startSec": 61.501,
+     "endSec": 61.601
+    },
+    {
+     "text": "able",
+     "startSec": 61.601,
+     "endSec": 61.761
+    },
+    {
+     "text": "to",
+     "startSec": 61.761,
+     "endSec": 61.961
+    },
+    {
+     "text": "find",
+     "startSec": 61.961,
+     "endSec": 62.201
+    },
+    {
+     "text": "it",
+     "startSec": 62.201,
+     "endSec": 62.341
+    },
+    {
+     "text": "because",
+     "startSec": 62.341,
+     "endSec": 62.541
+    },
+    {
+     "text": "of",
+     "startSec": 62.541,
+     "endSec": 62.821
+    },
+    {
+     "text": "you.",
+     "startSec": 62.821,
+     "endSec": 63.001
+    }
+   ],
+   "linking": [
+    {
+     "span": "for your",
+     "type": "weak-form",
+     "ipa": "/fər jər/",
+     "noteJa": "for が弱形になって /fər/ になり、your も弱く /jər/ になって、「フォー ヨア」ではなく「ファーヨア」のように軽く聞こえます。"
+    },
+    {
+     "span": "but I",
+     "type": "weak-form",
+     "ipa": "/bət aɪ/",
+     "noteJa": "but が弱形になって /bət/ になり、次の I とつながって、「バット アイ」ではなく「バライ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "female",
+   "startSec": 64.327,
+   "endSec": 68.859,
+   "text": "You're welcome. Please keep an eye on it, and have a safe trip home.",
+   "translationJa": "どういたしまして。お気をつけて、安全な旅を。",
+   "chunks": [
+    {
+     "text": "You're welcome.",
+     "startSec": 64.327,
+     "endSec": 64.887
+    },
+    {
+     "text": "Please keep an eye on it,",
+     "startSec": 65.247,
+     "endSec": 66.487
+    },
+    {
+     "text": "and have a safe trip home.",
+     "startSec": 66.727,
+     "endSec": 67.987
+    }
+   ],
+   "words": [
+    {
+     "text": "You're",
+     "startSec": 64.327,
+     "endSec": 64.507
+    },
+    {
+     "text": "welcome.",
+     "startSec": 64.507,
+     "endSec": 64.887
+    },
+    {
+     "text": "Please",
+     "startSec": 65.247,
+     "endSec": 65.507
+    },
+    {
+     "text": "keep",
+     "startSec": 65.507,
+     "endSec": 65.767
+    },
+    {
+     "text": "an",
+     "startSec": 65.767,
+     "endSec": 65.907
+    },
+    {
+     "text": "eye",
+     "startSec": 65.907,
+     "endSec": 66.107
+    },
+    {
+     "text": "on",
+     "startSec": 66.107,
+     "endSec": 66.327
+    },
+    {
+     "text": "it,",
+     "startSec": 66.327,
+     "endSec": 66.487
+    },
+    {
+     "text": "and",
+     "startSec": 66.727,
+     "endSec": 66.867
+    },
+    {
+     "text": "have",
+     "startSec": 66.867,
+     "endSec": 67.027
+    },
+    {
+     "text": "a",
+     "startSec": 67.027,
+     "endSec": 67.127
+    },
+    {
+     "text": "safe",
+     "startSec": 67.127,
+     "endSec": 67.387
+    },
+    {
+     "text": "trip",
+     "startSec": 67.387,
+     "endSec": 67.707
+    },
+    {
+     "text": "home.",
+     "startSec": 67.707,
+     "endSec": 67.987
+    }
+   ],
+   "linking": [
+    {
+     "span": "and have",
+     "type": "weak-form",
+     "ipa": "/ən hæv/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド ハブ」ではなく「アン ハブ」のように軽く聞こえます。"
+    },
+    {
+     "span": "keep an",
+     "type": "linking",
+     "ipa": "/ˈkiːp‿ən/",
+     "noteJa": "keep の語尾の /p/ が次の an の母音につながって、「キープ アン」が「キーパン」のように一息で聞こえます。"
+    }
+   ]
+  }
+ ]
+}

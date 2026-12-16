@@ -1,0 +1,309 @@
+{
+ "title": "At the Lost and Found",
+ "titleJa": "忘れ物取扱所で",
+ "type": "conversation",
+ "level": "intermediate",
+ "category": "lost-and-found",
+ "speakerNames": {
+  "female": "Clerk",
+  "male": "Ken"
+ },
+ "lines": [
+  {
+   "speaker": "male",
+   "text": "Excuse me. I was on the two o'clock train from the airport, and I think I left my bag on it.",
+   "chunks": [
+    "Excuse me.",
+    "I was on the two o'clock train from the airport,",
+    "and I think I left my bag on it."
+   ],
+   "translationJa": "すみません。空港発 2 時の電車に乗っていた者ですが、かばんを車内に忘れたと思うんです。",
+   "linking": [
+    {
+     "span": "was on",
+     "type": "weak-form",
+     "ipa": "/wəz ɑn/",
+     "noteJa": "was が弱形になって /wəz/ になり、「ワズ オン」ではなく「ワゾン」のように軽く聞こえます。"
+    },
+    {
+     "span": "from the",
+     "type": "weak-form",
+     "ipa": "/frəm ðə/",
+     "noteJa": "from が弱形になって /frəm/ になり、the も /ðə/ になって、「フロム ザ」ではなく「フラム ザ」のように軽く聞こえます。"
+    }
+   ],
+   "index": 1
+  },
+  {
+   "speaker": "female",
+   "text": "I see. Can you tell me what it looks like, and where you were sitting?",
+   "chunks": [
+    "I see.",
+    "Can you tell me what it looks like,",
+    "and where you were sitting?"
+   ],
+   "translationJa": "承りました。どんな見た目のかばんで、どちらにお座りだったか教えていただけますか？",
+   "linking": [
+    {
+     "span": "Can you",
+     "type": "weak-form",
+     "ipa": "/kən ju/",
+     "noteJa": "can が弱形になって /kən/ になり、「キャン ユー」ではなく「カンユ」のように軽く聞こえます。"
+    },
+    {
+     "span": "and where",
+     "type": "weak-form",
+     "ipa": "/ən wɛr/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド ウェア」ではなく「アン ウェア」のように軽く聞こえます。"
+    }
+   ],
+   "index": 2
+  },
+  {
+   "speaker": "male",
+   "text": "It's a small black backpack with a red tag. I was sitting near the door, but I had to run for my bus.",
+   "chunks": [
+    "It's a small black backpack with a red tag.",
+    "I was sitting near the door,",
+    "but I had to run for my bus."
+   ],
+   "translationJa": "赤いタグの付いた小さな黒いバックパックです。ドアの近くに座っていましたが、バスに走らなければならなかったんです。",
+   "linking": [
+    {
+     "span": "was sitting",
+     "type": "weak-form",
+     "ipa": "/wəz ˈsɪtɪŋ/",
+     "noteJa": "was が弱形になって /wəz/ になり、「ワズ シッティング」ではなく「ワズシッティング」のように軽く聞こえます。"
+    },
+    {
+     "span": "but I",
+     "type": "weak-form",
+     "ipa": "/bət aɪ/",
+     "noteJa": "but が弱形になって /bət/ になり、次の I とつながって、「バット アイ」ではなく「バライ」のように聞こえます。"
+    }
+   ],
+   "index": 3
+  },
+  {
+   "speaker": "female",
+   "text": "We had a few bags from that train. There was one near the front door, and the driver brought it here.",
+   "chunks": [
+    "We had a few bags from that train.",
+    "There was one near the front door,",
+    "and the driver brought it here."
+   ],
+   "translationJa": "その電車からかばんが数点届いています。前のドアの近くに一つあって、運転手がここへ持ってきましたよ。",
+   "linking": [
+    {
+     "span": "There was",
+     "type": "weak-form",
+     "ipa": "/ðər wəz/",
+     "noteJa": "there が弱形の /ðər/、was も /wəz/ になって、「ゼア ワズ」のようにはっきりは発音されず軽く聞こえます。"
+    },
+    {
+     "span": "and the",
+     "type": "weak-form",
+     "ipa": "/ən ðə/",
+     "noteJa": "and が弱形になって /ən/ になり、the も /ðə/ になって、「アンド ザ」ではなく「アン ザ」のように軽く聞こえます。"
+    }
+   ],
+   "index": 4
+  },
+  {
+   "speaker": "male",
+   "text": "That sounds like mine. Was there a blue notebook inside it?",
+   "chunks": [
+    "That sounds like mine.",
+    "Was there a blue notebook inside it?"
+   ],
+   "translationJa": "それらしいですね。中に青いノートは入っていましたか？",
+   "linking": [
+    {
+     "span": "Was there",
+     "type": "weak-form",
+     "ipa": "/wəz ðər/",
+     "noteJa": "was が弱形になって /wəz/、there も /ðər/ になって、「ワズ ゼア」ではなく「ワズァ」のように軽く聞こえます。"
+    }
+   ],
+   "index": 5
+  },
+  {
+   "speaker": "female",
+   "text": "Let me check for you now. There are some keys and a wallet, and yes, a blue notebook is in the front pocket.",
+   "chunks": [
+    "Let me check for you now.",
+    "There are some keys and a wallet,",
+    "and yes, a blue notebook is in the front pocket."
+   ],
+   "translationJa": "確認しますね。鍵と財布が入っていて……はい、青いノートが前のポケットに入っています。",
+   "linking": [
+    {
+     "span": "for you",
+     "type": "weak-form",
+     "ipa": "/fər ju/",
+     "noteJa": "for が弱形になって /fər/ になり、「フォー ユー」ではなく「ファーユ」のように軽く聞こえます。"
+    },
+    {
+     "span": "There are",
+     "type": "weak-form",
+     "ipa": "/ðər ər/",
+     "noteJa": "there が弱形の /ðər/、are も /ər/ になって、「ゼア アー」のようにはっきりは発音されず軽く聞こえます。"
+    }
+   ],
+   "index": 6
+  },
+  {
+   "speaker": "male",
+   "text": "Oh, thank goodness. That notebook was a gift from my teacher, so I was worried about it.",
+   "chunks": [
+    "Oh, thank goodness.",
+    "That notebook was a gift from my teacher,",
+    "so I was worried about it."
+   ],
+   "translationJa": "ああ、よかった。あのノートは先生からの贈り物なので、心配していたんです。",
+   "linking": [
+    {
+     "span": "was a",
+     "type": "weak-form",
+     "ipa": "/wəz ə/",
+     "noteJa": "was が弱形になって /wəz/ になり、次の a とつながって、「ワズ ア」ではなく「ワザ」のように軽く聞こえます。"
+    },
+    {
+     "span": "from my",
+     "type": "weak-form",
+     "ipa": "/frəm maɪ/",
+     "noteJa": "from が弱形になって /frəm/ になり、「フロム マイ」ではなく「フラム マイ」のように軽く聞こえます。"
+    }
+   ],
+   "index": 7
+  },
+  {
+   "speaker": "female",
+   "text": "I'm glad we have it. Could you show me some ID and tell me the address in the notebook?",
+   "chunks": [
+    "I'm glad we have it.",
+    "Could you show me some ID",
+    "and tell me the address in the notebook?"
+   ],
+   "translationJa": "見つかってよかったです。身分証をご提示いただいて、ノートに書かれた住所を教えていただけますか？",
+   "linking": [
+    {
+     "span": "Could you",
+     "type": "palatalization",
+     "ipa": "/ˈkʊdʒə/",
+     "noteJa": "Could の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「クッド ユー」ではなく「クッジャ」のように聞こえます。"
+    },
+    {
+     "span": "and tell",
+     "type": "weak-form",
+     "ipa": "/ən tɛl/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド テル」ではなく「アン テル」のように軽く聞こえます。"
+    }
+   ],
+   "index": 8
+  },
+  {
+   "speaker": "male",
+   "text": "Sure. Here's my passport, and the address is on the first page. Can you check it for me?",
+   "chunks": [
+    "Sure.",
+    "Here's my passport,",
+    "and the address is on the first page.",
+    "Can you check it for me?"
+   ],
+   "translationJa": "はい。これがパスポートです。住所は最初のページにあります。確認していただけますか？",
+   "linking": [
+    {
+     "span": "and the",
+     "type": "weak-form",
+     "ipa": "/ən ðə/",
+     "noteJa": "and が弱形になって /ən/ になり、the も /ðə/ になって、「アンド ザ」ではなく「アン ザ」のように軽く聞こえます。"
+    },
+    {
+     "span": "Can you",
+     "type": "weak-form",
+     "ipa": "/kən ju/",
+     "noteJa": "can が弱形になって /kən/ になり、「キャン ユー」ではなく「カンユ」のように軽く聞こえます。"
+    }
+   ],
+   "index": 9
+  },
+  {
+   "speaker": "female",
+   "text": "Everything matches. Please sign here, and we can give you the bag right away.",
+   "chunks": [
+    "Everything matches.",
+    "Please sign here,",
+    "and we can give you the bag right away."
+   ],
+   "translationJa": "一致しています。ここにご記入いただければ、すぐにかばんをお渡しします。",
+   "linking": [
+    {
+     "span": "and we",
+     "type": "weak-form",
+     "ipa": "/ən wi/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド ウィー」ではなく「アン ウィ」のように軽く聞こえます。"
+    },
+    {
+     "span": "can give",
+     "type": "weak-form",
+     "ipa": "/kən ˈɡɪv/",
+     "noteJa": "can が弱形になって /kən/ になり、「キャン ギブ」ではなく「カン ギブ」のように軽く聞こえます。"
+    }
+   ],
+   "index": 10
+  },
+  {
+   "speaker": "male",
+   "text": "Thank you so much for your help. I have a train to catch, but I was able to find it because of you.",
+   "chunks": [
+    "Thank you so much for your help.",
+    "I have a train to catch,",
+    "but I was able to find it",
+    "because of you."
+   ],
+   "translationJa": "本当にありがとうございます。次の電車があるので急ぐんですが、おかげで見つかりました。",
+   "linking": [
+    {
+     "span": "for your",
+     "type": "weak-form",
+     "ipa": "/fər jər/",
+     "noteJa": "for が弱形になって /fər/ になり、your も弱く /jər/ になって、「フォー ヨア」ではなく「ファーヨア」のように軽く聞こえます。"
+    },
+    {
+     "span": "but I",
+     "type": "weak-form",
+     "ipa": "/bət aɪ/",
+     "noteJa": "but が弱形になって /bət/ になり、次の I とつながって、「バット アイ」ではなく「バライ」のように聞こえます。"
+    }
+   ],
+   "index": 11
+  },
+  {
+   "speaker": "female",
+   "text": "You're welcome. Please keep an eye on it, and have a safe trip home.",
+   "chunks": [
+    "You're welcome.",
+    "Please keep an eye on it,",
+    "and have a safe trip home."
+   ],
+   "translationJa": "どういたしまして。お気をつけて、安全な旅を。",
+   "linking": [
+    {
+     "span": "and have",
+     "type": "weak-form",
+     "ipa": "/ən hæv/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド ハブ」ではなく「アン ハブ」のように軽く聞こえます。"
+    },
+    {
+     "span": "keep an",
+     "type": "linking",
+     "ipa": "/ˈkiːp‿ən/",
+     "noteJa": "keep の語尾の /p/ が次の an の母音につながって、「キープ アン」が「キーパン」のように一息で聞こえます。"
+    }
+   ],
+   "index": 12
+  }
+ ],
+ "id": "at-the-lost-and-found"
+}

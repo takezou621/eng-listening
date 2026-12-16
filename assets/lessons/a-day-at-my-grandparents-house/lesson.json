@@ -1,0 +1,1630 @@
+{
+ "id": "a-day-at-my-grandparents-house",
+ "title": "A Day at My Grandparents' House",
+ "titleJa": "祖父母の家で過ごした一日",
+ "type": "monologue",
+ "level": "beginner",
+ "category": "family-visit",
+ "audio": "audio.m4a",
+ "durationSec": 72.189,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-16T06:59:48Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 5.361,
+   "text": "Last Sunday, my parents and I took a bus to my grandparents' house in the countryside.",
+   "translationJa": "先週日曜日、両親と私はバスで田舎の祖父母の家へ行きました。",
+   "chunks": [
+    {
+     "text": "Last Sunday,",
+     "startSec": 0.0,
+     "endSec": 0.64
+    },
+    {
+     "text": "my parents and I took a bus",
+     "startSec": 0.92,
+     "endSec": 2.36
+    },
+    {
+     "text": "to my grandparents' house in the countryside.",
+     "startSec": 2.36,
+     "endSec": 4.22
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.2
+    },
+    {
+     "text": "Sunday,",
+     "startSec": 0.2,
+     "endSec": 0.64
+    },
+    {
+     "text": "my",
+     "startSec": 0.92,
+     "endSec": 1.04
+    },
+    {
+     "text": "parents",
+     "startSec": 1.04,
+     "endSec": 1.42
+    },
+    {
+     "text": "and",
+     "startSec": 1.42,
+     "endSec": 1.66
+    },
+    {
+     "text": "I",
+     "startSec": 1.66,
+     "endSec": 1.82
+    },
+    {
+     "text": "took",
+     "startSec": 1.82,
+     "endSec": 2.0
+    },
+    {
+     "text": "a",
+     "startSec": 2.0,
+     "endSec": 2.14
+    },
+    {
+     "text": "bus",
+     "startSec": 2.14,
+     "endSec": 2.36
+    },
+    {
+     "text": "to",
+     "startSec": 2.36,
+     "endSec": 2.6
+    },
+    {
+     "text": "my",
+     "startSec": 2.6,
+     "endSec": 2.74
+    },
+    {
+     "text": "grandparents'",
+     "startSec": 2.74,
+     "endSec": 3.08
+    },
+    {
+     "text": "house",
+     "startSec": 3.08,
+     "endSec": 3.54
+    },
+    {
+     "text": "in",
+     "startSec": 3.54,
+     "endSec": 3.84
+    },
+    {
+     "text": "the",
+     "startSec": 3.84,
+     "endSec": 3.94
+    },
+    {
+     "text": "countryside.",
+     "startSec": 3.94,
+     "endSec": 4.22
+    }
+   ],
+   "linking": [
+    {
+     "span": "and I",
+     "type": "weak-form",
+     "ipa": "/ən aɪ/",
+     "noteJa": "and が弱形になって /ən/ になり、次の I とつながって、「アンドアイ」ではなく「アナイ」のように聞こえます。"
+    },
+    {
+     "span": "to my",
+     "type": "weak-form",
+     "ipa": "/tə maɪ/",
+     "noteJa": "to が弱形になって /tə/ になり、「トゥー マイ」ではなく「タ マイ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 5.861,
+   "endSec": 10.825,
+   "text": "The trip was long but I was excited because I had not seen them for two months.",
+   "translationJa": "道のりは長かったですが、2 か月ぶりに会えるのでワクワクしていました。",
+   "chunks": [
+    {
+     "text": "The trip was long but I was excited",
+     "startSec": 5.861,
+     "endSec": 7.681
+    },
+    {
+     "text": "because I had not seen them for two months.",
+     "startSec": 7.681,
+     "endSec": 9.841
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 5.861,
+     "endSec": 5.941
+    },
+    {
+     "text": "trip",
+     "startSec": 5.941,
+     "endSec": 6.181
+    },
+    {
+     "text": "was",
+     "startSec": 6.181,
+     "endSec": 6.421
+    },
+    {
+     "text": "long",
+     "startSec": 6.421,
+     "endSec": 6.761
+    },
+    {
+     "text": "but",
+     "startSec": 6.761,
+     "endSec": 7.101
+    },
+    {
+     "text": "I",
+     "startSec": 7.101,
+     "endSec": 7.221
+    },
+    {
+     "text": "was",
+     "startSec": 7.221,
+     "endSec": 7.341
+    },
+    {
+     "text": "excited",
+     "startSec": 7.341,
+     "endSec": 7.681
+    },
+    {
+     "text": "because",
+     "startSec": 7.681,
+     "endSec": 8.181
+    },
+    {
+     "text": "I",
+     "startSec": 8.181,
+     "endSec": 8.341
+    },
+    {
+     "text": "had",
+     "startSec": 8.341,
+     "endSec": 8.501
+    },
+    {
+     "text": "not",
+     "startSec": 8.501,
+     "endSec": 8.701
+    },
+    {
+     "text": "seen",
+     "startSec": 8.701,
+     "endSec": 9.001
+    },
+    {
+     "text": "them",
+     "startSec": 9.001,
+     "endSec": 9.181
+    },
+    {
+     "text": "for",
+     "startSec": 9.181,
+     "endSec": 9.381
+    },
+    {
+     "text": "two",
+     "startSec": 9.381,
+     "endSec": 9.561
+    },
+    {
+     "text": "months.",
+     "startSec": 9.561,
+     "endSec": 9.841
+    }
+   ],
+   "linking": [
+    {
+     "span": "was long",
+     "type": "weak-form",
+     "ipa": "/wəz lɔŋ/",
+     "noteJa": "was が弱形になって /wəz/ になり、「ワズ ロング」ではなく「ワズロング」のように軽く聞こえます。"
+    },
+    {
+     "span": "but I",
+     "type": "weak-form",
+     "ipa": "/bət aɪ/",
+     "noteJa": "but が弱形になって /bət/ になり、次の I とつながって、「バット アイ」ではなく「バライ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 11.325,
+   "endSec": 17.064,
+   "text": "My grandfather was waiting at the bus stop, and he gave us a big smile and a warm hug.",
+   "translationJa": "祖父がバス停で待っていてくれて、にっこり笑って温かい抱擁をしてくれました。",
+   "chunks": [
+    {
+     "text": "My grandfather was waiting at the bus stop,",
+     "startSec": 11.325,
+     "endSec": 13.425
+    },
+    {
+     "text": "and he gave us a big smile",
+     "startSec": 13.805,
+     "endSec": 15.165
+    },
+    {
+     "text": "and a warm hug.",
+     "startSec": 15.165,
+     "endSec": 16.225
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 11.325,
+     "endSec": 11.445
+    },
+    {
+     "text": "grandfather",
+     "startSec": 11.445,
+     "endSec": 11.905
+    },
+    {
+     "text": "was",
+     "startSec": 11.905,
+     "endSec": 12.245
+    },
+    {
+     "text": "waiting",
+     "startSec": 12.245,
+     "endSec": 12.545
+    },
+    {
+     "text": "at",
+     "startSec": 12.545,
+     "endSec": 12.765
+    },
+    {
+     "text": "the",
+     "startSec": 12.765,
+     "endSec": 12.865
+    },
+    {
+     "text": "bus",
+     "startSec": 12.865,
+     "endSec": 13.045
+    },
+    {
+     "text": "stop,",
+     "startSec": 13.045,
+     "endSec": 13.425
+    },
+    {
+     "text": "and",
+     "startSec": 13.805,
+     "endSec": 13.925
+    },
+    {
+     "text": "he",
+     "startSec": 13.925,
+     "endSec": 14.045
+    },
+    {
+     "text": "gave",
+     "startSec": 14.045,
+     "endSec": 14.225
+    },
+    {
+     "text": "us",
+     "startSec": 14.225,
+     "endSec": 14.465
+    },
+    {
+     "text": "a",
+     "startSec": 14.465,
+     "endSec": 14.585
+    },
+    {
+     "text": "big",
+     "startSec": 14.585,
+     "endSec": 14.805
+    },
+    {
+     "text": "smile",
+     "startSec": 14.805,
+     "endSec": 15.165
+    },
+    {
+     "text": "and",
+     "startSec": 15.165,
+     "endSec": 15.545
+    },
+    {
+     "text": "a",
+     "startSec": 15.545,
+     "endSec": 15.665
+    },
+    {
+     "text": "warm",
+     "startSec": 15.665,
+     "endSec": 15.865
+    },
+    {
+     "text": "hug.",
+     "startSec": 15.865,
+     "endSec": 16.225
+    }
+   ],
+   "linking": [
+    {
+     "span": "at the",
+     "type": "weak-form",
+     "ipa": "/ət ðə/",
+     "noteJa": "at が弱形になって /ət/ になり、the も /ðə/ になって、「アット ザ」ではなく「アッ ザ」のように軽く聞こえます。"
+    },
+    {
+     "span": "and he",
+     "type": "weak-form",
+     "ipa": "/ən hi/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド ヒー」ではなく「アン ヒー」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 17.564,
+   "endSec": 22.536,
+   "text": "At the house, my grandmother made some sandwiches for us and asked about school.",
+   "translationJa": "家では祖母がサンドイッチを作ってくれて、学校のことを聞いてきました。",
+   "chunks": [
+    {
+     "text": "At the house,",
+     "startSec": 17.564,
+     "endSec": 18.104
+    },
+    {
+     "text": "my grandmother made some sandwiches for us",
+     "startSec": 18.404,
+     "endSec": 20.504
+    },
+    {
+     "text": "and asked about school.",
+     "startSec": 20.504,
+     "endSec": 21.604
+    }
+   ],
+   "words": [
+    {
+     "text": "At",
+     "startSec": 17.564,
+     "endSec": 17.644
+    },
+    {
+     "text": "the",
+     "startSec": 17.644,
+     "endSec": 17.764
+    },
+    {
+     "text": "house,",
+     "startSec": 17.764,
+     "endSec": 18.104
+    },
+    {
+     "text": "my",
+     "startSec": 18.404,
+     "endSec": 18.544
+    },
+    {
+     "text": "grandmother",
+     "startSec": 18.544,
+     "endSec": 18.944
+    },
+    {
+     "text": "made",
+     "startSec": 18.944,
+     "endSec": 19.324
+    },
+    {
+     "text": "some",
+     "startSec": 19.324,
+     "endSec": 19.544
+    },
+    {
+     "text": "sandwiches",
+     "startSec": 19.544,
+     "endSec": 19.944
+    },
+    {
+     "text": "for",
+     "startSec": 19.944,
+     "endSec": 20.344
+    },
+    {
+     "text": "us",
+     "startSec": 20.344,
+     "endSec": 20.504
+    },
+    {
+     "text": "and",
+     "startSec": 20.504,
+     "endSec": 20.724
+    },
+    {
+     "text": "asked",
+     "startSec": 20.724,
+     "endSec": 20.944
+    },
+    {
+     "text": "about",
+     "startSec": 20.944,
+     "endSec": 21.264
+    },
+    {
+     "text": "school.",
+     "startSec": 21.264,
+     "endSec": 21.604
+    }
+   ],
+   "linking": [
+    {
+     "span": "At the",
+     "type": "weak-form",
+     "ipa": "/ət ðə/",
+     "noteJa": "at が弱形になって /ət/ になり、the も /ðə/ になって、「アット ザ」ではなく「アッ ザ」のように軽く聞こえます。"
+    },
+    {
+     "span": "for us",
+     "type": "weak-form",
+     "ipa": "/fər əs/",
+     "noteJa": "for が弱形になって /fər/、us も /əs/ になって、「フォー アス」ではなく「ファーラス」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 23.036,
+   "endSec": 28.892,
+   "text": "After lunch, my grandfather took me to the garden and showed me some tomatoes that were still green.",
+   "translationJa": "昼食のあと、祖父は私を庭へ連れて行き、まだ青いトマトを見せてくれました。",
+   "chunks": [
+    {
+     "text": "After lunch,",
+     "startSec": 23.036,
+     "endSec": 23.616
+    },
+    {
+     "text": "my grandfather took me to the garden",
+     "startSec": 23.856,
+     "endSec": 25.456
+    },
+    {
+     "text": "and showed me some tomatoes",
+     "startSec": 25.456,
+     "endSec": 26.836
+    },
+    {
+     "text": "that were still green.",
+     "startSec": 26.836,
+     "endSec": 27.976
+    }
+   ],
+   "words": [
+    {
+     "text": "After",
+     "startSec": 23.036,
+     "endSec": 23.296
+    },
+    {
+     "text": "lunch,",
+     "startSec": 23.296,
+     "endSec": 23.616
+    },
+    {
+     "text": "my",
+     "startSec": 23.856,
+     "endSec": 23.976
+    },
+    {
+     "text": "grandfather",
+     "startSec": 23.976,
+     "endSec": 24.396
+    },
+    {
+     "text": "took",
+     "startSec": 24.396,
+     "endSec": 24.776
+    },
+    {
+     "text": "me",
+     "startSec": 24.776,
+     "endSec": 24.996
+    },
+    {
+     "text": "to",
+     "startSec": 24.996,
+     "endSec": 25.116
+    },
+    {
+     "text": "the",
+     "startSec": 25.116,
+     "endSec": 25.216
+    },
+    {
+     "text": "garden",
+     "startSec": 25.216,
+     "endSec": 25.456
+    },
+    {
+     "text": "and",
+     "startSec": 25.456,
+     "endSec": 25.836
+    },
+    {
+     "text": "showed",
+     "startSec": 25.836,
+     "endSec": 26.076
+    },
+    {
+     "text": "me",
+     "startSec": 26.076,
+     "endSec": 26.296
+    },
+    {
+     "text": "some",
+     "startSec": 26.296,
+     "endSec": 26.536
+    },
+    {
+     "text": "tomatoes",
+     "startSec": 26.536,
+     "endSec": 26.836
+    },
+    {
+     "text": "that",
+     "startSec": 26.836,
+     "endSec": 27.256
+    },
+    {
+     "text": "were",
+     "startSec": 27.256,
+     "endSec": 27.396
+    },
+    {
+     "text": "still",
+     "startSec": 27.396,
+     "endSec": 27.636
+    },
+    {
+     "text": "green.",
+     "startSec": 27.636,
+     "endSec": 27.976
+    }
+   ],
+   "linking": [
+    {
+     "span": "to the",
+     "type": "weak-form",
+     "ipa": "/tə ðə/",
+     "noteJa": "to が弱形になって /tə/ になり、the も /ðə/ になって、「トゥー ザ」ではなく「タ ザ」のように軽く聞こえます。"
+    },
+    {
+     "span": "and showed",
+     "type": "weak-form",
+     "ipa": "/ən ʃoʊd/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド ショウド」ではなく「アン ショウド」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 29.392,
+   "endSec": 34.056,
+   "text": "He said, \"You can pick them when they are red, and that will be in a few weeks.\"",
+   "translationJa": "祖父は「赤くなったら摘んでいいよ。あと数週間だね」と言いました。",
+   "chunks": [
+    {
+     "text": "He said,",
+     "startSec": 29.392,
+     "endSec": 29.812
+    },
+    {
+     "text": "\"You can pick them when they are red,",
+     "startSec": 30.012,
+     "endSec": 31.472
+    },
+    {
+     "text": "and that will be in a few weeks.\"",
+     "startSec": 31.772,
+     "endSec": 33.052
+    }
+   ],
+   "words": [
+    {
+     "text": "He",
+     "startSec": 29.392,
+     "endSec": 29.512
+    },
+    {
+     "text": "said,",
+     "startSec": 29.512,
+     "endSec": 29.812
+    },
+    {
+     "text": "\"You",
+     "startSec": 30.012,
+     "endSec": 30.132
+    },
+    {
+     "text": "can",
+     "startSec": 30.132,
+     "endSec": 30.272
+    },
+    {
+     "text": "pick",
+     "startSec": 30.272,
+     "endSec": 30.472
+    },
+    {
+     "text": "them",
+     "startSec": 30.472,
+     "endSec": 30.712
+    },
+    {
+     "text": "when",
+     "startSec": 30.712,
+     "endSec": 30.912
+    },
+    {
+     "text": "they",
+     "startSec": 30.912,
+     "endSec": 31.092
+    },
+    {
+     "text": "are",
+     "startSec": 31.092,
+     "endSec": 31.192
+    },
+    {
+     "text": "red,",
+     "startSec": 31.192,
+     "endSec": 31.472
+    },
+    {
+     "text": "and",
+     "startSec": 31.772,
+     "endSec": 31.892
+    },
+    {
+     "text": "that",
+     "startSec": 31.892,
+     "endSec": 32.032
+    },
+    {
+     "text": "will",
+     "startSec": 32.032,
+     "endSec": 32.192
+    },
+    {
+     "text": "be",
+     "startSec": 32.192,
+     "endSec": 32.372
+    },
+    {
+     "text": "in",
+     "startSec": 32.372,
+     "endSec": 32.532
+    },
+    {
+     "text": "a",
+     "startSec": 32.532,
+     "endSec": 32.612
+    },
+    {
+     "text": "few",
+     "startSec": 32.612,
+     "endSec": 32.792
+    },
+    {
+     "text": "weeks.\"",
+     "startSec": 32.792,
+     "endSec": 33.052
+    }
+   ],
+   "linking": [
+    {
+     "span": "can pick",
+     "type": "weak-form",
+     "ipa": "/kən pɪk/",
+     "noteJa": "can が弱形になって /kən/ になり、「キャン ピック」ではなく「カン ピック」のように軽く聞こえます。"
+    },
+    {
+     "span": "and that",
+     "type": "weak-form",
+     "ipa": "/ən ðət/",
+     "noteJa": "and が弱形になって /ən/、that も接続詞として /ðət/ になって、「アンド ザット」ではなく「アン ザッ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 34.556,
+   "endSec": 40.259,
+   "text": "I was surprised because they looked like small oranges, but he told me they were still growing.",
+   "translationJa": "小さいオレンジみたいでびっくりしましたが、祖父はまだ育っている最中だと言いました。",
+   "chunks": [
+    {
+     "text": "I was surprised",
+     "startSec": 34.556,
+     "endSec": 35.256
+    },
+    {
+     "text": "because they looked like small oranges,",
+     "startSec": 35.256,
+     "endSec": 37.236
+    },
+    {
+     "text": "but he told me they were still growing.",
+     "startSec": 37.696,
+     "endSec": 39.356
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 34.556,
+     "endSec": 34.656
+    },
+    {
+     "text": "was",
+     "startSec": 34.656,
+     "endSec": 34.796
+    },
+    {
+     "text": "surprised",
+     "startSec": 34.796,
+     "endSec": 35.256
+    },
+    {
+     "text": "because",
+     "startSec": 35.256,
+     "endSec": 35.796
+    },
+    {
+     "text": "they",
+     "startSec": 35.796,
+     "endSec": 36.036
+    },
+    {
+     "text": "looked",
+     "startSec": 36.036,
+     "endSec": 36.236
+    },
+    {
+     "text": "like",
+     "startSec": 36.236,
+     "endSec": 36.476
+    },
+    {
+     "text": "small",
+     "startSec": 36.476,
+     "endSec": 36.736
+    },
+    {
+     "text": "oranges,",
+     "startSec": 36.736,
+     "endSec": 37.236
+    },
+    {
+     "text": "but",
+     "startSec": 37.696,
+     "endSec": 37.816
+    },
+    {
+     "text": "he",
+     "startSec": 37.816,
+     "endSec": 37.916
+    },
+    {
+     "text": "told",
+     "startSec": 37.916,
+     "endSec": 38.116
+    },
+    {
+     "text": "me",
+     "startSec": 38.116,
+     "endSec": 38.396
+    },
+    {
+     "text": "they",
+     "startSec": 38.396,
+     "endSec": 38.556
+    },
+    {
+     "text": "were",
+     "startSec": 38.556,
+     "endSec": 38.696
+    },
+    {
+     "text": "still",
+     "startSec": 38.696,
+     "endSec": 38.936
+    },
+    {
+     "text": "growing.",
+     "startSec": 38.936,
+     "endSec": 39.356
+    }
+   ],
+   "linking": [
+    {
+     "span": "was surprised",
+     "type": "weak-form",
+     "ipa": "/wəz sərˈpraɪzd/",
+     "noteJa": "was が弱形になって /wəz/ になり、「ワズ サプライズド」ではなく「ワズサプライズド」のように軽く聞こえます。"
+    },
+    {
+     "span": "but he",
+     "type": "weak-form",
+     "ipa": "/bət hi/",
+     "noteJa": "but が弱形になって /bət/ になり、「バット ヒー」ではなく「バッ ヒー」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 40.759,
+   "endSec": 46.374,
+   "text": "In the evening, we all sat in the kitchen and listened to some old stories from my grandfather.",
+   "translationJa": "夕方はみんなで台所に座り、祖父の昔話を聞きました。",
+   "chunks": [
+    {
+     "text": "In the evening,",
+     "startSec": 40.759,
+     "endSec": 41.319
+    },
+    {
+     "text": "we all sat in the kitchen",
+     "startSec": 41.319,
+     "endSec": 42.739
+    },
+    {
+     "text": "and listened to some old stories",
+     "startSec": 42.739,
+     "endSec": 44.399
+    },
+    {
+     "text": "from my grandfather.",
+     "startSec": 44.399,
+     "endSec": 45.339
+    }
+   ],
+   "words": [
+    {
+     "text": "In",
+     "startSec": 40.759,
+     "endSec": 40.859
+    },
+    {
+     "text": "the",
+     "startSec": 40.859,
+     "endSec": 40.979
+    },
+    {
+     "text": "evening,",
+     "startSec": 40.979,
+     "endSec": 41.319
+    },
+    {
+     "text": "we",
+     "startSec": 41.319,
+     "endSec": 41.699
+    },
+    {
+     "text": "all",
+     "startSec": 41.699,
+     "endSec": 41.879
+    },
+    {
+     "text": "sat",
+     "startSec": 41.879,
+     "endSec": 42.199
+    },
+    {
+     "text": "in",
+     "startSec": 42.199,
+     "endSec": 42.399
+    },
+    {
+     "text": "the",
+     "startSec": 42.399,
+     "endSec": 42.499
+    },
+    {
+     "text": "kitchen",
+     "startSec": 42.499,
+     "endSec": 42.739
+    },
+    {
+     "text": "and",
+     "startSec": 42.739,
+     "endSec": 43.099
+    },
+    {
+     "text": "listened",
+     "startSec": 43.099,
+     "endSec": 43.359
+    },
+    {
+     "text": "to",
+     "startSec": 43.359,
+     "endSec": 43.659
+    },
+    {
+     "text": "some",
+     "startSec": 43.659,
+     "endSec": 43.879
+    },
+    {
+     "text": "old",
+     "startSec": 43.879,
+     "endSec": 44.059
+    },
+    {
+     "text": "stories",
+     "startSec": 44.059,
+     "endSec": 44.399
+    },
+    {
+     "text": "from",
+     "startSec": 44.399,
+     "endSec": 44.739
+    },
+    {
+     "text": "my",
+     "startSec": 44.739,
+     "endSec": 44.899
+    },
+    {
+     "text": "grandfather.",
+     "startSec": 44.899,
+     "endSec": 45.339
+    }
+   ],
+   "linking": [
+    {
+     "span": "and listened",
+     "type": "weak-form",
+     "ipa": "/ən ˈlɪsənd/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド リッスンド」ではなく「アン リッスンド」のように軽く聞こえます。"
+    },
+    {
+     "span": "from my",
+     "type": "weak-form",
+     "ipa": "/frəm maɪ/",
+     "noteJa": "from が弱形になって /frəm/ になり、「フロム マイ」ではなく「フラム マイ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 46.874,
+   "endSec": 52.85,
+   "text": "My grandmother said that there was no TV when she was young, and we talked for hours after dinner.",
+   "translationJa": "祖母は、若い頃はテレビがなくて、夕食のあと何時間もおしゃべりしていたと言いました。",
+   "chunks": [
+    {
+     "text": "My grandmother said",
+     "startSec": 46.874,
+     "endSec": 47.854
+    },
+    {
+     "text": "that there was no TV when she was young,",
+     "startSec": 47.854,
+     "endSec": 49.954
+    },
+    {
+     "text": "and we talked for hours after dinner.",
+     "startSec": 50.314,
+     "endSec": 51.954
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 46.874,
+     "endSec": 46.994
+    },
+    {
+     "text": "grandmother",
+     "startSec": 46.994,
+     "endSec": 47.414
+    },
+    {
+     "text": "said",
+     "startSec": 47.414,
+     "endSec": 47.854
+    },
+    {
+     "text": "that",
+     "startSec": 47.854,
+     "endSec": 48.094
+    },
+    {
+     "text": "there",
+     "startSec": 48.094,
+     "endSec": 48.254
+    },
+    {
+     "text": "was",
+     "startSec": 48.254,
+     "endSec": 48.394
+    },
+    {
+     "text": "no",
+     "startSec": 48.394,
+     "endSec": 48.634
+    },
+    {
+     "text": "TV",
+     "startSec": 48.634,
+     "endSec": 48.914
+    },
+    {
+     "text": "when",
+     "startSec": 48.914,
+     "endSec": 49.334
+    },
+    {
+     "text": "she",
+     "startSec": 49.334,
+     "endSec": 49.494
+    },
+    {
+     "text": "was",
+     "startSec": 49.494,
+     "endSec": 49.634
+    },
+    {
+     "text": "young,",
+     "startSec": 49.634,
+     "endSec": 49.954
+    },
+    {
+     "text": "and",
+     "startSec": 50.314,
+     "endSec": 50.434
+    },
+    {
+     "text": "we",
+     "startSec": 50.434,
+     "endSec": 50.554
+    },
+    {
+     "text": "talked",
+     "startSec": 50.554,
+     "endSec": 50.774
+    },
+    {
+     "text": "for",
+     "startSec": 50.774,
+     "endSec": 51.034
+    },
+    {
+     "text": "hours",
+     "startSec": 51.034,
+     "endSec": 51.314
+    },
+    {
+     "text": "after",
+     "startSec": 51.314,
+     "endSec": 51.614
+    },
+    {
+     "text": "dinner.",
+     "startSec": 51.614,
+     "endSec": 51.954
+    }
+   ],
+   "linking": [
+    {
+     "span": "there was",
+     "type": "weak-form",
+     "ipa": "/ðər wəz/",
+     "noteJa": "there が弱形の /ðər/、was も /wəz/ になって、「ゼア ワズ」のようにはっきりは発音されず軽く聞こえます。"
+    },
+    {
+     "span": "and we",
+     "type": "weak-form",
+     "ipa": "/ən wi/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド ウィー」ではなく「アン ウィ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 53.35,
+   "endSec": 58.792,
+   "text": "I asked her what she did for fun after dinner, and she said she played cards with her friends.",
+   "translationJa": "夕食のあとに何をして遊んでいたのか尋ねると、友達とトランプをしていたと答えてくれました。",
+   "chunks": [
+    {
+     "text": "I asked her what she did for fun after dinner,",
+     "startSec": 53.35,
+     "endSec": 55.49
+    },
+    {
+     "text": "and she said she played cards with her friends.",
+     "startSec": 55.85,
+     "endSec": 57.83
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 53.35,
+     "endSec": 53.43
+    },
+    {
+     "text": "asked",
+     "startSec": 53.43,
+     "endSec": 53.75
+    },
+    {
+     "text": "her",
+     "startSec": 53.75,
+     "endSec": 53.93
+    },
+    {
+     "text": "what",
+     "startSec": 53.93,
+     "endSec": 54.13
+    },
+    {
+     "text": "she",
+     "startSec": 54.13,
+     "endSec": 54.31
+    },
+    {
+     "text": "did",
+     "startSec": 54.31,
+     "endSec": 54.47
+    },
+    {
+     "text": "for",
+     "startSec": 54.47,
+     "endSec": 54.63
+    },
+    {
+     "text": "fun",
+     "startSec": 54.63,
+     "endSec": 54.85
+    },
+    {
+     "text": "after",
+     "startSec": 54.85,
+     "endSec": 55.17
+    },
+    {
+     "text": "dinner,",
+     "startSec": 55.17,
+     "endSec": 55.49
+    },
+    {
+     "text": "and",
+     "startSec": 55.85,
+     "endSec": 55.95
+    },
+    {
+     "text": "she",
+     "startSec": 55.95,
+     "endSec": 56.09
+    },
+    {
+     "text": "said",
+     "startSec": 56.09,
+     "endSec": 56.33
+    },
+    {
+     "text": "she",
+     "startSec": 56.33,
+     "endSec": 56.53
+    },
+    {
+     "text": "played",
+     "startSec": 56.53,
+     "endSec": 56.77
+    },
+    {
+     "text": "cards",
+     "startSec": 56.77,
+     "endSec": 57.05
+    },
+    {
+     "text": "with",
+     "startSec": 57.05,
+     "endSec": 57.39
+    },
+    {
+     "text": "her",
+     "startSec": 57.39,
+     "endSec": 57.51
+    },
+    {
+     "text": "friends.",
+     "startSec": 57.51,
+     "endSec": 57.83
+    }
+   ],
+   "linking": [
+    {
+     "span": "for fun",
+     "type": "weak-form",
+     "ipa": "/fər fʌn/",
+     "noteJa": "for が弱形になって /fər/ になり、「フォー ファン」ではなく「ファー ファン」のように軽く聞こえます。"
+    },
+    {
+     "span": "and she",
+     "type": "weak-form",
+     "ipa": "/ən ʃi/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド シー」ではなく「アン シー」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 59.292,
+   "endSec": 64.548,
+   "text": "On the way home, I was tired, but I was happy that I could talk with them so much.",
+   "translationJa": "帰り道は疲れていましたが、たくさん話せて嬉しかったです。",
+   "chunks": [
+    {
+     "text": "On the way home,",
+     "startSec": 59.292,
+     "endSec": 60.112
+    },
+    {
+     "text": "I was tired,",
+     "startSec": 60.352,
+     "endSec": 61.032
+    },
+    {
+     "text": "but I was happy",
+     "startSec": 61.372,
+     "endSec": 61.972
+    },
+    {
+     "text": "that I could talk with them so much.",
+     "startSec": 61.972,
+     "endSec": 63.592
+    }
+   ],
+   "words": [
+    {
+     "text": "On",
+     "startSec": 59.292,
+     "endSec": 59.432
+    },
+    {
+     "text": "the",
+     "startSec": 59.432,
+     "endSec": 59.552
+    },
+    {
+     "text": "way",
+     "startSec": 59.552,
+     "endSec": 59.732
+    },
+    {
+     "text": "home,",
+     "startSec": 59.732,
+     "endSec": 60.112
+    },
+    {
+     "text": "I",
+     "startSec": 60.352,
+     "endSec": 60.452
+    },
+    {
+     "text": "was",
+     "startSec": 60.452,
+     "endSec": 60.612
+    },
+    {
+     "text": "tired,",
+     "startSec": 60.612,
+     "endSec": 61.032
+    },
+    {
+     "text": "but",
+     "startSec": 61.372,
+     "endSec": 61.472
+    },
+    {
+     "text": "I",
+     "startSec": 61.472,
+     "endSec": 61.592
+    },
+    {
+     "text": "was",
+     "startSec": 61.592,
+     "endSec": 61.732
+    },
+    {
+     "text": "happy",
+     "startSec": 61.732,
+     "endSec": 61.972
+    },
+    {
+     "text": "that",
+     "startSec": 61.972,
+     "endSec": 62.252
+    },
+    {
+     "text": "I",
+     "startSec": 62.252,
+     "endSec": 62.352
+    },
+    {
+     "text": "could",
+     "startSec": 62.352,
+     "endSec": 62.492
+    },
+    {
+     "text": "talk",
+     "startSec": 62.492,
+     "endSec": 62.692
+    },
+    {
+     "text": "with",
+     "startSec": 62.692,
+     "endSec": 62.912
+    },
+    {
+     "text": "them",
+     "startSec": 62.912,
+     "endSec": 63.072
+    },
+    {
+     "text": "so",
+     "startSec": 63.072,
+     "endSec": 63.272
+    },
+    {
+     "text": "much.",
+     "startSec": 63.272,
+     "endSec": 63.592
+    }
+   ],
+   "linking": [
+    {
+     "span": "but I",
+     "type": "weak-form",
+     "ipa": "/bət aɪ/",
+     "noteJa": "but が弱形になって /bət/ になり、次の I とつながって、「バット アイ」ではなく「バライ」のように聞こえます。"
+    },
+    {
+     "span": "that I",
+     "type": "weak-form",
+     "ipa": "/ðət aɪ/",
+     "noteJa": "that が接続詞として弱形の /ðət/ になり、「ザット アイ」ではなく「ザッタイ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 65.048,
+   "endSec": 72.189,
+   "text": "It was a quiet day, and there was nothing special, but it was one of my favorite days this year and I want to go back soon.",
+   "translationJa": "静かな一日で、特別なことは何もありませんでしたが、今年で一番好きな日のひとつになり、また行きたいと思いました。",
+   "chunks": [
+    {
+     "text": "It was a quiet day,",
+     "startSec": 65.048,
+     "endSec": 66.128
+    },
+    {
+     "text": "and there was nothing special,",
+     "startSec": 66.128,
+     "endSec": 67.608
+    },
+    {
+     "text": "but it was one of my favorite days this year",
+     "startSec": 67.968,
+     "endSec": 69.968
+    },
+    {
+     "text": "and I want to go back soon.",
+     "startSec": 69.968,
+     "endSec": 71.328
+    }
+   ],
+   "words": [
+    {
+     "text": "It",
+     "startSec": 65.048,
+     "endSec": 65.128
+    },
+    {
+     "text": "was",
+     "startSec": 65.128,
+     "endSec": 65.288
+    },
+    {
+     "text": "a",
+     "startSec": 65.288,
+     "endSec": 65.428
+    },
+    {
+     "text": "quiet",
+     "startSec": 65.428,
+     "endSec": 65.708
+    },
+    {
+     "text": "day,",
+     "startSec": 65.708,
+     "endSec": 66.128
+    },
+    {
+     "text": "and",
+     "startSec": 66.128,
+     "endSec": 66.468
+    },
+    {
+     "text": "there",
+     "startSec": 66.468,
+     "endSec": 66.608
+    },
+    {
+     "text": "was",
+     "startSec": 66.608,
+     "endSec": 66.748
+    },
+    {
+     "text": "nothing",
+     "startSec": 66.748,
+     "endSec": 66.988
+    },
+    {
+     "text": "special,",
+     "startSec": 66.988,
+     "endSec": 67.608
+    },
+    {
+     "text": "but",
+     "startSec": 67.968,
+     "endSec": 68.088
+    },
+    {
+     "text": "it",
+     "startSec": 68.088,
+     "endSec": 68.188
+    },
+    {
+     "text": "was",
+     "startSec": 68.188,
+     "endSec": 68.328
+    },
+    {
+     "text": "one",
+     "startSec": 68.328,
+     "endSec": 68.548
+    },
+    {
+     "text": "of",
+     "startSec": 68.548,
+     "endSec": 68.648
+    },
+    {
+     "text": "my",
+     "startSec": 68.648,
+     "endSec": 68.808
+    },
+    {
+     "text": "favorite",
+     "startSec": 68.808,
+     "endSec": 69.148
+    },
+    {
+     "text": "days",
+     "startSec": 69.148,
+     "endSec": 69.408
+    },
+    {
+     "text": "this",
+     "startSec": 69.408,
+     "endSec": 69.668
+    },
+    {
+     "text": "year",
+     "startSec": 69.668,
+     "endSec": 69.968
+    },
+    {
+     "text": "and",
+     "startSec": 69.968,
+     "endSec": 70.228
+    },
+    {
+     "text": "I",
+     "startSec": 70.228,
+     "endSec": 70.348
+    },
+    {
+     "text": "want",
+     "startSec": 70.348,
+     "endSec": 70.508
+    },
+    {
+     "text": "to",
+     "startSec": 70.508,
+     "endSec": 70.668
+    },
+    {
+     "text": "go",
+     "startSec": 70.668,
+     "endSec": 70.808
+    },
+    {
+     "text": "back",
+     "startSec": 70.808,
+     "endSec": 71.008
+    },
+    {
+     "text": "soon.",
+     "startSec": 71.008,
+     "endSec": 71.328
+    }
+   ],
+   "linking": [
+    {
+     "span": "and there",
+     "type": "weak-form",
+     "ipa": "/ən ðər/",
+     "noteJa": "and が弱形になって /ən/、there も /ðər/ になって、「アンド ゼア」ではなく「アン ザー」のように軽く聞こえます。"
+    },
+    {
+     "span": "this year",
+     "type": "palatalization",
+     "ipa": "/ðɪʃ jɪr/",
+     "noteJa": "this の語尾の /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ディス イヤー」ではなく「ディッシュ イヤー」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}
