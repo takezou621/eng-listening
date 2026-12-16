@@ -956,6 +956,72 @@
         "type": "weak-form",
         "minCount": 8
       }
+    },
+    {
+      "id": "at-the-dry-cleaner",
+      "title": "At the Dry Cleaner",
+      "titleJa": "クリーニング店で",
+      "type": "conversation",
+      "level": "beginner",
+      "category": "dry-cleaner",
+      "situation": "クリーニング店の受付で店員と客が話す。預ける衣類・仕上がり日・コーヒーのしみ・プレスの有無・料金・受け取り時間を具体的に確認する。音変化注釈は同化 (assimilation) を中心に配置する: 語尾の子音が次の語頭の子音に合わせて調音位置が変わるもの (n→m: one blue / on Monday / can pick。n→ŋ: brown coat。t→p: bit more / right by。t→k: What can / hot coffee / that gives / cannot get)。同化が起きない語の組には assimilation を付けない。レッスン全体で assimilation を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "female",
+        "male"
+      ],
+      "focus": {
+        "type": "assimilation",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "training-for-a-half-marathon",
+      "title": "Training for a Half Marathon",
+      "titleJa": "ハーフマラソンに向けた練習",
+      "type": "monologue",
+      "level": "intermediate",
+      "category": "marathon",
+      "situation": "初めてのハーフマラソン完走までの半年を振り返るモノローグ。練習計画・早朝ラン・膝のけが・回復・大会当日・次の目標を描く。音変化注釈は同化 (assimilation) を中心に配置する: 語尾の子音が次の語頭の子音に合わせて調音位置が変わるもの (n→m: run my / run more / one more / ran before / in my。d→b: good plan。t→p: at my / it meant / hurt my。t→k: not keep)。同化が起きない語の組には assimilation を付けない。レッスン全体で assimilation を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "narrator"
+      ],
+      "focus": {
+        "type": "assimilation",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "a-trip-to-the-zoo",
+      "title": "A Trip to the Zoo",
+      "titleJa": "動物園へ行こう",
+      "type": "conversation",
+      "level": "beginner",
+      "category": "zoo",
+      "situation": "友人 2 人が動物園で園内地図を見ながら回る。ゾウの食事時間・カワウソの池・写真撮影・ゾウの親子・昼食の予定を話す。音変化注釈は侵入 (intrusion) を中心に配置する: en-US 音声で実際に起きる母音連続の渡り音 (/w/: go over / two of / Do I / Now it / go out。/j/: the elephants / they eat / They are / baby otter / stay over / three elephants / why everyone / ready on)。母音で終わる語と母音で始まる語の組にだけ付け、en-US で通常入らない intrusive /r/ や子音で始まる語の前には intrusion を付けない。レッスン全体で intrusion を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "female",
+        "male"
+      ],
+      "focus": {
+        "type": "intrusion",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "my-first-piano-recital",
+      "title": "My First Piano Recital",
+      "titleJa": "初めてのピアノ発表会",
+      "type": "monologue",
+      "level": "intermediate",
+      "category": "piano-recital",
+      "situation": "大人になってピアノを再開した人が、初めての発表会に出た経験を話すモノローグ。先生の誘い・ためらい・曲選び・毎晩の練習・当日の緊張・演奏・次の目標を描く。音変化注釈は侵入 (intrusion) を中心に配置する: en-US 音声で実際に起きる母音連続の渡り音 (/w/: piano after / so I / knew every / piano and / Now I。/j/: my own / play at / play in / the idea / every evening / day of / many of / the audience / the end / try a)。母音で終わる語と母音で始まる語の組にだけ付け、en-US で通常入らない intrusive /r/ や子音で始まる語の前には intrusion を付けない。レッスン全体で intrusion を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "narrator"
+      ],
+      "focus": {
+        "type": "intrusion",
+        "minCount": 8
+      }
     }
   ]
 }

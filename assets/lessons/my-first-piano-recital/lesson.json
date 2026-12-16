@@ -1,0 +1,1525 @@
+{
+ "id": "my-first-piano-recital",
+ "title": "My First Piano Recital",
+ "titleJa": "初めてのピアノ発表会",
+ "type": "monologue",
+ "level": "intermediate",
+ "category": "piano-recital",
+ "audio": "audio.m4a",
+ "durationSec": 68.889,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-16T20:35:23Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 5.171,
+   "text": "Two years ago, I went back to the piano after a break of almost twenty years.",
+   "translationJa": "2 年前、20 年近くのブランクを経て、またピアノを始めました。",
+   "chunks": [
+    {
+     "text": "Two years ago,",
+     "startSec": 0.0,
+     "endSec": 0.72
+    },
+    {
+     "text": "I went back to the piano",
+     "startSec": 0.96,
+     "endSec": 2.04
+    },
+    {
+     "text": "after a break of almost twenty years.",
+     "startSec": 2.04,
+     "endSec": 4.18
+    }
+   ],
+   "words": [
+    {
+     "text": "Two",
+     "startSec": 0.0,
+     "endSec": 0.14
+    },
+    {
+     "text": "years",
+     "startSec": 0.14,
+     "endSec": 0.4
+    },
+    {
+     "text": "ago,",
+     "startSec": 0.4,
+     "endSec": 0.72
+    },
+    {
+     "text": "I",
+     "startSec": 0.96,
+     "endSec": 1.04
+    },
+    {
+     "text": "went",
+     "startSec": 1.04,
+     "endSec": 1.22
+    },
+    {
+     "text": "back",
+     "startSec": 1.22,
+     "endSec": 1.44
+    },
+    {
+     "text": "to",
+     "startSec": 1.44,
+     "endSec": 1.62
+    },
+    {
+     "text": "the",
+     "startSec": 1.62,
+     "endSec": 1.72
+    },
+    {
+     "text": "piano",
+     "startSec": 1.72,
+     "endSec": 2.04
+    },
+    {
+     "text": "after",
+     "startSec": 2.04,
+     "endSec": 2.54
+    },
+    {
+     "text": "a",
+     "startSec": 2.54,
+     "endSec": 2.7
+    },
+    {
+     "text": "break",
+     "startSec": 2.7,
+     "endSec": 2.92
+    },
+    {
+     "text": "of",
+     "startSec": 2.92,
+     "endSec": 3.14
+    },
+    {
+     "text": "almost",
+     "startSec": 3.14,
+     "endSec": 3.38
+    },
+    {
+     "text": "twenty",
+     "startSec": 3.38,
+     "endSec": 3.78
+    },
+    {
+     "text": "years.",
+     "startSec": 3.78,
+     "endSec": 4.18
+    }
+   ],
+   "linking": [
+    {
+     "span": "piano after",
+     "type": "intrusion",
+     "ipa": "/piˈænoʊ‿w‿ˈæftər/",
+     "noteJa": "piano の母音 /oʊ/ の後ろに /w/ が挟まって after につながり、「ピアノ アフター」ではなく「ピアノウワフター」のように聞こえます。"
+    },
+    {
+     "span": "break of",
+     "type": "linking",
+     "ipa": "/breɪk‿əv/",
+     "noteJa": "break の語尾の /k/ が of の母音につながって、「ブレイク オブ」が「ブレイコブ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 5.671,
+   "endSec": 10.474,
+   "text": "My teacher is very kind, and she always lets me play at my own pace.",
+   "translationJa": "先生はとても優しくて、いつも自分のペースで弾かせてくれます。",
+   "chunks": [
+    {
+     "text": "My teacher is very kind,",
+     "startSec": 5.671,
+     "endSec": 7.091
+    },
+    {
+     "text": "and she always lets me play at my own pace.",
+     "startSec": 7.391,
+     "endSec": 9.471
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 5.671,
+     "endSec": 5.811
+    },
+    {
+     "text": "teacher",
+     "startSec": 5.811,
+     "endSec": 6.091
+    },
+    {
+     "text": "is",
+     "startSec": 6.091,
+     "endSec": 6.391
+    },
+    {
+     "text": "very",
+     "startSec": 6.391,
+     "endSec": 6.611
+    },
+    {
+     "text": "kind,",
+     "startSec": 6.611,
+     "endSec": 7.091
+    },
+    {
+     "text": "and",
+     "startSec": 7.391,
+     "endSec": 7.491
+    },
+    {
+     "text": "she",
+     "startSec": 7.491,
+     "endSec": 7.651
+    },
+    {
+     "text": "always",
+     "startSec": 7.651,
+     "endSec": 7.911
+    },
+    {
+     "text": "lets",
+     "startSec": 7.911,
+     "endSec": 8.231
+    },
+    {
+     "text": "me",
+     "startSec": 8.231,
+     "endSec": 8.411
+    },
+    {
+     "text": "play",
+     "startSec": 8.411,
+     "endSec": 8.691
+    },
+    {
+     "text": "at",
+     "startSec": 8.691,
+     "endSec": 8.851
+    },
+    {
+     "text": "my",
+     "startSec": 8.851,
+     "endSec": 8.991
+    },
+    {
+     "text": "own",
+     "startSec": 8.991,
+     "endSec": 9.191
+    },
+    {
+     "text": "pace.",
+     "startSec": 9.191,
+     "endSec": 9.471
+    }
+   ],
+   "linking": [
+    {
+     "span": "play at",
+     "type": "intrusion",
+     "ipa": "/pleɪ‿j‿æt/",
+     "noteJa": "play の母音 /eɪ/ の後ろに /j/ が挟まって at につながり、「プレイ アット」ではなく「プレイヤット」のように聞こえます。"
+    },
+    {
+     "span": "my own",
+     "type": "intrusion",
+     "ipa": "/maɪ‿j‿oʊn/",
+     "noteJa": "my の母音 /aɪ/ の後ろに /j/ が挟まって own につながり、「マイ オウン」ではなく「マイヨウン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 10.974,
+   "endSec": 16.189,
+   "text": "A few months ago, she asked me to play in the spring recital at a small concert hall.",
+   "translationJa": "数か月前、先生から小さなコンサートホールで開く春の発表会で弾いてみないかと誘われました。",
+   "chunks": [
+    {
+     "text": "A few months ago,",
+     "startSec": 10.974,
+     "endSec": 11.854
+    },
+    {
+     "text": "she asked me to play in the spring recital",
+     "startSec": 12.094,
+     "endSec": 14.094
+    },
+    {
+     "text": "at a small concert hall.",
+     "startSec": 14.094,
+     "endSec": 15.334
+    }
+   ],
+   "words": [
+    {
+     "text": "A",
+     "startSec": 10.974,
+     "endSec": 11.034
+    },
+    {
+     "text": "few",
+     "startSec": 11.034,
+     "endSec": 11.254
+    },
+    {
+     "text": "months",
+     "startSec": 11.254,
+     "endSec": 11.494
+    },
+    {
+     "text": "ago,",
+     "startSec": 11.494,
+     "endSec": 11.854
+    },
+    {
+     "text": "she",
+     "startSec": 12.094,
+     "endSec": 12.234
+    },
+    {
+     "text": "asked",
+     "startSec": 12.234,
+     "endSec": 12.434
+    },
+    {
+     "text": "me",
+     "startSec": 12.434,
+     "endSec": 12.674
+    },
+    {
+     "text": "to",
+     "startSec": 12.674,
+     "endSec": 12.814
+    },
+    {
+     "text": "play",
+     "startSec": 12.814,
+     "endSec": 13.014
+    },
+    {
+     "text": "in",
+     "startSec": 13.014,
+     "endSec": 13.234
+    },
+    {
+     "text": "the",
+     "startSec": 13.234,
+     "endSec": 13.334
+    },
+    {
+     "text": "spring",
+     "startSec": 13.334,
+     "endSec": 13.554
+    },
+    {
+     "text": "recital",
+     "startSec": 13.554,
+     "endSec": 14.094
+    },
+    {
+     "text": "at",
+     "startSec": 14.094,
+     "endSec": 14.314
+    },
+    {
+     "text": "a",
+     "startSec": 14.314,
+     "endSec": 14.394
+    },
+    {
+     "text": "small",
+     "startSec": 14.394,
+     "endSec": 14.654
+    },
+    {
+     "text": "concert",
+     "startSec": 14.654,
+     "endSec": 15.034
+    },
+    {
+     "text": "hall.",
+     "startSec": 15.034,
+     "endSec": 15.334
+    }
+   ],
+   "linking": [
+    {
+     "span": "play in",
+     "type": "intrusion",
+     "ipa": "/pleɪ‿j‿ɪn/",
+     "noteJa": "play の母音 /eɪ/ の後ろに /j/ が挟まって in につながり、「プレイ イン」ではなく「プレイィン」のように聞こえます。"
+    },
+    {
+     "span": "at a",
+     "type": "flapping",
+     "ipa": "/æɾ‿ə/",
+     "noteJa": "at の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「アット ア」ではなく「アラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 16.689,
+   "endSec": 21.683,
+   "text": "At first I said no, because the idea of playing in front of people scared me.",
+   "translationJa": "最初は断りました。人前で弾くことを考えただけで怖かったからです。",
+   "chunks": [
+    {
+     "text": "At first I said no,",
+     "startSec": 16.689,
+     "endSec": 17.909
+    },
+    {
+     "text": "because the idea of playing in front of people",
+     "startSec": 18.169,
+     "endSec": 20.229
+    },
+    {
+     "text": "scared me.",
+     "startSec": 20.229,
+     "endSec": 20.869
+    }
+   ],
+   "words": [
+    {
+     "text": "At",
+     "startSec": 16.689,
+     "endSec": 16.809
+    },
+    {
+     "text": "first",
+     "startSec": 16.809,
+     "endSec": 17.029
+    },
+    {
+     "text": "I",
+     "startSec": 17.029,
+     "endSec": 17.289
+    },
+    {
+     "text": "said",
+     "startSec": 17.289,
+     "endSec": 17.569
+    },
+    {
+     "text": "no,",
+     "startSec": 17.569,
+     "endSec": 17.909
+    },
+    {
+     "text": "because",
+     "startSec": 18.169,
+     "endSec": 18.369
+    },
+    {
+     "text": "the",
+     "startSec": 18.369,
+     "endSec": 18.569
+    },
+    {
+     "text": "idea",
+     "startSec": 18.569,
+     "endSec": 18.769
+    },
+    {
+     "text": "of",
+     "startSec": 18.769,
+     "endSec": 19.069
+    },
+    {
+     "text": "playing",
+     "startSec": 19.069,
+     "endSec": 19.309
+    },
+    {
+     "text": "in",
+     "startSec": 19.309,
+     "endSec": 19.589
+    },
+    {
+     "text": "front",
+     "startSec": 19.589,
+     "endSec": 19.809
+    },
+    {
+     "text": "of",
+     "startSec": 19.809,
+     "endSec": 19.989
+    },
+    {
+     "text": "people",
+     "startSec": 19.989,
+     "endSec": 20.229
+    },
+    {
+     "text": "scared",
+     "startSec": 20.229,
+     "endSec": 20.589
+    },
+    {
+     "text": "me.",
+     "startSec": 20.589,
+     "endSec": 20.869
+    }
+   ],
+   "linking": [
+    {
+     "span": "the idea",
+     "type": "intrusion",
+     "ipa": "/ði‿j‿aɪˈdiə/",
+     "noteJa": "the の母音 /i/ の後ろに /j/ が挟まって idea につながり、「ザ アイディア」ではなく「ジヤイディア」のように聞こえます。"
+    },
+    {
+     "span": "front of",
+     "type": "linking",
+     "ipa": "/frʌnt‿əv/",
+     "noteJa": "front の語尾の /t/ が of の母音につながって、「フロント オブ」が「フランタブ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 22.183,
+   "endSec": 26.966,
+   "text": "But she said it would be good practice for me, so I agreed to give it a try.",
+   "translationJa": "でも先生にいい練習になると言われて、挑戦してみることにしました。",
+   "chunks": [
+    {
+     "text": "But she said it would be good practice for me,",
+     "startSec": 22.183,
+     "endSec": 24.283
+    },
+    {
+     "text": "so I agreed to give it a try.",
+     "startSec": 24.603,
+     "endSec": 26.083
+    }
+   ],
+   "words": [
+    {
+     "text": "But",
+     "startSec": 22.183,
+     "endSec": 22.303
+    },
+    {
+     "text": "she",
+     "startSec": 22.303,
+     "endSec": 22.503
+    },
+    {
+     "text": "said",
+     "startSec": 22.503,
+     "endSec": 22.783
+    },
+    {
+     "text": "it",
+     "startSec": 22.783,
+     "endSec": 22.923
+    },
+    {
+     "text": "would",
+     "startSec": 22.923,
+     "endSec": 23.063
+    },
+    {
+     "text": "be",
+     "startSec": 23.063,
+     "endSec": 23.223
+    },
+    {
+     "text": "good",
+     "startSec": 23.223,
+     "endSec": 23.423
+    },
+    {
+     "text": "practice",
+     "startSec": 23.423,
+     "endSec": 23.743
+    },
+    {
+     "text": "for",
+     "startSec": 23.743,
+     "endSec": 24.083
+    },
+    {
+     "text": "me,",
+     "startSec": 24.083,
+     "endSec": 24.283
+    },
+    {
+     "text": "so",
+     "startSec": 24.603,
+     "endSec": 24.743
+    },
+    {
+     "text": "I",
+     "startSec": 24.743,
+     "endSec": 24.903
+    },
+    {
+     "text": "agreed",
+     "startSec": 24.903,
+     "endSec": 25.163
+    },
+    {
+     "text": "to",
+     "startSec": 25.163,
+     "endSec": 25.423
+    },
+    {
+     "text": "give",
+     "startSec": 25.423,
+     "endSec": 25.603
+    },
+    {
+     "text": "it",
+     "startSec": 25.603,
+     "endSec": 25.723
+    },
+    {
+     "text": "a",
+     "startSec": 25.723,
+     "endSec": 25.803
+    },
+    {
+     "text": "try.",
+     "startSec": 25.803,
+     "endSec": 26.083
+    }
+   ],
+   "linking": [
+    {
+     "span": "so I",
+     "type": "intrusion",
+     "ipa": "/soʊ‿w‿aɪ/",
+     "noteJa": "so の母音 /oʊ/ の後ろに /w/ が挟まって I につながり、「ソー アイ」ではなく「ソウワイ」のように聞こえます。"
+    },
+    {
+     "span": "said it",
+     "type": "linking",
+     "ipa": "/sɛd‿ɪt/",
+     "noteJa": "said の語尾の /d/ が it の母音につながって、「セッド イット」が「セディット」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 27.466,
+   "endSec": 32.284,
+   "text": "I chose a short, slow waltz and practiced it every evening after work.",
+   "translationJa": "短くてゆっくりしたワルツを選び、毎晩仕事のあとに練習しました。",
+   "chunks": [
+    {
+     "text": "I chose a short, slow waltz",
+     "startSec": 27.466,
+     "endSec": 29.446
+    },
+    {
+     "text": "and practiced it every evening after work.",
+     "startSec": 29.446,
+     "endSec": 31.426
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 27.466,
+     "endSec": 27.546
+    },
+    {
+     "text": "chose",
+     "startSec": 27.546,
+     "endSec": 27.806
+    },
+    {
+     "text": "a",
+     "startSec": 27.806,
+     "endSec": 28.006
+    },
+    {
+     "text": "short,",
+     "startSec": 28.006,
+     "endSec": 28.346
+    },
+    {
+     "text": "slow",
+     "startSec": 28.626,
+     "endSec": 28.866
+    },
+    {
+     "text": "waltz",
+     "startSec": 28.866,
+     "endSec": 29.446
+    },
+    {
+     "text": "and",
+     "startSec": 29.446,
+     "endSec": 29.546
+    },
+    {
+     "text": "practiced",
+     "startSec": 29.546,
+     "endSec": 29.846
+    },
+    {
+     "text": "it",
+     "startSec": 29.846,
+     "endSec": 30.186
+    },
+    {
+     "text": "every",
+     "startSec": 30.186,
+     "endSec": 30.426
+    },
+    {
+     "text": "evening",
+     "startSec": 30.426,
+     "endSec": 30.746
+    },
+    {
+     "text": "after",
+     "startSec": 30.746,
+     "endSec": 31.086
+    },
+    {
+     "text": "work.",
+     "startSec": 31.086,
+     "endSec": 31.426
+    }
+   ],
+   "linking": [
+    {
+     "span": "every evening",
+     "type": "intrusion",
+     "ipa": "/ˈɛvri‿j‿ˈivnɪŋ/",
+     "noteJa": "every の母音 /i/ の後ろに /j/ が挟まって evening につながり、「エブリ イブニング」ではなく「エブリィーブニング」のように聞こえます。"
+    },
+    {
+     "span": "practiced it",
+     "type": "linking",
+     "ipa": "/ˈpræktɪst‿ɪt/",
+     "noteJa": "practiced の語尾の /t/ が it の母音につながって、「プラクティスト イット」が「プラクティスティット」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 32.784,
+   "endSec": 37.726,
+   "text": "On weekends, I played it over and over until my fingers knew every note.",
+   "translationJa": "週末は、指がすべての音を覚えるまで何度も何度も弾きました。",
+   "chunks": [
+    {
+     "text": "On weekends,",
+     "startSec": 32.784,
+     "endSec": 33.304
+    },
+    {
+     "text": "I played it over and over",
+     "startSec": 33.304,
+     "endSec": 35.024
+    },
+    {
+     "text": "until my fingers knew every note.",
+     "startSec": 35.024,
+     "endSec": 36.884
+    }
+   ],
+   "words": [
+    {
+     "text": "On",
+     "startSec": 32.784,
+     "endSec": 32.944
+    },
+    {
+     "text": "weekends,",
+     "startSec": 32.944,
+     "endSec": 33.304
+    },
+    {
+     "text": "I",
+     "startSec": 33.304,
+     "endSec": 33.784
+    },
+    {
+     "text": "played",
+     "startSec": 33.784,
+     "endSec": 34.004
+    },
+    {
+     "text": "it",
+     "startSec": 34.004,
+     "endSec": 34.204
+    },
+    {
+     "text": "over",
+     "startSec": 34.204,
+     "endSec": 34.504
+    },
+    {
+     "text": "and",
+     "startSec": 34.504,
+     "endSec": 34.744
+    },
+    {
+     "text": "over",
+     "startSec": 34.744,
+     "endSec": 35.024
+    },
+    {
+     "text": "until",
+     "startSec": 35.024,
+     "endSec": 35.384
+    },
+    {
+     "text": "my",
+     "startSec": 35.384,
+     "endSec": 35.564
+    },
+    {
+     "text": "fingers",
+     "startSec": 35.564,
+     "endSec": 35.904
+    },
+    {
+     "text": "knew",
+     "startSec": 35.904,
+     "endSec": 36.244
+    },
+    {
+     "text": "every",
+     "startSec": 36.244,
+     "endSec": 36.564
+    },
+    {
+     "text": "note.",
+     "startSec": 36.564,
+     "endSec": 36.884
+    }
+   ],
+   "linking": [
+    {
+     "span": "knew every",
+     "type": "intrusion",
+     "ipa": "/nuː‿w‿ˈɛvri/",
+     "noteJa": "knew の母音 /uː/ の後ろに /w/ が挟まって every につながり、「ニュー エブリ」ではなく「ヌーウェブリ」のように聞こえます。"
+    },
+    {
+     "span": "over and",
+     "type": "linking",
+     "ipa": "/ˈoʊvər‿ənd/",
+     "noteJa": "over の語尾の /r/ が and の母音につながって、「オーバー アンド」が「オウバランド」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 38.226,
+   "endSec": 43.124,
+   "text": "On the day of the recital, my hands were cold and I could not stop shaking.",
+   "translationJa": "発表会の当日は手が冷たくなり、震えが止まりませんでした。",
+   "chunks": [
+    {
+     "text": "On the day of the recital,",
+     "startSec": 38.226,
+     "endSec": 39.426
+    },
+    {
+     "text": "my hands were cold",
+     "startSec": 39.706,
+     "endSec": 40.686
+    },
+    {
+     "text": "and I could not stop shaking.",
+     "startSec": 40.686,
+     "endSec": 42.266
+    }
+   ],
+   "words": [
+    {
+     "text": "On",
+     "startSec": 38.226,
+     "endSec": 38.346
+    },
+    {
+     "text": "the",
+     "startSec": 38.346,
+     "endSec": 38.446
+    },
+    {
+     "text": "day",
+     "startSec": 38.446,
+     "endSec": 38.666
+    },
+    {
+     "text": "of",
+     "startSec": 38.666,
+     "endSec": 38.806
+    },
+    {
+     "text": "the",
+     "startSec": 38.806,
+     "endSec": 38.906
+    },
+    {
+     "text": "recital,",
+     "startSec": 38.906,
+     "endSec": 39.426
+    },
+    {
+     "text": "my",
+     "startSec": 39.706,
+     "endSec": 39.826
+    },
+    {
+     "text": "hands",
+     "startSec": 39.826,
+     "endSec": 40.146
+    },
+    {
+     "text": "were",
+     "startSec": 40.146,
+     "endSec": 40.386
+    },
+    {
+     "text": "cold",
+     "startSec": 40.386,
+     "endSec": 40.686
+    },
+    {
+     "text": "and",
+     "startSec": 40.686,
+     "endSec": 40.966
+    },
+    {
+     "text": "I",
+     "startSec": 40.966,
+     "endSec": 41.106
+    },
+    {
+     "text": "could",
+     "startSec": 41.106,
+     "endSec": 41.286
+    },
+    {
+     "text": "not",
+     "startSec": 41.286,
+     "endSec": 41.486
+    },
+    {
+     "text": "stop",
+     "startSec": 41.486,
+     "endSec": 41.826
+    },
+    {
+     "text": "shaking.",
+     "startSec": 41.826,
+     "endSec": 42.266
+    }
+   ],
+   "linking": [
+    {
+     "span": "day of",
+     "type": "intrusion",
+     "ipa": "/deɪ‿j‿əv/",
+     "noteJa": "day の母音 /eɪ/ の後ろに /j/ が挟まって of につながり、「デイ オブ」ではなく「デイヨブ」のように聞こえます。"
+    },
+    {
+     "span": "and I",
+     "type": "linking",
+     "ipa": "/ənd‿aɪ/",
+     "noteJa": "and の語尾の /d/ が I の母音につながって、「アンド アイ」が「アンダイ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 43.624,
+   "endSec": 48.266,
+   "text": "There were about forty people in the audience, and many of them were children.",
+   "translationJa": "客席には 40 人ほどがいて、その多くが子どもでした。",
+   "chunks": [
+    {
+     "text": "There were about forty people in the audience,",
+     "startSec": 43.624,
+     "endSec": 45.744
+    },
+    {
+     "text": "and many of them were children.",
+     "startSec": 46.104,
+     "endSec": 47.324
+    }
+   ],
+   "words": [
+    {
+     "text": "There",
+     "startSec": 43.624,
+     "endSec": 43.764
+    },
+    {
+     "text": "were",
+     "startSec": 43.764,
+     "endSec": 43.924
+    },
+    {
+     "text": "about",
+     "startSec": 43.924,
+     "endSec": 44.204
+    },
+    {
+     "text": "forty",
+     "startSec": 44.204,
+     "endSec": 44.604
+    },
+    {
+     "text": "people",
+     "startSec": 44.604,
+     "endSec": 45.044
+    },
+    {
+     "text": "in",
+     "startSec": 45.044,
+     "endSec": 45.244
+    },
+    {
+     "text": "the",
+     "startSec": 45.244,
+     "endSec": 45.344
+    },
+    {
+     "text": "audience,",
+     "startSec": 45.344,
+     "endSec": 45.744
+    },
+    {
+     "text": "and",
+     "startSec": 46.104,
+     "endSec": 46.244
+    },
+    {
+     "text": "many",
+     "startSec": 46.244,
+     "endSec": 46.424
+    },
+    {
+     "text": "of",
+     "startSec": 46.424,
+     "endSec": 46.624
+    },
+    {
+     "text": "them",
+     "startSec": 46.624,
+     "endSec": 46.784
+    },
+    {
+     "text": "were",
+     "startSec": 46.784,
+     "endSec": 46.964
+    },
+    {
+     "text": "children.",
+     "startSec": 46.964,
+     "endSec": 47.324
+    }
+   ],
+   "linking": [
+    {
+     "span": "the audience,",
+     "type": "intrusion",
+     "ipa": "/ði‿j‿ˈɔdiəns/",
+     "noteJa": "the の母音 /i/ の後ろに /j/ が挟まって audience につながり、「ザ オーディエンス」ではなく「ジヨーディエンス」のように聞こえます。"
+    },
+    {
+     "span": "many of",
+     "type": "intrusion",
+     "ipa": "/ˈmɛni‿j‿əv/",
+     "noteJa": "many の母音 /i/ の後ろに /j/ が挟まって of につながり、「メニー オブ」ではなく「メニーヨブ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 48.766,
+   "endSec": 53.507,
+   "text": "When it was my turn, I walked over to the piano and took a deep breath.",
+   "translationJa": "自分の番になると、ピアノまで歩いていき、深呼吸をしました。",
+   "chunks": [
+    {
+     "text": "When it was my turn,",
+     "startSec": 48.766,
+     "endSec": 49.806
+    },
+    {
+     "text": "I walked over to the piano",
+     "startSec": 50.106,
+     "endSec": 51.326
+    },
+    {
+     "text": "and took a deep breath.",
+     "startSec": 51.326,
+     "endSec": 52.586
+    }
+   ],
+   "words": [
+    {
+     "text": "When",
+     "startSec": 48.766,
+     "endSec": 48.906
+    },
+    {
+     "text": "it",
+     "startSec": 48.906,
+     "endSec": 49.046
+    },
+    {
+     "text": "was",
+     "startSec": 49.046,
+     "endSec": 49.206
+    },
+    {
+     "text": "my",
+     "startSec": 49.206,
+     "endSec": 49.426
+    },
+    {
+     "text": "turn,",
+     "startSec": 49.426,
+     "endSec": 49.806
+    },
+    {
+     "text": "I",
+     "startSec": 50.106,
+     "endSec": 50.206
+    },
+    {
+     "text": "walked",
+     "startSec": 50.206,
+     "endSec": 50.406
+    },
+    {
+     "text": "over",
+     "startSec": 50.406,
+     "endSec": 50.746
+    },
+    {
+     "text": "to",
+     "startSec": 50.746,
+     "endSec": 50.946
+    },
+    {
+     "text": "the",
+     "startSec": 50.946,
+     "endSec": 51.046
+    },
+    {
+     "text": "piano",
+     "startSec": 51.046,
+     "endSec": 51.326
+    },
+    {
+     "text": "and",
+     "startSec": 51.326,
+     "endSec": 51.726
+    },
+    {
+     "text": "took",
+     "startSec": 51.726,
+     "endSec": 51.886
+    },
+    {
+     "text": "a",
+     "startSec": 51.886,
+     "endSec": 52.066
+    },
+    {
+     "text": "deep",
+     "startSec": 52.066,
+     "endSec": 52.246
+    },
+    {
+     "text": "breath.",
+     "startSec": 52.246,
+     "endSec": 52.586
+    }
+   ],
+   "linking": [
+    {
+     "span": "piano and",
+     "type": "intrusion",
+     "ipa": "/piˈænoʊ‿w‿ənd/",
+     "noteJa": "piano の母音 /oʊ/ の後ろに /w/ が挟まって and につながり、「ピアノ アンド」ではなく「ピアノウワンド」のように聞こえます。"
+    },
+    {
+     "span": "took a",
+     "type": "linking",
+     "ipa": "/tʊk‿ə/",
+     "noteJa": "took の語尾の /k/ が a の母音につながって、「トゥック ア」が「トゥカ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 54.007,
+   "endSec": 59.063,
+   "text": "I made a few small mistakes in the middle, but I kept going and did not stop.",
+   "translationJa": "途中で小さなミスをいくつかしましたが、止まらずに弾き続けました。",
+   "chunks": [
+    {
+     "text": "I made a few small mistakes in the middle,",
+     "startSec": 54.007,
+     "endSec": 56.087
+    },
+    {
+     "text": "but I kept going and did not stop.",
+     "startSec": 56.367,
+     "endSec": 58.187
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 54.007,
+     "endSec": 54.087
+    },
+    {
+     "text": "made",
+     "startSec": 54.087,
+     "endSec": 54.287
+    },
+    {
+     "text": "a",
+     "startSec": 54.287,
+     "endSec": 54.447
+    },
+    {
+     "text": "few",
+     "startSec": 54.447,
+     "endSec": 54.647
+    },
+    {
+     "text": "small",
+     "startSec": 54.647,
+     "endSec": 54.967
+    },
+    {
+     "text": "mistakes",
+     "startSec": 54.967,
+     "endSec": 55.347
+    },
+    {
+     "text": "in",
+     "startSec": 55.347,
+     "endSec": 55.707
+    },
+    {
+     "text": "the",
+     "startSec": 55.707,
+     "endSec": 55.787
+    },
+    {
+     "text": "middle,",
+     "startSec": 55.787,
+     "endSec": 56.087
+    },
+    {
+     "text": "but",
+     "startSec": 56.367,
+     "endSec": 56.447
+    },
+    {
+     "text": "I",
+     "startSec": 56.447,
+     "endSec": 56.567
+    },
+    {
+     "text": "kept",
+     "startSec": 56.567,
+     "endSec": 56.787
+    },
+    {
+     "text": "going",
+     "startSec": 56.787,
+     "endSec": 57.167
+    },
+    {
+     "text": "and",
+     "startSec": 57.167,
+     "endSec": 57.407
+    },
+    {
+     "text": "did",
+     "startSec": 57.407,
+     "endSec": 57.567
+    },
+    {
+     "text": "not",
+     "startSec": 57.567,
+     "endSec": 57.787
+    },
+    {
+     "text": "stop.",
+     "startSec": 57.787,
+     "endSec": 58.187
+    }
+   ],
+   "linking": [
+    {
+     "span": "but I",
+     "type": "flapping",
+     "ipa": "/bʌɾ‿aɪ/",
+     "noteJa": "but の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「バット アイ」ではなく「バライ」のように聞こえます。"
+    },
+    {
+     "span": "made a",
+     "type": "linking",
+     "ipa": "/meɪd‿ə/",
+     "noteJa": "made の語尾の /d/ が a の母音につながって、「メイド ア」が「メイダ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 59.563,
+   "endSec": 64.694,
+   "text": "At the end, everyone clapped, and my teacher gave me a big smile from the side.",
+   "translationJa": "弾き終えるとみんなが拍手してくれて、先生は舞台の袖から大きな笑顔を向けてくれました。",
+   "chunks": [
+    {
+     "text": "At the end,",
+     "startSec": 59.563,
+     "endSec": 60.063
+    },
+    {
+     "text": "everyone clapped,",
+     "startSec": 60.283,
+     "endSec": 61.183
+    },
+    {
+     "text": "and my teacher gave me a big smile from the side.",
+     "startSec": 61.183,
+     "endSec": 63.843
+    }
+   ],
+   "words": [
+    {
+     "text": "At",
+     "startSec": 59.563,
+     "endSec": 59.663
+    },
+    {
+     "text": "the",
+     "startSec": 59.663,
+     "endSec": 59.783
+    },
+    {
+     "text": "end,",
+     "startSec": 59.783,
+     "endSec": 60.063
+    },
+    {
+     "text": "everyone",
+     "startSec": 60.283,
+     "endSec": 60.583
+    },
+    {
+     "text": "clapped,",
+     "startSec": 60.583,
+     "endSec": 61.183
+    },
+    {
+     "text": "and",
+     "startSec": 61.183,
+     "endSec": 61.483
+    },
+    {
+     "text": "my",
+     "startSec": 61.483,
+     "endSec": 61.603
+    },
+    {
+     "text": "teacher",
+     "startSec": 61.603,
+     "endSec": 61.863
+    },
+    {
+     "text": "gave",
+     "startSec": 61.863,
+     "endSec": 62.263
+    },
+    {
+     "text": "me",
+     "startSec": 62.263,
+     "endSec": 62.443
+    },
+    {
+     "text": "a",
+     "startSec": 62.443,
+     "endSec": 62.563
+    },
+    {
+     "text": "big",
+     "startSec": 62.563,
+     "endSec": 62.783
+    },
+    {
+     "text": "smile",
+     "startSec": 62.783,
+     "endSec": 63.083
+    },
+    {
+     "text": "from",
+     "startSec": 63.083,
+     "endSec": 63.443
+    },
+    {
+     "text": "the",
+     "startSec": 63.443,
+     "endSec": 63.563
+    },
+    {
+     "text": "side.",
+     "startSec": 63.563,
+     "endSec": 63.843
+    }
+   ],
+   "linking": [
+    {
+     "span": "the end,",
+     "type": "intrusion",
+     "ipa": "/ði‿j‿ɛnd/",
+     "noteJa": "the の母音 /i/ の後ろに /j/ が挟まって end につながり、「ザ エンド」ではなく「ジイェンド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "speaker": "narrator",
+   "startSec": 65.194,
+   "endSec": 68.889,
+   "text": "Now I want to try a longer piece at next year's recital.",
+   "translationJa": "今は、来年の発表会でもっと長い曲に挑戦したいと思っています。",
+   "chunks": [
+    {
+     "text": "Now I want to try a longer piece",
+     "startSec": 65.194,
+     "endSec": 66.794
+    },
+    {
+     "text": "at next year's recital.",
+     "startSec": 66.794,
+     "endSec": 68.054
+    }
+   ],
+   "words": [
+    {
+     "text": "Now",
+     "startSec": 65.194,
+     "endSec": 65.354
+    },
+    {
+     "text": "I",
+     "startSec": 65.354,
+     "endSec": 65.514
+    },
+    {
+     "text": "want",
+     "startSec": 65.514,
+     "endSec": 65.674
+    },
+    {
+     "text": "to",
+     "startSec": 65.674,
+     "endSec": 65.834
+    },
+    {
+     "text": "try",
+     "startSec": 65.834,
+     "endSec": 66.054
+    },
+    {
+     "text": "a",
+     "startSec": 66.054,
+     "endSec": 66.214
+    },
+    {
+     "text": "longer",
+     "startSec": 66.214,
+     "endSec": 66.494
+    },
+    {
+     "text": "piece",
+     "startSec": 66.494,
+     "endSec": 66.794
+    },
+    {
+     "text": "at",
+     "startSec": 66.794,
+     "endSec": 67.074
+    },
+    {
+     "text": "next",
+     "startSec": 67.074,
+     "endSec": 67.234
+    },
+    {
+     "text": "year's",
+     "startSec": 67.234,
+     "endSec": 67.654
+    },
+    {
+     "text": "recital.",
+     "startSec": 67.654,
+     "endSec": 68.054
+    }
+   ],
+   "linking": [
+    {
+     "span": "Now I",
+     "type": "intrusion",
+     "ipa": "/naʊ‿w‿aɪ/",
+     "noteJa": "now の母音 /aʊ/ の後ろに /w/ が挟まって I につながり、「ナウ アイ」ではなく「ナウワイ」のように聞こえます。"
+    },
+    {
+     "span": "try a",
+     "type": "intrusion",
+     "ipa": "/traɪ‿j‿ə/",
+     "noteJa": "try の母音 /aɪ/ の後ろに /j/ が挟まって a につながり、「トライ ア」ではなく「トライヤ」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

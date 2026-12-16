@@ -59,12 +59,16 @@ import schoolOpenDayJson from '@/assets/lessons/at-the-school-open-day/lesson.js
 import jobInterviewJson from '@/assets/lessons/my-first-job-interview/lesson.json';
 import lostAndFoundJson from '@/assets/lessons/at-the-lost-and-found/lesson.json';
 import grandparentsJson from '@/assets/lessons/a-day-at-my-grandparents-house/lesson.json';
+import dryCleanerJson from '@/assets/lessons/at-the-dry-cleaner/lesson.json';
+import halfMarathonJson from '@/assets/lessons/training-for-a-half-marathon/lesson.json';
+import zooTripJson from '@/assets/lessons/a-trip-to-the-zoo/lesson.json';
+import pianoRecitalJson from '@/assets/lessons/my-first-piano-recital/lesson.json';
 import { assertValidLesson, type LessonData } from '@/features/lesson/types';
 
 /**
- * パイプライン生成レッスンの登録表 (v1.0 12 本 + v1.2 希少音変化特化 3 本 + v1.22 第 2 波 3 本 + v1.23 第 3 波 3 本 + v1.26 第 4 波 4 本 + v1.27 第 5 波 4 本 + v1.28 第 6 波 4 本 + v1.29 第 7 波 4 本 + v1.30 第 8 波 4 本 + v1.31 第 9 波 4 本 + v1.32 第 10 波 4 本 + v1.33 第 11 波 4 本 + v1.36 第 12 波 4 本 + v1.37 第 13 波 4 本 = 61 本)。
+ * パイプライン生成レッスンの登録表 (v1.0 12 本 + v1.2 希少音変化特化 3 本 + v1.22 第 2 波 3 本 + v1.23 第 3 波 3 本 + v1.26 第 4 波 4 本 + v1.27 第 5 波 4 本 + v1.28 第 6 波 4 本 + v1.29 第 7 波 4 本 + v1.30 第 8 波 4 本 + v1.31 第 9 波 4 本 + v1.32 第 10 波 4 本 + v1.33 第 11 波 4 本 + v1.36 第 12 波 4 本 + v1.37 第 13 波 4 本 + v1.38 第 14 波 4 本 = 65 本)。
  *
- * - CATALOG が計画の全 61 本。BUNDLES は音声付きで同梱済みのもの。
+ * - CATALOG が計画の全 65 本。BUNDLES は音声付きで同梱済みのもの。
  * - BUNDLES に無いレッスンは「準備中」表示になり、クラッシュしない
  *   (音声の生成は tools/content/ のパイプラインで行う。docs/content-pipeline.md)。
  * - Metro がアセットを静的に解決するため、require のパスはリテラルで書く。
@@ -141,6 +145,10 @@ export const LESSON_CATALOG: CatalogEntry[] = [
   { id: 'my-first-job-interview', title: 'My First Job Interview', titleJa: '初めての就職面接', type: 'monologue', level: 'intermediate' },
   { id: 'at-the-lost-and-found', title: 'At the Lost and Found', titleJa: '忘れ物取扱所で', type: 'conversation', level: 'intermediate' },
   { id: 'a-day-at-my-grandparents-house', title: "A Day at My Grandparents' House", titleJa: '祖父母の家で過ごした一日', type: 'monologue', level: 'beginner' },
+  { id: 'at-the-dry-cleaner', title: 'At the Dry Cleaner', titleJa: 'クリーニング店で', type: 'conversation', level: 'beginner' },
+  { id: 'training-for-a-half-marathon', title: 'Training for a Half Marathon', titleJa: 'ハーフマラソンに向けた練習', type: 'monologue', level: 'intermediate' },
+  { id: 'a-trip-to-the-zoo', title: 'A Trip to the Zoo', titleJa: '動物園へ行こう', type: 'conversation', level: 'beginner' },
+  { id: 'my-first-piano-recital', title: 'My First Piano Recital', titleJa: '初めてのピアノ発表会', type: 'monologue', level: 'intermediate' },
 ];
 
 function loadLesson(json: unknown, id: string): LessonData {
@@ -403,6 +411,22 @@ export const BUNDLES: Record<string, LessonBundle> = {
     data: loadLesson(grandparentsJson, 'a-day-at-my-grandparents-house'),
     audio: require('@/assets/lessons/a-day-at-my-grandparents-house/audio.m4a') as number,
   },
+  'at-the-dry-cleaner': {
+    data: loadLesson(dryCleanerJson, 'at-the-dry-cleaner'),
+    audio: require('@/assets/lessons/at-the-dry-cleaner/audio.m4a') as number,
+  },
+  'training-for-a-half-marathon': {
+    data: loadLesson(halfMarathonJson, 'training-for-a-half-marathon'),
+    audio: require('@/assets/lessons/training-for-a-half-marathon/audio.m4a') as number,
+  },
+  'a-trip-to-the-zoo': {
+    data: loadLesson(zooTripJson, 'a-trip-to-the-zoo'),
+    audio: require('@/assets/lessons/a-trip-to-the-zoo/audio.m4a') as number,
+  },
+  'my-first-piano-recital': {
+    data: loadLesson(pianoRecitalJson, 'my-first-piano-recital'),
+    audio: require('@/assets/lessons/my-first-piano-recital/audio.m4a') as number,
+  },
 };
 
 export const DEFAULT_LESSON_ID = 'cafe-ordering';
@@ -413,7 +437,7 @@ export interface LessonListItem {
   bundle: LessonBundle | null;
 }
 
-/** 計画 61 本の一覧。音声の有無を含めて返す */
+/** 計画 65 本の一覧。音声の有無を含めて返す */
 export function getLessonList(): LessonListItem[] {
   return LESSON_CATALOG.map((entry) => ({
     entry,

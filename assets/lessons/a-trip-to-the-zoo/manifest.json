@@ -1,0 +1,127 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "a-trip-to-the-zoo",
+ "lines": {
+  "L01_female.wav": {
+   "index": 1,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Leo, look at this map. The elephants are all the way at the far end of the zoo.",
+   "chars": 79,
+   "durationSec": 5.323,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_male.wav": {
+   "index": 2,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Then let's go over there first. I want to see them eat their lunch.",
+   "chars": 67,
+   "durationSec": 3.708,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_female.wav": {
+   "index": 3,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Good idea. The sign says they eat at eleven, so we have about twenty minutes.",
+   "chars": 77,
+   "durationSec": 5.43,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_male.wav": {
+   "index": 4,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "On the way, can we see the otters? They are my favorite animals.",
+   "chars": 64,
+   "durationSec": 3.821,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_female.wav": {
+   "index": 5,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Sure, the otter pool is right behind the gift shop. Look, two of them are swimming now.",
+   "chars": 87,
+   "durationSec": 5.832,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_male.wav": {
+   "index": 6,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "So cute! And look, the baby otter is lying on its back with a little shell.",
+   "chars": 75,
+   "durationSec": 5.166,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_female.wav": {
+   "index": 7,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Let me take a picture. Can you stay over there by the fence for a second?",
+   "chars": 73,
+   "durationSec": 4.206,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_male.wav": {
+   "index": 8,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Sure. Do I look OK? The sun is so bright that I can hardly open my eyes.",
+   "chars": 72,
+   "durationSec": 5.42,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_female.wav": {
+   "index": 9,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "You look great. Now it is almost eleven, so we should hurry to the elephants.",
+   "chars": 77,
+   "durationSec": 5.365,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_male.wav": {
+   "index": 10,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Look, there are three elephants, and the baby is eating apples from the keeper.",
+   "chars": 79,
+   "durationSec": 4.547,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_female.wav": {
+   "index": 11,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Now I see why everyone comes at feeding time. It was really worth it.",
+   "chars": 69,
+   "durationSec": 4.394,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L12_male.wav": {
+   "index": 12,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "It really was. Let's go out to the food court for lunch after this.",
+   "chars": 67,
+   "durationSec": 3.854,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 203,
+  "lessonRequests": 3,
+  "monthChars": 64588,
+  "monthRequests": 848,
+  "monthlyStopChars": 900000
+ }
+}

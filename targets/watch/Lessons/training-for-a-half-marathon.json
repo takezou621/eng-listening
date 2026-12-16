@@ -1,0 +1,1633 @@
+{
+ "id": "training-for-a-half-marathon",
+ "title": "Training for a Half Marathon",
+ "titleJa": "ハーフマラソンに向けた練習",
+ "type": "monologue",
+ "level": "intermediate",
+ "category": "marathon",
+ "audio": "audio.m4a",
+ "durationSec": 75.65,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-16T20:35:10Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 4.621,
+   "text": "Last spring, I decided to run my first half marathon in the fall.",
+   "translationJa": "去年の春、秋に初めてのハーフマラソンを走ろうと決めました。",
+   "chunks": [
+    {
+     "text": "Last spring,",
+     "startSec": 0.0,
+     "endSec": 0.64
+    },
+    {
+     "text": "I decided to run my first half marathon",
+     "startSec": 1.04,
+     "endSec": 2.92
+    },
+    {
+     "text": "in the fall.",
+     "startSec": 2.92,
+     "endSec": 3.72
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.24
+    },
+    {
+     "text": "spring,",
+     "startSec": 0.24,
+     "endSec": 0.64
+    },
+    {
+     "text": "I",
+     "startSec": 1.04,
+     "endSec": 1.12
+    },
+    {
+     "text": "decided",
+     "startSec": 1.12,
+     "endSec": 1.34
+    },
+    {
+     "text": "to",
+     "startSec": 1.34,
+     "endSec": 1.68
+    },
+    {
+     "text": "run",
+     "startSec": 1.68,
+     "endSec": 1.88
+    },
+    {
+     "text": "my",
+     "startSec": 1.88,
+     "endSec": 2.08
+    },
+    {
+     "text": "first",
+     "startSec": 2.08,
+     "endSec": 2.36
+    },
+    {
+     "text": "half",
+     "startSec": 2.36,
+     "endSec": 2.64
+    },
+    {
+     "text": "marathon",
+     "startSec": 2.64,
+     "endSec": 2.92
+    },
+    {
+     "text": "in",
+     "startSec": 2.92,
+     "endSec": 3.42
+    },
+    {
+     "text": "the",
+     "startSec": 3.42,
+     "endSec": 3.5
+    },
+    {
+     "text": "fall.",
+     "startSec": 3.5,
+     "endSec": 3.72
+    }
+   ],
+   "linking": [
+    {
+     "span": "Last spring,",
+     "type": "elision",
+     "ipa": "/læs sprɪŋ/",
+     "noteJa": "last の語尾の /t/ が /s/ に挟まれて脱落し、「ラスト スプリング」ではなく「ラスプリング」のように聞こえます。"
+    },
+    {
+     "span": "run my",
+     "type": "assimilation",
+     "ipa": "/rʌm maɪ/",
+     "noteJa": "run の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「ラン マイ」ではなく「ラム マイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 5.121,
+   "endSec": 10.135,
+   "text": "I had never run more than five kilometers, so I knew I needed a good plan.",
+   "translationJa": "それまで 5 キロより長く走ったことがなかったので、しっかりした計画が必要だとわかっていました。",
+   "chunks": [
+    {
+     "text": "I had never run more than five kilometers,",
+     "startSec": 5.121,
+     "endSec": 7.181
+    },
+    {
+     "text": "so I knew I needed a good plan.",
+     "startSec": 7.681,
+     "endSec": 9.201
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 5.121,
+     "endSec": 5.201
+    },
+    {
+     "text": "had",
+     "startSec": 5.201,
+     "endSec": 5.401
+    },
+    {
+     "text": "never",
+     "startSec": 5.401,
+     "endSec": 5.681
+    },
+    {
+     "text": "run",
+     "startSec": 5.681,
+     "endSec": 6.021
+    },
+    {
+     "text": "more",
+     "startSec": 6.021,
+     "endSec": 6.261
+    },
+    {
+     "text": "than",
+     "startSec": 6.261,
+     "endSec": 6.441
+    },
+    {
+     "text": "five",
+     "startSec": 6.441,
+     "endSec": 6.638
+    },
+    {
+     "text": "kilometers,",
+     "startSec": 6.638,
+     "endSec": 7.181
+    },
+    {
+     "text": "so",
+     "startSec": 7.681,
+     "endSec": 7.861
+    },
+    {
+     "text": "I",
+     "startSec": 7.861,
+     "endSec": 8.001
+    },
+    {
+     "text": "knew",
+     "startSec": 8.001,
+     "endSec": 8.161
+    },
+    {
+     "text": "I",
+     "startSec": 8.161,
+     "endSec": 8.341
+    },
+    {
+     "text": "needed",
+     "startSec": 8.341,
+     "endSec": 8.541
+    },
+    {
+     "text": "a",
+     "startSec": 8.541,
+     "endSec": 8.721
+    },
+    {
+     "text": "good",
+     "startSec": 8.721,
+     "endSec": 8.901
+    },
+    {
+     "text": "plan.",
+     "startSec": 8.901,
+     "endSec": 9.201
+    }
+   ],
+   "linking": [
+    {
+     "span": "run more",
+     "type": "assimilation",
+     "ipa": "/rʌm mɔr/",
+     "noteJa": "run の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「ラン モア」ではなく「ラム モア」のように聞こえます。"
+    },
+    {
+     "span": "good plan.",
+     "type": "assimilation",
+     "ipa": "/ɡʊb plæn/",
+     "noteJa": "good の語尾の /d/ が次の両唇音 /p/ の影響で /b/ に近づき、破裂せずに次へ移るため、「グッド プラン」ではなく「グッ プラン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 10.635,
+   "endSec": 15.484,
+   "text": "A coach at my gym gave me a simple schedule with three short runs a week.",
+   "translationJa": "ジムのコーチが、週に 3 回の短いランニングという簡単な練習表を作ってくれました。",
+   "chunks": [
+    {
+     "text": "A coach at my gym",
+     "startSec": 10.635,
+     "endSec": 11.615
+    },
+    {
+     "text": "gave me a simple schedule",
+     "startSec": 11.615,
+     "endSec": 13.035
+    },
+    {
+     "text": "with three short runs a week.",
+     "startSec": 13.035,
+     "endSec": 14.635
+    }
+   ],
+   "words": [
+    {
+     "text": "A",
+     "startSec": 10.635,
+     "endSec": 10.715
+    },
+    {
+     "text": "coach",
+     "startSec": 10.715,
+     "endSec": 10.975
+    },
+    {
+     "text": "at",
+     "startSec": 10.975,
+     "endSec": 11.175
+    },
+    {
+     "text": "my",
+     "startSec": 11.175,
+     "endSec": 11.335
+    },
+    {
+     "text": "gym",
+     "startSec": 11.335,
+     "endSec": 11.615
+    },
+    {
+     "text": "gave",
+     "startSec": 11.615,
+     "endSec": 11.995
+    },
+    {
+     "text": "me",
+     "startSec": 11.995,
+     "endSec": 12.195
+    },
+    {
+     "text": "a",
+     "startSec": 12.195,
+     "endSec": 12.295
+    },
+    {
+     "text": "simple",
+     "startSec": 12.295,
+     "endSec": 12.555
+    },
+    {
+     "text": "schedule",
+     "startSec": 12.555,
+     "endSec": 13.035
+    },
+    {
+     "text": "with",
+     "startSec": 13.035,
+     "endSec": 13.415
+    },
+    {
+     "text": "three",
+     "startSec": 13.415,
+     "endSec": 13.655
+    },
+    {
+     "text": "short",
+     "startSec": 13.655,
+     "endSec": 13.955
+    },
+    {
+     "text": "runs",
+     "startSec": 13.955,
+     "endSec": 14.235
+    },
+    {
+     "text": "a",
+     "startSec": 14.235,
+     "endSec": 14.435
+    },
+    {
+     "text": "week.",
+     "startSec": 14.435,
+     "endSec": 14.635
+    }
+   ],
+   "linking": [
+    {
+     "span": "at my",
+     "type": "assimilation",
+     "ipa": "/əp maɪ/",
+     "noteJa": "at の語尾の /t/ が次の両唇音 /m/ の影響で /p/ に近づき、破裂せずに次へ移るため、「アット マイ」ではなく「アッマイ」のように聞こえます。"
+    },
+    {
+     "span": "runs a",
+     "type": "linking",
+     "ipa": "/rʌnz‿ə/",
+     "noteJa": "runs の語尾の /z/ が a の母音につながって、「ランズ ア」が「ランザ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 15.984,
+   "endSec": 20.238,
+   "text": "In the first week, I could not keep going for more than twenty minutes.",
+   "translationJa": "最初の週は、20 分以上走り続けることができませんでした。",
+   "chunks": [
+    {
+     "text": "In the first week,",
+     "startSec": 15.984,
+     "endSec": 16.784
+    },
+    {
+     "text": "I could not keep going",
+     "startSec": 17.084,
+     "endSec": 18.044
+    },
+    {
+     "text": "for more than twenty minutes.",
+     "startSec": 18.044,
+     "endSec": 19.244
+    }
+   ],
+   "words": [
+    {
+     "text": "In",
+     "startSec": 15.984,
+     "endSec": 16.084
+    },
+    {
+     "text": "the",
+     "startSec": 16.084,
+     "endSec": 16.184
+    },
+    {
+     "text": "first",
+     "startSec": 16.184,
+     "endSec": 16.444
+    },
+    {
+     "text": "week,",
+     "startSec": 16.444,
+     "endSec": 16.784
+    },
+    {
+     "text": "I",
+     "startSec": 17.084,
+     "endSec": 17.164
+    },
+    {
+     "text": "could",
+     "startSec": 17.164,
+     "endSec": 17.344
+    },
+    {
+     "text": "not",
+     "startSec": 17.344,
+     "endSec": 17.524
+    },
+    {
+     "text": "keep",
+     "startSec": 17.524,
+     "endSec": 17.764
+    },
+    {
+     "text": "going",
+     "startSec": 17.764,
+     "endSec": 18.044
+    },
+    {
+     "text": "for",
+     "startSec": 18.044,
+     "endSec": 18.244
+    },
+    {
+     "text": "more",
+     "startSec": 18.244,
+     "endSec": 18.464
+    },
+    {
+     "text": "than",
+     "startSec": 18.464,
+     "endSec": 18.664
+    },
+    {
+     "text": "twenty",
+     "startSec": 18.664,
+     "endSec": 18.904
+    },
+    {
+     "text": "minutes.",
+     "startSec": 18.904,
+     "endSec": 19.244
+    }
+   ],
+   "linking": [
+    {
+     "span": "not keep",
+     "type": "assimilation",
+     "ipa": "/nɑk kiːp/",
+     "noteJa": "not の語尾の /t/ が次の軟口蓋音 /k/ の影響で /k/ に近づき、破裂せずに次へ移るため、「ノット キープ」ではなく「ノッキープ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 20.738,
+   "endSec": 25.95,
+   "text": "But I did not give up, and every Sunday I added one more kilometer to my long run.",
+   "translationJa": "でもあきらめずに、毎週日曜日の長めのランニングで 1 キロずつ距離を延ばしていきました。",
+   "chunks": [
+    {
+     "text": "But I did not give up,",
+     "startSec": 20.738,
+     "endSec": 21.838
+    },
+    {
+     "text": "and every Sunday I added one more kilometer",
+     "startSec": 22.098,
+     "endSec": 24.358
+    },
+    {
+     "text": "to my long run.",
+     "startSec": 24.358,
+     "endSec": 25.098
+    }
+   ],
+   "words": [
+    {
+     "text": "But",
+     "startSec": 20.738,
+     "endSec": 20.838
+    },
+    {
+     "text": "I",
+     "startSec": 20.838,
+     "endSec": 20.978
+    },
+    {
+     "text": "did",
+     "startSec": 20.978,
+     "endSec": 21.138
+    },
+    {
+     "text": "not",
+     "startSec": 21.138,
+     "endSec": 21.318
+    },
+    {
+     "text": "give",
+     "startSec": 21.318,
+     "endSec": 21.558
+    },
+    {
+     "text": "up,",
+     "startSec": 21.558,
+     "endSec": 21.838
+    },
+    {
+     "text": "and",
+     "startSec": 22.098,
+     "endSec": 22.198
+    },
+    {
+     "text": "every",
+     "startSec": 22.198,
+     "endSec": 22.438
+    },
+    {
+     "text": "Sunday",
+     "startSec": 22.438,
+     "endSec": 22.698
+    },
+    {
+     "text": "I",
+     "startSec": 22.698,
+     "endSec": 22.978
+    },
+    {
+     "text": "added",
+     "startSec": 22.978,
+     "endSec": 23.238
+    },
+    {
+     "text": "one",
+     "startSec": 23.238,
+     "endSec": 23.538
+    },
+    {
+     "text": "more",
+     "startSec": 23.538,
+     "endSec": 23.758
+    },
+    {
+     "text": "kilometer",
+     "startSec": 23.758,
+     "endSec": 24.358
+    },
+    {
+     "text": "to",
+     "startSec": 24.358,
+     "endSec": 24.478
+    },
+    {
+     "text": "my",
+     "startSec": 24.478,
+     "endSec": 24.598
+    },
+    {
+     "text": "long",
+     "startSec": 24.598,
+     "endSec": 24.838
+    },
+    {
+     "text": "run.",
+     "startSec": 24.838,
+     "endSec": 25.098
+    }
+   ],
+   "linking": [
+    {
+     "span": "But I",
+     "type": "flapping",
+     "ipa": "/bʌɾ‿aɪ/",
+     "noteJa": "but の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「バット アイ」ではなく「バライ」のように聞こえます。"
+    },
+    {
+     "span": "one more",
+     "type": "assimilation",
+     "ipa": "/wʌm mɔr/",
+     "noteJa": "one の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「ワン モア」ではなく「ワム モア」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 26.45,
+   "endSec": 31.518,
+   "text": "In the summer, it was too hot in the afternoon, so I ran before breakfast.",
+   "translationJa": "夏は午後になると暑すぎたので、朝食の前に走っていました。",
+   "chunks": [
+    {
+     "text": "In the summer,",
+     "startSec": 26.45,
+     "endSec": 27.01
+    },
+    {
+     "text": "it was too hot in the afternoon,",
+     "startSec": 27.01,
+     "endSec": 28.77
+    },
+    {
+     "text": "so I ran before breakfast.",
+     "startSec": 29.11,
+     "endSec": 30.43
+    }
+   ],
+   "words": [
+    {
+     "text": "In",
+     "startSec": 26.45,
+     "endSec": 26.55
+    },
+    {
+     "text": "the",
+     "startSec": 26.55,
+     "endSec": 26.65
+    },
+    {
+     "text": "summer,",
+     "startSec": 26.65,
+     "endSec": 27.01
+    },
+    {
+     "text": "it",
+     "startSec": 27.01,
+     "endSec": 27.31
+    },
+    {
+     "text": "was",
+     "startSec": 27.31,
+     "endSec": 27.45
+    },
+    {
+     "text": "too",
+     "startSec": 27.45,
+     "endSec": 27.65
+    },
+    {
+     "text": "hot",
+     "startSec": 27.65,
+     "endSec": 27.91
+    },
+    {
+     "text": "in",
+     "startSec": 27.91,
+     "endSec": 28.07
+    },
+    {
+     "text": "the",
+     "startSec": 28.07,
+     "endSec": 28.19
+    },
+    {
+     "text": "afternoon,",
+     "startSec": 28.19,
+     "endSec": 28.77
+    },
+    {
+     "text": "so",
+     "startSec": 29.11,
+     "endSec": 29.23
+    },
+    {
+     "text": "I",
+     "startSec": 29.23,
+     "endSec": 29.39
+    },
+    {
+     "text": "ran",
+     "startSec": 29.39,
+     "endSec": 29.61
+    },
+    {
+     "text": "before",
+     "startSec": 29.61,
+     "endSec": 29.99
+    },
+    {
+     "text": "breakfast.",
+     "startSec": 29.99,
+     "endSec": 30.43
+    }
+   ],
+   "linking": [
+    {
+     "span": "ran before",
+     "type": "assimilation",
+     "ipa": "/ræm bɪˈfɔr/",
+     "noteJa": "ran の語尾の /n/ が次の両唇音 /b/ に合わせて /m/ に変わり、「ラン ビフォー」ではなく「ラム ビフォー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 32.018,
+   "endSec": 37.087,
+   "text": "Getting up at five was hard, but it meant cooler air and quieter streets.",
+   "translationJa": "5 時に起きるのはつらかったですが、そのおかげで涼しい空気と静かな道を走れました。",
+   "chunks": [
+    {
+     "text": "Getting up at five was hard,",
+     "startSec": 32.018,
+     "endSec": 33.518
+    },
+    {
+     "text": "but it meant cooler air and quieter streets.",
+     "startSec": 33.818,
+     "endSec": 36.078
+    }
+   ],
+   "words": [
+    {
+     "text": "Getting",
+     "startSec": 32.018,
+     "endSec": 32.198
+    },
+    {
+     "text": "up",
+     "startSec": 32.198,
+     "endSec": 32.478
+    },
+    {
+     "text": "at",
+     "startSec": 32.478,
+     "endSec": 32.658
+    },
+    {
+     "text": "five",
+     "startSec": 32.658,
+     "endSec": 32.918
+    },
+    {
+     "text": "was",
+     "startSec": 32.918,
+     "endSec": 33.158
+    },
+    {
+     "text": "hard,",
+     "startSec": 33.158,
+     "endSec": 33.518
+    },
+    {
+     "text": "but",
+     "startSec": 33.818,
+     "endSec": 33.918
+    },
+    {
+     "text": "it",
+     "startSec": 33.918,
+     "endSec": 34.038
+    },
+    {
+     "text": "meant",
+     "startSec": 34.038,
+     "endSec": 34.218
+    },
+    {
+     "text": "cooler",
+     "startSec": 34.218,
+     "endSec": 34.558
+    },
+    {
+     "text": "air",
+     "startSec": 34.558,
+     "endSec": 34.978
+    },
+    {
+     "text": "and",
+     "startSec": 34.978,
+     "endSec": 35.278
+    },
+    {
+     "text": "quieter",
+     "startSec": 35.278,
+     "endSec": 35.578
+    },
+    {
+     "text": "streets.",
+     "startSec": 35.578,
+     "endSec": 36.078
+    }
+   ],
+   "linking": [
+    {
+     "span": "it meant",
+     "type": "assimilation",
+     "ipa": "/ɪp mɛnt/",
+     "noteJa": "it の語尾の /t/ が次の両唇音 /m/ の影響で /p/ に近づき、破裂せずに次へ移るため、「イット メント」ではなく「イッメント」のように聞こえます。"
+    },
+    {
+     "span": "Getting up",
+     "type": "flapping",
+     "ipa": "/ˈɡɛɾɪŋ‿ʌp/",
+     "noteJa": "getting の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、語尾の /ŋ/ が up の母音につながって、「ゲッティング アップ」ではなく「ゲリンガップ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 37.587,
+   "endSec": 42.217,
+   "text": "Then in August, I hurt my knee and had to stop running for two weeks.",
+   "translationJa": "ところが 8 月にひざを痛めて、2 週間走るのをやめなければなりませんでした。",
+   "chunks": [
+    {
+     "text": "Then in August,",
+     "startSec": 37.587,
+     "endSec": 38.247
+    },
+    {
+     "text": "I hurt my knee",
+     "startSec": 38.247,
+     "endSec": 39.347
+    },
+    {
+     "text": "and had to stop running for two weeks.",
+     "startSec": 39.347,
+     "endSec": 41.227
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 37.587,
+     "endSec": 37.787
+    },
+    {
+     "text": "in",
+     "startSec": 37.787,
+     "endSec": 37.927
+    },
+    {
+     "text": "August,",
+     "startSec": 37.927,
+     "endSec": 38.247
+    },
+    {
+     "text": "I",
+     "startSec": 38.247,
+     "endSec": 38.707
+    },
+    {
+     "text": "hurt",
+     "startSec": 38.707,
+     "endSec": 38.887
+    },
+    {
+     "text": "my",
+     "startSec": 38.887,
+     "endSec": 39.107
+    },
+    {
+     "text": "knee",
+     "startSec": 39.107,
+     "endSec": 39.347
+    },
+    {
+     "text": "and",
+     "startSec": 39.347,
+     "endSec": 39.627
+    },
+    {
+     "text": "had",
+     "startSec": 39.627,
+     "endSec": 39.807
+    },
+    {
+     "text": "to",
+     "startSec": 39.807,
+     "endSec": 39.967
+    },
+    {
+     "text": "stop",
+     "startSec": 39.967,
+     "endSec": 40.187
+    },
+    {
+     "text": "running",
+     "startSec": 40.187,
+     "endSec": 40.487
+    },
+    {
+     "text": "for",
+     "startSec": 40.487,
+     "endSec": 40.767
+    },
+    {
+     "text": "two",
+     "startSec": 40.767,
+     "endSec": 40.947
+    },
+    {
+     "text": "weeks.",
+     "startSec": 40.947,
+     "endSec": 41.227
+    }
+   ],
+   "linking": [
+    {
+     "span": "hurt my",
+     "type": "assimilation",
+     "ipa": "/hɜrp maɪ/",
+     "noteJa": "hurt の語尾の /t/ が次の両唇音 /m/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ハート マイ」ではなく「ハーッマイ」のように聞こえます。"
+    },
+    {
+     "span": "in August,",
+     "type": "linking",
+     "ipa": "/ɪn‿ˈɔɡəst/",
+     "noteJa": "in の語尾の /n/ が August の母音につながって、「イン オーガスト」が「イノーガスト」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 42.717,
+   "endSec": 47.356,
+   "text": "That was the hardest part, because I was afraid I could not finish the race.",
+   "translationJa": "それがいちばんつらい時期でした。レースを完走できないのではと不安だったからです。",
+   "chunks": [
+    {
+     "text": "That was the hardest part,",
+     "startSec": 42.717,
+     "endSec": 43.957
+    },
+    {
+     "text": "because I was afraid",
+     "startSec": 44.197,
+     "endSec": 45.017
+    },
+    {
+     "text": "I could not finish the race.",
+     "startSec": 45.017,
+     "endSec": 46.357
+    }
+   ],
+   "words": [
+    {
+     "text": "That",
+     "startSec": 42.717,
+     "endSec": 42.897
+    },
+    {
+     "text": "was",
+     "startSec": 42.897,
+     "endSec": 43.057
+    },
+    {
+     "text": "the",
+     "startSec": 43.057,
+     "endSec": 43.217
+    },
+    {
+     "text": "hardest",
+     "startSec": 43.217,
+     "endSec": 43.457
+    },
+    {
+     "text": "part,",
+     "startSec": 43.457,
+     "endSec": 43.957
+    },
+    {
+     "text": "because",
+     "startSec": 44.197,
+     "endSec": 44.397
+    },
+    {
+     "text": "I",
+     "startSec": 44.397,
+     "endSec": 44.577
+    },
+    {
+     "text": "was",
+     "startSec": 44.577,
+     "endSec": 44.717
+    },
+    {
+     "text": "afraid",
+     "startSec": 44.717,
+     "endSec": 45.017
+    },
+    {
+     "text": "I",
+     "startSec": 45.017,
+     "endSec": 45.277
+    },
+    {
+     "text": "could",
+     "startSec": 45.277,
+     "endSec": 45.437
+    },
+    {
+     "text": "not",
+     "startSec": 45.437,
+     "endSec": 45.637
+    },
+    {
+     "text": "finish",
+     "startSec": 45.637,
+     "endSec": 45.877
+    },
+    {
+     "text": "the",
+     "startSec": 45.877,
+     "endSec": 46.157
+    },
+    {
+     "text": "race.",
+     "startSec": 46.157,
+     "endSec": 46.357
+    }
+   ],
+   "linking": [
+    {
+     "span": "hardest part,",
+     "type": "elision",
+     "ipa": "/ˈhɑrdəs pɑrt/",
+     "noteJa": "hardest の語尾の /t/ が /s/ と次の /p/ に挟まれて脱落し、「ハーデスト パート」ではなく「ハーデスパート」のように聞こえます。"
+    },
+    {
+     "span": "afraid I",
+     "type": "linking",
+     "ipa": "/əˈfreɪd‿aɪ/",
+     "noteJa": "afraid の語尾の /d/ が I の母音につながって、「アフレイド アイ」が「アフレイダイ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 47.856,
+   "endSec": 53.331,
+   "text": "My doctor said that walking was fine, so I went for walks in my neighborhood every day.",
+   "translationJa": "医師からは歩くのは問題ないと言われたので、毎日近所を散歩しました。",
+   "chunks": [
+    {
+     "text": "My doctor said that walking was fine,",
+     "startSec": 47.856,
+     "endSec": 49.896
+    },
+    {
+     "text": "so I went for walks in my neighborhood every day.",
+     "startSec": 50.196,
+     "endSec": 52.456
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 47.856,
+     "endSec": 47.976
+    },
+    {
+     "text": "doctor",
+     "startSec": 47.976,
+     "endSec": 48.236
+    },
+    {
+     "text": "said",
+     "startSec": 48.236,
+     "endSec": 48.696
+    },
+    {
+     "text": "that",
+     "startSec": 48.696,
+     "endSec": 48.896
+    },
+    {
+     "text": "walking",
+     "startSec": 48.896,
+     "endSec": 49.176
+    },
+    {
+     "text": "was",
+     "startSec": 49.176,
+     "endSec": 49.476
+    },
+    {
+     "text": "fine,",
+     "startSec": 49.476,
+     "endSec": 49.896
+    },
+    {
+     "text": "so",
+     "startSec": 50.196,
+     "endSec": 50.336
+    },
+    {
+     "text": "I",
+     "startSec": 50.336,
+     "endSec": 50.476
+    },
+    {
+     "text": "went",
+     "startSec": 50.476,
+     "endSec": 50.676
+    },
+    {
+     "text": "for",
+     "startSec": 50.676,
+     "endSec": 50.836
+    },
+    {
+     "text": "walks",
+     "startSec": 50.836,
+     "endSec": 51.096
+    },
+    {
+     "text": "in",
+     "startSec": 51.096,
+     "endSec": 51.316
+    },
+    {
+     "text": "my",
+     "startSec": 51.316,
+     "endSec": 51.436
+    },
+    {
+     "text": "neighborhood",
+     "startSec": 51.436,
+     "endSec": 51.776
+    },
+    {
+     "text": "every",
+     "startSec": 51.776,
+     "endSec": 52.156
+    },
+    {
+     "text": "day.",
+     "startSec": 52.156,
+     "endSec": 52.456
+    }
+   ],
+   "linking": [
+    {
+     "span": "in my",
+     "type": "assimilation",
+     "ipa": "/ɪm maɪ/",
+     "noteJa": "in の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「イン マイ」ではなく「イム マイ」のように聞こえます。"
+    },
+    {
+     "span": "walks in",
+     "type": "linking",
+     "ipa": "/wɔks‿ɪn/",
+     "noteJa": "walks の語尾の /s/ が in の母音につながって、「ウォークス イン」が「ウォークスィン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 53.831,
+   "endSec": 58.701,
+   "text": "Two weeks later, my knee felt better, and I slowly started running again.",
+   "translationJa": "2 週間後にはひざの調子がよくなり、少しずつまた走り始めました。",
+   "chunks": [
+    {
+     "text": "Two weeks later,",
+     "startSec": 53.831,
+     "endSec": 54.591
+    },
+    {
+     "text": "my knee felt better,",
+     "startSec": 54.811,
+     "endSec": 55.811
+    },
+    {
+     "text": "and I slowly started running again.",
+     "startSec": 56.111,
+     "endSec": 57.811
+    }
+   ],
+   "words": [
+    {
+     "text": "Two",
+     "startSec": 53.831,
+     "endSec": 53.971
+    },
+    {
+     "text": "weeks",
+     "startSec": 53.971,
+     "endSec": 54.191
+    },
+    {
+     "text": "later,",
+     "startSec": 54.191,
+     "endSec": 54.591
+    },
+    {
+     "text": "my",
+     "startSec": 54.811,
+     "endSec": 54.931
+    },
+    {
+     "text": "knee",
+     "startSec": 54.931,
+     "endSec": 55.131
+    },
+    {
+     "text": "felt",
+     "startSec": 55.131,
+     "endSec": 55.411
+    },
+    {
+     "text": "better,",
+     "startSec": 55.411,
+     "endSec": 55.811
+    },
+    {
+     "text": "and",
+     "startSec": 56.111,
+     "endSec": 56.231
+    },
+    {
+     "text": "I",
+     "startSec": 56.231,
+     "endSec": 56.351
+    },
+    {
+     "text": "slowly",
+     "startSec": 56.351,
+     "endSec": 56.671
+    },
+    {
+     "text": "started",
+     "startSec": 56.671,
+     "endSec": 57.131
+    },
+    {
+     "text": "running",
+     "startSec": 57.131,
+     "endSec": 57.391
+    },
+    {
+     "text": "again.",
+     "startSec": 57.391,
+     "endSec": 57.811
+    }
+   ],
+   "linking": [
+    {
+     "span": "and I",
+     "type": "linking",
+     "ipa": "/ənd‿aɪ/",
+     "noteJa": "and の語尾の /d/ が I の母音につながって、「アンド アイ」が「アンダイ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 59.201,
+   "endSec": 63.921,
+   "text": "On race day in October, there were thousands of runners at the starting line.",
+   "translationJa": "10 月の大会当日、スタートラインには何千人ものランナーが集まっていました。",
+   "chunks": [
+    {
+     "text": "On race day in October,",
+     "startSec": 59.201,
+     "endSec": 60.501
+    },
+    {
+     "text": "there were thousands of runners",
+     "startSec": 60.841,
+     "endSec": 62.021
+    },
+    {
+     "text": "at the starting line.",
+     "startSec": 62.021,
+     "endSec": 63.001
+    }
+   ],
+   "words": [
+    {
+     "text": "On",
+     "startSec": 59.201,
+     "endSec": 59.361
+    },
+    {
+     "text": "race",
+     "startSec": 59.361,
+     "endSec": 59.561
+    },
+    {
+     "text": "day",
+     "startSec": 59.561,
+     "endSec": 59.881
+    },
+    {
+     "text": "in",
+     "startSec": 59.881,
+     "endSec": 60.081
+    },
+    {
+     "text": "October,",
+     "startSec": 60.081,
+     "endSec": 60.501
+    },
+    {
+     "text": "there",
+     "startSec": 60.841,
+     "endSec": 60.981
+    },
+    {
+     "text": "were",
+     "startSec": 60.981,
+     "endSec": 61.101
+    },
+    {
+     "text": "thousands",
+     "startSec": 61.101,
+     "endSec": 61.421
+    },
+    {
+     "text": "of",
+     "startSec": 61.421,
+     "endSec": 61.781
+    },
+    {
+     "text": "runners",
+     "startSec": 61.781,
+     "endSec": 62.021
+    },
+    {
+     "text": "at",
+     "startSec": 62.021,
+     "endSec": 62.321
+    },
+    {
+     "text": "the",
+     "startSec": 62.321,
+     "endSec": 62.441
+    },
+    {
+     "text": "starting",
+     "startSec": 62.441,
+     "endSec": 62.701
+    },
+    {
+     "text": "line.",
+     "startSec": 62.701,
+     "endSec": 63.001
+    }
+   ],
+   "linking": [
+    {
+     "span": "thousands of",
+     "type": "linking",
+     "ipa": "/ˈθaʊzəndz‿əv/",
+     "noteJa": "thousands の語尾の /z/ が of の母音につながって、「サウザンズ オブ」が「サウザンゾブ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "speaker": "narrator",
+   "startSec": 64.421,
+   "endSec": 69.605,
+   "text": "I ran at an easy pace the whole way and finished in two hours and twelve minutes.",
+   "translationJa": "最後まで楽なペースで走り、2 時間 12 分でゴールしました。",
+   "chunks": [
+    {
+     "text": "I ran at an easy pace the whole way",
+     "startSec": 64.421,
+     "endSec": 66.461
+    },
+    {
+     "text": "and finished in two hours and twelve minutes.",
+     "startSec": 66.461,
+     "endSec": 68.641
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 64.421,
+     "endSec": 64.521
+    },
+    {
+     "text": "ran",
+     "startSec": 64.521,
+     "endSec": 64.761
+    },
+    {
+     "text": "at",
+     "startSec": 64.761,
+     "endSec": 64.941
+    },
+    {
+     "text": "an",
+     "startSec": 64.941,
+     "endSec": 65.061
+    },
+    {
+     "text": "easy",
+     "startSec": 65.061,
+     "endSec": 65.241
+    },
+    {
+     "text": "pace",
+     "startSec": 65.241,
+     "endSec": 65.681
+    },
+    {
+     "text": "the",
+     "startSec": 65.681,
+     "endSec": 66.001
+    },
+    {
+     "text": "whole",
+     "startSec": 66.001,
+     "endSec": 66.141
+    },
+    {
+     "text": "way",
+     "startSec": 66.141,
+     "endSec": 66.461
+    },
+    {
+     "text": "and",
+     "startSec": 66.461,
+     "endSec": 66.741
+    },
+    {
+     "text": "finished",
+     "startSec": 66.741,
+     "endSec": 67.061
+    },
+    {
+     "text": "in",
+     "startSec": 67.061,
+     "endSec": 67.341
+    },
+    {
+     "text": "two",
+     "startSec": 67.341,
+     "endSec": 67.521
+    },
+    {
+     "text": "hours",
+     "startSec": 67.521,
+     "endSec": 67.861
+    },
+    {
+     "text": "and",
+     "startSec": 67.861,
+     "endSec": 68.061
+    },
+    {
+     "text": "twelve",
+     "startSec": 68.061,
+     "endSec": 68.321
+    },
+    {
+     "text": "minutes.",
+     "startSec": 68.321,
+     "endSec": 68.641
+    }
+   ],
+   "linking": [
+    {
+     "span": "finished in",
+     "type": "linking",
+     "ipa": "/ˈfɪnɪʃt‿ɪn/",
+     "noteJa": "finished の語尾の /t/ が in の母音につながって、「フィニッシュト イン」が「フィニッシュティン」のように一息で聞こえます。"
+    },
+    {
+     "span": "ran at",
+     "type": "linking",
+     "ipa": "/ræn‿æt/",
+     "noteJa": "ran の語尾の /n/ が at の母音につながって、「ラン アット」が「ラナット」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "speaker": "narrator",
+   "startSec": 70.105,
+   "endSec": 75.65,
+   "text": "It was not fast, but I was proud of myself, and now I want to try a full marathon.",
+   "translationJa": "速くはありませんでしたが、自分を誇らしく思いました。今はフルマラソンに挑戦したいと思っています。",
+   "chunks": [
+    {
+     "text": "It was not fast,",
+     "startSec": 70.105,
+     "endSec": 70.945
+    },
+    {
+     "text": "but I was proud of myself,",
+     "startSec": 71.305,
+     "endSec": 72.565
+    },
+    {
+     "text": "and now I want to try a full marathon.",
+     "startSec": 72.905,
+     "endSec": 74.485
+    }
+   ],
+   "words": [
+    {
+     "text": "It",
+     "startSec": 70.105,
+     "endSec": 70.185
+    },
+    {
+     "text": "was",
+     "startSec": 70.185,
+     "endSec": 70.325
+    },
+    {
+     "text": "not",
+     "startSec": 70.325,
+     "endSec": 70.565
+    },
+    {
+     "text": "fast,",
+     "startSec": 70.565,
+     "endSec": 70.945
+    },
+    {
+     "text": "but",
+     "startSec": 71.305,
+     "endSec": 71.405
+    },
+    {
+     "text": "I",
+     "startSec": 71.405,
+     "endSec": 71.525
+    },
+    {
+     "text": "was",
+     "startSec": 71.525,
+     "endSec": 71.665
+    },
+    {
+     "text": "proud",
+     "startSec": 71.665,
+     "endSec": 71.885
+    },
+    {
+     "text": "of",
+     "startSec": 71.885,
+     "endSec": 72.085
+    },
+    {
+     "text": "myself,",
+     "startSec": 72.085,
+     "endSec": 72.565
+    },
+    {
+     "text": "and",
+     "startSec": 72.905,
+     "endSec": 73.045
+    },
+    {
+     "text": "now",
+     "startSec": 73.045,
+     "endSec": 73.225
+    },
+    {
+     "text": "I",
+     "startSec": 73.225,
+     "endSec": 73.405
+    },
+    {
+     "text": "want",
+     "startSec": 73.405,
+     "endSec": 73.585
+    },
+    {
+     "text": "to",
+     "startSec": 73.585,
+     "endSec": 73.725
+    },
+    {
+     "text": "try",
+     "startSec": 73.725,
+     "endSec": 73.925
+    },
+    {
+     "text": "a",
+     "startSec": 73.925,
+     "endSec": 74.065
+    },
+    {
+     "text": "full",
+     "startSec": 74.065,
+     "endSec": 74.245
+    },
+    {
+     "text": "marathon.",
+     "startSec": 74.245,
+     "endSec": 74.485
+    }
+   ],
+   "linking": [
+    {
+     "span": "want to",
+     "type": "reduction",
+     "ipa": "/ˈwɑnə/",
+     "noteJa": "want to が縮まって /ˈwɑnə/ になり、「ウォント トゥー」ではなく「ワナ」のように聞こえます。"
+    },
+    {
+     "span": "proud of",
+     "type": "linking",
+     "ipa": "/praʊd‿əv/",
+     "noteJa": "proud の語尾の /d/ が of の母音につながって、「プラウド オブ」が「プラウダブ」のように一息で聞こえます。"
+    }
+   ]
+  }
+ ]
+}
