@@ -55,12 +55,16 @@ import runningShoesJson from '@/assets/lessons/trying-on-running-shoes/lesson.js
 import skiLessonJson from '@/assets/lessons/my-first-ski-lesson/lesson.json';
 import rentingCarJson from '@/assets/lessons/renting-a-car/lesson.json';
 import familyDinnerJson from '@/assets/lessons/cooking-dinner-for-my-family/lesson.json';
+import schoolOpenDayJson from '@/assets/lessons/at-the-school-open-day/lesson.json';
+import jobInterviewJson from '@/assets/lessons/my-first-job-interview/lesson.json';
+import lostAndFoundJson from '@/assets/lessons/at-the-lost-and-found/lesson.json';
+import grandparentsJson from '@/assets/lessons/a-day-at-my-grandparents-house/lesson.json';
 import { assertValidLesson, type LessonData } from '@/features/lesson/types';
 
 /**
- * パイプライン生成レッスンの登録表 (v1.0 12 本 + v1.2 希少音変化特化 3 本 + v1.22 第 2 波 3 本 + v1.23 第 3 波 3 本 + v1.26 第 4 波 4 本 + v1.27 第 5 波 4 本 + v1.28 第 6 波 4 本 + v1.29 第 7 波 4 本 + v1.30 第 8 波 4 本 + v1.31 第 9 波 4 本 + v1.32 第 10 波 4 本 + v1.33 第 11 波 4 本 + v1.36 第 12 波 4 本 = 57 本)。
+ * パイプライン生成レッスンの登録表 (v1.0 12 本 + v1.2 希少音変化特化 3 本 + v1.22 第 2 波 3 本 + v1.23 第 3 波 3 本 + v1.26 第 4 波 4 本 + v1.27 第 5 波 4 本 + v1.28 第 6 波 4 本 + v1.29 第 7 波 4 本 + v1.30 第 8 波 4 本 + v1.31 第 9 波 4 本 + v1.32 第 10 波 4 本 + v1.33 第 11 波 4 本 + v1.36 第 12 波 4 本 + v1.37 第 13 波 4 本 = 61 本)。
  *
- * - CATALOG が計画の全 57 本。BUNDLES は音声付きで同梱済みのもの。
+ * - CATALOG が計画の全 61 本。BUNDLES は音声付きで同梱済みのもの。
  * - BUNDLES に無いレッスンは「準備中」表示になり、クラッシュしない
  *   (音声の生成は tools/content/ のパイプラインで行う。docs/content-pipeline.md)。
  * - Metro がアセットを静的に解決するため、require のパスはリテラルで書く。
@@ -133,6 +137,10 @@ export const LESSON_CATALOG: CatalogEntry[] = [
   { id: 'my-first-ski-lesson', title: 'My First Ski Lesson', titleJa: 'はじめてのスキーレッスン', type: 'monologue', level: 'intermediate' },
   { id: 'renting-a-car', title: 'Renting a Car', titleJa: 'レンタカーを借りる', type: 'conversation', level: 'intermediate' },
   { id: 'cooking-dinner-for-my-family', title: 'Cooking Dinner for My Family', titleJa: '家族のために夕飯を作る', type: 'monologue', level: 'beginner' },
+  { id: 'at-the-school-open-day', title: 'At the School Open Day', titleJa: '学校の授業参観で', type: 'conversation', level: 'beginner' },
+  { id: 'my-first-job-interview', title: 'My First Job Interview', titleJa: '初めての就職面接', type: 'monologue', level: 'intermediate' },
+  { id: 'at-the-lost-and-found', title: 'At the Lost and Found', titleJa: '忘れ物取扱所で', type: 'conversation', level: 'intermediate' },
+  { id: 'a-day-at-my-grandparents-house', title: "A Day at My Grandparents' House", titleJa: '祖父母の家で過ごした一日', type: 'monologue', level: 'beginner' },
 ];
 
 function loadLesson(json: unknown, id: string): LessonData {
@@ -379,6 +387,22 @@ export const BUNDLES: Record<string, LessonBundle> = {
     data: loadLesson(familyDinnerJson, 'cooking-dinner-for-my-family'),
     audio: require('@/assets/lessons/cooking-dinner-for-my-family/audio.m4a') as number,
   },
+  'at-the-school-open-day': {
+    data: loadLesson(schoolOpenDayJson, 'at-the-school-open-day'),
+    audio: require('@/assets/lessons/at-the-school-open-day/audio.m4a') as number,
+  },
+  'my-first-job-interview': {
+    data: loadLesson(jobInterviewJson, 'my-first-job-interview'),
+    audio: require('@/assets/lessons/my-first-job-interview/audio.m4a') as number,
+  },
+  'at-the-lost-and-found': {
+    data: loadLesson(lostAndFoundJson, 'at-the-lost-and-found'),
+    audio: require('@/assets/lessons/at-the-lost-and-found/audio.m4a') as number,
+  },
+  'a-day-at-my-grandparents-house': {
+    data: loadLesson(grandparentsJson, 'a-day-at-my-grandparents-house'),
+    audio: require('@/assets/lessons/a-day-at-my-grandparents-house/audio.m4a') as number,
+  },
 };
 
 export const DEFAULT_LESSON_ID = 'cafe-ordering';
@@ -389,7 +413,7 @@ export interface LessonListItem {
   bundle: LessonBundle | null;
 }
 
-/** 計画 57 本の一覧。音声の有無を含めて返す */
+/** 計画 61 本の一覧。音声の有無を含めて返す */
 export function getLessonList(): LessonListItem[] {
   return LESSON_CATALOG.map((entry) => ({
     entry,

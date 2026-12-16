@@ -1,0 +1,1224 @@
+{
+ "id": "at-the-school-open-day",
+ "title": "At the School Open Day",
+ "titleJa": "学校の授業参観で",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "school-event",
+ "audio": "audio.m4a",
+ "durationSec": 52.827,
+ "speakerNames": {
+  "female": "Ms. Parker",
+  "male": "David"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-16T07:28:22Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "male",
+   "startSec": 0.0,
+   "endSec": 4.632,
+   "text": "Good morning. I'm Anna's father. Could you tell me where the third grade classroom is?",
+   "translationJa": "おはようございます。アンナの父です。3 年生の教室がどこか教えていただけますか？",
+   "chunks": [
+    {
+     "text": "Good morning.",
+     "startSec": 0.0,
+     "endSec": 0.46
+    },
+    {
+     "text": "I'm Anna's father.",
+     "startSec": 0.8,
+     "endSec": 1.64
+    },
+    {
+     "text": "Could you tell me",
+     "startSec": 1.64,
+     "endSec": 2.56
+    },
+    {
+     "text": "where the third grade classroom is?",
+     "startSec": 2.56,
+     "endSec": 4.08
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 0.0,
+     "endSec": 0.12
+    },
+    {
+     "text": "morning.",
+     "startSec": 0.12,
+     "endSec": 0.46
+    },
+    {
+     "text": "I'm",
+     "startSec": 0.8,
+     "endSec": 0.96
+    },
+    {
+     "text": "Anna's",
+     "startSec": 0.96,
+     "endSec": 1.28
+    },
+    {
+     "text": "father.",
+     "startSec": 1.28,
+     "endSec": 1.64
+    },
+    {
+     "text": "Could",
+     "startSec": 1.64,
+     "endSec": 2.12
+    },
+    {
+     "text": "you",
+     "startSec": 2.12,
+     "endSec": 2.22
+    },
+    {
+     "text": "tell",
+     "startSec": 2.22,
+     "endSec": 2.44
+    },
+    {
+     "text": "me",
+     "startSec": 2.44,
+     "endSec": 2.56
+    },
+    {
+     "text": "where",
+     "startSec": 2.56,
+     "endSec": 2.74
+    },
+    {
+     "text": "the",
+     "startSec": 2.74,
+     "endSec": 2.84
+    },
+    {
+     "text": "third",
+     "startSec": 2.84,
+     "endSec": 3.04
+    },
+    {
+     "text": "grade",
+     "startSec": 3.04,
+     "endSec": 3.3
+    },
+    {
+     "text": "classroom",
+     "startSec": 3.3,
+     "endSec": 3.72
+    },
+    {
+     "text": "is?",
+     "startSec": 3.72,
+     "endSec": 4.08
+    }
+   ],
+   "linking": [
+    {
+     "span": "Could you",
+     "type": "palatalization",
+     "ipa": "/ˈkʊdʒə/",
+     "noteJa": "Could の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「クッド ユー」ではなく「クッジャ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "female",
+   "startSec": 5.132,
+   "endSec": 10.004,
+   "text": "Of course. Are you here for the open day? Did you get a schedule at the front gate?",
+   "translationJa": "もちろんです。授業参観にお越しですね？ 正門で予定表はお受け取りになりましたか？",
+   "chunks": [
+    {
+     "text": "Of course.",
+     "startSec": 5.132,
+     "endSec": 5.532
+    },
+    {
+     "text": "Are you here for the open day?",
+     "startSec": 6.052,
+     "endSec": 7.312
+    },
+    {
+     "text": "Did you get a schedule",
+     "startSec": 7.312,
+     "endSec": 8.572
+    },
+    {
+     "text": "at the front gate?",
+     "startSec": 8.572,
+     "endSec": 9.392
+    }
+   ],
+   "words": [
+    {
+     "text": "Of",
+     "startSec": 5.132,
+     "endSec": 5.272
+    },
+    {
+     "text": "course.",
+     "startSec": 5.272,
+     "endSec": 5.532
+    },
+    {
+     "text": "Are",
+     "startSec": 6.052,
+     "endSec": 6.212
+    },
+    {
+     "text": "you",
+     "startSec": 6.212,
+     "endSec": 6.352
+    },
+    {
+     "text": "here",
+     "startSec": 6.352,
+     "endSec": 6.532
+    },
+    {
+     "text": "for",
+     "startSec": 6.532,
+     "endSec": 6.712
+    },
+    {
+     "text": "the",
+     "startSec": 6.712,
+     "endSec": 6.812
+    },
+    {
+     "text": "open",
+     "startSec": 6.812,
+     "endSec": 7.012
+    },
+    {
+     "text": "day?",
+     "startSec": 7.012,
+     "endSec": 7.312
+    },
+    {
+     "text": "Did",
+     "startSec": 7.312,
+     "endSec": 7.892
+    },
+    {
+     "text": "you",
+     "startSec": 7.892,
+     "endSec": 8.032
+    },
+    {
+     "text": "get",
+     "startSec": 8.032,
+     "endSec": 8.172
+    },
+    {
+     "text": "a",
+     "startSec": 8.172,
+     "endSec": 8.272
+    },
+    {
+     "text": "schedule",
+     "startSec": 8.272,
+     "endSec": 8.572
+    },
+    {
+     "text": "at",
+     "startSec": 8.572,
+     "endSec": 8.872
+    },
+    {
+     "text": "the",
+     "startSec": 8.872,
+     "endSec": 8.932
+    },
+    {
+     "text": "front",
+     "startSec": 8.932,
+     "endSec": 9.152
+    },
+    {
+     "text": "gate?",
+     "startSec": 9.152,
+     "endSec": 9.392
+    }
+   ],
+   "linking": [
+    {
+     "span": "Did you",
+     "type": "palatalization",
+     "ipa": "/ˈdɪdʒə/",
+     "noteJa": "Did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジャ」のように聞こえます。"
+    },
+    {
+     "span": "at the",
+     "type": "weak-form",
+     "ipa": "/ət ðə/",
+     "noteJa": "at が弱形になって /ət/ になり、the も弱く /ðə/ になって、「アット ザ」ではなく「アッ ザ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "startSec": 10.504,
+   "endSec": 15.517,
+   "text": "Yes, I did, but my daughter asked me to come and meet you before class starts.",
+   "translationJa": "はい、受け取りました。ただ、娘が授業が始まる前に先生に会っておいてほしいと言ったんです。",
+   "chunks": [
+    {
+     "text": "Yes, I did,",
+     "startSec": 10.504,
+     "endSec": 11.324
+    },
+    {
+     "text": "but my daughter asked me",
+     "startSec": 11.684,
+     "endSec": 12.684
+    },
+    {
+     "text": "to come and meet you",
+     "startSec": 12.684,
+     "endSec": 13.504
+    },
+    {
+     "text": "before class starts.",
+     "startSec": 13.504,
+     "endSec": 14.564
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 10.504,
+     "endSec": 10.684
+    },
+    {
+     "text": "I",
+     "startSec": 10.984,
+     "endSec": 11.104
+    },
+    {
+     "text": "did,",
+     "startSec": 11.104,
+     "endSec": 11.324
+    },
+    {
+     "text": "but",
+     "startSec": 11.684,
+     "endSec": 11.824
+    },
+    {
+     "text": "my",
+     "startSec": 11.824,
+     "endSec": 11.924
+    },
+    {
+     "text": "daughter",
+     "startSec": 11.924,
+     "endSec": 12.204
+    },
+    {
+     "text": "asked",
+     "startSec": 12.204,
+     "endSec": 12.484
+    },
+    {
+     "text": "me",
+     "startSec": 12.484,
+     "endSec": 12.684
+    },
+    {
+     "text": "to",
+     "startSec": 12.684,
+     "endSec": 12.804
+    },
+    {
+     "text": "come",
+     "startSec": 12.804,
+     "endSec": 13.004
+    },
+    {
+     "text": "and",
+     "startSec": 13.004,
+     "endSec": 13.164
+    },
+    {
+     "text": "meet",
+     "startSec": 13.164,
+     "endSec": 13.324
+    },
+    {
+     "text": "you",
+     "startSec": 13.324,
+     "endSec": 13.504
+    },
+    {
+     "text": "before",
+     "startSec": 13.504,
+     "endSec": 13.744
+    },
+    {
+     "text": "class",
+     "startSec": 13.744,
+     "endSec": 14.044
+    },
+    {
+     "text": "starts.",
+     "startSec": 14.044,
+     "endSec": 14.564
+    }
+   ],
+   "linking": [
+    {
+     "span": "meet you",
+     "type": "palatalization",
+     "ipa": "/ˈmiːtʃə/",
+     "noteJa": "meet の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「ミート ユー」ではなく「ミーチャ」のように聞こえます。"
+    },
+    {
+     "span": "to come",
+     "type": "weak-form",
+     "ipa": "/tə kʌm/",
+     "noteJa": "to が弱形になって /tə/ になり、「トゥー カム」ではなく「タ カム」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "startSec": 16.017,
+   "endSec": 20.592,
+   "text": "I'm glad you came. This year the students painted a big picture of our town.",
+   "translationJa": "お越しいただき嬉しいです。今年は子どもたちが町の大きな絵を描いたんです。",
+   "chunks": [
+    {
+     "text": "I'm glad you came.",
+     "startSec": 16.017,
+     "endSec": 16.997
+    },
+    {
+     "text": "This year the students",
+     "startSec": 17.317,
+     "endSec": 18.237
+    },
+    {
+     "text": "painted a big picture of our town.",
+     "startSec": 18.237,
+     "endSec": 19.977
+    }
+   ],
+   "words": [
+    {
+     "text": "I'm",
+     "startSec": 16.017,
+     "endSec": 16.197
+    },
+    {
+     "text": "glad",
+     "startSec": 16.197,
+     "endSec": 16.397
+    },
+    {
+     "text": "you",
+     "startSec": 16.397,
+     "endSec": 16.657
+    },
+    {
+     "text": "came.",
+     "startSec": 16.657,
+     "endSec": 16.997
+    },
+    {
+     "text": "This",
+     "startSec": 17.317,
+     "endSec": 17.477
+    },
+    {
+     "text": "year",
+     "startSec": 17.477,
+     "endSec": 17.717
+    },
+    {
+     "text": "the",
+     "startSec": 17.717,
+     "endSec": 17.917
+    },
+    {
+     "text": "students",
+     "startSec": 17.917,
+     "endSec": 18.237
+    },
+    {
+     "text": "painted",
+     "startSec": 18.237,
+     "endSec": 18.617
+    },
+    {
+     "text": "a",
+     "startSec": 18.617,
+     "endSec": 18.877
+    },
+    {
+     "text": "big",
+     "startSec": 18.877,
+     "endSec": 19.037
+    },
+    {
+     "text": "picture",
+     "startSec": 19.037,
+     "endSec": 19.457
+    },
+    {
+     "text": "of",
+     "startSec": 19.457,
+     "endSec": 19.657
+    },
+    {
+     "text": "our",
+     "startSec": 19.657,
+     "endSec": 19.757
+    },
+    {
+     "text": "town.",
+     "startSec": 19.757,
+     "endSec": 19.977
+    }
+   ],
+   "linking": [
+    {
+     "span": "This year",
+     "type": "palatalization",
+     "ipa": "/ðɪʃ jɪr/",
+     "noteJa": "this の語尾の /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ディス イヤー」ではなく「ディッシュ イヤー」のように聞こえます。"
+    },
+    {
+     "span": "painted a",
+     "type": "flapping",
+     "ipa": "/ˈpeɪnɪɾə/",
+     "noteJa": "painted の /n/ の後の /t/ がほとんど落ち、語尾の /d/ が次の a との間で日本語の「ラ」に近い弾音になり、「ペインティッド ア」ではなく「ペイニラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "startSec": 21.092,
+   "endSec": 25.649,
+   "text": "Wow, it's beautiful. Did you help them, or did they draw it all by themselves?",
+   "translationJa": "わあ、きれいですね。先生が手伝ったんですか、それとも全部子どもたちだけで描いたんですか？",
+   "chunks": [
+    {
+     "text": "Wow, it's beautiful.",
+     "startSec": 21.092,
+     "endSec": 22.032
+    },
+    {
+     "text": "Did you help them,",
+     "startSec": 22.032,
+     "endSec": 23.112
+    },
+    {
+     "text": "or did they draw it all by themselves?",
+     "startSec": 23.112,
+     "endSec": 24.552
+    }
+   ],
+   "words": [
+    {
+     "text": "Wow,",
+     "startSec": 21.092,
+     "endSec": 21.332
+    },
+    {
+     "text": "it's",
+     "startSec": 21.572,
+     "endSec": 21.712
+    },
+    {
+     "text": "beautiful.",
+     "startSec": 21.712,
+     "endSec": 22.032
+    },
+    {
+     "text": "Did",
+     "startSec": 22.032,
+     "endSec": 22.592
+    },
+    {
+     "text": "you",
+     "startSec": 22.592,
+     "endSec": 22.712
+    },
+    {
+     "text": "help",
+     "startSec": 22.712,
+     "endSec": 22.872
+    },
+    {
+     "text": "them,",
+     "startSec": 22.872,
+     "endSec": 23.112
+    },
+    {
+     "text": "or",
+     "startSec": 23.112,
+     "endSec": 23.412
+    },
+    {
+     "text": "did",
+     "startSec": 23.412,
+     "endSec": 23.532
+    },
+    {
+     "text": "they",
+     "startSec": 23.532,
+     "endSec": 23.672
+    },
+    {
+     "text": "draw",
+     "startSec": 23.672,
+     "endSec": 23.852
+    },
+    {
+     "text": "it",
+     "startSec": 23.852,
+     "endSec": 23.992
+    },
+    {
+     "text": "all",
+     "startSec": 23.992,
+     "endSec": 24.132
+    },
+    {
+     "text": "by",
+     "startSec": 24.132,
+     "endSec": 24.312
+    },
+    {
+     "text": "themselves?",
+     "startSec": 24.312,
+     "endSec": 24.552
+    }
+   ],
+   "linking": [
+    {
+     "span": "Did you",
+     "type": "palatalization",
+     "ipa": "/ˈdɪdʒə/",
+     "noteJa": "Did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジャ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "startSec": 26.149,
+   "endSec": 31.743,
+   "text": "A local artist helped them. Has your daughter told you about the visitor who came to the class?",
+   "translationJa": "地元のアーティストが手伝ったんですよ。娘から、教室に来てくれたその方の話はありましたか？",
+   "chunks": [
+    {
+     "text": "A local artist helped them.",
+     "startSec": 26.149,
+     "endSec": 27.629
+    },
+    {
+     "text": "Has your daughter told you",
+     "startSec": 28.149,
+     "endSec": 29.169
+    },
+    {
+     "text": "about the visitor who came to the class?",
+     "startSec": 29.169,
+     "endSec": 30.709
+    }
+   ],
+   "words": [
+    {
+     "text": "A",
+     "startSec": 26.149,
+     "endSec": 26.229
+    },
+    {
+     "text": "local",
+     "startSec": 26.229,
+     "endSec": 26.489
+    },
+    {
+     "text": "artist",
+     "startSec": 26.489,
+     "endSec": 26.869
+    },
+    {
+     "text": "helped",
+     "startSec": 26.869,
+     "endSec": 27.249
+    },
+    {
+     "text": "them.",
+     "startSec": 27.249,
+     "endSec": 27.629
+    },
+    {
+     "text": "Has",
+     "startSec": 28.149,
+     "endSec": 28.269
+    },
+    {
+     "text": "your",
+     "startSec": 28.269,
+     "endSec": 28.429
+    },
+    {
+     "text": "daughter",
+     "startSec": 28.429,
+     "endSec": 28.669
+    },
+    {
+     "text": "told",
+     "startSec": 28.669,
+     "endSec": 29.009
+    },
+    {
+     "text": "you",
+     "startSec": 29.009,
+     "endSec": 29.169
+    },
+    {
+     "text": "about",
+     "startSec": 29.169,
+     "endSec": 29.349
+    },
+    {
+     "text": "the",
+     "startSec": 29.349,
+     "endSec": 29.509
+    },
+    {
+     "text": "visitor",
+     "startSec": 29.509,
+     "endSec": 29.769
+    },
+    {
+     "text": "who",
+     "startSec": 29.769,
+     "endSec": 30.029
+    },
+    {
+     "text": "came",
+     "startSec": 30.029,
+     "endSec": 30.209
+    },
+    {
+     "text": "to",
+     "startSec": 30.209,
+     "endSec": 30.389
+    },
+    {
+     "text": "the",
+     "startSec": 30.389,
+     "endSec": 30.469
+    },
+    {
+     "text": "class?",
+     "startSec": 30.469,
+     "endSec": 30.709
+    }
+   ],
+   "linking": [
+    {
+     "span": "Has your",
+     "type": "palatalization",
+     "ipa": "/həʒər/",
+     "noteJa": "Has の語尾の /z/ が次の your の /j/ と混ざって /ʒ/ になり、「ハズ ヨア」ではなく「ハジャー」のように聞こえます。"
+    },
+    {
+     "span": "told you",
+     "type": "palatalization",
+     "ipa": "/ˈtoʊldʒə/",
+     "noteJa": "told の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「トールド ユー」ではなく「トールジャ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "startSec": 32.243,
+   "endSec": 36.083,
+   "text": "Yes, she told me about him. What's your favorite part of the picture?",
+   "translationJa": "はい、その方の話は聞いていました。先生が一番好きなところはどこですか？",
+   "chunks": [
+    {
+     "text": "Yes, she told me about him.",
+     "startSec": 32.243,
+     "endSec": 33.743
+    },
+    {
+     "text": "What's your favorite part of the picture?",
+     "startSec": 34.083,
+     "endSec": 35.483
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 32.243,
+     "endSec": 32.463
+    },
+    {
+     "text": "she",
+     "startSec": 32.743,
+     "endSec": 32.863
+    },
+    {
+     "text": "told",
+     "startSec": 32.863,
+     "endSec": 33.043
+    },
+    {
+     "text": "me",
+     "startSec": 33.043,
+     "endSec": 33.223
+    },
+    {
+     "text": "about",
+     "startSec": 33.223,
+     "endSec": 33.463
+    },
+    {
+     "text": "him.",
+     "startSec": 33.463,
+     "endSec": 33.743
+    },
+    {
+     "text": "What's",
+     "startSec": 34.083,
+     "endSec": 34.303
+    },
+    {
+     "text": "your",
+     "startSec": 34.303,
+     "endSec": 34.383
+    },
+    {
+     "text": "favorite",
+     "startSec": 34.383,
+     "endSec": 34.663
+    },
+    {
+     "text": "part",
+     "startSec": 34.663,
+     "endSec": 34.983
+    },
+    {
+     "text": "of",
+     "startSec": 34.983,
+     "endSec": 35.123
+    },
+    {
+     "text": "the",
+     "startSec": 35.123,
+     "endSec": 35.203
+    },
+    {
+     "text": "picture?",
+     "startSec": 35.203,
+     "endSec": 35.483
+    }
+   ],
+   "linking": [
+    {
+     "span": "What's your",
+     "type": "palatalization",
+     "ipa": "/wʌtʃər/",
+     "noteJa": "What's の語尾の /t/ と /s/ が次の your の /j/ と混ざって /tʃ/ になり、「ホワッツ ヨア」ではなく「ワッチャー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "startSec": 36.583,
+   "endSec": 40.83,
+   "text": "I like the little train, because you can see every window on the cars.",
+   "translationJa": "小さな列車が好きなんです。車両の窓が一つひとつ見えるんですよ。",
+   "chunks": [
+    {
+     "text": "I like the little train,",
+     "startSec": 36.583,
+     "endSec": 37.603
+    },
+    {
+     "text": "because you can see",
+     "startSec": 37.903,
+     "endSec": 38.643
+    },
+    {
+     "text": "every window on the cars.",
+     "startSec": 38.643,
+     "endSec": 39.843
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 36.583,
+     "endSec": 36.663
+    },
+    {
+     "text": "like",
+     "startSec": 36.663,
+     "endSec": 36.843
+    },
+    {
+     "text": "the",
+     "startSec": 36.843,
+     "endSec": 37.043
+    },
+    {
+     "text": "little",
+     "startSec": 37.043,
+     "endSec": 37.243
+    },
+    {
+     "text": "train,",
+     "startSec": 37.243,
+     "endSec": 37.603
+    },
+    {
+     "text": "because",
+     "startSec": 37.903,
+     "endSec": 38.123
+    },
+    {
+     "text": "you",
+     "startSec": 38.123,
+     "endSec": 38.283
+    },
+    {
+     "text": "can",
+     "startSec": 38.283,
+     "endSec": 38.423
+    },
+    {
+     "text": "see",
+     "startSec": 38.423,
+     "endSec": 38.643
+    },
+    {
+     "text": "every",
+     "startSec": 38.643,
+     "endSec": 38.903
+    },
+    {
+     "text": "window",
+     "startSec": 38.903,
+     "endSec": 39.303
+    },
+    {
+     "text": "on",
+     "startSec": 39.303,
+     "endSec": 39.503
+    },
+    {
+     "text": "the",
+     "startSec": 39.503,
+     "endSec": 39.583
+    },
+    {
+     "text": "cars.",
+     "startSec": 39.583,
+     "endSec": 39.843
+    }
+   ],
+   "linking": [
+    {
+     "span": "because you",
+     "type": "palatalization",
+     "ipa": "/bɪˈkɔʒə/",
+     "noteJa": "because の語尾の /z/ が次の you の /j/ と混ざって /ʒ/ になり、「ビコーズ ユー」ではなく「ビコージャ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "startSec": 41.33,
+   "endSec": 46.654,
+   "text": "My wife wanted to come, but she couldn't get off work. Would you mind if she visits next week?",
+   "translationJa": "妻も来たかったんですが、仕事が休めなくて。妻が来週に伺っても構いませんか？",
+   "chunks": [
+    {
+     "text": "My wife wanted to come,",
+     "startSec": 41.33,
+     "endSec": 42.37
+    },
+    {
+     "text": "but she couldn't get off work.",
+     "startSec": 42.37,
+     "endSec": 43.73
+    },
+    {
+     "text": "Would you mind",
+     "startSec": 44.45,
+     "endSec": 45.03
+    },
+    {
+     "text": "if she visits next week?",
+     "startSec": 45.03,
+     "endSec": 46.17
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 41.33,
+     "endSec": 41.41
+    },
+    {
+     "text": "wife",
+     "startSec": 41.41,
+     "endSec": 41.67
+    },
+    {
+     "text": "wanted",
+     "startSec": 41.67,
+     "endSec": 41.95
+    },
+    {
+     "text": "to",
+     "startSec": 41.95,
+     "endSec": 42.09
+    },
+    {
+     "text": "come,",
+     "startSec": 42.09,
+     "endSec": 42.37
+    },
+    {
+     "text": "but",
+     "startSec": 42.37,
+     "endSec": 42.71
+    },
+    {
+     "text": "she",
+     "startSec": 42.71,
+     "endSec": 42.85
+    },
+    {
+     "text": "couldn't",
+     "startSec": 42.85,
+     "endSec": 43.15
+    },
+    {
+     "text": "get",
+     "startSec": 43.15,
+     "endSec": 43.25
+    },
+    {
+     "text": "off",
+     "startSec": 43.25,
+     "endSec": 43.43
+    },
+    {
+     "text": "work.",
+     "startSec": 43.43,
+     "endSec": 43.73
+    },
+    {
+     "text": "Would",
+     "startSec": 44.45,
+     "endSec": 44.67
+    },
+    {
+     "text": "you",
+     "startSec": 44.67,
+     "endSec": 44.79
+    },
+    {
+     "text": "mind",
+     "startSec": 44.79,
+     "endSec": 45.03
+    },
+    {
+     "text": "if",
+     "startSec": 45.03,
+     "endSec": 45.23
+    },
+    {
+     "text": "she",
+     "startSec": 45.23,
+     "endSec": 45.35
+    },
+    {
+     "text": "visits",
+     "startSec": 45.35,
+     "endSec": 45.59
+    },
+    {
+     "text": "next",
+     "startSec": 45.59,
+     "endSec": 45.93
+    },
+    {
+     "text": "week?",
+     "startSec": 45.93,
+     "endSec": 46.17
+    }
+   ],
+   "linking": [
+    {
+     "span": "Would you",
+     "type": "palatalization",
+     "ipa": "/ˈwʊdʒə/",
+     "noteJa": "Would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウッジャ」のように聞こえます。"
+    },
+    {
+     "span": "get off",
+     "type": "flapping",
+     "ipa": "/ɡɛɾ‿ɔf/",
+     "noteJa": "get の /t/ が次の off の母音に挟まれて日本語の「ラ」に近い弾音になり、「ゲット オフ」ではなく「ゲロフ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "startSec": 47.154,
+   "endSec": 52.827,
+   "text": "Not at all. Last year several parents came later, so just let me know the day before.",
+   "translationJa": "全く構いませんよ。去年も後から来られた保護者が数名いらしたので、前日に知らせてください。",
+   "chunks": [
+    {
+     "text": "Not at all.",
+     "startSec": 47.154,
+     "endSec": 47.774
+    },
+    {
+     "text": "Last year several parents came later,",
+     "startSec": 48.074,
+     "endSec": 49.974
+    },
+    {
+     "text": "so just let me know",
+     "startSec": 50.414,
+     "endSec": 51.314
+    },
+    {
+     "text": "the day before.",
+     "startSec": 51.314,
+     "endSec": 51.894
+    }
+   ],
+   "words": [
+    {
+     "text": "Not",
+     "startSec": 47.154,
+     "endSec": 47.354
+    },
+    {
+     "text": "at",
+     "startSec": 47.354,
+     "endSec": 47.514
+    },
+    {
+     "text": "all.",
+     "startSec": 47.514,
+     "endSec": 47.774
+    },
+    {
+     "text": "Last",
+     "startSec": 48.074,
+     "endSec": 48.334
+    },
+    {
+     "text": "year",
+     "startSec": 48.334,
+     "endSec": 48.614
+    },
+    {
+     "text": "several",
+     "startSec": 48.614,
+     "endSec": 48.934
+    },
+    {
+     "text": "parents",
+     "startSec": 48.934,
+     "endSec": 49.334
+    },
+    {
+     "text": "came",
+     "startSec": 49.334,
+     "endSec": 49.634
+    },
+    {
+     "text": "later,",
+     "startSec": 49.634,
+     "endSec": 49.974
+    },
+    {
+     "text": "so",
+     "startSec": 50.414,
+     "endSec": 50.574
+    },
+    {
+     "text": "just",
+     "startSec": 50.574,
+     "endSec": 50.754
+    },
+    {
+     "text": "let",
+     "startSec": 50.754,
+     "endSec": 50.994
+    },
+    {
+     "text": "me",
+     "startSec": 50.994,
+     "endSec": 51.134
+    },
+    {
+     "text": "know",
+     "startSec": 51.134,
+     "endSec": 51.314
+    },
+    {
+     "text": "the",
+     "startSec": 51.314,
+     "endSec": 51.434
+    },
+    {
+     "text": "day",
+     "startSec": 51.434,
+     "endSec": 51.594
+    },
+    {
+     "text": "before.",
+     "startSec": 51.594,
+     "endSec": 51.894
+    }
+   ],
+   "linking": [
+    {
+     "span": "Last year",
+     "type": "palatalization",
+     "ipa": "/læʃ jɪr/",
+     "noteJa": "last の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ラスト イヤー」ではなく「ラッシュ イヤー」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

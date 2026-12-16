@@ -1,0 +1,109 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "at-the-school-open-day",
+ "lines": {
+  "L01_male.wav": {
+   "index": 1,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Good morning. I'm Anna's father. Could you tell me where the third grade classroom is?",
+   "chars": 86,
+   "durationSec": 4.632,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_female.wav": {
+   "index": 2,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Of course. Are you here for the open day? Did you get a schedule at the front gate?",
+   "chars": 83,
+   "durationSec": 4.872,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_male.wav": {
+   "index": 3,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Yes, I did, but my daughter asked me to come and meet you before class starts.",
+   "chars": 78,
+   "durationSec": 5.013,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_female.wav": {
+   "index": 4,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "I'm glad you came. This year the students painted a big picture of our town.",
+   "chars": 76,
+   "durationSec": 4.575,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_male.wav": {
+   "index": 5,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Wow, it's beautiful. Did you help them, or did they draw it all by themselves?",
+   "chars": 78,
+   "durationSec": 4.556,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_female.wav": {
+   "index": 6,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "A local artist helped them. Has your daughter told you about the visitor who came to the class?",
+   "chars": 95,
+   "durationSec": 5.594,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_male.wav": {
+   "index": 7,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Yes, she told me about him. What's your favorite part of the picture?",
+   "chars": 69,
+   "durationSec": 3.84,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_female.wav": {
+   "index": 8,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "I like the little train, because you can see every window on the cars.",
+   "chars": 70,
+   "durationSec": 4.247,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_male.wav": {
+   "index": 9,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "My wife wanted to come, but she couldn't get off work. Would you mind if she visits next week?",
+   "chars": 94,
+   "durationSec": 5.325,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_female.wav": {
+   "index": 10,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Not at all. Last year several parents came later, so just let me know the day before.",
+   "chars": 85,
+   "durationSec": 5.673,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 0,
+  "lessonRequests": 0,
+  "monthChars": 60299,
+  "monthRequests": 791,
+  "monthlyStopChars": 900000
+ }
+}

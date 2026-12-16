@@ -1,0 +1,1578 @@
+{
+ "id": "my-first-job-interview",
+ "title": "My First Job Interview",
+ "titleJa": "初めての就職面接",
+ "type": "monologue",
+ "level": "intermediate",
+ "category": "job-interview",
+ "audio": "audio.m4a",
+ "durationSec": 77.217,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-16T07:32:47Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 4.904,
+   "text": "Last year I had my first job interview at a small travel company downtown.",
+   "translationJa": "去年、ダウンタウンの小さな旅行会社で、人生初の就職面接を受けました。",
+   "chunks": [
+    {
+     "text": "Last year I had my first job interview",
+     "startSec": 0.0,
+     "endSec": 2.02
+    },
+    {
+     "text": "at a small travel company downtown.",
+     "startSec": 2.02,
+     "endSec": 3.8
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.22
+    },
+    {
+     "text": "year",
+     "startSec": 0.22,
+     "endSec": 0.54
+    },
+    {
+     "text": "I",
+     "startSec": 0.54,
+     "endSec": 0.76
+    },
+    {
+     "text": "had",
+     "startSec": 0.76,
+     "endSec": 0.92
+    },
+    {
+     "text": "my",
+     "startSec": 0.92,
+     "endSec": 1.08
+    },
+    {
+     "text": "first",
+     "startSec": 1.08,
+     "endSec": 1.38
+    },
+    {
+     "text": "job",
+     "startSec": 1.38,
+     "endSec": 1.64
+    },
+    {
+     "text": "interview",
+     "startSec": 1.64,
+     "endSec": 2.02
+    },
+    {
+     "text": "at",
+     "startSec": 2.02,
+     "endSec": 2.32
+    },
+    {
+     "text": "a",
+     "startSec": 2.32,
+     "endSec": 2.4
+    },
+    {
+     "text": "small",
+     "startSec": 2.4,
+     "endSec": 2.66
+    },
+    {
+     "text": "travel",
+     "startSec": 2.66,
+     "endSec": 2.98
+    },
+    {
+     "text": "company",
+     "startSec": 2.98,
+     "endSec": 3.42
+    },
+    {
+     "text": "downtown.",
+     "startSec": 3.42,
+     "endSec": 3.8
+    }
+   ],
+   "linking": [
+    {
+     "span": "Last year",
+     "type": "palatalization",
+     "ipa": "/læʃ jɪr/",
+     "noteJa": "last の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ラスト イヤー」ではなく「ラッシュ イヤー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 5.404,
+   "endSec": 10.178,
+   "text": "I was so nervous that I forgot the question the manager asked me at the beginning.",
+   "translationJa": "緊張のあまり、冒頭でマネージャーに聞かれた質問を忘れてしまったほどでした。",
+   "chunks": [
+    {
+     "text": "I was so nervous",
+     "startSec": 5.404,
+     "endSec": 6.284
+    },
+    {
+     "text": "that I forgot the question",
+     "startSec": 6.284,
+     "endSec": 7.564
+    },
+    {
+     "text": "the manager asked me at the beginning.",
+     "startSec": 7.564,
+     "endSec": 9.264
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 5.404,
+     "endSec": 5.504
+    },
+    {
+     "text": "was",
+     "startSec": 5.504,
+     "endSec": 5.644
+    },
+    {
+     "text": "so",
+     "startSec": 5.644,
+     "endSec": 5.884
+    },
+    {
+     "text": "nervous",
+     "startSec": 5.884,
+     "endSec": 6.284
+    },
+    {
+     "text": "that",
+     "startSec": 6.284,
+     "endSec": 6.564
+    },
+    {
+     "text": "I",
+     "startSec": 6.564,
+     "endSec": 6.684
+    },
+    {
+     "text": "forgot",
+     "startSec": 6.684,
+     "endSec": 6.944
+    },
+    {
+     "text": "the",
+     "startSec": 6.944,
+     "endSec": 7.204
+    },
+    {
+     "text": "question",
+     "startSec": 7.204,
+     "endSec": 7.564
+    },
+    {
+     "text": "the",
+     "startSec": 7.564,
+     "endSec": 7.784
+    },
+    {
+     "text": "manager",
+     "startSec": 7.784,
+     "endSec": 8.084
+    },
+    {
+     "text": "asked",
+     "startSec": 8.084,
+     "endSec": 8.484
+    },
+    {
+     "text": "me",
+     "startSec": 8.484,
+     "endSec": 8.724
+    },
+    {
+     "text": "at",
+     "startSec": 8.724,
+     "endSec": 8.864
+    },
+    {
+     "text": "the",
+     "startSec": 8.864,
+     "endSec": 8.944
+    },
+    {
+     "text": "beginning.",
+     "startSec": 8.944,
+     "endSec": 9.264
+    }
+   ],
+   "linking": [
+    {
+     "span": "at the",
+     "type": "weak-form",
+     "ipa": "/ət ðə/",
+     "noteJa": "at が弱形になって /ət/ になり、the も /ðə/ になって、「アット ザ」ではなく「アッ ザ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 10.678,
+   "endSec": 16.912,
+   "text": "She said, \"Tell me about yourself,\" and I actually talked about my graduation trip for five minutes.",
+   "translationJa": "彼女は「あなた自身について話してください」と言い、私は実際、卒業旅行の話を 5 分もしてしまいました。",
+   "chunks": [
+    {
+     "text": "She said, \"Tell me about yourself,\"",
+     "startSec": 10.678,
+     "endSec": 12.418
+    },
+    {
+     "text": "and I actually talked",
+     "startSec": 12.858,
+     "endSec": 13.678
+    },
+    {
+     "text": "about my graduation trip",
+     "startSec": 13.678,
+     "endSec": 15.118
+    },
+    {
+     "text": "for five minutes.",
+     "startSec": 15.118,
+     "endSec": 15.938
+    }
+   ],
+   "words": [
+    {
+     "text": "She",
+     "startSec": 10.678,
+     "endSec": 10.838
+    },
+    {
+     "text": "said,",
+     "startSec": 10.838,
+     "endSec": 11.178
+    },
+    {
+     "text": "\"Tell",
+     "startSec": 11.398,
+     "endSec": 11.518
+    },
+    {
+     "text": "me",
+     "startSec": 11.518,
+     "endSec": 11.698
+    },
+    {
+     "text": "about",
+     "startSec": 11.698,
+     "endSec": 11.918
+    },
+    {
+     "text": "yourself,\"",
+     "startSec": 11.918,
+     "endSec": 12.418
+    },
+    {
+     "text": "and",
+     "startSec": 12.858,
+     "endSec": 12.978
+    },
+    {
+     "text": "I",
+     "startSec": 12.978,
+     "endSec": 13.078
+    },
+    {
+     "text": "actually",
+     "startSec": 13.078,
+     "endSec": 13.318
+    },
+    {
+     "text": "talked",
+     "startSec": 13.318,
+     "endSec": 13.678
+    },
+    {
+     "text": "about",
+     "startSec": 13.678,
+     "endSec": 14.018
+    },
+    {
+     "text": "my",
+     "startSec": 14.018,
+     "endSec": 14.218
+    },
+    {
+     "text": "graduation",
+     "startSec": 14.218,
+     "endSec": 14.578
+    },
+    {
+     "text": "trip",
+     "startSec": 14.578,
+     "endSec": 15.118
+    },
+    {
+     "text": "for",
+     "startSec": 15.118,
+     "endSec": 15.358
+    },
+    {
+     "text": "five",
+     "startSec": 15.358,
+     "endSec": 15.638
+    },
+    {
+     "text": "minutes.",
+     "startSec": 15.638,
+     "endSec": 15.938
+    }
+   ],
+   "linking": [
+    {
+     "span": "actually",
+     "type": "palatalization",
+     "ipa": "/ˈæktʃuəli/",
+     "noteJa": "actually の /t/ が、その次の u の /j/ と混ざって /tʃ/ になり、「アクトゥアリー」ではなく「アクチュアリー」のように聞こえます。"
+    },
+    {
+     "span": "graduation",
+     "type": "palatalization",
+     "ipa": "/ˌɡrædʒuˈeɪʃən/",
+     "noteJa": "graduation の /d/ が、その次の u の /j/ と混ざって /dʒ/ になり、「グラデュエイション」ではなく「グラジュエイション」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 17.412,
+   "endSec": 23.513,
+   "text": "Then she asked, \"Why do you want to work in this field?\" and I gave her a long, unclear answer.",
+   "translationJa": "続いて「なぜこの分野で働きたいのですか」と聞かれ、私は長くて要領を得ない答えをしてしまいました。",
+   "chunks": [
+    {
+     "text": "Then she asked,",
+     "startSec": 17.412,
+     "endSec": 18.132
+    },
+    {
+     "text": "\"Why do you want to work in this field?\"",
+     "startSec": 18.472,
+     "endSec": 20.092
+    },
+    {
+     "text": "and I gave her a long, unclear answer.",
+     "startSec": 20.492,
+     "endSec": 22.592
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 17.412,
+     "endSec": 17.592
+    },
+    {
+     "text": "she",
+     "startSec": 17.592,
+     "endSec": 17.792
+    },
+    {
+     "text": "asked,",
+     "startSec": 17.792,
+     "endSec": 18.132
+    },
+    {
+     "text": "\"Why",
+     "startSec": 18.472,
+     "endSec": 18.712
+    },
+    {
+     "text": "do",
+     "startSec": 18.712,
+     "endSec": 18.852
+    },
+    {
+     "text": "you",
+     "startSec": 18.852,
+     "endSec": 18.932
+    },
+    {
+     "text": "want",
+     "startSec": 18.932,
+     "endSec": 19.092
+    },
+    {
+     "text": "to",
+     "startSec": 19.092,
+     "endSec": 19.232
+    },
+    {
+     "text": "work",
+     "startSec": 19.232,
+     "endSec": 19.432
+    },
+    {
+     "text": "in",
+     "startSec": 19.432,
+     "endSec": 19.612
+    },
+    {
+     "text": "this",
+     "startSec": 19.612,
+     "endSec": 19.732
+    },
+    {
+     "text": "field?\"",
+     "startSec": 19.732,
+     "endSec": 20.092
+    },
+    {
+     "text": "and",
+     "startSec": 20.492,
+     "endSec": 20.592
+    },
+    {
+     "text": "I",
+     "startSec": 20.592,
+     "endSec": 20.712
+    },
+    {
+     "text": "gave",
+     "startSec": 20.712,
+     "endSec": 20.952
+    },
+    {
+     "text": "her",
+     "startSec": 20.952,
+     "endSec": 21.112
+    },
+    {
+     "text": "a",
+     "startSec": 21.112,
+     "endSec": 21.212
+    },
+    {
+     "text": "long,",
+     "startSec": 21.212,
+     "endSec": 21.512
+    },
+    {
+     "text": "unclear",
+     "startSec": 21.812,
+     "endSec": 22.092
+    },
+    {
+     "text": "answer.",
+     "startSec": 22.092,
+     "endSec": 22.592
+    }
+   ],
+   "linking": [
+    {
+     "span": "do you",
+     "type": "palatalization",
+     "ipa": "/dʒə/",
+     "noteJa": "do の母音が弱まってほとんど消え、残った /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ドゥー ユー」ではなく「ジャ」のように聞こえます。"
+    },
+    {
+     "span": "and I",
+     "type": "weak-form",
+     "ipa": "/ən aɪ/",
+     "noteJa": "and が弱形になって /ən/ になり、次の I とつながって、「アンドアイ」ではなく「アナイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 24.013,
+   "endSec": 29.537,
+   "text": "I didn't get that job, but a week later a teacher gave me advice that changed everything.",
+   "translationJa": "その会社は不採用でしたが、1 週間後に先生からある助言をもらい、すべてが変わりました。",
+   "chunks": [
+    {
+     "text": "I didn't get that job,",
+     "startSec": 24.013,
+     "endSec": 25.133
+    },
+    {
+     "text": "but a week later a teacher gave me",
+     "startSec": 25.433,
+     "endSec": 27.133
+    },
+    {
+     "text": "advice that changed everything.",
+     "startSec": 27.133,
+     "endSec": 28.573
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 24.013,
+     "endSec": 24.093
+    },
+    {
+     "text": "didn't",
+     "startSec": 24.093,
+     "endSec": 24.393
+    },
+    {
+     "text": "get",
+     "startSec": 24.393,
+     "endSec": 24.553
+    },
+    {
+     "text": "that",
+     "startSec": 24.553,
+     "endSec": 24.753
+    },
+    {
+     "text": "job,",
+     "startSec": 24.753,
+     "endSec": 25.133
+    },
+    {
+     "text": "but",
+     "startSec": 25.433,
+     "endSec": 25.513
+    },
+    {
+     "text": "a",
+     "startSec": 25.513,
+     "endSec": 25.613
+    },
+    {
+     "text": "week",
+     "startSec": 25.613,
+     "endSec": 25.813
+    },
+    {
+     "text": "later",
+     "startSec": 25.813,
+     "endSec": 26.133
+    },
+    {
+     "text": "a",
+     "startSec": 26.133,
+     "endSec": 26.333
+    },
+    {
+     "text": "teacher",
+     "startSec": 26.333,
+     "endSec": 26.553
+    },
+    {
+     "text": "gave",
+     "startSec": 26.553,
+     "endSec": 26.913
+    },
+    {
+     "text": "me",
+     "startSec": 26.913,
+     "endSec": 27.133
+    },
+    {
+     "text": "advice",
+     "startSec": 27.133,
+     "endSec": 27.493
+    },
+    {
+     "text": "that",
+     "startSec": 27.493,
+     "endSec": 27.813
+    },
+    {
+     "text": "changed",
+     "startSec": 27.813,
+     "endSec": 28.053
+    },
+    {
+     "text": "everything.",
+     "startSec": 28.053,
+     "endSec": 28.573
+    }
+   ],
+   "linking": [
+    {
+     "span": "get that",
+     "type": "elision",
+     "ipa": "/ɡɛ(t) ðæt/",
+     "noteJa": "get の語尾の /t/ が次の子音 /ð/ の前でほとんど発音されず、「ゲット ザット」ではなく「ゲッザット」のように聞こえます。"
+    },
+    {
+     "span": "but a",
+     "type": "flapping",
+     "ipa": "/bʌɾ‿ə/",
+     "noteJa": "but の /t/ が前後の母音に挟まれて日本語の「ラ」に近い弾音になり、次の a とつながって、「バット ア」ではなく「バラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 30.037,
+   "endSec": 36.29,
+   "text": "The teacher listened to my answer and then asked, \"So, did you prepare any stories about your strengths?\"",
+   "translationJa": "先生は私の答えを聞いて、「自分の強みについて話す準備はしてあった？」と尋ねました。",
+   "chunks": [
+    {
+     "text": "The teacher listened to my answer and then asked,",
+     "startSec": 30.037,
+     "endSec": 32.337
+    },
+    {
+     "text": "\"So, did you prepare any stories",
+     "startSec": 32.657,
+     "endSec": 34.377
+    },
+    {
+     "text": "about your strengths?\"",
+     "startSec": 34.377,
+     "endSec": 35.277
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 30.037,
+     "endSec": 30.117
+    },
+    {
+     "text": "teacher",
+     "startSec": 30.117,
+     "endSec": 30.417
+    },
+    {
+     "text": "listened",
+     "startSec": 30.417,
+     "endSec": 30.737
+    },
+    {
+     "text": "to",
+     "startSec": 30.737,
+     "endSec": 31.057
+    },
+    {
+     "text": "my",
+     "startSec": 31.057,
+     "endSec": 31.197
+    },
+    {
+     "text": "answer",
+     "startSec": 31.197,
+     "endSec": 31.537
+    },
+    {
+     "text": "and",
+     "startSec": 31.537,
+     "endSec": 31.777
+    },
+    {
+     "text": "then",
+     "startSec": 31.777,
+     "endSec": 31.917
+    },
+    {
+     "text": "asked,",
+     "startSec": 31.917,
+     "endSec": 32.337
+    },
+    {
+     "text": "\"So,",
+     "startSec": 32.657,
+     "endSec": 32.917
+    },
+    {
+     "text": "did",
+     "startSec": 33.177,
+     "endSec": 33.277
+    },
+    {
+     "text": "you",
+     "startSec": 33.277,
+     "endSec": 33.397
+    },
+    {
+     "text": "prepare",
+     "startSec": 33.397,
+     "endSec": 33.677
+    },
+    {
+     "text": "any",
+     "startSec": 33.677,
+     "endSec": 34.037
+    },
+    {
+     "text": "stories",
+     "startSec": 34.037,
+     "endSec": 34.377
+    },
+    {
+     "text": "about",
+     "startSec": 34.377,
+     "endSec": 34.797
+    },
+    {
+     "text": "your",
+     "startSec": 34.797,
+     "endSec": 34.977
+    },
+    {
+     "text": "strengths?\"",
+     "startSec": 34.977,
+     "endSec": 35.277
+    }
+   ],
+   "linking": [
+    {
+     "span": "did you",
+     "type": "palatalization",
+     "ipa": "/ˈdɪdʒə/",
+     "noteJa": "did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジャ」のように聞こえます。"
+    },
+    {
+     "span": "and then",
+     "type": "weak-form",
+     "ipa": "/ən ðɛn/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド ゼン」ではなく「アン ゼン」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 36.79,
+   "endSec": 44.007,
+   "text": "I said no, and she smiled. \"Then let's start with the basics. Could you tell me what this company is famous for?\"",
+   "translationJa": "私は「いいえ」と答え、先生は笑って「じゃあ基本から始めましょう。この会社の何が有名か説明できる？」と言いました。",
+   "chunks": [
+    {
+     "text": "I said no, and she smiled.",
+     "startSec": 36.79,
+     "endSec": 38.43
+    },
+    {
+     "text": "\"Then let's start with the basics.",
+     "startSec": 38.43,
+     "endSec": 40.43
+    },
+    {
+     "text": "Could you tell me",
+     "startSec": 40.43,
+     "endSec": 41.91
+    },
+    {
+     "text": "what this company is famous for?\"",
+     "startSec": 41.91,
+     "endSec": 43.55
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 36.79,
+     "endSec": 36.89
+    },
+    {
+     "text": "said",
+     "startSec": 36.89,
+     "endSec": 37.13
+    },
+    {
+     "text": "no,",
+     "startSec": 37.13,
+     "endSec": 37.47
+    },
+    {
+     "text": "and",
+     "startSec": 37.77,
+     "endSec": 37.89
+    },
+    {
+     "text": "she",
+     "startSec": 37.89,
+     "endSec": 38.07
+    },
+    {
+     "text": "smiled.",
+     "startSec": 38.07,
+     "endSec": 38.43
+    },
+    {
+     "text": "\"Then",
+     "startSec": 38.43,
+     "endSec": 39.27
+    },
+    {
+     "text": "let's",
+     "startSec": 39.27,
+     "endSec": 39.63
+    },
+    {
+     "text": "start",
+     "startSec": 39.63,
+     "endSec": 39.83
+    },
+    {
+     "text": "with",
+     "startSec": 39.83,
+     "endSec": 40.05
+    },
+    {
+     "text": "the",
+     "startSec": 40.05,
+     "endSec": 40.17
+    },
+    {
+     "text": "basics.",
+     "startSec": 40.17,
+     "endSec": 40.43
+    },
+    {
+     "text": "Could",
+     "startSec": 40.43,
+     "endSec": 41.33
+    },
+    {
+     "text": "you",
+     "startSec": 41.33,
+     "endSec": 41.49
+    },
+    {
+     "text": "tell",
+     "startSec": 41.49,
+     "endSec": 41.73
+    },
+    {
+     "text": "me",
+     "startSec": 41.73,
+     "endSec": 41.91
+    },
+    {
+     "text": "what",
+     "startSec": 41.91,
+     "endSec": 42.09
+    },
+    {
+     "text": "this",
+     "startSec": 42.09,
+     "endSec": 42.23
+    },
+    {
+     "text": "company",
+     "startSec": 42.23,
+     "endSec": 42.51
+    },
+    {
+     "text": "is",
+     "startSec": 42.51,
+     "endSec": 42.87
+    },
+    {
+     "text": "famous",
+     "startSec": 42.87,
+     "endSec": 43.11
+    },
+    {
+     "text": "for?\"",
+     "startSec": 43.11,
+     "endSec": 43.55
+    }
+   ],
+   "linking": [
+    {
+     "span": "Could you",
+     "type": "palatalization",
+     "ipa": "/ˈkʊdʒə/",
+     "noteJa": "Could の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「クッド ユー」ではなく「クッジャ」のように聞こえます。"
+    },
+    {
+     "span": "let's start",
+     "type": "elision",
+     "ipa": "/lɛ(t)s stɑrt/",
+     "noteJa": "let's の語尾の /t/ が、次の start の /s/ と重なるため落ちて、「レッツ スタート」ではなく「レス スタート」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 44.507,
+   "endSec": 50.182,
+   "text": "For the next interview, I learned the company's history and made short notes on its main products.",
+   "translationJa": "次の面接に向けて、その会社の歴史を調べて、主力商品について短くメモをまとめました。",
+   "chunks": [
+    {
+     "text": "For the next interview,",
+     "startSec": 44.507,
+     "endSec": 45.487
+    },
+    {
+     "text": "I learned the company's history",
+     "startSec": 45.487,
+     "endSec": 47.047
+    },
+    {
+     "text": "and made short notes on its main products.",
+     "startSec": 47.047,
+     "endSec": 49.147
+    }
+   ],
+   "words": [
+    {
+     "text": "For",
+     "startSec": 44.507,
+     "endSec": 44.607
+    },
+    {
+     "text": "the",
+     "startSec": 44.607,
+     "endSec": 44.727
+    },
+    {
+     "text": "next",
+     "startSec": 44.727,
+     "endSec": 44.967
+    },
+    {
+     "text": "interview,",
+     "startSec": 44.967,
+     "endSec": 45.487
+    },
+    {
+     "text": "I",
+     "startSec": 45.487,
+     "endSec": 45.867
+    },
+    {
+     "text": "learned",
+     "startSec": 45.867,
+     "endSec": 46.087
+    },
+    {
+     "text": "the",
+     "startSec": 46.087,
+     "endSec": 46.267
+    },
+    {
+     "text": "company's",
+     "startSec": 46.267,
+     "endSec": 46.767
+    },
+    {
+     "text": "history",
+     "startSec": 46.767,
+     "endSec": 47.047
+    },
+    {
+     "text": "and",
+     "startSec": 47.047,
+     "endSec": 47.347
+    },
+    {
+     "text": "made",
+     "startSec": 47.347,
+     "endSec": 47.507
+    },
+    {
+     "text": "short",
+     "startSec": 47.507,
+     "endSec": 47.807
+    },
+    {
+     "text": "notes",
+     "startSec": 47.807,
+     "endSec": 48.147
+    },
+    {
+     "text": "on",
+     "startSec": 48.147,
+     "endSec": 48.407
+    },
+    {
+     "text": "its",
+     "startSec": 48.407,
+     "endSec": 48.527
+    },
+    {
+     "text": "main",
+     "startSec": 48.527,
+     "endSec": 48.687
+    },
+    {
+     "text": "products.",
+     "startSec": 48.687,
+     "endSec": 49.147
+    }
+   ],
+   "linking": [
+    {
+     "span": "For the",
+     "type": "weak-form",
+     "ipa": "/fər ðə/",
+     "noteJa": "for が弱形になって /fər/ になり、the も /ðə/ になって、「フォー ザ」ではなく「ファー ザ」のように軽く聞こえます。"
+    },
+    {
+     "span": "and made",
+     "type": "weak-form",
+     "ipa": "/ən meɪd/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド メイド」ではなく「アン メイド」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 50.682,
+   "endSec": 56.133,
+   "text": "During the interview, I paid attention to every question and answered slowly and clearly.",
+   "translationJa": "面接本番では、すべての質問に注意を払い、ゆっくりはっきりと答えました。",
+   "chunks": [
+    {
+     "text": "During the interview,",
+     "startSec": 50.682,
+     "endSec": 51.562
+    },
+    {
+     "text": "I paid attention to every question",
+     "startSec": 51.562,
+     "endSec": 53.582
+    },
+    {
+     "text": "and answered slowly and clearly.",
+     "startSec": 53.582,
+     "endSec": 55.122
+    }
+   ],
+   "words": [
+    {
+     "text": "During",
+     "startSec": 50.682,
+     "endSec": 50.902
+    },
+    {
+     "text": "the",
+     "startSec": 50.902,
+     "endSec": 51.102
+    },
+    {
+     "text": "interview,",
+     "startSec": 51.102,
+     "endSec": 51.562
+    },
+    {
+     "text": "I",
+     "startSec": 51.562,
+     "endSec": 51.942
+    },
+    {
+     "text": "paid",
+     "startSec": 51.942,
+     "endSec": 52.142
+    },
+    {
+     "text": "attention",
+     "startSec": 52.142,
+     "endSec": 52.542
+    },
+    {
+     "text": "to",
+     "startSec": 52.542,
+     "endSec": 52.882
+    },
+    {
+     "text": "every",
+     "startSec": 52.882,
+     "endSec": 53.102
+    },
+    {
+     "text": "question",
+     "startSec": 53.102,
+     "endSec": 53.582
+    },
+    {
+     "text": "and",
+     "startSec": 53.582,
+     "endSec": 53.822
+    },
+    {
+     "text": "answered",
+     "startSec": 53.822,
+     "endSec": 54.142
+    },
+    {
+     "text": "slowly",
+     "startSec": 54.142,
+     "endSec": 54.542
+    },
+    {
+     "text": "and",
+     "startSec": 54.542,
+     "endSec": 54.862
+    },
+    {
+     "text": "clearly.",
+     "startSec": 54.862,
+     "endSec": 55.122
+    }
+   ],
+   "linking": [
+    {
+     "span": "During the",
+     "type": "weak-form",
+     "ipa": "/ˈdjʊrɪŋ ðə/",
+     "noteJa": "the が弱形の /ðə/ になって During につながり、「デューリング ザ」ではなく「デュリンザ」のように軽く聞こえます。"
+    },
+    {
+     "span": "and answered",
+     "type": "weak-form",
+     "ipa": "/ən ˈænsərd/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド アンサード」ではなく「アン アンサード」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 56.633,
+   "endSec": 63.272,
+   "text": "The manager asked, \"So, what's your greatest strength?\" and I told her about the photo club I led at school.",
+   "translationJa": "マネージャーは「あなたの最大の強みは何ですか」と聞いたので、学校で部長を務めていた写真部について話しました。",
+   "chunks": [
+    {
+     "text": "The manager asked,",
+     "startSec": 56.633,
+     "endSec": 57.573
+    },
+    {
+     "text": "\"So, what's your greatest strength?\"",
+     "startSec": 57.873,
+     "endSec": 59.433
+    },
+    {
+     "text": "and I told her about the photo club",
+     "startSec": 59.913,
+     "endSec": 61.493
+    },
+    {
+     "text": "I led at school.",
+     "startSec": 61.493,
+     "endSec": 62.333
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 56.633,
+     "endSec": 56.713
+    },
+    {
+     "text": "manager",
+     "startSec": 56.713,
+     "endSec": 57.033
+    },
+    {
+     "text": "asked,",
+     "startSec": 57.033,
+     "endSec": 57.573
+    },
+    {
+     "text": "\"So,",
+     "startSec": 57.873,
+     "endSec": 58.053
+    },
+    {
+     "text": "what's",
+     "startSec": 58.333,
+     "endSec": 58.573
+    },
+    {
+     "text": "your",
+     "startSec": 58.573,
+     "endSec": 58.673
+    },
+    {
+     "text": "greatest",
+     "startSec": 58.673,
+     "endSec": 58.993
+    },
+    {
+     "text": "strength?\"",
+     "startSec": 58.993,
+     "endSec": 59.433
+    },
+    {
+     "text": "and",
+     "startSec": 59.913,
+     "endSec": 60.053
+    },
+    {
+     "text": "I",
+     "startSec": 60.053,
+     "endSec": 60.173
+    },
+    {
+     "text": "told",
+     "startSec": 60.173,
+     "endSec": 60.373
+    },
+    {
+     "text": "her",
+     "startSec": 60.373,
+     "endSec": 60.593
+    },
+    {
+     "text": "about",
+     "startSec": 60.593,
+     "endSec": 60.813
+    },
+    {
+     "text": "the",
+     "startSec": 60.813,
+     "endSec": 60.973
+    },
+    {
+     "text": "photo",
+     "startSec": 60.973,
+     "endSec": 61.173
+    },
+    {
+     "text": "club",
+     "startSec": 61.173,
+     "endSec": 61.493
+    },
+    {
+     "text": "I",
+     "startSec": 61.493,
+     "endSec": 61.713
+    },
+    {
+     "text": "led",
+     "startSec": 61.713,
+     "endSec": 61.933
+    },
+    {
+     "text": "at",
+     "startSec": 61.933,
+     "endSec": 62.093
+    },
+    {
+     "text": "school.",
+     "startSec": 62.093,
+     "endSec": 62.333
+    }
+   ],
+   "linking": [
+    {
+     "span": "what's your",
+     "type": "palatalization",
+     "ipa": "/wʌtʃər/",
+     "noteJa": "what's の語尾の /t/ と /s/ が次の your の /j/ と混ざって /tʃ/ になり、「ホワッツ ヨア」ではなく「ワッチャー」のように聞こえます。"
+    },
+    {
+     "span": "and I",
+     "type": "weak-form",
+     "ipa": "/ən aɪ/",
+     "noteJa": "and が弱形になって /ən/ になり、次の I とつながって、「アンドアイ」ではなく「アナイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 63.772,
+   "endSec": 70.315,
+   "text": "At the end, the manager offered me the job, and I was so happy that I just said, \"Yes, of course.\"",
+   "translationJa": "最後にマネージャーから採用を告げられ、嬉しくてただ「はい、もちろんです」と答えました。",
+   "chunks": [
+    {
+     "text": "At the end,",
+     "startSec": 63.772,
+     "endSec": 64.272
+    },
+    {
+     "text": "the manager offered me the job,",
+     "startSec": 64.272,
+     "endSec": 65.952
+    },
+    {
+     "text": "and I was so happy",
+     "startSec": 65.952,
+     "endSec": 67.152
+    },
+    {
+     "text": "that I just said, \"Yes, of course.\"",
+     "startSec": 67.152,
+     "endSec": 69.232
+    }
+   ],
+   "words": [
+    {
+     "text": "At",
+     "startSec": 63.772,
+     "endSec": 63.872
+    },
+    {
+     "text": "the",
+     "startSec": 63.872,
+     "endSec": 64.012
+    },
+    {
+     "text": "end,",
+     "startSec": 64.012,
+     "endSec": 64.272
+    },
+    {
+     "text": "the",
+     "startSec": 64.272,
+     "endSec": 64.552
+    },
+    {
+     "text": "manager",
+     "startSec": 64.552,
+     "endSec": 64.892
+    },
+    {
+     "text": "offered",
+     "startSec": 64.892,
+     "endSec": 65.232
+    },
+    {
+     "text": "me",
+     "startSec": 65.232,
+     "endSec": 65.492
+    },
+    {
+     "text": "the",
+     "startSec": 65.492,
+     "endSec": 65.612
+    },
+    {
+     "text": "job,",
+     "startSec": 65.612,
+     "endSec": 65.952
+    },
+    {
+     "text": "and",
+     "startSec": 65.952,
+     "endSec": 66.372
+    },
+    {
+     "text": "I",
+     "startSec": 66.372,
+     "endSec": 66.512
+    },
+    {
+     "text": "was",
+     "startSec": 66.512,
+     "endSec": 66.632
+    },
+    {
+     "text": "so",
+     "startSec": 66.632,
+     "endSec": 66.832
+    },
+    {
+     "text": "happy",
+     "startSec": 66.832,
+     "endSec": 67.152
+    },
+    {
+     "text": "that",
+     "startSec": 67.152,
+     "endSec": 67.352
+    },
+    {
+     "text": "I",
+     "startSec": 67.352,
+     "endSec": 67.472
+    },
+    {
+     "text": "just",
+     "startSec": 67.472,
+     "endSec": 67.652
+    },
+    {
+     "text": "said,",
+     "startSec": 67.652,
+     "endSec": 68.012
+    },
+    {
+     "text": "\"Yes,",
+     "startSec": 68.312,
+     "endSec": 68.552
+    },
+    {
+     "text": "of",
+     "startSec": 68.932,
+     "endSec": 69.032
+    },
+    {
+     "text": "course.\"",
+     "startSec": 69.032,
+     "endSec": 69.232
+    }
+   ],
+   "linking": [
+    {
+     "span": "and I",
+     "type": "weak-form",
+     "ipa": "/ən aɪ/",
+     "noteJa": "and が弱形になって /ən/ になり、次の I とつながって、「アンドアイ」ではなく「アナイ」のように聞こえます。"
+    },
+    {
+     "span": "that I",
+     "type": "weak-form",
+     "ipa": "/ðət aɪ/",
+     "noteJa": "that が接続詞として弱形の /ðət/ になり、「ザット アイ」ではなく「ザッタイ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 70.815,
+   "endSec": 77.217,
+   "text": "I learned that a good interview is a conversation, and careful preparation eventually gives you confidence.",
+   "translationJa": "良い面接とは会話なのだということ、そして丁寧な準備が最終的に自信を与えてくれるのだということを学びました。",
+   "chunks": [
+    {
+     "text": "I learned that a good interview is a conversation,",
+     "startSec": 70.815,
+     "endSec": 73.055
+    },
+    {
+     "text": "and careful preparation",
+     "startSec": 73.475,
+     "endSec": 74.435
+    },
+    {
+     "text": "eventually gives you confidence.",
+     "startSec": 74.435,
+     "endSec": 76.135
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 70.815,
+     "endSec": 70.895
+    },
+    {
+     "text": "learned",
+     "startSec": 70.895,
+     "endSec": 71.175
+    },
+    {
+     "text": "that",
+     "startSec": 71.175,
+     "endSec": 71.375
+    },
+    {
+     "text": "a",
+     "startSec": 71.375,
+     "endSec": 71.495
+    },
+    {
+     "text": "good",
+     "startSec": 71.495,
+     "endSec": 71.675
+    },
+    {
+     "text": "interview",
+     "startSec": 71.675,
+     "endSec": 71.995
+    },
+    {
+     "text": "is",
+     "startSec": 71.995,
+     "endSec": 72.295
+    },
+    {
+     "text": "a",
+     "startSec": 72.295,
+     "endSec": 72.395
+    },
+    {
+     "text": "conversation,",
+     "startSec": 72.395,
+     "endSec": 73.055
+    },
+    {
+     "text": "and",
+     "startSec": 73.475,
+     "endSec": 73.595
+    },
+    {
+     "text": "careful",
+     "startSec": 73.595,
+     "endSec": 73.895
+    },
+    {
+     "text": "preparation",
+     "startSec": 73.895,
+     "endSec": 74.435
+    },
+    {
+     "text": "eventually",
+     "startSec": 74.435,
+     "endSec": 75.015
+    },
+    {
+     "text": "gives",
+     "startSec": 75.015,
+     "endSec": 75.575
+    },
+    {
+     "text": "you",
+     "startSec": 75.575,
+     "endSec": 75.755
+    },
+    {
+     "text": "confidence.",
+     "startSec": 75.755,
+     "endSec": 76.135
+    }
+   ],
+   "linking": [
+    {
+     "span": "eventually",
+     "type": "palatalization",
+     "ipa": "/ɪˈvɛntʃuəli/",
+     "noteJa": "eventually の /t/ が、その次の u の /j/ と混ざって /tʃ/ になり、「イヴェントゥアリー」ではなく「イヴェンチュアリー」のように聞こえます。"
+    },
+    {
+     "span": "and careful",
+     "type": "weak-form",
+     "ipa": "/ən ˈkɛrfəl/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド ケアフル」ではなく「アン ケアフル」のように軽く聞こえます。"
+    }
+   ]
+  }
+ ]
+}

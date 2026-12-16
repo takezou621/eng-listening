@@ -1,0 +1,238 @@
+{
+ "title": "At the School Open Day",
+ "titleJa": "学校の授業参観で",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "school-event",
+ "speakerNames": {
+  "female": "Ms. Parker",
+  "male": "David"
+ },
+ "lines": [
+  {
+   "speaker": "male",
+   "text": "Good morning. I'm Anna's father. Could you tell me where the third grade classroom is?",
+   "chunks": [
+    "Good morning.",
+    "I'm Anna's father.",
+    "Could you tell me",
+    "where the third grade classroom is?"
+   ],
+   "translationJa": "おはようございます。アンナの父です。3 年生の教室がどこか教えていただけますか？",
+   "linking": [
+    {
+     "span": "Could you",
+     "type": "palatalization",
+     "ipa": "/ˈkʊdʒə/",
+     "noteJa": "Could の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「クッド ユー」ではなく「クッジャ」のように聞こえます。"
+    }
+   ],
+   "index": 1
+  },
+  {
+   "speaker": "female",
+   "text": "Of course. Are you here for the open day? Did you get a schedule at the front gate?",
+   "chunks": [
+    "Of course.",
+    "Are you here for the open day?",
+    "Did you get a schedule",
+    "at the front gate?"
+   ],
+   "translationJa": "もちろんです。授業参観にお越しですね？ 正門で予定表はお受け取りになりましたか？",
+   "linking": [
+    {
+     "span": "Did you",
+     "type": "palatalization",
+     "ipa": "/ˈdɪdʒə/",
+     "noteJa": "Did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジャ」のように聞こえます。"
+    },
+    {
+     "span": "at the",
+     "type": "weak-form",
+     "ipa": "/ət ðə/",
+     "noteJa": "at が弱形になって /ət/ になり、the も弱く /ðə/ になって、「アット ザ」ではなく「アッ ザ」のように軽く聞こえます。"
+    }
+   ],
+   "index": 2
+  },
+  {
+   "speaker": "male",
+   "text": "Yes, I did, but my daughter asked me to come and meet you before class starts.",
+   "chunks": [
+    "Yes, I did,",
+    "but my daughter asked me",
+    "to come and meet you",
+    "before class starts."
+   ],
+   "translationJa": "はい、受け取りました。ただ、娘が授業が始まる前に先生に会っておいてほしいと言ったんです。",
+   "linking": [
+    {
+     "span": "meet you",
+     "type": "palatalization",
+     "ipa": "/ˈmiːtʃə/",
+     "noteJa": "meet の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「ミート ユー」ではなく「ミーチャ」のように聞こえます。"
+    },
+    {
+     "span": "to come",
+     "type": "weak-form",
+     "ipa": "/tə kʌm/",
+     "noteJa": "to が弱形になって /tə/ になり、「トゥー カム」ではなく「タ カム」のように軽く聞こえます。"
+    }
+   ],
+   "index": 3
+  },
+  {
+   "speaker": "female",
+   "text": "I'm glad you came. This year the students painted a big picture of our town.",
+   "chunks": [
+    "I'm glad you came.",
+    "This year the students",
+    "painted a big picture of our town."
+   ],
+   "translationJa": "お越しいただき嬉しいです。今年は子どもたちが町の大きな絵を描いたんです。",
+   "linking": [
+    {
+     "span": "This year",
+     "type": "palatalization",
+     "ipa": "/ðɪʃ jɪr/",
+     "noteJa": "this の語尾の /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ディス イヤー」ではなく「ディッシュ イヤー」のように聞こえます。"
+    },
+    {
+     "span": "painted a",
+     "type": "flapping",
+     "ipa": "/ˈpeɪnɪɾə/",
+     "noteJa": "painted の /n/ の後の /t/ がほとんど落ち、語尾の /d/ が次の a との間で日本語の「ラ」に近い弾音になり、「ペインティッド ア」ではなく「ペイニラ」のように聞こえます。"
+    }
+   ],
+   "index": 4
+  },
+  {
+   "speaker": "male",
+   "text": "Wow, it's beautiful. Did you help them, or did they draw it all by themselves?",
+   "chunks": [
+    "Wow, it's beautiful.",
+    "Did you help them,",
+    "or did they draw it all by themselves?"
+   ],
+   "translationJa": "わあ、きれいですね。先生が手伝ったんですか、それとも全部子どもたちだけで描いたんですか？",
+   "linking": [
+    {
+     "span": "Did you",
+     "type": "palatalization",
+     "ipa": "/ˈdɪdʒə/",
+     "noteJa": "Did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジャ」のように聞こえます。"
+    }
+   ],
+   "index": 5
+  },
+  {
+   "speaker": "female",
+   "text": "A local artist helped them. Has your daughter told you about the visitor who came to the class?",
+   "chunks": [
+    "A local artist helped them.",
+    "Has your daughter told you",
+    "about the visitor who came to the class?"
+   ],
+   "translationJa": "地元のアーティストが手伝ったんですよ。娘から、教室に来てくれたその方の話はありましたか？",
+   "linking": [
+    {
+     "span": "Has your",
+     "type": "palatalization",
+     "ipa": "/həʒər/",
+     "noteJa": "Has の語尾の /z/ が次の your の /j/ と混ざって /ʒ/ になり、「ハズ ヨア」ではなく「ハジャー」のように聞こえます。"
+    },
+    {
+     "span": "told you",
+     "type": "palatalization",
+     "ipa": "/ˈtoʊldʒə/",
+     "noteJa": "told の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「トールド ユー」ではなく「トールジャ」のように聞こえます。"
+    }
+   ],
+   "index": 6
+  },
+  {
+   "speaker": "male",
+   "text": "Yes, she told me about him. What's your favorite part of the picture?",
+   "chunks": [
+    "Yes, she told me about him.",
+    "What's your favorite part of the picture?"
+   ],
+   "translationJa": "はい、その方の話は聞いていました。先生が一番好きなところはどこですか？",
+   "linking": [
+    {
+     "span": "What's your",
+     "type": "palatalization",
+     "ipa": "/wʌtʃər/",
+     "noteJa": "What's の語尾の /t/ と /s/ が次の your の /j/ と混ざって /tʃ/ になり、「ホワッツ ヨア」ではなく「ワッチャー」のように聞こえます。"
+    }
+   ],
+   "index": 7
+  },
+  {
+   "speaker": "female",
+   "text": "I like the little train, because you can see every window on the cars.",
+   "chunks": [
+    "I like the little train,",
+    "because you can see",
+    "every window on the cars."
+   ],
+   "translationJa": "小さな列車が好きなんです。車両の窓が一つひとつ見えるんですよ。",
+   "linking": [
+    {
+     "span": "because you",
+     "type": "palatalization",
+     "ipa": "/bɪˈkɔʒə/",
+     "noteJa": "because の語尾の /z/ が次の you の /j/ と混ざって /ʒ/ になり、「ビコーズ ユー」ではなく「ビコージャ」のように聞こえます。"
+    }
+   ],
+   "index": 8
+  },
+  {
+   "speaker": "male",
+   "text": "My wife wanted to come, but she couldn't get off work. Would you mind if she visits next week?",
+   "chunks": [
+    "My wife wanted to come,",
+    "but she couldn't get off work.",
+    "Would you mind",
+    "if she visits next week?"
+   ],
+   "translationJa": "妻も来たかったんですが、仕事が休めなくて。妻が来週に伺っても構いませんか？",
+   "linking": [
+    {
+     "span": "Would you",
+     "type": "palatalization",
+     "ipa": "/ˈwʊdʒə/",
+     "noteJa": "Would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウッジャ」のように聞こえます。"
+    },
+    {
+     "span": "get off",
+     "type": "flapping",
+     "ipa": "/ɡɛɾ‿ɔf/",
+     "noteJa": "get の /t/ が次の off の母音に挟まれて日本語の「ラ」に近い弾音になり、「ゲット オフ」ではなく「ゲロフ」のように聞こえます。"
+    }
+   ],
+   "index": 9
+  },
+  {
+   "speaker": "female",
+   "text": "Not at all. Last year several parents came later, so just let me know the day before.",
+   "chunks": [
+    "Not at all.",
+    "Last year several parents came later,",
+    "so just let me know",
+    "the day before."
+   ],
+   "translationJa": "全く構いませんよ。去年も後から来られた保護者が数名いらしたので、前日に知らせてください。",
+   "linking": [
+    {
+     "span": "Last year",
+     "type": "palatalization",
+     "ipa": "/læʃ jɪr/",
+     "noteJa": "last の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ラスト イヤー」ではなく「ラッシュ イヤー」のように聞こえます。"
+    }
+   ],
+   "index": 10
+  }
+ ],
+ "id": "at-the-school-open-day"
+}

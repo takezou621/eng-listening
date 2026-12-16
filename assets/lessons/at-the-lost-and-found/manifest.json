@@ -1,0 +1,127 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "at-the-lost-and-found",
+ "lines": {
+  "L01_male.wav": {
+   "index": 1,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Excuse me. I was on the two o'clock train from the airport, and I think I left my bag on it.",
+   "chars": 92,
+   "durationSec": 5.468,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_female.wav": {
+   "index": 2,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "I see. Can you tell me what it looks like, and where you were sitting?",
+   "chars": 70,
+   "durationSec": 4.38,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_male.wav": {
+   "index": 3,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "It's a small black backpack with a red tag. I was sitting near the door, but I had to run for my bus.",
+   "chars": 101,
+   "durationSec": 6.196,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_female.wav": {
+   "index": 4,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "We had a few bags from that train. There was one near the front door, and the driver brought it here.",
+   "chars": 101,
+   "durationSec": 5.992,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_male.wav": {
+   "index": 5,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "That sounds like mine. Was there a blue notebook inside it?",
+   "chars": 59,
+   "durationSec": 3.353,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_female.wav": {
+   "index": 6,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Let me check for you now. There are some keys and a wallet, and yes, a blue notebook is in the front pocket.",
+   "chars": 108,
+   "durationSec": 6.868,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_male.wav": {
+   "index": 7,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Oh, thank goodness. That notebook was a gift from my teacher, so I was worried about it.",
+   "chars": 88,
+   "durationSec": 5.452,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_female.wav": {
+   "index": 8,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "I'm glad we have it. Could you show me some ID and tell me the address in the notebook?",
+   "chars": 87,
+   "durationSec": 5.059,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_male.wav": {
+   "index": 9,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Sure. Here's my passport. The address is four twenty Maple Street, on the first page. Can you check it for me?",
+   "chars": 110,
+   "durationSec": 7.017,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_female.wav": {
+   "index": 10,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Everything matches. Please sign here, and we can give you the bag right away.",
+   "chars": 77,
+   "durationSec": 4.994,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_male.wav": {
+   "index": 11,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Thank you so much for your help. I have a train to catch, and I found my bag just in time because of you.",
+   "chars": 105,
+   "durationSec": 6.075,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L12_female.wav": {
+   "index": 12,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "You're welcome. Please keep an eye on it, and have a safe trip home.",
+   "chars": 68,
+   "durationSec": 4.532,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 0,
+  "lessonRequests": 0,
+  "monthChars": 60299,
+  "monthRequests": 791,
+  "monthlyStopChars": 900000
+ }
+}

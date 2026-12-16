@@ -2,6 +2,17 @@
 
 ミミトレ (App ID 6837503600) の審査提出記録。run ID・時刻・ゲート結果を残す。
 
+## v1.37 (build 49) — 2026-12-16 (希少音変化レッスン拡充・第 13 波 #104 palatalization 補強 + weak-form 補強 + v1.36 承認記録)
+
+- セッション開始: 2026-12-16 15:42 JST。v1.36 (build 48) の公開検知 (iTunes Lookup jp = 1.36 @ `2026-12-16T05:28:11Z` = `2026-12-16 14:28:11 JST`、監督側 15:39 JST 定期チェック) により自動開始 (オーナー決定 2026-12-07 / 2026-12-14)。release-prep #208。提出経路・時刻・ゲート結果は申請記録 PR で追記する。
+- 内容テーマ: **希少音変化レッスン拡充・第 13 波 (#104) — palatalization (口蓋化) と weak-form (弱形) の補強** および **v1.36 (build 48) の承認記録転記**。
+  - 根拠 (本版前の全 57 レッスン / 641 文 / 注釈 823 件の実物棚卸し・15:44 JST): linking 194 / elision 100 / flapping 98 / reduction 92 / intrusion 88 / weak-form 87 (33 本・焦点特化 2 本) / assimilation 87 (11 本・焦点特化 9 本) / elision 100 / **palatalization 77 (21 本・焦点特化 6 本)**。最薄は palatalization、次点 weak-form (同数 87 の assimilation は焦点特化 9 本あるため対象外)。次版計画 (2026-12-14 棚卸しの 75 / 76 件) と整合し、対象の変更はなし。
+  - 新規レッスン 4 本 (既存パイプライン・`configHash = 1b1725b9a69efe25` 不変): `at-the-school-open-day` (会話・初級・授業参観: 口蓋化 11 件 / 注釈計 15)、`my-first-job-interview` (モノローグ・中級・初めての就職面接: 口蓋化 8 件 / 注釈計 22)、`at-the-lost-and-found` (会話・中級・忘れ物取扱所: 弱形 20 件 / 注釈計 23)、`a-day-at-my-grandparents-house` (モノローグ・初級・祖父母の家: 弱形 23 件 / 注釈計 24)。
+  - 前後 (全レッスン 57 → 61 本 / 641 → 687 文 / 注釈 823 → 907 件): `palatalization` **21 → 25 レッスン / 77 → 98 注釈** (+21)、焦点特化 **6 → 8 本**。`weak-form` **33 → 37 レッスン / 87 → 143 注釈** (+56)、焦点特化 **2 → 4 本**。会話 37 → 39 本 / モノローグ 20 → 22 本、初級 30 → 32 本 / 中級 27 → 29 本。
+  - TTS 使用量 (`tools/content/usage/monthly-2026-12.json`): 2026-12 累計 **51,326 → 60,299 文字 / 691 → 791 リクエスト** (`pendingChars = 0`、上限 900,000 文字の 6.70%)。新規 4 本の課金 8,973 文字に、注釈 span をトークン境界へ合わせる修正と独立レビュー対応 (語をまたぐ口蓋化への差し替え・会話の整合) による再生成分を含む。
+  - v1.36 (build 48) の承認・公開 (`2026-12-16T05:28:11Z` = `2026-12-16 14:28:11 JST`) を ASC API / iTunes Lookup で確認し、v1.36 節「承認・公開」へ転記した。
+  - アプリバージョンを `src/config/appConfig.json` で `1.36 → 1.37` に更新。説明文・プロモーションテキスト・レビューノートの収録数を 61 本 / 907 か所に更新 (効果断言・競合言及の追加は無し)。What's New (ja) を追加。価格・課金・法務申告・アプリ本体コードの変更は無し。
+
 ## v1.36 (build 48) — 2026-12-16 (希少音変化レッスン拡充・第 12 波 #104 flapping 補強 + reduction 補強 + v1.35 承認記録)
 
 - セッション開始: 2026-12-16 04:43:31 JST / **審査提出 (WAITING_FOR_REVIEW 確認): 2026-12-16 05:55:34 JST** (submit 完了 05:55:29、`submittedDate = 2026-12-15T20:55:27.632Z` = `2026-12-16 05:55:27.632 JST`)
@@ -20,6 +31,17 @@
   - TTS 使用量 (`tools/content/usage/monthly-2026-12.json`): 2026-12 累計 **43,821 → 51,326 文字 / 615 → 691 リクエスト** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 5.70%)。内訳は新規 4 本分の課金 7,505 文字。再生成の内訳は、一貫性ゲートで話速超過となった短い行 (靴屋 L11 の 3 回・夕飯 L12 の 3 回。文を区切って伸ばして再生成) と、独立レビュー対応で英文を変えた行 (会話の整合・表現)。
   - v1.35 (build 47) の承認・公開 (`2026-12-15T18:34:06Z` = `2026-12-16 03:34:06 JST`) を ASC API / iTunes Lookup で確認し、v1.35 節「承認・公開」へ転記した。
   - アプリバージョンを `src/config/appConfig.json` で `1.35 → 1.36` に更新。アプリ本体コード・権限・課金・計測イベント・画面構成の変更は無し (新規レッスンは既存プレイヤー画面をそのまま使用)。価格・課金・法務申告は変更していない (非ゴール)。説明文・プロモーションテキスト・レビューノートは、v1.35 で実装と一致させた収録数 (53 本 / 753 か所) のままでは再び不整合になるため、数値のみ 57 本 / 823 か所 (会話 37・モノローグ 20・初級 30・中級 27) に更新した (効果断言・競合言及の追加は無し)。What's New (ja) を追加。advanced レベルは導入していない。
+
+### 承認・公開 (2026-12-16 14:28 JST 公開 / 2026-12-16 15:39 JST 監督側公開確認・15:46 JST v1.37 セッション記録)
+
+| 項目 | 値 | 取得元・時刻 |
+|---|---|---|
+| 公開日時 | **2026-12-16T05:28:11Z (= 2026-12-16 14:28:11 JST)** / version 1.36 | iTunes Lookup (`id=6837503600&country=jp`、キャッシュバスター付き、`currentVersionReleaseDate`)。監督側の 15:39 JST 定期チェックで App Store ページに version 1.36 を実物確認、v1.37 セッションが 15:44 JST に再確認 (jp = 1.36) |
+| reviewSubmission | `e137e2cd-e230-459a-8b86-7c8ddff5a5f9` (IOS)、submittedDate `2026-12-15T20:55:27.632Z` (= `2026-12-16 05:55:27.632 JST`)、state = **COMPLETE**、item 1 件 = **APPROVED** | ASC API (`apps/6837503600/reviewSubmissions` + `/reviewSubmissions/{id}/items`) / 2026-12-16 15:45–15:46 JST |
+| ASC 版状態 | **v1.36 = READY_FOR_SALE** (version `bd0dd6f2-4ec0-4ef1-8728-357e9bf2c628`、createdDate `2026-12-15T12:54:39-08:00` = `2026-12-16 05:54:39 JST`、`releaseType = AFTER_APPROVAL`) / `appStoreState = READY_FOR_SALE` / `appVersionState = READY_FOR_DISTRIBUTION` | ASC API (`apps/6837503600/appStoreVersions?filter[versionString]=1.36`) / 2026-12-16 15:45 JST |
+| build | **48** (id `68657df7-31f2-49e1-bbfe-0b2a78681fa5`、`processingState = VALID`、`usesNonExemptEncryption = false`、uploadedDate `2026-12-15T12:39:21-08:00` = `2026-12-16 05:39:21 JST`)。版に割当たる build を `appStoreVersions/{id}/build` で確認。ASC の最大 build = 48 → 次は **build 49** | ASC API (`builds?filter[app]=6837503600&sort=-uploadedDate`・`appStoreVersions/…/build`) / 2026-12-16 15:45–15:46 JST |
+| 申請記録 PR | **PR #207 マージ済み** (`73df5ca`、`docs(appstore): v1.36 (build 48) 申請記録を追記`)。版上げ PR #206 マージ済み (`1d326d9`) | `git log origin/main` (`73df5ca`) / 2026-12-16 15:43 JST |
+| 所要 | 提出 `2026-12-16 05:55:27 JST` (`submittedDate`) → 公開 `2026-12-16 14:28:11 JST` = **約 8 時間 33 分** (前版 v1.35 は約 10 時間 55 分) | `submittedDate` (ASC API) と公開日時 (Lookup) から算出 |
 
 ### 経路の記録
 
