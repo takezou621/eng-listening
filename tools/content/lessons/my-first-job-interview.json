@@ -37,12 +37,6 @@
    "translationJa": "緊張のあまり、冒頭でマネージャーに聞かれた質問を忘れてしまったほどでした。",
    "linking": [
     {
-     "span": "question",
-     "type": "palatalization",
-     "ipa": "/ˈkwɛstʃən/",
-     "noteJa": "question の真ん中の /t/ が、その次の i の /j/ と混ざって /tʃ/ になり、「クエスティオン」ではなく「クエスチョン」のように聞こえます。"
-    },
-    {
      "span": "at the",
      "type": "weak-form",
      "ipa": "/ət ðə/",
@@ -129,9 +123,9 @@
   },
   {
    "speaker": "narrator",
-   "text": "A teacher listened to my answer and then asked, \"So, did you prepare any stories about your strengths?\"",
+   "text": "The teacher listened to my answer and then asked, \"So, did you prepare any stories about your strengths?\"",
    "chunks": [
-    "A teacher listened to my answer and then asked,",
+    "The teacher listened to my answer and then asked,",
     "\"So, did you prepare any stories",
     "about your strengths?\""
    ],
@@ -172,7 +166,7 @@
     {
      "span": "let's start",
      "type": "elision",
-     "ipa": "/lɛts stɑrt/",
+     "ipa": "/lɛ(t)s stɑrt/",
      "noteJa": "let's の語尾の /t/ が、次の start の /s/ と重なるため落ちて、「レッツ スタート」ではなく「レス スタート」のように聞こえます。"
     }
    ],
@@ -205,14 +199,39 @@
   },
   {
    "speaker": "narrator",
-   "text": "She also asked, \"So, what's your greatest strength?\" and I told her about the photo club I lead at school.",
+   "text": "During the next interview, I paid attention to every question and answered slowly and clearly.",
    "chunks": [
-    "She also asked,",
+    "During the next interview,",
+    "I paid attention to every question",
+    "and answered slowly and clearly."
+   ],
+   "translationJa": "次の面接では、すべての質問に注意を払い、ゆっくりはっきりと答えました。",
+   "linking": [
+    {
+     "span": "During the",
+     "type": "weak-form",
+     "ipa": "/ˈdjʊrɪŋ ðə/",
+     "noteJa": "the が弱形の /ðə/ になって During につながり、「デューリング ザ」ではなく「デュリンザ」のように軽く聞こえます。"
+    },
+    {
+     "span": "and answered",
+     "type": "weak-form",
+     "ipa": "/ən ˈænsərd/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド アンサード」ではなく「アン アンサード」のように軽く聞こえます。"
+    }
+   ],
+   "index": 9
+  },
+  {
+   "speaker": "narrator",
+   "text": "The manager asked, \"So, what's your greatest strength?\" and I told her about the photo club I lead at school.",
+   "chunks": [
+    "The manager asked,",
     "\"So, what's your greatest strength?\"",
     "and I told her about the photo club",
     "I lead at school."
    ],
-   "translationJa": "「あなたの最大の強みは何ですか」とも聞かれ、学校で率いている写真部について話しました。",
+   "translationJa": "マネージャーは「あなたの最大の強みは何ですか」と聞いたので、学校で率いている写真部について話しました。",
    "linking": [
     {
      "span": "what's your",
@@ -227,54 +246,30 @@
      "noteJa": "and が弱形になって /ən/ になり、次の I とつながって、「アンドアイ」ではなく「アナイ」のように聞こえます。"
     }
    ],
-   "index": 9
-  },
-  {
-   "speaker": "narrator",
-   "text": "During the meeting, I paid attention to every question and answered slowly and clearly.",
-   "chunks": [
-    "During the meeting,",
-    "I paid attention to every question",
-    "and answered slowly and clearly."
-   ],
-   "translationJa": "面接中はすべての質問に注意を払い、ゆっくりはっきりと答えました。",
-   "linking": [
-    {
-     "span": "During the",
-     "type": "weak-form",
-     "ipa": "/ˈdjʊrɪŋ ðə/",
-     "noteJa": "the が弱形の /ðə/ になって During につながり、「デューリング ザ」ではなく「デューリンガ」のように軽く聞こえます。"
-    },
-    {
-     "span": "and answered",
-     "type": "weak-form",
-     "ipa": "/ən ˈænsərd/",
-     "noteJa": "and が弱形になって /ən/ になり、「アンド アンサード」ではなく「アン アンサード」のように軽く聞こえます。"
-    }
-   ],
    "index": 10
   },
   {
    "speaker": "narrator",
-   "text": "I was so happy that I could hardly speak, and I just said, \"Yes, of course.\"",
+   "text": "At the end, the manager offered me the job, and I was so happy that I just said, \"Yes, of course.\"",
    "chunks": [
-    "I was so happy",
-    "that I could hardly speak,",
-    "and I just said, \"Yes, of course.\""
+    "At the end,",
+    "the manager offered me the job,",
+    "and I was so happy",
+    "that I just said, \"Yes, of course.\""
    ],
-   "translationJa": "嬉しくてほとんど言葉が出ず、ただ「はい、もちろんです」と答えました。",
+   "translationJa": "最後にマネージャーから採用を告げられ、嬉しくてただ「はい、もちろんです」と答えました。",
    "linking": [
-    {
-     "span": "that I",
-     "type": "weak-form",
-     "ipa": "/ðət aɪ/",
-     "noteJa": "that が接続詞として弱形の /ðət/ になり、「ザット アイ」ではなく「ザッタイ」のように軽く聞こえます。"
-    },
     {
      "span": "and I",
      "type": "weak-form",
      "ipa": "/ən aɪ/",
      "noteJa": "and が弱形になって /ən/ になり、次の I とつながって、「アンドアイ」ではなく「アナイ」のように聞こえます。"
+    },
+    {
+     "span": "that I",
+     "type": "weak-form",
+     "ipa": "/ðət aɪ/",
+     "noteJa": "that が接続詞として弱形の /ðət/ になり、「ザット アイ」ではなく「ザッタイ」のように軽く聞こえます。"
     }
    ],
    "index": 11

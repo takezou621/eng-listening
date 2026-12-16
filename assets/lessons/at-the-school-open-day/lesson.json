@@ -6,7 +6,7 @@
  "level": "beginner",
  "category": "school-event",
  "audio": "audio.m4a",
- "durationSec": 52.021,
+ "durationSec": 52.827,
  "speakerNames": {
   "female": "Ms. Parker",
   "male": "David"
@@ -18,7 +18,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-16T07:14:50Z",
+ "generatedAtUtc": "2026-12-16T07:20:52Z",
  "sentences": [
   {
    "index": 0,
@@ -509,7 +509,7 @@
      "span": "painted a",
      "type": "flapping",
      "ipa": "/ˈpeɪnɪɾə/",
-     "noteJa": "painted の /t/ が前後の母音に挟まれて日本語の「ラ」に近い弾音になり、「ペインティッド ア」ではなく「ペイニダ」のように聞こえます。"
+     "noteJa": "painted の /n/ の後の /t/ がほとんど落ち、語尾の /d/ が次の a との間で日本語の「ラ」に近い弾音になり、「ペインティッド ア」ではなく「ペイニダ」のように聞こえます。"
     }
    ]
   },
@@ -743,7 +743,7 @@
     {
      "span": "Has your",
      "type": "palatalization",
-     "ipa": "/ˈhæʒər/",
+     "ipa": "/həʒər/",
      "noteJa": "Has の語尾の /z/ が次の your の /j/ と混ざって /ʒ/ になり、「ハズ ヨア」ではなく「ハジャー」のように聞こえます。"
     },
     {
@@ -758,66 +758,86 @@
    "index": 6,
    "speaker": "male",
    "startSec": 32.243,
-   "endSec": 35.277,
-   "text": "That's wonderful. What's your favorite part of the picture?",
-   "translationJa": "素敵ですね。先生が一番好きなところはどこですか？",
+   "endSec": 36.083,
+   "text": "Yes, she told me about him. What's your favorite part of the picture?",
+   "translationJa": "はい、その方の話は聞いていました。先生が一番好きなところはどこですか？",
    "chunks": [
     {
-     "text": "That's wonderful.",
+     "text": "Yes, she told me about him.",
      "startSec": 32.243,
-     "endSec": 32.803
+     "endSec": 33.743
     },
     {
      "text": "What's your favorite part of the picture?",
-     "startSec": 33.263,
-     "endSec": 34.683
+     "startSec": 34.083,
+     "endSec": 35.483
     }
    ],
    "words": [
     {
-     "text": "That's",
+     "text": "Yes,",
      "startSec": 32.243,
      "endSec": 32.463
     },
     {
-     "text": "wonderful.",
-     "startSec": 32.463,
-     "endSec": 32.803
+     "text": "she",
+     "startSec": 32.743,
+     "endSec": 32.863
+    },
+    {
+     "text": "told",
+     "startSec": 32.863,
+     "endSec": 33.043
+    },
+    {
+     "text": "me",
+     "startSec": 33.043,
+     "endSec": 33.223
+    },
+    {
+     "text": "about",
+     "startSec": 33.223,
+     "endSec": 33.463
+    },
+    {
+     "text": "him.",
+     "startSec": 33.463,
+     "endSec": 33.743
     },
     {
      "text": "What's",
-     "startSec": 33.263,
-     "endSec": 33.503
-    },
-    {
-     "text": "your",
-     "startSec": 33.503,
-     "endSec": 33.583
-    },
-    {
-     "text": "favorite",
-     "startSec": 33.583,
-     "endSec": 33.903
-    },
-    {
-     "text": "part",
-     "startSec": 33.903,
-     "endSec": 34.163
-    },
-    {
-     "text": "of",
-     "startSec": 34.163,
+     "startSec": 34.083,
      "endSec": 34.303
     },
     {
-     "text": "the",
+     "text": "your",
      "startSec": 34.303,
-     "endSec": 34.403
+     "endSec": 34.383
+    },
+    {
+     "text": "favorite",
+     "startSec": 34.383,
+     "endSec": 34.663
+    },
+    {
+     "text": "part",
+     "startSec": 34.663,
+     "endSec": 34.983
+    },
+    {
+     "text": "of",
+     "startSec": 34.983,
+     "endSec": 35.123
+    },
+    {
+     "text": "the",
+     "startSec": 35.123,
+     "endSec": 35.203
     },
     {
      "text": "picture?",
-     "startSec": 34.403,
-     "endSec": 34.683
+     "startSec": 35.203,
+     "endSec": 35.483
     }
    ],
    "linking": [
@@ -832,97 +852,97 @@
   {
    "index": 7,
    "speaker": "female",
-   "startSec": 35.777,
-   "endSec": 40.024,
+   "startSec": 36.583,
+   "endSec": 40.83,
    "text": "I like the little train, because you can see every window on the cars.",
    "translationJa": "小さな列車が好きなんです。車両の窓が一つひとつ見えるんですよ。",
    "chunks": [
     {
      "text": "I like the little train,",
-     "startSec": 35.777,
-     "endSec": 36.797
+     "startSec": 36.583,
+     "endSec": 37.603
     },
     {
      "text": "because you can see",
-     "startSec": 37.097,
-     "endSec": 37.837
+     "startSec": 37.903,
+     "endSec": 38.643
     },
     {
      "text": "every window on the cars.",
-     "startSec": 37.837,
-     "endSec": 39.037
+     "startSec": 38.643,
+     "endSec": 39.843
     }
    ],
    "words": [
     {
      "text": "I",
-     "startSec": 35.777,
-     "endSec": 35.857
+     "startSec": 36.583,
+     "endSec": 36.663
     },
     {
      "text": "like",
-     "startSec": 35.857,
-     "endSec": 36.037
+     "startSec": 36.663,
+     "endSec": 36.843
     },
     {
      "text": "the",
-     "startSec": 36.037,
-     "endSec": 36.237
+     "startSec": 36.843,
+     "endSec": 37.043
     },
     {
      "text": "little",
-     "startSec": 36.237,
-     "endSec": 36.437
+     "startSec": 37.043,
+     "endSec": 37.243
     },
     {
      "text": "train,",
-     "startSec": 36.437,
-     "endSec": 36.797
+     "startSec": 37.243,
+     "endSec": 37.603
     },
     {
      "text": "because",
-     "startSec": 37.097,
-     "endSec": 37.317
+     "startSec": 37.903,
+     "endSec": 38.123
     },
     {
      "text": "you",
-     "startSec": 37.317,
-     "endSec": 37.477
+     "startSec": 38.123,
+     "endSec": 38.283
     },
     {
      "text": "can",
-     "startSec": 37.477,
-     "endSec": 37.617
+     "startSec": 38.283,
+     "endSec": 38.423
     },
     {
      "text": "see",
-     "startSec": 37.617,
-     "endSec": 37.837
+     "startSec": 38.423,
+     "endSec": 38.643
     },
     {
      "text": "every",
-     "startSec": 37.837,
-     "endSec": 38.097
+     "startSec": 38.643,
+     "endSec": 38.903
     },
     {
      "text": "window",
-     "startSec": 38.097,
-     "endSec": 38.497
+     "startSec": 38.903,
+     "endSec": 39.303
     },
     {
      "text": "on",
-     "startSec": 38.497,
-     "endSec": 38.697
+     "startSec": 39.303,
+     "endSec": 39.503
     },
     {
      "text": "the",
-     "startSec": 38.697,
-     "endSec": 38.777
+     "startSec": 39.503,
+     "endSec": 39.583
     },
     {
      "text": "cars.",
-     "startSec": 38.777,
-     "endSec": 39.037
+     "startSec": 39.583,
+     "endSec": 39.843
     }
    ],
    "linking": [
@@ -937,127 +957,127 @@
   {
    "index": 8,
    "speaker": "male",
-   "startSec": 40.524,
-   "endSec": 45.848,
+   "startSec": 41.33,
+   "endSec": 46.654,
    "text": "My wife wanted to come, but she couldn't get off work. Would you mind if she visits next week?",
    "translationJa": "妻も来たかったんですが、仕事が休めなくて。妻が来週に伺っても構いませんか？",
    "chunks": [
     {
      "text": "My wife wanted to come,",
-     "startSec": 40.524,
-     "endSec": 41.564
+     "startSec": 41.33,
+     "endSec": 42.37
     },
     {
      "text": "but she couldn't get off work.",
-     "startSec": 41.824,
-     "endSec": 42.924
+     "startSec": 42.37,
+     "endSec": 43.73
     },
     {
      "text": "Would you mind",
-     "startSec": 43.644,
-     "endSec": 44.224
+     "startSec": 44.45,
+     "endSec": 45.03
     },
     {
      "text": "if she visits next week?",
-     "startSec": 44.224,
-     "endSec": 45.364
+     "startSec": 45.03,
+     "endSec": 46.17
     }
    ],
    "words": [
     {
      "text": "My",
-     "startSec": 40.524,
-     "endSec": 40.604
+     "startSec": 41.33,
+     "endSec": 41.41
     },
     {
      "text": "wife",
-     "startSec": 40.604,
-     "endSec": 40.864
+     "startSec": 41.41,
+     "endSec": 41.67
     },
     {
      "text": "wanted",
-     "startSec": 40.864,
-     "endSec": 41.144
+     "startSec": 41.67,
+     "endSec": 41.95
     },
     {
      "text": "to",
-     "startSec": 41.144,
-     "endSec": 41.284
+     "startSec": 41.95,
+     "endSec": 42.09
     },
     {
      "text": "come,",
-     "startSec": 41.284,
-     "endSec": 41.564
+     "startSec": 42.09,
+     "endSec": 42.37
     },
     {
      "text": "but",
-     "startSec": 41.824,
-     "endSec": 41.904
+     "startSec": 42.37,
+     "endSec": 42.71
     },
     {
      "text": "she",
-     "startSec": 41.904,
-     "endSec": 42.044
+     "startSec": 42.71,
+     "endSec": 42.85
     },
     {
      "text": "couldn't",
-     "startSec": 42.044,
-     "endSec": 42.344
+     "startSec": 42.85,
+     "endSec": 43.15
     },
     {
      "text": "get",
-     "startSec": 42.344,
-     "endSec": 42.444
+     "startSec": 43.15,
+     "endSec": 43.25
     },
     {
      "text": "off",
-     "startSec": 42.444,
-     "endSec": 42.624
+     "startSec": 43.25,
+     "endSec": 43.43
     },
     {
      "text": "work.",
-     "startSec": 42.624,
-     "endSec": 42.924
+     "startSec": 43.43,
+     "endSec": 43.73
     },
     {
      "text": "Would",
-     "startSec": 43.644,
-     "endSec": 43.864
+     "startSec": 44.45,
+     "endSec": 44.67
     },
     {
      "text": "you",
-     "startSec": 43.864,
-     "endSec": 43.984
+     "startSec": 44.67,
+     "endSec": 44.79
     },
     {
      "text": "mind",
-     "startSec": 43.984,
-     "endSec": 44.224
+     "startSec": 44.79,
+     "endSec": 45.03
     },
     {
      "text": "if",
-     "startSec": 44.224,
-     "endSec": 44.424
+     "startSec": 45.03,
+     "endSec": 45.23
     },
     {
      "text": "she",
-     "startSec": 44.424,
-     "endSec": 44.544
+     "startSec": 45.23,
+     "endSec": 45.35
     },
     {
      "text": "visits",
-     "startSec": 44.544,
-     "endSec": 44.784
+     "startSec": 45.35,
+     "endSec": 45.59
     },
     {
      "text": "next",
-     "startSec": 44.784,
-     "endSec": 45.124
+     "startSec": 45.59,
+     "endSec": 45.93
     },
     {
      "text": "week?",
-     "startSec": 45.124,
-     "endSec": 45.364
+     "startSec": 45.93,
+     "endSec": 46.17
     }
    ],
    "linking": [
@@ -1078,117 +1098,117 @@
   {
    "index": 9,
    "speaker": "female",
-   "startSec": 46.348,
-   "endSec": 52.021,
+   "startSec": 47.154,
+   "endSec": 52.827,
    "text": "Not at all. Last year several parents came later, so just let me know the day before.",
    "translationJa": "全く構いませんよ。去年も後から来られた保護者が数名いらしたので、前日に知らせてください。",
    "chunks": [
     {
      "text": "Not at all.",
-     "startSec": 46.348,
-     "endSec": 46.968
+     "startSec": 47.154,
+     "endSec": 47.774
     },
     {
      "text": "Last year several parents came later,",
-     "startSec": 47.268,
-     "endSec": 49.168
+     "startSec": 48.074,
+     "endSec": 49.974
     },
     {
      "text": "so just let me know",
-     "startSec": 49.608,
-     "endSec": 50.508
+     "startSec": 50.414,
+     "endSec": 51.314
     },
     {
      "text": "the day before.",
-     "startSec": 50.508,
-     "endSec": 51.088
+     "startSec": 51.314,
+     "endSec": 51.894
     }
    ],
    "words": [
     {
      "text": "Not",
-     "startSec": 46.348,
-     "endSec": 46.548
+     "startSec": 47.154,
+     "endSec": 47.354
     },
     {
      "text": "at",
-     "startSec": 46.548,
-     "endSec": 46.708
+     "startSec": 47.354,
+     "endSec": 47.514
     },
     {
      "text": "all.",
-     "startSec": 46.708,
-     "endSec": 46.968
+     "startSec": 47.514,
+     "endSec": 47.774
     },
     {
      "text": "Last",
-     "startSec": 47.268,
-     "endSec": 47.528
+     "startSec": 48.074,
+     "endSec": 48.334
     },
     {
      "text": "year",
-     "startSec": 47.528,
-     "endSec": 47.808
+     "startSec": 48.334,
+     "endSec": 48.614
     },
     {
      "text": "several",
-     "startSec": 47.808,
-     "endSec": 48.128
+     "startSec": 48.614,
+     "endSec": 48.934
     },
     {
      "text": "parents",
-     "startSec": 48.128,
-     "endSec": 48.528
+     "startSec": 48.934,
+     "endSec": 49.334
     },
     {
      "text": "came",
-     "startSec": 48.528,
-     "endSec": 48.828
+     "startSec": 49.334,
+     "endSec": 49.634
     },
     {
      "text": "later,",
-     "startSec": 48.828,
-     "endSec": 49.168
+     "startSec": 49.634,
+     "endSec": 49.974
     },
     {
      "text": "so",
-     "startSec": 49.608,
-     "endSec": 49.768
+     "startSec": 50.414,
+     "endSec": 50.574
     },
     {
      "text": "just",
-     "startSec": 49.768,
-     "endSec": 49.948
+     "startSec": 50.574,
+     "endSec": 50.754
     },
     {
      "text": "let",
-     "startSec": 49.948,
-     "endSec": 50.188
+     "startSec": 50.754,
+     "endSec": 50.994
     },
     {
      "text": "me",
-     "startSec": 50.188,
-     "endSec": 50.328
+     "startSec": 50.994,
+     "endSec": 51.134
     },
     {
      "text": "know",
-     "startSec": 50.328,
-     "endSec": 50.508
+     "startSec": 51.134,
+     "endSec": 51.314
     },
     {
      "text": "the",
-     "startSec": 50.508,
-     "endSec": 50.628
+     "startSec": 51.314,
+     "endSec": 51.434
     },
     {
      "text": "day",
-     "startSec": 50.628,
-     "endSec": 50.788
+     "startSec": 51.434,
+     "endSec": 51.594
     },
     {
      "text": "before.",
-     "startSec": 50.788,
-     "endSec": 51.088
+     "startSec": 51.594,
+     "endSec": 51.894
     }
    ],
    "linking": [
