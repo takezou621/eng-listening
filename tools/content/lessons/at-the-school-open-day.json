@@ -18,7 +18,7 @@
     "Could you tell me",
     "where the third grade classroom is?"
    ],
-   "translationJa": "おはようございます。アンの父です。3 年生の教室がどこか教えていただけますか？",
+   "translationJa": "おはようございます。アンナの父です。3 年生の教室がどこか教えていただけますか？",
    "linking": [
     {
      "span": "Could you",
@@ -57,12 +57,12 @@
   },
   {
    "speaker": "male",
-   "text": "Yes, I did, but my daughter asked me to meet you before the class starts.",
+   "text": "Yes, I did, but my daughter asked me to come and meet you before class starts.",
    "chunks": [
     "Yes, I did,",
     "but my daughter asked me",
-    "to meet you",
-    "before the class starts."
+    "to come and meet you",
+    "before class starts."
    ],
    "translationJa": "はい、受け取りました。ただ、娘が授業が始まる前に先生に会っておいてほしいと言ったんです。",
    "linking": [
@@ -73,21 +73,21 @@
      "noteJa": "meet の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「ミート ユー」ではなく「ミーチャ」のように聞こえます。"
     },
     {
-     "span": "before the",
+     "span": "to come",
      "type": "weak-form",
-     "ipa": "/bɪˈfɔr ðə/",
-     "noteJa": "before は弱く /bɪˈfɔr/ のままでも、the が弱形の /ðə/ になってつながり、「ビフォー ザ」ではなく「ビフォーザ」のように軽く聞こえます。"
+     "ipa": "/tə kʌm/",
+     "noteJa": "to が弱形になって /tə/ になり、「トゥー カム」ではなく「タ カム」のように軽く聞こえます。"
     }
    ],
    "index": 3
   },
   {
    "speaker": "female",
-   "text": "I'm glad you came. This year the students have made a big picture of the town.",
+   "text": "I'm glad you came. This year the students painted a big picture of our town.",
    "chunks": [
     "I'm glad you came.",
     "This year the students",
-    "have made a big picture of the town."
+    "painted a big picture of our town."
    ],
    "translationJa": "お越しいただき嬉しいです。今年は子どもたちが町の大きな絵を描いたんです。",
    "linking": [
@@ -98,10 +98,10 @@
      "noteJa": "this の語尾の /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ディス イヤー」ではなく「ディッシュ イヤー」のように聞こえます。"
     },
     {
-     "span": "picture",
-     "type": "palatalization",
-     "ipa": "/ˈpɪktʃər/",
-     "noteJa": "picture の真ん中の /t/ が、その次の u の /j/ と混ざって /tʃ/ になり、「ピクチュアー」ではなく「ピクチャー」のように聞こえます。"
+     "span": "painted a",
+     "type": "flapping",
+     "ipa": "/ˈpeɪnɪɾə/",
+     "noteJa": "painted の /t/ が前後の母音に挟まれて日本語の「ラ」に近い弾音になり、「ペインティッド ア」ではなく「ペイニダ」のように聞こえます。"
     }
    ],
    "index": 4
@@ -127,25 +127,25 @@
   },
   {
    "speaker": "female",
-   "text": "A local artist showed them how to draw the station and the houses along the river.",
+   "text": "A local artist helped them. Has your daughter told you about the visitor who came to the class?",
    "chunks": [
-    "A local artist showed them",
-    "how to draw the station",
-    "and the houses along the river."
+    "A local artist helped them.",
+    "Has your daughter told you",
+    "about the visitor who came to the class?"
    ],
-   "translationJa": "地元のアーティストが、駅と川沿いの家の描き方を教えたんですよ。",
+   "translationJa": "地元のアーティストが手伝ったんですよ。娘から、教室に来てくれたその方の話はありましたか？",
    "linking": [
     {
-     "span": "station",
+     "span": "Has your",
      "type": "palatalization",
-     "ipa": "/ˈsteɪʃən/",
-     "noteJa": "station の /t/ が、その次の i の /j/ と混ざって /ʃ/ になり、「ステイティオン」ではなく「ステイション」のように聞こえます。"
+     "ipa": "/ˈhæʒər/",
+     "noteJa": "Has の語尾の /z/ が次の your の /j/ と混ざって /ʒ/ になり、「ハズ ヨア」ではなく「ハジャー」のように聞こえます。"
     },
     {
-     "span": "and the",
-     "type": "weak-form",
-     "ipa": "/ən ðə/",
-     "noteJa": "and が弱形になって /ən/ になり、the も /ðə/ になって、「アンド ザ」ではなく「アン ザ」のように軽く聞こえます。"
+     "span": "told you",
+     "type": "palatalization",
+     "ipa": "/ˈtoʊldʒə/",
+     "noteJa": "told の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「トールド ユー」ではなく「トールジャ」のように聞こえます。"
     }
    ],
    "index": 6
@@ -196,7 +196,7 @@
     "Would you mind",
     "if she visits next week?"
    ],
-   "translationJa": "妻も来たかったんですが、仕事が休めなくて。来週に伺っても構いませんか？",
+   "translationJa": "妻も来たかったんですが、仕事が休めなくて。妻が来週に伺っても構いませんか？",
    "linking": [
     {
      "span": "Would you",
@@ -206,9 +206,9 @@
     },
     {
      "span": "get off",
-     "type": "linking",
-     "ipa": "/ɡɛt‿ɔf/",
-     "noteJa": "get の語尾の /t/ が次の off の母音につながって、「ゲット オフ」が「ゲトッフ」のように一息で聞こえます。"
+     "type": "flapping",
+     "ipa": "/ɡɛɾ‿ɔf/",
+     "noteJa": "get の /t/ が次の off の母音に挟まれて日本語の「ラ」に近い弾音になり、「ゲット オフ」ではなく「ゲロフ」のように聞こえます。"
     }
    ],
    "index": 9

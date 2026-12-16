@@ -72,7 +72,7 @@
      "span": "graduation",
      "type": "palatalization",
      "ipa": "/ˌɡrædʒuˈeɪʃən/",
-     "noteJa": "graduation の /d/ が、その次の u の /j/ と混ざって /dʒ/ になり、「グラデュエイション」ではなく「グラジェイション」のように聞こえます。"
+     "noteJa": "graduation の /d/ が、その次の u の /j/ と混ざって /dʒ/ になり、「グラデュエイション」ではなく「グラジュエイション」のように聞こえます。"
     }
    ],
    "index": 3
@@ -90,8 +90,8 @@
     {
      "span": "do you",
      "type": "palatalization",
-     "ipa": "/dʒuː/",
-     "noteJa": "do の語尾の /u/ が次の you の /j/ と混ざって /dʒ/ の音になり、「ドゥー ユー」ではなく「ジュー」のように聞こえます。"
+     "ipa": "/dʒə/",
+     "noteJa": "do の母音が弱まってほとんど消え、残った /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ドゥー ユー」ではなく「ジャ」のように聞こえます。"
     },
     {
      "span": "and I",
@@ -104,38 +104,38 @@
   },
   {
    "speaker": "narrator",
-   "text": "I didn't get that job, but a week later my school gave me a suggestion that changed everything.",
+   "text": "I didn't get that job, but a week later a teacher gave me advice that changed everything.",
    "chunks": [
     "I didn't get that job,",
-    "but a week later my school gave me",
-    "a suggestion that changed everything."
+    "but a week later a teacher gave me",
+    "advice that changed everything."
    ],
-   "translationJa": "その会社は不採用でしたが、1 週間後に学校からある助言をもらい、すべてが変わりました。",
+   "translationJa": "その会社は不採用でしたが、1 週間後に先生からある助言をもらい、すべてが変わりました。",
    "linking": [
     {
-     "span": "suggestion",
-     "type": "palatalization",
-     "ipa": "/səɡˈdʒɛstʃən/",
-     "noteJa": "suggestion の /d/ が次の /j/ と混ざって /dʒ/ に、/t/ は /tʃ/ になって、「サジェスチョン」ではなく「サジェスチェン」の「ジェ」が強く聞こえます。"
+     "span": "get that",
+     "type": "elision",
+     "ipa": "/ɡɛ(t) ðæt/",
+     "noteJa": "get の語尾の /t/ が次の子音 /ð/ の前でほとんど発音されず、「ゲット ザット」ではなく「ゲッザット」のように聞こえます。"
     },
     {
-     "span": "get that",
-     "type": "linking",
-     "ipa": "/ɡɛt‿ðæt/",
-     "noteJa": "get の語尾の /t/ が次の that の母音につながって、「ゲット ザット」が「ゲッザット」のように一息で聞こえます。"
+     "span": "but a",
+     "type": "flapping",
+     "ipa": "/bʌɾ‿ə/",
+     "noteJa": "but の /t/ が前後の母音に挟まれて日本語の「ラ」に近い弾音になり、次の a とつながって、「バット ア」ではなく「バラ」のように聞こえます。"
     }
    ],
    "index": 5
   },
   {
    "speaker": "narrator",
-   "text": "A teacher listened to my answer and asked, \"So, did you prepare any questions about the company?\"",
+   "text": "A teacher listened to my answer and then asked, \"So, did you prepare any stories about your strengths?\"",
    "chunks": [
-    "A teacher listened to my answer and asked,",
-    "\"So, did you prepare any questions",
-    "about the company?\""
+    "A teacher listened to my answer and then asked,",
+    "\"So, did you prepare any stories",
+    "about your strengths?\""
    ],
-   "translationJa": "先生は私の答えを聞いて、「会社についての質問は用意してあった?」と尋ねました。",
+   "translationJa": "先生は私の答えを聞いて、「自分の強みについて話す準備はしてあった?」と尋ねました。",
    "linking": [
     {
      "span": "did you",
@@ -144,63 +144,90 @@
      "noteJa": "did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジャ」のように聞こえます。"
     },
     {
-     "span": "questions",
-     "type": "palatalization",
-     "ipa": "/ˈkwɛstʃənz/",
-     "noteJa": "questions の真ん中の /t/ が、その次の i の /j/ と混ざって /tʃ/ になり、「クエスティオンズ」ではなく「クエスチャンズ」のように聞こえます。"
+     "span": "and then",
+     "type": "weak-form",
+     "ipa": "/ən ðɛn/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド ゼン」ではなく「アン ゼン」のように軽く聞こえます。"
     }
    ],
    "index": 6
   },
   {
    "speaker": "narrator",
-   "text": "I said no, and she smiled. \"Then let's start with the company's culture and future plans.\"",
+   "text": "I said no, and she smiled. \"Then let's start with the basics. Could you tell me what this company is famous for?\"",
    "chunks": [
     "I said no, and she smiled.",
-    "\"Then let's start with the company's culture",
-    "and future plans.\""
+    "\"Then let's start with the basics.",
+    "Could you tell me",
+    "what this company is famous for?\""
    ],
-   "translationJa": "私は「いいえ」と答え、先生は笑って「じゃあ、その会社の文化と将来の計画から始めましょう」と言いました。",
+   "translationJa": "私は「いいえ」と答え、先生は笑って「じゃあ基本から始めましょう。この会社の何が有名か説明できる?」と言いました。",
    "linking": [
     {
-     "span": "culture",
+     "span": "Could you",
      "type": "palatalization",
-     "ipa": "/ˈkʌltʃər/",
-     "noteJa": "culture の /t/ が、その次の u の /j/ と混ざって /tʃ/ になり、「カルトゥアー」ではなく「カルチャー」のように聞こえます。"
+     "ipa": "/ˈkʊdʒə/",
+     "noteJa": "Could の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「クッド ユー」ではなく「クッジャ」のように聞こえます。"
     },
     {
-     "span": "future",
-     "type": "palatalization",
-     "ipa": "/ˈfjuːtʃər/",
-     "noteJa": "future の /t/ が、その次の u の /j/ と混ざって /tʃ/ になり、「フューチュアー」ではなく「フューチャー」のように聞こえます。"
+     "span": "let's start",
+     "type": "elision",
+     "ipa": "/lɛts stɑrt/",
+     "noteJa": "let's の語尾の /t/ が、次の start の /s/ と重なるため落ちて、「レッツ スタート」ではなく「レス スタート」のように聞こえます。"
     }
    ],
    "index": 7
   },
   {
    "speaker": "narrator",
-   "text": "For the next interview, I learned the company's history and drew a picture of its main products.",
+   "text": "For the next interview, I learned the company's history and made short notes on its main products.",
    "chunks": [
     "For the next interview,",
     "I learned the company's history",
-    "and drew a picture of its main products."
+    "and made short notes on its main products."
    ],
-   "translationJa": "次の面接に向けて、その会社の歴史を調べて、主力商品の絵を描いてまとめました。",
+   "translationJa": "次の面接に向けて、その会社の歴史を調べて、主力商品について短くメモをまとめました。",
    "linking": [
-    {
-     "span": "picture",
-     "type": "palatalization",
-     "ipa": "/ˈpɪktʃər/",
-     "noteJa": "picture の真ん中の /t/ が、その次の u の /j/ と混ざって /tʃ/ になり、「ピクチュアー」ではなく「ピクチャー」のように聞こえます。"
-    },
     {
      "span": "For the",
      "type": "weak-form",
      "ipa": "/fər ðə/",
      "noteJa": "for が弱形になって /fər/ になり、the も /ðə/ になって、「フォー ザ」ではなく「ファー ザ」のように軽く聞こえます。"
+    },
+    {
+     "span": "and made",
+     "type": "weak-form",
+     "ipa": "/ən meɪd/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド メイド」ではなく「アン メイド」のように軽く聞こえます。"
     }
    ],
    "index": 8
+  },
+  {
+   "speaker": "narrator",
+   "text": "She also asked, \"So, what's your greatest strength?\" and I told her about the photo club I lead at school.",
+   "chunks": [
+    "She also asked,",
+    "\"So, what's your greatest strength?\"",
+    "and I told her about the photo club",
+    "I lead at school."
+   ],
+   "translationJa": "「あなたの最大の強みは何ですか」とも聞かれ、学校で率いている写真部について話しました。",
+   "linking": [
+    {
+     "span": "what's your",
+     "type": "palatalization",
+     "ipa": "/wʌtʃər/",
+     "noteJa": "what's の語尾の /t/ と /s/ が次の your の /j/ と混ざって /tʃ/ になり、「ホワッツ ヨア」ではなく「ワッチャー」のように聞こえます。"
+    },
+    {
+     "span": "and I",
+     "type": "weak-form",
+     "ipa": "/ən aɪ/",
+     "noteJa": "and が弱形になって /ən/ になり、次の I とつながって、「アンドアイ」ではなく「アナイ」のように聞こえます。"
+    }
+   ],
+   "index": 9
   },
   {
    "speaker": "narrator",
@@ -213,60 +240,41 @@
    "translationJa": "面接中はすべての質問に注意を払い、ゆっくりはっきりと答えました。",
    "linking": [
     {
-     "span": "attention",
-     "type": "palatalization",
-     "ipa": "/əˈtɛnʃən/",
-     "noteJa": "attention の /t/ が、その次の i の /j/ と混ざって /ʃ/ になり、「アテンティオン」ではなく「アテンション」のように聞こえます。"
-    },
-    {
-     "span": "question",
-     "type": "palatalization",
-     "ipa": "/ˈkwɛstʃən/",
-     "noteJa": "question の真ん中の /t/ が、その次の i の /j/ と混ざって /tʃ/ になり、「クエスティオン」ではなく「クエスチョン」のように聞こえます。"
-    }
-   ],
-   "index": 9
-  },
-  {
-   "speaker": "narrator",
-   "text": "At the end, the manager smiled and said, \"So, would you be able to start next month?\"",
-   "chunks": [
-    "At the end,",
-    "the manager smiled and said,",
-    "\"So, would you be able to start next month?\""
-   ],
-   "translationJa": "最後にマネージャーは笑って「来月から始められますか」と言ってくれました。",
-   "linking": [
-    {
-     "span": "would you",
-     "type": "palatalization",
-     "ipa": "/ˈwʊdʒə/",
-     "noteJa": "would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウッジャ」のように聞こえます。"
-    },
-    {
-     "span": "At the",
+     "span": "During the",
      "type": "weak-form",
-     "ipa": "/ət ðə/",
-     "noteJa": "at が弱形になって /ət/ になり、the も /ðə/ になって、「アット ザ」ではなく「アッ ザ」のように軽く聞こえます。"
+     "ipa": "/ˈdjʊrɪŋ ðə/",
+     "noteJa": "the が弱形の /ðə/ になって During につながり、「デューリング ザ」ではなく「デューリンガ」のように軽く聞こえます。"
+    },
+    {
+     "span": "and answered",
+     "type": "weak-form",
+     "ipa": "/ən ˈænsərd/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド アンサード」ではなく「アン アンサード」のように軽く聞こえます。"
     }
    ],
    "index": 10
   },
   {
    "speaker": "narrator",
-   "text": "I was so happy that I almost forgot her question and just said, \"Yes, of course.\"",
+   "text": "I was so happy that I could hardly speak, and I just said, \"Yes, of course.\"",
    "chunks": [
     "I was so happy",
-    "that I almost forgot her question",
-    "and just said, \"Yes, of course.\""
+    "that I could hardly speak,",
+    "and I just said, \"Yes, of course.\""
    ],
-   "translationJa": "嬉しくて、彼女の質問を聞き逃しそうになりながら、ただ「はい、もちろんです」と答えました。",
+   "translationJa": "嬉しくてほとんど言葉が出ず、ただ「はい、もちろんです」と答えました。",
    "linking": [
     {
-     "span": "question",
-     "type": "palatalization",
-     "ipa": "/ˈkwɛstʃən/",
-     "noteJa": "question の真ん中の /t/ が、その次の i の /j/ と混ざって /tʃ/ になり、「クエスティオン」ではなく「クエスチョン」のように聞こえます。"
+     "span": "that I",
+     "type": "weak-form",
+     "ipa": "/ðət aɪ/",
+     "noteJa": "that が接続詞として弱形の /ðət/ になり、「ザット アイ」ではなく「ザッタイ」のように軽く聞こえます。"
+    },
+    {
+     "span": "and I",
+     "type": "weak-form",
+     "ipa": "/ən aɪ/",
+     "noteJa": "and が弱形になって /ən/ になり、次の I とつながって、「アンドアイ」ではなく「アナイ」のように聞こえます。"
     }
    ],
    "index": 11
@@ -282,7 +290,7 @@
    "translationJa": "良い面接とは会話なのだということ、そして丁寧な準備が最終的に自信を与えてくれるのだということを学びました。",
    "linking": [
     {
-     "span": "eventually gives",
+     "span": "eventually",
      "type": "palatalization",
      "ipa": "/ɪˈvɛntʃuəli/",
      "noteJa": "eventually の /t/ が、その次の u の /j/ と混ざって /tʃ/ になり、「イヴェントゥアリー」ではなく「イヴェンチュアリー」のように聞こえます。"

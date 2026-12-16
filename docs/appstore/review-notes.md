@@ -54,6 +54,6 @@ New in version 1.35: the App Store description and promotional text (Japanese) w
 
 New in version 1.36: four additional pre-generated AI lessons (total 57) expand practice for flapping and reduction on iPhone and Apple Watch. The Japanese description and promotional text were updated to match (57 lessons, 823 annotations). No changes to permissions, billing, or analytics.
 
-New in version 1.37: four additional pre-generated AI lessons (total 61) expand practice for palatalization and weak forms on iPhone and Apple Watch. The Japanese description and promotional text were updated to match (61 lessons, 907 annotations). No changes to permissions, billing, or analytics.
+New in version 1.37: four additional pre-generated AI lessons (total 61) expand practice for palatalization and weak forms on iPhone and Apple Watch. The Japanese description and promotional text were updated to match (61 lessons, 908 annotations). No changes to permissions, billing, or analytics.
 
 ---

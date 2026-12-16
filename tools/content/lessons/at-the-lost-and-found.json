@@ -23,7 +23,7 @@
      "span": "was on",
      "type": "weak-form",
      "ipa": "/wəz ɑn/",
-     "noteJa": "was が弱形になって /wəz/ になり、「ワズ オン」ではなく「ワゾン」のように軽く聞こえます。"
+     "noteJa": "was が弱形になって /wəz/ になり、次の on とつながって、「ワズ オン」ではなく「ウゾン」のように軽く聞こえます。"
     },
     {
      "span": "from the",
@@ -73,13 +73,13 @@
      "span": "was sitting",
      "type": "weak-form",
      "ipa": "/wəz ˈsɪtɪŋ/",
-     "noteJa": "was が弱形になって /wəz/ になり、「ワズ シッティング」ではなく「ワズシッティング」のように軽く聞こえます。"
+     "noteJa": "was が弱形になって /wəz/ になり、「ワズ シッティング」ではなく「ウズシッティング」のように軽く聞こえます。"
     },
     {
      "span": "but I",
      "type": "weak-form",
      "ipa": "/bət aɪ/",
-     "noteJa": "but が弱形になって /bət/ になり、次の I とつながって、「バット アイ」ではなく「バライ」のように聞こえます。"
+     "noteJa": "but が弱形になって /bət/ になり、次の I とつながって、「バット アイ」ではなく「バッタイ」のように軽く聞こえます。"
     }
    ],
    "index": 3
@@ -122,7 +122,7 @@
      "span": "Was there",
      "type": "weak-form",
      "ipa": "/wəz ðər/",
-     "noteJa": "was が弱形になって /wəz/、there も /ðər/ になって、「ワズ ゼア」ではなく「ワズァ」のように軽く聞こえます。"
+     "noteJa": "was が弱形になって /wəz/、there も /ðər/ になって、「ワズ ゼア」ではなく「ウズァ」のように軽く聞こえます。"
     }
    ],
    "index": 5
@@ -204,26 +204,27 @@
   },
   {
    "speaker": "male",
-   "text": "Sure. Here's my passport, and the address is on the first page. Can you check it for me?",
+   "text": "Sure. Here's my passport. The address is four twenty Maple Street, on the first page. Can you check it for me?",
    "chunks": [
     "Sure.",
-    "Here's my passport,",
-    "and the address is on the first page.",
+    "Here's my passport.",
+    "The address is four twenty Maple Street,",
+    "on the first page.",
     "Can you check it for me?"
    ],
-   "translationJa": "はい。これがパスポートです。住所は最初のページにあります。確認していただけますか？",
+   "translationJa": "はい。これがパスポートです。住所はメープル街 420 番地で、最初のページに書いてあります。確認していただけますか？",
    "linking": [
-    {
-     "span": "and the",
-     "type": "weak-form",
-     "ipa": "/ən ðə/",
-     "noteJa": "and が弱形になって /ən/ になり、the も /ðə/ になって、「アンド ザ」ではなく「アン ザ」のように軽く聞こえます。"
-    },
     {
      "span": "Can you",
      "type": "weak-form",
      "ipa": "/kən ju/",
      "noteJa": "can が弱形になって /kən/ になり、「キャン ユー」ではなく「カンユ」のように軽く聞こえます。"
+    },
+    {
+     "span": "check it",
+     "type": "linking",
+     "ipa": "/tʃɛk‿ɪt/",
+     "noteJa": "check の語尾の /k/ が次の it の母音につながって、「チェック イット」が「ケッキット」のように一息で聞こえます。"
     }
    ],
    "index": 9
@@ -255,14 +256,14 @@
   },
   {
    "speaker": "male",
-   "text": "Thank you so much for your help. I have a train to catch, but I was able to find it because of you.",
+   "text": "Thank you so much for your help. I have a train to catch, and I found my bag just in time because of you.",
    "chunks": [
     "Thank you so much for your help.",
     "I have a train to catch,",
-    "but I was able to find it",
+    "and I found my bag just in time",
     "because of you."
    ],
-   "translationJa": "本当にありがとうございます。次の電車があるので急ぐんですが、おかげで見つかりました。",
+   "translationJa": "本当にありがとうございます。次の電車があるので急ぐんですが、おかげでちょうど間に合いました。",
    "linking": [
     {
      "span": "for your",
@@ -271,10 +272,10 @@
      "noteJa": "for が弱形になって /fər/ になり、your も弱く /jər/ になって、「フォー ヨア」ではなく「ファーヨア」のように軽く聞こえます。"
     },
     {
-     "span": "but I",
+     "span": "and I",
      "type": "weak-form",
-     "ipa": "/bət aɪ/",
-     "noteJa": "but が弱形になって /bət/ になり、次の I とつながって、「バット アイ」ではなく「バライ」のように聞こえます。"
+     "ipa": "/ən aɪ/",
+     "noteJa": "and が弱形になって /ən/ になり、次の I とつながって、「アンドアイ」ではなく「アナイ」のように聞こえます。"
     }
    ],
    "index": 11
@@ -287,7 +288,7 @@
     "Please keep an eye on it,",
     "and have a safe trip home."
    ],
-   "translationJa": "どういたしまして。お気をつけて、安全な旅を。",
+   "translationJa": "どういたしまして。今度はお荷物から目を離さないでくださいね。安全な旅を。",
    "linking": [
     {
      "span": "and have",

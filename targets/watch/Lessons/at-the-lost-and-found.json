@@ -6,7 +6,7 @@
  "level": "intermediate",
  "category": "lost-and-found",
  "audio": "audio.m4a",
- "durationSec": 68.859,
+ "durationSec": 70.884,
  "speakerNames": {
   "female": "Clerk",
   "male": "Ken"
@@ -18,7 +18,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-16T06:58:08Z",
+ "generatedAtUtc": "2026-12-16T07:16:00Z",
  "sentences": [
   {
    "index": 0,
@@ -156,7 +156,7 @@
      "span": "was on",
      "type": "weak-form",
      "ipa": "/wəz ɑn/",
-     "noteJa": "was が弱形になって /wəz/ になり、「ワズ オン」ではなく「ワゾン」のように軽く聞こえます。"
+     "noteJa": "was が弱形になって /wəz/ になり、次の on とつながって、「ワズ オン」ではなく「ウゾン」のように軽く聞こえます。"
     },
     {
      "span": "from the",
@@ -428,13 +428,13 @@
      "span": "was sitting",
      "type": "weak-form",
      "ipa": "/wəz ˈsɪtɪŋ/",
-     "noteJa": "was が弱形になって /wəz/ になり、「ワズ シッティング」ではなく「ワズシッティング」のように軽く聞こえます。"
+     "noteJa": "was が弱形になって /wəz/ になり、「ワズ シッティング」ではなく「ウズシッティング」のように軽く聞こえます。"
     },
     {
      "span": "but I",
      "type": "weak-form",
      "ipa": "/bət aɪ/",
-     "noteJa": "but が弱形になって /bət/ になり、次の I とつながって、「バット アイ」ではなく「バライ」のように聞こえます。"
+     "noteJa": "but が弱形になって /bət/ になり、次の I とつながって、「バット アイ」ではなく「バッタイ」のように軽く聞こえます。"
     }
    ]
   },
@@ -665,7 +665,7 @@
      "span": "Was there",
      "type": "weak-form",
      "ipa": "/wəz ðər/",
-     "noteJa": "was が弱形になって /wəz/、there も /ðər/ になって、「ワズ ゼア」ではなく「ワズァ」のように軽く聞こえます。"
+     "noteJa": "was が弱形になって /wəz/、there も /ðər/ になって、「ワズ ゼア」ではなく「ウズァ」のように軽く聞こえます。"
     }
    ]
   },
@@ -1091,232 +1091,252 @@
    "index": 8,
    "speaker": "male",
    "startSec": 46.766,
-   "endSec": 52.287,
-   "text": "Sure. Here's my passport, and the address is on the first page. Can you check it for me?",
-   "translationJa": "はい。これがパスポートです。住所は最初のページにあります。確認していただけますか？",
+   "endSec": 53.783,
+   "text": "Sure. Here's my passport. The address is four twenty Maple Street, on the first page. Can you check it for me?",
+   "translationJa": "はい。これがパスポートです。住所はメープル街 420 番地で、最初のページに書いてあります。確認していただけますか？",
    "chunks": [
     {
      "text": "Sure.",
      "startSec": 46.766,
-     "endSec": 47.006
+     "endSec": 46.986
     },
     {
-     "text": "Here's my passport,",
-     "startSec": 47.346,
-     "endSec": 48.206
+     "text": "Here's my passport.",
+     "startSec": 47.326,
+     "endSec": 48.106
     },
     {
-     "text": "and the address is on the first page.",
-     "startSec": 48.206,
-     "endSec": 50.126
+     "text": "The address is four twenty Maple Street,",
+     "startSec": 48.606,
+     "endSec": 50.586
+    },
+    {
+     "text": "on the first page.",
+     "startSec": 50.586,
+     "endSec": 51.646
     },
     {
      "text": "Can you check it for me?",
-     "startSec": 50.966,
-     "endSec": 51.826
+     "startSec": 52.466,
+     "endSec": 53.326
     }
    ],
    "words": [
     {
      "text": "Sure.",
      "startSec": 46.766,
-     "endSec": 47.006
+     "endSec": 46.986
     },
     {
      "text": "Here's",
-     "startSec": 47.346,
-     "endSec": 47.606
+     "startSec": 47.326,
+     "endSec": 47.586
     },
     {
      "text": "my",
-     "startSec": 47.606,
-     "endSec": 47.706
+     "startSec": 47.586,
+     "endSec": 47.686
     },
     {
-     "text": "passport,",
-     "startSec": 47.706,
-     "endSec": 48.206
+     "text": "passport.",
+     "startSec": 47.686,
+     "endSec": 48.106
     },
     {
-     "text": "and",
-     "startSec": 48.206,
-     "endSec": 48.646
-    },
-    {
-     "text": "the",
-     "startSec": 48.646,
-     "endSec": 48.746
+     "text": "The",
+     "startSec": 48.606,
+     "endSec": 48.706
     },
     {
      "text": "address",
-     "startSec": 48.746,
-     "endSec": 49.026
+     "startSec": 48.706,
+     "endSec": 49.046
     },
     {
      "text": "is",
-     "startSec": 49.026,
+     "startSec": 49.046,
      "endSec": 49.286
     },
     {
-     "text": "on",
+     "text": "four",
      "startSec": 49.286,
      "endSec": 49.406
     },
     {
-     "text": "the",
+     "text": "twenty",
      "startSec": 49.406,
-     "endSec": 49.506
+     "endSec": 49.586
+    },
+    {
+     "text": "Maple",
+     "startSec": 49.586,
+     "endSec": 50.146
+    },
+    {
+     "text": "Street,",
+     "startSec": 50.146,
+     "endSec": 50.586
+    },
+    {
+     "text": "on",
+     "startSec": 50.586,
+     "endSec": 50.906
+    },
+    {
+     "text": "the",
+     "startSec": 50.906,
+     "endSec": 51.026
     },
     {
      "text": "first",
-     "startSec": 49.506,
-     "endSec": 49.706
+     "startSec": 51.026,
+     "endSec": 51.206
     },
     {
      "text": "page.",
-     "startSec": 49.706,
-     "endSec": 50.126
+     "startSec": 51.206,
+     "endSec": 51.646
     },
     {
      "text": "Can",
-     "startSec": 50.966,
-     "endSec": 51.106
+     "startSec": 52.466,
+     "endSec": 52.586
     },
     {
      "text": "you",
-     "startSec": 51.106,
-     "endSec": 51.186
+     "startSec": 52.586,
+     "endSec": 52.686
     },
     {
      "text": "check",
-     "startSec": 51.186,
-     "endSec": 51.406
+     "startSec": 52.686,
+     "endSec": 52.886
     },
     {
      "text": "it",
-     "startSec": 51.406,
-     "endSec": 51.526
+     "startSec": 52.886,
+     "endSec": 53.026
     },
     {
      "text": "for",
-     "startSec": 51.526,
-     "endSec": 51.666
+     "startSec": 53.026,
+     "endSec": 53.166
     },
     {
      "text": "me?",
-     "startSec": 51.666,
-     "endSec": 51.826
+     "startSec": 53.166,
+     "endSec": 53.326
     }
    ],
    "linking": [
-    {
-     "span": "and the",
-     "type": "weak-form",
-     "ipa": "/ən ðə/",
-     "noteJa": "and が弱形になって /ən/ になり、the も /ðə/ になって、「アンド ザ」ではなく「アン ザ」のように軽く聞こえます。"
-    },
     {
      "span": "Can you",
      "type": "weak-form",
      "ipa": "/kən ju/",
      "noteJa": "can が弱形になって /kən/ になり、「キャン ユー」ではなく「カンユ」のように軽く聞こえます。"
+    },
+    {
+     "span": "check it",
+     "type": "linking",
+     "ipa": "/tʃɛk‿ɪt/",
+     "noteJa": "check の語尾の /k/ が次の it の母音につながって、「チェック イット」が「ケッキット」のように一息で聞こえます。"
     }
    ]
   },
   {
    "index": 9,
    "speaker": "female",
-   "startSec": 52.787,
-   "endSec": 57.781,
+   "startSec": 54.283,
+   "endSec": 59.277,
    "text": "Everything matches. Please sign here, and we can give you the bag right away.",
    "translationJa": "一致しています。ここにご記入いただければ、すぐにかばんをお渡しします。",
    "chunks": [
     {
      "text": "Everything matches.",
-     "startSec": 52.787,
-     "endSec": 53.747
+     "startSec": 54.283,
+     "endSec": 55.243
     },
     {
      "text": "Please sign here,",
-     "startSec": 54.187,
-     "endSec": 54.987
+     "startSec": 55.683,
+     "endSec": 56.483
     },
     {
      "text": "and we can give you the bag right away.",
-     "startSec": 55.307,
-     "endSec": 56.867
+     "startSec": 56.803,
+     "endSec": 58.363
     }
    ],
    "words": [
     {
      "text": "Everything",
-     "startSec": 52.787,
-     "endSec": 53.267
+     "startSec": 54.283,
+     "endSec": 54.763
     },
     {
      "text": "matches.",
-     "startSec": 53.267,
-     "endSec": 53.747
+     "startSec": 54.763,
+     "endSec": 55.243
     },
     {
      "text": "Please",
-     "startSec": 54.187,
-     "endSec": 54.387
+     "startSec": 55.683,
+     "endSec": 55.883
     },
     {
      "text": "sign",
-     "startSec": 54.387,
-     "endSec": 54.667
+     "startSec": 55.883,
+     "endSec": 56.163
     },
     {
      "text": "here,",
-     "startSec": 54.667,
-     "endSec": 54.987
+     "startSec": 56.163,
+     "endSec": 56.483
     },
     {
      "text": "and",
-     "startSec": 55.307,
-     "endSec": 55.407
+     "startSec": 56.803,
+     "endSec": 56.903
     },
     {
      "text": "we",
-     "startSec": 55.407,
-     "endSec": 55.527
+     "startSec": 56.903,
+     "endSec": 57.023
     },
     {
      "text": "can",
-     "startSec": 55.527,
-     "endSec": 55.667
+     "startSec": 57.023,
+     "endSec": 57.163
     },
     {
      "text": "give",
-     "startSec": 55.667,
-     "endSec": 55.847
+     "startSec": 57.163,
+     "endSec": 57.343
     },
     {
      "text": "you",
-     "startSec": 55.847,
-     "endSec": 56.007
+     "startSec": 57.343,
+     "endSec": 57.503
     },
     {
      "text": "the",
-     "startSec": 56.007,
-     "endSec": 56.107
+     "startSec": 57.503,
+     "endSec": 57.603
     },
     {
      "text": "bag",
-     "startSec": 56.107,
-     "endSec": 56.327
+     "startSec": 57.603,
+     "endSec": 57.823
     },
     {
      "text": "right",
-     "startSec": 56.327,
-     "endSec": 56.587
+     "startSec": 57.823,
+     "endSec": 58.083
     },
     {
      "text": "away.",
-     "startSec": 56.587,
-     "endSec": 56.867
+     "startSec": 58.083,
+     "endSec": 58.363
     }
    ],
    "linking": [
@@ -1337,147 +1357,152 @@
   {
    "index": 10,
    "speaker": "male",
-   "startSec": 58.281,
-   "endSec": 63.827,
-   "text": "Thank you so much for your help. I have a train to catch, but I was able to find it because of you.",
-   "translationJa": "本当にありがとうございます。次の電車があるので急ぐんですが、おかげで見つかりました。",
+   "startSec": 59.777,
+   "endSec": 65.852,
+   "text": "Thank you so much for your help. I have a train to catch, and I found my bag just in time because of you.",
+   "translationJa": "本当にありがとうございます。次の電車があるので急ぐんですが、おかげでちょうど間に合いました。",
    "chunks": [
     {
      "text": "Thank you so much for your help.",
-     "startSec": 58.281,
-     "endSec": 59.621
+     "startSec": 59.777,
+     "endSec": 61.117
     },
     {
      "text": "I have a train to catch,",
-     "startSec": 60.041,
-     "endSec": 61.041
+     "startSec": 61.117,
+     "endSec": 62.497
     },
     {
-     "text": "but I was able to find it",
-     "startSec": 61.321,
-     "endSec": 62.341
+     "text": "and I found my bag just in time",
+     "startSec": 62.497,
+     "endSec": 64.337
     },
     {
      "text": "because of you.",
-     "startSec": 62.341,
-     "endSec": 63.001
+     "startSec": 64.337,
+     "endSec": 65.037
     }
    ],
    "words": [
     {
      "text": "Thank",
-     "startSec": 58.281,
-     "endSec": 58.421
+     "startSec": 59.777,
+     "endSec": 59.917
     },
     {
      "text": "you",
-     "startSec": 58.421,
-     "endSec": 58.601
+     "startSec": 59.917,
+     "endSec": 60.097
     },
     {
      "text": "so",
-     "startSec": 58.601,
-     "endSec": 58.801
+     "startSec": 60.097,
+     "endSec": 60.297
     },
     {
      "text": "much",
-     "startSec": 58.801,
-     "endSec": 59.001
+     "startSec": 60.297,
+     "endSec": 60.517
     },
     {
      "text": "for",
-     "startSec": 59.001,
-     "endSec": 59.221
+     "startSec": 60.517,
+     "endSec": 60.717
     },
     {
      "text": "your",
-     "startSec": 59.221,
-     "endSec": 59.321
+     "startSec": 60.717,
+     "endSec": 60.817
     },
     {
      "text": "help.",
-     "startSec": 59.321,
-     "endSec": 59.621
+     "startSec": 60.817,
+     "endSec": 61.117
     },
     {
      "text": "I",
-     "startSec": 60.041,
-     "endSec": 60.141
+     "startSec": 61.117,
+     "endSec": 61.637
     },
     {
      "text": "have",
-     "startSec": 60.141,
-     "endSec": 60.261
+     "startSec": 61.637,
+     "endSec": 61.757
     },
     {
      "text": "a",
-     "startSec": 60.261,
-     "endSec": 60.361
+     "startSec": 61.757,
+     "endSec": 61.857
     },
     {
      "text": "train",
-     "startSec": 60.361,
-     "endSec": 60.541
+     "startSec": 61.857,
+     "endSec": 62.037
     },
     {
      "text": "to",
-     "startSec": 60.541,
-     "endSec": 60.761
+     "startSec": 62.037,
+     "endSec": 62.257
     },
     {
      "text": "catch,",
-     "startSec": 60.761,
-     "endSec": 61.041
+     "startSec": 62.257,
+     "endSec": 62.497
     },
     {
-     "text": "but",
-     "startSec": 61.321,
-     "endSec": 61.401
+     "text": "and",
+     "startSec": 62.497,
+     "endSec": 62.877
     },
     {
      "text": "I",
-     "startSec": 61.401,
-     "endSec": 61.501
+     "startSec": 62.877,
+     "endSec": 62.997
     },
     {
-     "text": "was",
-     "startSec": 61.501,
-     "endSec": 61.601
+     "text": "found",
+     "startSec": 62.997,
+     "endSec": 63.177
     },
     {
-     "text": "able",
-     "startSec": 61.601,
-     "endSec": 61.761
+     "text": "my",
+     "startSec": 63.177,
+     "endSec": 63.357
     },
     {
-     "text": "to",
-     "startSec": 61.761,
-     "endSec": 61.961
+     "text": "bag",
+     "startSec": 63.357,
+     "endSec": 63.597
     },
     {
-     "text": "find",
-     "startSec": 61.961,
-     "endSec": 62.201
+     "text": "just",
+     "startSec": 63.597,
+     "endSec": 63.957
     },
     {
-     "text": "it",
-     "startSec": 62.201,
-     "endSec": 62.341
+     "text": "in",
+     "startSec": 63.957,
+     "endSec": 64.137
+    },
+    {
+     "text": "time",
+     "startSec": 64.137,
+     "endSec": 64.337
     },
     {
      "text": "because",
-     "startSec": 62.341,
-     "endSec": 62.541
+     "startSec": 64.337,
+     "endSec": 64.637
     },
     {
      "text": "of",
-     "startSec": 62.541,
-     "endSec": 62.821
+     "startSec": 64.637,
+     "endSec": 64.857
     },
     {
      "text": "you.",
-     "startSec": 62.821,
-     "endSec": 63.001
+     "startSec": 64.857,
+     "endSec": 65.037
     }
    ],
    "linking": [
@@ -1488,107 +1513,107 @@
      "noteJa": "for が弱形になって /fər/ になり、your も弱く /jər/ になって、「フォー ヨア」ではなく「ファーヨア」のように軽く聞こえます。"
     },
     {
-     "span": "but I",
+     "span": "and I",
      "type": "weak-form",
-     "ipa": "/bət aɪ/",
-     "noteJa": "but が弱形になって /bət/ になり、次の I とつながって、「バット アイ」ではなく「バライ」のように聞こえます。"
+     "ipa": "/ən aɪ/",
+     "noteJa": "and が弱形になって /ən/ になり、次の I とつながって、「アンドアイ」ではなく「アナイ」のように聞こえます。"
     }
    ]
   },
   {
    "index": 11,
    "speaker": "female",
-   "startSec": 64.327,
-   "endSec": 68.859,
+   "startSec": 66.352,
+   "endSec": 70.884,
    "text": "You're welcome. Please keep an eye on it, and have a safe trip home.",
-   "translationJa": "どういたしまして。お気をつけて、安全な旅を。",
+   "translationJa": "どういたしまして。今度はお荷物から目を離さないでくださいね。安全な旅を。",
    "chunks": [
     {
      "text": "You're welcome.",
-     "startSec": 64.327,
-     "endSec": 64.887
+     "startSec": 66.352,
+     "endSec": 66.912
     },
     {
      "text": "Please keep an eye on it,",
-     "startSec": 65.247,
-     "endSec": 66.487
+     "startSec": 67.272,
+     "endSec": 68.512
     },
     {
      "text": "and have a safe trip home.",
-     "startSec": 66.727,
-     "endSec": 67.987
+     "startSec": 68.752,
+     "endSec": 70.012
     }
    ],
    "words": [
     {
      "text": "You're",
-     "startSec": 64.327,
-     "endSec": 64.507
+     "startSec": 66.352,
+     "endSec": 66.532
     },
     {
      "text": "welcome.",
-     "startSec": 64.507,
-     "endSec": 64.887
+     "startSec": 66.532,
+     "endSec": 66.912
     },
     {
      "text": "Please",
-     "startSec": 65.247,
-     "endSec": 65.507
+     "startSec": 67.272,
+     "endSec": 67.532
     },
     {
      "text": "keep",
-     "startSec": 65.507,
-     "endSec": 65.767
+     "startSec": 67.532,
+     "endSec": 67.792
     },
     {
      "text": "an",
-     "startSec": 65.767,
-     "endSec": 65.907
+     "startSec": 67.792,
+     "endSec": 67.932
     },
     {
      "text": "eye",
-     "startSec": 65.907,
-     "endSec": 66.107
+     "startSec": 67.932,
+     "endSec": 68.132
     },
     {
      "text": "on",
-     "startSec": 66.107,
-     "endSec": 66.327
+     "startSec": 68.132,
+     "endSec": 68.352
     },
     {
      "text": "it,",
-     "startSec": 66.327,
-     "endSec": 66.487
+     "startSec": 68.352,
+     "endSec": 68.512
     },
     {
      "text": "and",
-     "startSec": 66.727,
-     "endSec": 66.867
+     "startSec": 68.752,
+     "endSec": 68.892
     },
     {
      "text": "have",
-     "startSec": 66.867,
-     "endSec": 67.027
+     "startSec": 68.892,
+     "endSec": 69.052
     },
     {
      "text": "a",
-     "startSec": 67.027,
-     "endSec": 67.127
+     "startSec": 69.052,
+     "endSec": 69.152
     },
     {
      "text": "safe",
-     "startSec": 67.127,
-     "endSec": 67.387
+     "startSec": 69.152,
+     "endSec": 69.412
     },
     {
      "text": "trip",
-     "startSec": 67.387,
-     "endSec": 67.707
+     "startSec": 69.412,
+     "endSec": 69.732
     },
     {
      "text": "home.",
-     "startSec": 67.707,
-     "endSec": 67.987
+     "startSec": 69.732,
+     "endSec": 70.012
     }
    ],
    "linking": [

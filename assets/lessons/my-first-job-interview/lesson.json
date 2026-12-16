@@ -6,7 +6,7 @@
  "level": "intermediate",
  "category": "job-interview",
  "audio": "audio.m4a",
- "durationSec": 73.222,
+ "durationSec": 75.842,
  "speakerNames": {
   "narrator": "Narrator"
  },
@@ -17,7 +17,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-16T06:59:39Z",
+ "generatedAtUtc": "2026-12-16T07:15:15Z",
  "sentences": [
   {
    "index": 0,
@@ -367,7 +367,7 @@
      "span": "graduation",
      "type": "palatalization",
      "ipa": "/ˌɡrædʒuˈeɪʃən/",
-     "noteJa": "graduation の /d/ が、その次の u の /j/ と混ざって /dʒ/ になり、「グラデュエイション」ではなく「グラジェイション」のように聞こえます。"
+     "noteJa": "graduation の /d/ が、その次の u の /j/ と混ざって /dʒ/ になり、「グラデュエイション」ではなく「グラジュエイション」のように聞こえます。"
     }
    ]
   },
@@ -501,8 +501,8 @@
     {
      "span": "do you",
      "type": "palatalization",
-     "ipa": "/dʒuː/",
-     "noteJa": "do の語尾の /u/ が次の you の /j/ と混ざって /dʒ/ の音になり、「ドゥー ユー」ではなく「ジュー」のように聞こえます。"
+     "ipa": "/dʒə/",
+     "noteJa": "do の母音が弱まってほとんど消え、残った /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ドゥー ユー」ではなく「ジャ」のように聞こえます。"
     },
     {
      "span": "and I",
@@ -516,9 +516,9 @@
    "index": 4,
    "speaker": "narrator",
    "startSec": 24.013,
-   "endSec": 29.854,
-   "text": "I didn't get that job, but a week later my school gave me a suggestion that changed everything.",
-   "translationJa": "その会社は不採用でしたが、1 週間後に学校からある助言をもらい、すべてが変わりました。",
+   "endSec": 29.537,
+   "text": "I didn't get that job, but a week later a teacher gave me advice that changed everything.",
+   "translationJa": "その会社は不採用でしたが、1 週間後に先生からある助言をもらい、すべてが変わりました。",
    "chunks": [
     {
      "text": "I didn't get that job,",
@@ -526,14 +526,14 @@
      "endSec": 25.133
     },
     {
-     "text": "but a week later my school gave me",
+     "text": "but a week later a teacher gave me",
      "startSec": 25.433,
-     "endSec": 27.193
+     "endSec": 27.133
     },
     {
-     "text": "a suggestion that changed everything.",
-     "startSec": 27.193,
-     "endSec": 28.893
+     "text": "advice that changed everything.",
+     "startSec": 27.133,
+     "endSec": 28.573
     }
    ],
    "words": [
@@ -545,11 +545,11 @@
     {
      "text": "didn't",
      "startSec": 24.093,
-     "endSec": 24.413
+     "endSec": 24.393
     },
     {
      "text": "get",
-     "startSec": 24.413,
+     "startSec": 24.393,
      "endSec": 24.553
     },
     {
@@ -583,175 +583,175 @@
      "endSec": 26.133
     },
     {
-     "text": "my",
+     "text": "a",
      "startSec": 26.133,
-     "endSec": 26.373
+     "endSec": 26.333
     },
     {
-     "text": "school",
-     "startSec": 26.373,
-     "endSec": 26.653
+     "text": "teacher",
+     "startSec": 26.333,
+     "endSec": 26.553
     },
     {
      "text": "gave",
-     "startSec": 26.653,
-     "endSec": 26.993
+     "startSec": 26.553,
+     "endSec": 26.913
     },
     {
      "text": "me",
-     "startSec": 26.993,
-     "endSec": 27.193
+     "startSec": 26.913,
+     "endSec": 27.133
     },
     {
-     "text": "a",
-     "startSec": 27.193,
-     "endSec": 27.293
-    },
-    {
-     "text": "suggestion",
-     "startSec": 27.293,
-     "endSec": 27.653
+     "text": "advice",
+     "startSec": 27.133,
+     "endSec": 27.493
     },
     {
      "text": "that",
-     "startSec": 27.653,
-     "endSec": 28.133
+     "startSec": 27.493,
+     "endSec": 27.813
     },
     {
      "text": "changed",
-     "startSec": 28.133,
-     "endSec": 28.353
+     "startSec": 27.813,
+     "endSec": 28.053
     },
     {
      "text": "everything.",
-     "startSec": 28.353,
-     "endSec": 28.893
+     "startSec": 28.053,
+     "endSec": 28.573
     }
    ],
    "linking": [
     {
-     "span": "suggestion",
-     "type": "palatalization",
-     "ipa": "/səɡˈdʒɛstʃən/",
-     "noteJa": "suggestion の /d/ が次の /j/ と混ざって /dʒ/ に、/t/ は /tʃ/ になって、「サジェスチョン」ではなく「サジェスチェン」の「ジェ」が強く聞こえます。"
+     "span": "get that",
+     "type": "elision",
+     "ipa": "/ɡɛ(t) ðæt/",
+     "noteJa": "get の語尾の /t/ が次の子音 /ð/ の前でほとんど発音されず、「ゲット ザット」ではなく「ゲッザット」のように聞こえます。"
     },
     {
-     "span": "get that",
-     "type": "linking",
-     "ipa": "/ɡɛt‿ðæt/",
-     "noteJa": "get の語尾の /t/ が次の that の母音につながって、「ゲット ザット」が「ゲッザット」のように一息で聞こえます。"
+     "span": "but a",
+     "type": "flapping",
+     "ipa": "/bʌɾ‿ə/",
+     "noteJa": "but の /t/ が前後の母音に挟まれて日本語の「ラ」に近い弾音になり、次の a とつながって、「バット ア」ではなく「バラ」のように聞こえます。"
     }
    ]
   },
   {
    "index": 5,
    "speaker": "narrator",
-   "startSec": 30.354,
-   "endSec": 36.278,
-   "text": "A teacher listened to my answer and asked, \"So, did you prepare any questions about the company?\"",
-   "translationJa": "先生は私の答えを聞いて、「会社についての質問は用意してあった?」と尋ねました。",
+   "startSec": 30.037,
+   "endSec": 36.285,
+   "text": "A teacher listened to my answer and then asked, \"So, did you prepare any stories about your strengths?\"",
+   "translationJa": "先生は私の答えを聞いて、「自分の強みについて話す準備はしてあった?」と尋ねました。",
    "chunks": [
     {
-     "text": "A teacher listened to my answer and asked,",
-     "startSec": 30.354,
-     "endSec": 32.394
+     "text": "A teacher listened to my answer and then asked,",
+     "startSec": 30.037,
+     "endSec": 32.317
     },
     {
-     "text": "\"So, did you prepare any questions",
-     "startSec": 32.714,
-     "endSec": 34.554
+     "text": "\"So, did you prepare any stories",
+     "startSec": 32.637,
+     "endSec": 34.377
     },
     {
-     "text": "about the company?\"",
-     "startSec": 34.554,
-     "endSec": 35.374
+     "text": "about your strengths?\"",
+     "startSec": 34.377,
+     "endSec": 35.277
     }
    ],
    "words": [
     {
      "text": "A",
-     "startSec": 30.354,
-     "endSec": 30.434
+     "startSec": 30.037,
+     "endSec": 30.117
     },
     {
      "text": "teacher",
-     "startSec": 30.434,
-     "endSec": 30.714
+     "startSec": 30.117,
+     "endSec": 30.417
     },
     {
      "text": "listened",
-     "startSec": 30.714,
-     "endSec": 31.074
+     "startSec": 30.417,
+     "endSec": 30.737
     },
     {
      "text": "to",
-     "startSec": 31.074,
-     "endSec": 31.374
+     "startSec": 30.737,
+     "endSec": 31.057
     },
     {
      "text": "my",
-     "startSec": 31.374,
-     "endSec": 31.514
+     "startSec": 31.057,
+     "endSec": 31.197
     },
     {
      "text": "answer",
-     "startSec": 31.514,
-     "endSec": 31.834
+     "startSec": 31.197,
+     "endSec": 31.537
     },
     {
      "text": "and",
-     "startSec": 31.834,
-     "endSec": 32.054
+     "startSec": 31.537,
+     "endSec": 31.777
+    },
+    {
+     "text": "then",
+     "startSec": 31.777,
+     "endSec": 31.917
     },
     {
      "text": "asked,",
-     "startSec": 32.054,
-     "endSec": 32.394
+     "startSec": 31.917,
+     "endSec": 32.317
     },
     {
      "text": "\"So,",
-     "startSec": 32.714,
-     "endSec": 32.994
+     "startSec": 32.637,
+     "endSec": 32.917
     },
     {
      "text": "did",
-     "startSec": 33.274,
-     "endSec": 33.394
+     "startSec": 33.177,
+     "endSec": 33.277
     },
     {
      "text": "you",
-     "startSec": 33.394,
-     "endSec": 33.494
+     "startSec": 33.277,
+     "endSec": 33.397
     },
     {
      "text": "prepare",
-     "startSec": 33.494,
-     "endSec": 33.754
+     "startSec": 33.397,
+     "endSec": 33.677
     },
     {
      "text": "any",
-     "startSec": 33.754,
-     "endSec": 34.134
+     "startSec": 33.677,
+     "endSec": 34.037
     },
     {
-     "text": "questions",
-     "startSec": 34.134,
-     "endSec": 34.554
+     "text": "stories",
+     "startSec": 34.037,
+     "endSec": 34.377
     },
     {
      "text": "about",
-     "startSec": 34.554,
-     "endSec": 34.914
+     "startSec": 34.377,
+     "endSec": 34.777
     },
     {
-     "text": "the",
-     "startSec": 34.914,
-     "endSec": 35.094
+     "text": "your",
+     "startSec": 34.777,
+     "endSec": 34.977
     },
     {
-     "text": "company?\"",
-     "startSec": 35.094,
-     "endSec": 35.374
+     "text": "strengths?\"",
+     "startSec": 34.977,
+     "endSec": 35.277
     }
    ],
    "linking": [
@@ -762,721 +762,782 @@
      "noteJa": "did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジャ」のように聞こえます。"
     },
     {
-     "span": "questions",
-     "type": "palatalization",
-     "ipa": "/ˈkwɛstʃənz/",
-     "noteJa": "questions の真ん中の /t/ が、その次の i の /j/ と混ざって /tʃ/ になり、「クエスティオンズ」ではなく「クエスチャンズ」のように聞こえます。"
+     "span": "and then",
+     "type": "weak-form",
+     "ipa": "/ən ðɛn/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド ゼン」ではなく「アン ゼン」のように軽く聞こえます。"
     }
    ]
   },
   {
    "index": 6,
    "speaker": "narrator",
-   "startSec": 36.778,
-   "endSec": 42.646,
-   "text": "I said no, and she smiled. \"Then let's start with the company's culture and future plans.\"",
-   "translationJa": "私は「いいえ」と答え、先生は笑って「じゃあ、その会社の文化と将来の計画から始めましょう」と言いました。",
+   "startSec": 36.785,
+   "endSec": 44.002,
+   "text": "I said no, and she smiled. \"Then let's start with the basics. Could you tell me what this company is famous for?\"",
+   "translationJa": "私は「いいえ」と答え、先生は笑って「じゃあ基本から始めましょう。この会社の何が有名か説明できる?」と言いました。",
    "chunks": [
     {
      "text": "I said no, and she smiled.",
-     "startSec": 36.778,
-     "endSec": 38.498
+     "startSec": 36.785,
+     "endSec": 38.425
     },
     {
-     "text": "\"Then let's start with the company's culture",
-     "startSec": 39.118,
-     "endSec": 40.818
+     "text": "\"Then let's start with the basics.",
+     "startSec": 38.425,
+     "endSec": 40.425
     },
     {
-     "text": "and future plans.\"",
-     "startSec": 40.818,
-     "endSec": 41.978
+     "text": "Could you tell me",
+     "startSec": 40.425,
+     "endSec": 41.905
+    },
+    {
+     "text": "what this company is famous for?\"",
+     "startSec": 41.905,
+     "endSec": 43.545
     }
    ],
    "words": [
     {
      "text": "I",
-     "startSec": 36.778,
-     "endSec": 36.858
+     "startSec": 36.785,
+     "endSec": 36.885
     },
     {
      "text": "said",
-     "startSec": 36.858,
-     "endSec": 37.138
+     "startSec": 36.885,
+     "endSec": 37.125
     },
     {
      "text": "no,",
-     "startSec": 37.138,
-     "endSec": 37.478
+     "startSec": 37.125,
+     "endSec": 37.465
     },
     {
      "text": "and",
-     "startSec": 37.738,
-     "endSec": 37.878
+     "startSec": 37.765,
+     "endSec": 37.885
     },
     {
      "text": "she",
-     "startSec": 37.878,
-     "endSec": 38.058
+     "startSec": 37.885,
+     "endSec": 38.065
     },
     {
      "text": "smiled.",
-     "startSec": 38.058,
-     "endSec": 38.498
+     "startSec": 38.065,
+     "endSec": 38.425
     },
     {
      "text": "\"Then",
-     "startSec": 39.118,
-     "endSec": 39.258
+     "startSec": 38.425,
+     "endSec": 39.265
     },
     {
      "text": "let's",
-     "startSec": 39.258,
-     "endSec": 39.598
+     "startSec": 39.265,
+     "endSec": 39.625
     },
     {
      "text": "start",
-     "startSec": 39.598,
-     "endSec": 39.818
+     "startSec": 39.625,
+     "endSec": 39.825
     },
     {
      "text": "with",
-     "startSec": 39.818,
-     "endSec": 40.018
+     "startSec": 39.825,
+     "endSec": 40.045
     },
     {
      "text": "the",
-     "startSec": 40.018,
-     "endSec": 40.138
+     "startSec": 40.045,
+     "endSec": 40.165
     },
     {
-     "text": "company's",
-     "startSec": 40.138,
-     "endSec": 40.638
+     "text": "basics.",
+     "startSec": 40.165,
+     "endSec": 40.425
     },
     {
-     "text": "culture",
-     "startSec": 40.638,
-     "endSec": 40.818
+     "text": "Could",
+     "startSec": 40.425,
+     "endSec": 41.325
     },
     {
-     "text": "and",
-     "startSec": 40.818,
-     "endSec": 41.278
+     "text": "you",
+     "startSec": 41.325,
+     "endSec": 41.485
     },
     {
-     "text": "future",
-     "startSec": 41.278,
-     "endSec": 41.498
+     "text": "tell",
+     "startSec": 41.485,
+     "endSec": 41.725
     },
     {
-     "text": "plans.\"",
-     "startSec": 41.498,
-     "endSec": 41.978
+     "text": "me",
+     "startSec": 41.725,
+     "endSec": 41.905
+    },
+    {
+     "text": "what",
+     "startSec": 41.905,
+     "endSec": 42.085
+    },
+    {
+     "text": "this",
+     "startSec": 42.085,
+     "endSec": 42.225
+    },
+    {
+     "text": "company",
+     "startSec": 42.225,
+     "endSec": 42.505
+    },
+    {
+     "text": "is",
+     "startSec": 42.505,
+     "endSec": 42.865
+    },
+    {
+     "text": "famous",
+     "startSec": 42.865,
+     "endSec": 43.105
+    },
+    {
+     "text": "for?\"",
+     "startSec": 43.105,
+     "endSec": 43.545
     }
    ],
    "linking": [
     {
-     "span": "culture",
+     "span": "Could you",
      "type": "palatalization",
-     "ipa": "/ˈkʌltʃər/",
-     "noteJa": "culture の /t/ が、その次の u の /j/ と混ざって /tʃ/ になり、「カルトゥアー」ではなく「カルチャー」のように聞こえます。"
+     "ipa": "/ˈkʊdʒə/",
+     "noteJa": "Could の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「クッド ユー」ではなく「クッジャ」のように聞こえます。"
     },
     {
-     "span": "future",
-     "type": "palatalization",
-     "ipa": "/ˈfjuːtʃər/",
-     "noteJa": "future の /t/ が、その次の u の /j/ と混ざって /tʃ/ になり、「フューチュアー」ではなく「フューチャー」のように聞こえます。"
+     "span": "let's start",
+     "type": "elision",
+     "ipa": "/lɛts stɑrt/",
+     "noteJa": "let's の語尾の /t/ が、次の start の /s/ と重なるため落ちて、「レッツ スタート」ではなく「レス スタート」のように聞こえます。"
     }
    ]
   },
   {
    "index": 7,
    "speaker": "narrator",
-   "startSec": 43.146,
-   "endSec": 48.612,
-   "text": "For the next interview, I learned the company's history and drew a picture of its main products.",
-   "translationJa": "次の面接に向けて、その会社の歴史を調べて、主力商品の絵を描いてまとめました。",
+   "startSec": 44.502,
+   "endSec": 50.177,
+   "text": "For the next interview, I learned the company's history and made short notes on its main products.",
+   "translationJa": "次の面接に向けて、その会社の歴史を調べて、主力商品について短くメモをまとめました。",
    "chunks": [
     {
      "text": "For the next interview,",
-     "startSec": 43.146,
-     "endSec": 44.106
+     "startSec": 44.502,
+     "endSec": 45.482
     },
     {
      "text": "I learned the company's history",
-     "startSec": 44.406,
-     "endSec": 45.686
+     "startSec": 45.782,
+     "endSec": 47.042
     },
     {
-     "text": "and drew a picture of its main products.",
-     "startSec": 45.686,
-     "endSec": 47.566
+     "text": "and made short notes on its main products.",
+     "startSec": 47.042,
+     "endSec": 49.142
     }
    ],
    "words": [
     {
      "text": "For",
-     "startSec": 43.146,
-     "endSec": 43.246
+     "startSec": 44.502,
+     "endSec": 44.602
     },
     {
      "text": "the",
-     "startSec": 43.246,
-     "endSec": 43.366
+     "startSec": 44.602,
+     "endSec": 44.722
     },
     {
      "text": "next",
-     "startSec": 43.366,
-     "endSec": 43.606
+     "startSec": 44.722,
+     "endSec": 44.962
     },
     {
      "text": "interview,",
-     "startSec": 43.606,
-     "endSec": 44.106
+     "startSec": 44.962,
+     "endSec": 45.482
     },
     {
      "text": "I",
-     "startSec": 44.406,
-     "endSec": 44.506
+     "startSec": 45.782,
+     "endSec": 45.862
     },
     {
      "text": "learned",
-     "startSec": 44.506,
-     "endSec": 44.726
+     "startSec": 45.862,
+     "endSec": 46.082
     },
     {
      "text": "the",
-     "startSec": 44.726,
-     "endSec": 44.886
+     "startSec": 46.082,
+     "endSec": 46.262
     },
     {
      "text": "company's",
-     "startSec": 44.886,
-     "endSec": 45.386
+     "startSec": 46.262,
+     "endSec": 46.762
     },
     {
      "text": "history",
-     "startSec": 45.386,
-     "endSec": 45.686
+     "startSec": 46.762,
+     "endSec": 47.042
     },
     {
      "text": "and",
-     "startSec": 45.686,
-     "endSec": 45.966
+     "startSec": 47.042,
+     "endSec": 47.342
     },
     {
-     "text": "drew",
-     "startSec": 45.966,
-     "endSec": 46.146
+     "text": "made",
+     "startSec": 47.342,
+     "endSec": 47.502
     },
     {
-     "text": "a",
-     "startSec": 46.146,
-     "endSec": 46.306
+     "text": "short",
+     "startSec": 47.502,
+     "endSec": 47.802
     },
     {
-     "text": "picture",
-     "startSec": 46.306,
-     "endSec": 46.566
+     "text": "notes",
+     "startSec": 47.802,
+     "endSec": 48.142
     },
     {
-     "text": "of",
-     "startSec": 46.566,
-     "endSec": 46.826
+     "text": "on",
+     "startSec": 48.142,
+     "endSec": 48.402
     },
     {
      "text": "its",
-     "startSec": 46.826,
-     "endSec": 46.946
+     "startSec": 48.402,
+     "endSec": 48.522
     },
     {
      "text": "main",
-     "startSec": 46.946,
-     "endSec": 47.126
+     "startSec": 48.522,
+     "endSec": 48.682
     },
     {
      "text": "products.",
-     "startSec": 47.126,
-     "endSec": 47.566
+     "startSec": 48.682,
+     "endSec": 49.142
     }
    ],
    "linking": [
-    {
-     "span": "picture",
-     "type": "palatalization",
-     "ipa": "/ˈpɪktʃər/",
-     "noteJa": "picture の真ん中の /t/ が、その次の u の /j/ と混ざって /tʃ/ になり、「ピクチュアー」ではなく「ピクチャー」のように聞こえます。"
-    },
     {
      "span": "For the",
      "type": "weak-form",
      "ipa": "/fər ðə/",
      "noteJa": "for が弱形になって /fər/ になり、the も /ðə/ になって、「フォー ザ」ではなく「ファー ザ」のように軽く聞こえます。"
+    },
+    {
+     "span": "and made",
+     "type": "weak-form",
+     "ipa": "/ən meɪd/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド メイド」ではなく「アン メイド」のように軽く聞こえます。"
     }
    ]
   },
   {
    "index": 8,
    "speaker": "narrator",
-   "startSec": 49.112,
-   "endSec": 54.44,
-   "text": "During the meeting, I paid attention to every question and answered slowly and clearly.",
-   "translationJa": "面接中はすべての質問に注意を払い、ゆっくりはっきりと答えました。",
+   "startSec": 50.677,
+   "endSec": 57.251,
+   "text": "She also asked, \"So, what's your greatest strength?\" and I told her about the photo club I lead at school.",
+   "translationJa": "「あなたの最大の強みは何ですか」とも聞かれ、学校で率いている写真部について話しました。",
    "chunks": [
     {
-     "text": "During the meeting,",
-     "startSec": 49.112,
-     "endSec": 49.832
+     "text": "She also asked,",
+     "startSec": 50.677,
+     "endSec": 51.577
     },
     {
-     "text": "I paid attention to every question",
-     "startSec": 50.132,
-     "endSec": 51.872
+     "text": "\"So, what's your greatest strength?\"",
+     "startSec": 51.817,
+     "endSec": 53.457
     },
     {
-     "text": "and answered slowly and clearly.",
-     "startSec": 51.872,
-     "endSec": 53.432
+     "text": "and I told her about the photo club",
+     "startSec": 53.917,
+     "endSec": 55.477
+    },
+    {
+     "text": "I lead at school.",
+     "startSec": 55.477,
+     "endSec": 56.317
     }
    ],
    "words": [
     {
-     "text": "During",
-     "startSec": 49.112,
-     "endSec": 49.332
+     "text": "She",
+     "startSec": 50.677,
+     "endSec": 50.817
     },
     {
-     "text": "the",
-     "startSec": 49.332,
-     "endSec": 49.512
+     "text": "also",
+     "startSec": 50.817,
+     "endSec": 50.997
     },
     {
-     "text": "meeting,",
-     "startSec": 49.512,
-     "endSec": 49.832
+     "text": "asked,",
+     "startSec": 50.997,
+     "endSec": 51.577
+    },
+    {
+     "text": "\"So,",
+     "startSec": 51.817,
+     "endSec": 52.017
+    },
+    {
+     "text": "what's",
+     "startSec": 52.317,
+     "endSec": 52.557
+    },
+    {
+     "text": "your",
+     "startSec": 52.557,
+     "endSec": 52.657
+    },
+    {
+     "text": "greatest",
+     "startSec": 52.657,
+     "endSec": 52.977
+    },
+    {
+     "text": "strength?\"",
+     "startSec": 52.977,
+     "endSec": 53.457
+    },
+    {
+     "text": "and",
+     "startSec": 53.917,
+     "endSec": 54.037
     },
     {
      "text": "I",
-     "startSec": 50.132,
-     "endSec": 50.232
+     "startSec": 54.037,
+     "endSec": 54.157
     },
     {
-     "text": "paid",
-     "startSec": 50.232,
-     "endSec": 50.432
+     "text": "told",
+     "startSec": 54.157,
+     "endSec": 54.357
     },
     {
-     "text": "attention",
-     "startSec": 50.432,
-     "endSec": 50.812
+     "text": "her",
+     "startSec": 54.357,
+     "endSec": 54.557
     },
     {
-     "text": "to",
-     "startSec": 50.812,
-     "endSec": 51.172
+     "text": "about",
+     "startSec": 54.557,
+     "endSec": 54.777
     },
     {
-     "text": "every",
-     "startSec": 51.172,
-     "endSec": 51.412
+     "text": "the",
+     "startSec": 54.777,
+     "endSec": 54.937
     },
     {
-     "text": "question",
-     "startSec": 51.412,
-     "endSec": 51.872
+     "text": "photo",
+     "startSec": 54.937,
+     "endSec": 55.157
     },
     {
-     "text": "and",
-     "startSec": 51.872,
-     "endSec": 52.132
+     "text": "club",
+     "startSec": 55.157,
+     "endSec": 55.477
     },
     {
-     "text": "answered",
-     "startSec": 52.132,
-     "endSec": 52.452
+     "text": "I",
+     "startSec": 55.477,
+     "endSec": 55.677
     },
     {
-     "text": "slowly",
-     "startSec": 52.452,
-     "endSec": 52.832
+     "text": "lead",
+     "startSec": 55.677,
+     "endSec": 55.897
     },
     {
-     "text": "and",
-     "startSec": 52.832,
-     "endSec": 53.172
+     "text": "at",
+     "startSec": 55.897,
+     "endSec": 56.077
     },
     {
-     "text": "clearly.",
-     "startSec": 53.172,
-     "endSec": 53.432
+     "text": "school.",
+     "startSec": 56.077,
+     "endSec": 56.317
     }
    ],
    "linking": [
     {
-     "span": "attention",
+     "span": "what's your",
      "type": "palatalization",
-     "ipa": "/əˈtɛnʃən/",
-     "noteJa": "attention の /t/ が、その次の i の /j/ と混ざって /ʃ/ になり、「アテンティオン」ではなく「アテンション」のように聞こえます。"
+     "ipa": "/wʌtʃər/",
+     "noteJa": "what's の語尾の /t/ と /s/ が次の your の /j/ と混ざって /tʃ/ になり、「ホワッツ ヨア」ではなく「ワッチャー」のように聞こえます。"
     },
     {
-     "span": "question",
-     "type": "palatalization",
-     "ipa": "/ˈkwɛstʃən/",
-     "noteJa": "question の真ん中の /t/ が、その次の i の /j/ と混ざって /tʃ/ になり、「クエスティオン」ではなく「クエスチョン」のように聞こえます。"
+     "span": "and I",
+     "type": "weak-form",
+     "ipa": "/ən aɪ/",
+     "noteJa": "and が弱形になって /ən/ になり、次の I とつながって、「アンドアイ」ではなく「アナイ」のように聞こえます。"
     }
    ]
   },
   {
    "index": 9,
    "speaker": "narrator",
-   "startSec": 54.94,
-   "endSec": 60.277,
-   "text": "At the end, the manager smiled and said, \"So, would you be able to start next month?\"",
-   "translationJa": "最後にマネージャーは笑って「来月から始められますか」と言ってくれました。",
+   "startSec": 57.751,
+   "endSec": 63.079,
+   "text": "During the meeting, I paid attention to every question and answered slowly and clearly.",
+   "translationJa": "面接中はすべての質問に注意を払い、ゆっくりはっきりと答えました。",
    "chunks": [
     {
-     "text": "At the end,",
-     "startSec": 54.94,
-     "endSec": 55.44
+     "text": "During the meeting,",
+     "startSec": 57.751,
+     "endSec": 58.471
     },
     {
-     "text": "the manager smiled and said,",
-     "startSec": 55.44,
-     "endSec": 57.06
+     "text": "I paid attention to every question",
+     "startSec": 58.771,
+     "endSec": 60.511
     },
     {
-     "text": "\"So, would you be able to start next month?\"",
-     "startSec": 57.4,
-     "endSec": 59.42
+     "text": "and answered slowly and clearly.",
+     "startSec": 60.511,
+     "endSec": 62.071
     }
    ],
    "words": [
     {
-     "text": "At",
-     "startSec": 54.94,
-     "endSec": 55.04
+     "text": "During",
+     "startSec": 57.751,
+     "endSec": 57.971
     },
     {
      "text": "the",
-     "startSec": 55.04,
-     "endSec": 55.16
+     "startSec": 57.971,
+     "endSec": 58.151
     },
     {
-     "text": "end,",
-     "startSec": 55.16,
-     "endSec": 55.44
+     "text": "meeting,",
+     "startSec": 58.151,
+     "endSec": 58.471
     },
     {
-     "text": "the",
-     "startSec": 55.44,
-     "endSec": 55.72
+     "text": "I",
+     "startSec": 58.771,
+     "endSec": 58.871
     },
     {
-     "text": "manager",
-     "startSec": 55.72,
-     "endSec": 56.02
+     "text": "paid",
+     "startSec": 58.871,
+     "endSec": 59.071
     },
     {
-     "text": "smiled",
-     "startSec": 56.02,
-     "endSec": 56.44
-    },
-    {
-     "text": "and",
-     "startSec": 56.44,
-     "endSec": 56.76
-    },
-    {
-     "text": "said,",
-     "startSec": 56.76,
-     "endSec": 57.06
-    },
-    {
-     "text": "\"So,",
-     "startSec": 57.4,
-     "endSec": 57.58
-    },
-    {
-     "text": "would",
-     "startSec": 57.82,
-     "endSec": 57.92
-    },
-    {
-     "text": "you",
-     "startSec": 57.92,
-     "endSec": 58.06
-    },
-    {
-     "text": "be",
-     "startSec": 58.06,
-     "endSec": 58.18
-    },
-    {
-     "text": "able",
-     "startSec": 58.18,
-     "endSec": 58.4
+     "text": "attention",
+     "startSec": 59.071,
+     "endSec": 59.451
     },
     {
      "text": "to",
-     "startSec": 58.4,
-     "endSec": 58.58
+     "startSec": 59.451,
+     "endSec": 59.811
     },
     {
-     "text": "start",
-     "startSec": 58.58,
-     "endSec": 58.8
+     "text": "every",
+     "startSec": 59.811,
+     "endSec": 60.051
     },
     {
-     "text": "next",
-     "startSec": 58.8,
-     "endSec": 59.08
+     "text": "question",
+     "startSec": 60.051,
+     "endSec": 60.511
     },
     {
-     "text": "month?\"",
-     "startSec": 59.08,
-     "endSec": 59.42
+     "text": "and",
+     "startSec": 60.511,
+     "endSec": 60.771
+    },
+    {
+     "text": "answered",
+     "startSec": 60.771,
+     "endSec": 61.091
+    },
+    {
+     "text": "slowly",
+     "startSec": 61.091,
+     "endSec": 61.471
+    },
+    {
+     "text": "and",
+     "startSec": 61.471,
+     "endSec": 61.811
+    },
+    {
+     "text": "clearly.",
+     "startSec": 61.811,
+     "endSec": 62.071
     }
    ],
    "linking": [
     {
-     "span": "would you",
-     "type": "palatalization",
-     "ipa": "/ˈwʊdʒə/",
-     "noteJa": "would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウッジャ」のように聞こえます。"
+     "span": "During the",
+     "type": "weak-form",
+     "ipa": "/ˈdjʊrɪŋ ðə/",
+     "noteJa": "the が弱形の /ðə/ になって During につながり、「デューリング ザ」ではなく「デューリンガ」のように軽く聞こえます。"
     },
     {
-     "span": "At the",
+     "span": "and answered",
      "type": "weak-form",
-     "ipa": "/ət ðə/",
-     "noteJa": "at が弱形になって /ət/ になり、the も /ðə/ になって、「アット ザ」ではなく「アッ ザ」のように軽く聞こえます。"
+     "ipa": "/ən ˈænsərd/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド アンサード」ではなく「アン アンサード」のように軽く聞こえます。"
     }
    ]
   },
   {
    "index": 10,
    "speaker": "narrator",
-   "startSec": 60.777,
-   "endSec": 66.321,
-   "text": "I was so happy that I almost forgot her question and just said, \"Yes, of course.\"",
-   "translationJa": "嬉しくて、彼女の質問を聞き逃しそうになりながら、ただ「はい、もちろんです」と答えました。",
+   "startSec": 63.579,
+   "endSec": 68.941,
+   "text": "I was so happy that I could hardly speak, and I just said, \"Yes, of course.\"",
+   "translationJa": "嬉しくてほとんど言葉が出ず、ただ「はい、もちろんです」と答えました。",
    "chunks": [
     {
      "text": "I was so happy",
-     "startSec": 60.777,
-     "endSec": 61.597
+     "startSec": 63.579,
+     "endSec": 64.379
     },
     {
-     "text": "that I almost forgot her question",
-     "startSec": 61.597,
-     "endSec": 63.197
+     "text": "that I could hardly speak,",
+     "startSec": 64.379,
+     "endSec": 65.559
     },
     {
-     "text": "and just said, \"Yes, of course.\"",
-     "startSec": 63.197,
-     "endSec": 65.257
+     "text": "and I just said, \"Yes, of course.\"",
+     "startSec": 65.559,
+     "endSec": 67.859
     }
    ],
    "words": [
     {
      "text": "I",
-     "startSec": 60.777,
-     "endSec": 60.877
+     "startSec": 63.579,
+     "endSec": 63.679
     },
     {
      "text": "was",
-     "startSec": 60.877,
-     "endSec": 60.997
+     "startSec": 63.679,
+     "endSec": 63.799
     },
     {
      "text": "so",
-     "startSec": 60.997,
-     "endSec": 61.257
+     "startSec": 63.799,
+     "endSec": 64.059
     },
     {
      "text": "happy",
-     "startSec": 61.257,
-     "endSec": 61.597
+     "startSec": 64.059,
+     "endSec": 64.379
     },
     {
      "text": "that",
-     "startSec": 61.597,
-     "endSec": 61.837
+     "startSec": 64.379,
+     "endSec": 64.619
     },
     {
      "text": "I",
-     "startSec": 61.837,
-     "endSec": 61.957
+     "startSec": 64.619,
+     "endSec": 64.739
     },
     {
-     "text": "almost",
-     "startSec": 61.957,
-     "endSec": 62.237
+     "text": "could",
+     "startSec": 64.739,
+     "endSec": 64.879
     },
     {
-     "text": "forgot",
-     "startSec": 62.237,
-     "endSec": 62.597
+     "text": "hardly",
+     "startSec": 64.879,
+     "endSec": 65.119
     },
     {
-     "text": "her",
-     "startSec": 62.597,
-     "endSec": 62.897
-    },
-    {
-     "text": "question",
-     "startSec": 62.897,
-     "endSec": 63.197
+     "text": "speak,",
+     "startSec": 65.119,
+     "endSec": 65.559
     },
     {
      "text": "and",
-     "startSec": 63.197,
-     "endSec": 63.497
+     "startSec": 65.559,
+     "endSec": 65.999
+    },
+    {
+     "text": "I",
+     "startSec": 65.999,
+     "endSec": 66.099
     },
     {
      "text": "just",
-     "startSec": 63.497,
-     "endSec": 63.677
+     "startSec": 66.099,
+     "endSec": 66.279
     },
     {
      "text": "said,",
-     "startSec": 63.677,
-     "endSec": 64.037
+     "startSec": 66.279,
+     "endSec": 66.679
     },
     {
      "text": "\"Yes,",
-     "startSec": 64.337,
-     "endSec": 64.617
+     "startSec": 66.939,
+     "endSec": 67.219
     },
     {
      "text": "of",
-     "startSec": 64.917,
-     "endSec": 65.037
+     "startSec": 67.219,
+     "endSec": 67.639
     },
     {
      "text": "course.\"",
-     "startSec": 65.037,
-     "endSec": 65.257
+     "startSec": 67.639,
+     "endSec": 67.859
     }
    ],
    "linking": [
     {
-     "span": "question",
-     "type": "palatalization",
-     "ipa": "/ˈkwɛstʃən/",
-     "noteJa": "question の真ん中の /t/ が、その次の i の /j/ と混ざって /tʃ/ になり、「クエスティオン」ではなく「クエスチョン」のように聞こえます。"
+     "span": "that I",
+     "type": "weak-form",
+     "ipa": "/ðət aɪ/",
+     "noteJa": "that が接続詞として弱形の /ðət/ になり、「ザット アイ」ではなく「ザッタイ」のように軽く聞こえます。"
+    },
+    {
+     "span": "and I",
+     "type": "weak-form",
+     "ipa": "/ən aɪ/",
+     "noteJa": "and が弱形になって /ən/ になり、次の I とつながって、「アンドアイ」ではなく「アナイ」のように聞こえます。"
     }
    ]
   },
   {
    "index": 11,
    "speaker": "narrator",
-   "startSec": 66.821,
-   "endSec": 73.222,
+   "startSec": 69.441,
+   "endSec": 75.842,
    "text": "I learned that a good interview is a conversation, and careful preparation eventually gives you confidence.",
    "translationJa": "良い面接とは会話なのだということ、そして丁寧な準備が最終的に自信を与えてくれるのだということを学びました。",
    "chunks": [
     {
      "text": "I learned that a good interview is a conversation,",
-     "startSec": 66.821,
-     "endSec": 69.061
+     "startSec": 69.441,
+     "endSec": 71.681
     },
     {
      "text": "and careful preparation",
-     "startSec": 69.481,
-     "endSec": 70.441
+     "startSec": 72.101,
+     "endSec": 73.061
     },
     {
      "text": "eventually gives you confidence.",
-     "startSec": 70.441,
-     "endSec": 72.141
+     "startSec": 73.061,
+     "endSec": 74.761
     }
    ],
    "words": [
     {
      "text": "I",
-     "startSec": 66.821,
-     "endSec": 66.901
+     "startSec": 69.441,
+     "endSec": 69.521
     },
     {
      "text": "learned",
-     "startSec": 66.901,
-     "endSec": 67.181
+     "startSec": 69.521,
+     "endSec": 69.801
     },
     {
      "text": "that",
-     "startSec": 67.181,
-     "endSec": 67.381
+     "startSec": 69.801,
+     "endSec": 70.001
     },
     {
      "text": "a",
-     "startSec": 67.381,
-     "endSec": 67.501
+     "startSec": 70.001,
+     "endSec": 70.121
     },
     {
      "text": "good",
-     "startSec": 67.501,
-     "endSec": 67.681
+     "startSec": 70.121,
+     "endSec": 70.301
     },
     {
      "text": "interview",
-     "startSec": 67.681,
-     "endSec": 68.001
+     "startSec": 70.301,
+     "endSec": 70.621
     },
     {
      "text": "is",
-     "startSec": 68.001,
-     "endSec": 68.301
+     "startSec": 70.621,
+     "endSec": 70.921
     },
     {
      "text": "a",
-     "startSec": 68.301,
-     "endSec": 68.401
-    },
-    {
-     "text": "conversation,",
-     "startSec": 68.401,
-     "endSec": 69.061
-    },
-    {
-     "text": "and",
-     "startSec": 69.481,
-     "endSec": 69.601
-    },
-    {
-     "text": "careful",
-     "startSec": 69.601,
-     "endSec": 69.901
-    },
-    {
-     "text": "preparation",
-     "startSec": 69.901,
-     "endSec": 70.441
-    },
-    {
-     "text": "eventually",
-     "startSec": 70.441,
+     "startSec": 70.921,
      "endSec": 71.021
     },
     {
-     "text": "gives",
+     "text": "conversation,",
      "startSec": 71.021,
-     "endSec": 71.581
+     "endSec": 71.681
+    },
+    {
+     "text": "and",
+     "startSec": 72.101,
+     "endSec": 72.221
+    },
+    {
+     "text": "careful",
+     "startSec": 72.221,
+     "endSec": 72.521
+    },
+    {
+     "text": "preparation",
+     "startSec": 72.521,
+     "endSec": 73.061
+    },
+    {
+     "text": "eventually",
+     "startSec": 73.061,
+     "endSec": 73.641
+    },
+    {
+     "text": "gives",
+     "startSec": 73.641,
+     "endSec": 74.201
     },
     {
      "text": "you",
-     "startSec": 71.581,
-     "endSec": 71.761
+     "startSec": 74.201,
+     "endSec": 74.381
     },
     {
      "text": "confidence.",
-     "startSec": 71.761,
-     "endSec": 72.141
+     "startSec": 74.381,
+     "endSec": 74.761
     }
    ],
    "linking": [
     {
-     "span": "eventually gives",
+     "span": "eventually",
      "type": "palatalization",
      "ipa": "/ɪˈvɛntʃuəli/",
      "noteJa": "eventually の /t/ が、その次の u の /j/ と混ざって /tʃ/ になり、「イヴェントゥアリー」ではなく「イヴェンチュアリー」のように聞こえます。"

@@ -6,7 +6,7 @@
  "level": "beginner",
  "category": "family-visit",
  "audio": "audio.m4a",
- "durationSec": 72.189,
+ "durationSec": 72.216,
  "speakerNames": {
   "narrator": "Narrator"
  },
@@ -17,7 +17,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-16T06:59:48Z",
+ "generatedAtUtc": "2026-12-16T07:16:20Z",
  "sentences": [
   {
    "index": 0,
@@ -144,19 +144,24 @@
    "index": 1,
    "speaker": "narrator",
    "startSec": 5.861,
-   "endSec": 10.825,
-   "text": "The trip was long but I was excited because I had not seen them for two months.",
+   "endSec": 10.715,
+   "text": "The trip was long, but I was excited because I hadn't seen them for two months.",
    "translationJa": "道のりは長かったですが、2 か月ぶりに会えるのでワクワクしていました。",
    "chunks": [
     {
-     "text": "The trip was long but I was excited",
+     "text": "The trip was long,",
      "startSec": 5.861,
-     "endSec": 7.681
+     "endSec": 6.821
     },
     {
-     "text": "because I had not seen them for two months.",
-     "startSec": 7.681,
-     "endSec": 9.841
+     "text": "but I was excited",
+     "startSec": 7.101,
+     "endSec": 7.781
+    },
+    {
+     "text": "because I hadn't seen them for two months.",
+     "startSec": 7.781,
+     "endSec": 9.721
     }
    ],
    "words": [
@@ -168,218 +173,213 @@
     {
      "text": "trip",
      "startSec": 5.941,
-     "endSec": 6.181
+     "endSec": 6.161
     },
     {
      "text": "was",
-     "startSec": 6.181,
+     "startSec": 6.161,
      "endSec": 6.421
     },
     {
-     "text": "long",
+     "text": "long,",
      "startSec": 6.421,
-     "endSec": 6.761
+     "endSec": 6.821
     },
     {
      "text": "but",
-     "startSec": 6.761,
-     "endSec": 7.101
+     "startSec": 7.101,
+     "endSec": 7.181
     },
     {
      "text": "I",
-     "startSec": 7.101,
-     "endSec": 7.221
+     "startSec": 7.181,
+     "endSec": 7.301
     },
     {
      "text": "was",
-     "startSec": 7.221,
-     "endSec": 7.341
+     "startSec": 7.301,
+     "endSec": 7.441
     },
     {
      "text": "excited",
-     "startSec": 7.341,
-     "endSec": 7.681
+     "startSec": 7.441,
+     "endSec": 7.781
     },
     {
      "text": "because",
-     "startSec": 7.681,
-     "endSec": 8.181
+     "startSec": 7.781,
+     "endSec": 8.221
     },
     {
      "text": "I",
-     "startSec": 8.181,
-     "endSec": 8.341
+     "startSec": 8.221,
+     "endSec": 8.381
     },
     {
-     "text": "had",
-     "startSec": 8.341,
-     "endSec": 8.501
-    },
-    {
-     "text": "not",
-     "startSec": 8.501,
+     "text": "hadn't",
+     "startSec": 8.381,
      "endSec": 8.701
     },
     {
      "text": "seen",
      "startSec": 8.701,
-     "endSec": 9.001
+     "endSec": 8.881
     },
     {
      "text": "them",
-     "startSec": 9.001,
-     "endSec": 9.181
+     "startSec": 8.881,
+     "endSec": 9.081
     },
     {
      "text": "for",
-     "startSec": 9.181,
-     "endSec": 9.381
+     "startSec": 9.081,
+     "endSec": 9.281
     },
     {
      "text": "two",
-     "startSec": 9.381,
-     "endSec": 9.561
+     "startSec": 9.281,
+     "endSec": 9.461
     },
     {
      "text": "months.",
-     "startSec": 9.561,
-     "endSec": 9.841
+     "startSec": 9.461,
+     "endSec": 9.721
     }
    ],
    "linking": [
     {
-     "span": "was long",
+     "span": "trip was",
      "type": "weak-form",
-     "ipa": "/wəz lɔŋ/",
-     "noteJa": "was が弱形になって /wəz/ になり、「ワズ ロング」ではなく「ワズロング」のように軽く聞こえます。"
+     "ipa": "/trɪp wəz/",
+     "noteJa": "was が弱形になって /wəz/ になり、「トリップ ワズ」ではなく「トリップ ウズ」のように軽く聞こえます。"
     },
     {
      "span": "but I",
      "type": "weak-form",
      "ipa": "/bət aɪ/",
-     "noteJa": "but が弱形になって /bət/ になり、次の I とつながって、「バット アイ」ではなく「バライ」のように聞こえます。"
+     "noteJa": "but が弱形になって /bət/ になり、次の I とつながって、「バット アイ」ではなく「バッタイ」のように軽く聞こえます。"
     }
    ]
   },
   {
    "index": 2,
    "speaker": "narrator",
-   "startSec": 11.325,
-   "endSec": 17.064,
+   "startSec": 11.215,
+   "endSec": 16.955,
    "text": "My grandfather was waiting at the bus stop, and he gave us a big smile and a warm hug.",
    "translationJa": "祖父がバス停で待っていてくれて、にっこり笑って温かい抱擁をしてくれました。",
    "chunks": [
     {
      "text": "My grandfather was waiting at the bus stop,",
-     "startSec": 11.325,
-     "endSec": 13.425
+     "startSec": 11.215,
+     "endSec": 13.315
     },
     {
      "text": "and he gave us a big smile",
-     "startSec": 13.805,
-     "endSec": 15.165
+     "startSec": 13.695,
+     "endSec": 15.055
     },
     {
      "text": "and a warm hug.",
-     "startSec": 15.165,
-     "endSec": 16.225
+     "startSec": 15.055,
+     "endSec": 16.115
     }
    ],
    "words": [
     {
      "text": "My",
-     "startSec": 11.325,
-     "endSec": 11.445
+     "startSec": 11.215,
+     "endSec": 11.335
     },
     {
      "text": "grandfather",
-     "startSec": 11.445,
-     "endSec": 11.905
+     "startSec": 11.335,
+     "endSec": 11.795
     },
     {
      "text": "was",
-     "startSec": 11.905,
-     "endSec": 12.245
+     "startSec": 11.795,
+     "endSec": 12.135
     },
     {
      "text": "waiting",
-     "startSec": 12.245,
-     "endSec": 12.545
+     "startSec": 12.135,
+     "endSec": 12.435
     },
     {
      "text": "at",
-     "startSec": 12.545,
-     "endSec": 12.765
+     "startSec": 12.435,
+     "endSec": 12.655
     },
     {
      "text": "the",
-     "startSec": 12.765,
-     "endSec": 12.865
+     "startSec": 12.655,
+     "endSec": 12.755
     },
     {
      "text": "bus",
-     "startSec": 12.865,
-     "endSec": 13.045
+     "startSec": 12.755,
+     "endSec": 12.935
     },
     {
      "text": "stop,",
-     "startSec": 13.045,
-     "endSec": 13.425
+     "startSec": 12.935,
+     "endSec": 13.315
     },
     {
      "text": "and",
-     "startSec": 13.805,
-     "endSec": 13.925
+     "startSec": 13.695,
+     "endSec": 13.815
     },
     {
      "text": "he",
-     "startSec": 13.925,
-     "endSec": 14.045
+     "startSec": 13.815,
+     "endSec": 13.935
     },
     {
      "text": "gave",
-     "startSec": 14.045,
-     "endSec": 14.225
+     "startSec": 13.935,
+     "endSec": 14.115
     },
     {
      "text": "us",
-     "startSec": 14.225,
-     "endSec": 14.465
+     "startSec": 14.115,
+     "endSec": 14.355
     },
     {
      "text": "a",
-     "startSec": 14.465,
-     "endSec": 14.585
+     "startSec": 14.355,
+     "endSec": 14.475
     },
     {
      "text": "big",
-     "startSec": 14.585,
-     "endSec": 14.805
+     "startSec": 14.475,
+     "endSec": 14.695
     },
     {
      "text": "smile",
-     "startSec": 14.805,
-     "endSec": 15.165
+     "startSec": 14.695,
+     "endSec": 15.055
     },
     {
      "text": "and",
-     "startSec": 15.165,
-     "endSec": 15.545
+     "startSec": 15.055,
+     "endSec": 15.435
     },
     {
      "text": "a",
-     "startSec": 15.545,
-     "endSec": 15.665
+     "startSec": 15.435,
+     "endSec": 15.555
     },
     {
      "text": "warm",
-     "startSec": 15.665,
-     "endSec": 15.865
+     "startSec": 15.555,
+     "endSec": 15.755
     },
     {
      "text": "hug.",
-     "startSec": 15.865,
-     "endSec": 16.225
+     "startSec": 15.755,
+     "endSec": 16.115
     }
    ],
    "linking": [
@@ -400,97 +400,97 @@
   {
    "index": 3,
    "speaker": "narrator",
-   "startSec": 17.564,
-   "endSec": 22.536,
+   "startSec": 17.455,
+   "endSec": 22.426,
    "text": "At the house, my grandmother made some sandwiches for us and asked about school.",
    "translationJa": "家では祖母がサンドイッチを作ってくれて、学校のことを聞いてきました。",
    "chunks": [
     {
      "text": "At the house,",
-     "startSec": 17.564,
-     "endSec": 18.104
+     "startSec": 17.455,
+     "endSec": 17.995
     },
     {
      "text": "my grandmother made some sandwiches for us",
-     "startSec": 18.404,
-     "endSec": 20.504
+     "startSec": 18.295,
+     "endSec": 20.395
     },
     {
      "text": "and asked about school.",
-     "startSec": 20.504,
-     "endSec": 21.604
+     "startSec": 20.395,
+     "endSec": 21.495
     }
    ],
    "words": [
     {
      "text": "At",
-     "startSec": 17.564,
-     "endSec": 17.644
+     "startSec": 17.455,
+     "endSec": 17.535
     },
     {
      "text": "the",
-     "startSec": 17.644,
-     "endSec": 17.764
+     "startSec": 17.535,
+     "endSec": 17.655
     },
     {
      "text": "house,",
-     "startSec": 17.764,
-     "endSec": 18.104
+     "startSec": 17.655,
+     "endSec": 17.995
     },
     {
      "text": "my",
-     "startSec": 18.404,
-     "endSec": 18.544
+     "startSec": 18.295,
+     "endSec": 18.435
     },
     {
      "text": "grandmother",
-     "startSec": 18.544,
-     "endSec": 18.944
+     "startSec": 18.435,
+     "endSec": 18.835
     },
     {
      "text": "made",
-     "startSec": 18.944,
-     "endSec": 19.324
+     "startSec": 18.835,
+     "endSec": 19.215
     },
     {
      "text": "some",
-     "startSec": 19.324,
-     "endSec": 19.544
+     "startSec": 19.215,
+     "endSec": 19.435
     },
     {
      "text": "sandwiches",
-     "startSec": 19.544,
-     "endSec": 19.944
+     "startSec": 19.435,
+     "endSec": 19.835
     },
     {
      "text": "for",
-     "startSec": 19.944,
-     "endSec": 20.344
+     "startSec": 19.835,
+     "endSec": 20.235
     },
     {
      "text": "us",
-     "startSec": 20.344,
-     "endSec": 20.504
+     "startSec": 20.235,
+     "endSec": 20.395
     },
     {
      "text": "and",
-     "startSec": 20.504,
-     "endSec": 20.724
+     "startSec": 20.395,
+     "endSec": 20.615
     },
     {
      "text": "asked",
-     "startSec": 20.724,
-     "endSec": 20.944
+     "startSec": 20.615,
+     "endSec": 20.835
     },
     {
      "text": "about",
-     "startSec": 20.944,
-     "endSec": 21.264
+     "startSec": 20.835,
+     "endSec": 21.155
     },
     {
      "text": "school.",
-     "startSec": 21.264,
-     "endSec": 21.604
+     "startSec": 21.155,
+     "endSec": 21.495
     }
    ],
    "linking": [
@@ -511,122 +511,122 @@
   {
    "index": 4,
    "speaker": "narrator",
-   "startSec": 23.036,
-   "endSec": 28.892,
+   "startSec": 22.926,
+   "endSec": 28.782,
    "text": "After lunch, my grandfather took me to the garden and showed me some tomatoes that were still green.",
    "translationJa": "昼食のあと、祖父は私を庭へ連れて行き、まだ青いトマトを見せてくれました。",
    "chunks": [
     {
      "text": "After lunch,",
-     "startSec": 23.036,
-     "endSec": 23.616
+     "startSec": 22.926,
+     "endSec": 23.506
     },
     {
      "text": "my grandfather took me to the garden",
-     "startSec": 23.856,
-     "endSec": 25.456
+     "startSec": 23.746,
+     "endSec": 25.346
     },
     {
      "text": "and showed me some tomatoes",
-     "startSec": 25.456,
-     "endSec": 26.836
+     "startSec": 25.346,
+     "endSec": 26.726
     },
     {
      "text": "that were still green.",
-     "startSec": 26.836,
-     "endSec": 27.976
+     "startSec": 26.726,
+     "endSec": 27.866
     }
    ],
    "words": [
     {
      "text": "After",
-     "startSec": 23.036,
-     "endSec": 23.296
+     "startSec": 22.926,
+     "endSec": 23.186
     },
     {
      "text": "lunch,",
-     "startSec": 23.296,
-     "endSec": 23.616
+     "startSec": 23.186,
+     "endSec": 23.506
     },
     {
      "text": "my",
-     "startSec": 23.856,
-     "endSec": 23.976
+     "startSec": 23.746,
+     "endSec": 23.866
     },
     {
      "text": "grandfather",
-     "startSec": 23.976,
-     "endSec": 24.396
+     "startSec": 23.866,
+     "endSec": 24.286
     },
     {
      "text": "took",
-     "startSec": 24.396,
-     "endSec": 24.776
+     "startSec": 24.286,
+     "endSec": 24.666
     },
     {
      "text": "me",
-     "startSec": 24.776,
-     "endSec": 24.996
+     "startSec": 24.666,
+     "endSec": 24.886
     },
     {
      "text": "to",
-     "startSec": 24.996,
-     "endSec": 25.116
+     "startSec": 24.886,
+     "endSec": 25.006
     },
     {
      "text": "the",
-     "startSec": 25.116,
-     "endSec": 25.216
+     "startSec": 25.006,
+     "endSec": 25.106
     },
     {
      "text": "garden",
-     "startSec": 25.216,
-     "endSec": 25.456
+     "startSec": 25.106,
+     "endSec": 25.346
     },
     {
      "text": "and",
-     "startSec": 25.456,
-     "endSec": 25.836
+     "startSec": 25.346,
+     "endSec": 25.726
     },
     {
      "text": "showed",
-     "startSec": 25.836,
-     "endSec": 26.076
+     "startSec": 25.726,
+     "endSec": 25.966
     },
     {
      "text": "me",
-     "startSec": 26.076,
-     "endSec": 26.296
+     "startSec": 25.966,
+     "endSec": 26.186
     },
     {
      "text": "some",
-     "startSec": 26.296,
-     "endSec": 26.536
+     "startSec": 26.186,
+     "endSec": 26.426
     },
     {
      "text": "tomatoes",
-     "startSec": 26.536,
-     "endSec": 26.836
+     "startSec": 26.426,
+     "endSec": 26.726
     },
     {
      "text": "that",
-     "startSec": 26.836,
-     "endSec": 27.256
+     "startSec": 26.726,
+     "endSec": 27.146
     },
     {
      "text": "were",
-     "startSec": 27.256,
-     "endSec": 27.396
+     "startSec": 27.146,
+     "endSec": 27.286
     },
     {
      "text": "still",
-     "startSec": 27.396,
-     "endSec": 27.636
+     "startSec": 27.286,
+     "endSec": 27.526
     },
     {
      "text": "green.",
-     "startSec": 27.636,
-     "endSec": 27.976
+     "startSec": 27.526,
+     "endSec": 27.866
     }
    ],
    "linking": [
@@ -647,117 +647,117 @@
   {
    "index": 5,
    "speaker": "narrator",
-   "startSec": 29.392,
-   "endSec": 34.056,
+   "startSec": 29.282,
+   "endSec": 33.947,
    "text": "He said, \"You can pick them when they are red, and that will be in a few weeks.\"",
    "translationJa": "祖父は「赤くなったら摘んでいいよ。あと数週間だね」と言いました。",
    "chunks": [
     {
      "text": "He said,",
-     "startSec": 29.392,
-     "endSec": 29.812
+     "startSec": 29.282,
+     "endSec": 29.702
     },
     {
      "text": "\"You can pick them when they are red,",
-     "startSec": 30.012,
-     "endSec": 31.472
+     "startSec": 29.902,
+     "endSec": 31.362
     },
     {
      "text": "and that will be in a few weeks.\"",
-     "startSec": 31.772,
-     "endSec": 33.052
+     "startSec": 31.662,
+     "endSec": 32.942
     }
    ],
    "words": [
     {
      "text": "He",
-     "startSec": 29.392,
-     "endSec": 29.512
+     "startSec": 29.282,
+     "endSec": 29.402
     },
     {
      "text": "said,",
-     "startSec": 29.512,
-     "endSec": 29.812
+     "startSec": 29.402,
+     "endSec": 29.702
     },
     {
      "text": "\"You",
-     "startSec": 30.012,
-     "endSec": 30.132
+     "startSec": 29.902,
+     "endSec": 30.022
     },
     {
      "text": "can",
-     "startSec": 30.132,
-     "endSec": 30.272
+     "startSec": 30.022,
+     "endSec": 30.162
     },
     {
      "text": "pick",
-     "startSec": 30.272,
-     "endSec": 30.472
+     "startSec": 30.162,
+     "endSec": 30.362
     },
     {
      "text": "them",
-     "startSec": 30.472,
-     "endSec": 30.712
+     "startSec": 30.362,
+     "endSec": 30.602
     },
     {
      "text": "when",
-     "startSec": 30.712,
-     "endSec": 30.912
+     "startSec": 30.602,
+     "endSec": 30.802
     },
     {
      "text": "they",
-     "startSec": 30.912,
-     "endSec": 31.092
+     "startSec": 30.802,
+     "endSec": 30.982
     },
     {
      "text": "are",
-     "startSec": 31.092,
-     "endSec": 31.192
+     "startSec": 30.982,
+     "endSec": 31.082
     },
     {
      "text": "red,",
-     "startSec": 31.192,
-     "endSec": 31.472
+     "startSec": 31.082,
+     "endSec": 31.362
     },
     {
      "text": "and",
-     "startSec": 31.772,
-     "endSec": 31.892
+     "startSec": 31.662,
+     "endSec": 31.782
     },
     {
      "text": "that",
-     "startSec": 31.892,
-     "endSec": 32.032
+     "startSec": 31.782,
+     "endSec": 31.922
     },
     {
      "text": "will",
-     "startSec": 32.032,
-     "endSec": 32.192
+     "startSec": 31.922,
+     "endSec": 32.082
     },
     {
      "text": "be",
-     "startSec": 32.192,
-     "endSec": 32.372
+     "startSec": 32.082,
+     "endSec": 32.262
     },
     {
      "text": "in",
-     "startSec": 32.372,
-     "endSec": 32.532
+     "startSec": 32.262,
+     "endSec": 32.422
     },
     {
      "text": "a",
-     "startSec": 32.532,
-     "endSec": 32.612
+     "startSec": 32.422,
+     "endSec": 32.502
     },
     {
      "text": "few",
-     "startSec": 32.612,
-     "endSec": 32.792
+     "startSec": 32.502,
+     "endSec": 32.682
     },
     {
      "text": "weeks.\"",
-     "startSec": 32.792,
-     "endSec": 33.052
+     "startSec": 32.682,
+     "endSec": 32.942
     }
    ],
    "linking": [
@@ -770,120 +770,125 @@
     {
      "span": "and that",
      "type": "weak-form",
-     "ipa": "/ən ðət/",
-     "noteJa": "and が弱形になって /ən/、that も接続詞として /ðət/ になって、「アンド ザット」ではなく「アン ザッ」のように軽く聞こえます。"
+     "ipa": "/ən ðæt/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド ザット」ではなく「アン ザット」のように軽く聞こえます (that は「それが」を指す代名詞なので /ðæt/ のままはっきり聞こえます)。"
     }
    ]
   },
   {
    "index": 6,
    "speaker": "narrator",
-   "startSec": 34.556,
-   "endSec": 40.259,
-   "text": "I was surprised because they looked like small oranges, but he told me they were still growing.",
-   "translationJa": "小さいオレンジみたいでびっくりしましたが、祖父はまだ育っている最中だと言いました。",
+   "startSec": 34.447,
+   "endSec": 40.307,
+   "text": "I was surprised because they looked like small green balls, but he told me they were still growing.",
+   "translationJa": "小さな緑のボールみたいでびっくりしましたが、祖父はまだ育っている最中だと言いました。",
    "chunks": [
     {
      "text": "I was surprised",
-     "startSec": 34.556,
-     "endSec": 35.256
+     "startSec": 34.447,
+     "endSec": 35.147
     },
     {
-     "text": "because they looked like small oranges,",
-     "startSec": 35.256,
-     "endSec": 37.236
+     "text": "because they looked like small green balls,",
+     "startSec": 35.147,
+     "endSec": 37.267
     },
     {
      "text": "but he told me they were still growing.",
-     "startSec": 37.696,
-     "endSec": 39.356
+     "startSec": 37.707,
+     "endSec": 39.387
     }
    ],
    "words": [
     {
      "text": "I",
-     "startSec": 34.556,
-     "endSec": 34.656
+     "startSec": 34.447,
+     "endSec": 34.527
     },
     {
      "text": "was",
-     "startSec": 34.656,
-     "endSec": 34.796
+     "startSec": 34.527,
+     "endSec": 34.687
     },
     {
      "text": "surprised",
-     "startSec": 34.796,
-     "endSec": 35.256
+     "startSec": 34.687,
+     "endSec": 35.147
     },
     {
      "text": "because",
-     "startSec": 35.256,
-     "endSec": 35.796
+     "startSec": 35.147,
+     "endSec": 35.667
     },
     {
      "text": "they",
-     "startSec": 35.796,
-     "endSec": 36.036
+     "startSec": 35.667,
+     "endSec": 35.907
     },
     {
      "text": "looked",
-     "startSec": 36.036,
-     "endSec": 36.236
+     "startSec": 35.907,
+     "endSec": 36.127
     },
     {
      "text": "like",
-     "startSec": 36.236,
-     "endSec": 36.476
+     "startSec": 36.127,
+     "endSec": 36.347
     },
     {
      "text": "small",
-     "startSec": 36.476,
-     "endSec": 36.736
+     "startSec": 36.347,
+     "endSec": 36.607
     },
     {
-     "text": "oranges,",
-     "startSec": 36.736,
-     "endSec": 37.236
+     "text": "green",
+     "startSec": 36.607,
+     "endSec": 36.907
+    },
+    {
+     "text": "balls,",
+     "startSec": 36.907,
+     "endSec": 37.267
     },
     {
      "text": "but",
-     "startSec": 37.696,
-     "endSec": 37.816
+     "startSec": 37.707,
+     "endSec": 37.867
     },
     {
      "text": "he",
-     "startSec": 37.816,
-     "endSec": 37.916
+     "startSec": 37.867,
+     "endSec": 37.987
     },
     {
      "text": "told",
-     "startSec": 37.916,
-     "endSec": 38.116
+     "startSec": 37.987,
+     "endSec": 38.167
     },
     {
      "text": "me",
-     "startSec": 38.116,
-     "endSec": 38.396
+     "startSec": 38.167,
+     "endSec": 38.447
     },
     {
      "text": "they",
-     "startSec": 38.396,
-     "endSec": 38.556
+     "startSec": 38.447,
+     "endSec": 38.607
     },
     {
      "text": "were",
-     "startSec": 38.556,
-     "endSec": 38.696
+     "startSec": 38.607,
+     "endSec": 38.747
     },
     {
      "text": "still",
-     "startSec": 38.696,
-     "endSec": 38.936
+     "startSec": 38.747,
+     "endSec": 38.987
     },
     {
      "text": "growing.",
-     "startSec": 38.936,
-     "endSec": 39.356
+     "startSec": 38.987,
+     "endSec": 39.387
     }
    ],
    "linking": [
@@ -891,7 +896,7 @@
      "span": "was surprised",
      "type": "weak-form",
      "ipa": "/wəz sərˈpraɪzd/",
-     "noteJa": "was が弱形になって /wəz/ になり、「ワズ サプライズド」ではなく「ワズサプライズド」のように軽く聞こえます。"
+     "noteJa": "was が弱形になって /wəz/ になり、「ワズ サプライズド」ではなく「ウズサプライズド」のように軽く聞こえます。"
     },
     {
      "span": "but he",
@@ -904,122 +909,122 @@
   {
    "index": 7,
    "speaker": "narrator",
-   "startSec": 40.759,
-   "endSec": 46.374,
+   "startSec": 40.807,
+   "endSec": 46.422,
    "text": "In the evening, we all sat in the kitchen and listened to some old stories from my grandfather.",
    "translationJa": "夕方はみんなで台所に座り、祖父の昔話を聞きました。",
    "chunks": [
     {
      "text": "In the evening,",
-     "startSec": 40.759,
-     "endSec": 41.319
+     "startSec": 40.807,
+     "endSec": 41.367
     },
     {
      "text": "we all sat in the kitchen",
-     "startSec": 41.319,
-     "endSec": 42.739
+     "startSec": 41.367,
+     "endSec": 42.787
     },
     {
      "text": "and listened to some old stories",
-     "startSec": 42.739,
-     "endSec": 44.399
+     "startSec": 42.787,
+     "endSec": 44.447
     },
     {
      "text": "from my grandfather.",
-     "startSec": 44.399,
-     "endSec": 45.339
+     "startSec": 44.447,
+     "endSec": 45.387
     }
    ],
    "words": [
     {
      "text": "In",
-     "startSec": 40.759,
-     "endSec": 40.859
+     "startSec": 40.807,
+     "endSec": 40.907
     },
     {
      "text": "the",
-     "startSec": 40.859,
-     "endSec": 40.979
+     "startSec": 40.907,
+     "endSec": 41.027
     },
     {
      "text": "evening,",
-     "startSec": 40.979,
-     "endSec": 41.319
+     "startSec": 41.027,
+     "endSec": 41.367
     },
     {
      "text": "we",
-     "startSec": 41.319,
-     "endSec": 41.699
+     "startSec": 41.367,
+     "endSec": 41.747
     },
     {
      "text": "all",
-     "startSec": 41.699,
-     "endSec": 41.879
+     "startSec": 41.747,
+     "endSec": 41.927
     },
     {
      "text": "sat",
-     "startSec": 41.879,
-     "endSec": 42.199
+     "startSec": 41.927,
+     "endSec": 42.247
     },
     {
      "text": "in",
-     "startSec": 42.199,
-     "endSec": 42.399
+     "startSec": 42.247,
+     "endSec": 42.447
     },
     {
      "text": "the",
-     "startSec": 42.399,
-     "endSec": 42.499
+     "startSec": 42.447,
+     "endSec": 42.547
     },
     {
      "text": "kitchen",
-     "startSec": 42.499,
-     "endSec": 42.739
+     "startSec": 42.547,
+     "endSec": 42.787
     },
     {
      "text": "and",
-     "startSec": 42.739,
-     "endSec": 43.099
+     "startSec": 42.787,
+     "endSec": 43.147
     },
     {
      "text": "listened",
-     "startSec": 43.099,
-     "endSec": 43.359
+     "startSec": 43.147,
+     "endSec": 43.407
     },
     {
      "text": "to",
-     "startSec": 43.359,
-     "endSec": 43.659
+     "startSec": 43.407,
+     "endSec": 43.707
     },
     {
      "text": "some",
-     "startSec": 43.659,
-     "endSec": 43.879
+     "startSec": 43.707,
+     "endSec": 43.927
     },
     {
      "text": "old",
-     "startSec": 43.879,
-     "endSec": 44.059
+     "startSec": 43.927,
+     "endSec": 44.107
     },
     {
      "text": "stories",
-     "startSec": 44.059,
-     "endSec": 44.399
+     "startSec": 44.107,
+     "endSec": 44.447
     },
     {
      "text": "from",
-     "startSec": 44.399,
-     "endSec": 44.739
+     "startSec": 44.447,
+     "endSec": 44.787
     },
     {
      "text": "my",
-     "startSec": 44.739,
-     "endSec": 44.899
+     "startSec": 44.787,
+     "endSec": 44.947
     },
     {
      "text": "grandfather.",
-     "startSec": 44.899,
-     "endSec": 45.339
+     "startSec": 44.947,
+     "endSec": 45.387
     }
    ],
    "linking": [
@@ -1040,122 +1045,122 @@
   {
    "index": 8,
    "speaker": "narrator",
-   "startSec": 46.874,
-   "endSec": 52.85,
-   "text": "My grandmother said that there was no TV when she was young, and we talked for hours after dinner.",
-   "translationJa": "祖母は、若い頃はテレビがなくて、夕食のあと何時間もおしゃべりしていたと言いました。",
+   "startSec": 46.922,
+   "endSec": 52.876,
+   "text": "My grandmother said that there was no TV when she was young, and they talked for hours after dinner.",
+   "translationJa": "祖母は、若い頃はテレビがなくて、夕食のあとは何時間もおしゃべりしていたと言いました。",
    "chunks": [
     {
      "text": "My grandmother said",
-     "startSec": 46.874,
-     "endSec": 47.854
+     "startSec": 46.922,
+     "endSec": 47.902
     },
     {
      "text": "that there was no TV when she was young,",
-     "startSec": 47.854,
-     "endSec": 49.954
+     "startSec": 47.902,
+     "endSec": 50.002
     },
     {
-     "text": "and we talked for hours after dinner.",
-     "startSec": 50.314,
-     "endSec": 51.954
+     "text": "and they talked for hours after dinner.",
+     "startSec": 50.362,
+     "endSec": 51.982
     }
    ],
    "words": [
     {
      "text": "My",
-     "startSec": 46.874,
-     "endSec": 46.994
+     "startSec": 46.922,
+     "endSec": 47.042
     },
     {
      "text": "grandmother",
-     "startSec": 46.994,
-     "endSec": 47.414
+     "startSec": 47.042,
+     "endSec": 47.462
     },
     {
      "text": "said",
-     "startSec": 47.414,
-     "endSec": 47.854
+     "startSec": 47.462,
+     "endSec": 47.902
     },
     {
      "text": "that",
-     "startSec": 47.854,
-     "endSec": 48.094
+     "startSec": 47.902,
+     "endSec": 48.142
     },
     {
      "text": "there",
-     "startSec": 48.094,
-     "endSec": 48.254
+     "startSec": 48.142,
+     "endSec": 48.302
     },
     {
      "text": "was",
-     "startSec": 48.254,
-     "endSec": 48.394
+     "startSec": 48.302,
+     "endSec": 48.442
     },
     {
      "text": "no",
-     "startSec": 48.394,
-     "endSec": 48.634
+     "startSec": 48.442,
+     "endSec": 48.682
     },
     {
      "text": "TV",
-     "startSec": 48.634,
-     "endSec": 48.914
+     "startSec": 48.682,
+     "endSec": 48.962
     },
     {
      "text": "when",
-     "startSec": 48.914,
-     "endSec": 49.334
+     "startSec": 48.962,
+     "endSec": 49.382
     },
     {
      "text": "she",
-     "startSec": 49.334,
-     "endSec": 49.494
+     "startSec": 49.382,
+     "endSec": 49.542
     },
     {
      "text": "was",
-     "startSec": 49.494,
-     "endSec": 49.634
+     "startSec": 49.542,
+     "endSec": 49.682
     },
     {
      "text": "young,",
-     "startSec": 49.634,
-     "endSec": 49.954
+     "startSec": 49.682,
+     "endSec": 50.002
     },
     {
      "text": "and",
-     "startSec": 50.314,
-     "endSec": 50.434
+     "startSec": 50.362,
+     "endSec": 50.462
     },
     {
-     "text": "we",
-     "startSec": 50.434,
-     "endSec": 50.554
+     "text": "they",
+     "startSec": 50.462,
+     "endSec": 50.582
     },
     {
      "text": "talked",
-     "startSec": 50.554,
-     "endSec": 50.774
+     "startSec": 50.582,
+     "endSec": 50.802
     },
     {
      "text": "for",
-     "startSec": 50.774,
-     "endSec": 51.034
+     "startSec": 50.802,
+     "endSec": 51.062
     },
     {
      "text": "hours",
-     "startSec": 51.034,
-     "endSec": 51.314
+     "startSec": 51.062,
+     "endSec": 51.342
     },
     {
      "text": "after",
-     "startSec": 51.314,
-     "endSec": 51.614
+     "startSec": 51.342,
+     "endSec": 51.642
     },
     {
      "text": "dinner.",
-     "startSec": 51.614,
-     "endSec": 51.954
+     "startSec": 51.642,
+     "endSec": 51.982
     }
    ],
    "linking": [
@@ -1166,127 +1171,127 @@
      "noteJa": "there が弱形の /ðər/、was も /wəz/ になって、「ゼア ワズ」のようにはっきりは発音されず軽く聞こえます。"
     },
     {
-     "span": "and we",
+     "span": "and they",
      "type": "weak-form",
-     "ipa": "/ən wi/",
-     "noteJa": "and が弱形になって /ən/ になり、「アンド ウィー」ではなく「アン ウィ」のように軽く聞こえます。"
+     "ipa": "/ən ðeɪ/",
+     "noteJa": "and が弱形になって /ən/ になり、「アンド ゼイ」ではなく「アン ゼイ」のように軽く聞こえます。"
     }
    ]
   },
   {
    "index": 9,
    "speaker": "narrator",
-   "startSec": 53.35,
-   "endSec": 58.792,
+   "startSec": 53.376,
+   "endSec": 58.819,
    "text": "I asked her what she did for fun after dinner, and she said she played cards with her friends.",
    "translationJa": "夕食のあとに何をして遊んでいたのか尋ねると、友達とトランプをしていたと答えてくれました。",
    "chunks": [
     {
      "text": "I asked her what she did for fun after dinner,",
-     "startSec": 53.35,
-     "endSec": 55.49
+     "startSec": 53.376,
+     "endSec": 55.516
     },
     {
      "text": "and she said she played cards with her friends.",
-     "startSec": 55.85,
-     "endSec": 57.83
+     "startSec": 55.876,
+     "endSec": 57.856
     }
    ],
    "words": [
     {
      "text": "I",
-     "startSec": 53.35,
-     "endSec": 53.43
+     "startSec": 53.376,
+     "endSec": 53.456
     },
     {
      "text": "asked",
-     "startSec": 53.43,
-     "endSec": 53.75
+     "startSec": 53.456,
+     "endSec": 53.776
     },
     {
      "text": "her",
-     "startSec": 53.75,
-     "endSec": 53.93
+     "startSec": 53.776,
+     "endSec": 53.956
     },
     {
      "text": "what",
-     "startSec": 53.93,
-     "endSec": 54.13
+     "startSec": 53.956,
+     "endSec": 54.156
     },
     {
      "text": "she",
-     "startSec": 54.13,
-     "endSec": 54.31
+     "startSec": 54.156,
+     "endSec": 54.336
     },
     {
      "text": "did",
-     "startSec": 54.31,
-     "endSec": 54.47
+     "startSec": 54.336,
+     "endSec": 54.496
     },
     {
      "text": "for",
-     "startSec": 54.47,
-     "endSec": 54.63
+     "startSec": 54.496,
+     "endSec": 54.656
     },
     {
      "text": "fun",
-     "startSec": 54.63,
-     "endSec": 54.85
+     "startSec": 54.656,
+     "endSec": 54.876
     },
     {
      "text": "after",
-     "startSec": 54.85,
-     "endSec": 55.17
+     "startSec": 54.876,
+     "endSec": 55.196
     },
     {
      "text": "dinner,",
-     "startSec": 55.17,
-     "endSec": 55.49
+     "startSec": 55.196,
+     "endSec": 55.516
     },
     {
      "text": "and",
-     "startSec": 55.85,
-     "endSec": 55.95
+     "startSec": 55.876,
+     "endSec": 55.976
     },
     {
      "text": "she",
-     "startSec": 55.95,
-     "endSec": 56.09
+     "startSec": 55.976,
+     "endSec": 56.116
     },
     {
      "text": "said",
-     "startSec": 56.09,
-     "endSec": 56.33
+     "startSec": 56.116,
+     "endSec": 56.356
     },
     {
      "text": "she",
-     "startSec": 56.33,
-     "endSec": 56.53
+     "startSec": 56.356,
+     "endSec": 56.556
     },
     {
      "text": "played",
-     "startSec": 56.53,
-     "endSec": 56.77
+     "startSec": 56.556,
+     "endSec": 56.796
     },
     {
      "text": "cards",
-     "startSec": 56.77,
-     "endSec": 57.05
+     "startSec": 56.796,
+     "endSec": 57.076
     },
     {
      "text": "with",
-     "startSec": 57.05,
-     "endSec": 57.39
+     "startSec": 57.076,
+     "endSec": 57.416
     },
     {
      "text": "her",
-     "startSec": 57.39,
-     "endSec": 57.51
+     "startSec": 57.416,
+     "endSec": 57.536
     },
     {
      "text": "friends.",
-     "startSec": 57.51,
-     "endSec": 57.83
+     "startSec": 57.536,
+     "endSec": 57.856
     }
    ],
    "linking": [
@@ -1307,127 +1312,127 @@
   {
    "index": 10,
    "speaker": "narrator",
-   "startSec": 59.292,
-   "endSec": 64.548,
+   "startSec": 59.319,
+   "endSec": 64.574,
    "text": "On the way home, I was tired, but I was happy that I could talk with them so much.",
    "translationJa": "帰り道は疲れていましたが、たくさん話せて嬉しかったです。",
    "chunks": [
     {
      "text": "On the way home,",
-     "startSec": 59.292,
-     "endSec": 60.112
+     "startSec": 59.319,
+     "endSec": 60.139
     },
     {
      "text": "I was tired,",
-     "startSec": 60.352,
-     "endSec": 61.032
+     "startSec": 60.379,
+     "endSec": 61.059
     },
     {
      "text": "but I was happy",
-     "startSec": 61.372,
-     "endSec": 61.972
+     "startSec": 61.399,
+     "endSec": 61.999
     },
     {
      "text": "that I could talk with them so much.",
-     "startSec": 61.972,
-     "endSec": 63.592
+     "startSec": 61.999,
+     "endSec": 63.619
     }
    ],
    "words": [
     {
      "text": "On",
-     "startSec": 59.292,
-     "endSec": 59.432
+     "startSec": 59.319,
+     "endSec": 59.459
     },
     {
      "text": "the",
-     "startSec": 59.432,
-     "endSec": 59.552
+     "startSec": 59.459,
+     "endSec": 59.579
     },
     {
      "text": "way",
-     "startSec": 59.552,
-     "endSec": 59.732
+     "startSec": 59.579,
+     "endSec": 59.759
     },
     {
      "text": "home,",
-     "startSec": 59.732,
-     "endSec": 60.112
+     "startSec": 59.759,
+     "endSec": 60.139
     },
     {
      "text": "I",
-     "startSec": 60.352,
-     "endSec": 60.452
+     "startSec": 60.379,
+     "endSec": 60.479
     },
     {
      "text": "was",
-     "startSec": 60.452,
-     "endSec": 60.612
+     "startSec": 60.479,
+     "endSec": 60.639
     },
     {
      "text": "tired,",
-     "startSec": 60.612,
-     "endSec": 61.032
+     "startSec": 60.639,
+     "endSec": 61.059
     },
     {
      "text": "but",
-     "startSec": 61.372,
-     "endSec": 61.472
+     "startSec": 61.399,
+     "endSec": 61.499
     },
     {
      "text": "I",
-     "startSec": 61.472,
-     "endSec": 61.592
+     "startSec": 61.499,
+     "endSec": 61.619
     },
     {
      "text": "was",
-     "startSec": 61.592,
-     "endSec": 61.732
+     "startSec": 61.619,
+     "endSec": 61.759
     },
     {
      "text": "happy",
-     "startSec": 61.732,
-     "endSec": 61.972
+     "startSec": 61.759,
+     "endSec": 61.999
     },
     {
      "text": "that",
-     "startSec": 61.972,
-     "endSec": 62.252
+     "startSec": 61.999,
+     "endSec": 62.279
     },
     {
      "text": "I",
-     "startSec": 62.252,
-     "endSec": 62.352
+     "startSec": 62.279,
+     "endSec": 62.379
     },
     {
      "text": "could",
-     "startSec": 62.352,
-     "endSec": 62.492
+     "startSec": 62.379,
+     "endSec": 62.519
     },
     {
      "text": "talk",
-     "startSec": 62.492,
-     "endSec": 62.692
+     "startSec": 62.519,
+     "endSec": 62.719
     },
     {
      "text": "with",
-     "startSec": 62.692,
-     "endSec": 62.912
+     "startSec": 62.719,
+     "endSec": 62.939
     },
     {
      "text": "them",
-     "startSec": 62.912,
-     "endSec": 63.072
+     "startSec": 62.939,
+     "endSec": 63.099
     },
     {
      "text": "so",
-     "startSec": 63.072,
-     "endSec": 63.272
+     "startSec": 63.099,
+     "endSec": 63.299
     },
     {
      "text": "much.",
-     "startSec": 63.272,
-     "endSec": 63.592
+     "startSec": 63.299,
+     "endSec": 63.619
     }
    ],
    "linking": [
@@ -1435,7 +1440,7 @@
      "span": "but I",
      "type": "weak-form",
      "ipa": "/bət aɪ/",
-     "noteJa": "but が弱形になって /bət/ になり、次の I とつながって、「バット アイ」ではなく「バライ」のように聞こえます。"
+     "noteJa": "but が弱形になって /bət/ になり、次の I とつながって、「バット アイ」ではなく「バッタイ」のように聞こえます。"
     },
     {
      "span": "that I",
@@ -1448,167 +1453,167 @@
   {
    "index": 11,
    "speaker": "narrator",
-   "startSec": 65.048,
-   "endSec": 72.189,
+   "startSec": 65.074,
+   "endSec": 72.216,
    "text": "It was a quiet day, and there was nothing special, but it was one of my favorite days this year and I want to go back soon.",
    "translationJa": "静かな一日で、特別なことは何もありませんでしたが、今年で一番好きな日のひとつになり、また行きたいと思いました。",
    "chunks": [
     {
      "text": "It was a quiet day,",
-     "startSec": 65.048,
-     "endSec": 66.128
+     "startSec": 65.074,
+     "endSec": 66.154
     },
     {
      "text": "and there was nothing special,",
-     "startSec": 66.128,
-     "endSec": 67.608
+     "startSec": 66.154,
+     "endSec": 67.634
     },
     {
      "text": "but it was one of my favorite days this year",
-     "startSec": 67.968,
-     "endSec": 69.968
+     "startSec": 67.994,
+     "endSec": 69.994
     },
     {
      "text": "and I want to go back soon.",
-     "startSec": 69.968,
-     "endSec": 71.328
+     "startSec": 69.994,
+     "endSec": 71.354
     }
    ],
    "words": [
     {
      "text": "It",
-     "startSec": 65.048,
-     "endSec": 65.128
+     "startSec": 65.074,
+     "endSec": 65.154
     },
     {
      "text": "was",
-     "startSec": 65.128,
-     "endSec": 65.288
+     "startSec": 65.154,
+     "endSec": 65.314
     },
     {
      "text": "a",
-     "startSec": 65.288,
-     "endSec": 65.428
+     "startSec": 65.314,
+     "endSec": 65.454
     },
     {
      "text": "quiet",
-     "startSec": 65.428,
-     "endSec": 65.708
+     "startSec": 65.454,
+     "endSec": 65.734
     },
     {
      "text": "day,",
-     "startSec": 65.708,
-     "endSec": 66.128
+     "startSec": 65.734,
+     "endSec": 66.154
     },
     {
      "text": "and",
-     "startSec": 66.128,
-     "endSec": 66.468
+     "startSec": 66.154,
+     "endSec": 66.494
     },
     {
      "text": "there",
-     "startSec": 66.468,
-     "endSec": 66.608
+     "startSec": 66.494,
+     "endSec": 66.634
     },
     {
      "text": "was",
-     "startSec": 66.608,
-     "endSec": 66.748
+     "startSec": 66.634,
+     "endSec": 66.774
     },
     {
      "text": "nothing",
-     "startSec": 66.748,
-     "endSec": 66.988
+     "startSec": 66.774,
+     "endSec": 67.014
     },
     {
      "text": "special,",
-     "startSec": 66.988,
-     "endSec": 67.608
+     "startSec": 67.014,
+     "endSec": 67.634
     },
     {
      "text": "but",
-     "startSec": 67.968,
-     "endSec": 68.088
+     "startSec": 67.994,
+     "endSec": 68.114
     },
     {
      "text": "it",
-     "startSec": 68.088,
-     "endSec": 68.188
+     "startSec": 68.114,
+     "endSec": 68.214
     },
     {
      "text": "was",
-     "startSec": 68.188,
-     "endSec": 68.328
+     "startSec": 68.214,
+     "endSec": 68.354
     },
     {
      "text": "one",
-     "startSec": 68.328,
-     "endSec": 68.548
+     "startSec": 68.354,
+     "endSec": 68.574
     },
     {
      "text": "of",
-     "startSec": 68.548,
-     "endSec": 68.648
+     "startSec": 68.574,
+     "endSec": 68.674
     },
     {
      "text": "my",
-     "startSec": 68.648,
-     "endSec": 68.808
+     "startSec": 68.674,
+     "endSec": 68.834
     },
     {
      "text": "favorite",
-     "startSec": 68.808,
-     "endSec": 69.148
+     "startSec": 68.834,
+     "endSec": 69.174
     },
     {
      "text": "days",
-     "startSec": 69.148,
-     "endSec": 69.408
+     "startSec": 69.174,
+     "endSec": 69.434
     },
     {
      "text": "this",
-     "startSec": 69.408,
-     "endSec": 69.668
+     "startSec": 69.434,
+     "endSec": 69.694
     },
     {
      "text": "year",
-     "startSec": 69.668,
-     "endSec": 69.968
+     "startSec": 69.694,
+     "endSec": 69.994
     },
     {
      "text": "and",
-     "startSec": 69.968,
-     "endSec": 70.228
+     "startSec": 69.994,
+     "endSec": 70.254
     },
     {
      "text": "I",
-     "startSec": 70.228,
-     "endSec": 70.348
+     "startSec": 70.254,
+     "endSec": 70.374
     },
     {
      "text": "want",
-     "startSec": 70.348,
-     "endSec": 70.508
+     "startSec": 70.374,
+     "endSec": 70.534
     },
     {
      "text": "to",
-     "startSec": 70.508,
-     "endSec": 70.668
+     "startSec": 70.534,
+     "endSec": 70.694
     },
     {
      "text": "go",
-     "startSec": 70.668,
-     "endSec": 70.808
+     "startSec": 70.694,
+     "endSec": 70.834
     },
     {
      "text": "back",
-     "startSec": 70.808,
-     "endSec": 71.008
+     "startSec": 70.834,
+     "endSec": 71.034
     },
     {
      "text": "soon.",
-     "startSec": 71.008,
-     "endSec": 71.328
+     "startSec": 71.034,
+     "endSec": 71.354
     }
    ],
    "linking": [
