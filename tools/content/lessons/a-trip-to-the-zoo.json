@@ -1,0 +1,286 @@
+{
+  "id": "a-trip-to-the-zoo",
+  "title": "A Trip to the Zoo",
+  "titleJa": "動物園へ行こう",
+  "type": "conversation",
+  "level": "beginner",
+  "category": "zoo",
+  "speakerNames": {
+    "female": "Amy",
+    "male": "Leo"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "female",
+      "text": "Leo, look at this map. The elephants are all the way at the far end of the zoo.",
+      "chunks": [
+        "Leo, look at this map.",
+        "The elephants are all the way",
+        "at the far end of the zoo."
+      ],
+      "translationJa": "レオ、この地図を見て。ゾウは動物園のいちばん奥にいるよ。",
+      "linking": [
+        {
+          "span": "The elephants",
+          "type": "intrusion",
+          "ipa": "/ði‿j‿ˈɛləfənts/",
+          "noteJa": "the の母音 /i/ の後ろに /j/ が挟まって elephants につながり、「ザ エレファンツ」ではなく「ジイェレファンツ」のように聞こえます。"
+        },
+        {
+          "span": "look at",
+          "type": "linking",
+          "ipa": "/lʊk‿æt/",
+          "noteJa": "look の語尾の /k/ が at の母音につながって、「ルック アット」が「ルカット」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "male",
+      "text": "Then let's go over there first. I want to see them eat their lunch.",
+      "chunks": [
+        "Then let's go over there first.",
+        "I want to see them eat their lunch."
+      ],
+      "translationJa": "じゃあ、先にそっちへ行こう。ゾウがお昼ごはんを食べるところが見たいんだ。",
+      "linking": [
+        {
+          "span": "go over",
+          "type": "intrusion",
+          "ipa": "/ɡoʊ‿w‿ˈoʊvər/",
+          "noteJa": "go の母音 /oʊ/ の後ろに /w/ が挟まって over につながり、「ゴー オーバー」ではなく「ゴウウォウバー」のように聞こえます。"
+        },
+        {
+          "span": "want to",
+          "type": "reduction",
+          "ipa": "/ˈwɑnə/",
+          "noteJa": "want to が縮まって /ˈwɑnə/ になり、「ウォント トゥー」ではなく「ワナ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "female",
+      "text": "Good idea. The sign says they eat at eleven, so we have about twenty minutes.",
+      "chunks": [
+        "Good idea.",
+        "The sign says they eat at eleven,",
+        "so we have about twenty minutes."
+      ],
+      "translationJa": "いいね。看板によると 11 時にごはんだから、あと 20 分くらいあるよ。",
+      "linking": [
+        {
+          "span": "they eat",
+          "type": "intrusion",
+          "ipa": "/ðeɪ‿j‿it/",
+          "noteJa": "they の母音 /eɪ/ の後ろに /j/ が挟まって eat につながり、「ゼイ イート」ではなく「ゼイィート」のように聞こえます。"
+        },
+        {
+          "span": "at eleven,",
+          "type": "flapping",
+          "ipa": "/æɾ‿ɪˈlɛvən/",
+          "noteJa": "at の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「アット イレブン」ではなく「アリレブン」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "male",
+      "text": "On the way, can we see the otters? They are my favorite animals.",
+      "chunks": [
+        "On the way,",
+        "can we see the otters?",
+        "They are my favorite animals."
+      ],
+      "translationJa": "途中でカワウソを見られるかな。いちばん好きな動物なんだ。",
+      "linking": [
+        {
+          "span": "the otters?",
+          "type": "intrusion",
+          "ipa": "/ði‿j‿ˈɑɾərz/",
+          "noteJa": "the の母音 /i/ の後ろに /j/ が挟まって otters につながり、「ザ オッターズ」ではなく「ジヤラーズ」のように聞こえます。"
+        },
+        {
+          "span": "They are",
+          "type": "intrusion",
+          "ipa": "/ðeɪ‿j‿ɑr/",
+          "noteJa": "they の母音 /eɪ/ の後ろに /j/ が挟まって are につながり、「ゼイ アー」ではなく「ゼイヤー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "female",
+      "text": "Sure, the otter pool is right behind the gift shop. Look, two of them are swimming now.",
+      "chunks": [
+        "Sure, the otter pool is right behind the gift shop.",
+        "Look, two of them are swimming now."
+      ],
+      "translationJa": "いいよ、カワウソの池はおみやげ屋さんのすぐ裏だよ。見て、2 匹泳いでる。",
+      "linking": [
+        {
+          "span": "two of",
+          "type": "intrusion",
+          "ipa": "/tuː‿w‿əv/",
+          "noteJa": "two の母音 /uː/ の後ろに /w/ が挟まって of につながり、「トゥー オブ」ではなく「トゥーウォブ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "male",
+      "text": "So cute! And look, the baby otter is lying on its back with a little shell.",
+      "chunks": [
+        "So cute!",
+        "And look, the baby otter is lying on its back",
+        "with a little shell."
+      ],
+      "translationJa": "かわいい！ ほら、赤ちゃんカワウソが小さな貝を持って仰向けに寝てるよ。",
+      "linking": [
+        {
+          "span": "baby otter",
+          "type": "intrusion",
+          "ipa": "/ˈbeɪbi‿j‿ˈɑɾər/",
+          "noteJa": "baby の母音 /i/ の後ろに /j/ が挟まって otter につながり、「ベイビー オッター」ではなく「ベイビーヤラー」のように聞こえます。"
+        },
+        {
+          "span": "lying on",
+          "type": "linking",
+          "ipa": "/ˈlaɪɪŋ‿ɑn/",
+          "noteJa": "lying の語尾の /ŋ/ が on の母音につながって、「ライイング オン」が「ライインゴン」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "female",
+      "text": "Let me take a picture. Can you stay over there by the fence for a second?",
+      "chunks": [
+        "Let me take a picture.",
+        "Can you stay over there by the fence",
+        "for a second?"
+      ],
+      "translationJa": "写真を撮らせて。ちょっとだけ柵のそばに立っていてくれる？",
+      "linking": [
+        {
+          "span": "stay over",
+          "type": "intrusion",
+          "ipa": "/steɪ‿j‿ˈoʊvər/",
+          "noteJa": "stay の母音 /eɪ/ の後ろに /j/ が挟まって over につながり、「ステイ オーバー」ではなく「ステイヨウバー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "male",
+      "text": "Sure. Do I look OK? The sun is so bright that I can hardly open my eyes.",
+      "chunks": [
+        "Sure.",
+        "Do I look OK?",
+        "The sun is so bright that I can hardly open my eyes."
+      ],
+      "translationJa": "いいよ。変じゃないかな。日差しがまぶしくて、目がほとんど開けられないよ。",
+      "linking": [
+        {
+          "span": "Do I",
+          "type": "intrusion",
+          "ipa": "/duː‿w‿aɪ/",
+          "noteJa": "do の母音 /uː/ の後ろに /w/ が挟まって I につながり、「ドゥー アイ」ではなく「ドゥーワイ」のように聞こえます。"
+        },
+        {
+          "span": "sun is",
+          "type": "linking",
+          "ipa": "/sʌn‿ɪz/",
+          "noteJa": "sun の語尾の /n/ が is の母音につながって、「サン イズ」が「サニズ」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "female",
+      "text": "You look great. Now it is almost eleven, so we should hurry to the elephants.",
+      "chunks": [
+        "You look great.",
+        "Now it is almost eleven,",
+        "so we should hurry to the elephants."
+      ],
+      "translationJa": "すてきだよ。もうすぐ 11 時だから、急いでゾウのところへ行こう。",
+      "linking": [
+        {
+          "span": "Now it",
+          "type": "intrusion",
+          "ipa": "/naʊ‿w‿ɪt/",
+          "noteJa": "now の母音 /aʊ/ の後ろに /w/ が挟まって it につながり、「ナウ イット」ではなく「ナウウィット」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "male",
+      "text": "Look, there are three elephants, and the baby is eating apples from the keeper.",
+      "chunks": [
+        "Look, there are three elephants,",
+        "and the baby is eating apples from the keeper."
+      ],
+      "translationJa": "見て、ゾウが 3 頭いるよ。子ゾウが飼育員さんからりんごをもらって食べてる。",
+      "linking": [
+        {
+          "span": "three elephants,",
+          "type": "intrusion",
+          "ipa": "/θriː‿j‿ˈɛləfənts/",
+          "noteJa": "three の母音 /iː/ の後ろに /j/ が挟まって elephants につながり、「スリー エレファンツ」ではなく「スリーイェレファンツ」のように聞こえます。"
+        },
+        {
+          "span": "baby is",
+          "type": "intrusion",
+          "ipa": "/ˈbeɪbi‿j‿ɪz/",
+          "noteJa": "baby の母音 /i/ の後ろに /j/ が挟まって is につながり、「ベイビー イズ」ではなく「ベイビーィズ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "female",
+      "text": "Now I see why everyone comes at feeding time. It was really worth it.",
+      "chunks": [
+        "Now I see why everyone comes at feeding time.",
+        "It was really worth it."
+      ],
+      "translationJa": "みんながごはんの時間に来る理由がわかったよ。本当に来た甲斐があったね。",
+      "linking": [
+        {
+          "span": "why everyone",
+          "type": "intrusion",
+          "ipa": "/waɪ‿j‿ˈɛvriwʌn/",
+          "noteJa": "why の母音 /aɪ/ の後ろに /j/ が挟まって everyone につながり、「ホワイ エブリワン」ではなく「ワイイェブリワン」のように聞こえます。"
+        },
+        {
+          "span": "worth it.",
+          "type": "linking",
+          "ipa": "/wɜrθ‿ɪt/",
+          "noteJa": "worth の語尾の /θ/ が it の母音につながって、「ワース イット」が「ワースィット」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "speaker": "male",
+      "text": "It really was. Let's go out to the food court for lunch after this.",
+      "chunks": [
+        "It really was.",
+        "Let's go out to the food court",
+        "for lunch after this."
+      ],
+      "translationJa": "本当にね。このあと、フードコートにお昼を食べに行こう。",
+      "linking": [
+        {
+          "span": "go out",
+          "type": "intrusion",
+          "ipa": "/ɡoʊ‿w‿aʊt/",
+          "noteJa": "go の母音 /oʊ/ の後ろに /w/ が挟まって out につながり、「ゴー アウト」ではなく「ゴウワウト」のように聞こえます。"
+        }
+      ]
+    }
+  ]
+}

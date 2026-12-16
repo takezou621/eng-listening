@@ -1,0 +1,1414 @@
+{
+ "id": "at-the-dry-cleaner",
+ "title": "At the Dry Cleaner",
+ "titleJa": "クリーニング店で",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "dry-cleaner",
+ "audio": "audio.m4a",
+ "durationSec": 63.965,
+ "speakerNames": {
+  "female": "Emma",
+  "male": "Mark"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-16T20:52:50Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "female",
+   "startSec": 0.0,
+   "endSec": 4.883,
+   "text": "Good morning. Welcome to Green Street Cleaners. What can I do for you today?",
+   "translationJa": "おはようございます。グリーン ストリート クリーニングへようこそ。今日はどのようなご用件でしょうか。",
+   "chunks": [
+    {
+     "text": "Good morning.",
+     "startSec": 0.0,
+     "endSec": 0.54
+    },
+    {
+     "text": "Welcome to Green Street Cleaners.",
+     "startSec": 0.92,
+     "endSec": 2.54
+    },
+    {
+     "text": "What can I do for you today?",
+     "startSec": 3.02,
+     "endSec": 4.34
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 0.0,
+     "endSec": 0.16
+    },
+    {
+     "text": "morning.",
+     "startSec": 0.16,
+     "endSec": 0.54
+    },
+    {
+     "text": "Welcome",
+     "startSec": 0.92,
+     "endSec": 1.22
+    },
+    {
+     "text": "to",
+     "startSec": 1.22,
+     "endSec": 1.46
+    },
+    {
+     "text": "Green",
+     "startSec": 1.46,
+     "endSec": 1.62
+    },
+    {
+     "text": "Street",
+     "startSec": 1.62,
+     "endSec": 1.96
+    },
+    {
+     "text": "Cleaners.",
+     "startSec": 1.96,
+     "endSec": 2.54
+    },
+    {
+     "text": "What",
+     "startSec": 3.02,
+     "endSec": 3.26
+    },
+    {
+     "text": "can",
+     "startSec": 3.26,
+     "endSec": 3.46
+    },
+    {
+     "text": "I",
+     "startSec": 3.46,
+     "endSec": 3.58
+    },
+    {
+     "text": "do",
+     "startSec": 3.58,
+     "endSec": 3.74
+    },
+    {
+     "text": "for",
+     "startSec": 3.74,
+     "endSec": 3.92
+    },
+    {
+     "text": "you",
+     "startSec": 3.92,
+     "endSec": 4.06
+    },
+    {
+     "text": "today?",
+     "startSec": 4.06,
+     "endSec": 4.34
+    }
+   ],
+   "linking": [
+    {
+     "span": "What can",
+     "type": "assimilation",
+     "ipa": "/wʌk kən/",
+     "noteJa": "What の語尾の /t/ が次の軟口蓋音 /k/ の影響で /k/ に近づき、破裂せずに次へ移るため、「ワット キャン」ではなく「ワッカン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "male",
+   "startSec": 5.383,
+   "endSec": 10.347,
+   "text": "Hi. I have one blue suit and two white shirts. Can you clean them by Friday?",
+   "translationJa": "こんにちは。青いスーツ 1 着と白いシャツ 2 枚があります。金曜日までにクリーニングしてもらえますか。",
+   "chunks": [
+    {
+     "text": "Hi.",
+     "startSec": 5.383,
+     "endSec": 5.643
+    },
+    {
+     "text": "I have one blue suit and two white shirts.",
+     "startSec": 5.903,
+     "endSec": 8.063
+    },
+    {
+     "text": "Can you clean them by Friday?",
+     "startSec": 8.683,
+     "endSec": 9.723
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi.",
+     "startSec": 5.383,
+     "endSec": 5.643
+    },
+    {
+     "text": "I",
+     "startSec": 5.903,
+     "endSec": 6.043
+    },
+    {
+     "text": "have",
+     "startSec": 6.043,
+     "endSec": 6.203
+    },
+    {
+     "text": "one",
+     "startSec": 6.203,
+     "endSec": 6.403
+    },
+    {
+     "text": "blue",
+     "startSec": 6.403,
+     "endSec": 6.683
+    },
+    {
+     "text": "suit",
+     "startSec": 6.683,
+     "endSec": 7.023
+    },
+    {
+     "text": "and",
+     "startSec": 7.023,
+     "endSec": 7.323
+    },
+    {
+     "text": "two",
+     "startSec": 7.323,
+     "endSec": 7.503
+    },
+    {
+     "text": "white",
+     "startSec": 7.503,
+     "endSec": 7.743
+    },
+    {
+     "text": "shirts.",
+     "startSec": 7.743,
+     "endSec": 8.063
+    },
+    {
+     "text": "Can",
+     "startSec": 8.683,
+     "endSec": 8.763
+    },
+    {
+     "text": "you",
+     "startSec": 8.763,
+     "endSec": 8.863
+    },
+    {
+     "text": "clean",
+     "startSec": 8.863,
+     "endSec": 9.083
+    },
+    {
+     "text": "them",
+     "startSec": 9.083,
+     "endSec": 9.283
+    },
+    {
+     "text": "by",
+     "startSec": 9.283,
+     "endSec": 9.423
+    },
+    {
+     "text": "Friday?",
+     "startSec": 9.423,
+     "endSec": 9.723
+    }
+   ],
+   "linking": [
+    {
+     "span": "one blue",
+     "type": "assimilation",
+     "ipa": "/wʌm bluː/",
+     "noteJa": "one の語尾の /n/ が次の両唇音 /b/ に合わせて /m/ に変わり、「ワン ブルー」ではなく「ワム ブルー」のように聞こえます。"
+    },
+    {
+     "span": "suit and",
+     "type": "flapping",
+     "ipa": "/suɾ‿ənd/",
+     "noteJa": "suit の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「スーツ アンド」ではなく「スーランド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "startSec": 10.847,
+   "endSec": 16.008,
+   "text": "Sure. The shirts will be ready on Thursday, but the suit takes a bit more time.",
+   "translationJa": "かしこまりました。シャツは木曜日に仕上がりますが、スーツはもう少し時間がかかります。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 10.847,
+     "endSec": 11.147
+    },
+    {
+     "text": "The shirts will be ready on Thursday,",
+     "startSec": 11.467,
+     "endSec": 12.967
+    },
+    {
+     "text": "but the suit takes a bit more time.",
+     "startSec": 13.547,
+     "endSec": 15.147
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 10.847,
+     "endSec": 11.147
+    },
+    {
+     "text": "The",
+     "startSec": 11.467,
+     "endSec": 11.607
+    },
+    {
+     "text": "shirts",
+     "startSec": 11.607,
+     "endSec": 11.807
+    },
+    {
+     "text": "will",
+     "startSec": 11.807,
+     "endSec": 12.107
+    },
+    {
+     "text": "be",
+     "startSec": 12.107,
+     "endSec": 12.227
+    },
+    {
+     "text": "ready",
+     "startSec": 12.227,
+     "endSec": 12.407
+    },
+    {
+     "text": "on",
+     "startSec": 12.407,
+     "endSec": 12.667
+    },
+    {
+     "text": "Thursday,",
+     "startSec": 12.667,
+     "endSec": 12.967
+    },
+    {
+     "text": "but",
+     "startSec": 13.547,
+     "endSec": 13.627
+    },
+    {
+     "text": "the",
+     "startSec": 13.627,
+     "endSec": 13.727
+    },
+    {
+     "text": "suit",
+     "startSec": 13.727,
+     "endSec": 13.947
+    },
+    {
+     "text": "takes",
+     "startSec": 13.947,
+     "endSec": 14.267
+    },
+    {
+     "text": "a",
+     "startSec": 14.267,
+     "endSec": 14.447
+    },
+    {
+     "text": "bit",
+     "startSec": 14.447,
+     "endSec": 14.587
+    },
+    {
+     "text": "more",
+     "startSec": 14.587,
+     "endSec": 14.807
+    },
+    {
+     "text": "time.",
+     "startSec": 14.807,
+     "endSec": 15.147
+    }
+   ],
+   "linking": [
+    {
+     "span": "ready on",
+     "type": "intrusion",
+     "ipa": "/ˈrɛdi‿j‿ɑn/",
+     "noteJa": "ready の母音 /i/ の後ろに /j/ が挟まって on につながり、「レディ オン」ではなく「レディヨン」のように聞こえます。"
+    },
+    {
+     "span": "bit more",
+     "type": "assimilation",
+     "ipa": "/bɪp mɔr/",
+     "noteJa": "bit の語尾の /t/ が次の両唇音 /m/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ビット モア」ではなく「ビッモア」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "startSec": 16.508,
+   "endSec": 21.053,
+   "text": "That is fine. There is a coffee stain right by the pocket. Can you get it out?",
+   "translationJa": "それで大丈夫です。ポケットのすぐそばにコーヒーのしみがあるんです。落とせますか。",
+   "chunks": [
+    {
+     "text": "That is fine.",
+     "startSec": 16.508,
+     "endSec": 17.088
+    },
+    {
+     "text": "There is a coffee stain right by the pocket.",
+     "startSec": 17.408,
+     "endSec": 19.328
+    },
+    {
+     "text": "Can you get it out?",
+     "startSec": 19.908,
+     "endSec": 20.568
+    }
+   ],
+   "words": [
+    {
+     "text": "That",
+     "startSec": 16.508,
+     "endSec": 16.648
+    },
+    {
+     "text": "is",
+     "startSec": 16.648,
+     "endSec": 16.748
+    },
+    {
+     "text": "fine.",
+     "startSec": 16.748,
+     "endSec": 17.088
+    },
+    {
+     "text": "There",
+     "startSec": 17.408,
+     "endSec": 17.588
+    },
+    {
+     "text": "is",
+     "startSec": 17.588,
+     "endSec": 17.708
+    },
+    {
+     "text": "a",
+     "startSec": 17.708,
+     "endSec": 17.808
+    },
+    {
+     "text": "coffee",
+     "startSec": 17.808,
+     "endSec": 17.988
+    },
+    {
+     "text": "stain",
+     "startSec": 17.988,
+     "endSec": 18.408
+    },
+    {
+     "text": "right",
+     "startSec": 18.408,
+     "endSec": 18.708
+    },
+    {
+     "text": "by",
+     "startSec": 18.708,
+     "endSec": 18.928
+    },
+    {
+     "text": "the",
+     "startSec": 18.928,
+     "endSec": 19.028
+    },
+    {
+     "text": "pocket.",
+     "startSec": 19.028,
+     "endSec": 19.328
+    },
+    {
+     "text": "Can",
+     "startSec": 19.908,
+     "endSec": 20.008
+    },
+    {
+     "text": "you",
+     "startSec": 20.008,
+     "endSec": 20.108
+    },
+    {
+     "text": "get",
+     "startSec": 20.108,
+     "endSec": 20.248
+    },
+    {
+     "text": "it",
+     "startSec": 20.248,
+     "endSec": 20.368
+    },
+    {
+     "text": "out?",
+     "startSec": 20.368,
+     "endSec": 20.568
+    }
+   ],
+   "linking": [
+    {
+     "span": "right by",
+     "type": "assimilation",
+     "ipa": "/raɪp baɪ/",
+     "noteJa": "right の語尾の /t/ が次の両唇音 /b/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ライト バイ」ではなく「ライッバイ」のように聞こえます。"
+    },
+    {
+     "span": "get it",
+     "type": "flapping",
+     "ipa": "/ɡɛɾ‿ɪt/",
+     "noteJa": "get の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「ゲット イット」ではなく「ゲリット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "startSec": 21.553,
+   "endSec": 27.208,
+   "text": "Let me see. Yes, I think we can remove it. Was it hot coffee or iced coffee?",
+   "translationJa": "拝見します。はい、落とせると思います。ホットコーヒーでしたか、それともアイスコーヒーでしたか。",
+   "chunks": [
+    {
+     "text": "Let me see.",
+     "startSec": 21.553,
+     "endSec": 22.153
+    },
+    {
+     "text": "Yes, I think we can remove it.",
+     "startSec": 22.493,
+     "endSec": 24.533
+    },
+    {
+     "text": "Was it hot coffee or iced coffee?",
+     "startSec": 24.933,
+     "endSec": 26.533
+    }
+   ],
+   "words": [
+    {
+     "text": "Let",
+     "startSec": 21.553,
+     "endSec": 21.733
+    },
+    {
+     "text": "me",
+     "startSec": 21.733,
+     "endSec": 21.893
+    },
+    {
+     "text": "see.",
+     "startSec": 21.893,
+     "endSec": 22.153
+    },
+    {
+     "text": "Yes,",
+     "startSec": 22.493,
+     "endSec": 22.833
+    },
+    {
+     "text": "I",
+     "startSec": 23.233,
+     "endSec": 23.353
+    },
+    {
+     "text": "think",
+     "startSec": 23.353,
+     "endSec": 23.553
+    },
+    {
+     "text": "we",
+     "startSec": 23.553,
+     "endSec": 23.733
+    },
+    {
+     "text": "can",
+     "startSec": 23.733,
+     "endSec": 23.893
+    },
+    {
+     "text": "remove",
+     "startSec": 23.893,
+     "endSec": 24.153
+    },
+    {
+     "text": "it.",
+     "startSec": 24.153,
+     "endSec": 24.533
+    },
+    {
+     "text": "Was",
+     "startSec": 24.933,
+     "endSec": 25.053
+    },
+    {
+     "text": "it",
+     "startSec": 25.053,
+     "endSec": 25.193
+    },
+    {
+     "text": "hot",
+     "startSec": 25.193,
+     "endSec": 25.373
+    },
+    {
+     "text": "coffee",
+     "startSec": 25.373,
+     "endSec": 25.773
+    },
+    {
+     "text": "or",
+     "startSec": 25.773,
+     "endSec": 25.993
+    },
+    {
+     "text": "iced",
+     "startSec": 25.993,
+     "endSec": 26.293
+    },
+    {
+     "text": "coffee?",
+     "startSec": 26.293,
+     "endSec": 26.533
+    }
+   ],
+   "linking": [
+    {
+     "span": "hot coffee",
+     "type": "assimilation",
+     "ipa": "/hɑk ˈkɔfi/",
+     "noteJa": "hot の語尾の /t/ が次の軟口蓋音 /k/ の影響で /k/ に近づき、破裂せずに次へ移るため、「ホット コーヒー」ではなく「ホッコーヒー」のように聞こえます。"
+    },
+    {
+     "span": "remove it.",
+     "type": "linking",
+     "ipa": "/rɪˈmuv‿ɪt/",
+     "noteJa": "remove の語尾の /v/ が it の母音につながって、「リムーブ イット」が「リムービット」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "startSec": 27.708,
+   "endSec": 31.338,
+   "text": "It was a hot latte. I spilled it on the bus this morning.",
+   "translationJa": "ホットのラテです。今朝バスの中でこぼしてしまって。",
+   "chunks": [
+    {
+     "text": "It was a hot latte.",
+     "startSec": 27.708,
+     "endSec": 28.788
+    },
+    {
+     "text": "I spilled it on the bus this morning.",
+     "startSec": 29.228,
+     "endSec": 30.828
+    }
+   ],
+   "words": [
+    {
+     "text": "It",
+     "startSec": 27.708,
+     "endSec": 27.788
+    },
+    {
+     "text": "was",
+     "startSec": 27.788,
+     "endSec": 27.908
+    },
+    {
+     "text": "a",
+     "startSec": 27.908,
+     "endSec": 28.048
+    },
+    {
+     "text": "hot",
+     "startSec": 28.048,
+     "endSec": 28.248
+    },
+    {
+     "text": "latte.",
+     "startSec": 28.248,
+     "endSec": 28.788
+    },
+    {
+     "text": "I",
+     "startSec": 29.228,
+     "endSec": 29.328
+    },
+    {
+     "text": "spilled",
+     "startSec": 29.328,
+     "endSec": 29.608
+    },
+    {
+     "text": "it",
+     "startSec": 29.608,
+     "endSec": 29.828
+    },
+    {
+     "text": "on",
+     "startSec": 29.828,
+     "endSec": 29.948
+    },
+    {
+     "text": "the",
+     "startSec": 29.948,
+     "endSec": 30.048
+    },
+    {
+     "text": "bus",
+     "startSec": 30.048,
+     "endSec": 30.248
+    },
+    {
+     "text": "this",
+     "startSec": 30.248,
+     "endSec": 30.488
+    },
+    {
+     "text": "morning.",
+     "startSec": 30.488,
+     "endSec": 30.828
+    }
+   ],
+   "linking": [
+    {
+     "span": "spilled it",
+     "type": "linking",
+     "ipa": "/spɪld‿ɪt/",
+     "noteJa": "spilled の語尾の /d/ が it の母音につながって、「スピルド イット」が「スピルディット」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "startSec": 31.838,
+   "endSec": 37.145,
+   "text": "I see. Then we should treat it right away. And do you want us to press the shirts, too?",
+   "translationJa": "なるほど。それならすぐに処理したほうがいいですね。それから、シャツはプレスもいたしましょうか。",
+   "chunks": [
+    {
+     "text": "I see.",
+     "startSec": 31.838,
+     "endSec": 32.238
+    },
+    {
+     "text": "Then we should treat it right away.",
+     "startSec": 32.598,
+     "endSec": 34.058
+    },
+    {
+     "text": "And do you want us to press the shirts, too?",
+     "startSec": 34.638,
+     "endSec": 36.598
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 31.838,
+     "endSec": 31.958
+    },
+    {
+     "text": "see.",
+     "startSec": 31.958,
+     "endSec": 32.238
+    },
+    {
+     "text": "Then",
+     "startSec": 32.598,
+     "endSec": 32.858
+    },
+    {
+     "text": "we",
+     "startSec": 32.858,
+     "endSec": 32.998
+    },
+    {
+     "text": "should",
+     "startSec": 32.998,
+     "endSec": 33.198
+    },
+    {
+     "text": "treat",
+     "startSec": 33.198,
+     "endSec": 33.418
+    },
+    {
+     "text": "it",
+     "startSec": 33.418,
+     "endSec": 33.598
+    },
+    {
+     "text": "right",
+     "startSec": 33.598,
+     "endSec": 33.798
+    },
+    {
+     "text": "away.",
+     "startSec": 33.798,
+     "endSec": 34.058
+    },
+    {
+     "text": "And",
+     "startSec": 34.638,
+     "endSec": 34.778
+    },
+    {
+     "text": "do",
+     "startSec": 34.778,
+     "endSec": 34.918
+    },
+    {
+     "text": "you",
+     "startSec": 34.918,
+     "endSec": 34.998
+    },
+    {
+     "text": "want",
+     "startSec": 34.998,
+     "endSec": 35.178
+    },
+    {
+     "text": "us",
+     "startSec": 35.178,
+     "endSec": 35.338
+    },
+    {
+     "text": "to",
+     "startSec": 35.338,
+     "endSec": 35.478
+    },
+    {
+     "text": "press",
+     "startSec": 35.478,
+     "endSec": 35.638
+    },
+    {
+     "text": "the",
+     "startSec": 35.638,
+     "endSec": 35.838
+    },
+    {
+     "text": "shirts,",
+     "startSec": 35.838,
+     "endSec": 36.078
+    },
+    {
+     "text": "too?",
+     "startSec": 36.438,
+     "endSec": 36.598
+    }
+   ],
+   "linking": [
+    {
+     "span": "treat it",
+     "type": "flapping",
+     "ipa": "/triɾ‿ɪt/",
+     "noteJa": "treat の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「トリート イット」ではなく「トリーリット」のように聞こえます。"
+    },
+    {
+     "span": "want us",
+     "type": "linking",
+     "ipa": "/wɑnt‿əs/",
+     "noteJa": "want の語尾の /t/ が us の母音につながって、「ウォント アス」が「ウォンタス」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "startSec": 37.645,
+   "endSec": 41.582,
+   "text": "Yes, please. I need them for an important meeting on Monday morning.",
+   "translationJa": "はい、お願いします。月曜日の朝に大事な会議で着るんです。",
+   "chunks": [
+    {
+     "text": "Yes, please.",
+     "startSec": 37.645,
+     "endSec": 38.285
+    },
+    {
+     "text": "I need them for an important meeting",
+     "startSec": 38.705,
+     "endSec": 40.185
+    },
+    {
+     "text": "on Monday morning.",
+     "startSec": 40.185,
+     "endSec": 41.065
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 37.645,
+     "endSec": 37.825
+    },
+    {
+     "text": "please.",
+     "startSec": 38.025,
+     "endSec": 38.285
+    },
+    {
+     "text": "I",
+     "startSec": 38.705,
+     "endSec": 38.825
+    },
+    {
+     "text": "need",
+     "startSec": 38.825,
+     "endSec": 38.985
+    },
+    {
+     "text": "them",
+     "startSec": 38.985,
+     "endSec": 39.185
+    },
+    {
+     "text": "for",
+     "startSec": 39.185,
+     "endSec": 39.365
+    },
+    {
+     "text": "an",
+     "startSec": 39.365,
+     "endSec": 39.465
+    },
+    {
+     "text": "important",
+     "startSec": 39.465,
+     "endSec": 39.785
+    },
+    {
+     "text": "meeting",
+     "startSec": 39.785,
+     "endSec": 40.185
+    },
+    {
+     "text": "on",
+     "startSec": 40.185,
+     "endSec": 40.445
+    },
+    {
+     "text": "Monday",
+     "startSec": 40.445,
+     "endSec": 40.645
+    },
+    {
+     "text": "morning.",
+     "startSec": 40.645,
+     "endSec": 41.065
+    }
+   ],
+   "linking": [
+    {
+     "span": "on Monday",
+     "type": "assimilation",
+     "ipa": "/ɑm ˈmʌndeɪ/",
+     "noteJa": "on の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「オン マンデイ」ではなく「オム マンデイ」のように聞こえます。"
+    },
+    {
+     "span": "for an",
+     "type": "linking",
+     "ipa": "/fər‿ən/",
+     "noteJa": "for の語尾の /r/ が an の母音につながって、「フォー アン」が「フォラン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "startSec": 42.082,
+   "endSec": 48.177,
+   "text": "No problem. That will be twenty-five dollars, and you can pick everything up on Friday afternoon.",
+   "translationJa": "かしこまりました。25 ドルになります。金曜日の午後にすべてお受け取りいただけます。",
+   "chunks": [
+    {
+     "text": "No problem.",
+     "startSec": 42.082,
+     "endSec": 42.702
+    },
+    {
+     "text": "That will be twenty-five dollars,",
+     "startSec": 43.082,
+     "endSec": 44.182
+    },
+    {
+     "text": "and you can pick everything up on Friday afternoon.",
+     "startSec": 44.922,
+     "endSec": 47.222
+    }
+   ],
+   "words": [
+    {
+     "text": "No",
+     "startSec": 42.082,
+     "endSec": 42.282
+    },
+    {
+     "text": "problem.",
+     "startSec": 42.282,
+     "endSec": 42.702
+    },
+    {
+     "text": "That",
+     "startSec": 43.082,
+     "endSec": 43.322
+    },
+    {
+     "text": "will",
+     "startSec": 43.322,
+     "endSec": 43.462
+    },
+    {
+     "text": "be",
+     "startSec": 43.462,
+     "endSec": 43.622
+    },
+    {
+     "text": "twenty-five",
+     "startSec": 43.622,
+     "endSec": 43.946
+    },
+    {
+     "text": "dollars,",
+     "startSec": 43.946,
+     "endSec": 44.182
+    },
+    {
+     "text": "and",
+     "startSec": 44.922,
+     "endSec": 45.102
+    },
+    {
+     "text": "you",
+     "startSec": 45.102,
+     "endSec": 45.242
+    },
+    {
+     "text": "can",
+     "startSec": 45.242,
+     "endSec": 45.382
+    },
+    {
+     "text": "pick",
+     "startSec": 45.382,
+     "endSec": 45.542
+    },
+    {
+     "text": "everything",
+     "startSec": 45.542,
+     "endSec": 45.902
+    },
+    {
+     "text": "up",
+     "startSec": 45.902,
+     "endSec": 46.202
+    },
+    {
+     "text": "on",
+     "startSec": 46.202,
+     "endSec": 46.402
+    },
+    {
+     "text": "Friday",
+     "startSec": 46.402,
+     "endSec": 46.642
+    },
+    {
+     "text": "afternoon.",
+     "startSec": 46.642,
+     "endSec": 47.222
+    }
+   ],
+   "linking": [
+    {
+     "span": "can pick",
+     "type": "assimilation",
+     "ipa": "/kəm pɪk/",
+     "noteJa": "弱形の can (/kən/) の語尾の /n/ が次の両唇音 /p/ に合わせて /m/ に変わり、「キャン ピック」ではなく「カム ピック」のように聞こえます。"
+    },
+    {
+     "span": "pick everything",
+     "type": "linking",
+     "ipa": "/pɪk‿ˈɛvriθɪŋ/",
+     "noteJa": "pick の語尾の /k/ が everything の母音につながって、「ピック エブリシング」が「ピケブリシング」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "startSec": 48.677,
+   "endSec": 52.995,
+   "text": "Could I come in the evening instead? I cannot get here before six on weekdays.",
+   "translationJa": "代わりに夕方に来てもいいですか。平日は 6 時前には来られないんです。",
+   "chunks": [
+    {
+     "text": "Could I come in the evening instead?",
+     "startSec": 48.677,
+     "endSec": 49.897
+    },
+    {
+     "text": "I cannot get here before six on weekdays.",
+     "startSec": 49.897,
+     "endSec": 52.377
+    }
+   ],
+   "words": [
+    {
+     "text": "Could",
+     "startSec": 48.677,
+     "endSec": 48.777
+    },
+    {
+     "text": "I",
+     "startSec": 48.777,
+     "endSec": 48.877
+    },
+    {
+     "text": "come",
+     "startSec": 48.877,
+     "endSec": 49.057
+    },
+    {
+     "text": "in",
+     "startSec": 49.057,
+     "endSec": 49.157
+    },
+    {
+     "text": "the",
+     "startSec": 49.157,
+     "endSec": 49.237
+    },
+    {
+     "text": "evening",
+     "startSec": 49.237,
+     "endSec": 49.477
+    },
+    {
+     "text": "instead?",
+     "startSec": 49.477,
+     "endSec": 49.897
+    },
+    {
+     "text": "I",
+     "startSec": 49.897,
+     "endSec": 50.497
+    },
+    {
+     "text": "cannot",
+     "startSec": 50.497,
+     "endSec": 50.697
+    },
+    {
+     "text": "get",
+     "startSec": 50.697,
+     "endSec": 50.957
+    },
+    {
+     "text": "here",
+     "startSec": 50.957,
+     "endSec": 51.157
+    },
+    {
+     "text": "before",
+     "startSec": 51.157,
+     "endSec": 51.397
+    },
+    {
+     "text": "six",
+     "startSec": 51.397,
+     "endSec": 51.737
+    },
+    {
+     "text": "on",
+     "startSec": 51.737,
+     "endSec": 51.957
+    },
+    {
+     "text": "weekdays.",
+     "startSec": 51.957,
+     "endSec": 52.377
+    }
+   ],
+   "linking": [
+    {
+     "span": "cannot get",
+     "type": "assimilation",
+     "ipa": "/ˈkænɑk ɡɛt/",
+     "noteJa": "cannot の語尾の /t/ が次の軟口蓋音 /ɡ/ の影響で /k/ に近づき、破裂せずに次へ移るため、「キャノット ゲット」ではなく「キャナッゲット」のように聞こえます。"
+    },
+    {
+     "span": "come in",
+     "type": "linking",
+     "ipa": "/kʌm‿ɪn/",
+     "noteJa": "come の語尾の /m/ が in の母音につながって、「カム イン」が「カミン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "startSec": 53.495,
+   "endSec": 58.597,
+   "text": "Of course. We close at eight, so that gives you plenty of time after work.",
+   "translationJa": "もちろんです。8 時まで営業していますので、お仕事の後でも十分間に合います。",
+   "chunks": [
+    {
+     "text": "Of course.",
+     "startSec": 53.495,
+     "endSec": 53.855
+    },
+    {
+     "text": "We close at eight,",
+     "startSec": 54.415,
+     "endSec": 55.355
+    },
+    {
+     "text": "so that gives you plenty of time after work.",
+     "startSec": 55.655,
+     "endSec": 57.715
+    }
+   ],
+   "words": [
+    {
+     "text": "Of",
+     "startSec": 53.495,
+     "endSec": 53.655
+    },
+    {
+     "text": "course.",
+     "startSec": 53.655,
+     "endSec": 53.855
+    },
+    {
+     "text": "We",
+     "startSec": 54.415,
+     "endSec": 54.615
+    },
+    {
+     "text": "close",
+     "startSec": 54.615,
+     "endSec": 54.875
+    },
+    {
+     "text": "at",
+     "startSec": 54.875,
+     "endSec": 55.135
+    },
+    {
+     "text": "eight,",
+     "startSec": 55.135,
+     "endSec": 55.355
+    },
+    {
+     "text": "so",
+     "startSec": 55.655,
+     "endSec": 55.855
+    },
+    {
+     "text": "that",
+     "startSec": 55.855,
+     "endSec": 55.995
+    },
+    {
+     "text": "gives",
+     "startSec": 55.995,
+     "endSec": 56.215
+    },
+    {
+     "text": "you",
+     "startSec": 56.215,
+     "endSec": 56.395
+    },
+    {
+     "text": "plenty",
+     "startSec": 56.395,
+     "endSec": 56.635
+    },
+    {
+     "text": "of",
+     "startSec": 56.635,
+     "endSec": 56.855
+    },
+    {
+     "text": "time",
+     "startSec": 56.855,
+     "endSec": 57.055
+    },
+    {
+     "text": "after",
+     "startSec": 57.055,
+     "endSec": 57.435
+    },
+    {
+     "text": "work.",
+     "startSec": 57.435,
+     "endSec": 57.715
+    }
+   ],
+   "linking": [
+    {
+     "span": "that gives",
+     "type": "assimilation",
+     "ipa": "/ðæk ɡɪvz/",
+     "noteJa": "that の語尾の /t/ が次の軟口蓋音 /ɡ/ の影響で /k/ に近づき、破裂せずに次へ移るため、「ザット ギブズ」ではなく「ザッギブズ」のように聞こえます。"
+    },
+    {
+     "span": "close at",
+     "type": "linking",
+     "ipa": "/kloʊz‿æt/",
+     "noteJa": "close の語尾の /z/ が at の母音につながって、「クローズ アット」が「クローザット」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "male",
+   "startSec": 59.097,
+   "endSec": 63.965,
+   "text": "Great, thank you. Next time, I will also bring my brown coat for the winter.",
+   "translationJa": "よかった、ありがとうございます。次は冬用の茶色いコートも持ってきます。",
+   "chunks": [
+    {
+     "text": "Great, thank you.",
+     "startSec": 59.097,
+     "endSec": 59.977
+    },
+    {
+     "text": "Next time, I will also bring my brown coat for the winter.",
+     "startSec": 59.977,
+     "endSec": 62.997
+    }
+   ],
+   "words": [
+    {
+     "text": "Great,",
+     "startSec": 59.097,
+     "endSec": 59.317
+    },
+    {
+     "text": "thank",
+     "startSec": 59.577,
+     "endSec": 59.717
+    },
+    {
+     "text": "you.",
+     "startSec": 59.717,
+     "endSec": 59.977
+    },
+    {
+     "text": "Next",
+     "startSec": 59.977,
+     "endSec": 60.417
+    },
+    {
+     "text": "time,",
+     "startSec": 60.417,
+     "endSec": 60.837
+    },
+    {
+     "text": "I",
+     "startSec": 60.837,
+     "endSec": 61.137
+    },
+    {
+     "text": "will",
+     "startSec": 61.137,
+     "endSec": 61.257
+    },
+    {
+     "text": "also",
+     "startSec": 61.257,
+     "endSec": 61.577
+    },
+    {
+     "text": "bring",
+     "startSec": 61.577,
+     "endSec": 61.817
+    },
+    {
+     "text": "my",
+     "startSec": 61.817,
+     "endSec": 61.977
+    },
+    {
+     "text": "brown",
+     "startSec": 61.977,
+     "endSec": 62.197
+    },
+    {
+     "text": "coat",
+     "startSec": 62.197,
+     "endSec": 62.497
+    },
+    {
+     "text": "for",
+     "startSec": 62.497,
+     "endSec": 62.697
+    },
+    {
+     "text": "the",
+     "startSec": 62.697,
+     "endSec": 62.777
+    },
+    {
+     "text": "winter.",
+     "startSec": 62.777,
+     "endSec": 62.997
+    }
+   ],
+   "linking": [
+    {
+     "span": "brown coat",
+     "type": "assimilation",
+     "ipa": "/braʊŋ koʊt/",
+     "noteJa": "brown の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「ブラウンコート」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+    },
+    {
+     "span": "Next time,",
+     "type": "elision",
+     "ipa": "/nɛks taɪm/",
+     "noteJa": "next の語尾の /t/ が /ks/ と次の /t/ に挟まれて脱落し、「ネクスト タイム」ではなく「ネクスタイム」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

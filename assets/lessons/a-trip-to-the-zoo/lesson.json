@@ -1,0 +1,1387 @@
+{
+ "id": "a-trip-to-the-zoo",
+ "title": "A Trip to the Zoo",
+ "titleJa": "動物園へ行こう",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "zoo",
+ "audio": "audio.m4a",
+ "durationSec": 62.566,
+ "speakerNames": {
+  "female": "Amy",
+  "male": "Leo"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-16T20:35:17Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "female",
+   "startSec": 0.0,
+   "endSec": 5.323,
+   "text": "Leo, look at this map. The elephants are all the way at the far end of the zoo.",
+   "translationJa": "レオ、この地図を見て。ゾウは動物園のいちばん奥にいるよ。",
+   "chunks": [
+    {
+     "text": "Leo, look at this map.",
+     "startSec": 0.0,
+     "endSec": 1.48
+    },
+    {
+     "text": "The elephants are all the way",
+     "startSec": 2.08,
+     "endSec": 3.3
+    },
+    {
+     "text": "at the far end of the zoo.",
+     "startSec": 3.3,
+     "endSec": 4.44
+    }
+   ],
+   "words": [
+    {
+     "text": "Leo,",
+     "startSec": 0.0,
+     "endSec": 0.28
+    },
+    {
+     "text": "look",
+     "startSec": 0.68,
+     "endSec": 0.9
+    },
+    {
+     "text": "at",
+     "startSec": 0.9,
+     "endSec": 1.04
+    },
+    {
+     "text": "this",
+     "startSec": 1.04,
+     "endSec": 1.24
+    },
+    {
+     "text": "map.",
+     "startSec": 1.24,
+     "endSec": 1.48
+    },
+    {
+     "text": "The",
+     "startSec": 2.08,
+     "endSec": 2.16
+    },
+    {
+     "text": "elephants",
+     "startSec": 2.16,
+     "endSec": 2.5
+    },
+    {
+     "text": "are",
+     "startSec": 2.5,
+     "endSec": 2.82
+    },
+    {
+     "text": "all",
+     "startSec": 2.82,
+     "endSec": 3.04
+    },
+    {
+     "text": "the",
+     "startSec": 3.04,
+     "endSec": 3.14
+    },
+    {
+     "text": "way",
+     "startSec": 3.14,
+     "endSec": 3.3
+    },
+    {
+     "text": "at",
+     "startSec": 3.3,
+     "endSec": 3.46
+    },
+    {
+     "text": "the",
+     "startSec": 3.46,
+     "endSec": 3.56
+    },
+    {
+     "text": "far",
+     "startSec": 3.56,
+     "endSec": 3.74
+    },
+    {
+     "text": "end",
+     "startSec": 3.74,
+     "endSec": 4.02
+    },
+    {
+     "text": "of",
+     "startSec": 4.02,
+     "endSec": 4.16
+    },
+    {
+     "text": "the",
+     "startSec": 4.16,
+     "endSec": 4.26
+    },
+    {
+     "text": "zoo.",
+     "startSec": 4.26,
+     "endSec": 4.44
+    }
+   ],
+   "linking": [
+    {
+     "span": "The elephants",
+     "type": "intrusion",
+     "ipa": "/ði‿j‿ˈɛləfənts/",
+     "noteJa": "the の母音 /i/ の後ろに /j/ が挟まって elephants につながり、「ザ エレファンツ」ではなく「ジイェレファンツ」のように聞こえます。"
+    },
+    {
+     "span": "look at",
+     "type": "linking",
+     "ipa": "/lʊk‿æt/",
+     "noteJa": "look の語尾の /k/ が at の母音につながって、「ルック アット」が「ルカット」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "male",
+   "startSec": 5.823,
+   "endSec": 9.531,
+   "text": "Then let's go over there first. I want to see them eat their lunch.",
+   "translationJa": "じゃあ、先にそっちへ行こう。ゾウがお昼ごはんを食べるところが見たいんだ。",
+   "chunks": [
+    {
+     "text": "Then let's go over there first.",
+     "startSec": 5.823,
+     "endSec": 7.083
+    },
+    {
+     "text": "I want to see them eat their lunch.",
+     "startSec": 7.623,
+     "endSec": 8.943
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 5.823,
+     "endSec": 5.983
+    },
+    {
+     "text": "let's",
+     "startSec": 5.983,
+     "endSec": 6.243
+    },
+    {
+     "text": "go",
+     "startSec": 6.243,
+     "endSec": 6.363
+    },
+    {
+     "text": "over",
+     "startSec": 6.363,
+     "endSec": 6.563
+    },
+    {
+     "text": "there",
+     "startSec": 6.563,
+     "endSec": 6.743
+    },
+    {
+     "text": "first.",
+     "startSec": 6.743,
+     "endSec": 7.083
+    },
+    {
+     "text": "I",
+     "startSec": 7.623,
+     "endSec": 7.723
+    },
+    {
+     "text": "want",
+     "startSec": 7.723,
+     "endSec": 7.863
+    },
+    {
+     "text": "to",
+     "startSec": 7.863,
+     "endSec": 8.003
+    },
+    {
+     "text": "see",
+     "startSec": 8.003,
+     "endSec": 8.183
+    },
+    {
+     "text": "them",
+     "startSec": 8.183,
+     "endSec": 8.343
+    },
+    {
+     "text": "eat",
+     "startSec": 8.343,
+     "endSec": 8.483
+    },
+    {
+     "text": "their",
+     "startSec": 8.483,
+     "endSec": 8.663
+    },
+    {
+     "text": "lunch.",
+     "startSec": 8.663,
+     "endSec": 8.943
+    }
+   ],
+   "linking": [
+    {
+     "span": "go over",
+     "type": "intrusion",
+     "ipa": "/ɡoʊ‿w‿ˈoʊvər/",
+     "noteJa": "go の母音 /oʊ/ の後ろに /w/ が挟まって over につながり、「ゴー オーバー」ではなく「ゴウウォウバー」のように聞こえます。"
+    },
+    {
+     "span": "want to",
+     "type": "reduction",
+     "ipa": "/ˈwɑnə/",
+     "noteJa": "want to が縮まって /ˈwɑnə/ になり、「ウォント トゥー」ではなく「ワナ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "startSec": 10.031,
+   "endSec": 15.461,
+   "text": "Good idea. The sign says they eat at eleven, so we have about twenty minutes.",
+   "translationJa": "いいね。看板によると 11 時にごはんだから、あと 20 分くらいあるよ。",
+   "chunks": [
+    {
+     "text": "Good idea.",
+     "startSec": 10.031,
+     "endSec": 10.611
+    },
+    {
+     "text": "The sign says they eat at eleven,",
+     "startSec": 11.051,
+     "endSec": 12.571
+    },
+    {
+     "text": "so we have about twenty minutes.",
+     "startSec": 12.951,
+     "endSec": 14.411
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 10.031,
+     "endSec": 10.191
+    },
+    {
+     "text": "idea.",
+     "startSec": 10.191,
+     "endSec": 10.611
+    },
+    {
+     "text": "The",
+     "startSec": 11.051,
+     "endSec": 11.131
+    },
+    {
+     "text": "sign",
+     "startSec": 11.131,
+     "endSec": 11.331
+    },
+    {
+     "text": "says",
+     "startSec": 11.331,
+     "endSec": 11.711
+    },
+    {
+     "text": "they",
+     "startSec": 11.711,
+     "endSec": 11.911
+    },
+    {
+     "text": "eat",
+     "startSec": 11.911,
+     "endSec": 12.111
+    },
+    {
+     "text": "at",
+     "startSec": 12.111,
+     "endSec": 12.271
+    },
+    {
+     "text": "eleven,",
+     "startSec": 12.271,
+     "endSec": 12.571
+    },
+    {
+     "text": "so",
+     "startSec": 12.951,
+     "endSec": 13.171
+    },
+    {
+     "text": "we",
+     "startSec": 13.171,
+     "endSec": 13.291
+    },
+    {
+     "text": "have",
+     "startSec": 13.291,
+     "endSec": 13.471
+    },
+    {
+     "text": "about",
+     "startSec": 13.471,
+     "endSec": 13.691
+    },
+    {
+     "text": "twenty",
+     "startSec": 13.691,
+     "endSec": 14.071
+    },
+    {
+     "text": "minutes.",
+     "startSec": 14.071,
+     "endSec": 14.411
+    }
+   ],
+   "linking": [
+    {
+     "span": "they eat",
+     "type": "intrusion",
+     "ipa": "/ðeɪ‿j‿it/",
+     "noteJa": "they の母音 /eɪ/ の後ろに /j/ が挟まって eat につながり、「ゼイ イート」ではなく「ゼイィート」のように聞こえます。"
+    },
+    {
+     "span": "at eleven,",
+     "type": "flapping",
+     "ipa": "/æɾ‿ɪˈlɛvən/",
+     "noteJa": "at の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「アット イレブン」ではなく「アリレブン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "startSec": 15.961,
+   "endSec": 19.782,
+   "text": "On the way, can we see the otters? They are my favorite animals.",
+   "translationJa": "途中でカワウソを見られるかな。いちばん好きな動物なんだ。",
+   "chunks": [
+    {
+     "text": "On the way,",
+     "startSec": 15.961,
+     "endSec": 16.321
+    },
+    {
+     "text": "can we see the otters?",
+     "startSec": 16.661,
+     "endSec": 17.521
+    },
+    {
+     "text": "They are my favorite animals.",
+     "startSec": 18.021,
+     "endSec": 19.101
+    }
+   ],
+   "words": [
+    {
+     "text": "On",
+     "startSec": 15.961,
+     "endSec": 16.061
+    },
+    {
+     "text": "the",
+     "startSec": 16.061,
+     "endSec": 16.141
+    },
+    {
+     "text": "way,",
+     "startSec": 16.141,
+     "endSec": 16.321
+    },
+    {
+     "text": "can",
+     "startSec": 16.661,
+     "endSec": 16.781
+    },
+    {
+     "text": "we",
+     "startSec": 16.781,
+     "endSec": 16.881
+    },
+    {
+     "text": "see",
+     "startSec": 16.881,
+     "endSec": 17.041
+    },
+    {
+     "text": "the",
+     "startSec": 17.041,
+     "endSec": 17.181
+    },
+    {
+     "text": "otters?",
+     "startSec": 17.181,
+     "endSec": 17.521
+    },
+    {
+     "text": "They",
+     "startSec": 18.021,
+     "endSec": 18.161
+    },
+    {
+     "text": "are",
+     "startSec": 18.161,
+     "endSec": 18.241
+    },
+    {
+     "text": "my",
+     "startSec": 18.241,
+     "endSec": 18.361
+    },
+    {
+     "text": "favorite",
+     "startSec": 18.361,
+     "endSec": 18.721
+    },
+    {
+     "text": "animals.",
+     "startSec": 18.721,
+     "endSec": 19.101
+    }
+   ],
+   "linking": [
+    {
+     "span": "the otters?",
+     "type": "intrusion",
+     "ipa": "/ði‿j‿ˈɑɾərz/",
+     "noteJa": "the の母音 /i/ の後ろに /j/ が挟まって otters につながり、「ザ オッターズ」ではなく「ジヤラーズ」のように聞こえます。"
+    },
+    {
+     "span": "They are",
+     "type": "intrusion",
+     "ipa": "/ðeɪ‿j‿ɑr/",
+     "noteJa": "they の母音 /eɪ/ の後ろに /j/ が挟まって are につながり、「ゼイ アー」ではなく「ゼイヤー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "startSec": 20.282,
+   "endSec": 26.114,
+   "text": "Sure, the otter pool is right behind the gift shop. Look, two of them are swimming now.",
+   "translationJa": "いいよ、カワウソの池はおみやげ屋さんのすぐ裏だよ。見て、2 匹泳いでる。",
+   "chunks": [
+    {
+     "text": "Sure, the otter pool is right behind the gift shop.",
+     "startSec": 20.282,
+     "endSec": 23.042
+    },
+    {
+     "text": "Look, two of them are swimming now.",
+     "startSec": 23.602,
+     "endSec": 25.562
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure,",
+     "startSec": 20.282,
+     "endSec": 20.582
+    },
+    {
+     "text": "the",
+     "startSec": 20.922,
+     "endSec": 21.082
+    },
+    {
+     "text": "otter",
+     "startSec": 21.082,
+     "endSec": 21.442
+    },
+    {
+     "text": "pool",
+     "startSec": 21.442,
+     "endSec": 21.662
+    },
+    {
+     "text": "is",
+     "startSec": 21.662,
+     "endSec": 21.862
+    },
+    {
+     "text": "right",
+     "startSec": 21.862,
+     "endSec": 22.022
+    },
+    {
+     "text": "behind",
+     "startSec": 22.022,
+     "endSec": 22.342
+    },
+    {
+     "text": "the",
+     "startSec": 22.342,
+     "endSec": 22.582
+    },
+    {
+     "text": "gift",
+     "startSec": 22.582,
+     "endSec": 22.742
+    },
+    {
+     "text": "shop.",
+     "startSec": 22.742,
+     "endSec": 23.042
+    },
+    {
+     "text": "Look,",
+     "startSec": 23.602,
+     "endSec": 23.862
+    },
+    {
+     "text": "two",
+     "startSec": 24.282,
+     "endSec": 24.542
+    },
+    {
+     "text": "of",
+     "startSec": 24.542,
+     "endSec": 24.662
+    },
+    {
+     "text": "them",
+     "startSec": 24.662,
+     "endSec": 24.822
+    },
+    {
+     "text": "are",
+     "startSec": 24.822,
+     "endSec": 24.942
+    },
+    {
+     "text": "swimming",
+     "startSec": 24.942,
+     "endSec": 25.222
+    },
+    {
+     "text": "now.",
+     "startSec": 25.222,
+     "endSec": 25.562
+    }
+   ],
+   "linking": [
+    {
+     "span": "two of",
+     "type": "intrusion",
+     "ipa": "/tuː‿w‿əv/",
+     "noteJa": "two の母音 /uː/ の後ろに /w/ が挟まって of につながり、「トゥー オブ」ではなく「トゥーウォブ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "startSec": 26.614,
+   "endSec": 31.78,
+   "text": "So cute! And look, the baby otter is lying on its back with a little shell.",
+   "translationJa": "かわいい！ ほら、赤ちゃんカワウソが小さな貝を持って仰向けに寝てるよ。",
+   "chunks": [
+    {
+     "text": "So cute!",
+     "startSec": 26.614,
+     "endSec": 27.174
+    },
+    {
+     "text": "And look, the baby otter is lying on its back",
+     "startSec": 27.534,
+     "endSec": 30.014
+    },
+    {
+     "text": "with a little shell.",
+     "startSec": 30.014,
+     "endSec": 30.874
+    }
+   ],
+   "words": [
+    {
+     "text": "So",
+     "startSec": 26.614,
+     "endSec": 26.794
+    },
+    {
+     "text": "cute!",
+     "startSec": 26.794,
+     "endSec": 27.174
+    },
+    {
+     "text": "And",
+     "startSec": 27.534,
+     "endSec": 27.674
+    },
+    {
+     "text": "look,",
+     "startSec": 27.674,
+     "endSec": 27.914
+    },
+    {
+     "text": "the",
+     "startSec": 27.914,
+     "endSec": 28.334
+    },
+    {
+     "text": "baby",
+     "startSec": 28.334,
+     "endSec": 28.614
+    },
+    {
+     "text": "otter",
+     "startSec": 28.614,
+     "endSec": 29.054
+    },
+    {
+     "text": "is",
+     "startSec": 29.054,
+     "endSec": 29.214
+    },
+    {
+     "text": "lying",
+     "startSec": 29.214,
+     "endSec": 29.414
+    },
+    {
+     "text": "on",
+     "startSec": 29.414,
+     "endSec": 29.634
+    },
+    {
+     "text": "its",
+     "startSec": 29.634,
+     "endSec": 29.774
+    },
+    {
+     "text": "back",
+     "startSec": 29.774,
+     "endSec": 30.014
+    },
+    {
+     "text": "with",
+     "startSec": 30.014,
+     "endSec": 30.254
+    },
+    {
+     "text": "a",
+     "startSec": 30.254,
+     "endSec": 30.354
+    },
+    {
+     "text": "little",
+     "startSec": 30.354,
+     "endSec": 30.554
+    },
+    {
+     "text": "shell.",
+     "startSec": 30.554,
+     "endSec": 30.874
+    }
+   ],
+   "linking": [
+    {
+     "span": "baby otter",
+     "type": "intrusion",
+     "ipa": "/ˈbeɪbi‿j‿ˈɑɾər/",
+     "noteJa": "baby の母音 /i/ の後ろに /j/ が挟まって otter につながり、「ベイビー オッター」ではなく「ベイビーヤラー」のように聞こえます。"
+    },
+    {
+     "span": "lying on",
+     "type": "linking",
+     "ipa": "/ˈlaɪɪŋ‿ɑn/",
+     "noteJa": "lying の語尾の /ŋ/ が on の母音につながって、「ライイング オン」が「ライインゴン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "startSec": 32.28,
+   "endSec": 36.486,
+   "text": "Let me take a picture. Can you stay over there by the fence for a second?",
+   "translationJa": "写真を撮らせて。ちょっとだけ柵のそばに立っていてくれる？",
+   "chunks": [
+    {
+     "text": "Let me take a picture.",
+     "startSec": 32.28,
+     "endSec": 33.34
+    },
+    {
+     "text": "Can you stay over there by the fence",
+     "startSec": 33.9,
+     "endSec": 35.26
+    },
+    {
+     "text": "for a second?",
+     "startSec": 35.26,
+     "endSec": 35.94
+    }
+   ],
+   "words": [
+    {
+     "text": "Let",
+     "startSec": 32.28,
+     "endSec": 32.44
+    },
+    {
+     "text": "me",
+     "startSec": 32.44,
+     "endSec": 32.58
+    },
+    {
+     "text": "take",
+     "startSec": 32.58,
+     "endSec": 32.82
+    },
+    {
+     "text": "a",
+     "startSec": 32.82,
+     "endSec": 32.96
+    },
+    {
+     "text": "picture.",
+     "startSec": 32.96,
+     "endSec": 33.34
+    },
+    {
+     "text": "Can",
+     "startSec": 33.9,
+     "endSec": 34.0
+    },
+    {
+     "text": "you",
+     "startSec": 34.0,
+     "endSec": 34.12
+    },
+    {
+     "text": "stay",
+     "startSec": 34.12,
+     "endSec": 34.34
+    },
+    {
+     "text": "over",
+     "startSec": 34.34,
+     "endSec": 34.6
+    },
+    {
+     "text": "there",
+     "startSec": 34.6,
+     "endSec": 34.78
+    },
+    {
+     "text": "by",
+     "startSec": 34.78,
+     "endSec": 34.96
+    },
+    {
+     "text": "the",
+     "startSec": 34.96,
+     "endSec": 35.06
+    },
+    {
+     "text": "fence",
+     "startSec": 35.06,
+     "endSec": 35.26
+    },
+    {
+     "text": "for",
+     "startSec": 35.26,
+     "endSec": 35.54
+    },
+    {
+     "text": "a",
+     "startSec": 35.54,
+     "endSec": 35.64
+    },
+    {
+     "text": "second?",
+     "startSec": 35.64,
+     "endSec": 35.94
+    }
+   ],
+   "linking": [
+    {
+     "span": "stay over",
+     "type": "intrusion",
+     "ipa": "/steɪ‿j‿ˈoʊvər/",
+     "noteJa": "stay の母音 /eɪ/ の後ろに /j/ が挟まって over につながり、「ステイ オーバー」ではなく「ステイヨウバー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "startSec": 36.986,
+   "endSec": 42.406,
+   "text": "Sure. Do I look OK? The sun is so bright that I can hardly open my eyes.",
+   "translationJa": "いいよ。変じゃないかな。日差しがまぶしくて、目がほとんど開けられないよ。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 36.986,
+     "endSec": 37.266
+    },
+    {
+     "text": "Do I look OK?",
+     "startSec": 37.586,
+     "endSec": 38.266
+    },
+    {
+     "text": "The sun is so bright that I can hardly open my eyes.",
+     "startSec": 38.786,
+     "endSec": 41.366
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 36.986,
+     "endSec": 37.266
+    },
+    {
+     "text": "Do",
+     "startSec": 37.586,
+     "endSec": 37.686
+    },
+    {
+     "text": "I",
+     "startSec": 37.686,
+     "endSec": 37.806
+    },
+    {
+     "text": "look",
+     "startSec": 37.806,
+     "endSec": 37.966
+    },
+    {
+     "text": "OK?",
+     "startSec": 37.966,
+     "endSec": 38.266
+    },
+    {
+     "text": "The",
+     "startSec": 38.786,
+     "endSec": 38.886
+    },
+    {
+     "text": "sun",
+     "startSec": 38.886,
+     "endSec": 39.086
+    },
+    {
+     "text": "is",
+     "startSec": 39.086,
+     "endSec": 39.266
+    },
+    {
+     "text": "so",
+     "startSec": 39.266,
+     "endSec": 39.466
+    },
+    {
+     "text": "bright",
+     "startSec": 39.466,
+     "endSec": 39.786
+    },
+    {
+     "text": "that",
+     "startSec": 39.786,
+     "endSec": 40.046
+    },
+    {
+     "text": "I",
+     "startSec": 40.046,
+     "endSec": 40.126
+    },
+    {
+     "text": "can",
+     "startSec": 40.126,
+     "endSec": 40.246
+    },
+    {
+     "text": "hardly",
+     "startSec": 40.246,
+     "endSec": 40.506
+    },
+    {
+     "text": "open",
+     "startSec": 40.506,
+     "endSec": 40.906
+    },
+    {
+     "text": "my",
+     "startSec": 40.906,
+     "endSec": 41.086
+    },
+    {
+     "text": "eyes.",
+     "startSec": 41.086,
+     "endSec": 41.366
+    }
+   ],
+   "linking": [
+    {
+     "span": "Do I",
+     "type": "intrusion",
+     "ipa": "/duː‿w‿aɪ/",
+     "noteJa": "do の母音 /uː/ の後ろに /w/ が挟まって I につながり、「ドゥー アイ」ではなく「ドゥーワイ」のように聞こえます。"
+    },
+    {
+     "span": "sun is",
+     "type": "linking",
+     "ipa": "/sʌn‿ɪz/",
+     "noteJa": "sun の語尾の /n/ が is の母音につながって、「サン イズ」が「サニズ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "startSec": 42.906,
+   "endSec": 48.271,
+   "text": "You look great. Now it is almost eleven, so we should hurry to the elephants.",
+   "translationJa": "すてきだよ。もうすぐ 11 時だから、急いでゾウのところへ行こう。",
+   "chunks": [
+    {
+     "text": "You look great.",
+     "startSec": 42.906,
+     "endSec": 43.646
+    },
+    {
+     "text": "Now it is almost eleven,",
+     "startSec": 44.026,
+     "endSec": 45.346
+    },
+    {
+     "text": "so we should hurry to the elephants.",
+     "startSec": 45.706,
+     "endSec": 47.086
+    }
+   ],
+   "words": [
+    {
+     "text": "You",
+     "startSec": 42.906,
+     "endSec": 43.066
+    },
+    {
+     "text": "look",
+     "startSec": 43.066,
+     "endSec": 43.266
+    },
+    {
+     "text": "great.",
+     "startSec": 43.266,
+     "endSec": 43.646
+    },
+    {
+     "text": "Now",
+     "startSec": 44.026,
+     "endSec": 44.266
+    },
+    {
+     "text": "it",
+     "startSec": 44.266,
+     "endSec": 44.466
+    },
+    {
+     "text": "is",
+     "startSec": 44.466,
+     "endSec": 44.566
+    },
+    {
+     "text": "almost",
+     "startSec": 44.566,
+     "endSec": 44.866
+    },
+    {
+     "text": "eleven,",
+     "startSec": 44.866,
+     "endSec": 45.346
+    },
+    {
+     "text": "so",
+     "startSec": 45.706,
+     "endSec": 45.926
+    },
+    {
+     "text": "we",
+     "startSec": 45.926,
+     "endSec": 46.046
+    },
+    {
+     "text": "should",
+     "startSec": 46.046,
+     "endSec": 46.226
+    },
+    {
+     "text": "hurry",
+     "startSec": 46.226,
+     "endSec": 46.446
+    },
+    {
+     "text": "to",
+     "startSec": 46.446,
+     "endSec": 46.686
+    },
+    {
+     "text": "the",
+     "startSec": 46.686,
+     "endSec": 46.786
+    },
+    {
+     "text": "elephants.",
+     "startSec": 46.786,
+     "endSec": 47.086
+    }
+   ],
+   "linking": [
+    {
+     "span": "Now it",
+     "type": "intrusion",
+     "ipa": "/naʊ‿w‿ɪt/",
+     "noteJa": "now の母音 /aʊ/ の後ろに /w/ が挟まって it につながり、「ナウ イット」ではなく「ナウウィット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "startSec": 48.771,
+   "endSec": 53.318,
+   "text": "Look, there are three elephants, and the baby is eating apples from the keeper.",
+   "translationJa": "見て、ゾウが 3 頭いるよ。子ゾウが飼育員さんからりんごをもらって食べてる。",
+   "chunks": [
+    {
+     "text": "Look, there are three elephants,",
+     "startSec": 48.771,
+     "endSec": 50.111
+    },
+    {
+     "text": "and the baby is eating apples from the keeper.",
+     "startSec": 50.111,
+     "endSec": 52.311
+    }
+   ],
+   "words": [
+    {
+     "text": "Look,",
+     "startSec": 48.771,
+     "endSec": 48.991
+    },
+    {
+     "text": "there",
+     "startSec": 48.991,
+     "endSec": 49.351
+    },
+    {
+     "text": "are",
+     "startSec": 49.351,
+     "endSec": 49.471
+    },
+    {
+     "text": "three",
+     "startSec": 49.471,
+     "endSec": 49.731
+    },
+    {
+     "text": "elephants,",
+     "startSec": 49.731,
+     "endSec": 50.111
+    },
+    {
+     "text": "and",
+     "startSec": 50.111,
+     "endSec": 50.611
+    },
+    {
+     "text": "the",
+     "startSec": 50.611,
+     "endSec": 50.691
+    },
+    {
+     "text": "baby",
+     "startSec": 50.691,
+     "endSec": 50.911
+    },
+    {
+     "text": "is",
+     "startSec": 50.911,
+     "endSec": 51.171
+    },
+    {
+     "text": "eating",
+     "startSec": 51.171,
+     "endSec": 51.351
+    },
+    {
+     "text": "apples",
+     "startSec": 51.351,
+     "endSec": 51.671
+    },
+    {
+     "text": "from",
+     "startSec": 51.671,
+     "endSec": 51.991
+    },
+    {
+     "text": "the",
+     "startSec": 51.991,
+     "endSec": 52.091
+    },
+    {
+     "text": "keeper.",
+     "startSec": 52.091,
+     "endSec": 52.311
+    }
+   ],
+   "linking": [
+    {
+     "span": "three elephants,",
+     "type": "intrusion",
+     "ipa": "/θriː‿j‿ˈɛləfənts/",
+     "noteJa": "three の母音 /iː/ の後ろに /j/ が挟まって elephants につながり、「スリー エレファンツ」ではなく「スリーイェレファンツ」のように聞こえます。"
+    },
+    {
+     "span": "baby is",
+     "type": "intrusion",
+     "ipa": "/ˈbeɪbi‿j‿ɪz/",
+     "noteJa": "baby の母音 /i/ の後ろに /j/ が挟まって is につながり、「ベイビー イズ」ではなく「ベイビーィズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "startSec": 53.818,
+   "endSec": 58.211,
+   "text": "Now I see why everyone comes at feeding time. It was really worth it.",
+   "translationJa": "みんながごはんの時間に来る理由がわかったよ。本当に来た甲斐があったね。",
+   "chunks": [
+    {
+     "text": "Now I see why everyone comes at feeding time.",
+     "startSec": 53.818,
+     "endSec": 56.058
+    },
+    {
+     "text": "It was really worth it.",
+     "startSec": 56.558,
+     "endSec": 57.798
+    }
+   ],
+   "words": [
+    {
+     "text": "Now",
+     "startSec": 53.818,
+     "endSec": 53.958
+    },
+    {
+     "text": "I",
+     "startSec": 53.958,
+     "endSec": 54.138
+    },
+    {
+     "text": "see",
+     "startSec": 54.138,
+     "endSec": 54.318
+    },
+    {
+     "text": "why",
+     "startSec": 54.318,
+     "endSec": 54.518
+    },
+    {
+     "text": "everyone",
+     "startSec": 54.518,
+     "endSec": 54.858
+    },
+    {
+     "text": "comes",
+     "startSec": 54.858,
+     "endSec": 55.218
+    },
+    {
+     "text": "at",
+     "startSec": 55.218,
+     "endSec": 55.418
+    },
+    {
+     "text": "feeding",
+     "startSec": 55.418,
+     "endSec": 55.658
+    },
+    {
+     "text": "time.",
+     "startSec": 55.658,
+     "endSec": 56.058
+    },
+    {
+     "text": "It",
+     "startSec": 56.558,
+     "endSec": 56.698
+    },
+    {
+     "text": "was",
+     "startSec": 56.698,
+     "endSec": 56.838
+    },
+    {
+     "text": "really",
+     "startSec": 56.838,
+     "endSec": 57.138
+    },
+    {
+     "text": "worth",
+     "startSec": 57.138,
+     "endSec": 57.458
+    },
+    {
+     "text": "it.",
+     "startSec": 57.458,
+     "endSec": 57.798
+    }
+   ],
+   "linking": [
+    {
+     "span": "why everyone",
+     "type": "intrusion",
+     "ipa": "/waɪ‿j‿ˈɛvriwʌn/",
+     "noteJa": "why の母音 /aɪ/ の後ろに /j/ が挟まって everyone につながり、「ホワイ エブリワン」ではなく「ワイイェブリワン」のように聞こえます。"
+    },
+    {
+     "span": "worth it.",
+     "type": "linking",
+     "ipa": "/wɜrθ‿ɪt/",
+     "noteJa": "worth の語尾の /θ/ が it の母音につながって、「ワース イット」が「ワースィット」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "male",
+   "startSec": 58.711,
+   "endSec": 62.566,
+   "text": "It really was. Let's go out to the food court for lunch after this.",
+   "translationJa": "本当にね。このあと、フードコートにお昼を食べに行こう。",
+   "chunks": [
+    {
+     "text": "It really was.",
+     "startSec": 58.711,
+     "endSec": 59.391
+    },
+    {
+     "text": "Let's go out to the food court",
+     "startSec": 59.771,
+     "endSec": 60.971
+    },
+    {
+     "text": "for lunch after this.",
+     "startSec": 60.971,
+     "endSec": 61.991
+    }
+   ],
+   "words": [
+    {
+     "text": "It",
+     "startSec": 58.711,
+     "endSec": 58.811
+    },
+    {
+     "text": "really",
+     "startSec": 58.811,
+     "endSec": 59.031
+    },
+    {
+     "text": "was.",
+     "startSec": 59.031,
+     "endSec": 59.391
+    },
+    {
+     "text": "Let's",
+     "startSec": 59.771,
+     "endSec": 60.071
+    },
+    {
+     "text": "go",
+     "startSec": 60.071,
+     "endSec": 60.191
+    },
+    {
+     "text": "out",
+     "startSec": 60.191,
+     "endSec": 60.351
+    },
+    {
+     "text": "to",
+     "startSec": 60.351,
+     "endSec": 60.471
+    },
+    {
+     "text": "the",
+     "startSec": 60.471,
+     "endSec": 60.551
+    },
+    {
+     "text": "food",
+     "startSec": 60.551,
+     "endSec": 60.731
+    },
+    {
+     "text": "court",
+     "startSec": 60.731,
+     "endSec": 60.971
+    },
+    {
+     "text": "for",
+     "startSec": 60.971,
+     "endSec": 61.191
+    },
+    {
+     "text": "lunch",
+     "startSec": 61.191,
+     "endSec": 61.411
+    },
+    {
+     "text": "after",
+     "startSec": 61.411,
+     "endSec": 61.691
+    },
+    {
+     "text": "this.",
+     "startSec": 61.691,
+     "endSec": 61.991
+    }
+   ],
+   "linking": [
+    {
+     "span": "go out",
+     "type": "intrusion",
+     "ipa": "/ɡoʊ‿w‿aʊt/",
+     "noteJa": "go の母音 /oʊ/ の後ろに /w/ が挟まって out につながり、「ゴー アウト」ではなく「ゴウワウト」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

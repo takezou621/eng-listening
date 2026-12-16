@@ -1,0 +1,299 @@
+{
+  "id": "at-the-dry-cleaner",
+  "title": "At the Dry Cleaner",
+  "titleJa": "クリーニング店で",
+  "type": "conversation",
+  "level": "beginner",
+  "category": "dry-cleaner",
+  "speakerNames": {
+    "female": "Emma",
+    "male": "Mark"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "female",
+      "text": "Good morning. Welcome to Green Street Cleaners. What can I do for you today?",
+      "chunks": [
+        "Good morning.",
+        "Welcome to Green Street Cleaners.",
+        "What can I do for you today?"
+      ],
+      "translationJa": "おはようございます。グリーン ストリート クリーニングへようこそ。今日はどのようなご用件でしょうか。",
+      "linking": [
+        {
+          "span": "What can",
+          "type": "assimilation",
+          "ipa": "/wʌk kən/",
+          "noteJa": "What の語尾の /t/ が次の軟口蓋音 /k/ の影響で /k/ に近づき、破裂せずに次へ移るため、「ワット キャン」ではなく「ワッカン」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "male",
+      "text": "Hi. I have one blue suit and two white shirts. Can you clean them by Friday?",
+      "chunks": [
+        "Hi.",
+        "I have one blue suit and two white shirts.",
+        "Can you clean them by Friday?"
+      ],
+      "translationJa": "こんにちは。青いスーツ 1 着と白いシャツ 2 枚があります。金曜日までにクリーニングしてもらえますか。",
+      "linking": [
+        {
+          "span": "one blue",
+          "type": "assimilation",
+          "ipa": "/wʌm bluː/",
+          "noteJa": "one の語尾の /n/ が次の両唇音 /b/ に合わせて /m/ に変わり、「ワン ブルー」ではなく「ワム ブルー」のように聞こえます。"
+        },
+        {
+          "span": "suit and",
+          "type": "flapping",
+          "ipa": "/suɾ‿ənd/",
+          "noteJa": "suit の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「スーツ アンド」ではなく「スーランド」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "female",
+      "text": "Sure. The shirts will be ready on Thursday, but the suit takes a bit more time.",
+      "chunks": [
+        "Sure.",
+        "The shirts will be ready on Thursday,",
+        "but the suit takes a bit more time."
+      ],
+      "translationJa": "かしこまりました。シャツは木曜日に仕上がりますが、スーツはもう少し時間がかかります。",
+      "linking": [
+        {
+          "span": "ready on",
+          "type": "intrusion",
+          "ipa": "/ˈrɛdi‿j‿ɑn/",
+          "noteJa": "ready の母音 /i/ の後ろに /j/ が挟まって on につながり、「レディ オン」ではなく「レディヨン」のように聞こえます。"
+        },
+        {
+          "span": "bit more",
+          "type": "assimilation",
+          "ipa": "/bɪp mɔr/",
+          "noteJa": "bit の語尾の /t/ が次の両唇音 /m/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ビット モア」ではなく「ビッモア」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "male",
+      "text": "That is fine. There is a coffee stain right by the pocket. Can you get it out?",
+      "chunks": [
+        "That is fine.",
+        "There is a coffee stain right by the pocket.",
+        "Can you get it out?"
+      ],
+      "translationJa": "それで大丈夫です。ポケットのすぐそばにコーヒーのしみがあるんです。落とせますか。",
+      "linking": [
+        {
+          "span": "right by",
+          "type": "assimilation",
+          "ipa": "/raɪp baɪ/",
+          "noteJa": "right の語尾の /t/ が次の両唇音 /b/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ライト バイ」ではなく「ライッバイ」のように聞こえます。"
+        },
+        {
+          "span": "get it",
+          "type": "flapping",
+          "ipa": "/ɡɛɾ‿ɪt/",
+          "noteJa": "get の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「ゲット イット」ではなく「ゲリット」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "female",
+      "text": "Let me see. Yes, I think we can remove it. Was it hot coffee or iced coffee?",
+      "chunks": [
+        "Let me see.",
+        "Yes, I think we can remove it.",
+        "Was it hot coffee or iced coffee?"
+      ],
+      "translationJa": "拝見します。はい、落とせると思います。ホットコーヒーでしたか、それともアイスコーヒーでしたか。",
+      "linking": [
+        {
+          "span": "hot coffee",
+          "type": "assimilation",
+          "ipa": "/hɑk ˈkɔfi/",
+          "noteJa": "hot の語尾の /t/ が次の軟口蓋音 /k/ の影響で /k/ に近づき、破裂せずに次へ移るため、「ホット コーヒー」ではなく「ホッコーヒー」のように聞こえます。"
+        },
+        {
+          "span": "remove it.",
+          "type": "linking",
+          "ipa": "/rɪˈmuv‿ɪt/",
+          "noteJa": "remove の語尾の /v/ が it の母音につながって、「リムーブ イット」が「リムービット」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "male",
+      "text": "It was a hot latte. I spilled it on the bus this morning.",
+      "chunks": [
+        "It was a hot latte.",
+        "I spilled it on the bus this morning."
+      ],
+      "translationJa": "ホットのラテです。今朝バスの中でこぼしてしまって。",
+      "linking": [
+        {
+          "span": "spilled it",
+          "type": "linking",
+          "ipa": "/spɪld‿ɪt/",
+          "noteJa": "spilled の語尾の /d/ が it の母音につながって、「スピルド イット」が「スピルディット」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "female",
+      "text": "I see. Then we should treat it right away. And do you want us to press the shirts, too?",
+      "chunks": [
+        "I see.",
+        "Then we should treat it right away.",
+        "And do you want us to press the shirts, too?"
+      ],
+      "translationJa": "なるほど。それならすぐに処理したほうがいいですね。それから、シャツはプレスもいたしましょうか。",
+      "linking": [
+        {
+          "span": "treat it",
+          "type": "flapping",
+          "ipa": "/triɾ‿ɪt/",
+          "noteJa": "treat の語尾の /t/ が母音に挟まれて日本語の「ラ」に近い音になり、「トリート イット」ではなく「トリーリット」のように聞こえます。"
+        },
+        {
+          "span": "want us",
+          "type": "linking",
+          "ipa": "/wɑnt‿əs/",
+          "noteJa": "want の語尾の /t/ が us の母音につながって、「ウォント アス」が「ウォンタス」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "male",
+      "text": "Yes, please. I need them for an important meeting on Monday morning.",
+      "chunks": [
+        "Yes, please.",
+        "I need them for an important meeting",
+        "on Monday morning."
+      ],
+      "translationJa": "はい、お願いします。月曜日の朝に大事な会議で着るんです。",
+      "linking": [
+        {
+          "span": "on Monday",
+          "type": "assimilation",
+          "ipa": "/ɑm ˈmʌndeɪ/",
+          "noteJa": "on の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「オン マンデイ」ではなく「オム マンデイ」のように聞こえます。"
+        },
+        {
+          "span": "for an",
+          "type": "linking",
+          "ipa": "/fər‿ən/",
+          "noteJa": "for の語尾の /r/ が an の母音につながって、「フォー アン」が「フォラン」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "female",
+      "text": "No problem. That will be twenty-five dollars, and you can pick everything up on Friday afternoon.",
+      "chunks": [
+        "No problem.",
+        "That will be twenty-five dollars,",
+        "and you can pick everything up on Friday afternoon."
+      ],
+      "translationJa": "かしこまりました。25 ドルになります。金曜日の午後にすべてお受け取りいただけます。",
+      "linking": [
+        {
+          "span": "can pick",
+          "type": "assimilation",
+          "ipa": "/kəm pɪk/",
+          "noteJa": "弱形の can (/kən/) の語尾の /n/ が次の両唇音 /p/ に合わせて /m/ に変わり、「キャン ピック」ではなく「カム ピック」のように聞こえます。"
+        },
+        {
+          "span": "pick everything",
+          "type": "linking",
+          "ipa": "/pɪk‿ˈɛvriθɪŋ/",
+          "noteJa": "pick の語尾の /k/ が everything の母音につながって、「ピック エブリシング」が「ピケブリシング」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "male",
+      "text": "Could I come in the evening instead? I cannot get here before six on weekdays.",
+      "chunks": [
+        "Could I come in the evening instead?",
+        "I cannot get here before six on weekdays."
+      ],
+      "translationJa": "代わりに夕方に来てもいいですか。平日は 6 時前には来られないんです。",
+      "linking": [
+        {
+          "span": "cannot get",
+          "type": "assimilation",
+          "ipa": "/ˈkænɑk ɡɛt/",
+          "noteJa": "cannot の語尾の /t/ が次の軟口蓋音 /ɡ/ の影響で /k/ に近づき、破裂せずに次へ移るため、「キャノット ゲット」ではなく「キャナッゲット」のように聞こえます。"
+        },
+        {
+          "span": "come in",
+          "type": "linking",
+          "ipa": "/kʌm‿ɪn/",
+          "noteJa": "come の語尾の /m/ が in の母音につながって、「カム イン」が「カミン」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "female",
+      "text": "Of course. We close at eight, so that gives you plenty of time after work.",
+      "chunks": [
+        "Of course.",
+        "We close at eight,",
+        "so that gives you plenty of time after work."
+      ],
+      "translationJa": "もちろんです。8 時まで営業していますので、お仕事の後でも十分間に合います。",
+      "linking": [
+        {
+          "span": "that gives",
+          "type": "assimilation",
+          "ipa": "/ðæk ɡɪvz/",
+          "noteJa": "that の語尾の /t/ が次の軟口蓋音 /ɡ/ の影響で /k/ に近づき、破裂せずに次へ移るため、「ザット ギブズ」ではなく「ザッギブズ」のように聞こえます。"
+        },
+        {
+          "span": "close at",
+          "type": "linking",
+          "ipa": "/kloʊz‿æt/",
+          "noteJa": "close の語尾の /z/ が at の母音につながって、「クローズ アット」が「クローザット」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "speaker": "male",
+      "text": "Great, thank you. Next time, I will also bring my brown coat for the winter.",
+      "chunks": [
+        "Great, thank you.",
+        "Next time, I will also bring my brown coat for the winter."
+      ],
+      "translationJa": "よかった、ありがとうございます。次は冬用の茶色いコートも持ってきます。",
+      "linking": [
+        {
+          "span": "brown coat",
+          "type": "assimilation",
+          "ipa": "/braʊŋ koʊt/",
+          "noteJa": "brown の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「ブラウンコート」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+        },
+        {
+          "span": "Next time,",
+          "type": "elision",
+          "ipa": "/nɛks taɪm/",
+          "noteJa": "next の語尾の /t/ が /ks/ と次の /t/ に挟まれて脱落し、「ネクスト タイム」ではなく「ネクスタイム」のように聞こえます。"
+        }
+      ]
+    }
+  ]
+}
