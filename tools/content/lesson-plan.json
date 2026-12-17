@@ -1022,6 +1022,72 @@
         "type": "intrusion",
         "minCount": 8
       }
+    },
+    {
+      "id": "planning-a-surprise-party",
+      "title": "Planning a Surprise Party",
+      "titleJa": "サプライズパーティーの計画",
+      "type": "conversation",
+      "level": "intermediate",
+      "category": "surprise-party",
+      "situation": "同僚の 30 歳の誕生日にサプライズパーティーを開こうと、2 人の友人が計画を立てる会話。日にち・お店の予約・招待状・秘密を守る工夫・ケーキの受け取り・飾り付けの手伝いを決める。音変化注釈は縮約 (reduction) を中心に配置する: 複数の語が弱って 1 つにつながる語組 (want to / a lot of / got to / going to / What do you / Let me / have to / kind of/ out of / give me / bag of)。綴りは正規の綴り (wanna / gonna 等は使わない) で書き、縮約前の形と縮約後の形を注釈に書く。レッスン全体で reduction を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "female",
+        "male"
+      ],
+      "focus": {
+        "type": "reduction",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "learning-to-drive",
+      "title": "Learning to Drive",
+      "titleJa": "運転免許を取るまで",
+      "type": "monologue",
+      "level": "beginner",
+      "category": "driving-school",
+      "situation": "社会人になってから自動車教習所に通い、運転免許を取った人が経験を話すモノローグ。申し込み・最初の授業の緊張・先生の言葉・駐車の苦労・父との練習・試験・これからの予定を描く。音変化注釈は縮約 (reduction) を中心に配置する: 複数の語が弱って 1 つにつながる語組 (going to / kind of / had to / have to / a lot of / sort of / let me / out of)。綴りは正規の綴り (wanna / gonna 等は使わない) で書き、縮約前の形と縮約後の形を注釈に書く。レッスン全体で reduction を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "narrator"
+      ],
+      "focus": {
+        "type": "reduction",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "buying-new-glasses",
+      "title": "Buying New Glasses",
+      "titleJa": "メガネ店で新しいメガネを作る",
+      "type": "conversation",
+      "level": "beginner",
+      "category": "optician",
+      "situation": "メガネ店で、見えにくくなった客が店員と話す。予約の確認・視力検査・仕事でのパソコン使用・画面作業向けのレンズ・フレームの値段・受け取りの連絡を確認する。音変化注釈は口蓋化 (palatalization) を中心に配置する: /t/ /d/ /s/ /z/ が次の you・your・year の /j/ と混ざる語組 (Did you / this year / Would you / Could you / What's your / Last year / would your / let you)。語の内部で定着した /tʃ/ や、/j/ が続かない語には palatalization を付けない。レッスン全体で palatalization を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "female",
+        "male"
+      ],
+      "focus": {
+        "type": "palatalization",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "hosting-an-exchange-student",
+      "title": "Hosting an Exchange Student",
+      "titleJa": "留学生のホストファミリーになって",
+      "type": "monologue",
+      "level": "intermediate",
+      "category": "host-family",
+      "situation": "初めて海外からの留学生を 1 か月受け入れた家庭の父親が経験を話すモノローグ。到着前の準備・空港での出会い・初めての夕食・一緒の料理・週末の観光・別れの日・今のやりとりを描く。会話の引用は直接話法で入れる。音変化注釈は口蓋化 (palatalization) を中心に配置する: /t/ /d/ /s/ /z/ が次の you・your・year の /j/ と混ざる語組 (Last year / Did you / meet you / Would you / Could you / Bless you / What's your / Next year / miss you / This year)。語の内部で定着した /tʃ/ や、/j/ が続かない語には palatalization を付けない。レッスン全体で palatalization を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "narrator"
+      ],
+      "focus": {
+        "type": "palatalization",
+        "minCount": 8
+      }
     }
   ]
 }

@@ -1,0 +1,302 @@
+{
+  "id": "buying-new-glasses",
+  "title": "Buying New Glasses",
+  "titleJa": "メガネ店で新しいメガネを作る",
+  "type": "conversation",
+  "level": "beginner",
+  "category": "optician",
+  "speakerNames": {
+    "female": "Rachel",
+    "male": "Ben"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "male",
+      "text": "Good morning. Did you make an appointment for an eye exam today?",
+      "chunks": [
+        "Good morning.",
+        "Did you make an appointment",
+        "for an eye exam today?"
+      ],
+      "translationJa": "おはようございます。今日は視力検査のご予約をされていますか？",
+      "linking": [
+        {
+          "span": "Did you",
+          "type": "palatalization",
+          "ipa": "/ˈdɪdʒə/",
+          "noteJa": "Did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジャ」のように聞こえます。"
+        },
+        {
+          "span": "make an",
+          "type": "linking",
+          "ipa": "/meɪk‿ən/",
+          "noteJa": "make の語尾の /k/ が次の an の母音につながって、「メイク アン」ではなく「メイカン」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "female",
+      "text": "Yes, I did. My name is Rachel Kim. My eyes got worse this year, so I can't read signs very well.",
+      "chunks": [
+        "Yes, I did. My name is Rachel Kim.",
+        "My eyes got worse this year,",
+        "so I can't read signs very well."
+      ],
+      "translationJa": "はい、しています。レイチェル・キムです。今年は目が悪くなって、標識がよく読めないんです。",
+      "linking": [
+        {
+          "span": "this year,",
+          "type": "palatalization",
+          "ipa": "/ðɪʃ jɪr/",
+          "noteJa": "this の語尾の /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ディス イヤー」ではなく「ディッシュ イヤー」のように聞こえます。"
+        },
+        {
+          "span": "can't read",
+          "type": "elision",
+          "ipa": "/kæn riːd/",
+          "noteJa": "can't の語尾の /t/ が次の /r/ の前でほとんど聞こえなくなり、「キャント リード」ではなく「キャン リード」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "male",
+      "text": "Let me check. Yes, here it is. Would you like to sit down over here?",
+      "chunks": [
+        "Let me check.",
+        "Yes, here it is.",
+        "Would you like to sit down over here?"
+      ],
+      "translationJa": "確認しますね。はい、ございました。こちらにおかけいただけますか？",
+      "linking": [
+        {
+          "span": "Would you",
+          "type": "palatalization",
+          "ipa": "/ˈwʊdʒə/",
+          "noteJa": "Would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウッジャ」のように聞こえます。"
+        },
+        {
+          "span": "Let me",
+          "type": "reduction",
+          "ipa": "/ˈlɛmi/",
+          "noteJa": "Let me が /lɛt mi/ から /ˈlɛmi/ に縮まり、「レット ミー」ではなく「レミ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "female",
+      "text": "Thanks. I got these glasses two years ago, and now everything looks a bit blurry.",
+      "chunks": [
+        "Thanks.",
+        "I got these glasses two years ago,",
+        "and now everything looks a bit blurry."
+      ],
+      "translationJa": "ありがとうございます。このメガネは 2 年前に作ったんですが、今は何でも少しぼやけて見えるんです。",
+      "linking": [
+        {
+          "span": "looks a",
+          "type": "linking",
+          "ipa": "/lʊks‿ə/",
+          "noteJa": "looks の語尾の /s/ が次の a の母音につながって、「ルックス ア」ではなく「ルクサ」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "male",
+      "text": "Okay. Could you read the letters on the wall for me? Start with the top line, please.",
+      "chunks": [
+        "Okay.",
+        "Could you read the letters on the wall for me?",
+        "Start with the top line, please."
+      ],
+      "translationJa": "わかりました。壁の文字を読んでいただけますか？いちばん上の行からお願いします。",
+      "linking": [
+        {
+          "span": "Could you",
+          "type": "palatalization",
+          "ipa": "/ˈkʊdʒə/",
+          "noteJa": "Could の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「クッド ユー」ではなく「クッジャ」のように聞こえます。"
+        },
+        {
+          "span": "for me?",
+          "type": "weak-form",
+          "ipa": "/fər mi/",
+          "noteJa": "for が弱形になって /fɔr/ から /fər/ に弱り、「フォー ミー」ではなく「ファ ミー」のように軽く聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "female",
+      "text": "Sure. The top ones are easy, but I can't see the bottom line at all.",
+      "chunks": [
+        "Sure.",
+        "The top ones are easy,",
+        "but I can't see the bottom line at all."
+      ],
+      "translationJa": "はい。上のほうは簡単ですが、いちばん下の行はまったく見えません。",
+      "linking": [
+        {
+          "span": "at all.",
+          "type": "flapping",
+          "ipa": "/əɾ‿ɔl/",
+          "noteJa": "at の /t/ が次の all の母音との間で日本語の「ラ」に近い弾音になり、「アット オール」ではなく「アロール」のように聞こえます。"
+        },
+        {
+          "span": "bottom",
+          "type": "flapping",
+          "ipa": "/ˈbɑɾəm/",
+          "noteJa": "bottom の /t/ が母音に挟まれて日本語の「ラ」に近い弾音になり、「ボトム」ではなく「バラム」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "male",
+      "text": "I see. What's your job, if you don't mind me asking? Do you work at a computer all day?",
+      "chunks": [
+        "I see.",
+        "What's your job, if you don't mind me asking?",
+        "Do you work at a computer all day?"
+      ],
+      "translationJa": "なるほど。差し支えなければ、お仕事は何ですか？一日中パソコンで作業されていますか？",
+      "linking": [
+        {
+          "span": "What's your",
+          "type": "palatalization",
+          "ipa": "/wʌtʃər/",
+          "noteJa": "What's の語尾の /t/ と /s/ が次の your の /j/ と混ざって /tʃ/ になり、「ホワッツ ヨア」ではなく「ワッチャー」のように聞こえます。"
+        },
+        {
+          "span": "at a",
+          "type": "flapping",
+          "ipa": "/əɾ‿ə/",
+          "noteJa": "at の /t/ が次の a の母音との間で日本語の「ラ」に近い弾音になり、「アット ア」ではなく「アラ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "female",
+      "text": "Yes, I'm a designer. Last year I started working from home, and I'm on my laptop most of the day.",
+      "chunks": [
+        "Yes, I'm a designer.",
+        "Last year I started working from home,",
+        "and I'm on my laptop most of the day."
+      ],
+      "translationJa": "はい、デザイナーです。去年から在宅で働き始めて、一日のほとんどをノートパソコンで過ごしています。",
+      "linking": [
+        {
+          "span": "Last year",
+          "type": "palatalization",
+          "ipa": "/læʃ jɪr/",
+          "noteJa": "last の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ラスト イヤー」ではなく「ラッシュ イヤー」のように聞こえます。"
+        },
+        {
+          "span": "from home,",
+          "type": "weak-form",
+          "ipa": "/frəm hoʊm/",
+          "noteJa": "from が弱形になって /frɑm/ から /frəm/ に弱り、「フロム ホーム」ではなく「フラム ホーム」のように軽く聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "male",
+      "text": "That makes sense. Your eyes work hard all day. Did you know we have lenses for screen work?",
+      "chunks": [
+        "That makes sense.",
+        "Your eyes work hard all day.",
+        "Did you know we have lenses for screen work?"
+      ],
+      "translationJa": "なるほど。目を一日中酷使されているんですね。画面での作業向けのレンズがあるのをご存じでしたか？",
+      "linking": [
+        {
+          "span": "Did you",
+          "type": "palatalization",
+          "ipa": "/ˈdɪdʒə/",
+          "noteJa": "Did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジャ」のように聞こえます。"
+        },
+        {
+          "span": "makes sense.",
+          "type": "linking",
+          "ipa": "/meɪks‿sɛns/",
+          "noteJa": "makes の語尾の /s/ と次の sense の /s/ が重なってつながり、「メイクス センス」ではなく「メイクセンス」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "female",
+      "text": "No, I didn't. Could you show me some frames? And how much would your lenses cost?",
+      "chunks": [
+        "No, I didn't.",
+        "Could you show me some frames?",
+        "And how much would your lenses cost?"
+      ],
+      "translationJa": "いいえ、知りませんでした。フレームを見せていただけますか？それと、そちらのレンズはいくらですか？",
+      "linking": [
+        {
+          "span": "Could you",
+          "type": "palatalization",
+          "ipa": "/ˈkʊdʒə/",
+          "noteJa": "Could の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「クッド ユー」ではなく「クッジャ」のように聞こえます。"
+        },
+        {
+          "span": "would your",
+          "type": "palatalization",
+          "ipa": "/wʊdʒər/",
+          "noteJa": "would の語尾の /d/ が次の your の /j/ と混ざって /dʒ/ になり、「ウッド ヨア」ではなく「ウッジャー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "male",
+      "text": "Frames start at eighty dollars, and the screen lenses are forty dollars more. The glasses will be ready next week, and I'll let you know when they arrive.",
+      "chunks": [
+        "Frames start at eighty dollars,",
+        "and the screen lenses are forty dollars more.",
+        "The glasses will be ready next week,",
+        "and I'll let you know when they arrive."
+      ],
+      "translationJa": "フレームは 80 ドルからで、画面作業用のレンズはプラス 40 ドルです。メガネは来週できあがりますので、届いたらお知らせします。",
+      "linking": [
+        {
+          "span": "let you",
+          "type": "palatalization",
+          "ipa": "/ˈlɛtʃu/",
+          "noteJa": "let の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「レット ユー」ではなく「レッチュー」のように聞こえます。"
+        },
+        {
+          "span": "eighty",
+          "type": "flapping",
+          "ipa": "/ˈeɪɾi/",
+          "noteJa": "eighty の /t/ が母音に挟まれて日本語の「ラ」に近い弾音になり、「エイティ」ではなく「エイリ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "speaker": "female",
+      "text": "Great. Thank you so much. I can't wait to see everything clearly again.",
+      "chunks": [
+        "Great. Thank you so much.",
+        "I can't wait to see everything clearly again."
+      ],
+      "translationJa": "よかった。本当にありがとうございます。また何でもはっきり見えるのが待ちきれません。",
+      "linking": [
+        {
+          "span": "can't wait",
+          "type": "elision",
+          "ipa": "/kæn weɪt/",
+          "noteJa": "can't の語尾の /t/ が次の /w/ の前でほとんど聞こえなくなり、「キャント ウェイト」ではなく「キャン ウェイト」のように聞こえます。"
+        }
+      ]
+    }
+  ]
+}

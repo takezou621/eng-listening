@@ -1,0 +1,290 @@
+{
+  "id": "planning-a-surprise-party",
+  "title": "Planning a Surprise Party",
+  "titleJa": "サプライズパーティーの計画",
+  "type": "conversation",
+  "level": "intermediate",
+  "category": "surprise-party",
+  "speakerNames": {
+    "female": "Mia",
+    "male": "Ethan"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "female",
+      "text": "Ethan, do you have a minute? I want to plan a surprise party for Jenny's thirtieth birthday.",
+      "chunks": [
+        "Ethan, do you have a minute?",
+        "I want to plan a surprise party",
+        "for Jenny's thirtieth birthday."
+      ],
+      "translationJa": "イーサン、ちょっといい？ジェニーの 30 歳の誕生日に、サプライズパーティーを計画したいの。",
+      "linking": [
+        {
+          "span": "want to",
+          "type": "reduction",
+          "ipa": "/ˈwɑnə/",
+          "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
+        },
+        {
+          "span": "plan a",
+          "type": "linking",
+          "ipa": "/plæn‿ə/",
+          "noteJa": "plan の語尾の /n/ が次の a の母音につながって、「プラン ア」ではなく「プラナ」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "male",
+      "text": "Sure. That sounds like a lot of fun. When is her birthday, exactly?",
+      "chunks": [
+        "Sure.",
+        "That sounds like a lot of fun.",
+        "When is her birthday, exactly?"
+      ],
+      "translationJa": "いいね。すごく楽しそう。誕生日は正確にはいつ？",
+      "linking": [
+        {
+          "span": "a lot of",
+          "type": "reduction",
+          "ipa": "/ə ˈlɑɾə/",
+          "noteJa": "a lot of が /ə lɑt əv/ から /ə ˈlɑɾə/ に縮まり、「ア ロット オブ」ではなく「ア ララ」のように聞こえます。"
+        },
+        {
+          "span": "When is",
+          "type": "linking",
+          "ipa": "/wɛn‿ɪz/",
+          "noteJa": "When の語尾の /n/ が次の is の母音につながって、「ウェン イズ」ではなく「ウェニズ」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "female",
+      "text": "It's next Saturday, so we've got to move fast. I'm going to book a room at her favorite restaurant.",
+      "chunks": [
+        "It's next Saturday,",
+        "so we've got to move fast.",
+        "I'm going to book a room",
+        "at her favorite restaurant."
+      ],
+      "translationJa": "来週の土曜日だから、急がないと。彼女の好きなレストランで部屋を予約するつもり。",
+      "linking": [
+        {
+          "span": "got to",
+          "type": "reduction",
+          "ipa": "/ˈɡɑɾə/",
+          "noteJa": "got to が /ɡɑt tu/ から /ˈɡɑɾə/ に縮まり、「ガット トゥ」ではなく「ガラ」のように聞こえます。"
+        },
+        {
+          "span": "going to",
+          "type": "reduction",
+          "ipa": "/ˈɡənə/",
+          "noteJa": "going to が /ˈɡoʊɪŋ tu/ から /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "male",
+      "text": "Good idea. What do you need me to do? I could send the invitations, if you like.",
+      "chunks": [
+        "Good idea.",
+        "What do you need me to do?",
+        "I could send the invitations, if you like."
+      ],
+      "translationJa": "いい考えだね。僕は何をすればいい？よければ招待状を送るよ。",
+      "linking": [
+        {
+          "span": "What do you",
+          "type": "reduction",
+          "ipa": "/wʌɾəjə/",
+          "noteJa": "What do you が /wʌt du ju/ から /wʌɾəjə/ に縮まり、「ホワット ドゥ ユー」ではなく「ワッダヤ」のように聞こえます。"
+        },
+        {
+          "span": "could",
+          "type": "weak-form",
+          "ipa": "/kəd/",
+          "noteJa": "could が弱形になって /kʊd/ から /kəd/ に弱り、「クッド」ではなく「クド」のように短く軽く聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "female",
+      "text": "That would help a lot. Let me send you the list of names tonight. There are about twenty people.",
+      "chunks": [
+        "That would help a lot.",
+        "Let me send you the list of names tonight.",
+        "There are about twenty people."
+      ],
+      "translationJa": "すごく助かる。今夜、名前のリストを送るね。20 人くらいいるの。",
+      "linking": [
+        {
+          "span": "Let me",
+          "type": "reduction",
+          "ipa": "/ˈlɛmi/",
+          "noteJa": "Let me が /lɛt mi/ から /ˈlɛmi/ に縮まり、「レット ミー」ではなく「レミ」のように聞こえます。"
+        },
+        {
+          "span": "send you",
+          "type": "palatalization",
+          "ipa": "/ˈsɛndʒu/",
+          "noteJa": "send の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「センド ユー」ではなく「センジュー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "male",
+      "text": "Twenty? We have to make sure nobody tells her. Jenny always finds out about everything.",
+      "chunks": [
+        "Twenty?",
+        "We have to make sure nobody tells her.",
+        "Jenny always finds out about everything."
+      ],
+      "translationJa": "20 人？誰も彼女に話さないようにしないとね。ジェニーはいつも何でも気づいちゃうから。",
+      "linking": [
+        {
+          "span": "have to",
+          "type": "reduction",
+          "ipa": "/ˈhæftə/",
+          "noteJa": "have to が /hæv tu/ から /ˈhæftə/ に縮まり、「ハヴ トゥ」ではなく「ハフタ」のように聞こえます。"
+        },
+        {
+          "span": "out about",
+          "type": "flapping",
+          "ipa": "/aʊɾ‿əˈbaʊt/",
+          "noteJa": "out の /t/ が母音に挟まれて日本語の「ラ」に近い弾音になり、「アウト アバウト」ではなく「アウラバウト」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "female",
+      "text": "I know. I'm kind of worried about that. Her older sister will take her shopping in the afternoon.",
+      "chunks": [
+        "I know.",
+        "I'm kind of worried about that.",
+        "Her older sister will take her shopping in the afternoon."
+      ],
+      "translationJa": "そうなの。そこがちょっと心配。午後はお姉さんが買い物に連れ出してくれることになってる。",
+      "linking": [
+        {
+          "span": "kind of",
+          "type": "reduction",
+          "ipa": "/ˈkaɪndə/",
+          "noteJa": "kind of が /kaɪnd əv/ から /ˈkaɪndə/ に縮まり、「カインド オブ」ではなく「カインダ」のように聞こえます。"
+        },
+        {
+          "span": "take her",
+          "type": "weak-form",
+          "ipa": "/ˈteɪk ər/",
+          "noteJa": "her が弱形になって /h/ が落ち /ər/ になり、「テイク ハー」ではなく「テイカー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "male",
+      "text": "Then I'll pick up the cake on Friday. I just need to get out of work a little early.",
+      "chunks": [
+        "Then I'll pick up the cake on Friday.",
+        "I just need to get out of work",
+        "a little early."
+      ],
+      "translationJa": "じゃあ、ケーキは金曜に受け取っておくよ。少し早めに仕事を抜ければいいだけだから。",
+      "linking": [
+        {
+          "span": "out of",
+          "type": "reduction",
+          "ipa": "/ˈaʊɾə/",
+          "noteJa": "out of が /aʊt əv/ から /ˈaʊɾə/ に縮まり、「アウト オブ」ではなく「アウラ」のように聞こえます。"
+        },
+        {
+          "span": "little",
+          "type": "flapping",
+          "ipa": "/ˈlɪɾəl/",
+          "noteJa": "little の /t/ が母音に挟まれて日本語の「ラ」に近い弾音になり、「リトル」ではなく「リルル」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "female",
+      "text": "Perfect. Could you also give me a hand with the decorations on Saturday morning?",
+      "chunks": [
+        "Perfect.",
+        "Could you also give me a hand",
+        "with the decorations on Saturday morning?"
+      ],
+      "translationJa": "完璧。土曜の朝、飾り付けも手伝ってもらえる？",
+      "linking": [
+        {
+          "span": "give me",
+          "type": "reduction",
+          "ipa": "/ˈɡɪmi/",
+          "noteJa": "give me が /ɡɪv mi/ から /ˈɡɪmi/ に縮まり、「ギヴ ミー」ではなく「ギミ」のように聞こえます。"
+        },
+        {
+          "span": "Could you",
+          "type": "palatalization",
+          "ipa": "/ˈkʊdʒə/",
+          "noteJa": "Could の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「クッド ユー」ではなく「クッジャ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "male",
+      "text": "Of course. I have a bag of balloons at home, and I can bring some lights, too.",
+      "chunks": [
+        "Of course.",
+        "I have a bag of balloons at home,",
+        "and I can bring some lights, too."
+      ],
+      "translationJa": "もちろん。家に風船がひと袋あるし、ライトも持っていけるよ。",
+      "linking": [
+        {
+          "span": "bag of",
+          "type": "reduction",
+          "ipa": "/ˈbæɡə/",
+          "noteJa": "bag of が /bæɡ əv/ から /ˈbæɡə/ に縮まり、「バッグ オブ」ではなく「バガ」のように聞こえます。"
+        },
+        {
+          "span": "have a",
+          "type": "linking",
+          "ipa": "/hæv‿ə/",
+          "noteJa": "have の語尾の /v/ が次の a の母音につながって、「ハヴ ア」ではなく「ハヴァ」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "female",
+      "text": "Great. She's going to be so surprised. I can't wait to see her face when she walks in.",
+      "chunks": [
+        "Great.",
+        "She's going to be so surprised.",
+        "I can't wait to see her face when she walks in."
+      ],
+      "translationJa": "よかった。彼女、きっとすごく驚くよ。入ってきたときの顔を見るのが待ちきれない。",
+      "linking": [
+        {
+          "span": "going to",
+          "type": "reduction",
+          "ipa": "/ˈɡənə/",
+          "noteJa": "going to が /ˈɡoʊɪŋ tu/ から /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+        },
+        {
+          "span": "walks in.",
+          "type": "linking",
+          "ipa": "/wɔks‿ɪn/",
+          "noteJa": "walks の語尾の /s/ が次の in の母音につながって、「ウォークス イン」ではなく「ウォークスィン」のように一息で聞こえます。"
+        }
+      ]
+    }
+  ]
+}

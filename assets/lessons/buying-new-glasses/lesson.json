@@ -1,0 +1,1549 @@
+{
+ "id": "buying-new-glasses",
+ "title": "Buying New Glasses",
+ "titleJa": "メガネ店で新しいメガネを作る",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "optician",
+ "audio": "audio.m4a",
+ "durationSec": 72.193,
+ "speakerNames": {
+  "female": "Rachel",
+  "male": "Ben"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-17T09:45:26Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "male",
+   "startSec": 0.0,
+   "endSec": 3.39,
+   "text": "Good morning. Did you make an appointment for an eye exam today?",
+   "translationJa": "おはようございます。今日は視力検査のご予約をされていますか？",
+   "chunks": [
+    {
+     "text": "Good morning.",
+     "startSec": 0.0,
+     "endSec": 0.46
+    },
+    {
+     "text": "Did you make an appointment",
+     "startSec": 0.82,
+     "endSec": 1.56
+    },
+    {
+     "text": "for an eye exam today?",
+     "startSec": 1.56,
+     "endSec": 2.86
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 0.0,
+     "endSec": 0.14
+    },
+    {
+     "text": "morning.",
+     "startSec": 0.14,
+     "endSec": 0.46
+    },
+    {
+     "text": "Did",
+     "startSec": 0.82,
+     "endSec": 0.9
+    },
+    {
+     "text": "you",
+     "startSec": 0.9,
+     "endSec": 1.02
+    },
+    {
+     "text": "make",
+     "startSec": 1.02,
+     "endSec": 1.18
+    },
+    {
+     "text": "an",
+     "startSec": 1.18,
+     "endSec": 1.3
+    },
+    {
+     "text": "appointment",
+     "startSec": 1.3,
+     "endSec": 1.56
+    },
+    {
+     "text": "for",
+     "startSec": 1.56,
+     "endSec": 2.02
+    },
+    {
+     "text": "an",
+     "startSec": 2.02,
+     "endSec": 2.12
+    },
+    {
+     "text": "eye",
+     "startSec": 2.12,
+     "endSec": 2.28
+    },
+    {
+     "text": "exam",
+     "startSec": 2.28,
+     "endSec": 2.58
+    },
+    {
+     "text": "today?",
+     "startSec": 2.58,
+     "endSec": 2.86
+    }
+   ],
+   "linking": [
+    {
+     "span": "Did you",
+     "type": "palatalization",
+     "ipa": "/ˈdɪdʒə/",
+     "noteJa": "Did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジャ」のように聞こえます。"
+    },
+    {
+     "span": "make an",
+     "type": "linking",
+     "ipa": "/meɪk‿ən/",
+     "noteJa": "make の語尾の /k/ が次の an の母音につながって、「メイク アン」ではなく「メイカン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "female",
+   "startSec": 3.89,
+   "endSec": 11.557,
+   "text": "Yes, I did. My name is Rachel Kim. My eyes got worse this year, so I can't read signs very well.",
+   "translationJa": "はい、しています。レイチェル・キムです。今年は目が悪くなって、標識がよく読めないんです。",
+   "chunks": [
+    {
+     "text": "Yes, I did. My name is Rachel Kim.",
+     "startSec": 3.89,
+     "endSec": 6.55
+    },
+    {
+     "text": "My eyes got worse this year,",
+     "startSec": 7.17,
+     "endSec": 8.59
+    },
+    {
+     "text": "so I can't read signs very well.",
+     "startSec": 8.89,
+     "endSec": 10.71
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 3.89,
+     "endSec": 4.11
+    },
+    {
+     "text": "I",
+     "startSec": 4.51,
+     "endSec": 4.73
+    },
+    {
+     "text": "did.",
+     "startSec": 4.73,
+     "endSec": 4.93
+    },
+    {
+     "text": "My",
+     "startSec": 5.37,
+     "endSec": 5.45
+    },
+    {
+     "text": "name",
+     "startSec": 5.45,
+     "endSec": 5.65
+    },
+    {
+     "text": "is",
+     "startSec": 5.65,
+     "endSec": 5.91
+    },
+    {
+     "text": "Rachel",
+     "startSec": 5.91,
+     "endSec": 6.11
+    },
+    {
+     "text": "Kim.",
+     "startSec": 6.11,
+     "endSec": 6.55
+    },
+    {
+     "text": "My",
+     "startSec": 7.17,
+     "endSec": 7.27
+    },
+    {
+     "text": "eyes",
+     "startSec": 7.27,
+     "endSec": 7.55
+    },
+    {
+     "text": "got",
+     "startSec": 7.55,
+     "endSec": 7.77
+    },
+    {
+     "text": "worse",
+     "startSec": 7.77,
+     "endSec": 8.03
+    },
+    {
+     "text": "this",
+     "startSec": 8.03,
+     "endSec": 8.29
+    },
+    {
+     "text": "year,",
+     "startSec": 8.29,
+     "endSec": 8.59
+    },
+    {
+     "text": "so",
+     "startSec": 8.89,
+     "endSec": 9.07
+    },
+    {
+     "text": "I",
+     "startSec": 9.07,
+     "endSec": 9.21
+    },
+    {
+     "text": "can't",
+     "startSec": 9.21,
+     "endSec": 9.53
+    },
+    {
+     "text": "read",
+     "startSec": 9.53,
+     "endSec": 9.65
+    },
+    {
+     "text": "signs",
+     "startSec": 9.65,
+     "endSec": 9.93
+    },
+    {
+     "text": "very",
+     "startSec": 9.93,
+     "endSec": 10.39
+    },
+    {
+     "text": "well.",
+     "startSec": 10.39,
+     "endSec": 10.71
+    }
+   ],
+   "linking": [
+    {
+     "span": "this year,",
+     "type": "palatalization",
+     "ipa": "/ðɪʃ jɪr/",
+     "noteJa": "this の語尾の /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ディス イヤー」ではなく「ディッシュ イヤー」のように聞こえます。"
+    },
+    {
+     "span": "can't read",
+     "type": "elision",
+     "ipa": "/kæn riːd/",
+     "noteJa": "can't の語尾の /t/ が次の /r/ の前でほとんど聞こえなくなり、「キャント リード」ではなく「キャン リード」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "startSec": 12.057,
+   "endSec": 16.225,
+   "text": "Let me check. Yes, here it is. Would you like to sit down over here?",
+   "translationJa": "確認しますね。はい、ございました。こちらにおかけいただけますか？",
+   "chunks": [
+    {
+     "text": "Let me check.",
+     "startSec": 12.057,
+     "endSec": 12.577
+    },
+    {
+     "text": "Yes, here it is.",
+     "startSec": 12.897,
+     "endSec": 13.917
+    },
+    {
+     "text": "Would you like to sit down over here?",
+     "startSec": 14.457,
+     "endSec": 15.777
+    }
+   ],
+   "words": [
+    {
+     "text": "Let",
+     "startSec": 12.057,
+     "endSec": 12.157
+    },
+    {
+     "text": "me",
+     "startSec": 12.157,
+     "endSec": 12.277
+    },
+    {
+     "text": "check.",
+     "startSec": 12.277,
+     "endSec": 12.577
+    },
+    {
+     "text": "Yes,",
+     "startSec": 12.897,
+     "endSec": 13.137
+    },
+    {
+     "text": "here",
+     "startSec": 13.417,
+     "endSec": 13.557
+    },
+    {
+     "text": "it",
+     "startSec": 13.557,
+     "endSec": 13.677
+    },
+    {
+     "text": "is.",
+     "startSec": 13.677,
+     "endSec": 13.917
+    },
+    {
+     "text": "Would",
+     "startSec": 14.457,
+     "endSec": 14.557
+    },
+    {
+     "text": "you",
+     "startSec": 14.557,
+     "endSec": 14.677
+    },
+    {
+     "text": "like",
+     "startSec": 14.677,
+     "endSec": 14.797
+    },
+    {
+     "text": "to",
+     "startSec": 14.797,
+     "endSec": 14.937
+    },
+    {
+     "text": "sit",
+     "startSec": 14.937,
+     "endSec": 15.077
+    },
+    {
+     "text": "down",
+     "startSec": 15.077,
+     "endSec": 15.317
+    },
+    {
+     "text": "over",
+     "startSec": 15.317,
+     "endSec": 15.577
+    },
+    {
+     "text": "here?",
+     "startSec": 15.577,
+     "endSec": 15.777
+    }
+   ],
+   "linking": [
+    {
+     "span": "Would you",
+     "type": "palatalization",
+     "ipa": "/ˈwʊdʒə/",
+     "noteJa": "Would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウッジャ」のように聞こえます。"
+    },
+    {
+     "span": "Let me",
+     "type": "reduction",
+     "ipa": "/ˈlɛmi/",
+     "noteJa": "Let me が /lɛt mi/ から /ˈlɛmi/ に縮まり、「レット ミー」ではなく「レミ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "startSec": 16.725,
+   "endSec": 22.328,
+   "text": "Thanks. I got these glasses two years ago, and now everything looks a bit blurry.",
+   "translationJa": "ありがとうございます。このメガネは 2 年前に作ったんですが、今は何でも少しぼやけて見えるんです。",
+   "chunks": [
+    {
+     "text": "Thanks.",
+     "startSec": 16.725,
+     "endSec": 17.005
+    },
+    {
+     "text": "I got these glasses two years ago,",
+     "startSec": 17.505,
+     "endSec": 19.405
+    },
+    {
+     "text": "and now everything looks a bit blurry.",
+     "startSec": 19.745,
+     "endSec": 21.345
+    }
+   ],
+   "words": [
+    {
+     "text": "Thanks.",
+     "startSec": 16.725,
+     "endSec": 17.005
+    },
+    {
+     "text": "I",
+     "startSec": 17.505,
+     "endSec": 17.665
+    },
+    {
+     "text": "got",
+     "startSec": 17.665,
+     "endSec": 17.865
+    },
+    {
+     "text": "these",
+     "startSec": 17.865,
+     "endSec": 18.085
+    },
+    {
+     "text": "glasses",
+     "startSec": 18.085,
+     "endSec": 18.405
+    },
+    {
+     "text": "two",
+     "startSec": 18.405,
+     "endSec": 18.845
+    },
+    {
+     "text": "years",
+     "startSec": 18.845,
+     "endSec": 19.085
+    },
+    {
+     "text": "ago,",
+     "startSec": 19.085,
+     "endSec": 19.405
+    },
+    {
+     "text": "and",
+     "startSec": 19.745,
+     "endSec": 19.865
+    },
+    {
+     "text": "now",
+     "startSec": 19.865,
+     "endSec": 20.025
+    },
+    {
+     "text": "everything",
+     "startSec": 20.025,
+     "endSec": 20.385
+    },
+    {
+     "text": "looks",
+     "startSec": 20.385,
+     "endSec": 20.685
+    },
+    {
+     "text": "a",
+     "startSec": 20.685,
+     "endSec": 20.905
+    },
+    {
+     "text": "bit",
+     "startSec": 20.905,
+     "endSec": 21.065
+    },
+    {
+     "text": "blurry.",
+     "startSec": 21.065,
+     "endSec": 21.345
+    }
+   ],
+   "linking": [
+    {
+     "span": "looks a",
+     "type": "linking",
+     "ipa": "/lʊks‿ə/",
+     "noteJa": "looks の語尾の /s/ が次の a の母音につながって、「ルックス ア」ではなく「ルクサ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "startSec": 22.828,
+   "endSec": 27.805,
+   "text": "Okay. Could you read the letters on the wall for me? Start with the top line, please.",
+   "translationJa": "わかりました。壁の文字を読んでいただけますか？いちばん上の行からお願いします。",
+   "chunks": [
+    {
+     "text": "Okay.",
+     "startSec": 22.828,
+     "endSec": 23.068
+    },
+    {
+     "text": "Could you read the letters on the wall for me?",
+     "startSec": 23.508,
+     "endSec": 25.168
+    },
+    {
+     "text": "Start with the top line, please.",
+     "startSec": 25.588,
+     "endSec": 27.108
+    }
+   ],
+   "words": [
+    {
+     "text": "Okay.",
+     "startSec": 22.828,
+     "endSec": 23.068
+    },
+    {
+     "text": "Could",
+     "startSec": 23.508,
+     "endSec": 23.608
+    },
+    {
+     "text": "you",
+     "startSec": 23.608,
+     "endSec": 23.748
+    },
+    {
+     "text": "read",
+     "startSec": 23.748,
+     "endSec": 23.908
+    },
+    {
+     "text": "the",
+     "startSec": 23.908,
+     "endSec": 24.048
+    },
+    {
+     "text": "letters",
+     "startSec": 24.048,
+     "endSec": 24.308
+    },
+    {
+     "text": "on",
+     "startSec": 24.308,
+     "endSec": 24.508
+    },
+    {
+     "text": "the",
+     "startSec": 24.508,
+     "endSec": 24.628
+    },
+    {
+     "text": "wall",
+     "startSec": 24.628,
+     "endSec": 24.788
+    },
+    {
+     "text": "for",
+     "startSec": 24.788,
+     "endSec": 25.028
+    },
+    {
+     "text": "me?",
+     "startSec": 25.028,
+     "endSec": 25.168
+    },
+    {
+     "text": "Start",
+     "startSec": 25.588,
+     "endSec": 25.848
+    },
+    {
+     "text": "with",
+     "startSec": 25.848,
+     "endSec": 26.048
+    },
+    {
+     "text": "the",
+     "startSec": 26.048,
+     "endSec": 26.168
+    },
+    {
+     "text": "top",
+     "startSec": 26.168,
+     "endSec": 26.368
+    },
+    {
+     "text": "line,",
+     "startSec": 26.368,
+     "endSec": 26.668
+    },
+    {
+     "text": "please.",
+     "startSec": 26.948,
+     "endSec": 27.108
+    }
+   ],
+   "linking": [
+    {
+     "span": "Could you",
+     "type": "palatalization",
+     "ipa": "/ˈkʊdʒə/",
+     "noteJa": "Could の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「クッド ユー」ではなく「クッジャ」のように聞こえます。"
+    },
+    {
+     "span": "for me?",
+     "type": "weak-form",
+     "ipa": "/fər mi/",
+     "noteJa": "for が弱形になって /fɔr/ から /fər/ に弱り、「フォー ミー」ではなく「ファ ミー」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "startSec": 28.305,
+   "endSec": 32.982,
+   "text": "Sure. The top ones are easy, but I can't see the bottom line at all.",
+   "translationJa": "はい。上のほうは簡単ですが、いちばん下の行はまったく見えません。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 28.305,
+     "endSec": 28.605
+    },
+    {
+     "text": "The top ones are easy,",
+     "startSec": 28.925,
+     "endSec": 30.085
+    },
+    {
+     "text": "but I can't see the bottom line at all.",
+     "startSec": 30.425,
+     "endSec": 32.165
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 28.305,
+     "endSec": 28.605
+    },
+    {
+     "text": "The",
+     "startSec": 28.925,
+     "endSec": 29.065
+    },
+    {
+     "text": "top",
+     "startSec": 29.065,
+     "endSec": 29.305
+    },
+    {
+     "text": "ones",
+     "startSec": 29.305,
+     "endSec": 29.565
+    },
+    {
+     "text": "are",
+     "startSec": 29.565,
+     "endSec": 29.765
+    },
+    {
+     "text": "easy,",
+     "startSec": 29.765,
+     "endSec": 30.085
+    },
+    {
+     "text": "but",
+     "startSec": 30.425,
+     "endSec": 30.525
+    },
+    {
+     "text": "I",
+     "startSec": 30.525,
+     "endSec": 30.645
+    },
+    {
+     "text": "can't",
+     "startSec": 30.645,
+     "endSec": 30.965
+    },
+    {
+     "text": "see",
+     "startSec": 30.965,
+     "endSec": 31.105
+    },
+    {
+     "text": "the",
+     "startSec": 31.105,
+     "endSec": 31.225
+    },
+    {
+     "text": "bottom",
+     "startSec": 31.225,
+     "endSec": 31.485
+    },
+    {
+     "text": "line",
+     "startSec": 31.485,
+     "endSec": 31.745
+    },
+    {
+     "text": "at",
+     "startSec": 31.745,
+     "endSec": 31.925
+    },
+    {
+     "text": "all.",
+     "startSec": 31.925,
+     "endSec": 32.165
+    }
+   ],
+   "linking": [
+    {
+     "span": "at all.",
+     "type": "flapping",
+     "ipa": "/əɾ‿ɔl/",
+     "noteJa": "at の /t/ が次の all の母音との間で日本語の「ラ」に近い弾音になり、「アット オール」ではなく「アロール」のように聞こえます。"
+    },
+    {
+     "span": "bottom",
+     "type": "flapping",
+     "ipa": "/ˈbɑɾəm/",
+     "noteJa": "bottom の /t/ が母音に挟まれて日本語の「ラ」に近い弾音になり、「ボトム」ではなく「バラム」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "startSec": 33.482,
+   "endSec": 38.58,
+   "text": "I see. What's your job, if you don't mind me asking? Do you work at a computer all day?",
+   "translationJa": "なるほど。差し支えなければ、お仕事は何ですか？一日中パソコンで作業されていますか？",
+   "chunks": [
+    {
+     "text": "I see.",
+     "startSec": 33.482,
+     "endSec": 33.802
+    },
+    {
+     "text": "What's your job, if you don't mind me asking?",
+     "startSec": 34.222,
+     "endSec": 36.182
+    },
+    {
+     "text": "Do you work at a computer all day?",
+     "startSec": 36.182,
+     "endSec": 38.082
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 33.482,
+     "endSec": 33.562
+    },
+    {
+     "text": "see.",
+     "startSec": 33.562,
+     "endSec": 33.802
+    },
+    {
+     "text": "What's",
+     "startSec": 34.222,
+     "endSec": 34.442
+    },
+    {
+     "text": "your",
+     "startSec": 34.442,
+     "endSec": 34.522
+    },
+    {
+     "text": "job,",
+     "startSec": 34.522,
+     "endSec": 34.822
+    },
+    {
+     "text": "if",
+     "startSec": 34.822,
+     "endSec": 35.162
+    },
+    {
+     "text": "you",
+     "startSec": 35.162,
+     "endSec": 35.262
+    },
+    {
+     "text": "don't",
+     "startSec": 35.262,
+     "endSec": 35.482
+    },
+    {
+     "text": "mind",
+     "startSec": 35.482,
+     "endSec": 35.642
+    },
+    {
+     "text": "me",
+     "startSec": 35.642,
+     "endSec": 35.842
+    },
+    {
+     "text": "asking?",
+     "startSec": 35.842,
+     "endSec": 36.182
+    },
+    {
+     "text": "Do",
+     "startSec": 36.182,
+     "endSec": 36.762
+    },
+    {
+     "text": "you",
+     "startSec": 36.762,
+     "endSec": 36.862
+    },
+    {
+     "text": "work",
+     "startSec": 36.862,
+     "endSec": 37.042
+    },
+    {
+     "text": "at",
+     "startSec": 37.042,
+     "endSec": 37.162
+    },
+    {
+     "text": "a",
+     "startSec": 37.162,
+     "endSec": 37.222
+    },
+    {
+     "text": "computer",
+     "startSec": 37.222,
+     "endSec": 37.522
+    },
+    {
+     "text": "all",
+     "startSec": 37.522,
+     "endSec": 37.882
+    },
+    {
+     "text": "day?",
+     "startSec": 37.882,
+     "endSec": 38.082
+    }
+   ],
+   "linking": [
+    {
+     "span": "What's your",
+     "type": "palatalization",
+     "ipa": "/wʌtʃər/",
+     "noteJa": "What's の語尾の /t/ と /s/ が次の your の /j/ と混ざって /tʃ/ になり、「ホワッツ ヨア」ではなく「ワッチャー」のように聞こえます。"
+    },
+    {
+     "span": "at a",
+     "type": "flapping",
+     "ipa": "/əɾ‿ə/",
+     "noteJa": "at の /t/ が次の a の母音との間で日本語の「ラ」に近い弾音になり、「アット ア」ではなく「アラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "startSec": 39.08,
+   "endSec": 45.869,
+   "text": "Yes, I'm a designer. Last year I started working from home, and I'm on my laptop most of the day.",
+   "translationJa": "はい、デザイナーです。去年から在宅で働き始めて、一日のほとんどをノートパソコンで過ごしています。",
+   "chunks": [
+    {
+     "text": "Yes, I'm a designer.",
+     "startSec": 39.08,
+     "endSec": 40.42
+    },
+    {
+     "text": "Last year I started working from home,",
+     "startSec": 40.42,
+     "endSec": 42.86
+    },
+    {
+     "text": "and I'm on my laptop most of the day.",
+     "startSec": 43.2,
+     "endSec": 45.06
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 39.08,
+     "endSec": 39.32
+    },
+    {
+     "text": "I'm",
+     "startSec": 39.74,
+     "endSec": 40.02
+    },
+    {
+     "text": "a",
+     "startSec": 40.02,
+     "endSec": 40.08
+    },
+    {
+     "text": "designer.",
+     "startSec": 40.08,
+     "endSec": 40.42
+    },
+    {
+     "text": "Last",
+     "startSec": 40.42,
+     "endSec": 41.22
+    },
+    {
+     "text": "year",
+     "startSec": 41.22,
+     "endSec": 41.54
+    },
+    {
+     "text": "I",
+     "startSec": 41.54,
+     "endSec": 41.72
+    },
+    {
+     "text": "started",
+     "startSec": 41.72,
+     "endSec": 42.04
+    },
+    {
+     "text": "working",
+     "startSec": 42.04,
+     "endSec": 42.28
+    },
+    {
+     "text": "from",
+     "startSec": 42.28,
+     "endSec": 42.6
+    },
+    {
+     "text": "home,",
+     "startSec": 42.6,
+     "endSec": 42.86
+    },
+    {
+     "text": "and",
+     "startSec": 43.2,
+     "endSec": 43.3
+    },
+    {
+     "text": "I'm",
+     "startSec": 43.3,
+     "endSec": 43.5
+    },
+    {
+     "text": "on",
+     "startSec": 43.5,
+     "endSec": 43.6
+    },
+    {
+     "text": "my",
+     "startSec": 43.6,
+     "endSec": 43.76
+    },
+    {
+     "text": "laptop",
+     "startSec": 43.76,
+     "endSec": 44.06
+    },
+    {
+     "text": "most",
+     "startSec": 44.06,
+     "endSec": 44.5
+    },
+    {
+     "text": "of",
+     "startSec": 44.5,
+     "endSec": 44.74
+    },
+    {
+     "text": "the",
+     "startSec": 44.74,
+     "endSec": 44.84
+    },
+    {
+     "text": "day.",
+     "startSec": 44.84,
+     "endSec": 45.06
+    }
+   ],
+   "linking": [
+    {
+     "span": "Last year",
+     "type": "palatalization",
+     "ipa": "/læʃ jɪr/",
+     "noteJa": "last の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ラスト イヤー」ではなく「ラッシュ イヤー」のように聞こえます。"
+    },
+    {
+     "span": "from home,",
+     "type": "weak-form",
+     "ipa": "/frəm hoʊm/",
+     "noteJa": "from が弱形になって /frɑm/ から /frəm/ に弱り、「フロム ホーム」ではなく「フラム ホーム」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "startSec": 46.369,
+   "endSec": 51.732,
+   "text": "That makes sense. Your eyes work hard all day. Did you know we have lenses for screen work?",
+   "translationJa": "なるほど。目を一日中酷使されているんですね。画面での作業向けのレンズがあるのをご存じでしたか？",
+   "chunks": [
+    {
+     "text": "That makes sense.",
+     "startSec": 46.369,
+     "endSec": 47.069
+    },
+    {
+     "text": "Your eyes work hard all day.",
+     "startSec": 47.069,
+     "endSec": 48.909
+    },
+    {
+     "text": "Did you know we have lenses for screen work?",
+     "startSec": 48.909,
+     "endSec": 51.229
+    }
+   ],
+   "words": [
+    {
+     "text": "That",
+     "startSec": 46.369,
+     "endSec": 46.509
+    },
+    {
+     "text": "makes",
+     "startSec": 46.509,
+     "endSec": 46.649
+    },
+    {
+     "text": "sense.",
+     "startSec": 46.649,
+     "endSec": 47.069
+    },
+    {
+     "text": "Your",
+     "startSec": 47.069,
+     "endSec": 47.629
+    },
+    {
+     "text": "eyes",
+     "startSec": 47.629,
+     "endSec": 47.869
+    },
+    {
+     "text": "work",
+     "startSec": 47.869,
+     "endSec": 48.129
+    },
+    {
+     "text": "hard",
+     "startSec": 48.129,
+     "endSec": 48.409
+    },
+    {
+     "text": "all",
+     "startSec": 48.409,
+     "endSec": 48.649
+    },
+    {
+     "text": "day.",
+     "startSec": 48.649,
+     "endSec": 48.909
+    },
+    {
+     "text": "Did",
+     "startSec": 48.909,
+     "endSec": 49.549
+    },
+    {
+     "text": "you",
+     "startSec": 49.549,
+     "endSec": 49.689
+    },
+    {
+     "text": "know",
+     "startSec": 49.689,
+     "endSec": 49.809
+    },
+    {
+     "text": "we",
+     "startSec": 49.809,
+     "endSec": 49.969
+    },
+    {
+     "text": "have",
+     "startSec": 49.969,
+     "endSec": 50.129
+    },
+    {
+     "text": "lenses",
+     "startSec": 50.129,
+     "endSec": 50.389
+    },
+    {
+     "text": "for",
+     "startSec": 50.389,
+     "endSec": 50.749
+    },
+    {
+     "text": "screen",
+     "startSec": 50.749,
+     "endSec": 50.989
+    },
+    {
+     "text": "work?",
+     "startSec": 50.989,
+     "endSec": 51.229
+    }
+   ],
+   "linking": [
+    {
+     "span": "Did you",
+     "type": "palatalization",
+     "ipa": "/ˈdɪdʒə/",
+     "noteJa": "Did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジャ」のように聞こえます。"
+    },
+    {
+     "span": "makes sense.",
+     "type": "linking",
+     "ipa": "/meɪks‿sɛns/",
+     "noteJa": "makes の語尾の /s/ と次の sense の /s/ が重なってつながり、「メイクス センス」ではなく「メイクセンス」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "startSec": 52.232,
+   "endSec": 57.76,
+   "text": "No, I didn't. Could you show me some frames? And how much would your lenses cost?",
+   "translationJa": "いいえ、知りませんでした。フレームを見せていただけますか？それと、そちらのレンズはいくらですか？",
+   "chunks": [
+    {
+     "text": "No, I didn't.",
+     "startSec": 52.232,
+     "endSec": 53.472
+    },
+    {
+     "text": "Could you show me some frames?",
+     "startSec": 53.772,
+     "endSec": 54.892
+    },
+    {
+     "text": "And how much would your lenses cost?",
+     "startSec": 55.572,
+     "endSec": 57.052
+    }
+   ],
+   "words": [
+    {
+     "text": "No,",
+     "startSec": 52.232,
+     "endSec": 52.432
+    },
+    {
+     "text": "I",
+     "startSec": 52.832,
+     "endSec": 52.972
+    },
+    {
+     "text": "didn't.",
+     "startSec": 52.972,
+     "endSec": 53.472
+    },
+    {
+     "text": "Could",
+     "startSec": 53.772,
+     "endSec": 53.872
+    },
+    {
+     "text": "you",
+     "startSec": 53.872,
+     "endSec": 53.992
+    },
+    {
+     "text": "show",
+     "startSec": 53.992,
+     "endSec": 54.212
+    },
+    {
+     "text": "me",
+     "startSec": 54.212,
+     "endSec": 54.352
+    },
+    {
+     "text": "some",
+     "startSec": 54.352,
+     "endSec": 54.552
+    },
+    {
+     "text": "frames?",
+     "startSec": 54.552,
+     "endSec": 54.892
+    },
+    {
+     "text": "And",
+     "startSec": 55.572,
+     "endSec": 55.692
+    },
+    {
+     "text": "how",
+     "startSec": 55.692,
+     "endSec": 55.852
+    },
+    {
+     "text": "much",
+     "startSec": 55.852,
+     "endSec": 56.032
+    },
+    {
+     "text": "would",
+     "startSec": 56.032,
+     "endSec": 56.232
+    },
+    {
+     "text": "your",
+     "startSec": 56.232,
+     "endSec": 56.352
+    },
+    {
+     "text": "lenses",
+     "startSec": 56.352,
+     "endSec": 56.592
+    },
+    {
+     "text": "cost?",
+     "startSec": 56.592,
+     "endSec": 57.052
+    }
+   ],
+   "linking": [
+    {
+     "span": "Could you",
+     "type": "palatalization",
+     "ipa": "/ˈkʊdʒə/",
+     "noteJa": "Could の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「クッド ユー」ではなく「クッジャ」のように聞こえます。"
+    },
+    {
+     "span": "would your",
+     "type": "palatalization",
+     "ipa": "/wʊdʒər/",
+     "noteJa": "would の語尾の /d/ が次の your の /j/ と混ざって /dʒ/ になり、「ウッド ヨア」ではなく「ウッジャー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "male",
+   "startSec": 58.26,
+   "endSec": 66.786,
+   "text": "Frames start at eighty dollars, and the screen lenses are forty dollars more. The glasses will be ready next week, and I'll let you know when they arrive.",
+   "translationJa": "フレームは 80 ドルからで、画面作業用のレンズはプラス 40 ドルです。メガネは来週できあがりますので、届いたらお知らせします。",
+   "chunks": [
+    {
+     "text": "Frames start at eighty dollars,",
+     "startSec": 58.26,
+     "endSec": 59.38
+    },
+    {
+     "text": "and the screen lenses are forty dollars more.",
+     "startSec": 59.38,
+     "endSec": 61.9
+    },
+    {
+     "text": "The glasses will be ready next week,",
+     "startSec": 61.9,
+     "endSec": 64.44
+    },
+    {
+     "text": "and I'll let you know when they arrive.",
+     "startSec": 64.44,
+     "endSec": 65.9
+    }
+   ],
+   "words": [
+    {
+     "text": "Frames",
+     "startSec": 58.26,
+     "endSec": 58.54
+    },
+    {
+     "text": "start",
+     "startSec": 58.54,
+     "endSec": 58.88
+    },
+    {
+     "text": "at",
+     "startSec": 58.88,
+     "endSec": 59.04
+    },
+    {
+     "text": "eighty",
+     "startSec": 59.04,
+     "endSec": 59.186
+    },
+    {
+     "text": "dollars,",
+     "startSec": 59.186,
+     "endSec": 59.38
+    },
+    {
+     "text": "and",
+     "startSec": 59.38,
+     "endSec": 60.1
+    },
+    {
+     "text": "the",
+     "startSec": 60.1,
+     "endSec": 60.2
+    },
+    {
+     "text": "screen",
+     "startSec": 60.2,
+     "endSec": 60.42
+    },
+    {
+     "text": "lenses",
+     "startSec": 60.42,
+     "endSec": 60.68
+    },
+    {
+     "text": "are",
+     "startSec": 60.68,
+     "endSec": 61.04
+    },
+    {
+     "text": "forty",
+     "startSec": 61.04,
+     "endSec": 61.182
+    },
+    {
+     "text": "dollars",
+     "startSec": 61.182,
+     "endSec": 61.38
+    },
+    {
+     "text": "more.",
+     "startSec": 61.38,
+     "endSec": 61.9
+    },
+    {
+     "text": "The",
+     "startSec": 61.9,
+     "endSec": 62.94
+    },
+    {
+     "text": "glasses",
+     "startSec": 62.94,
+     "endSec": 63.18
+    },
+    {
+     "text": "will",
+     "startSec": 63.18,
+     "endSec": 63.56
+    },
+    {
+     "text": "be",
+     "startSec": 63.56,
+     "endSec": 63.68
+    },
+    {
+     "text": "ready",
+     "startSec": 63.68,
+     "endSec": 63.86
+    },
+    {
+     "text": "next",
+     "startSec": 63.86,
+     "endSec": 64.16
+    },
+    {
+     "text": "week,",
+     "startSec": 64.16,
+     "endSec": 64.44
+    },
+    {
+     "text": "and",
+     "startSec": 64.44,
+     "endSec": 64.76
+    },
+    {
+     "text": "I'll",
+     "startSec": 64.76,
+     "endSec": 64.92
+    },
+    {
+     "text": "let",
+     "startSec": 64.92,
+     "endSec": 65.04
+    },
+    {
+     "text": "you",
+     "startSec": 65.04,
+     "endSec": 65.16
+    },
+    {
+     "text": "know",
+     "startSec": 65.16,
+     "endSec": 65.32
+    },
+    {
+     "text": "when",
+     "startSec": 65.32,
+     "endSec": 65.48
+    },
+    {
+     "text": "they",
+     "startSec": 65.48,
+     "endSec": 65.6
+    },
+    {
+     "text": "arrive.",
+     "startSec": 65.6,
+     "endSec": 65.9
+    }
+   ],
+   "linking": [
+    {
+     "span": "let you",
+     "type": "palatalization",
+     "ipa": "/ˈlɛtʃu/",
+     "noteJa": "let の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「レット ユー」ではなく「レッチュー」のように聞こえます。"
+    },
+    {
+     "span": "eighty",
+     "type": "flapping",
+     "ipa": "/ˈeɪɾi/",
+     "noteJa": "eighty の /t/ が母音に挟まれて日本語の「ラ」に近い弾音になり、「エイティ」ではなく「エイリ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "female",
+   "startSec": 67.286,
+   "endSec": 72.193,
+   "text": "Great. Thank you so much. I can't wait to see everything clearly again.",
+   "translationJa": "よかった。本当にありがとうございます。また何でもはっきり見えるのが待ちきれません。",
+   "chunks": [
+    {
+     "text": "Great. Thank you so much.",
+     "startSec": 67.286,
+     "endSec": 68.986
+    },
+    {
+     "text": "I can't wait to see everything clearly again.",
+     "startSec": 69.366,
+     "endSec": 71.646
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 67.286,
+     "endSec": 67.566
+    },
+    {
+     "text": "Thank",
+     "startSec": 67.986,
+     "endSec": 68.186
+    },
+    {
+     "text": "you",
+     "startSec": 68.186,
+     "endSec": 68.426
+    },
+    {
+     "text": "so",
+     "startSec": 68.426,
+     "endSec": 68.646
+    },
+    {
+     "text": "much.",
+     "startSec": 68.646,
+     "endSec": 68.986
+    },
+    {
+     "text": "I",
+     "startSec": 69.366,
+     "endSec": 69.526
+    },
+    {
+     "text": "can't",
+     "startSec": 69.526,
+     "endSec": 69.866
+    },
+    {
+     "text": "wait",
+     "startSec": 69.866,
+     "endSec": 70.006
+    },
+    {
+     "text": "to",
+     "startSec": 70.006,
+     "endSec": 70.206
+    },
+    {
+     "text": "see",
+     "startSec": 70.206,
+     "endSec": 70.346
+    },
+    {
+     "text": "everything",
+     "startSec": 70.346,
+     "endSec": 70.706
+    },
+    {
+     "text": "clearly",
+     "startSec": 70.706,
+     "endSec": 71.126
+    },
+    {
+     "text": "again.",
+     "startSec": 71.126,
+     "endSec": 71.646
+    }
+   ],
+   "linking": [
+    {
+     "span": "can't wait",
+     "type": "elision",
+     "ipa": "/kæn weɪt/",
+     "noteJa": "can't の語尾の /t/ が次の /w/ の前でほとんど聞こえなくなり、「キャント ウェイト」ではなく「キャン ウェイト」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

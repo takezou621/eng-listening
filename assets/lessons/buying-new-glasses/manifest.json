@@ -1,0 +1,127 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "buying-new-glasses",
+ "lines": {
+  "L01_male.wav": {
+   "index": 1,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Good morning. Did you make an appointment for an eye exam today?",
+   "chars": 64,
+   "durationSec": 3.39,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_female.wav": {
+   "index": 2,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Yes, I did. My name is Rachel Kim. My eyes got worse this year, so I can't read signs very well.",
+   "chars": 96,
+   "durationSec": 7.666,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_male.wav": {
+   "index": 3,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Let me check. Yes, here it is. Would you like to sit down over here?",
+   "chars": 68,
+   "durationSec": 4.168,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_female.wav": {
+   "index": 4,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Thanks. I got these glasses two years ago, and now everything looks a bit blurry.",
+   "chars": 81,
+   "durationSec": 5.604,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_male.wav": {
+   "index": 5,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Okay. Could you read the letters on the wall for me? Start with the top line, please.",
+   "chars": 85,
+   "durationSec": 4.977,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_female.wav": {
+   "index": 6,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Sure. The top ones are easy, but I can't see the bottom line at all.",
+   "chars": 68,
+   "durationSec": 4.676,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_male.wav": {
+   "index": 7,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "I see. What's your job, if you don't mind me asking? Do you work at a computer all day?",
+   "chars": 87,
+   "durationSec": 5.099,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_female.wav": {
+   "index": 8,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Yes, I'm a designer. Last year I started working from home, and I'm on my laptop most of the day.",
+   "chars": 97,
+   "durationSec": 6.788,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_male.wav": {
+   "index": 9,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "That makes sense. Your eyes work hard all day. Did you know we have lenses for screen work?",
+   "chars": 91,
+   "durationSec": 5.364,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_female.wav": {
+   "index": 10,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "No, I didn't. Could you show me some frames? And how much would your lenses cost?",
+   "chars": 81,
+   "durationSec": 5.527,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_male.wav": {
+   "index": 11,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Frames start at eighty dollars, and the screen lenses are forty dollars more. The glasses will be ready next week, and I'll let you know when they arrive.",
+   "chars": 154,
+   "durationSec": 8.526,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L12_female.wav": {
+   "index": 12,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Great. Thank you so much. I can't wait to see everything clearly again.",
+   "chars": 71,
+   "durationSec": 4.908,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 1043,
+  "lessonRequests": 12,
+  "monthChars": 67949,
+  "monthRequests": 886,
+  "monthlyStopChars": 900000
+ }
+}
