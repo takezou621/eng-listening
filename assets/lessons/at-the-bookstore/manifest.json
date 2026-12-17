@@ -1,0 +1,127 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "at-the-bookstore",
+ "lines": {
+  "L01_female.wav": {
+   "index": 1,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Good morning. Let me know if you need any help.",
+   "chars": 47,
+   "durationSec": 2.953,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_male.wav": {
+   "index": 2,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Yes, please. I'm looking for a book for my nephew. He just turned ten.",
+   "chars": 70,
+   "durationSec": 4.43,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_female.wav": {
+   "index": 3,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Our children's books are on the second floor, next to the stairs.",
+   "chars": 65,
+   "durationSec": 4.104,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_male.wav": {
+   "index": 4,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Thanks. Do you have anything about space? He loves stars and planets.",
+   "chars": 69,
+   "durationSec": 4.598,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_female.wav": {
+   "index": 5,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Yes. This one is our most popular science book for kids.",
+   "chars": 56,
+   "durationSec": 3.942,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_male.wav": {
+   "index": 6,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "It looks great, but I think he read it last month.",
+   "chars": 50,
+   "durationSec": 3.04,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_female.wav": {
+   "index": 7,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Then how about this new series? The first book came out last week.",
+   "chars": 66,
+   "durationSec": 4.301,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_male.wav": {
+   "index": 8,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Perfect. He'll like that. Can you wrap it as a gift?",
+   "chars": 52,
+   "durationSec": 3.175,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_female.wav": {
+   "index": 9,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Of course. Do you want a gift bag or paper?",
+   "chars": 43,
+   "durationSec": 2.989,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_male.wav": {
+   "index": 10,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Paper is fine. I'll also take this travel guide for my trip next month.",
+   "chars": 71,
+   "durationSec": 4.275,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_female.wav": {
+   "index": 11,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Sure. That's twenty-eight dollars. You can pay at the front counter.",
+   "chars": 68,
+   "durationSec": 4.309,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L12_male.wav": {
+   "index": 12,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Great. Thanks for your help. My nephew is going to love it.",
+   "chars": 59,
+   "durationSec": 3.58,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 47,
+  "lessonRequests": 1,
+  "monthChars": 72419,
+  "monthRequests": 953,
+  "monthlyStopChars": 900000
+ }
+}

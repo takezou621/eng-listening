@@ -1,0 +1,303 @@
+{
+  "id": "at-the-bookstore",
+  "title": "At the Bookstore",
+  "titleJa": "本屋でおいへの贈り物を選ぶ",
+  "type": "conversation",
+  "level": "beginner",
+  "category": "bookstore",
+  "speakerNames": {
+    "female": "Lucy",
+    "male": "Sam"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "female",
+      "text": "Good morning. Let me know if you need any help.",
+      "chunks": [
+        "Good morning.",
+        "Let me know if you need any help."
+      ],
+      "translationJa": "おはようございます。何かお手伝いできることがあれば言ってくださいね。",
+      "linking": [
+        {
+          "span": "Good morning.",
+          "type": "assimilation",
+          "ipa": "/ɡʊb ˈmɔrnɪŋ/",
+          "noteJa": "Good の語尾の /d/ が次の両唇音 /m/ の影響で /b/ に近づき、破裂せずに次へ移るため、「グッド モーニング」ではなく「グッモーニング」のように聞こえます。"
+        },
+        {
+          "span": "need any",
+          "type": "flapping",
+          "ipa": "/niɾ‿ˈɛni/",
+          "noteJa": "need の語尾の /d/ が次の any の母音との間で日本語の「ラ」に近い弾音になり、「ニード エニー」ではなく「ニーレニ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "male",
+      "text": "Yes, please. I'm looking for a book for my nephew. He just turned ten.",
+      "chunks": [
+        "Yes, please.",
+        "I'm looking for a book for my nephew.",
+        "He just turned ten."
+      ],
+      "translationJa": "はい、お願いします。おいにあげる本を探しています。10 歳になったばかりなんです。",
+      "linking": [
+        {
+          "span": "for a",
+          "type": "linking",
+          "ipa": "/fər‿ə/",
+          "noteJa": "for の語尾の /r/ が次の a の母音につながって、「フォー ア」ではなく「フォラ」のように一息で聞こえます。"
+        },
+        {
+          "span": "just turned",
+          "type": "elision",
+          "ipa": "/dʒʌs tɜrnd/",
+          "noteJa": "just の語尾の /t/ が、次の turned の /t/ と重なるため落ちて、「ジャスト ターンド」ではなく「ジャス ターンド」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "female",
+      "text": "Our children's books are on the second floor, next to the stairs.",
+      "chunks": [
+        "Our children's books are on the second floor,",
+        "next to the stairs."
+      ],
+      "translationJa": "子ども向けの本は 2 階の、階段の隣にあります。",
+      "linking": [
+        {
+          "span": "second floor,",
+          "type": "elision",
+          "ipa": "/ˈsɛkən flɔr/",
+          "noteJa": "second の語尾の /d/ が /n/ と次の floor の /f/ に挟まれて脱落し、「セカンド フロア」ではなく「セカン フロア」のように聞こえます。"
+        },
+        {
+          "span": "next to",
+          "type": "elision",
+          "ipa": "/nɛks tə/",
+          "noteJa": "next の語尾の /t/ が、次の to の /t/ と重なるため落ちて、「ネクスト トゥ」ではなく「ネクス トゥ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "male",
+      "text": "Thanks. Do you have anything about space? He loves stars and planets.",
+      "chunks": [
+        "Thanks.",
+        "Do you have anything about space?",
+        "He loves stars and planets."
+      ],
+      "translationJa": "ありがとう。宇宙についての本はありますか? 星や惑星が大好きなんです。",
+      "linking": [
+        {
+          "span": "anything about",
+          "type": "linking",
+          "ipa": "/ˈɛniθɪŋ‿əˈbaʊt/",
+          "noteJa": "anything の語尾の /ŋ/ が次の about の母音につながって、「エニシング アバウト」ではなく「エニシンガバウト」のように一息で聞こえます。"
+        },
+        {
+          "span": "stars and",
+          "type": "linking",
+          "ipa": "/stɑrz‿ən/",
+          "noteJa": "stars の語尾の /z/ が弱く読まれた and の母音につながって、「スターズ アンド」ではなく「スターズン」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "female",
+      "text": "Yes. This one is our most popular science book for kids.",
+      "chunks": [
+        "Yes.",
+        "This one is our most popular",
+        "science book for kids."
+      ],
+      "translationJa": "はい。こちらがお子さん向けで一番人気の科学の本です。",
+      "linking": [
+        {
+          "span": "one is",
+          "type": "linking",
+          "ipa": "/wʌn‿ɪz/",
+          "noteJa": "one の語尾の /n/ が次の is の母音につながって、「ワン イズ」ではなく「ワニズ」のように一息で聞こえます。"
+        },
+        {
+          "span": "most popular",
+          "type": "elision",
+          "ipa": "/moʊs ˈpɑpjələr/",
+          "noteJa": "most の語尾の /t/ が、次の popular の /p/ の前で落ちて、「モースト ポピュラー」ではなく「モウス ポピュラー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "male",
+      "text": "It looks great, but I think he read it last month.",
+      "chunks": [
+        "It looks great,",
+        "but I think he read it last month."
+      ],
+      "translationJa": "よさそうですね。でも、おいは先月それを読んだと思います。",
+      "linking": [
+        {
+          "span": "read it",
+          "type": "flapping",
+          "ipa": "/rɛɾ‿ɪt/",
+          "noteJa": "read の語尾の /d/ が次の it の母音との間で日本語の「ラ」に近い弾音になり、「レッド イット」ではなく「レリット」のように聞こえます。"
+        },
+        {
+          "span": "last month.",
+          "type": "elision",
+          "ipa": "/læs mʌnθ/",
+          "noteJa": "last の語尾の /t/ が、次の month の /m/ の前で落ちて、「ラスト マンス」ではなく「ラス マンス」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "female",
+      "text": "Then how about this new series? The first book came out last week.",
+      "chunks": [
+        "Then how about this new series?",
+        "The first book came out last week."
+      ],
+      "translationJa": "では、こちらの新しいシリーズはいかがですか? 1 巻目が先週出たばかりです。",
+      "linking": [
+        {
+          "span": "first book",
+          "type": "elision",
+          "ipa": "/fɜrs bʊk/",
+          "noteJa": "first の語尾の /t/ が、次の book の /b/ の前で落ちて、「ファースト ブック」ではなく「ファース ブック」のように聞こえます。"
+        },
+        {
+          "span": "last week.",
+          "type": "elision",
+          "ipa": "/læs wiːk/",
+          "noteJa": "last の語尾の /t/ が、次の week の /w/ の前で落ちて、「ラスト ウィーク」ではなく「ラス ウィーク」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "male",
+      "text": "Perfect. He'll like that. Can you wrap it as a gift?",
+      "chunks": [
+        "Perfect.",
+        "He'll like that.",
+        "Can you wrap it as a gift?"
+      ],
+      "translationJa": "ぴったりです。きっと気に入ります。プレゼント用に包んでもらえますか?",
+      "linking": [
+        {
+          "span": "wrap it",
+          "type": "linking",
+          "ipa": "/ræp‿ɪt/",
+          "noteJa": "wrap の語尾の /p/ が次の it の母音につながって、「ラップ イット」ではなく「ラピット」のように一息で聞こえます。"
+        },
+        {
+          "span": "as a",
+          "type": "linking",
+          "ipa": "/əz‿ə/",
+          "noteJa": "as の語尾の /z/ が次の a の母音につながって、「アズ ア」ではなく「アザ」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "female",
+      "text": "Of course. Do you want a gift bag or paper?",
+      "chunks": [
+        "Of course.",
+        "Do you want a gift bag or paper?"
+      ],
+      "translationJa": "もちろんです。ギフト用の袋と包装紙、どちらがよろしいですか?",
+      "linking": [
+        {
+          "span": "gift bag",
+          "type": "elision",
+          "ipa": "/ɡɪf bæɡ/",
+          "noteJa": "gift の語尾の /t/ が /f/ と次の bag の /b/ に挟まれて脱落し、「ギフト バッグ」ではなく「ギフ バッグ」のように聞こえます。"
+        },
+        {
+          "span": "bag or",
+          "type": "linking",
+          "ipa": "/bæɡ‿ɔr/",
+          "noteJa": "bag の語尾の /ɡ/ が次の or の母音につながって、「バッグ オア」ではなく「バゴア」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "male",
+      "text": "Paper is fine. I'll also take this travel guide for my trip next month.",
+      "chunks": [
+        "Paper is fine.",
+        "I'll also take this travel guide",
+        "for my trip next month."
+      ],
+      "translationJa": "包装紙でお願いします。来月の旅行用に、この旅行ガイドも買います。",
+      "linking": [
+        {
+          "span": "Paper is",
+          "type": "linking",
+          "ipa": "/ˈpeɪpər‿ɪz/",
+          "noteJa": "Paper の語尾の /r/ が次の is の母音につながって、「ペーパー イズ」ではなく「ペイパリズ」のように一息で聞こえます。"
+        },
+        {
+          "span": "next month.",
+          "type": "elision",
+          "ipa": "/nɛks mʌnθ/",
+          "noteJa": "next の語尾の /t/ が、次の month の /m/ の前で落ちて、「ネクスト マンス」ではなく「ネクス マンス」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "female",
+      "text": "Sure. That's twenty-eight dollars. You can pay at the front counter.",
+      "chunks": [
+        "Sure.",
+        "That's twenty-eight dollars.",
+        "You can pay at the front counter."
+      ],
+      "translationJa": "かしこまりました。28 ドルです。お支払いは正面のレジでお願いします。",
+      "linking": [
+        {
+          "span": "front counter.",
+          "type": "elision",
+          "ipa": "/frʌn ˈkaʊntər/",
+          "noteJa": "front の語尾の /t/ が /n/ と次の counter の /k/ に挟まれて脱落し、「フロント カウンター」ではなく「フロン カウンター」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "speaker": "male",
+      "text": "Great. Thanks for your help. My nephew is going to love it.",
+      "chunks": [
+        "Great.",
+        "Thanks for your help.",
+        "My nephew is going to love it."
+      ],
+      "translationJa": "よかった。手伝ってくれてありがとう。おいもきっと喜びます。",
+      "linking": [
+        {
+          "span": "going to",
+          "type": "reduction",
+          "ipa": "/ˈɡənə/",
+          "noteJa": "going to が /ˈɡoʊɪŋ tu/ から /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+        },
+        {
+          "span": "love it.",
+          "type": "linking",
+          "ipa": "/lʌv‿ɪt/",
+          "noteJa": "love の語尾の /v/ が次の it の母音につながって、「ラブ イット」ではなく「ラヴィット」のように一息で聞こえます。"
+        }
+      ]
+    }
+  ]
+}

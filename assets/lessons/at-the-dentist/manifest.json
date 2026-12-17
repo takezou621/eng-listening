@@ -1,0 +1,127 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "at-the-dentist",
+ "lines": {
+  "L01_female.wav": {
+   "index": 1,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Hi, Ben. Please have a seat. What brings you in today?",
+   "chars": 54,
+   "durationSec": 4.171,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_male.wav": {
+   "index": 2,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "I have a sharp pain in my lower tooth. It started on Sunday night.",
+   "chars": 66,
+   "durationSec": 4.017,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_female.wav": {
+   "index": 3,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "I'm sorry to hear that. Does it hurt more with hot or cold food?",
+   "chars": 64,
+   "durationSec": 4.118,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_male.wav": {
+   "index": 4,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "It's mostly cold food. Even a little ice cream makes it worse.",
+   "chars": 62,
+   "durationSec": 4.006,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_female.wav": {
+   "index": 5,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Let me take a look. Hmm, that crack in the corner is the problem.",
+   "chars": 65,
+   "durationSec": 4.339,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_male.wav": {
+   "index": 6,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Is it bad? Will I need a crown?",
+   "chars": 31,
+   "durationSec": 2.123,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_female.wav": {
+   "index": 7,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Not this time. I can put in a white filling, and it only takes ten minutes.",
+   "chars": 75,
+   "durationSec": 5.214,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_male.wav": {
+   "index": 8,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Great. Can we do it right now? I'd like to get it done before my trip.",
+   "chars": 70,
+   "durationSec": 4.051,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_female.wav": {
+   "index": 9,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Sure. After that, don't eat hard candy, and try not to bite on that side for a day.",
+   "chars": 83,
+   "durationSec": 5.706,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_male.wav": {
+   "index": 10,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Got it. Should I come back for a checkup?",
+   "chars": 41,
+   "durationSec": 2.316,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_female.wav": {
+   "index": 11,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Yes, in about six months. The front desk can book one for you.",
+   "chars": 62,
+   "durationSec": 4.689,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L12_male.wav": {
+   "index": 12,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Thanks, Dr. Lane. That makes me feel much better.",
+   "chars": 49,
+   "durationSec": 3.261,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 62,
+  "lessonRequests": 1,
+  "monthChars": 72304,
+  "monthRequests": 951,
+  "monthlyStopChars": 900000
+ }
+}

@@ -67,12 +67,16 @@ import surprisePartyJson from '@/assets/lessons/planning-a-surprise-party/lesson
 import learningToDriveJson from '@/assets/lessons/learning-to-drive/lesson.json';
 import newGlassesJson from '@/assets/lessons/buying-new-glasses/lesson.json';
 import exchangeStudentJson from '@/assets/lessons/hosting-an-exchange-student/lesson.json';
+import dentistJson from '@/assets/lessons/at-the-dentist/lesson.json';
+import bikeCommuteJson from '@/assets/lessons/my-first-bike-commute/lesson.json';
+import bookstoreJson from '@/assets/lessons/at-the-bookstore/lesson.json';
+import hikingTripJson from '@/assets/lessons/a-weekend-hiking-trip/lesson.json';
 import { assertValidLesson, type LessonData } from '@/features/lesson/types';
 
 /**
- * パイプライン生成レッスンの登録表 (v1.0 12 本 + v1.2 希少音変化特化 3 本 + v1.22 第 2 波 3 本 + v1.23 第 3 波 3 本 + v1.26 第 4 波 4 本 + v1.27 第 5 波 4 本 + v1.28 第 6 波 4 本 + v1.29 第 7 波 4 本 + v1.30 第 8 波 4 本 + v1.31 第 9 波 4 本 + v1.32 第 10 波 4 本 + v1.33 第 11 波 4 本 + v1.36 第 12 波 4 本 + v1.37 第 13 波 4 本 + v1.38 第 14 波 4 本 + v1.39 第 15 波 4 本 = 69 本)。
+ * パイプライン生成レッスンの登録表 (v1.0 12 本 + v1.2 希少音変化特化 3 本 + v1.22 第 2 波 3 本 + v1.23 第 3 波 3 本 + v1.26 第 4 波 4 本 + v1.27 第 5 波 4 本 + v1.28 第 6 波 4 本 + v1.29 第 7 波 4 本 + v1.30 第 8 波 4 本 + v1.31 第 9 波 4 本 + v1.32 第 10 波 4 本 + v1.33 第 11 波 4 本 + v1.36 第 12 波 4 本 + v1.37 第 13 波 4 本 + v1.38 第 14 波 4 本 + v1.39 第 15 波 4 本 + v1.40 第 16 波 4 本 = 73 本)。
  *
- * - CATALOG が計画の全 69 本。BUNDLES は音声付きで同梱済みのもの。
+ * - CATALOG が計画の全 73 本。BUNDLES は音声付きで同梱済みのもの。
  * - BUNDLES に無いレッスンは「準備中」表示になり、クラッシュしない
  *   (音声の生成は tools/content/ のパイプラインで行う。docs/content-pipeline.md)。
  * - Metro がアセットを静的に解決するため、require のパスはリテラルで書く。
@@ -157,6 +161,10 @@ export const LESSON_CATALOG: CatalogEntry[] = [
   { id: 'learning-to-drive', title: 'Learning to Drive', titleJa: '運転免許を取るまで', type: 'monologue', level: 'beginner' },
   { id: 'buying-new-glasses', title: 'Buying New Glasses', titleJa: 'メガネ店で新しいメガネを作る', type: 'conversation', level: 'beginner' },
   { id: 'hosting-an-exchange-student', title: 'Hosting an Exchange Student', titleJa: '留学生のホストファミリーになって', type: 'monologue', level: 'intermediate' },
+  { id: 'at-the-dentist', title: 'At the Dentist', titleJa: '歯医者で歯の痛みを診てもらう', type: 'conversation', level: 'intermediate' },
+  { id: 'my-first-bike-commute', title: 'My First Bike Commute', titleJa: '自転車通勤を始めて', type: 'monologue', level: 'beginner' },
+  { id: 'at-the-bookstore', title: 'At the Bookstore', titleJa: '本屋でおいへの贈り物を選ぶ', type: 'conversation', level: 'beginner' },
+  { id: 'a-weekend-hiking-trip', title: 'A Weekend Hiking Trip', titleJa: '週末の山歩き', type: 'monologue', level: 'intermediate' },
 ];
 
 function loadLesson(json: unknown, id: string): LessonData {
@@ -451,6 +459,22 @@ export const BUNDLES: Record<string, LessonBundle> = {
     data: loadLesson(exchangeStudentJson, 'hosting-an-exchange-student'),
     audio: require('@/assets/lessons/hosting-an-exchange-student/audio.m4a') as number,
   },
+  'at-the-dentist': {
+    data: loadLesson(dentistJson, 'at-the-dentist'),
+    audio: require('@/assets/lessons/at-the-dentist/audio.m4a') as number,
+  },
+  'my-first-bike-commute': {
+    data: loadLesson(bikeCommuteJson, 'my-first-bike-commute'),
+    audio: require('@/assets/lessons/my-first-bike-commute/audio.m4a') as number,
+  },
+  'at-the-bookstore': {
+    data: loadLesson(bookstoreJson, 'at-the-bookstore'),
+    audio: require('@/assets/lessons/at-the-bookstore/audio.m4a') as number,
+  },
+  'a-weekend-hiking-trip': {
+    data: loadLesson(hikingTripJson, 'a-weekend-hiking-trip'),
+    audio: require('@/assets/lessons/a-weekend-hiking-trip/audio.m4a') as number,
+  },
 };
 
 export const DEFAULT_LESSON_ID = 'cafe-ordering';
@@ -461,7 +485,7 @@ export interface LessonListItem {
   bundle: LessonBundle | null;
 }
 
-/** 計画 69 本の一覧。音声の有無を含めて返す */
+/** 計画 73 本の一覧。音声の有無を含めて返す */
 export function getLessonList(): LessonListItem[] {
   return LESSON_CATALOG.map((entry) => ({
     entry,

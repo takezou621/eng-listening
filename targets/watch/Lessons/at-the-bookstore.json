@@ -1,0 +1,1190 @@
+{
+ "id": "at-the-bookstore",
+ "title": "At the Bookstore",
+ "titleJa": "本屋でおいへの贈り物を選ぶ",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "bookstore",
+ "audio": "audio.m4a",
+ "durationSec": 51.195,
+ "speakerNames": {
+  "female": "Lucy",
+  "male": "Sam"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-17T20:45:24Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "female",
+   "startSec": 0.0,
+   "endSec": 2.953,
+   "text": "Good morning. Let me know if you need any help.",
+   "translationJa": "おはようございます。何かお手伝いできることがあれば言ってくださいね。",
+   "chunks": [
+    {
+     "text": "Good morning.",
+     "startSec": 0.0,
+     "endSec": 0.54
+    },
+    {
+     "text": "Let me know if you need any help.",
+     "startSec": 0.9,
+     "endSec": 2.38
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 0.0,
+     "endSec": 0.16
+    },
+    {
+     "text": "morning.",
+     "startSec": 0.16,
+     "endSec": 0.54
+    },
+    {
+     "text": "Let",
+     "startSec": 0.9,
+     "endSec": 1.1
+    },
+    {
+     "text": "me",
+     "startSec": 1.1,
+     "endSec": 1.24
+    },
+    {
+     "text": "know",
+     "startSec": 1.24,
+     "endSec": 1.44
+    },
+    {
+     "text": "if",
+     "startSec": 1.44,
+     "endSec": 1.6
+    },
+    {
+     "text": "you",
+     "startSec": 1.6,
+     "endSec": 1.7
+    },
+    {
+     "text": "need",
+     "startSec": 1.7,
+     "endSec": 1.88
+    },
+    {
+     "text": "any",
+     "startSec": 1.88,
+     "endSec": 2.08
+    },
+    {
+     "text": "help.",
+     "startSec": 2.08,
+     "endSec": 2.38
+    }
+   ],
+   "linking": [
+    {
+     "span": "Good morning.",
+     "type": "assimilation",
+     "ipa": "/ɡʊb ˈmɔrnɪŋ/",
+     "noteJa": "Good の語尾の /d/ が次の両唇音 /m/ の影響で /b/ に近づき、破裂せずに次へ移るため、「グッド モーニング」ではなく「グッモーニング」のように聞こえます。"
+    },
+    {
+     "span": "need any",
+     "type": "flapping",
+     "ipa": "/niɾ‿ˈɛni/",
+     "noteJa": "need の語尾の /d/ が次の any の母音との間で日本語の「ラ」に近い弾音になり、「ニード エニー」ではなく「ニーレニ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "male",
+   "startSec": 3.453,
+   "endSec": 7.883,
+   "text": "Yes, please. I'm looking for a book for my nephew. He just turned ten.",
+   "translationJa": "はい、お願いします。おいにあげる本を探しています。10 歳になったばかりなんです。",
+   "chunks": [
+    {
+     "text": "Yes, please.",
+     "startSec": 3.453,
+     "endSec": 4.073
+    },
+    {
+     "text": "I'm looking for a book for my nephew.",
+     "startSec": 4.593,
+     "endSec": 5.913
+    },
+    {
+     "text": "He just turned ten.",
+     "startSec": 6.613,
+     "endSec": 7.513
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 3.453,
+     "endSec": 3.633
+    },
+    {
+     "text": "please.",
+     "startSec": 3.853,
+     "endSec": 4.073
+    },
+    {
+     "text": "I'm",
+     "startSec": 4.593,
+     "endSec": 4.673
+    },
+    {
+     "text": "looking",
+     "startSec": 4.673,
+     "endSec": 4.853
+    },
+    {
+     "text": "for",
+     "startSec": 4.853,
+     "endSec": 5.093
+    },
+    {
+     "text": "a",
+     "startSec": 5.093,
+     "endSec": 5.193
+    },
+    {
+     "text": "book",
+     "startSec": 5.193,
+     "endSec": 5.353
+    },
+    {
+     "text": "for",
+     "startSec": 5.353,
+     "endSec": 5.533
+    },
+    {
+     "text": "my",
+     "startSec": 5.533,
+     "endSec": 5.653
+    },
+    {
+     "text": "nephew.",
+     "startSec": 5.653,
+     "endSec": 5.913
+    },
+    {
+     "text": "He",
+     "startSec": 6.613,
+     "endSec": 6.733
+    },
+    {
+     "text": "just",
+     "startSec": 6.733,
+     "endSec": 6.893
+    },
+    {
+     "text": "turned",
+     "startSec": 6.893,
+     "endSec": 7.173
+    },
+    {
+     "text": "ten.",
+     "startSec": 7.173,
+     "endSec": 7.513
+    }
+   ],
+   "linking": [
+    {
+     "span": "for a",
+     "type": "linking",
+     "ipa": "/fər‿ə/",
+     "noteJa": "for の語尾の /r/ が次の a の母音につながって、「フォー ア」ではなく「フォラ」のように一息で聞こえます。"
+    },
+    {
+     "span": "just turned",
+     "type": "elision",
+     "ipa": "/dʒʌs tɜrnd/",
+     "noteJa": "just の語尾の /t/ が、次の turned の /t/ と重なるため落ちて、「ジャスト ターンド」ではなく「ジャス ターンド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "startSec": 8.383,
+   "endSec": 12.487,
+   "text": "Our children's books are on the second floor, next to the stairs.",
+   "translationJa": "子ども向けの本は 2 階の、階段の隣にあります。",
+   "chunks": [
+    {
+     "text": "Our children's books are on the second floor,",
+     "startSec": 8.383,
+     "endSec": 10.343
+    },
+    {
+     "text": "next to the stairs.",
+     "startSec": 10.683,
+     "endSec": 11.483
+    }
+   ],
+   "words": [
+    {
+     "text": "Our",
+     "startSec": 8.383,
+     "endSec": 8.523
+    },
+    {
+     "text": "children's",
+     "startSec": 8.523,
+     "endSec": 9.063
+    },
+    {
+     "text": "books",
+     "startSec": 9.063,
+     "endSec": 9.203
+    },
+    {
+     "text": "are",
+     "startSec": 9.203,
+     "endSec": 9.463
+    },
+    {
+     "text": "on",
+     "startSec": 9.463,
+     "endSec": 9.603
+    },
+    {
+     "text": "the",
+     "startSec": 9.603,
+     "endSec": 9.683
+    },
+    {
+     "text": "second",
+     "startSec": 9.683,
+     "endSec": 9.983
+    },
+    {
+     "text": "floor,",
+     "startSec": 9.983,
+     "endSec": 10.343
+    },
+    {
+     "text": "next",
+     "startSec": 10.683,
+     "endSec": 10.843
+    },
+    {
+     "text": "to",
+     "startSec": 10.843,
+     "endSec": 11.103
+    },
+    {
+     "text": "the",
+     "startSec": 11.103,
+     "endSec": 11.183
+    },
+    {
+     "text": "stairs.",
+     "startSec": 11.183,
+     "endSec": 11.483
+    }
+   ],
+   "linking": [
+    {
+     "span": "second floor,",
+     "type": "elision",
+     "ipa": "/ˈsɛkən flɔr/",
+     "noteJa": "second の語尾の /d/ が /n/ と次の floor の /f/ に挟まれて脱落し、「セカンド フロア」ではなく「セカン フロア」のように聞こえます。"
+    },
+    {
+     "span": "next to",
+     "type": "elision",
+     "ipa": "/nɛks tə/",
+     "noteJa": "next の語尾の /t/ が、次の to の /t/ と重なるため落ちて、「ネクスト トゥ」ではなく「ネクス トゥ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "startSec": 12.987,
+   "endSec": 17.585,
+   "text": "Thanks. Do you have anything about space? He loves stars and planets.",
+   "translationJa": "ありがとう。宇宙についての本はありますか? 星や惑星が大好きなんです。",
+   "chunks": [
+    {
+     "text": "Thanks.",
+     "startSec": 12.987,
+     "endSec": 13.207
+    },
+    {
+     "text": "Do you have anything about space?",
+     "startSec": 13.607,
+     "endSec": 14.827
+    },
+    {
+     "text": "He loves stars and planets.",
+     "startSec": 15.447,
+     "endSec": 16.807
+    }
+   ],
+   "words": [
+    {
+     "text": "Thanks.",
+     "startSec": 12.987,
+     "endSec": 13.207
+    },
+    {
+     "text": "Do",
+     "startSec": 13.607,
+     "endSec": 13.767
+    },
+    {
+     "text": "you",
+     "startSec": 13.767,
+     "endSec": 13.847
+    },
+    {
+     "text": "have",
+     "startSec": 13.847,
+     "endSec": 13.987
+    },
+    {
+     "text": "anything",
+     "startSec": 13.987,
+     "endSec": 14.167
+    },
+    {
+     "text": "about",
+     "startSec": 14.167,
+     "endSec": 14.527
+    },
+    {
+     "text": "space?",
+     "startSec": 14.527,
+     "endSec": 14.827
+    },
+    {
+     "text": "He",
+     "startSec": 15.447,
+     "endSec": 15.567
+    },
+    {
+     "text": "loves",
+     "startSec": 15.567,
+     "endSec": 15.807
+    },
+    {
+     "text": "stars",
+     "startSec": 15.807,
+     "endSec": 16.227
+    },
+    {
+     "text": "and",
+     "startSec": 16.227,
+     "endSec": 16.567
+    },
+    {
+     "text": "planets.",
+     "startSec": 16.567,
+     "endSec": 16.807
+    }
+   ],
+   "linking": [
+    {
+     "span": "anything about",
+     "type": "linking",
+     "ipa": "/ˈɛniθɪŋ‿əˈbaʊt/",
+     "noteJa": "anything の語尾の /ŋ/ が次の about の母音につながって、「エニシング アバウト」ではなく「エニシンガバウト」のように一息で聞こえます。"
+    },
+    {
+     "span": "stars and",
+     "type": "linking",
+     "ipa": "/stɑrz‿ən/",
+     "noteJa": "stars の語尾の /z/ が弱く読まれた and の母音につながって、「スターズ アンド」ではなく「スターズン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "startSec": 18.085,
+   "endSec": 22.026,
+   "text": "Yes. This one is our most popular science book for kids.",
+   "translationJa": "はい。こちらがお子さん向けで一番人気の科学の本です。",
+   "chunks": [
+    {
+     "text": "Yes.",
+     "startSec": 18.085,
+     "endSec": 18.345
+    },
+    {
+     "text": "This one is our most popular",
+     "startSec": 18.785,
+     "endSec": 20.225
+    },
+    {
+     "text": "science book for kids.",
+     "startSec": 20.225,
+     "endSec": 21.405
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes.",
+     "startSec": 18.085,
+     "endSec": 18.345
+    },
+    {
+     "text": "This",
+     "startSec": 18.785,
+     "endSec": 19.025
+    },
+    {
+     "text": "one",
+     "startSec": 19.025,
+     "endSec": 19.265
+    },
+    {
+     "text": "is",
+     "startSec": 19.265,
+     "endSec": 19.405
+    },
+    {
+     "text": "our",
+     "startSec": 19.405,
+     "endSec": 19.525
+    },
+    {
+     "text": "most",
+     "startSec": 19.525,
+     "endSec": 19.745
+    },
+    {
+     "text": "popular",
+     "startSec": 19.745,
+     "endSec": 20.225
+    },
+    {
+     "text": "science",
+     "startSec": 20.225,
+     "endSec": 20.585
+    },
+    {
+     "text": "book",
+     "startSec": 20.585,
+     "endSec": 20.925
+    },
+    {
+     "text": "for",
+     "startSec": 20.925,
+     "endSec": 21.145
+    },
+    {
+     "text": "kids.",
+     "startSec": 21.145,
+     "endSec": 21.405
+    }
+   ],
+   "linking": [
+    {
+     "span": "one is",
+     "type": "linking",
+     "ipa": "/wʌn‿ɪz/",
+     "noteJa": "one の語尾の /n/ が次の is の母音につながって、「ワン イズ」ではなく「ワニズ」のように一息で聞こえます。"
+    },
+    {
+     "span": "most popular",
+     "type": "elision",
+     "ipa": "/moʊs ˈpɑpjələr/",
+     "noteJa": "most の語尾の /t/ が、次の popular の /p/ の前で落ちて、「モースト ポピュラー」ではなく「モウス ポピュラー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "startSec": 22.526,
+   "endSec": 25.566,
+   "text": "It looks great, but I think he read it last month.",
+   "translationJa": "よさそうですね。でも、おいは先月それを読んだと思います。",
+   "chunks": [
+    {
+     "text": "It looks great,",
+     "startSec": 22.526,
+     "endSec": 23.126
+    },
+    {
+     "text": "but I think he read it last month.",
+     "startSec": 23.406,
+     "endSec": 24.686
+    }
+   ],
+   "words": [
+    {
+     "text": "It",
+     "startSec": 22.526,
+     "endSec": 22.626
+    },
+    {
+     "text": "looks",
+     "startSec": 22.626,
+     "endSec": 22.766
+    },
+    {
+     "text": "great,",
+     "startSec": 22.766,
+     "endSec": 23.126
+    },
+    {
+     "text": "but",
+     "startSec": 23.406,
+     "endSec": 23.506
+    },
+    {
+     "text": "I",
+     "startSec": 23.506,
+     "endSec": 23.586
+    },
+    {
+     "text": "think",
+     "startSec": 23.586,
+     "endSec": 23.766
+    },
+    {
+     "text": "he",
+     "startSec": 23.766,
+     "endSec": 23.886
+    },
+    {
+     "text": "read",
+     "startSec": 23.886,
+     "endSec": 24.046
+    },
+    {
+     "text": "it",
+     "startSec": 24.046,
+     "endSec": 24.186
+    },
+    {
+     "text": "last",
+     "startSec": 24.186,
+     "endSec": 24.326
+    },
+    {
+     "text": "month.",
+     "startSec": 24.326,
+     "endSec": 24.686
+    }
+   ],
+   "linking": [
+    {
+     "span": "read it",
+     "type": "flapping",
+     "ipa": "/rɛɾ‿ɪt/",
+     "noteJa": "read の語尾の /d/ が次の it の母音との間で日本語の「ラ」に近い弾音になり、「レッド イット」ではなく「レリット」のように聞こえます。"
+    },
+    {
+     "span": "last month.",
+     "type": "elision",
+     "ipa": "/læs mʌnθ/",
+     "noteJa": "last の語尾の /t/ が、次の month の /m/ の前で落ちて、「ラスト マンス」ではなく「ラス マンス」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "startSec": 26.066,
+   "endSec": 30.367,
+   "text": "Then how about this new series? The first book came out last week.",
+   "translationJa": "では、こちらの新しいシリーズはいかがですか? 1 巻目が先週出たばかりです。",
+   "chunks": [
+    {
+     "text": "Then how about this new series?",
+     "startSec": 26.066,
+     "endSec": 27.506
+    },
+    {
+     "text": "The first book came out last week.",
+     "startSec": 28.126,
+     "endSec": 29.826
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 26.066,
+     "endSec": 26.246
+    },
+    {
+     "text": "how",
+     "startSec": 26.246,
+     "endSec": 26.466
+    },
+    {
+     "text": "about",
+     "startSec": 26.466,
+     "endSec": 26.646
+    },
+    {
+     "text": "this",
+     "startSec": 26.646,
+     "endSec": 26.866
+    },
+    {
+     "text": "new",
+     "startSec": 26.866,
+     "endSec": 27.066
+    },
+    {
+     "text": "series?",
+     "startSec": 27.066,
+     "endSec": 27.506
+    },
+    {
+     "text": "The",
+     "startSec": 28.126,
+     "endSec": 28.226
+    },
+    {
+     "text": "first",
+     "startSec": 28.226,
+     "endSec": 28.466
+    },
+    {
+     "text": "book",
+     "startSec": 28.466,
+     "endSec": 28.786
+    },
+    {
+     "text": "came",
+     "startSec": 28.786,
+     "endSec": 29.066
+    },
+    {
+     "text": "out",
+     "startSec": 29.066,
+     "endSec": 29.266
+    },
+    {
+     "text": "last",
+     "startSec": 29.266,
+     "endSec": 29.546
+    },
+    {
+     "text": "week.",
+     "startSec": 29.546,
+     "endSec": 29.826
+    }
+   ],
+   "linking": [
+    {
+     "span": "first book",
+     "type": "elision",
+     "ipa": "/fɜrs bʊk/",
+     "noteJa": "first の語尾の /t/ が、次の book の /b/ の前で落ちて、「ファースト ブック」ではなく「ファース ブック」のように聞こえます。"
+    },
+    {
+     "span": "last week.",
+     "type": "elision",
+     "ipa": "/læs wiːk/",
+     "noteJa": "last の語尾の /t/ が、次の week の /w/ の前で落ちて、「ラスト ウィーク」ではなく「ラス ウィーク」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "startSec": 30.867,
+   "endSec": 34.042,
+   "text": "Perfect. He'll like that. Can you wrap it as a gift?",
+   "translationJa": "ぴったりです。きっと気に入ります。プレゼント用に包んでもらえますか?",
+   "chunks": [
+    {
+     "text": "Perfect.",
+     "startSec": 30.867,
+     "endSec": 31.187
+    },
+    {
+     "text": "He'll like that.",
+     "startSec": 31.627,
+     "endSec": 32.207
+    },
+    {
+     "text": "Can you wrap it as a gift?",
+     "startSec": 32.547,
+     "endSec": 33.447
+    }
+   ],
+   "words": [
+    {
+     "text": "Perfect.",
+     "startSec": 30.867,
+     "endSec": 31.187
+    },
+    {
+     "text": "He'll",
+     "startSec": 31.627,
+     "endSec": 31.767
+    },
+    {
+     "text": "like",
+     "startSec": 31.767,
+     "endSec": 31.947
+    },
+    {
+     "text": "that.",
+     "startSec": 31.947,
+     "endSec": 32.207
+    },
+    {
+     "text": "Can",
+     "startSec": 32.547,
+     "endSec": 32.627
+    },
+    {
+     "text": "you",
+     "startSec": 32.627,
+     "endSec": 32.727
+    },
+    {
+     "text": "wrap",
+     "startSec": 32.727,
+     "endSec": 32.947
+    },
+    {
+     "text": "it",
+     "startSec": 32.947,
+     "endSec": 33.087
+    },
+    {
+     "text": "as",
+     "startSec": 33.087,
+     "endSec": 33.207
+    },
+    {
+     "text": "a",
+     "startSec": 33.207,
+     "endSec": 33.287
+    },
+    {
+     "text": "gift?",
+     "startSec": 33.287,
+     "endSec": 33.447
+    }
+   ],
+   "linking": [
+    {
+     "span": "wrap it",
+     "type": "linking",
+     "ipa": "/ræp‿ɪt/",
+     "noteJa": "wrap の語尾の /p/ が次の it の母音につながって、「ラップ イット」ではなく「ラピット」のように一息で聞こえます。"
+    },
+    {
+     "span": "as a",
+     "type": "linking",
+     "ipa": "/əz‿ə/",
+     "noteJa": "as の語尾の /z/ が次の a の母音につながって、「アズ ア」ではなく「アザ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "startSec": 34.542,
+   "endSec": 37.531,
+   "text": "Of course. Do you want a gift bag or paper?",
+   "translationJa": "もちろんです。ギフト用の袋と包装紙、どちらがよろしいですか?",
+   "chunks": [
+    {
+     "text": "Of course.",
+     "startSec": 34.542,
+     "endSec": 34.942
+    },
+    {
+     "text": "Do you want a gift bag or paper?",
+     "startSec": 35.462,
+     "endSec": 36.882
+    }
+   ],
+   "words": [
+    {
+     "text": "Of",
+     "startSec": 34.542,
+     "endSec": 34.682
+    },
+    {
+     "text": "course.",
+     "startSec": 34.682,
+     "endSec": 34.942
+    },
+    {
+     "text": "Do",
+     "startSec": 35.462,
+     "endSec": 35.642
+    },
+    {
+     "text": "you",
+     "startSec": 35.642,
+     "endSec": 35.742
+    },
+    {
+     "text": "want",
+     "startSec": 35.742,
+     "endSec": 35.902
+    },
+    {
+     "text": "a",
+     "startSec": 35.902,
+     "endSec": 36.022
+    },
+    {
+     "text": "gift",
+     "startSec": 36.022,
+     "endSec": 36.182
+    },
+    {
+     "text": "bag",
+     "startSec": 36.182,
+     "endSec": 36.482
+    },
+    {
+     "text": "or",
+     "startSec": 36.482,
+     "endSec": 36.642
+    },
+    {
+     "text": "paper?",
+     "startSec": 36.642,
+     "endSec": 36.882
+    }
+   ],
+   "linking": [
+    {
+     "span": "gift bag",
+     "type": "elision",
+     "ipa": "/ɡɪf bæɡ/",
+     "noteJa": "gift の語尾の /t/ が /f/ と次の bag の /b/ に挟まれて脱落し、「ギフト バッグ」ではなく「ギフ バッグ」のように聞こえます。"
+    },
+    {
+     "span": "bag or",
+     "type": "linking",
+     "ipa": "/bæɡ‿ɔr/",
+     "noteJa": "bag の語尾の /ɡ/ が次の or の母音につながって、「バッグ オア」ではなく「バゴア」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "startSec": 38.031,
+   "endSec": 42.306,
+   "text": "Paper is fine. I'll also take this travel guide for my trip next month.",
+   "translationJa": "包装紙でお願いします。来月の旅行用に、この旅行ガイドも買います。",
+   "chunks": [
+    {
+     "text": "Paper is fine.",
+     "startSec": 38.031,
+     "endSec": 38.831
+    },
+    {
+     "text": "I'll also take this travel guide",
+     "startSec": 39.171,
+     "endSec": 40.611
+    },
+    {
+     "text": "for my trip next month.",
+     "startSec": 40.611,
+     "endSec": 41.791
+    }
+   ],
+   "words": [
+    {
+     "text": "Paper",
+     "startSec": 38.031,
+     "endSec": 38.211
+    },
+    {
+     "text": "is",
+     "startSec": 38.211,
+     "endSec": 38.491
+    },
+    {
+     "text": "fine.",
+     "startSec": 38.491,
+     "endSec": 38.831
+    },
+    {
+     "text": "I'll",
+     "startSec": 39.171,
+     "endSec": 39.331
+    },
+    {
+     "text": "also",
+     "startSec": 39.331,
+     "endSec": 39.591
+    },
+    {
+     "text": "take",
+     "startSec": 39.591,
+     "endSec": 39.851
+    },
+    {
+     "text": "this",
+     "startSec": 39.851,
+     "endSec": 39.991
+    },
+    {
+     "text": "travel",
+     "startSec": 39.991,
+     "endSec": 40.311
+    },
+    {
+     "text": "guide",
+     "startSec": 40.311,
+     "endSec": 40.611
+    },
+    {
+     "text": "for",
+     "startSec": 40.611,
+     "endSec": 40.831
+    },
+    {
+     "text": "my",
+     "startSec": 40.831,
+     "endSec": 40.951
+    },
+    {
+     "text": "trip",
+     "startSec": 40.951,
+     "endSec": 41.191
+    },
+    {
+     "text": "next",
+     "startSec": 41.191,
+     "endSec": 41.471
+    },
+    {
+     "text": "month.",
+     "startSec": 41.471,
+     "endSec": 41.791
+    }
+   ],
+   "linking": [
+    {
+     "span": "Paper is",
+     "type": "linking",
+     "ipa": "/ˈpeɪpər‿ɪz/",
+     "noteJa": "Paper の語尾の /r/ が次の is の母音につながって、「ペーパー イズ」ではなく「ペイパリズ」のように一息で聞こえます。"
+    },
+    {
+     "span": "next month.",
+     "type": "elision",
+     "ipa": "/nɛks mʌnθ/",
+     "noteJa": "next の語尾の /t/ が、次の month の /m/ の前で落ちて、「ネクスト マンス」ではなく「ネクス マンス」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "startSec": 42.806,
+   "endSec": 47.115,
+   "text": "Sure. That's twenty-eight dollars. You can pay at the front counter.",
+   "translationJa": "かしこまりました。28 ドルです。お支払いは正面のレジでお願いします。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 42.806,
+     "endSec": 43.086
+    },
+    {
+     "text": "That's twenty-eight dollars.",
+     "startSec": 43.446,
+     "endSec": 44.266
+    },
+    {
+     "text": "You can pay at the front counter.",
+     "startSec": 45.006,
+     "endSec": 46.506
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 42.806,
+     "endSec": 43.086
+    },
+    {
+     "text": "That's",
+     "startSec": 43.446,
+     "endSec": 43.786
+    },
+    {
+     "text": "twenty-eight",
+     "startSec": 43.786,
+     "endSec": 44.074
+    },
+    {
+     "text": "dollars.",
+     "startSec": 44.074,
+     "endSec": 44.266
+    },
+    {
+     "text": "You",
+     "startSec": 45.006,
+     "endSec": 45.246
+    },
+    {
+     "text": "can",
+     "startSec": 45.246,
+     "endSec": 45.406
+    },
+    {
+     "text": "pay",
+     "startSec": 45.406,
+     "endSec": 45.606
+    },
+    {
+     "text": "at",
+     "startSec": 45.606,
+     "endSec": 45.786
+    },
+    {
+     "text": "the",
+     "startSec": 45.786,
+     "endSec": 45.886
+    },
+    {
+     "text": "front",
+     "startSec": 45.886,
+     "endSec": 46.106
+    },
+    {
+     "text": "counter.",
+     "startSec": 46.106,
+     "endSec": 46.506
+    }
+   ],
+   "linking": [
+    {
+     "span": "front counter.",
+     "type": "elision",
+     "ipa": "/frʌn ˈkaʊntər/",
+     "noteJa": "front の語尾の /t/ が /n/ と次の counter の /k/ に挟まれて脱落し、「フロント カウンター」ではなく「フロン カウンター」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "male",
+   "startSec": 47.615,
+   "endSec": 51.195,
+   "text": "Great. Thanks for your help. My nephew is going to love it.",
+   "translationJa": "よかった。手伝ってくれてありがとう。おいもきっと喜びます。",
+   "chunks": [
+    {
+     "text": "Great.",
+     "startSec": 47.615,
+     "endSec": 47.855
+    },
+    {
+     "text": "Thanks for your help.",
+     "startSec": 48.255,
+     "endSec": 49.035
+    },
+    {
+     "text": "My nephew is going to love it.",
+     "startSec": 49.315,
+     "endSec": 50.755
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 47.615,
+     "endSec": 47.855
+    },
+    {
+     "text": "Thanks",
+     "startSec": 48.255,
+     "endSec": 48.415
+    },
+    {
+     "text": "for",
+     "startSec": 48.415,
+     "endSec": 48.615
+    },
+    {
+     "text": "your",
+     "startSec": 48.615,
+     "endSec": 48.735
+    },
+    {
+     "text": "help.",
+     "startSec": 48.735,
+     "endSec": 49.035
+    },
+    {
+     "text": "My",
+     "startSec": 49.315,
+     "endSec": 49.435
+    },
+    {
+     "text": "nephew",
+     "startSec": 49.435,
+     "endSec": 49.695
+    },
+    {
+     "text": "is",
+     "startSec": 49.695,
+     "endSec": 49.995
+    },
+    {
+     "text": "going",
+     "startSec": 49.995,
+     "endSec": 50.195
+    },
+    {
+     "text": "to",
+     "startSec": 50.195,
+     "endSec": 50.335
+    },
+    {
+     "text": "love",
+     "startSec": 50.335,
+     "endSec": 50.555
+    },
+    {
+     "text": "it.",
+     "startSec": 50.555,
+     "endSec": 50.755
+    }
+   ],
+   "linking": [
+    {
+     "span": "going to",
+     "type": "reduction",
+     "ipa": "/ˈɡənə/",
+     "noteJa": "going to が /ˈɡoʊɪŋ tu/ から /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+    },
+    {
+     "span": "love it.",
+     "type": "linking",
+     "ipa": "/lʌv‿ɪt/",
+     "noteJa": "love の語尾の /v/ が次の it の母音につながって、「ラブ イット」ではなく「ラヴィット」のように一息で聞こえます。"
+    }
+   ]
+  }
+ ]
+}

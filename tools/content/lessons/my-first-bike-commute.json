@@ -1,0 +1,330 @@
+{
+  "id": "my-first-bike-commute",
+  "title": "My First Bike Commute",
+  "titleJa": "自転車通勤を始めて",
+  "type": "monologue",
+  "level": "beginner",
+  "category": "commute",
+  "speakerNames": {
+    "narrator": "Narrator"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "narrator",
+      "text": "Last month, I started riding my bike to work.",
+      "chunks": [
+        "Last month,",
+        "I started riding my bike to work."
+      ],
+      "translationJa": "先月、自転車で通勤を始めました。",
+      "linking": [
+        {
+          "span": "Last month,",
+          "type": "elision",
+          "ipa": "/læs mʌnθ/",
+          "noteJa": "Last の語尾の /t/ が /s/ と次の month の /m/ に挟まれて脱落し、「ラスト マンス」ではなく「ラス マンス」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "narrator",
+      "text": "My office is ten kilometers from my apartment.",
+      "chunks": [
+        "My office is ten kilometers",
+        "from my apartment."
+      ],
+      "translationJa": "会社はアパートから 10 キロのところにあります。",
+      "linking": [
+        {
+          "span": "office is",
+          "type": "linking",
+          "ipa": "/ˈɔfɪs‿ɪz/",
+          "noteJa": "office の語尾の /s/ が次の is の母音につながって、「オフィス イズ」ではなく「オフィスィズ」のように一息で聞こえます。"
+        },
+        {
+          "span": "ten kilometers",
+          "type": "assimilation",
+          "ipa": "/tɛŋ kɪˈlɑmɪtərz/",
+          "noteJa": "ten の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「テン」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "narrator",
+      "text": "Before that, I took the train, but it was always crowded.",
+      "chunks": [
+        "Before that, I took the train,",
+        "but it was always crowded."
+      ],
+      "translationJa": "それまでは電車に乗っていましたが、いつも混んでいました。",
+      "linking": [
+        {
+          "span": "but it",
+          "type": "flapping",
+          "ipa": "/bʌɾ‿ɪt/",
+          "noteJa": "but の /t/ が次の it の母音との間で日本語の「ラ」に近い弾音になり、「バット イット」ではなく「バリット」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "narrator",
+      "text": "A friend at work said it was a great way to stay healthy.",
+      "chunks": [
+        "A friend at work said",
+        "it was a great way",
+        "to stay healthy."
+      ],
+      "translationJa": "職場の友だちが、自転車は健康を保つのにいい方法だと言っていました。",
+      "linking": [
+        {
+          "span": "friend at",
+          "type": "linking",
+          "ipa": "/frɛnd‿æt/",
+          "noteJa": "friend の語尾の /d/ が次の at の母音につながって、「フレンド アット」ではなく「フレンダット」のように一息で聞こえます。"
+        },
+        {
+          "span": "said it",
+          "type": "flapping",
+          "ipa": "/sɛɾ‿ɪt/",
+          "noteJa": "said の語尾の /d/ が次の it の母音との間で日本語の「ラ」に近い弾音になり、「セッド イット」ではなく「セリット」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "narrator",
+      "text": "So I bought a used green bike from a shop near my home.",
+      "chunks": [
+        "So I bought a used green bike",
+        "from a shop near my home."
+      ],
+      "translationJa": "そこで、家の近くの店で中古の緑の自転車を買いました。",
+      "linking": [
+        {
+          "span": "bought a",
+          "type": "flapping",
+          "ipa": "/bɔɾ‿ə/",
+          "noteJa": "bought の /t/ が次の a の母音との間で日本語の「ラ」に近い弾音になり、「ボート ア」ではなく「ボーラ」のように聞こえます。"
+        },
+        {
+          "span": "green bike",
+          "type": "assimilation",
+          "ipa": "/ɡrim baɪk/",
+          "noteJa": "green の語尾の /n/ が次の両唇音 /b/ に合わせて /m/ に変わり、「グリーン バイク」ではなく「グリーム バイク」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "narrator",
+      "text": "The first week was hard, because of that big hill on the way.",
+      "chunks": [
+        "The first week was hard,",
+        "because of that big hill",
+        "on the way."
+      ],
+      "translationJa": "最初の週は大変でした。途中にある大きな坂のせいです。",
+      "linking": [
+        {
+          "span": "first week",
+          "type": "elision",
+          "ipa": "/fɜrs wiːk/",
+          "noteJa": "first の語尾の /t/ が /s/ と次の week の /w/ に挟まれて脱落し、「ファースト ウィーク」ではなく「ファース ウィーク」のように聞こえます。"
+        },
+        {
+          "span": "that big",
+          "type": "assimilation",
+          "ipa": "/ðæp bɪɡ/",
+          "noteJa": "that の語尾の /t/ が次の両唇音 /b/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ザット ビッグ」ではなく「ザッビッグ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "narrator",
+      "text": "It was too steep for me. I had to get off and push it up to the top.",
+      "chunks": [
+        "It was too steep for me.",
+        "I had to get off",
+        "and push it up to the top."
+      ],
+      "translationJa": "私には急すぎたので、自転車を降りて、てっぺんまで押して上がらなければなりませんでした。",
+      "linking": [
+        {
+          "span": "get off",
+          "type": "flapping",
+          "ipa": "/ɡɛɾ‿ɔf/",
+          "noteJa": "get の /t/ が次の off の母音との間で日本語の「ラ」に近い弾音になり、「ゲット オフ」ではなく「ゲロフ」のように聞こえます。"
+        },
+        {
+          "span": "push it up",
+          "type": "linking",
+          "ipa": "/pʊʃ‿ɪt‿ʌp/",
+          "noteJa": "push の /ʃ/ と it の /t/ がそれぞれ次の母音につながって、「プッシュ イット アップ」ではなく「プシタップ」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "narrator",
+      "text": "But after two weeks, my legs got much stronger, and I made it to the top.",
+      "chunks": [
+        "But after two weeks,",
+        "my legs got much stronger,",
+        "and I made it to the top."
+      ],
+      "translationJa": "でも 2 週間たつと脚がずっと強くなって、てっぺんまでこいで上がれました。",
+      "linking": [
+        {
+          "span": "got much",
+          "type": "assimilation",
+          "ipa": "/ɡɑp mʌtʃ/",
+          "noteJa": "got の語尾の /t/ が次の両唇音 /m/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ゴット マッチ」ではなく「ガッマッチ」のように聞こえます。"
+        },
+        {
+          "span": "made it",
+          "type": "flapping",
+          "ipa": "/meɪɾ‿ɪt/",
+          "noteJa": "made の語尾の /d/ が次の it の母音との間で日本語の「ラ」に近い弾音になり、「メイド イット」ではなく「メイリット」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "narrator",
+      "text": "Now the ride takes me forty minutes, and I can park my bike inside the office.",
+      "chunks": [
+        "Now the ride takes me forty minutes,",
+        "and I can park my bike",
+        "inside the office."
+      ],
+      "translationJa": "今では 40 分で着きますし、自転車は会社の中に止められます。",
+      "linking": [
+        {
+          "span": "can park",
+          "type": "assimilation",
+          "ipa": "/kəm pɑrk/",
+          "noteJa": "弱形の can (/kən/) の語尾の /n/ が次の両唇音 /p/ に合わせて /m/ に変わり、「キャン パーク」ではなく「カム パーク」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "narrator",
+      "text": "On rainy days, I wear a light jacket and carry dry clothes in my bag.",
+      "chunks": [
+        "On rainy days, I wear a light jacket",
+        "and carry dry clothes in my bag."
+      ],
+      "translationJa": "雨の日は薄いジャケットを着て、乾いた着替えをかばんに入れていきます。",
+      "linking": [
+        {
+          "span": "wear a",
+          "type": "linking",
+          "ipa": "/wɛr‿ə/",
+          "noteJa": "wear の語尾の /r/ が次の a の母音につながって、「ウェア ア」ではなく「ウェラ」のように一息で聞こえます。"
+        },
+        {
+          "span": "in my",
+          "type": "assimilation",
+          "ipa": "/ɪm maɪ/",
+          "noteJa": "in の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「イン マイ」ではなく「イム マイ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "narrator",
+      "text": "Once, I forgot them and sat in wet clothes all morning.",
+      "chunks": [
+        "Once, I forgot them",
+        "and sat in wet clothes all morning."
+      ],
+      "translationJa": "一度、着替えを忘れて、午前中ずっとぬれた服のまま座っていました。",
+      "linking": [
+        {
+          "span": "sat in",
+          "type": "flapping",
+          "ipa": "/sæɾ‿ɪn/",
+          "noteJa": "sat の /t/ が次の in の母音との間で日本語の「ラ」に近い弾音になり、「サット イン」ではなく「サリン」のように聞こえます。"
+        },
+        {
+          "span": "wet clothes",
+          "type": "assimilation",
+          "ipa": "/wɛk kloʊðz/",
+          "noteJa": "wet の語尾の /t/ が次の軟口蓋音 /k/ の影響で /k/ に近づき、破裂せずに次へ移るため、「ウェット クローズ」ではなく「ウェックローズ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "speaker": "narrator",
+      "text": "Now I keep one bag ready by the door.",
+      "chunks": [
+        "Now I keep one bag",
+        "ready by the door."
+      ],
+      "translationJa": "今では、かばんを 1 つ用意してドアのそばに置いています。",
+      "linking": [
+        {
+          "span": "one bag",
+          "type": "assimilation",
+          "ipa": "/wʌm bæɡ/",
+          "noteJa": "one の語尾の /n/ が次の両唇音 /b/ に合わせて /m/ に変わり、「ワン バッグ」ではなく「ワム バッグ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "speaker": "narrator",
+      "text": "Riding to work has made me feel more awake in the morning.",
+      "chunks": [
+        "Riding to work has made me feel",
+        "more awake in the morning."
+      ],
+      "translationJa": "自転車通勤のおかげで、朝もっと目が覚めた感じがします。",
+      "linking": [
+        {
+          "span": "made me",
+          "type": "assimilation",
+          "ipa": "/meɪb mi/",
+          "noteJa": "made の語尾の /d/ が次の両唇音 /m/ の影響で /b/ に近づき、破裂せずに次へ移るため、「メイド ミー」ではなく「メイッミー」のように聞こえます。"
+        },
+        {
+          "span": "awake in",
+          "type": "linking",
+          "ipa": "/əˈweɪk‿ɪn/",
+          "noteJa": "awake の語尾の /k/ が次の in の母音につながって、「アウェイク イン」ではなく「アウェイキン」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "speaker": "narrator",
+      "text": "It's not easy on cold mornings, but I'm glad I made the change.",
+      "chunks": [
+        "It's not easy on cold mornings,",
+        "but I'm glad I made the change."
+      ],
+      "translationJa": "寒い朝は楽ではありませんが、通勤のしかたを変えてよかったと思っています。",
+      "linking": [
+        {
+          "span": "cold mornings,",
+          "type": "elision",
+          "ipa": "/koʊl ˈmɔrnɪŋz/",
+          "noteJa": "cold の語尾の /d/ が /l/ と次の mornings の /m/ に挟まれて脱落し、「コールド モーニングズ」ではなく「コール モーニングズ」のように聞こえます。"
+        },
+        {
+          "span": "but I'm",
+          "type": "flapping",
+          "ipa": "/bʌɾ‿aɪm/",
+          "noteJa": "but の /t/ が次の I'm の母音との間で日本語の「ラ」に近い弾音になり、「バット アイム」ではなく「バライム」のように聞こえます。"
+        }
+      ]
+    }
+  ]
+}
