@@ -1,0 +1,353 @@
+{
+  "id": "a-weekend-hiking-trip",
+  "title": "A Weekend Hiking Trip",
+  "titleJa": "週末の山歩き",
+  "type": "monologue",
+  "level": "intermediate",
+  "category": "hiking",
+  "speakerNames": {
+    "narrator": "Narrator"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "narrator",
+      "text": "Last weekend, my best friend and I went hiking in the mountains west of the city.",
+      "chunks": [
+        "Last weekend,",
+        "my best friend and I went hiking",
+        "in the mountains west of the city."
+      ],
+      "translationJa": "先週末、親友と一緒に、街の西にある山へハイキングに行きました。",
+      "linking": [
+        {
+          "span": "Last weekend,",
+          "type": "elision",
+          "ipa": "/læs ˈwiːkɛnd/",
+          "noteJa": "Last の語尾の /t/ が、次の weekend の /w/ の前で落ちて、「ラスト ウィークエンド」ではなく「ラス ウィークエンド」のように聞こえます。"
+        },
+        {
+          "span": "best friend",
+          "type": "elision",
+          "ipa": "/bɛs frɛnd/",
+          "noteJa": "best の語尾の /t/ が、次の friend の /f/ の前で落ちて、「ベスト フレンド」ではなく「ベス フレンド」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "narrator",
+      "text": "We left home just before five, so the roads were almost empty.",
+      "chunks": [
+        "We left home just before five,",
+        "so the roads were almost empty."
+      ],
+      "translationJa": "5 時少し前に家を出たので、道にはほとんど車がいませんでした。",
+      "linking": [
+        {
+          "span": "left home",
+          "type": "elision",
+          "ipa": "/lɛf hoʊm/",
+          "noteJa": "left の語尾の /t/ が /f/ と次の home の /h/ に挟まれて脱落し、「レフト ホーム」ではなく「レフ ホーム」のように聞こえます。"
+        },
+        {
+          "span": "just before",
+          "type": "elision",
+          "ipa": "/dʒʌs bɪˈfɔr/",
+          "noteJa": "just の語尾の /t/ が、次の before の /b/ の前で落ちて、「ジャスト ビフォー」ではなく「ジャス ビフォー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "narrator",
+      "text": "The trail started next to an old farm and slowly climbed through a thick forest.",
+      "chunks": [
+        "The trail started next to an old farm",
+        "and slowly climbed through a thick forest."
+      ],
+      "translationJa": "登山道は古い農場の隣から始まり、深い森の中をゆっくり登っていきました。",
+      "linking": [
+        {
+          "span": "next to",
+          "type": "elision",
+          "ipa": "/nɛks tə/",
+          "noteJa": "next の語尾の /t/ が、次の to の /t/ と重なるため落ちて、「ネクスト トゥ」ではなく「ネクス トゥ」のように聞こえます。"
+        },
+        {
+          "span": "old farm",
+          "type": "elision",
+          "ipa": "/oʊl fɑrm/",
+          "noteJa": "old の語尾の /d/ が、次の farm の /f/ の前で落ちて、「オールド ファーム」ではなく「オール ファーム」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "narrator",
+      "text": "For the first hour, we mostly talked about work and our families.",
+      "chunks": [
+        "For the first hour,",
+        "we mostly talked about work",
+        "and our families."
+      ],
+      "translationJa": "最初の 1 時間は、たいてい仕事や家族の話をしていました。",
+      "linking": [
+        {
+          "span": "mostly",
+          "type": "elision",
+          "ipa": "/ˈmoʊsli/",
+          "noteJa": "mostly の途中の /t/ が /s/ と /l/ に挟まれて発音されず、「モーストリー」ではなく「モウスリー」のように聞こえます。"
+        },
+        {
+          "span": "families.",
+          "type": "elision",
+          "ipa": "/ˈfæmliz/",
+          "noteJa": "families の真ん中の母音が抜けて、「ファミリーズ」ではなく「ファムリーズ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "narrator",
+      "text": "Then the path got steep, and we had to rest every ten minutes.",
+      "chunks": [
+        "Then the path got steep,",
+        "and we had to rest every ten minutes."
+      ],
+      "translationJa": "そのあと道が急になって、10 分ごとに休まなければなりませんでした。",
+      "linking": [
+        {
+          "span": "rest every",
+          "type": "linking",
+          "ipa": "/rɛst‿ˈɛvri/",
+          "noteJa": "rest の語尾の /t/ が次の every の母音につながって、「レスト エブリ」ではなく「レステヴリ」のように一息で聞こえます。"
+        },
+        {
+          "span": "ten minutes.",
+          "type": "assimilation",
+          "ipa": "/tɛm ˈmɪnɪts/",
+          "noteJa": "ten の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「テン ミニッツ」ではなく「テム ミニッツ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "narrator",
+      "text": "My legs hurt, but the cold wind kept us moving.",
+      "chunks": [
+        "My legs hurt,",
+        "but the cold wind kept us moving."
+      ],
+      "translationJa": "脚は痛みましたが、冷たい風のせいで立ち止まっていられず、歩き続けました。",
+      "linking": [
+        {
+          "span": "cold wind",
+          "type": "elision",
+          "ipa": "/koʊl wɪnd/",
+          "noteJa": "cold の語尾の /d/ が /l/ と次の wind の /w/ に挟まれて脱落し、「コールド ウィンド」ではなく「コール ウィンド」のように聞こえます。"
+        },
+        {
+          "span": "kept us",
+          "type": "linking",
+          "ipa": "/kɛpt‿ʌs/",
+          "noteJa": "kept の語尾の /t/ が次の us の母音につながって、「ケプト アス」ではなく「ケプタス」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "narrator",
+      "text": "Around noon, we finally reached the top and found a flat rock to sit on.",
+      "chunks": [
+        "Around noon, we finally reached the top",
+        "and found a flat rock to sit on."
+      ],
+      "translationJa": "お昼ごろ、ようやく山頂に着いて、座るのにちょうどいい平らな岩を見つけました。",
+      "linking": [
+        {
+          "span": "reached the",
+          "type": "elision",
+          "ipa": "/ritʃ ðə/",
+          "noteJa": "reached の語尾の /t/ が /tʃ/ と次の the の /ð/ に挟まれて脱落し、「リーチト ザ」ではなく「リーチ ザ」のように聞こえます。"
+        },
+        {
+          "span": "sit on.",
+          "type": "flapping",
+          "ipa": "/sɪɾ‿ɑn/",
+          "noteJa": "sit の /t/ が次の on の母音との間で日本語の「ラ」に近い弾音になり、「シット オン」ではなく「シロン」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "narrator",
+      "text": "The view was amazing. We could see the lake and the whole city below us.",
+      "chunks": [
+        "The view was amazing.",
+        "We could see the lake",
+        "and the whole city below us."
+      ],
+      "translationJa": "景色はすばらしかったです。湖と、ふもとに広がる街全体が見えました。",
+      "linking": [
+        {
+          "span": "lake and",
+          "type": "linking",
+          "ipa": "/leɪk‿ən/",
+          "noteJa": "lake の語尾の /k/ が弱く読まれた and の母音につながって、「レイク アンド」ではなく「レイクン」のように一息で聞こえます。"
+        },
+        {
+          "span": "and the",
+          "type": "elision",
+          "ipa": "/ən ðə/",
+          "noteJa": "and の語尾の /d/ が、次の the の /ð/ の前で落ちて、「アンド ザ」ではなく「アン ザ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "narrator",
+      "text": "We ate sandwiches and drank hot tea from a small thermos.",
+      "chunks": [
+        "We ate sandwiches",
+        "and drank hot tea from a small thermos."
+      ],
+      "translationJa": "サンドイッチを食べて、小さな水筒の熱いお茶を飲みました。",
+      "linking": [
+        {
+          "span": "sandwiches",
+          "type": "elision",
+          "ipa": "/ˈsænwɪtʃɪz/",
+          "noteJa": "sandwiches の途中の /d/ が /n/ と /w/ に挟まれて発音されず、「サンドウィッチズ」ではなく「サンウィッチズ」のように聞こえます。"
+        },
+        {
+          "span": "hot tea",
+          "type": "elision",
+          "ipa": "/hɑ ti/",
+          "noteJa": "hot の語尾の /t/ が次の tea の /t/ と重なって 1 回分になり、「ホット ティー」ではなく「ハッティー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "narrator",
+      "text": "On the way down, I slipped on some loose stones and almost fell.",
+      "chunks": [
+        "On the way down,",
+        "I slipped on some loose stones",
+        "and almost fell."
+      ],
+      "translationJa": "下りの途中で、ゆるい石に足を滑らせて、転びそうになりました。",
+      "linking": [
+        {
+          "span": "slipped on",
+          "type": "linking",
+          "ipa": "/slɪpt‿ɑn/",
+          "noteJa": "slipped の語尾の /t/ が次の on の母音につながって、「スリップト オン」ではなく「スリップトン」のように一息で聞こえます。"
+        },
+        {
+          "span": "almost fell.",
+          "type": "elision",
+          "ipa": "/ˈɔlmoʊs fɛl/",
+          "noteJa": "almost の語尾の /t/ が、次の fell の /f/ の前で落ちて、「オールモウスト フェル」ではなく「オールモウス フェル」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "narrator",
+      "text": "Luckily, my friend caught my arm just in time.",
+      "chunks": [
+        "Luckily, my friend caught my arm",
+        "just in time."
+      ],
+      "translationJa": "運よく、友だちがぎりぎりで腕をつかんでくれました。",
+      "linking": [
+        {
+          "span": "caught my",
+          "type": "assimilation",
+          "ipa": "/kɔp maɪ/",
+          "noteJa": "caught の語尾の /t/ が次の両唇音 /m/ の影響で /p/ に近づき、破裂せずに次へ移るため、「コート マイ」ではなく「コーッマイ」のように聞こえます。"
+        },
+        {
+          "span": "just in",
+          "type": "linking",
+          "ipa": "/dʒʌst‿ɪn/",
+          "noteJa": "just の語尾の /t/ が次の in の母音につながって、「ジャスト イン」ではなく「ジャスティン」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "speaker": "narrator",
+      "text": "We got back to the car just after four, tired but very happy.",
+      "chunks": [
+        "We got back to the car just after four,",
+        "tired but very happy."
+      ],
+      "translationJa": "4 時少し過ぎに車に戻りました。疲れていましたが、とても満足でした。",
+      "linking": [
+        {
+          "span": "got back",
+          "type": "assimilation",
+          "ipa": "/ɡɑp bæk/",
+          "noteJa": "got の語尾の /t/ が次の両唇音 /b/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ゴット バック」ではなく「ガッバック」のように聞こえます。"
+        },
+        {
+          "span": "just after",
+          "type": "linking",
+          "ipa": "/dʒʌst‿ˈæftər/",
+          "noteJa": "just の語尾の /t/ が次の after の母音につながって、「ジャスト アフター」ではなく「ジャスタフター」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "speaker": "narrator",
+      "text": "The next morning, every muscle in my body was sore.",
+      "chunks": [
+        "The next morning,",
+        "every muscle in my body was sore."
+      ],
+      "translationJa": "翌朝は、体じゅうの筋肉が痛みました。",
+      "linking": [
+        {
+          "span": "next morning,",
+          "type": "elision",
+          "ipa": "/nɛks ˈmɔrnɪŋ/",
+          "noteJa": "next の語尾の /t/ が、次の morning の /m/ の前で落ちて、「ネクスト モーニング」ではなく「ネクス モーニング」のように聞こえます。"
+        },
+        {
+          "span": "in my",
+          "type": "assimilation",
+          "ipa": "/ɪm maɪ/",
+          "noteJa": "in の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「イン マイ」ではなく「イム マイ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "speaker": "narrator",
+      "text": "Still, I already want to go back next month and try a longer trail.",
+      "chunks": [
+        "Still, I already want to go back next month",
+        "and try a longer trail."
+      ],
+      "translationJa": "それでも、来月にはもう一度行って、もっと長い道を歩いてみたいと思っています。",
+      "linking": [
+        {
+          "span": "want to",
+          "type": "reduction",
+          "ipa": "/ˈwɑnə/",
+          "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
+        },
+        {
+          "span": "next month",
+          "type": "elision",
+          "ipa": "/nɛks mʌnθ/",
+          "noteJa": "next の語尾の /t/ が、次の month の /m/ の前で落ちて、「ネクスト マンス」ではなく「ネクス マンス」のように聞こえます。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "id": "at-the-dentist",
+  "title": "At the Dentist",
+  "titleJa": "歯医者で歯の痛みを診てもらう",
+  "type": "conversation",
+  "level": "intermediate",
+  "category": "dentist",
+  "speakerNames": {
+    "female": "Dr. Lane",
+    "male": "Ben"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "female",
+      "text": "Hi, Ben. Please have a seat. What brings you in today?",
+      "chunks": [
+        "Hi, Ben.",
+        "Please have a seat.",
+        "What brings you in today?"
+      ],
+      "translationJa": "こんにちは、ベンさん。どうぞおかけください。今日はどうされましたか?",
+      "linking": [
+        {
+          "span": "have a",
+          "type": "linking",
+          "ipa": "/hæv‿ə/",
+          "noteJa": "have の語尾の /v/ が次の a の母音につながって、「ハブ ア」ではなく「ハヴァ」のように一息で聞こえます。"
+        },
+        {
+          "span": "What brings",
+          "type": "assimilation",
+          "ipa": "/wʌp brɪŋz/",
+          "noteJa": "What の語尾の /t/ が次の両唇音 /b/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ワット ブリングズ」ではなく「ワッブリングズ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "male",
+      "text": "I have a sharp pain in my lower tooth. It started on Sunday night.",
+      "chunks": [
+        "I have a sharp pain",
+        "in my lower tooth.",
+        "It started on Sunday night."
+      ],
+      "translationJa": "下の歯が鋭く痛むんです。日曜の夜から痛み始めました。",
+      "linking": [
+        {
+          "span": "in my",
+          "type": "assimilation",
+          "ipa": "/ɪm maɪ/",
+          "noteJa": "in の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「イン マイ」ではなく「イム マイ」のように聞こえます。"
+        },
+        {
+          "span": "started on",
+          "type": "flapping",
+          "ipa": "/ˈstɑrɾɪd‿ɑn/",
+          "noteJa": "started の 2 つ目の /t/ が母音に挟まれて日本語の「ラ」に近い弾音になり、「スターテッド オン」ではなく「スターリドン」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "female",
+      "text": "I'm sorry to hear that. Does it hurt more with hot or cold food?",
+      "chunks": [
+        "I'm sorry to hear that.",
+        "Does it hurt more",
+        "with hot or cold food?"
+      ],
+      "translationJa": "それはおつらいですね。熱い物と冷たい物、どちらでより痛みますか?",
+      "linking": [
+        {
+          "span": "hurt more",
+          "type": "assimilation",
+          "ipa": "/hɜrp mɔr/",
+          "noteJa": "hurt の語尾の /t/ が次の両唇音 /m/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ハート モア」ではなく「ハーッモア」のように聞こえます。"
+        },
+        {
+          "span": "hot or",
+          "type": "flapping",
+          "ipa": "/hɑɾ‿ɔr/",
+          "noteJa": "hot の /t/ が次の or の母音との間で日本語の「ラ」に近い弾音になり、「ホット オア」ではなく「ハロア」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "male",
+      "text": "It's mostly cold food. Even a little ice cream makes it worse.",
+      "chunks": [
+        "It's mostly cold food.",
+        "Even a little ice cream makes it worse."
+      ],
+      "translationJa": "たいていは冷たい物です。アイスクリームを少し食べただけでもひどくなります。",
+      "linking": [
+        {
+          "span": "mostly",
+          "type": "elision",
+          "ipa": "/ˈmoʊsli/",
+          "noteJa": "mostly の途中の /t/ が /s/ と /l/ に挟まれて発音されず、「モーストリー」ではなく「モウスリー」のように聞こえます。"
+        },
+        {
+          "span": "makes it",
+          "type": "linking",
+          "ipa": "/meɪks‿ɪt/",
+          "noteJa": "makes の語尾の /s/ が次の it の母音につながって、「メイクス イット」ではなく「メイクスィット」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "female",
+      "text": "Let me take a look. Hmm, that crack in the corner is the problem.",
+      "chunks": [
+        "Let me take a look.",
+        "Hmm, that crack in the corner",
+        "is the problem."
+      ],
+      "translationJa": "ちょっと見てみますね。うーん、隅にあるこのひびが原因です。",
+      "linking": [
+        {
+          "span": "take a",
+          "type": "linking",
+          "ipa": "/teɪk‿ə/",
+          "noteJa": "take の語尾の /k/ が次の a の母音につながって、「テイク ア」ではなく「テイカ」のように一息で聞こえます。"
+        },
+        {
+          "span": "that crack",
+          "type": "assimilation",
+          "ipa": "/ðæk kræk/",
+          "noteJa": "that の語尾の /t/ が次の軟口蓋音 /k/ の影響で /k/ に近づき、破裂せずに次へ移るため、「ザット クラック」ではなく「ザックラック」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "male",
+      "text": "Is it bad? Will I need a crown?",
+      "chunks": [
+        "Is it bad?",
+        "Will I need a crown?"
+      ],
+      "translationJa": "ひどいんですか? かぶせ物が必要ですか?",
+      "linking": [
+        {
+          "span": "Is it",
+          "type": "linking",
+          "ipa": "/ɪz‿ɪt/",
+          "noteJa": "Is の語尾の /z/ が次の it の母音につながって、「イズ イット」ではなく「イズィット」のように一息で聞こえます。"
+        },
+        {
+          "span": "need a",
+          "type": "flapping",
+          "ipa": "/niɾ‿ə/",
+          "noteJa": "need の語尾の /d/ が次の a の母音との間で日本語の「ラ」に近い弾音になり、「ニード ア」ではなく「ニーラ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "female",
+      "text": "Not this time. I can put in a white filling, and it only takes ten minutes.",
+      "chunks": [
+        "Not this time.",
+        "I can put in a white filling,",
+        "and it only takes ten minutes."
+      ],
+      "translationJa": "今回は必要ありません。白い詰め物をしますね。10 分しかかかりませんよ。",
+      "linking": [
+        {
+          "span": "can put",
+          "type": "assimilation",
+          "ipa": "/kəm pʊt/",
+          "noteJa": "弱形の can (/kən/) の語尾の /n/ が次の両唇音 /p/ に合わせて /m/ に変わり、「キャン プット」ではなく「カム プット」のように聞こえます。"
+        },
+        {
+          "span": "ten minutes.",
+          "type": "assimilation",
+          "ipa": "/tɛm ˈmɪnɪts/",
+          "noteJa": "ten の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「テン ミニッツ」ではなく「テム ミニッツ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "male",
+      "text": "Great. Can we do it right now? I'd like to get it done before my trip.",
+      "chunks": [
+        "Great.",
+        "Can we do it right now?",
+        "I'd like to get it done",
+        "before my trip."
+      ],
+      "translationJa": "よかった。今すぐやってもらえますか? 旅行の前に済ませておきたいんです。",
+      "linking": [
+        {
+          "span": "Can we",
+          "type": "weak-form",
+          "ipa": "/kən wi/",
+          "noteJa": "Can が文頭の疑問文でも強く読まれず弱形 /kən/ になり、「キャン ウィー」ではなく「クン ウィ」のように軽く聞こえます。"
+        },
+        {
+          "span": "get it",
+          "type": "flapping",
+          "ipa": "/ɡɛɾ‿ɪt/",
+          "noteJa": "get の /t/ が次の it の母音との間で日本語の「ラ」に近い弾音になり、「ゲット イット」ではなく「ゲリット」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "female",
+      "text": "Sure. After that, don't eat hard candy, and try not to bite on that side for a day.",
+      "chunks": [
+        "Sure.",
+        "After that, don't eat hard candy,",
+        "and try not to bite on that side",
+        "for a day."
+      ],
+      "translationJa": "いいですよ。治療のあとは硬いあめを食べないでください。それから 1 日はそちら側でかまないようにしてください。",
+      "linking": [
+        {
+          "span": "hard candy,",
+          "type": "assimilation",
+          "ipa": "/hɑrɡ ˈkændi/",
+          "noteJa": "hard の語尾の /d/ が次の軟口蓋音 /k/ の影響で /ɡ/ に近づき、破裂せずに次へ移るため、「ハード キャンディ」ではなく「ハーッキャンディ」のように聞こえます。"
+        },
+        {
+          "span": "bite on",
+          "type": "flapping",
+          "ipa": "/baɪɾ‿ɑn/",
+          "noteJa": "bite の /t/ が次の on の母音との間で日本語の「ラ」に近い弾音になり、「バイト オン」ではなく「バイロン」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "male",
+      "text": "Got it. Should I come back for a checkup?",
+      "chunks": [
+        "Got it.",
+        "Should I come back for a checkup?"
+      ],
+      "translationJa": "わかりました。また検診に来たほうがいいですか?",
+      "linking": [
+        {
+          "span": "Got it.",
+          "type": "flapping",
+          "ipa": "/ɡɑɾ‿ɪt/",
+          "noteJa": "Got の /t/ が次の it の母音との間で日本語の「ラ」に近い弾音になり、「ゴット イット」ではなく「ガリット」のように聞こえます。"
+        },
+        {
+          "span": "for a",
+          "type": "linking",
+          "ipa": "/fər‿ə/",
+          "noteJa": "for の語尾の /r/ が次の a の母音につながって、「フォー ア」ではなく「フォラ」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "female",
+      "text": "Yes, in about six months. The front desk can book one for you.",
+      "chunks": [
+        "Yes, in about six months.",
+        "The front desk",
+        "can book one for you."
+      ],
+      "translationJa": "はい、6 か月後くらいに。受付で予約できますよ。",
+      "linking": [
+        {
+          "span": "front desk",
+          "type": "elision",
+          "ipa": "/frʌn dɛsk/",
+          "noteJa": "front の語尾の /t/ が /n/ と次の desk の /d/ に挟まれて脱落し、「フロント デスク」ではなく「フロン デスク」のように聞こえます。"
+        },
+        {
+          "span": "can book",
+          "type": "assimilation",
+          "ipa": "/kəm bʊk/",
+          "noteJa": "弱形の can (/kən/) の語尾の /n/ が次の両唇音 /b/ に合わせて /m/ に変わり、「キャン ブック」ではなく「カム ブック」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "speaker": "male",
+      "text": "Thanks, Dr. Lane. That makes me feel much better.",
+      "chunks": [
+        "Thanks, Dr. Lane.",
+        "That makes me feel much better."
+      ],
+      "translationJa": "ありがとうございます、レーン先生。おかげでずっと安心しました。",
+      "linking": [
+        {
+          "span": "That makes",
+          "type": "assimilation",
+          "ipa": "/ðæp meɪks/",
+          "noteJa": "That の語尾の /t/ が次の両唇音 /m/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ザット メイクス」ではなく「ザッメイクス」のように聞こえます。"
+        }
+      ]
+    }
+  ]
+}

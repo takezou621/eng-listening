@@ -1,0 +1,1270 @@
+{
+ "id": "at-the-dentist",
+ "title": "At the Dentist",
+ "titleJa": "歯医者で歯の痛みを診てもらう",
+ "type": "conversation",
+ "level": "intermediate",
+ "category": "dentist",
+ "audio": "audio.m4a",
+ "durationSec": 53.51,
+ "speakerNames": {
+  "female": "Dr. Lane",
+  "male": "Ben"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-17T20:44:34Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "female",
+   "startSec": 0.0,
+   "endSec": 4.171,
+   "text": "Hi, Ben. Please have a seat. What brings you in today?",
+   "translationJa": "こんにちは、ベンさん。どうぞおかけください。今日はどうされましたか?",
+   "chunks": [
+    {
+     "text": "Hi, Ben.",
+     "startSec": 0.0,
+     "endSec": 0.9
+    },
+    {
+     "text": "Please have a seat.",
+     "startSec": 1.28,
+     "endSec": 2.16
+    },
+    {
+     "text": "What brings you in today?",
+     "startSec": 2.62,
+     "endSec": 3.66
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi,",
+     "startSec": 0.0,
+     "endSec": 0.34
+    },
+    {
+     "text": "Ben.",
+     "startSec": 0.6,
+     "endSec": 0.9
+    },
+    {
+     "text": "Please",
+     "startSec": 1.28,
+     "endSec": 1.52
+    },
+    {
+     "text": "have",
+     "startSec": 1.52,
+     "endSec": 1.78
+    },
+    {
+     "text": "a",
+     "startSec": 1.78,
+     "endSec": 1.88
+    },
+    {
+     "text": "seat.",
+     "startSec": 1.88,
+     "endSec": 2.16
+    },
+    {
+     "text": "What",
+     "startSec": 2.62,
+     "endSec": 2.7
+    },
+    {
+     "text": "brings",
+     "startSec": 2.7,
+     "endSec": 2.96
+    },
+    {
+     "text": "you",
+     "startSec": 2.96,
+     "endSec": 3.2
+    },
+    {
+     "text": "in",
+     "startSec": 3.2,
+     "endSec": 3.36
+    },
+    {
+     "text": "today?",
+     "startSec": 3.36,
+     "endSec": 3.66
+    }
+   ],
+   "linking": [
+    {
+     "span": "have a",
+     "type": "linking",
+     "ipa": "/hæv‿ə/",
+     "noteJa": "have の語尾の /v/ が次の a の母音につながって、「ハブ ア」ではなく「ハヴァ」のように一息で聞こえます。"
+    },
+    {
+     "span": "What brings",
+     "type": "assimilation",
+     "ipa": "/wʌp brɪŋz/",
+     "noteJa": "What の語尾の /t/ が次の両唇音 /b/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ワット ブリングズ」ではなく「ワッブリングズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "male",
+   "startSec": 4.671,
+   "endSec": 8.689,
+   "text": "I have a sharp pain in my lower tooth. It started on Sunday night.",
+   "translationJa": "下の歯が鋭く痛むんです。日曜の夜から痛み始めました。",
+   "chunks": [
+    {
+     "text": "I have a sharp pain",
+     "startSec": 4.671,
+     "endSec": 5.511
+    },
+    {
+     "text": "in my lower tooth.",
+     "startSec": 5.511,
+     "endSec": 6.371
+    },
+    {
+     "text": "It started on Sunday night.",
+     "startSec": 6.851,
+     "endSec": 8.151
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 4.671,
+     "endSec": 4.751
+    },
+    {
+     "text": "have",
+     "startSec": 4.751,
+     "endSec": 4.871
+    },
+    {
+     "text": "a",
+     "startSec": 4.871,
+     "endSec": 4.951
+    },
+    {
+     "text": "sharp",
+     "startSec": 4.951,
+     "endSec": 5.191
+    },
+    {
+     "text": "pain",
+     "startSec": 5.191,
+     "endSec": 5.511
+    },
+    {
+     "text": "in",
+     "startSec": 5.511,
+     "endSec": 5.731
+    },
+    {
+     "text": "my",
+     "startSec": 5.731,
+     "endSec": 5.831
+    },
+    {
+     "text": "lower",
+     "startSec": 5.831,
+     "endSec": 6.051
+    },
+    {
+     "text": "tooth.",
+     "startSec": 6.051,
+     "endSec": 6.371
+    },
+    {
+     "text": "It",
+     "startSec": 6.851,
+     "endSec": 7.011
+    },
+    {
+     "text": "started",
+     "startSec": 7.011,
+     "endSec": 7.251
+    },
+    {
+     "text": "on",
+     "startSec": 7.251,
+     "endSec": 7.551
+    },
+    {
+     "text": "Sunday",
+     "startSec": 7.551,
+     "endSec": 7.771
+    },
+    {
+     "text": "night.",
+     "startSec": 7.771,
+     "endSec": 8.151
+    }
+   ],
+   "linking": [
+    {
+     "span": "in my",
+     "type": "assimilation",
+     "ipa": "/ɪm maɪ/",
+     "noteJa": "in の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「イン マイ」ではなく「イム マイ」のように聞こえます。"
+    },
+    {
+     "span": "started on",
+     "type": "flapping",
+     "ipa": "/ˈstɑrɾɪd‿ɑn/",
+     "noteJa": "started の 2 つ目の /t/ が母音に挟まれて日本語の「ラ」に近い弾音になり、「スターテッド オン」ではなく「スターリドン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "startSec": 9.189,
+   "endSec": 13.306,
+   "text": "I'm sorry to hear that. Does it hurt more with hot or cold food?",
+   "translationJa": "それはおつらいですね。熱い物と冷たい物、どちらでより痛みますか?",
+   "chunks": [
+    {
+     "text": "I'm sorry to hear that.",
+     "startSec": 9.189,
+     "endSec": 10.409
+    },
+    {
+     "text": "Does it hurt more",
+     "startSec": 10.909,
+     "endSec": 11.549
+    },
+    {
+     "text": "with hot or cold food?",
+     "startSec": 11.549,
+     "endSec": 12.689
+    }
+   ],
+   "words": [
+    {
+     "text": "I'm",
+     "startSec": 9.189,
+     "endSec": 9.369
+    },
+    {
+     "text": "sorry",
+     "startSec": 9.369,
+     "endSec": 9.629
+    },
+    {
+     "text": "to",
+     "startSec": 9.629,
+     "endSec": 9.889
+    },
+    {
+     "text": "hear",
+     "startSec": 9.889,
+     "endSec": 10.089
+    },
+    {
+     "text": "that.",
+     "startSec": 10.089,
+     "endSec": 10.409
+    },
+    {
+     "text": "Does",
+     "startSec": 10.909,
+     "endSec": 10.989
+    },
+    {
+     "text": "it",
+     "startSec": 10.989,
+     "endSec": 11.129
+    },
+    {
+     "text": "hurt",
+     "startSec": 11.129,
+     "endSec": 11.289
+    },
+    {
+     "text": "more",
+     "startSec": 11.289,
+     "endSec": 11.549
+    },
+    {
+     "text": "with",
+     "startSec": 11.549,
+     "endSec": 11.789
+    },
+    {
+     "text": "hot",
+     "startSec": 11.789,
+     "endSec": 12.049
+    },
+    {
+     "text": "or",
+     "startSec": 12.049,
+     "endSec": 12.189
+    },
+    {
+     "text": "cold",
+     "startSec": 12.189,
+     "endSec": 12.429
+    },
+    {
+     "text": "food?",
+     "startSec": 12.429,
+     "endSec": 12.689
+    }
+   ],
+   "linking": [
+    {
+     "span": "hurt more",
+     "type": "assimilation",
+     "ipa": "/hɜrp mɔr/",
+     "noteJa": "hurt の語尾の /t/ が次の両唇音 /m/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ハート モア」ではなく「ハーッモア」のように聞こえます。"
+    },
+    {
+     "span": "hot or",
+     "type": "flapping",
+     "ipa": "/hɑɾ‿ɔr/",
+     "noteJa": "hot の /t/ が次の or の母音との間で日本語の「ラ」に近い弾音になり、「ホット オア」ではなく「ハロア」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "startSec": 13.806,
+   "endSec": 17.813,
+   "text": "It's mostly cold food. Even a little ice cream makes it worse.",
+   "translationJa": "たいていは冷たい物です。アイスクリームを少し食べただけでもひどくなります。",
+   "chunks": [
+    {
+     "text": "It's mostly cold food.",
+     "startSec": 13.806,
+     "endSec": 14.906
+    },
+    {
+     "text": "Even a little ice cream makes it worse.",
+     "startSec": 15.286,
+     "endSec": 17.126
+    }
+   ],
+   "words": [
+    {
+     "text": "It's",
+     "startSec": 13.806,
+     "endSec": 13.966
+    },
+    {
+     "text": "mostly",
+     "startSec": 13.966,
+     "endSec": 14.166
+    },
+    {
+     "text": "cold",
+     "startSec": 14.166,
+     "endSec": 14.566
+    },
+    {
+     "text": "food.",
+     "startSec": 14.566,
+     "endSec": 14.906
+    },
+    {
+     "text": "Even",
+     "startSec": 15.286,
+     "endSec": 15.526
+    },
+    {
+     "text": "a",
+     "startSec": 15.526,
+     "endSec": 15.686
+    },
+    {
+     "text": "little",
+     "startSec": 15.686,
+     "endSec": 15.886
+    },
+    {
+     "text": "ice",
+     "startSec": 15.886,
+     "endSec": 16.146
+    },
+    {
+     "text": "cream",
+     "startSec": 16.146,
+     "endSec": 16.446
+    },
+    {
+     "text": "makes",
+     "startSec": 16.446,
+     "endSec": 16.686
+    },
+    {
+     "text": "it",
+     "startSec": 16.686,
+     "endSec": 16.866
+    },
+    {
+     "text": "worse.",
+     "startSec": 16.866,
+     "endSec": 17.126
+    }
+   ],
+   "linking": [
+    {
+     "span": "mostly",
+     "type": "elision",
+     "ipa": "/ˈmoʊsli/",
+     "noteJa": "mostly の途中の /t/ が /s/ と /l/ に挟まれて発音されず、「モーストリー」ではなく「モウスリー」のように聞こえます。"
+    },
+    {
+     "span": "makes it",
+     "type": "linking",
+     "ipa": "/meɪks‿ɪt/",
+     "noteJa": "makes の語尾の /s/ が次の it の母音につながって、「メイクス イット」ではなく「メイクスィット」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "startSec": 18.313,
+   "endSec": 22.651,
+   "text": "Let me take a look. Hmm, that crack in the corner is the problem.",
+   "translationJa": "ちょっと見てみますね。うーん、隅にあるこのひびが原因です。",
+   "chunks": [
+    {
+     "text": "Let me take a look.",
+     "startSec": 18.313,
+     "endSec": 19.193
+    },
+    {
+     "text": "Hmm, that crack in the corner",
+     "startSec": 19.673,
+     "endSec": 21.333
+    },
+    {
+     "text": "is the problem.",
+     "startSec": 21.333,
+     "endSec": 22.093
+    }
+   ],
+   "words": [
+    {
+     "text": "Let",
+     "startSec": 18.313,
+     "endSec": 18.473
+    },
+    {
+     "text": "me",
+     "startSec": 18.473,
+     "endSec": 18.613
+    },
+    {
+     "text": "take",
+     "startSec": 18.613,
+     "endSec": 18.873
+    },
+    {
+     "text": "a",
+     "startSec": 18.873,
+     "endSec": 19.013
+    },
+    {
+     "text": "look.",
+     "startSec": 19.013,
+     "endSec": 19.193
+    },
+    {
+     "text": "Hmm,",
+     "startSec": 19.673,
+     "endSec": 20.053
+    },
+    {
+     "text": "that",
+     "startSec": 20.273,
+     "endSec": 20.453
+    },
+    {
+     "text": "crack",
+     "startSec": 20.453,
+     "endSec": 20.693
+    },
+    {
+     "text": "in",
+     "startSec": 20.693,
+     "endSec": 20.993
+    },
+    {
+     "text": "the",
+     "startSec": 20.993,
+     "endSec": 21.073
+    },
+    {
+     "text": "corner",
+     "startSec": 21.073,
+     "endSec": 21.333
+    },
+    {
+     "text": "is",
+     "startSec": 21.333,
+     "endSec": 21.613
+    },
+    {
+     "text": "the",
+     "startSec": 21.613,
+     "endSec": 21.713
+    },
+    {
+     "text": "problem.",
+     "startSec": 21.713,
+     "endSec": 22.093
+    }
+   ],
+   "linking": [
+    {
+     "span": "take a",
+     "type": "linking",
+     "ipa": "/teɪk‿ə/",
+     "noteJa": "take の語尾の /k/ が次の a の母音につながって、「テイク ア」ではなく「テイカ」のように一息で聞こえます。"
+    },
+    {
+     "span": "that crack",
+     "type": "assimilation",
+     "ipa": "/ðæk kræk/",
+     "noteJa": "that の語尾の /t/ が次の軟口蓋音 /k/ の影響で /k/ に近づき、破裂せずに次へ移るため、「ザット クラック」ではなく「ザックラック」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "startSec": 23.151,
+   "endSec": 25.274,
+   "text": "Is it bad? Will I need a crown?",
+   "translationJa": "ひどいんですか? かぶせ物が必要ですか?",
+   "chunks": [
+    {
+     "text": "Is it bad?",
+     "startSec": 23.151,
+     "endSec": 23.631
+    },
+    {
+     "text": "Will I need a crown?",
+     "startSec": 24.011,
+     "endSec": 24.731
+    }
+   ],
+   "words": [
+    {
+     "text": "Is",
+     "startSec": 23.151,
+     "endSec": 23.251
+    },
+    {
+     "text": "it",
+     "startSec": 23.251,
+     "endSec": 23.351
+    },
+    {
+     "text": "bad?",
+     "startSec": 23.351,
+     "endSec": 23.631
+    },
+    {
+     "text": "Will",
+     "startSec": 24.011,
+     "endSec": 24.091
+    },
+    {
+     "text": "I",
+     "startSec": 24.091,
+     "endSec": 24.211
+    },
+    {
+     "text": "need",
+     "startSec": 24.211,
+     "endSec": 24.331
+    },
+    {
+     "text": "a",
+     "startSec": 24.331,
+     "endSec": 24.451
+    },
+    {
+     "text": "crown?",
+     "startSec": 24.451,
+     "endSec": 24.731
+    }
+   ],
+   "linking": [
+    {
+     "span": "Is it",
+     "type": "linking",
+     "ipa": "/ɪz‿ɪt/",
+     "noteJa": "Is の語尾の /z/ が次の it の母音につながって、「イズ イット」ではなく「イズィット」のように一息で聞こえます。"
+    },
+    {
+     "span": "need a",
+     "type": "flapping",
+     "ipa": "/niɾ‿ə/",
+     "noteJa": "need の語尾の /d/ が次の a の母音との間で日本語の「ラ」に近い弾音になり、「ニード ア」ではなく「ニーラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "startSec": 25.774,
+   "endSec": 30.988,
+   "text": "Not this time. I can put in a white filling, and it only takes ten minutes.",
+   "translationJa": "今回は必要ありません。白い詰め物をしますね。10 分しかかかりませんよ。",
+   "chunks": [
+    {
+     "text": "Not this time.",
+     "startSec": 25.774,
+     "endSec": 26.594
+    },
+    {
+     "text": "I can put in a white filling,",
+     "startSec": 26.874,
+     "endSec": 28.174
+    },
+    {
+     "text": "and it only takes ten minutes.",
+     "startSec": 28.574,
+     "endSec": 29.954
+    }
+   ],
+   "words": [
+    {
+     "text": "Not",
+     "startSec": 25.774,
+     "endSec": 25.974
+    },
+    {
+     "text": "this",
+     "startSec": 25.974,
+     "endSec": 26.194
+    },
+    {
+     "text": "time.",
+     "startSec": 26.194,
+     "endSec": 26.594
+    },
+    {
+     "text": "I",
+     "startSec": 26.874,
+     "endSec": 27.034
+    },
+    {
+     "text": "can",
+     "startSec": 27.034,
+     "endSec": 27.194
+    },
+    {
+     "text": "put",
+     "startSec": 27.194,
+     "endSec": 27.394
+    },
+    {
+     "text": "in",
+     "startSec": 27.394,
+     "endSec": 27.534
+    },
+    {
+     "text": "a",
+     "startSec": 27.534,
+     "endSec": 27.614
+    },
+    {
+     "text": "white",
+     "startSec": 27.614,
+     "endSec": 27.794
+    },
+    {
+     "text": "filling,",
+     "startSec": 27.794,
+     "endSec": 28.174
+    },
+    {
+     "text": "and",
+     "startSec": 28.574,
+     "endSec": 28.714
+    },
+    {
+     "text": "it",
+     "startSec": 28.714,
+     "endSec": 28.814
+    },
+    {
+     "text": "only",
+     "startSec": 28.814,
+     "endSec": 28.954
+    },
+    {
+     "text": "takes",
+     "startSec": 28.954,
+     "endSec": 29.314
+    },
+    {
+     "text": "ten",
+     "startSec": 29.314,
+     "endSec": 29.694
+    },
+    {
+     "text": "minutes.",
+     "startSec": 29.694,
+     "endSec": 29.954
+    }
+   ],
+   "linking": [
+    {
+     "span": "can put",
+     "type": "assimilation",
+     "ipa": "/kəm pʊt/",
+     "noteJa": "弱形の can (/kən/) の語尾の /n/ が次の両唇音 /p/ に合わせて /m/ に変わり、「キャン プット」ではなく「カム プット」のように聞こえます。"
+    },
+    {
+     "span": "ten minutes.",
+     "type": "assimilation",
+     "ipa": "/tɛm ˈmɪnɪts/",
+     "noteJa": "ten の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「テン ミニッツ」ではなく「テム ミニッツ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "startSec": 31.488,
+   "endSec": 35.539,
+   "text": "Great. Can we do it right now? I'd like to get it done before my trip.",
+   "translationJa": "よかった。今すぐやってもらえますか? 旅行の前に済ませておきたいんです。",
+   "chunks": [
+    {
+     "text": "Great.",
+     "startSec": 31.488,
+     "endSec": 31.748
+    },
+    {
+     "text": "Can we do it right now?",
+     "startSec": 32.148,
+     "endSec": 33.008
+    },
+    {
+     "text": "I'd like to get it done",
+     "startSec": 33.448,
+     "endSec": 34.248
+    },
+    {
+     "text": "before my trip.",
+     "startSec": 34.248,
+     "endSec": 34.988
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 31.488,
+     "endSec": 31.748
+    },
+    {
+     "text": "Can",
+     "startSec": 32.148,
+     "endSec": 32.248
+    },
+    {
+     "text": "we",
+     "startSec": 32.248,
+     "endSec": 32.348
+    },
+    {
+     "text": "do",
+     "startSec": 32.348,
+     "endSec": 32.488
+    },
+    {
+     "text": "it",
+     "startSec": 32.488,
+     "endSec": 32.608
+    },
+    {
+     "text": "right",
+     "startSec": 32.608,
+     "endSec": 32.768
+    },
+    {
+     "text": "now?",
+     "startSec": 32.768,
+     "endSec": 33.008
+    },
+    {
+     "text": "I'd",
+     "startSec": 33.448,
+     "endSec": 33.608
+    },
+    {
+     "text": "like",
+     "startSec": 33.608,
+     "endSec": 33.708
+    },
+    {
+     "text": "to",
+     "startSec": 33.708,
+     "endSec": 33.828
+    },
+    {
+     "text": "get",
+     "startSec": 33.828,
+     "endSec": 33.948
+    },
+    {
+     "text": "it",
+     "startSec": 33.948,
+     "endSec": 34.068
+    },
+    {
+     "text": "done",
+     "startSec": 34.068,
+     "endSec": 34.248
+    },
+    {
+     "text": "before",
+     "startSec": 34.248,
+     "endSec": 34.548
+    },
+    {
+     "text": "my",
+     "startSec": 34.548,
+     "endSec": 34.728
+    },
+    {
+     "text": "trip.",
+     "startSec": 34.728,
+     "endSec": 34.988
+    }
+   ],
+   "linking": [
+    {
+     "span": "Can we",
+     "type": "weak-form",
+     "ipa": "/kən wi/",
+     "noteJa": "Can が文頭の疑問文でも強く読まれず弱形 /kən/ になり、「キャン ウィー」ではなく「クン ウィ」のように軽く聞こえます。"
+    },
+    {
+     "span": "get it",
+     "type": "flapping",
+     "ipa": "/ɡɛɾ‿ɪt/",
+     "noteJa": "get の /t/ が次の it の母音との間で日本語の「ラ」に近い弾音になり、「ゲット イット」ではなく「ゲリット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "startSec": 36.039,
+   "endSec": 41.744,
+   "text": "Sure. After that, don't eat hard candy, and try not to bite on that side for a day.",
+   "translationJa": "いいですよ。治療のあとは硬いあめを食べないでください。それから 1 日はそちら側でかまないようにしてください。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 36.039,
+     "endSec": 36.319
+    },
+    {
+     "text": "After that, don't eat hard candy,",
+     "startSec": 36.639,
+     "endSec": 38.459
+    },
+    {
+     "text": "and try not to bite on that side",
+     "startSec": 38.899,
+     "endSec": 40.359
+    },
+    {
+     "text": "for a day.",
+     "startSec": 40.359,
+     "endSec": 40.859
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 36.039,
+     "endSec": 36.319
+    },
+    {
+     "text": "After",
+     "startSec": 36.639,
+     "endSec": 36.959
+    },
+    {
+     "text": "that,",
+     "startSec": 36.959,
+     "endSec": 37.279
+    },
+    {
+     "text": "don't",
+     "startSec": 37.579,
+     "endSec": 37.799
+    },
+    {
+     "text": "eat",
+     "startSec": 37.799,
+     "endSec": 37.919
+    },
+    {
+     "text": "hard",
+     "startSec": 37.919,
+     "endSec": 38.139
+    },
+    {
+     "text": "candy,",
+     "startSec": 38.139,
+     "endSec": 38.459
+    },
+    {
+     "text": "and",
+     "startSec": 38.899,
+     "endSec": 39.039
+    },
+    {
+     "text": "try",
+     "startSec": 39.039,
+     "endSec": 39.199
+    },
+    {
+     "text": "not",
+     "startSec": 39.199,
+     "endSec": 39.419
+    },
+    {
+     "text": "to",
+     "startSec": 39.419,
+     "endSec": 39.559
+    },
+    {
+     "text": "bite",
+     "startSec": 39.559,
+     "endSec": 39.719
+    },
+    {
+     "text": "on",
+     "startSec": 39.719,
+     "endSec": 39.939
+    },
+    {
+     "text": "that",
+     "startSec": 39.939,
+     "endSec": 40.099
+    },
+    {
+     "text": "side",
+     "startSec": 40.099,
+     "endSec": 40.359
+    },
+    {
+     "text": "for",
+     "startSec": 40.359,
+     "endSec": 40.619
+    },
+    {
+     "text": "a",
+     "startSec": 40.619,
+     "endSec": 40.699
+    },
+    {
+     "text": "day.",
+     "startSec": 40.699,
+     "endSec": 40.859
+    }
+   ],
+   "linking": [
+    {
+     "span": "hard candy,",
+     "type": "assimilation",
+     "ipa": "/hɑrɡ ˈkændi/",
+     "noteJa": "hard の語尾の /d/ が次の軟口蓋音 /k/ の影響で /ɡ/ に近づき、破裂せずに次へ移るため、「ハード キャンディ」ではなく「ハーッキャンディ」のように聞こえます。"
+    },
+    {
+     "span": "bite on",
+     "type": "flapping",
+     "ipa": "/baɪɾ‿ɑn/",
+     "noteJa": "bite の /t/ が次の on の母音との間で日本語の「ラ」に近い弾音になり、「バイト オン」ではなく「バイロン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "startSec": 42.244,
+   "endSec": 44.56,
+   "text": "Got it. Should I come back for a checkup?",
+   "translationJa": "わかりました。また検診に来たほうがいいですか?",
+   "chunks": [
+    {
+     "text": "Got it.",
+     "startSec": 42.244,
+     "endSec": 42.604
+    },
+    {
+     "text": "Should I come back for a checkup?",
+     "startSec": 42.864,
+     "endSec": 44.124
+    }
+   ],
+   "words": [
+    {
+     "text": "Got",
+     "startSec": 42.244,
+     "endSec": 42.444
+    },
+    {
+     "text": "it.",
+     "startSec": 42.444,
+     "endSec": 42.604
+    },
+    {
+     "text": "Should",
+     "startSec": 42.864,
+     "endSec": 43.004
+    },
+    {
+     "text": "I",
+     "startSec": 43.004,
+     "endSec": 43.124
+    },
+    {
+     "text": "come",
+     "startSec": 43.124,
+     "endSec": 43.284
+    },
+    {
+     "text": "back",
+     "startSec": 43.284,
+     "endSec": 43.464
+    },
+    {
+     "text": "for",
+     "startSec": 43.464,
+     "endSec": 43.644
+    },
+    {
+     "text": "a",
+     "startSec": 43.644,
+     "endSec": 43.744
+    },
+    {
+     "text": "checkup?",
+     "startSec": 43.744,
+     "endSec": 44.124
+    }
+   ],
+   "linking": [
+    {
+     "span": "Got it.",
+     "type": "flapping",
+     "ipa": "/ɡɑɾ‿ɪt/",
+     "noteJa": "Got の /t/ が次の it の母音との間で日本語の「ラ」に近い弾音になり、「ゴット イット」ではなく「ガリット」のように聞こえます。"
+    },
+    {
+     "span": "for a",
+     "type": "linking",
+     "ipa": "/fər‿ə/",
+     "noteJa": "for の語尾の /r/ が次の a の母音につながって、「フォー ア」ではなく「フォラ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "startSec": 45.06,
+   "endSec": 49.749,
+   "text": "Yes, in about six months. The front desk can book one for you.",
+   "translationJa": "はい、6 か月後くらいに。受付で予約できますよ。",
+   "chunks": [
+    {
+     "text": "Yes, in about six months.",
+     "startSec": 45.06,
+     "endSec": 46.78
+    },
+    {
+     "text": "The front desk",
+     "startSec": 47.46,
+     "endSec": 48.1
+    },
+    {
+     "text": "can book one for you.",
+     "startSec": 48.1,
+     "endSec": 49.3
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 45.06,
+     "endSec": 45.32
+    },
+    {
+     "text": "in",
+     "startSec": 45.68,
+     "endSec": 45.82
+    },
+    {
+     "text": "about",
+     "startSec": 45.82,
+     "endSec": 46.0
+    },
+    {
+     "text": "six",
+     "startSec": 46.0,
+     "endSec": 46.38
+    },
+    {
+     "text": "months.",
+     "startSec": 46.38,
+     "endSec": 46.78
+    },
+    {
+     "text": "The",
+     "startSec": 47.46,
+     "endSec": 47.58
+    },
+    {
+     "text": "front",
+     "startSec": 47.58,
+     "endSec": 47.82
+    },
+    {
+     "text": "desk",
+     "startSec": 47.82,
+     "endSec": 48.1
+    },
+    {
+     "text": "can",
+     "startSec": 48.1,
+     "endSec": 48.4
+    },
+    {
+     "text": "book",
+     "startSec": 48.4,
+     "endSec": 48.56
+    },
+    {
+     "text": "one",
+     "startSec": 48.56,
+     "endSec": 48.84
+    },
+    {
+     "text": "for",
+     "startSec": 48.84,
+     "endSec": 49.08
+    },
+    {
+     "text": "you.",
+     "startSec": 49.08,
+     "endSec": 49.3
+    }
+   ],
+   "linking": [
+    {
+     "span": "front desk",
+     "type": "elision",
+     "ipa": "/frʌn dɛsk/",
+     "noteJa": "front の語尾の /t/ が /n/ と次の desk の /d/ に挟まれて脱落し、「フロント デスク」ではなく「フロン デスク」のように聞こえます。"
+    },
+    {
+     "span": "can book",
+     "type": "assimilation",
+     "ipa": "/kəm bʊk/",
+     "noteJa": "弱形の can (/kən/) の語尾の /n/ が次の両唇音 /b/ に合わせて /m/ に変わり、「キャン ブック」ではなく「カム ブック」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "male",
+   "startSec": 50.249,
+   "endSec": 53.51,
+   "text": "Thanks, Dr. Lane. That makes me feel much better.",
+   "translationJa": "ありがとうございます、レーン先生。おかげでずっと安心しました。",
+   "chunks": [
+    {
+     "text": "Thanks, Dr. Lane.",
+     "startSec": 50.249,
+     "endSec": 51.309
+    },
+    {
+     "text": "That makes me feel much better.",
+     "startSec": 51.309,
+     "endSec": 52.889
+    }
+   ],
+   "words": [
+    {
+     "text": "Thanks,",
+     "startSec": 50.249,
+     "endSec": 50.509
+    },
+    {
+     "text": "Dr.",
+     "startSec": 50.789,
+     "endSec": 51.029
+    },
+    {
+     "text": "Lane.",
+     "startSec": 51.189,
+     "endSec": 51.309
+    },
+    {
+     "text": "That",
+     "startSec": 51.309,
+     "endSec": 51.829
+    },
+    {
+     "text": "makes",
+     "startSec": 51.829,
+     "endSec": 51.989
+    },
+    {
+     "text": "me",
+     "startSec": 51.989,
+     "endSec": 52.209
+    },
+    {
+     "text": "feel",
+     "startSec": 52.209,
+     "endSec": 52.429
+    },
+    {
+     "text": "much",
+     "startSec": 52.429,
+     "endSec": 52.589
+    },
+    {
+     "text": "better.",
+     "startSec": 52.589,
+     "endSec": 52.889
+    }
+   ],
+   "linking": [
+    {
+     "span": "That makes",
+     "type": "assimilation",
+     "ipa": "/ðæp meɪks/",
+     "noteJa": "That の語尾の /t/ が次の両唇音 /m/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ザット メイクス」ではなく「ザッメイクス」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

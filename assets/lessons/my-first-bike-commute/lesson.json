@@ -1,0 +1,1413 @@
+{
+ "id": "my-first-bike-commute",
+ "title": "My First Bike Commute",
+ "titleJa": "自転車通勤を始めて",
+ "type": "monologue",
+ "level": "beginner",
+ "category": "commute",
+ "audio": "audio.m4a",
+ "durationSec": 62.399,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-17T20:49:59Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 2.997,
+   "text": "Last month, I started riding my bike to work.",
+   "translationJa": "先月、自転車で通勤を始めました。",
+   "chunks": [
+    {
+     "text": "Last month,",
+     "startSec": 0.0,
+     "endSec": 0.56
+    },
+    {
+     "text": "I started riding my bike to work.",
+     "startSec": 0.56,
+     "endSec": 2.48
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.14
+    },
+    {
+     "text": "month,",
+     "startSec": 0.14,
+     "endSec": 0.56
+    },
+    {
+     "text": "I",
+     "startSec": 0.56,
+     "endSec": 0.92
+    },
+    {
+     "text": "started",
+     "startSec": 0.92,
+     "endSec": 1.28
+    },
+    {
+     "text": "riding",
+     "startSec": 1.28,
+     "endSec": 1.52
+    },
+    {
+     "text": "my",
+     "startSec": 1.52,
+     "endSec": 1.8
+    },
+    {
+     "text": "bike",
+     "startSec": 1.8,
+     "endSec": 2.0
+    },
+    {
+     "text": "to",
+     "startSec": 2.0,
+     "endSec": 2.24
+    },
+    {
+     "text": "work.",
+     "startSec": 2.24,
+     "endSec": 2.48
+    }
+   ],
+   "linking": [
+    {
+     "span": "Last month,",
+     "type": "elision",
+     "ipa": "/læs mʌnθ/",
+     "noteJa": "Last の語尾の /t/ が /s/ と次の month の /m/ に挟まれて脱落し、「ラスト マンス」ではなく「ラス マンス」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 3.497,
+   "endSec": 6.409,
+   "text": "My office is ten kilometers from my apartment.",
+   "translationJa": "会社はアパートから 10 キロのところにあります。",
+   "chunks": [
+    {
+     "text": "My office is ten kilometers",
+     "startSec": 3.497,
+     "endSec": 4.817
+    },
+    {
+     "text": "from my apartment.",
+     "startSec": 4.817,
+     "endSec": 5.777
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 3.497,
+     "endSec": 3.637
+    },
+    {
+     "text": "office",
+     "startSec": 3.637,
+     "endSec": 3.957
+    },
+    {
+     "text": "is",
+     "startSec": 3.957,
+     "endSec": 4.217
+    },
+    {
+     "text": "ten",
+     "startSec": 4.217,
+     "endSec": 4.457
+    },
+    {
+     "text": "kilometers",
+     "startSec": 4.457,
+     "endSec": 4.817
+    },
+    {
+     "text": "from",
+     "startSec": 4.817,
+     "endSec": 5.257
+    },
+    {
+     "text": "my",
+     "startSec": 5.257,
+     "endSec": 5.437
+    },
+    {
+     "text": "apartment.",
+     "startSec": 5.437,
+     "endSec": 5.777
+    }
+   ],
+   "linking": [
+    {
+     "span": "office is",
+     "type": "linking",
+     "ipa": "/ˈɔfɪs‿ɪz/",
+     "noteJa": "office の語尾の /s/ が次の is の母音につながって、「オフィス イズ」ではなく「オフィスィズ」のように一息で聞こえます。"
+    },
+    {
+     "span": "ten kilometers",
+     "type": "assimilation",
+     "ipa": "/tɛŋ kɪˈlɑmɪtərz/",
+     "noteJa": "ten の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「テン」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 6.909,
+   "endSec": 10.863,
+   "text": "Before that, I took the train, but it was always crowded.",
+   "translationJa": "それまでは電車に乗っていましたが、いつも混んでいました。",
+   "chunks": [
+    {
+     "text": "Before that, I took the train,",
+     "startSec": 6.909,
+     "endSec": 8.549
+    },
+    {
+     "text": "but it was always crowded.",
+     "startSec": 8.889,
+     "endSec": 9.909
+    }
+   ],
+   "words": [
+    {
+     "text": "Before",
+     "startSec": 6.909,
+     "endSec": 7.189
+    },
+    {
+     "text": "that,",
+     "startSec": 7.189,
+     "endSec": 7.549
+    },
+    {
+     "text": "I",
+     "startSec": 7.829,
+     "endSec": 7.909
+    },
+    {
+     "text": "took",
+     "startSec": 7.909,
+     "endSec": 8.109
+    },
+    {
+     "text": "the",
+     "startSec": 8.109,
+     "endSec": 8.289
+    },
+    {
+     "text": "train,",
+     "startSec": 8.289,
+     "endSec": 8.549
+    },
+    {
+     "text": "but",
+     "startSec": 8.889,
+     "endSec": 8.989
+    },
+    {
+     "text": "it",
+     "startSec": 8.989,
+     "endSec": 9.089
+    },
+    {
+     "text": "was",
+     "startSec": 9.089,
+     "endSec": 9.229
+    },
+    {
+     "text": "always",
+     "startSec": 9.229,
+     "endSec": 9.529
+    },
+    {
+     "text": "crowded.",
+     "startSec": 9.529,
+     "endSec": 9.909
+    }
+   ],
+   "linking": [
+    {
+     "span": "but it",
+     "type": "flapping",
+     "ipa": "/bʌɾ‿ɪt/",
+     "noteJa": "but の /t/ が次の it の母音との間で日本語の「ラ」に近い弾音になり、「バット イット」ではなく「バリット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 11.363,
+   "endSec": 15.1,
+   "text": "A friend at work said it was a great way to stay healthy.",
+   "translationJa": "職場の友だちが、自転車は健康を保つのにいい方法だと言っていました。",
+   "chunks": [
+    {
+     "text": "A friend at work said",
+     "startSec": 11.363,
+     "endSec": 12.543
+    },
+    {
+     "text": "it was a great way",
+     "startSec": 12.543,
+     "endSec": 13.483
+    },
+    {
+     "text": "to stay healthy.",
+     "startSec": 13.483,
+     "endSec": 14.223
+    }
+   ],
+   "words": [
+    {
+     "text": "A",
+     "startSec": 11.363,
+     "endSec": 11.443
+    },
+    {
+     "text": "friend",
+     "startSec": 11.443,
+     "endSec": 11.723
+    },
+    {
+     "text": "at",
+     "startSec": 11.723,
+     "endSec": 11.903
+    },
+    {
+     "text": "work",
+     "startSec": 11.903,
+     "endSec": 12.143
+    },
+    {
+     "text": "said",
+     "startSec": 12.143,
+     "endSec": 12.543
+    },
+    {
+     "text": "it",
+     "startSec": 12.543,
+     "endSec": 12.683
+    },
+    {
+     "text": "was",
+     "startSec": 12.683,
+     "endSec": 12.843
+    },
+    {
+     "text": "a",
+     "startSec": 12.843,
+     "endSec": 12.963
+    },
+    {
+     "text": "great",
+     "startSec": 12.963,
+     "endSec": 13.203
+    },
+    {
+     "text": "way",
+     "startSec": 13.203,
+     "endSec": 13.483
+    },
+    {
+     "text": "to",
+     "startSec": 13.483,
+     "endSec": 13.663
+    },
+    {
+     "text": "stay",
+     "startSec": 13.663,
+     "endSec": 13.863
+    },
+    {
+     "text": "healthy.",
+     "startSec": 13.863,
+     "endSec": 14.223
+    }
+   ],
+   "linking": [
+    {
+     "span": "friend at",
+     "type": "linking",
+     "ipa": "/frɛnd‿æt/",
+     "noteJa": "friend の語尾の /d/ が次の at の母音につながって、「フレンド アット」ではなく「フレンダット」のように一息で聞こえます。"
+    },
+    {
+     "span": "said it",
+     "type": "flapping",
+     "ipa": "/sɛɾ‿ɪt/",
+     "noteJa": "said の語尾の /d/ が次の it の母音との間で日本語の「ラ」に近い弾音になり、「セッド イット」ではなく「セリット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 15.6,
+   "endSec": 19.597,
+   "text": "So I bought a used green bike from a shop near my home.",
+   "translationJa": "そこで、家の近くの店で中古の緑の自転車を買いました。",
+   "chunks": [
+    {
+     "text": "So I bought a used green bike",
+     "startSec": 15.6,
+     "endSec": 17.3
+    },
+    {
+     "text": "from a shop near my home.",
+     "startSec": 17.3,
+     "endSec": 18.74
+    }
+   ],
+   "words": [
+    {
+     "text": "So",
+     "startSec": 15.6,
+     "endSec": 15.74
+    },
+    {
+     "text": "I",
+     "startSec": 15.74,
+     "endSec": 15.92
+    },
+    {
+     "text": "bought",
+     "startSec": 15.92,
+     "endSec": 16.1
+    },
+    {
+     "text": "a",
+     "startSec": 16.1,
+     "endSec": 16.3
+    },
+    {
+     "text": "used",
+     "startSec": 16.3,
+     "endSec": 16.58
+    },
+    {
+     "text": "green",
+     "startSec": 16.58,
+     "endSec": 16.9
+    },
+    {
+     "text": "bike",
+     "startSec": 16.9,
+     "endSec": 17.3
+    },
+    {
+     "text": "from",
+     "startSec": 17.3,
+     "endSec": 17.6
+    },
+    {
+     "text": "a",
+     "startSec": 17.6,
+     "endSec": 17.72
+    },
+    {
+     "text": "shop",
+     "startSec": 17.72,
+     "endSec": 17.96
+    },
+    {
+     "text": "near",
+     "startSec": 17.96,
+     "endSec": 18.28
+    },
+    {
+     "text": "my",
+     "startSec": 18.28,
+     "endSec": 18.46
+    },
+    {
+     "text": "home.",
+     "startSec": 18.46,
+     "endSec": 18.74
+    }
+   ],
+   "linking": [
+    {
+     "span": "bought a",
+     "type": "flapping",
+     "ipa": "/bɔɾ‿ə/",
+     "noteJa": "bought の /t/ が次の a の母音との間で日本語の「ラ」に近い弾音になり、「ボート ア」ではなく「ボーラ」のように聞こえます。"
+    },
+    {
+     "span": "green bike",
+     "type": "assimilation",
+     "ipa": "/ɡrim baɪk/",
+     "noteJa": "green の語尾の /n/ が次の両唇音 /b/ に合わせて /m/ に変わり、「グリーン バイク」ではなく「グリーム バイク」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 20.097,
+   "endSec": 24.072,
+   "text": "The first week was hard, because of that big hill on the way.",
+   "translationJa": "最初の週は大変でした。途中にある大きな坂のせいです。",
+   "chunks": [
+    {
+     "text": "The first week was hard,",
+     "startSec": 20.097,
+     "endSec": 21.317
+    },
+    {
+     "text": "because of that big hill",
+     "startSec": 21.317,
+     "endSec": 22.697
+    },
+    {
+     "text": "on the way.",
+     "startSec": 22.697,
+     "endSec": 23.197
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 20.097,
+     "endSec": 20.177
+    },
+    {
+     "text": "first",
+     "startSec": 20.177,
+     "endSec": 20.437
+    },
+    {
+     "text": "week",
+     "startSec": 20.437,
+     "endSec": 20.737
+    },
+    {
+     "text": "was",
+     "startSec": 20.737,
+     "endSec": 20.957
+    },
+    {
+     "text": "hard,",
+     "startSec": 20.957,
+     "endSec": 21.317
+    },
+    {
+     "text": "because",
+     "startSec": 21.317,
+     "endSec": 21.757
+    },
+    {
+     "text": "of",
+     "startSec": 21.757,
+     "endSec": 21.997
+    },
+    {
+     "text": "that",
+     "startSec": 21.997,
+     "endSec": 22.177
+    },
+    {
+     "text": "big",
+     "startSec": 22.177,
+     "endSec": 22.417
+    },
+    {
+     "text": "hill",
+     "startSec": 22.417,
+     "endSec": 22.697
+    },
+    {
+     "text": "on",
+     "startSec": 22.697,
+     "endSec": 22.937
+    },
+    {
+     "text": "the",
+     "startSec": 22.937,
+     "endSec": 23.037
+    },
+    {
+     "text": "way.",
+     "startSec": 23.037,
+     "endSec": 23.197
+    }
+   ],
+   "linking": [
+    {
+     "span": "first week",
+     "type": "elision",
+     "ipa": "/fɜrs wiːk/",
+     "noteJa": "first の語尾の /t/ が /s/ と次の week の /w/ に挟まれて脱落し、「ファースト ウィーク」ではなく「ファース ウィーク」のように聞こえます。"
+    },
+    {
+     "span": "that big",
+     "type": "assimilation",
+     "ipa": "/ðæp bɪɡ/",
+     "noteJa": "that の語尾の /t/ が次の両唇音 /b/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ザット ビッグ」ではなく「ザッビッグ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 24.572,
+   "endSec": 29.331,
+   "text": "It was too steep for me. I had to get off and push it up to the top.",
+   "translationJa": "私には急すぎたので、自転車を降りて、てっぺんまで押して上がらなければなりませんでした。",
+   "chunks": [
+    {
+     "text": "It was too steep for me.",
+     "startSec": 24.572,
+     "endSec": 25.872
+    },
+    {
+     "text": "I had to get off",
+     "startSec": 26.272,
+     "endSec": 27.172
+    },
+    {
+     "text": "and push it up to the top.",
+     "startSec": 27.172,
+     "endSec": 28.452
+    }
+   ],
+   "words": [
+    {
+     "text": "It",
+     "startSec": 24.572,
+     "endSec": 24.672
+    },
+    {
+     "text": "was",
+     "startSec": 24.672,
+     "endSec": 24.832
+    },
+    {
+     "text": "too",
+     "startSec": 24.832,
+     "endSec": 25.052
+    },
+    {
+     "text": "steep",
+     "startSec": 25.052,
+     "endSec": 25.392
+    },
+    {
+     "text": "for",
+     "startSec": 25.392,
+     "endSec": 25.692
+    },
+    {
+     "text": "me.",
+     "startSec": 25.692,
+     "endSec": 25.872
+    },
+    {
+     "text": "I",
+     "startSec": 26.272,
+     "endSec": 26.452
+    },
+    {
+     "text": "had",
+     "startSec": 26.452,
+     "endSec": 26.632
+    },
+    {
+     "text": "to",
+     "startSec": 26.632,
+     "endSec": 26.792
+    },
+    {
+     "text": "get",
+     "startSec": 26.792,
+     "endSec": 26.952
+    },
+    {
+     "text": "off",
+     "startSec": 26.952,
+     "endSec": 27.172
+    },
+    {
+     "text": "and",
+     "startSec": 27.172,
+     "endSec": 27.432
+    },
+    {
+     "text": "push",
+     "startSec": 27.432,
+     "endSec": 27.652
+    },
+    {
+     "text": "it",
+     "startSec": 27.652,
+     "endSec": 27.832
+    },
+    {
+     "text": "up",
+     "startSec": 27.832,
+     "endSec": 27.952
+    },
+    {
+     "text": "to",
+     "startSec": 27.952,
+     "endSec": 28.132
+    },
+    {
+     "text": "the",
+     "startSec": 28.132,
+     "endSec": 28.212
+    },
+    {
+     "text": "top.",
+     "startSec": 28.212,
+     "endSec": 28.452
+    }
+   ],
+   "linking": [
+    {
+     "span": "get off",
+     "type": "flapping",
+     "ipa": "/ɡɛɾ‿ɔf/",
+     "noteJa": "get の /t/ が次の off の母音との間で日本語の「ラ」に近い弾音になり、「ゲット オフ」ではなく「ゲロフ」のように聞こえます。"
+    },
+    {
+     "span": "it up",
+     "type": "flapping",
+     "ipa": "/ɪɾ‿ʌp/",
+     "noteJa": "it の /t/ が次の up の母音との間で日本語の「ラ」に近い弾音になり、「イット アップ」ではなく「イラップ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 29.831,
+   "endSec": 34.87,
+   "text": "But after two weeks, my legs got much stronger, and I made it to the top.",
+   "translationJa": "でも 2 週間たつと脚がずっと強くなって、てっぺんまでこいで上がれました。",
+   "chunks": [
+    {
+     "text": "But after two weeks,",
+     "startSec": 29.831,
+     "endSec": 30.831
+    },
+    {
+     "text": "my legs got much stronger,",
+     "startSec": 31.111,
+     "endSec": 32.491
+    },
+    {
+     "text": "and I made it to the top.",
+     "startSec": 32.491,
+     "endSec": 33.971
+    }
+   ],
+   "words": [
+    {
+     "text": "But",
+     "startSec": 29.831,
+     "endSec": 29.951
+    },
+    {
+     "text": "after",
+     "startSec": 29.951,
+     "endSec": 30.171
+    },
+    {
+     "text": "two",
+     "startSec": 30.171,
+     "endSec": 30.491
+    },
+    {
+     "text": "weeks,",
+     "startSec": 30.491,
+     "endSec": 30.831
+    },
+    {
+     "text": "my",
+     "startSec": 31.111,
+     "endSec": 31.231
+    },
+    {
+     "text": "legs",
+     "startSec": 31.231,
+     "endSec": 31.491
+    },
+    {
+     "text": "got",
+     "startSec": 31.491,
+     "endSec": 31.811
+    },
+    {
+     "text": "much",
+     "startSec": 31.811,
+     "endSec": 32.051
+    },
+    {
+     "text": "stronger,",
+     "startSec": 32.051,
+     "endSec": 32.491
+    },
+    {
+     "text": "and",
+     "startSec": 32.491,
+     "endSec": 33.011
+    },
+    {
+     "text": "I",
+     "startSec": 33.011,
+     "endSec": 33.151
+    },
+    {
+     "text": "made",
+     "startSec": 33.151,
+     "endSec": 33.351
+    },
+    {
+     "text": "it",
+     "startSec": 33.351,
+     "endSec": 33.511
+    },
+    {
+     "text": "to",
+     "startSec": 33.511,
+     "endSec": 33.651
+    },
+    {
+     "text": "the",
+     "startSec": 33.651,
+     "endSec": 33.731
+    },
+    {
+     "text": "top.",
+     "startSec": 33.731,
+     "endSec": 33.971
+    }
+   ],
+   "linking": [
+    {
+     "span": "got much",
+     "type": "assimilation",
+     "ipa": "/ɡɑp mʌtʃ/",
+     "noteJa": "got の語尾の /t/ が次の両唇音 /m/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ゴット マッチ」ではなく「ガッマッチ」のように聞こえます。"
+    },
+    {
+     "span": "made it",
+     "type": "flapping",
+     "ipa": "/meɪɾ‿ɪt/",
+     "noteJa": "made の語尾の /d/ が次の it の母音との間で日本語の「ラ」に近い弾音になり、「メイド イット」ではなく「メイリット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 35.37,
+   "endSec": 40.575,
+   "text": "Now the ride takes me forty minutes, and I can park my bike inside the office.",
+   "translationJa": "今では 40 分で着きますし、自転車は会社の中に止められます。",
+   "chunks": [
+    {
+     "text": "Now the ride takes me forty minutes,",
+     "startSec": 35.37,
+     "endSec": 37.13
+    },
+    {
+     "text": "and I can park my bike",
+     "startSec": 37.49,
+     "endSec": 38.63
+    },
+    {
+     "text": "inside the office.",
+     "startSec": 38.63,
+     "endSec": 39.61
+    }
+   ],
+   "words": [
+    {
+     "text": "Now",
+     "startSec": 35.37,
+     "endSec": 35.55
+    },
+    {
+     "text": "the",
+     "startSec": 35.55,
+     "endSec": 35.71
+    },
+    {
+     "text": "ride",
+     "startSec": 35.71,
+     "endSec": 35.93
+    },
+    {
+     "text": "takes",
+     "startSec": 35.93,
+     "endSec": 36.23
+    },
+    {
+     "text": "me",
+     "startSec": 36.23,
+     "endSec": 36.47
+    },
+    {
+     "text": "forty",
+     "startSec": 36.47,
+     "endSec": 36.77
+    },
+    {
+     "text": "minutes,",
+     "startSec": 36.77,
+     "endSec": 37.13
+    },
+    {
+     "text": "and",
+     "startSec": 37.49,
+     "endSec": 37.63
+    },
+    {
+     "text": "I",
+     "startSec": 37.63,
+     "endSec": 37.73
+    },
+    {
+     "text": "can",
+     "startSec": 37.73,
+     "endSec": 37.89
+    },
+    {
+     "text": "park",
+     "startSec": 37.89,
+     "endSec": 38.17
+    },
+    {
+     "text": "my",
+     "startSec": 38.17,
+     "endSec": 38.43
+    },
+    {
+     "text": "bike",
+     "startSec": 38.43,
+     "endSec": 38.63
+    },
+    {
+     "text": "inside",
+     "startSec": 38.63,
+     "endSec": 38.97
+    },
+    {
+     "text": "the",
+     "startSec": 38.97,
+     "endSec": 39.29
+    },
+    {
+     "text": "office.",
+     "startSec": 39.29,
+     "endSec": 39.61
+    }
+   ],
+   "linking": [
+    {
+     "span": "can park",
+     "type": "assimilation",
+     "ipa": "/kəm pɑrk/",
+     "noteJa": "弱形の can (/kən/) の語尾の /n/ が次の両唇音 /p/ に合わせて /m/ に変わり、「キャン パーク」ではなく「カム パーク」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 41.075,
+   "endSec": 45.991,
+   "text": "On rainy days, I wear a light jacket and carry dry clothes in my bag.",
+   "translationJa": "雨の日は薄いジャケットを着て、乾いた着替えをかばんに入れていきます。",
+   "chunks": [
+    {
+     "text": "On rainy days, I wear a light jacket",
+     "startSec": 41.075,
+     "endSec": 43.095
+    },
+    {
+     "text": "and carry dry clothes in my bag.",
+     "startSec": 43.095,
+     "endSec": 45.075
+    }
+   ],
+   "words": [
+    {
+     "text": "On",
+     "startSec": 41.075,
+     "endSec": 41.235
+    },
+    {
+     "text": "rainy",
+     "startSec": 41.235,
+     "endSec": 41.435
+    },
+    {
+     "text": "days,",
+     "startSec": 41.435,
+     "endSec": 41.855
+    },
+    {
+     "text": "I",
+     "startSec": 42.175,
+     "endSec": 42.255
+    },
+    {
+     "text": "wear",
+     "startSec": 42.255,
+     "endSec": 42.455
+    },
+    {
+     "text": "a",
+     "startSec": 42.455,
+     "endSec": 42.595
+    },
+    {
+     "text": "light",
+     "startSec": 42.595,
+     "endSec": 42.795
+    },
+    {
+     "text": "jacket",
+     "startSec": 42.795,
+     "endSec": 43.095
+    },
+    {
+     "text": "and",
+     "startSec": 43.095,
+     "endSec": 43.475
+    },
+    {
+     "text": "carry",
+     "startSec": 43.475,
+     "endSec": 43.675
+    },
+    {
+     "text": "dry",
+     "startSec": 43.675,
+     "endSec": 44.015
+    },
+    {
+     "text": "clothes",
+     "startSec": 44.015,
+     "endSec": 44.395
+    },
+    {
+     "text": "in",
+     "startSec": 44.395,
+     "endSec": 44.675
+    },
+    {
+     "text": "my",
+     "startSec": 44.675,
+     "endSec": 44.795
+    },
+    {
+     "text": "bag.",
+     "startSec": 44.795,
+     "endSec": 45.075
+    }
+   ],
+   "linking": [
+    {
+     "span": "wear a",
+     "type": "linking",
+     "ipa": "/wɛr‿ə/",
+     "noteJa": "wear の語尾の /r/ が次の a の母音につながって、「ウェア ア」ではなく「ウェラ」のように一息で聞こえます。"
+    },
+    {
+     "span": "in my",
+     "type": "assimilation",
+     "ipa": "/ɪm maɪ/",
+     "noteJa": "in の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「イン マイ」ではなく「イム マイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 46.491,
+   "endSec": 50.381,
+   "text": "Once, I forgot them and sat in wet clothes all morning.",
+   "translationJa": "一度、着替えを忘れて、午前中ずっとぬれた服のまま座っていました。",
+   "chunks": [
+    {
+     "text": "Once, I forgot them",
+     "startSec": 46.491,
+     "endSec": 47.731
+    },
+    {
+     "text": "and sat in wet clothes all morning.",
+     "startSec": 47.731,
+     "endSec": 49.531
+    }
+   ],
+   "words": [
+    {
+     "text": "Once,",
+     "startSec": 46.491,
+     "endSec": 46.811
+    },
+    {
+     "text": "I",
+     "startSec": 46.811,
+     "endSec": 47.091
+    },
+    {
+     "text": "forgot",
+     "startSec": 47.091,
+     "endSec": 47.371
+    },
+    {
+     "text": "them",
+     "startSec": 47.371,
+     "endSec": 47.731
+    },
+    {
+     "text": "and",
+     "startSec": 47.731,
+     "endSec": 47.891
+    },
+    {
+     "text": "sat",
+     "startSec": 47.891,
+     "endSec": 48.151
+    },
+    {
+     "text": "in",
+     "startSec": 48.151,
+     "endSec": 48.351
+    },
+    {
+     "text": "wet",
+     "startSec": 48.351,
+     "endSec": 48.551
+    },
+    {
+     "text": "clothes",
+     "startSec": 48.551,
+     "endSec": 48.851
+    },
+    {
+     "text": "all",
+     "startSec": 48.851,
+     "endSec": 49.211
+    },
+    {
+     "text": "morning.",
+     "startSec": 49.211,
+     "endSec": 49.531
+    }
+   ],
+   "linking": [
+    {
+     "span": "sat in",
+     "type": "flapping",
+     "ipa": "/sæɾ‿ɪn/",
+     "noteJa": "sat の /t/ が次の in の母音との間で日本語の「ラ」に近い弾音になり、「サット イン」ではなく「サリン」のように聞こえます。"
+    },
+    {
+     "span": "wet clothes",
+     "type": "assimilation",
+     "ipa": "/wɛk kloʊðz/",
+     "noteJa": "wet の語尾の /t/ が次の軟口蓋音 /k/ の影響で /k/ に近づき、破裂せずに次へ移るため、「ウェット クローズ」ではなく「ウェックローズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 50.881,
+   "endSec": 53.566,
+   "text": "Now I keep one bag ready by the door.",
+   "translationJa": "今では、かばんを 1 つ用意してドアのそばに置いています。",
+   "chunks": [
+    {
+     "text": "Now I keep one bag",
+     "startSec": 50.881,
+     "endSec": 52.041
+    },
+    {
+     "text": "ready by the door.",
+     "startSec": 52.041,
+     "endSec": 53.041
+    }
+   ],
+   "words": [
+    {
+     "text": "Now",
+     "startSec": 50.881,
+     "endSec": 51.041
+    },
+    {
+     "text": "I",
+     "startSec": 51.041,
+     "endSec": 51.241
+    },
+    {
+     "text": "keep",
+     "startSec": 51.241,
+     "endSec": 51.461
+    },
+    {
+     "text": "one",
+     "startSec": 51.461,
+     "endSec": 51.741
+    },
+    {
+     "text": "bag",
+     "startSec": 51.741,
+     "endSec": 52.041
+    },
+    {
+     "text": "ready",
+     "startSec": 52.041,
+     "endSec": 52.421
+    },
+    {
+     "text": "by",
+     "startSec": 52.421,
+     "endSec": 52.701
+    },
+    {
+     "text": "the",
+     "startSec": 52.701,
+     "endSec": 52.821
+    },
+    {
+     "text": "door.",
+     "startSec": 52.821,
+     "endSec": 53.041
+    }
+   ],
+   "linking": [
+    {
+     "span": "one bag",
+     "type": "assimilation",
+     "ipa": "/wʌm bæɡ/",
+     "noteJa": "one の語尾の /n/ が次の両唇音 /b/ に合わせて /m/ に変わり、「ワン バッグ」ではなく「ワム バッグ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "speaker": "narrator",
+   "startSec": 54.066,
+   "endSec": 57.843,
+   "text": "Riding to work has made me feel more awake in the morning.",
+   "translationJa": "自転車通勤のおかげで、朝もっと目が覚めた感じがします。",
+   "chunks": [
+    {
+     "text": "Riding to work has made me feel",
+     "startSec": 54.066,
+     "endSec": 55.806
+    },
+    {
+     "text": "more awake in the morning.",
+     "startSec": 55.806,
+     "endSec": 56.986
+    }
+   ],
+   "words": [
+    {
+     "text": "Riding",
+     "startSec": 54.066,
+     "endSec": 54.326
+    },
+    {
+     "text": "to",
+     "startSec": 54.326,
+     "endSec": 54.546
+    },
+    {
+     "text": "work",
+     "startSec": 54.546,
+     "endSec": 54.826
+    },
+    {
+     "text": "has",
+     "startSec": 54.826,
+     "endSec": 55.086
+    },
+    {
+     "text": "made",
+     "startSec": 55.086,
+     "endSec": 55.326
+    },
+    {
+     "text": "me",
+     "startSec": 55.326,
+     "endSec": 55.526
+    },
+    {
+     "text": "feel",
+     "startSec": 55.526,
+     "endSec": 55.806
+    },
+    {
+     "text": "more",
+     "startSec": 55.806,
+     "endSec": 56.006
+    },
+    {
+     "text": "awake",
+     "startSec": 56.006,
+     "endSec": 56.286
+    },
+    {
+     "text": "in",
+     "startSec": 56.286,
+     "endSec": 56.626
+    },
+    {
+     "text": "the",
+     "startSec": 56.626,
+     "endSec": 56.686
+    },
+    {
+     "text": "morning.",
+     "startSec": 56.686,
+     "endSec": 56.986
+    }
+   ],
+   "linking": [
+    {
+     "span": "made me",
+     "type": "assimilation",
+     "ipa": "/meɪb mi/",
+     "noteJa": "made の語尾の /d/ が次の両唇音 /m/ の影響で /b/ に近づき、破裂せずに次へ移るため、「メイド ミー」ではなく「メイッミー」のように聞こえます。"
+    },
+    {
+     "span": "awake in",
+     "type": "linking",
+     "ipa": "/əˈweɪk‿ɪn/",
+     "noteJa": "awake の語尾の /k/ が次の in の母音につながって、「アウェイク イン」ではなく「アウェイキン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "speaker": "narrator",
+   "startSec": 58.343,
+   "endSec": 62.399,
+   "text": "It's not easy on cold mornings, but I'm glad I made the change.",
+   "translationJa": "寒い朝は楽ではありませんが、通勤のしかたを変えてよかったと思っています。",
+   "chunks": [
+    {
+     "text": "It's not easy on cold mornings,",
+     "startSec": 58.343,
+     "endSec": 59.883
+    },
+    {
+     "text": "but I'm glad I made the change.",
+     "startSec": 60.223,
+     "endSec": 61.463
+    }
+   ],
+   "words": [
+    {
+     "text": "It's",
+     "startSec": 58.343,
+     "endSec": 58.523
+    },
+    {
+     "text": "not",
+     "startSec": 58.523,
+     "endSec": 58.663
+    },
+    {
+     "text": "easy",
+     "startSec": 58.663,
+     "endSec": 58.923
+    },
+    {
+     "text": "on",
+     "startSec": 58.923,
+     "endSec": 59.203
+    },
+    {
+     "text": "cold",
+     "startSec": 59.203,
+     "endSec": 59.463
+    },
+    {
+     "text": "mornings,",
+     "startSec": 59.463,
+     "endSec": 59.883
+    },
+    {
+     "text": "but",
+     "startSec": 60.223,
+     "endSec": 60.323
+    },
+    {
+     "text": "I'm",
+     "startSec": 60.323,
+     "endSec": 60.503
+    },
+    {
+     "text": "glad",
+     "startSec": 60.503,
+     "endSec": 60.683
+    },
+    {
+     "text": "I",
+     "startSec": 60.683,
+     "endSec": 60.863
+    },
+    {
+     "text": "made",
+     "startSec": 60.863,
+     "endSec": 61.023
+    },
+    {
+     "text": "the",
+     "startSec": 61.023,
+     "endSec": 61.183
+    },
+    {
+     "text": "change.",
+     "startSec": 61.183,
+     "endSec": 61.463
+    }
+   ],
+   "linking": [
+    {
+     "span": "cold mornings,",
+     "type": "elision",
+     "ipa": "/koʊl ˈmɔrnɪŋz/",
+     "noteJa": "cold の語尾の /d/ が /l/ と次の mornings の /m/ に挟まれて脱落し、「コールド モーニングズ」ではなく「コール モーニングズ」のように聞こえます。"
+    },
+    {
+     "span": "but I'm",
+     "type": "flapping",
+     "ipa": "/bʌɾ‿aɪm/",
+     "noteJa": "but の /t/ が次の I'm の母音との間で日本語の「ラ」に近い弾音になり、「バット アイム」ではなく「バライム」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}
