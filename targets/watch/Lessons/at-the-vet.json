@@ -1,0 +1,1201 @@
+{
+ "id": "at-the-vet",
+ "title": "At the Vet",
+ "titleJa": "動物病院で猫を診てもらう",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "vet",
+ "audio": "audio.m4a",
+ "durationSec": 51.26,
+ "speakerNames": {
+  "female": "Lisa",
+  "male": "Tom"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-18T21:24:00Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "female",
+   "startSec": 0.0,
+   "endSec": 2.62,
+   "text": "Good morning. What brings you here today?",
+   "translationJa": "おはようございます。今日はどうされましたか?",
+   "chunks": [
+    {
+     "text": "Good morning.",
+     "startSec": 0.0,
+     "endSec": 0.54
+    },
+    {
+     "text": "What brings you here today?",
+     "startSec": 0.9,
+     "endSec": 2.1
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 0.0,
+     "endSec": 0.16
+    },
+    {
+     "text": "morning.",
+     "startSec": 0.16,
+     "endSec": 0.54
+    },
+    {
+     "text": "What",
+     "startSec": 0.9,
+     "endSec": 1.1
+    },
+    {
+     "text": "brings",
+     "startSec": 1.1,
+     "endSec": 1.34
+    },
+    {
+     "text": "you",
+     "startSec": 1.34,
+     "endSec": 1.6
+    },
+    {
+     "text": "here",
+     "startSec": 1.6,
+     "endSec": 1.76
+    },
+    {
+     "text": "today?",
+     "startSec": 1.76,
+     "endSec": 2.1
+    }
+   ],
+   "linking": [
+    {
+     "span": "Good morning",
+     "type": "assimilation",
+     "ipa": "/ɡʊb ˈmɔrnɪŋ/",
+     "noteJa": "Good の語尾の /d/ が次の両唇音の影響で唇を閉じる /b/ に近づき、破裂せずに次へ移るため、「グッドモーニング」ではなく「グッモーニング」のように聞こえます。"
+    },
+    {
+     "span": "What brings",
+     "type": "assimilation",
+     "ipa": "/wʌp brɪŋz/",
+     "noteJa": "What の語尾の /t/ が次の両唇音 /b/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ワット ブリングズ」ではなく「ワッブリングズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "male",
+   "startSec": 3.12,
+   "endSec": 7.587,
+   "text": "Hi. My cat hasn't been eating, and she sleeps in my bed all day.",
+   "translationJa": "こんにちは。うちの猫がご飯を食べなくて、一日中私のベッドで寝ているんです。",
+   "chunks": [
+    {
+     "text": "Hi. My cat hasn't been eating,",
+     "startSec": 3.12,
+     "endSec": 4.9
+    },
+    {
+     "text": "and she sleeps in my bed all day.",
+     "startSec": 4.9,
+     "endSec": 6.7
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi.",
+     "startSec": 3.12,
+     "endSec": 3.4
+    },
+    {
+     "text": "My",
+     "startSec": 3.68,
+     "endSec": 3.78
+    },
+    {
+     "text": "cat",
+     "startSec": 3.78,
+     "endSec": 4.04
+    },
+    {
+     "text": "hasn't",
+     "startSec": 4.04,
+     "endSec": 4.5
+    },
+    {
+     "text": "been",
+     "startSec": 4.5,
+     "endSec": 4.6
+    },
+    {
+     "text": "eating,",
+     "startSec": 4.6,
+     "endSec": 4.9
+    },
+    {
+     "text": "and",
+     "startSec": 4.9,
+     "endSec": 5.22
+    },
+    {
+     "text": "she",
+     "startSec": 5.22,
+     "endSec": 5.36
+    },
+    {
+     "text": "sleeps",
+     "startSec": 5.36,
+     "endSec": 5.62
+    },
+    {
+     "text": "in",
+     "startSec": 5.62,
+     "endSec": 5.9
+    },
+    {
+     "text": "my",
+     "startSec": 5.9,
+     "endSec": 6.02
+    },
+    {
+     "text": "bed",
+     "startSec": 6.02,
+     "endSec": 6.22
+    },
+    {
+     "text": "all",
+     "startSec": 6.22,
+     "endSec": 6.44
+    },
+    {
+     "text": "day.",
+     "startSec": 6.44,
+     "endSec": 6.7
+    }
+   ],
+   "linking": [
+    {
+     "span": "in my",
+     "type": "assimilation",
+     "ipa": "/ɪm maɪ/",
+     "noteJa": "in の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「イン マイ」ではなく「イム マイ」のように聞こえます。"
+    },
+    {
+     "span": "bed all",
+     "type": "linking",
+     "ipa": "/bɛd‿ɔl/",
+     "noteJa": "bed の語尾の /d/ が次の all の母音につながって、「ベッド オール」ではなく「ベドール」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "startSec": 8.087,
+   "endSec": 13.428,
+   "text": "I see. Can you put her on the green blanket? I'll take a look. When did this start?",
+   "translationJa": "わかりました。緑の毛布の上に乗せてもらえますか? 診てみますね。いつからですか?",
+   "chunks": [
+    {
+     "text": "I see.",
+     "startSec": 8.087,
+     "endSec": 8.487
+    },
+    {
+     "text": "Can you put her on the green blanket?",
+     "startSec": 8.947,
+     "endSec": 10.227
+    },
+    {
+     "text": "I'll take a look.",
+     "startSec": 10.887,
+     "endSec": 11.747
+    },
+    {
+     "text": "When did this start?",
+     "startSec": 12.167,
+     "endSec": 12.947
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 8.087,
+     "endSec": 8.207
+    },
+    {
+     "text": "see.",
+     "startSec": 8.207,
+     "endSec": 8.487
+    },
+    {
+     "text": "Can",
+     "startSec": 8.947,
+     "endSec": 9.087
+    },
+    {
+     "text": "you",
+     "startSec": 9.087,
+     "endSec": 9.187
+    },
+    {
+     "text": "put",
+     "startSec": 9.187,
+     "endSec": 9.387
+    },
+    {
+     "text": "her",
+     "startSec": 9.387,
+     "endSec": 9.507
+    },
+    {
+     "text": "on",
+     "startSec": 9.507,
+     "endSec": 9.647
+    },
+    {
+     "text": "the",
+     "startSec": 9.647,
+     "endSec": 9.747
+    },
+    {
+     "text": "green",
+     "startSec": 9.747,
+     "endSec": 9.927
+    },
+    {
+     "text": "blanket?",
+     "startSec": 9.927,
+     "endSec": 10.227
+    },
+    {
+     "text": "I'll",
+     "startSec": 10.887,
+     "endSec": 11.167
+    },
+    {
+     "text": "take",
+     "startSec": 11.167,
+     "endSec": 11.367
+    },
+    {
+     "text": "a",
+     "startSec": 11.367,
+     "endSec": 11.527
+    },
+    {
+     "text": "look.",
+     "startSec": 11.527,
+     "endSec": 11.747
+    },
+    {
+     "text": "When",
+     "startSec": 12.167,
+     "endSec": 12.307
+    },
+    {
+     "text": "did",
+     "startSec": 12.307,
+     "endSec": 12.467
+    },
+    {
+     "text": "this",
+     "startSec": 12.467,
+     "endSec": 12.627
+    },
+    {
+     "text": "start?",
+     "startSec": 12.627,
+     "endSec": 12.947
+    }
+   ],
+   "linking": [
+    {
+     "span": "put her",
+     "type": "flapping",
+     "ipa": "/ˈpʊɾər/",
+     "noteJa": "her の /h/ が弱く落ちて put の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「プット ハー」ではなく「プラー」のように聞こえます。"
+    },
+    {
+     "span": "green blanket",
+     "type": "assimilation",
+     "ipa": "/ɡrim ˈblæŋkɪt/",
+     "noteJa": "green の語尾の /n/ が次の両唇音 /b/ に合わせて /m/ に変わり、「グリーン ブランケット」ではなく「グリーム ブランケット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "startSec": 13.928,
+   "endSec": 18.495,
+   "text": "Sure. It started on Monday, right after a long drive in our car.",
+   "translationJa": "はい。月曜日、車で長い時間移動したすぐ後から始まりました。",
+   "chunks": [
+    {
+     "text": "Sure. It started on Monday,",
+     "startSec": 13.928,
+     "endSec": 15.568
+    },
+    {
+     "text": "right after a long drive in our car.",
+     "startSec": 15.868,
+     "endSec": 17.548
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 13.928,
+     "endSec": 14.188
+    },
+    {
+     "text": "It",
+     "startSec": 14.508,
+     "endSec": 14.628
+    },
+    {
+     "text": "started",
+     "startSec": 14.628,
+     "endSec": 14.888
+    },
+    {
+     "text": "on",
+     "startSec": 14.888,
+     "endSec": 15.188
+    },
+    {
+     "text": "Monday,",
+     "startSec": 15.188,
+     "endSec": 15.568
+    },
+    {
+     "text": "right",
+     "startSec": 15.868,
+     "endSec": 16.028
+    },
+    {
+     "text": "after",
+     "startSec": 16.028,
+     "endSec": 16.328
+    },
+    {
+     "text": "a",
+     "startSec": 16.328,
+     "endSec": 16.448
+    },
+    {
+     "text": "long",
+     "startSec": 16.448,
+     "endSec": 16.708
+    },
+    {
+     "text": "drive",
+     "startSec": 16.708,
+     "endSec": 17.008
+    },
+    {
+     "text": "in",
+     "startSec": 17.008,
+     "endSec": 17.208
+    },
+    {
+     "text": "our",
+     "startSec": 17.208,
+     "endSec": 17.328
+    },
+    {
+     "text": "car.",
+     "startSec": 17.328,
+     "endSec": 17.548
+    }
+   ],
+   "linking": [
+    {
+     "span": "on Monday",
+     "type": "assimilation",
+     "ipa": "/ɑm ˈmʌndeɪ/",
+     "noteJa": "on の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「オン マンデイ」ではなく「オム マンデイ」のように聞こえます。"
+    },
+    {
+     "span": "right after",
+     "type": "flapping",
+     "ipa": "/raɪɾ‿ˈæftər/",
+     "noteJa": "right の /t/ が次の after の母音との間で日本語の「ラ」に近い弾音になり、「ライト アフター」ではなく「ライラフター」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "startSec": 18.995,
+   "endSec": 23.986,
+   "text": "Well, her heart sounds fine, and that bump on her leg is not a problem.",
+   "translationJa": "そうですね、心臓の音は問題ありませんし、脚のこぶも心配いりません。",
+   "chunks": [
+    {
+     "text": "Well, her heart sounds fine,",
+     "startSec": 18.995,
+     "endSec": 20.755
+    },
+    {
+     "text": "and that bump on her leg",
+     "startSec": 21.055,
+     "endSec": 22.195
+    },
+    {
+     "text": "is not a problem.",
+     "startSec": 22.195,
+     "endSec": 23.055
+    }
+   ],
+   "words": [
+    {
+     "text": "Well,",
+     "startSec": 18.995,
+     "endSec": 19.275
+    },
+    {
+     "text": "her",
+     "startSec": 19.615,
+     "endSec": 19.735
+    },
+    {
+     "text": "heart",
+     "startSec": 19.735,
+     "endSec": 19.955
+    },
+    {
+     "text": "sounds",
+     "startSec": 19.955,
+     "endSec": 20.295
+    },
+    {
+     "text": "fine,",
+     "startSec": 20.295,
+     "endSec": 20.755
+    },
+    {
+     "text": "and",
+     "startSec": 21.055,
+     "endSec": 21.215
+    },
+    {
+     "text": "that",
+     "startSec": 21.215,
+     "endSec": 21.355
+    },
+    {
+     "text": "bump",
+     "startSec": 21.355,
+     "endSec": 21.615
+    },
+    {
+     "text": "on",
+     "startSec": 21.615,
+     "endSec": 21.835
+    },
+    {
+     "text": "her",
+     "startSec": 21.835,
+     "endSec": 21.975
+    },
+    {
+     "text": "leg",
+     "startSec": 21.975,
+     "endSec": 22.195
+    },
+    {
+     "text": "is",
+     "startSec": 22.195,
+     "endSec": 22.375
+    },
+    {
+     "text": "not",
+     "startSec": 22.375,
+     "endSec": 22.575
+    },
+    {
+     "text": "a",
+     "startSec": 22.575,
+     "endSec": 22.735
+    },
+    {
+     "text": "problem.",
+     "startSec": 22.735,
+     "endSec": 23.055
+    }
+   ],
+   "linking": [
+    {
+     "span": "that bump",
+     "type": "assimilation",
+     "ipa": "/ðæp bʌmp/",
+     "noteJa": "that の語尾の /t/ が次の両唇音 /b/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ザット バンプ」ではなく「ザッバンプ」のように聞こえます。"
+    },
+    {
+     "span": "not a",
+     "type": "flapping",
+     "ipa": "/nɑɾ‿ə/",
+     "noteJa": "not の /t/ が次の a の母音との間で日本語の「ラ」に近い弾音になり、「ノット ア」ではなく「ナラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "startSec": 24.486,
+   "endSec": 27.602,
+   "text": "That's a relief. Could it be stress from the long drive?",
+   "translationJa": "それを聞いて安心しました。長いドライブのストレスでしょうか?",
+   "chunks": [
+    {
+     "text": "That's a relief.",
+     "startSec": 24.486,
+     "endSec": 25.146
+    },
+    {
+     "text": "Could it be stress from the long drive?",
+     "startSec": 25.146,
+     "endSec": 27.066
+    }
+   ],
+   "words": [
+    {
+     "text": "That's",
+     "startSec": 24.486,
+     "endSec": 24.726
+    },
+    {
+     "text": "a",
+     "startSec": 24.726,
+     "endSec": 24.786
+    },
+    {
+     "text": "relief.",
+     "startSec": 24.786,
+     "endSec": 25.146
+    },
+    {
+     "text": "Could",
+     "startSec": 25.146,
+     "endSec": 25.706
+    },
+    {
+     "text": "it",
+     "startSec": 25.706,
+     "endSec": 25.806
+    },
+    {
+     "text": "be",
+     "startSec": 25.806,
+     "endSec": 25.926
+    },
+    {
+     "text": "stress",
+     "startSec": 25.926,
+     "endSec": 26.206
+    },
+    {
+     "text": "from",
+     "startSec": 26.206,
+     "endSec": 26.486
+    },
+    {
+     "text": "the",
+     "startSec": 26.486,
+     "endSec": 26.586
+    },
+    {
+     "text": "long",
+     "startSec": 26.586,
+     "endSec": 26.786
+    },
+    {
+     "text": "drive?",
+     "startSec": 26.786,
+     "endSec": 27.066
+    }
+   ],
+   "linking": [
+    {
+     "span": "That's a",
+     "type": "linking",
+     "ipa": "/ðæts‿ə/",
+     "noteJa": "That's の語尾の /s/ が次の a の母音につながって、「ザッツ ア」ではなく「ザッツァ」のように一息で聞こえます。"
+    },
+    {
+     "span": "Could it",
+     "type": "flapping",
+     "ipa": "/kʊɾ‿ɪt/",
+     "noteJa": "Could の語尾の /d/ が次の it の母音との間で日本語の「ラ」に近い弾音になり、「クッド イット」ではなく「クリット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "startSec": 28.102,
+   "endSec": 32.406,
+   "text": "Yes, I think so. Cats often get upset in cars.",
+   "translationJa": "はい、そうだと思います。猫は車に乗ると不安になりやすいんです。",
+   "chunks": [
+    {
+     "text": "Yes, I think so.",
+     "startSec": 28.102,
+     "endSec": 29.582
+    },
+    {
+     "text": "Cats often get upset in cars.",
+     "startSec": 30.022,
+     "endSec": 31.742
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 28.102,
+     "endSec": 28.362
+    },
+    {
+     "text": "I",
+     "startSec": 28.762,
+     "endSec": 28.922
+    },
+    {
+     "text": "think",
+     "startSec": 28.922,
+     "endSec": 29.162
+    },
+    {
+     "text": "so.",
+     "startSec": 29.162,
+     "endSec": 29.582
+    },
+    {
+     "text": "Cats",
+     "startSec": 30.022,
+     "endSec": 30.222
+    },
+    {
+     "text": "often",
+     "startSec": 30.222,
+     "endSec": 30.562
+    },
+    {
+     "text": "get",
+     "startSec": 30.562,
+     "endSec": 30.862
+    },
+    {
+     "text": "upset",
+     "startSec": 30.862,
+     "endSec": 31.042
+    },
+    {
+     "text": "in",
+     "startSec": 31.042,
+     "endSec": 31.482
+    },
+    {
+     "text": "cars.",
+     "startSec": 31.482,
+     "endSec": 31.742
+    }
+   ],
+   "linking": [
+    {
+     "span": "get upset",
+     "type": "flapping",
+     "ipa": "/ɡɛɾ‿ʌpˈsɛt/",
+     "noteJa": "get の /t/ が次の upset の母音との間で日本語の「ラ」に近い弾音になり、「ゲット アップセット」ではなく「ゲラップセット」のように聞こえます。"
+    },
+    {
+     "span": "in cars",
+     "type": "assimilation",
+     "ipa": "/ɪŋ kɑrz/",
+     "noteJa": "in の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「イン カーズ」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "startSec": 32.906,
+   "endSec": 35.574,
+   "text": "I see. What can I do to help her eat again?",
+   "translationJa": "そうなんですね。また食べるようにするには、どうしたらいいですか?",
+   "chunks": [
+    {
+     "text": "I see.",
+     "startSec": 32.906,
+     "endSec": 33.226
+    },
+    {
+     "text": "What can I do",
+     "startSec": 33.666,
+     "endSec": 34.186
+    },
+    {
+     "text": "to help her eat again?",
+     "startSec": 34.186,
+     "endSec": 35.026
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 32.906,
+     "endSec": 32.986
+    },
+    {
+     "text": "see.",
+     "startSec": 32.986,
+     "endSec": 33.226
+    },
+    {
+     "text": "What",
+     "startSec": 33.666,
+     "endSec": 33.786
+    },
+    {
+     "text": "can",
+     "startSec": 33.786,
+     "endSec": 33.926
+    },
+    {
+     "text": "I",
+     "startSec": 33.926,
+     "endSec": 34.026
+    },
+    {
+     "text": "do",
+     "startSec": 34.026,
+     "endSec": 34.186
+    },
+    {
+     "text": "to",
+     "startSec": 34.186,
+     "endSec": 34.326
+    },
+    {
+     "text": "help",
+     "startSec": 34.326,
+     "endSec": 34.486
+    },
+    {
+     "text": "her",
+     "startSec": 34.486,
+     "endSec": 34.606
+    },
+    {
+     "text": "eat",
+     "startSec": 34.606,
+     "endSec": 34.786
+    },
+    {
+     "text": "again?",
+     "startSec": 34.786,
+     "endSec": 35.026
+    }
+   ],
+   "linking": [
+    {
+     "span": "What can",
+     "type": "assimilation",
+     "ipa": "/wʌk kən/",
+     "noteJa": "What の語尾の /t/ が次の軟口蓋音 /k/ の影響で /k/ に近づき、破裂せずに次へ移るため、「ワット キャン」ではなく「ワッキャン」のように聞こえます。"
+    },
+    {
+     "span": "eat again",
+     "type": "flapping",
+     "ipa": "/iɾ‿əˈɡɛn/",
+     "noteJa": "eat の /t/ が次の again の母音との間で日本語の「ラ」に近い弾音になり、「イート アゲイン」ではなく「イーラゲン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "startSec": 36.074,
+   "endSec": 40.206,
+   "text": "Try one bowl of wet food, and put it in a quiet place.",
+   "translationJa": "ウェットフードを 1 皿用意して、静かな場所に置いてあげてください。",
+   "chunks": [
+    {
+     "text": "Try one bowl of wet food,",
+     "startSec": 36.074,
+     "endSec": 37.494
+    },
+    {
+     "text": "and put it in a quiet place.",
+     "startSec": 37.794,
+     "endSec": 39.174
+    }
+   ],
+   "words": [
+    {
+     "text": "Try",
+     "startSec": 36.074,
+     "endSec": 36.274
+    },
+    {
+     "text": "one",
+     "startSec": 36.274,
+     "endSec": 36.534
+    },
+    {
+     "text": "bowl",
+     "startSec": 36.534,
+     "endSec": 36.774
+    },
+    {
+     "text": "of",
+     "startSec": 36.774,
+     "endSec": 36.974
+    },
+    {
+     "text": "wet",
+     "startSec": 36.974,
+     "endSec": 37.134
+    },
+    {
+     "text": "food,",
+     "startSec": 37.134,
+     "endSec": 37.494
+    },
+    {
+     "text": "and",
+     "startSec": 37.794,
+     "endSec": 37.954
+    },
+    {
+     "text": "put",
+     "startSec": 37.954,
+     "endSec": 38.134
+    },
+    {
+     "text": "it",
+     "startSec": 38.134,
+     "endSec": 38.274
+    },
+    {
+     "text": "in",
+     "startSec": 38.274,
+     "endSec": 38.414
+    },
+    {
+     "text": "a",
+     "startSec": 38.414,
+     "endSec": 38.494
+    },
+    {
+     "text": "quiet",
+     "startSec": 38.494,
+     "endSec": 38.814
+    },
+    {
+     "text": "place.",
+     "startSec": 38.814,
+     "endSec": 39.174
+    }
+   ],
+   "linking": [
+    {
+     "span": "one bowl",
+     "type": "assimilation",
+     "ipa": "/wʌm boʊl/",
+     "noteJa": "one の語尾の /n/ が次の両唇音 /b/ に合わせて /m/ に変わり、「ワン ボウル」ではなく「ワム ボウル」のように聞こえます。"
+    },
+    {
+     "span": "put it",
+     "type": "flapping",
+     "ipa": "/pʊɾ‿ɪt/",
+     "noteJa": "put の /t/ が次の it の母音との間で日本語の「ラ」に近い弾音になり、「プット イット」ではなく「プリット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "startSec": 40.706,
+   "endSec": 42.891,
+   "text": "Okay. When can I bring her back?",
+   "translationJa": "わかりました。いつまた連れてくればいいですか?",
+   "chunks": [
+    {
+     "text": "Okay.",
+     "startSec": 40.706,
+     "endSec": 40.946
+    },
+    {
+     "text": "When can I bring her back?",
+     "startSec": 41.326,
+     "endSec": 42.366
+    }
+   ],
+   "words": [
+    {
+     "text": "Okay.",
+     "startSec": 40.706,
+     "endSec": 40.946
+    },
+    {
+     "text": "When",
+     "startSec": 41.326,
+     "endSec": 41.506
+    },
+    {
+     "text": "can",
+     "startSec": 41.506,
+     "endSec": 41.666
+    },
+    {
+     "text": "I",
+     "startSec": 41.666,
+     "endSec": 41.786
+    },
+    {
+     "text": "bring",
+     "startSec": 41.786,
+     "endSec": 41.946
+    },
+    {
+     "text": "her",
+     "startSec": 41.946,
+     "endSec": 42.106
+    },
+    {
+     "text": "back?",
+     "startSec": 42.106,
+     "endSec": 42.366
+    }
+   ],
+   "linking": [
+    {
+     "span": "When can",
+     "type": "assimilation",
+     "ipa": "/wɛŋ kən/",
+     "noteJa": "When の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「ウェン キャン」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+    },
+    {
+     "span": "bring her",
+     "type": "weak-form",
+     "ipa": "/brɪŋ ər/",
+     "noteJa": "her が弱形になって /h/ が落ち /ər/ になり、bring とつながって「ブリング ハー」ではなく「ブリンガー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "startSec": 43.391,
+   "endSec": 48.355,
+   "text": "If she still won't eat, you can bring her in on Friday. She should be fine.",
+   "translationJa": "それでも食べなければ、金曜日に連れてきてください。きっと大丈夫ですよ。",
+   "chunks": [
+    {
+     "text": "If she still won't eat,",
+     "startSec": 43.391,
+     "endSec": 44.471
+    },
+    {
+     "text": "you can bring her in on Friday.",
+     "startSec": 44.791,
+     "endSec": 46.031
+    },
+    {
+     "text": "She should be fine.",
+     "startSec": 46.811,
+     "endSec": 47.911
+    }
+   ],
+   "words": [
+    {
+     "text": "If",
+     "startSec": 43.391,
+     "endSec": 43.511
+    },
+    {
+     "text": "she",
+     "startSec": 43.511,
+     "endSec": 43.671
+    },
+    {
+     "text": "still",
+     "startSec": 43.671,
+     "endSec": 43.951
+    },
+    {
+     "text": "won't",
+     "startSec": 43.951,
+     "endSec": 44.291
+    },
+    {
+     "text": "eat,",
+     "startSec": 44.291,
+     "endSec": 44.471
+    },
+    {
+     "text": "you",
+     "startSec": 44.791,
+     "endSec": 44.911
+    },
+    {
+     "text": "can",
+     "startSec": 44.911,
+     "endSec": 45.051
+    },
+    {
+     "text": "bring",
+     "startSec": 45.051,
+     "endSec": 45.211
+    },
+    {
+     "text": "her",
+     "startSec": 45.211,
+     "endSec": 45.411
+    },
+    {
+     "text": "in",
+     "startSec": 45.411,
+     "endSec": 45.591
+    },
+    {
+     "text": "on",
+     "startSec": 45.591,
+     "endSec": 45.731
+    },
+    {
+     "text": "Friday.",
+     "startSec": 45.731,
+     "endSec": 46.031
+    },
+    {
+     "text": "She",
+     "startSec": 46.811,
+     "endSec": 47.211
+    },
+    {
+     "text": "should",
+     "startSec": 47.211,
+     "endSec": 47.451
+    },
+    {
+     "text": "be",
+     "startSec": 47.451,
+     "endSec": 47.611
+    },
+    {
+     "text": "fine.",
+     "startSec": 47.611,
+     "endSec": 47.911
+    }
+   ],
+   "linking": [
+    {
+     "span": "can bring",
+     "type": "assimilation",
+     "ipa": "/kəm brɪŋ/",
+     "noteJa": "can の語尾の /n/ が次の両唇音 /b/ に合わせて /m/ に変わり、「キャン ブリング」ではなく「カム ブリング」のように聞こえます。"
+    },
+    {
+     "span": "should be",
+     "type": "assimilation",
+     "ipa": "/ʃʊb bi/",
+     "noteJa": "should の語尾の /d/ が次の両唇音 /b/ の影響で /b/ に近づき、破裂せずに次へ移るため、「シュッド ビー」ではなく「シュッビー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "male",
+   "startSec": 48.855,
+   "endSec": 51.26,
+   "text": "Thank you. I'll keep her in my room tonight.",
+   "translationJa": "ありがとうございます。今夜は私の部屋で休ませます。",
+   "chunks": [
+    {
+     "text": "Thank you.",
+     "startSec": 48.855,
+     "endSec": 49.235
+    },
+    {
+     "text": "I'll keep her in my room tonight.",
+     "startSec": 49.515,
+     "endSec": 50.655
+    }
+   ],
+   "words": [
+    {
+     "text": "Thank",
+     "startSec": 48.855,
+     "endSec": 48.995
+    },
+    {
+     "text": "you.",
+     "startSec": 48.995,
+     "endSec": 49.235
+    },
+    {
+     "text": "I'll",
+     "startSec": 49.515,
+     "endSec": 49.655
+    },
+    {
+     "text": "keep",
+     "startSec": 49.655,
+     "endSec": 49.835
+    },
+    {
+     "text": "her",
+     "startSec": 49.835,
+     "endSec": 49.975
+    },
+    {
+     "text": "in",
+     "startSec": 49.975,
+     "endSec": 50.095
+    },
+    {
+     "text": "my",
+     "startSec": 50.095,
+     "endSec": 50.195
+    },
+    {
+     "text": "room",
+     "startSec": 50.195,
+     "endSec": 50.395
+    },
+    {
+     "text": "tonight.",
+     "startSec": 50.395,
+     "endSec": 50.655
+    }
+   ],
+   "linking": [
+    {
+     "span": "keep her",
+     "type": "weak-form",
+     "ipa": "/kiːp ər/",
+     "noteJa": "her が弱形になって /h/ が落ち /ər/ になり、keep とつながって「キープ ハー」ではなく「キーパー」のように聞こえます。"
+    },
+    {
+     "span": "in my",
+     "type": "assimilation",
+     "ipa": "/ɪm maɪ/",
+     "noteJa": "in の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「イン マイ」ではなく「イム マイ」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}
