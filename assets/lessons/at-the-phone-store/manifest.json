@@ -1,0 +1,127 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "at-the-phone-store",
+ "lines": {
+  "L01_female.wav": {
+   "index": 1,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Good afternoon. What do you need help with today?",
+   "chars": 49,
+   "durationSec": 2.98,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_male.wav": {
+   "index": 2,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "My phone is kind of slow, and the battery runs out of power by noon.",
+   "chars": 68,
+   "durationSec": 4.292,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_female.wav": {
+   "index": 3,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "I see. Are you going to keep the same plan, or do you want to change it?",
+   "chars": 72,
+   "durationSec": 4.605,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_male.wav": {
+   "index": 4,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "I'd like to keep it. I just want a phone with a good camera.",
+   "chars": 60,
+   "durationSec": 3.265,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_female.wav": {
+   "index": 5,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Let me show you two models. This one has a lot of storage, and that one is a bit cheaper.",
+   "chars": 89,
+   "durationSec": 5.882,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_male.wav": {
+   "index": 6,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "How much do I have to pay each month for the bigger one?",
+   "chars": 56,
+   "durationSec": 3.137,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_female.wav": {
+   "index": 7,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "It's forty dollars a month. You've got to sign a two-year contract, though.",
+   "chars": 75,
+   "durationSec": 4.552,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_male.wav": {
+   "index": 8,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Two years is sort of long. Can I try it out first?",
+   "chars": 50,
+   "durationSec": 3.204,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_female.wav": {
+   "index": 9,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Of course. Give me a second to turn it on.",
+   "chars": 42,
+   "durationSec": 3.089,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_male.wav": {
+   "index": 10,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Wow, the pictures are so clear. I don't know which one to choose.",
+   "chars": 65,
+   "durationSec": 4.069,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_female.wav": {
+   "index": 11,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Most people pick the bigger one. We can move all your photos in about ten minutes.",
+   "chars": 82,
+   "durationSec": 4.966,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L12_male.wav": {
+   "index": 12,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Okay, two years is fine. I'm going to take the bigger one. Let me get my card out of my bag.",
+   "chars": 92,
+   "durationSec": 5.555,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 0,
+  "lessonRequests": 0,
+  "monthChars": 78987,
+  "monthRequests": 1054,
+  "monthlyStopChars": 900000
+ }
+}

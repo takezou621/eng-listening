@@ -1,0 +1,308 @@
+{
+  "id": "at-the-vet",
+  "title": "At the Vet",
+  "titleJa": "動物病院で猫を診てもらう",
+  "type": "conversation",
+  "level": "beginner",
+  "category": "vet",
+  "speakerNames": {
+    "female": "Lisa",
+    "male": "Tom"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "female",
+      "text": "Good morning. What brings you here today?",
+      "chunks": [
+        "Good morning.",
+        "What brings you here today?"
+      ],
+      "translationJa": "おはようございます。今日はどうされましたか?",
+      "linking": [
+        {
+          "span": "Good morning.",
+          "type": "assimilation",
+          "ipa": "/ɡʊb ˈmɔrnɪŋ/",
+          "noteJa": "Good の語尾の /d/ が次の両唇音の影響で唇を閉じる /b/ に近づき、破裂せずに次へ移るため、「グッドモーニング」ではなく「グッモーニング」のように聞こえます。"
+        },
+        {
+          "span": "What brings",
+          "type": "assimilation",
+          "ipa": "/wʌp brɪŋz/",
+          "noteJa": "What の語尾の /t/ が次の両唇音 /b/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ワット ブリングズ」ではなく「ワッブリングズ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "male",
+      "text": "Hi. My cat hasn't been eating, and she sleeps in my bed all day. She also has a small bump on her leg.",
+      "chunks": [
+        "Hi. My cat hasn't been eating,",
+        "and she sleeps in my bed all day.",
+        "She also has a small bump on her leg."
+      ],
+      "translationJa": "こんにちは。うちの猫がご飯を食べなくて、一日中私のベッドで寝ているんです。脚に小さなこぶもあります。",
+      "linking": [
+        {
+          "span": "in my",
+          "type": "assimilation",
+          "ipa": "/ɪm maɪ/",
+          "noteJa": "in の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「イン マイ」ではなく「イム マイ」のように聞こえます。"
+        },
+        {
+          "span": "bed all",
+          "type": "linking",
+          "ipa": "/bɛd‿ɔl/",
+          "noteJa": "bed の語尾の /d/ が次の all の母音につながって、「ベッド オール」ではなく「ベドール」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "female",
+      "text": "I see. Can you put her on the green blanket? I'll take a look. When did this start?",
+      "chunks": [
+        "I see.",
+        "Can you put her on the green blanket?",
+        "I'll take a look.",
+        "When did this start?"
+      ],
+      "translationJa": "わかりました。緑の毛布の上に乗せてもらえますか? 診てみますね。いつからですか?",
+      "linking": [
+        {
+          "span": "put her",
+          "type": "flapping",
+          "ipa": "/ˈpʊɾər/",
+          "noteJa": "her の /h/ が弱く落ちて put の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「プット ハー」ではなく「プラー」のように聞こえます。"
+        },
+        {
+          "span": "green blanket?",
+          "type": "assimilation",
+          "ipa": "/ɡrim ˈblæŋkɪt/",
+          "noteJa": "green の語尾の /n/ が次の両唇音 /b/ に合わせて /m/ に変わり、「グリーン ブランケット」ではなく「グリーム ブランケット」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "male",
+      "text": "Sure. It started on Monday, right after a long drive in our car.",
+      "chunks": [
+        "Sure. It started on Monday,",
+        "right after a long drive in our car."
+      ],
+      "translationJa": "はい。月曜日、車で長い時間移動したすぐ後から始まりました。",
+      "linking": [
+        {
+          "span": "on Monday,",
+          "type": "assimilation",
+          "ipa": "/ɑm ˈmʌndeɪ/",
+          "noteJa": "on の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「オン マンデイ」ではなく「オム マンデイ」のように聞こえます。"
+        },
+        {
+          "span": "right after",
+          "type": "flapping",
+          "ipa": "/raɪɾ‿ˈæftər/",
+          "noteJa": "right の /t/ が次の after の母音との間で日本語の「ラ」に近い弾音になり、「ライト アフター」ではなく「ライラフター」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "female",
+      "text": "Well, her heart sounds fine, and that bump on her leg is not a problem.",
+      "chunks": [
+        "Well, her heart sounds fine,",
+        "and that bump on her leg",
+        "is not a problem."
+      ],
+      "translationJa": "そうですね、心臓の音は問題ありませんし、脚のこぶも心配いりません。",
+      "linking": [
+        {
+          "span": "that bump",
+          "type": "assimilation",
+          "ipa": "/ðæp bʌmp/",
+          "noteJa": "that の語尾の /t/ が次の両唇音 /b/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ザット バンプ」ではなく「ザッバンプ」のように聞こえます。"
+        },
+        {
+          "span": "not a",
+          "type": "flapping",
+          "ipa": "/nɑɾ‿ə/",
+          "noteJa": "not の /t/ が次の a の母音との間で日本語の「ラ」に近い弾音になり、「ノット ア」ではなく「ナラ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "male",
+      "text": "That's a relief. Could it be stress from the long drive?",
+      "chunks": [
+        "That's a relief.",
+        "Could it be stress from the long drive?"
+      ],
+      "translationJa": "それを聞いて安心しました。長いドライブのストレスでしょうか?",
+      "linking": [
+        {
+          "span": "That's a",
+          "type": "linking",
+          "ipa": "/ðæts‿ə/",
+          "noteJa": "That's の語尾の /s/ が次の a の母音につながって、「ザッツ ア」ではなく「ザッツァ」のように一息で聞こえます。"
+        },
+        {
+          "span": "Could it",
+          "type": "flapping",
+          "ipa": "/kʊɾ‿ɪt/",
+          "noteJa": "Could の語尾の /d/ が次の it の母音との間で日本語の「ラ」に近い弾音になり、「クッド イット」ではなく「クリット」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "female",
+      "text": "Yes, I think so. Cats often get upset in cars.",
+      "chunks": [
+        "Yes, I think so.",
+        "Cats often get upset in cars."
+      ],
+      "translationJa": "はい、そうだと思います。猫は車に乗ると不安になりやすいんです。",
+      "linking": [
+        {
+          "span": "get upset",
+          "type": "flapping",
+          "ipa": "/ɡɛɾ‿ʌpˈsɛt/",
+          "noteJa": "get の /t/ が次の upset の母音との間で日本語の「ラ」に近い弾音になり、「ゲット アップセット」ではなく「ゲラップセット」のように聞こえます。"
+        },
+        {
+          "span": "in cars.",
+          "type": "assimilation",
+          "ipa": "/ɪŋ kɑrz/",
+          "noteJa": "in の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「イン カーズ」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "male",
+      "text": "I see. What can I do to help her eat again?",
+      "chunks": [
+        "I see.",
+        "What can I do",
+        "to help her eat again?"
+      ],
+      "translationJa": "そうなんですね。また食べるようにするには、どうしたらいいですか?",
+      "linking": [
+        {
+          "span": "What can",
+          "type": "assimilation",
+          "ipa": "/wʌk kən/",
+          "noteJa": "What の語尾の /t/ が次の軟口蓋音 /k/ の影響で /k/ に近づき、破裂せずに次へ移るため、「ワット キャン」ではなく「ワッキャン」のように聞こえます。"
+        },
+        {
+          "span": "eat again?",
+          "type": "flapping",
+          "ipa": "/iɾ‿əˈɡɛn/",
+          "noteJa": "eat の /t/ が次の again の母音との間で日本語の「ラ」に近い弾音になり、「イート アゲイン」ではなく「イーラゲン」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "female",
+      "text": "Try one bowl of wet food, and put it in a quiet place.",
+      "chunks": [
+        "Try one bowl of wet food,",
+        "and put it in a quiet place."
+      ],
+      "translationJa": "ウェットフードを 1 皿用意して、静かな場所に置いてあげてください。",
+      "linking": [
+        {
+          "span": "one bowl",
+          "type": "assimilation",
+          "ipa": "/wʌm boʊl/",
+          "noteJa": "one の語尾の /n/ が次の両唇音 /b/ に合わせて /m/ に変わり、「ワン ボウル」ではなく「ワム ボウル」のように聞こえます。"
+        },
+        {
+          "span": "put it",
+          "type": "flapping",
+          "ipa": "/pʊɾ‿ɪt/",
+          "noteJa": "put の /t/ が次の it の母音との間で日本語の「ラ」に近い弾音になり、「プット イット」ではなく「プリット」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "male",
+      "text": "Okay. When can I bring her back?",
+      "chunks": [
+        "Okay.",
+        "When can I bring her back?"
+      ],
+      "translationJa": "わかりました。いつまた連れてくればいいですか?",
+      "linking": [
+        {
+          "span": "When can",
+          "type": "assimilation",
+          "ipa": "/wɛŋ kən/",
+          "noteJa": "When の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「ウェン キャン」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+        },
+        {
+          "span": "bring her",
+          "type": "weak-form",
+          "ipa": "/brɪŋ ər/",
+          "noteJa": "her が弱形になって /h/ が落ち /ər/ になり、bring とつながって「ブリング ハー」ではなく「ブリンガー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "female",
+      "text": "If she still won't eat, you can bring her in on Friday. She should be fine.",
+      "chunks": [
+        "If she still won't eat,",
+        "you can bring her in on Friday.",
+        "She should be fine."
+      ],
+      "translationJa": "それでも食べなければ、金曜日に連れてきてください。きっと大丈夫ですよ。",
+      "linking": [
+        {
+          "span": "can bring",
+          "type": "assimilation",
+          "ipa": "/kəm brɪŋ/",
+          "noteJa": "can の語尾の /n/ が次の両唇音 /b/ に合わせて /m/ に変わり、「キャン ブリング」ではなく「カム ブリング」のように聞こえます。"
+        },
+        {
+          "span": "should be",
+          "type": "assimilation",
+          "ipa": "/ʃʊb bi/",
+          "noteJa": "should の語尾の /d/ が次の両唇音 /b/ の影響で /b/ に近づき、破裂せずに次へ移るため、「シュッド ビー」ではなく「シュッビー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "speaker": "male",
+      "text": "Thank you. I'll keep her in my room tonight.",
+      "chunks": [
+        "Thank you.",
+        "I'll keep her in my room tonight."
+      ],
+      "translationJa": "ありがとうございます。今夜は私の部屋で休ませます。",
+      "linking": [
+        {
+          "span": "keep her",
+          "type": "weak-form",
+          "ipa": "/kiːp ər/",
+          "noteJa": "her が弱形になって /h/ が落ち /ər/ になり、keep とつながって「キープ ハー」ではなく「キーパー」のように聞こえます。"
+        },
+        {
+          "span": "in my",
+          "type": "assimilation",
+          "ipa": "/ɪm maɪ/",
+          "noteJa": "in の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「イン マイ」ではなく「イム マイ」のように聞こえます。"
+        }
+      ]
+    }
+  ]
+}

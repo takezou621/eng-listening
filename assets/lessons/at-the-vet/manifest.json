@@ -1,0 +1,127 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "at-the-vet",
+ "lines": {
+  "L01_female.wav": {
+   "index": 1,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Good morning. What brings you here today?",
+   "chars": 41,
+   "durationSec": 2.62,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_male.wav": {
+   "index": 2,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Hi. My cat hasn't been eating, and she sleeps in my bed all day. She also has a small bump on her leg.",
+   "chars": 102,
+   "durationSec": 6.82,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_female.wav": {
+   "index": 3,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "I see. Can you put her on the green blanket? I'll take a look. When did this start?",
+   "chars": 83,
+   "durationSec": 5.341,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_male.wav": {
+   "index": 4,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Sure. It started on Monday, right after a long drive in our car.",
+   "chars": 64,
+   "durationSec": 4.567,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_female.wav": {
+   "index": 5,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Well, her heart sounds fine, and that bump on her leg is not a problem.",
+   "chars": 71,
+   "durationSec": 4.991,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_male.wav": {
+   "index": 6,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "That's a relief. Could it be stress from the long drive?",
+   "chars": 56,
+   "durationSec": 3.117,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_female.wav": {
+   "index": 7,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Yes, I think so. Cats often get upset in cars.",
+   "chars": 46,
+   "durationSec": 4.304,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_male.wav": {
+   "index": 8,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "I see. What can I do to help her eat again?",
+   "chars": 43,
+   "durationSec": 2.668,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_female.wav": {
+   "index": 9,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Try one bowl of wet food, and put it in a quiet place.",
+   "chars": 54,
+   "durationSec": 4.132,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_male.wav": {
+   "index": 10,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Okay. When can I bring her back?",
+   "chars": 32,
+   "durationSec": 2.185,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_female.wav": {
+   "index": 11,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "If she still won't eat, you can bring her in on Friday. She should be fine.",
+   "chars": 75,
+   "durationSec": 4.965,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L12_male.wav": {
+   "index": 12,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Thank you. I'll keep her in my room tonight.",
+   "chars": 44,
+   "durationSec": 2.405,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 0,
+  "lessonRequests": 0,
+  "monthChars": 78987,
+  "monthRequests": 1054,
+  "monthlyStopChars": 900000
+ }
+}

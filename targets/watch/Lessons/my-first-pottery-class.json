@@ -1,0 +1,1376 @@
+{
+ "id": "my-first-pottery-class",
+ "title": "My First Pottery Class",
+ "titleJa": "初めての陶芸教室",
+ "type": "monologue",
+ "level": "intermediate",
+ "category": "pottery",
+ "audio": "audio.m4a",
+ "durationSec": 59.923,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-18T21:37:22Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 3.358,
+   "text": "Last month, I joined a pottery class in my neighborhood.",
+   "translationJa": "先月、近所の陶芸教室に入りました。",
+   "chunks": [
+    {
+     "text": "Last month,",
+     "startSec": 0.0,
+     "endSec": 0.56
+    },
+    {
+     "text": "I joined a pottery class",
+     "startSec": 0.84,
+     "endSec": 2.02
+    },
+    {
+     "text": "in my neighborhood.",
+     "startSec": 2.02,
+     "endSec": 2.74
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.2
+    },
+    {
+     "text": "month,",
+     "startSec": 0.2,
+     "endSec": 0.56
+    },
+    {
+     "text": "I",
+     "startSec": 0.84,
+     "endSec": 0.94
+    },
+    {
+     "text": "joined",
+     "startSec": 0.94,
+     "endSec": 1.16
+    },
+    {
+     "text": "a",
+     "startSec": 1.16,
+     "endSec": 1.32
+    },
+    {
+     "text": "pottery",
+     "startSec": 1.32,
+     "endSec": 1.68
+    },
+    {
+     "text": "class",
+     "startSec": 1.68,
+     "endSec": 2.02
+    },
+    {
+     "text": "in",
+     "startSec": 2.02,
+     "endSec": 2.26
+    },
+    {
+     "text": "my",
+     "startSec": 2.26,
+     "endSec": 2.38
+    },
+    {
+     "text": "neighborhood.",
+     "startSec": 2.38,
+     "endSec": 2.74
+    }
+   ],
+   "linking": [
+    {
+     "span": "joined a",
+     "type": "linking",
+     "ipa": "/dʒɔɪnd‿ə/",
+     "noteJa": "joined の語尾の /d/ が次の a の母音につながって、「ジョインド ア」ではなく「ジョインダ」のように一息で聞こえます。"
+    },
+    {
+     "span": "in my",
+     "type": "assimilation",
+     "ipa": "/ɪm maɪ/",
+     "noteJa": "in の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「イン マイ」ではなく「イム マイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 3.858,
+   "endSec": 8.241,
+   "text": "There were ten people in the room, and most of them were beginners like me.",
+   "translationJa": "教室には 10 人いて、ほとんどが私と同じ初心者でした。",
+   "chunks": [
+    {
+     "text": "There were ten people in the room,",
+     "startSec": 3.858,
+     "endSec": 5.298
+    },
+    {
+     "text": "and most of them were beginners",
+     "startSec": 5.598,
+     "endSec": 6.738
+    },
+    {
+     "text": "like me.",
+     "startSec": 6.738,
+     "endSec": 7.358
+    }
+   ],
+   "words": [
+    {
+     "text": "There",
+     "startSec": 3.858,
+     "endSec": 3.998
+    },
+    {
+     "text": "were",
+     "startSec": 3.998,
+     "endSec": 4.138
+    },
+    {
+     "text": "ten",
+     "startSec": 4.138,
+     "endSec": 4.378
+    },
+    {
+     "text": "people",
+     "startSec": 4.378,
+     "endSec": 4.718
+    },
+    {
+     "text": "in",
+     "startSec": 4.718,
+     "endSec": 4.958
+    },
+    {
+     "text": "the",
+     "startSec": 4.958,
+     "endSec": 5.058
+    },
+    {
+     "text": "room,",
+     "startSec": 5.058,
+     "endSec": 5.298
+    },
+    {
+     "text": "and",
+     "startSec": 5.598,
+     "endSec": 5.678
+    },
+    {
+     "text": "most",
+     "startSec": 5.678,
+     "endSec": 5.898
+    },
+    {
+     "text": "of",
+     "startSec": 5.898,
+     "endSec": 6.078
+    },
+    {
+     "text": "them",
+     "startSec": 6.078,
+     "endSec": 6.238
+    },
+    {
+     "text": "were",
+     "startSec": 6.238,
+     "endSec": 6.438
+    },
+    {
+     "text": "beginners",
+     "startSec": 6.438,
+     "endSec": 6.738
+    },
+    {
+     "text": "like",
+     "startSec": 6.738,
+     "endSec": 7.118
+    },
+    {
+     "text": "me.",
+     "startSec": 7.118,
+     "endSec": 7.358
+    }
+   ],
+   "linking": [
+    {
+     "span": "ten people",
+     "type": "assimilation",
+     "ipa": "/tɛm ˈpipəl/",
+     "noteJa": "ten の語尾の /n/ が次の両唇音 /p/ に合わせて /m/ に変わり、「テン ピープル」ではなく「テム ピープル」のように聞こえます。"
+    },
+    {
+     "span": "most of",
+     "type": "linking",
+     "ipa": "/moʊst‿əv/",
+     "noteJa": "most の語尾の /t/ が次の of の母音につながって、「モウスト オブ」ではなく「モウスタヴ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 8.741,
+   "endSec": 13.541,
+   "text": "Our teacher, Mr. Brown, showed us how to shape the red clay on the wheel.",
+   "translationJa": "先生のブラウンさんが、ろくろの上で赤い粘土を形にする方法を見せてくれました。",
+   "chunks": [
+    {
+     "text": "Our teacher, Mr. Brown,",
+     "startSec": 8.741,
+     "endSec": 10.221
+    },
+    {
+     "text": "showed us how to shape the red clay",
+     "startSec": 10.541,
+     "endSec": 12.061
+    },
+    {
+     "text": "on the wheel.",
+     "startSec": 12.061,
+     "endSec": 12.641
+    }
+   ],
+   "words": [
+    {
+     "text": "Our",
+     "startSec": 8.741,
+     "endSec": 8.861
+    },
+    {
+     "text": "teacher,",
+     "startSec": 8.861,
+     "endSec": 9.181
+    },
+    {
+     "text": "Mr.",
+     "startSec": 9.581,
+     "endSec": 9.861
+    },
+    {
+     "text": "Brown,",
+     "startSec": 9.861,
+     "endSec": 10.221
+    },
+    {
+     "text": "showed",
+     "startSec": 10.541,
+     "endSec": 10.741
+    },
+    {
+     "text": "us",
+     "startSec": 10.741,
+     "endSec": 10.881
+    },
+    {
+     "text": "how",
+     "startSec": 10.881,
+     "endSec": 11.061
+    },
+    {
+     "text": "to",
+     "startSec": 11.061,
+     "endSec": 11.161
+    },
+    {
+     "text": "shape",
+     "startSec": 11.161,
+     "endSec": 11.401
+    },
+    {
+     "text": "the",
+     "startSec": 11.401,
+     "endSec": 11.601
+    },
+    {
+     "text": "red",
+     "startSec": 11.601,
+     "endSec": 11.781
+    },
+    {
+     "text": "clay",
+     "startSec": 11.781,
+     "endSec": 12.061
+    },
+    {
+     "text": "on",
+     "startSec": 12.061,
+     "endSec": 12.361
+    },
+    {
+     "text": "the",
+     "startSec": 12.361,
+     "endSec": 12.481
+    },
+    {
+     "text": "wheel.",
+     "startSec": 12.481,
+     "endSec": 12.641
+    }
+   ],
+   "linking": [
+    {
+     "span": "showed us",
+     "type": "linking",
+     "ipa": "/ʃoʊd‿ʌs/",
+     "noteJa": "showed の語尾の /d/ が次の us の母音につながって、「ショウド アス」ではなく「ショウダス」のように一息で聞こえます。"
+    },
+    {
+     "span": "red clay",
+     "type": "assimilation",
+     "ipa": "/rɛɡ kleɪ/",
+     "noteJa": "red の語尾の /d/ が次の軟口蓋音 /k/ の影響で /ɡ/ に近づき、破裂せずに次へ移るため、「レッド クレイ」ではなく「レックレイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 14.041,
+   "endSec": 18.123,
+   "text": "It looked easy, but my hands couldn't keep the clay in the center.",
+   "translationJa": "簡単そうに見えましたが、私の手では粘土を真ん中に保てませんでした。",
+   "chunks": [
+    {
+     "text": "It looked easy,",
+     "startSec": 14.041,
+     "endSec": 14.761
+    },
+    {
+     "text": "but my hands couldn't keep the clay",
+     "startSec": 15.061,
+     "endSec": 16.581
+    },
+    {
+     "text": "in the center.",
+     "startSec": 16.581,
+     "endSec": 17.201
+    }
+   ],
+   "words": [
+    {
+     "text": "It",
+     "startSec": 14.041,
+     "endSec": 14.141
+    },
+    {
+     "text": "looked",
+     "startSec": 14.141,
+     "endSec": 14.301
+    },
+    {
+     "text": "easy,",
+     "startSec": 14.301,
+     "endSec": 14.761
+    },
+    {
+     "text": "but",
+     "startSec": 15.061,
+     "endSec": 15.141
+    },
+    {
+     "text": "my",
+     "startSec": 15.141,
+     "endSec": 15.281
+    },
+    {
+     "text": "hands",
+     "startSec": 15.281,
+     "endSec": 15.621
+    },
+    {
+     "text": "couldn't",
+     "startSec": 15.621,
+     "endSec": 16.001
+    },
+    {
+     "text": "keep",
+     "startSec": 16.001,
+     "endSec": 16.201
+    },
+    {
+     "text": "the",
+     "startSec": 16.201,
+     "endSec": 16.361
+    },
+    {
+     "text": "clay",
+     "startSec": 16.361,
+     "endSec": 16.581
+    },
+    {
+     "text": "in",
+     "startSec": 16.581,
+     "endSec": 16.841
+    },
+    {
+     "text": "the",
+     "startSec": 16.841,
+     "endSec": 16.941
+    },
+    {
+     "text": "center.",
+     "startSec": 16.941,
+     "endSec": 17.201
+    }
+   ],
+   "linking": [
+    {
+     "span": "looked easy,",
+     "type": "linking",
+     "ipa": "/lʊkt‿ˈizi/",
+     "noteJa": "looked の語尾の /t/ が次の easy の母音につながって、「ルックト イージー」ではなく「ルックティージー」のように一息で聞こえます。"
+    },
+    {
+     "span": "but my",
+     "type": "assimilation",
+     "ipa": "/bʌp maɪ/",
+     "noteJa": "but の語尾の /t/ が次の両唇音 /m/ の影響で /p/ に近づき、破裂せずに次へ移るため、「バット マイ」ではなく「バッマイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 18.623,
+   "endSec": 22.723,
+   "text": "My first bowl came out too thin, and it broke in half.",
+   "translationJa": "最初のお椀は薄くなりすぎて、半分に割れてしまいました。",
+   "chunks": [
+    {
+     "text": "My first bowl came out too thin,",
+     "startSec": 18.623,
+     "endSec": 20.503
+    },
+    {
+     "text": "and it broke in half.",
+     "startSec": 20.503,
+     "endSec": 21.783
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 18.623,
+     "endSec": 18.743
+    },
+    {
+     "text": "first",
+     "startSec": 18.743,
+     "endSec": 19.063
+    },
+    {
+     "text": "bowl",
+     "startSec": 19.063,
+     "endSec": 19.403
+    },
+    {
+     "text": "came",
+     "startSec": 19.403,
+     "endSec": 19.683
+    },
+    {
+     "text": "out",
+     "startSec": 19.683,
+     "endSec": 19.923
+    },
+    {
+     "text": "too",
+     "startSec": 19.923,
+     "endSec": 20.143
+    },
+    {
+     "text": "thin,",
+     "startSec": 20.143,
+     "endSec": 20.503
+    },
+    {
+     "text": "and",
+     "startSec": 20.503,
+     "endSec": 20.903
+    },
+    {
+     "text": "it",
+     "startSec": 20.903,
+     "endSec": 21.003
+    },
+    {
+     "text": "broke",
+     "startSec": 21.003,
+     "endSec": 21.263
+    },
+    {
+     "text": "in",
+     "startSec": 21.263,
+     "endSec": 21.503
+    },
+    {
+     "text": "half.",
+     "startSec": 21.503,
+     "endSec": 21.783
+    }
+   ],
+   "linking": [
+    {
+     "span": "first bowl",
+     "type": "elision",
+     "ipa": "/fɜrs boʊl/",
+     "noteJa": "first の語尾の /t/ が、次の bowl の /b/ の前で落ちて、「ファースト ボウル」ではなく「ファース ボウル」のように聞こえます。"
+    },
+    {
+     "span": "broke in",
+     "type": "linking",
+     "ipa": "/broʊk‿ɪn/",
+     "noteJa": "broke の語尾の /k/ が次の in の母音につながって、「ブロウク イン」ではなく「ブロウキン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 23.223,
+   "endSec": 28.69,
+   "text": "Mr. Brown laughed and told me that everyone breaks at least one bowl on the first day.",
+   "translationJa": "ブラウン先生は笑って、初日には誰でも少なくとも 1 つはお椀を割るものだと教えてくれました。",
+   "chunks": [
+    {
+     "text": "Mr. Brown laughed and told me",
+     "startSec": 23.223,
+     "endSec": 25.043
+    },
+    {
+     "text": "that everyone breaks at least one bowl",
+     "startSec": 25.043,
+     "endSec": 26.963
+    },
+    {
+     "text": "on the first day.",
+     "startSec": 26.963,
+     "endSec": 27.863
+    }
+   ],
+   "words": [
+    {
+     "text": "Mr.",
+     "startSec": 23.223,
+     "endSec": 23.523
+    },
+    {
+     "text": "Brown",
+     "startSec": 23.523,
+     "endSec": 23.783
+    },
+    {
+     "text": "laughed",
+     "startSec": 23.783,
+     "endSec": 24.303
+    },
+    {
+     "text": "and",
+     "startSec": 24.303,
+     "endSec": 24.603
+    },
+    {
+     "text": "told",
+     "startSec": 24.603,
+     "endSec": 24.783
+    },
+    {
+     "text": "me",
+     "startSec": 24.783,
+     "endSec": 25.043
+    },
+    {
+     "text": "that",
+     "startSec": 25.043,
+     "endSec": 25.243
+    },
+    {
+     "text": "everyone",
+     "startSec": 25.243,
+     "endSec": 25.503
+    },
+    {
+     "text": "breaks",
+     "startSec": 25.503,
+     "endSec": 25.923
+    },
+    {
+     "text": "at",
+     "startSec": 25.923,
+     "endSec": 26.183
+    },
+    {
+     "text": "least",
+     "startSec": 26.183,
+     "endSec": 26.363
+    },
+    {
+     "text": "one",
+     "startSec": 26.363,
+     "endSec": 26.703
+    },
+    {
+     "text": "bowl",
+     "startSec": 26.703,
+     "endSec": 26.963
+    },
+    {
+     "text": "on",
+     "startSec": 26.963,
+     "endSec": 27.223
+    },
+    {
+     "text": "the",
+     "startSec": 27.223,
+     "endSec": 27.303
+    },
+    {
+     "text": "first",
+     "startSec": 27.303,
+     "endSec": 27.523
+    },
+    {
+     "text": "day.",
+     "startSec": 27.523,
+     "endSec": 27.863
+    }
+   ],
+   "linking": [
+    {
+     "span": "laughed and",
+     "type": "linking",
+     "ipa": "/læft‿ənd/",
+     "noteJa": "laughed の語尾の /t/ が次の and の母音につながって、「ラーフト アンド」ではなく「ラフタンド」のように一息で聞こえます。"
+    },
+    {
+     "span": "one bowl",
+     "type": "assimilation",
+     "ipa": "/wʌm boʊl/",
+     "noteJa": "one の語尾の /n/ が次の両唇音 /b/ に合わせて /m/ に変わり、「ワン ボウル」ではなく「ワム ボウル」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 29.19,
+   "endSec": 33.425,
+   "text": "In the second class, I made a small plate and a brown mug.",
+   "translationJa": "2 回目の授業では、小さなお皿と茶色のマグカップを作りました。",
+   "chunks": [
+    {
+     "text": "In the second class,",
+     "startSec": 29.19,
+     "endSec": 30.17
+    },
+    {
+     "text": "I made a small plate and a brown mug.",
+     "startSec": 30.17,
+     "endSec": 32.59
+    }
+   ],
+   "words": [
+    {
+     "text": "In",
+     "startSec": 29.19,
+     "endSec": 29.31
+    },
+    {
+     "text": "the",
+     "startSec": 29.31,
+     "endSec": 29.41
+    },
+    {
+     "text": "second",
+     "startSec": 29.41,
+     "endSec": 29.75
+    },
+    {
+     "text": "class,",
+     "startSec": 29.75,
+     "endSec": 30.17
+    },
+    {
+     "text": "I",
+     "startSec": 30.17,
+     "endSec": 30.63
+    },
+    {
+     "text": "made",
+     "startSec": 30.63,
+     "endSec": 30.81
+    },
+    {
+     "text": "a",
+     "startSec": 30.81,
+     "endSec": 30.93
+    },
+    {
+     "text": "small",
+     "startSec": 30.93,
+     "endSec": 31.23
+    },
+    {
+     "text": "plate",
+     "startSec": 31.23,
+     "endSec": 31.59
+    },
+    {
+     "text": "and",
+     "startSec": 31.59,
+     "endSec": 31.89
+    },
+    {
+     "text": "a",
+     "startSec": 31.89,
+     "endSec": 31.99
+    },
+    {
+     "text": "brown",
+     "startSec": 31.99,
+     "endSec": 32.21
+    },
+    {
+     "text": "mug.",
+     "startSec": 32.21,
+     "endSec": 32.59
+    }
+   ],
+   "linking": [
+    {
+     "span": "made a",
+     "type": "flapping",
+     "ipa": "/meɪɾ‿ə/",
+     "noteJa": "made の語尾の /d/ が次の a の母音との間で日本語の「ラ」に近い弾音になり、「メイド ア」ではなく「メイラ」のように聞こえます。"
+    },
+    {
+     "span": "brown mug.",
+     "type": "assimilation",
+     "ipa": "/braʊm mʌɡ/",
+     "noteJa": "brown の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「ブラウン マグ」ではなく「ブラウム マグ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 33.925,
+   "endSec": 37.858,
+   "text": "The plate came out well, but the mug had a big crack in it.",
+   "translationJa": "お皿はうまくできましたが、マグカップには大きなひびが入っていました。",
+   "chunks": [
+    {
+     "text": "The plate came out well,",
+     "startSec": 33.925,
+     "endSec": 35.025
+    },
+    {
+     "text": "but the mug had a big crack in it.",
+     "startSec": 35.345,
+     "endSec": 37.165
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 33.925,
+     "endSec": 34.005
+    },
+    {
+     "text": "plate",
+     "startSec": 34.005,
+     "endSec": 34.225
+    },
+    {
+     "text": "came",
+     "startSec": 34.225,
+     "endSec": 34.525
+    },
+    {
+     "text": "out",
+     "startSec": 34.525,
+     "endSec": 34.745
+    },
+    {
+     "text": "well,",
+     "startSec": 34.745,
+     "endSec": 35.025
+    },
+    {
+     "text": "but",
+     "startSec": 35.345,
+     "endSec": 35.445
+    },
+    {
+     "text": "the",
+     "startSec": 35.445,
+     "endSec": 35.565
+    },
+    {
+     "text": "mug",
+     "startSec": 35.565,
+     "endSec": 35.765
+    },
+    {
+     "text": "had",
+     "startSec": 35.765,
+     "endSec": 36.065
+    },
+    {
+     "text": "a",
+     "startSec": 36.065,
+     "endSec": 36.185
+    },
+    {
+     "text": "big",
+     "startSec": 36.185,
+     "endSec": 36.405
+    },
+    {
+     "text": "crack",
+     "startSec": 36.405,
+     "endSec": 36.685
+    },
+    {
+     "text": "in",
+     "startSec": 36.685,
+     "endSec": 36.925
+    },
+    {
+     "text": "it.",
+     "startSec": 36.925,
+     "endSec": 37.165
+    }
+   ],
+   "linking": [
+    {
+     "span": "had a",
+     "type": "flapping",
+     "ipa": "/hæɾ‿ə/",
+     "noteJa": "had の語尾の /d/ が次の a の母音との間で日本語の「ラ」に近い弾音になり、「ハッド ア」ではなく「ハラ」のように聞こえます。"
+    },
+    {
+     "span": "crack in",
+     "type": "linking",
+     "ipa": "/kræk‿ɪn/",
+     "noteJa": "crack の語尾の /k/ が次の in の母音につながって、「クラック イン」ではなく「クラキン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 38.358,
+   "endSec": 42.034,
+   "text": "Still, I can keep it as a pen holder on my desk.",
+   "translationJa": "それでも、机の上のペン立てとして使えます。",
+   "chunks": [
+    {
+     "text": "Still, I can keep it",
+     "startSec": 38.358,
+     "endSec": 39.618
+    },
+    {
+     "text": "as a pen holder on my desk.",
+     "startSec": 39.618,
+     "endSec": 41.058
+    }
+   ],
+   "words": [
+    {
+     "text": "Still,",
+     "startSec": 38.358,
+     "endSec": 38.698
+    },
+    {
+     "text": "I",
+     "startSec": 38.698,
+     "endSec": 39.038
+    },
+    {
+     "text": "can",
+     "startSec": 39.038,
+     "endSec": 39.198
+    },
+    {
+     "text": "keep",
+     "startSec": 39.198,
+     "endSec": 39.438
+    },
+    {
+     "text": "it",
+     "startSec": 39.438,
+     "endSec": 39.618
+    },
+    {
+     "text": "as",
+     "startSec": 39.618,
+     "endSec": 39.738
+    },
+    {
+     "text": "a",
+     "startSec": 39.738,
+     "endSec": 39.858
+    },
+    {
+     "text": "pen",
+     "startSec": 39.858,
+     "endSec": 40.038
+    },
+    {
+     "text": "holder",
+     "startSec": 40.038,
+     "endSec": 40.338
+    },
+    {
+     "text": "on",
+     "startSec": 40.338,
+     "endSec": 40.638
+    },
+    {
+     "text": "my",
+     "startSec": 40.638,
+     "endSec": 40.798
+    },
+    {
+     "text": "desk.",
+     "startSec": 40.798,
+     "endSec": 41.058
+    }
+   ],
+   "linking": [
+    {
+     "span": "can keep",
+     "type": "assimilation",
+     "ipa": "/kəŋ kiːp/",
+     "noteJa": "can の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「キャン キープ」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+    },
+    {
+     "span": "it as",
+     "type": "flapping",
+     "ipa": "/ɪɾ‿æz/",
+     "noteJa": "it の /t/ が次の as の母音との間で日本語の「ラ」に近い弾音になり、「イット アズ」ではなく「イラズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 42.534,
+   "endSec": 46.752,
+   "text": "Last week, I painted a cup in green and gave it to my mother.",
+   "translationJa": "先週、カップを緑色に塗って、母にプレゼントしました。",
+   "chunks": [
+    {
+     "text": "Last week, I painted a cup in green",
+     "startSec": 42.534,
+     "endSec": 44.594
+    },
+    {
+     "text": "and gave it to my mother.",
+     "startSec": 44.594,
+     "endSec": 45.874
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 42.534,
+     "endSec": 42.754
+    },
+    {
+     "text": "week,",
+     "startSec": 42.754,
+     "endSec": 43.094
+    },
+    {
+     "text": "I",
+     "startSec": 43.094,
+     "endSec": 43.474
+    },
+    {
+     "text": "painted",
+     "startSec": 43.474,
+     "endSec": 43.734
+    },
+    {
+     "text": "a",
+     "startSec": 43.734,
+     "endSec": 43.954
+    },
+    {
+     "text": "cup",
+     "startSec": 43.954,
+     "endSec": 44.154
+    },
+    {
+     "text": "in",
+     "startSec": 44.154,
+     "endSec": 44.354
+    },
+    {
+     "text": "green",
+     "startSec": 44.354,
+     "endSec": 44.594
+    },
+    {
+     "text": "and",
+     "startSec": 44.594,
+     "endSec": 44.914
+    },
+    {
+     "text": "gave",
+     "startSec": 44.914,
+     "endSec": 45.114
+    },
+    {
+     "text": "it",
+     "startSec": 45.114,
+     "endSec": 45.314
+    },
+    {
+     "text": "to",
+     "startSec": 45.314,
+     "endSec": 45.454
+    },
+    {
+     "text": "my",
+     "startSec": 45.454,
+     "endSec": 45.574
+    },
+    {
+     "text": "mother.",
+     "startSec": 45.574,
+     "endSec": 45.874
+    }
+   ],
+   "linking": [
+    {
+     "span": "in green",
+     "type": "assimilation",
+     "ipa": "/ɪŋ ɡrin/",
+     "noteJa": "in の語尾の /n/ が次の軟口蓋音 /ɡ/ に合わせて /ŋ/ に変わり、「イン グリーン」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+    },
+    {
+     "span": "gave it",
+     "type": "linking",
+     "ipa": "/ɡeɪv‿ɪt/",
+     "noteJa": "gave の語尾の /v/ が次の it の母音につながって、「ゲイヴ イット」ではなく「ゲイヴィット」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 47.252,
+   "endSec": 51.224,
+   "text": "She said it was a good present, and she uses it every morning.",
+   "translationJa": "母はいいプレゼントだと言って、毎朝使ってくれています。",
+   "chunks": [
+    {
+     "text": "She said it was a good present,",
+     "startSec": 47.252,
+     "endSec": 48.732
+    },
+    {
+     "text": "and she uses it every morning.",
+     "startSec": 49.012,
+     "endSec": 50.372
+    }
+   ],
+   "words": [
+    {
+     "text": "She",
+     "startSec": 47.252,
+     "endSec": 47.412
+    },
+    {
+     "text": "said",
+     "startSec": 47.412,
+     "endSec": 47.672
+    },
+    {
+     "text": "it",
+     "startSec": 47.672,
+     "endSec": 47.812
+    },
+    {
+     "text": "was",
+     "startSec": 47.812,
+     "endSec": 47.972
+    },
+    {
+     "text": "a",
+     "startSec": 47.972,
+     "endSec": 48.112
+    },
+    {
+     "text": "good",
+     "startSec": 48.112,
+     "endSec": 48.272
+    },
+    {
+     "text": "present,",
+     "startSec": 48.272,
+     "endSec": 48.732
+    },
+    {
+     "text": "and",
+     "startSec": 49.012,
+     "endSec": 49.132
+    },
+    {
+     "text": "she",
+     "startSec": 49.132,
+     "endSec": 49.292
+    },
+    {
+     "text": "uses",
+     "startSec": 49.292,
+     "endSec": 49.532
+    },
+    {
+     "text": "it",
+     "startSec": 49.532,
+     "endSec": 49.792
+    },
+    {
+     "text": "every",
+     "startSec": 49.792,
+     "endSec": 50.012
+    },
+    {
+     "text": "morning.",
+     "startSec": 50.012,
+     "endSec": 50.372
+    }
+   ],
+   "linking": [
+    {
+     "span": "good present,",
+     "type": "assimilation",
+     "ipa": "/ɡʊb ˈprɛzənt/",
+     "noteJa": "good の語尾の /d/ が次の両唇音 /p/ の影響で唇を閉じる /b/ に近づき、破裂せずに次へ移るため、「グッド プレゼント」ではなく「グッ プレゼント」のように聞こえます。"
+    },
+    {
+     "span": "uses it",
+     "type": "linking",
+     "ipa": "/ˈjuzɪz‿ɪt/",
+     "noteJa": "uses の語尾の /z/ が次の it の母音につながって、「ユーズィズ イット」ではなく「ユーズィズィット」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 51.724,
+   "endSec": 55.675,
+   "text": "Making things by hand is slow, but that makes it special.",
+   "translationJa": "手で物を作るのは時間がかかりますが、だからこそ特別なのです。",
+   "chunks": [
+    {
+     "text": "Making things by hand is slow,",
+     "startSec": 51.724,
+     "endSec": 53.384
+    },
+    {
+     "text": "but that makes it special.",
+     "startSec": 53.744,
+     "endSec": 54.764
+    }
+   ],
+   "words": [
+    {
+     "text": "Making",
+     "startSec": 51.724,
+     "endSec": 51.964
+    },
+    {
+     "text": "things",
+     "startSec": 51.964,
+     "endSec": 52.264
+    },
+    {
+     "text": "by",
+     "startSec": 52.264,
+     "endSec": 52.584
+    },
+    {
+     "text": "hand",
+     "startSec": 52.584,
+     "endSec": 52.864
+    },
+    {
+     "text": "is",
+     "startSec": 52.864,
+     "endSec": 53.064
+    },
+    {
+     "text": "slow,",
+     "startSec": 53.064,
+     "endSec": 53.384
+    },
+    {
+     "text": "but",
+     "startSec": 53.744,
+     "endSec": 53.844
+    },
+    {
+     "text": "that",
+     "startSec": 53.844,
+     "endSec": 54.004
+    },
+    {
+     "text": "makes",
+     "startSec": 54.004,
+     "endSec": 54.244
+    },
+    {
+     "text": "it",
+     "startSec": 54.244,
+     "endSec": 54.424
+    },
+    {
+     "text": "special.",
+     "startSec": 54.424,
+     "endSec": 54.764
+    }
+   ],
+   "linking": [
+    {
+     "span": "hand is",
+     "type": "linking",
+     "ipa": "/hænd‿ɪz/",
+     "noteJa": "hand の語尾の /d/ が次の is の母音につながって、「ハンド イズ」ではなく「ハンディズ」のように一息で聞こえます。"
+    },
+    {
+     "span": "that makes",
+     "type": "assimilation",
+     "ipa": "/ðæp meɪks/",
+     "noteJa": "that の語尾の /t/ が次の両唇音 /m/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ザット メイクス」ではなく「ザッメイクス」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "speaker": "narrator",
+   "startSec": 56.175,
+   "endSec": 59.923,
+   "text": "Next month, I want to make one more plate for my kitchen.",
+   "translationJa": "来月は、台所用にお皿をもう 1 枚作りたいと思っています。",
+   "chunks": [
+    {
+     "text": "Next month,",
+     "startSec": 56.175,
+     "endSec": 56.755
+    },
+    {
+     "text": "I want to make one more plate",
+     "startSec": 57.035,
+     "endSec": 58.315
+    },
+    {
+     "text": "for my kitchen.",
+     "startSec": 58.315,
+     "endSec": 59.035
+    }
+   ],
+   "words": [
+    {
+     "text": "Next",
+     "startSec": 56.175,
+     "endSec": 56.415
+    },
+    {
+     "text": "month,",
+     "startSec": 56.415,
+     "endSec": 56.755
+    },
+    {
+     "text": "I",
+     "startSec": 57.035,
+     "endSec": 57.115
+    },
+    {
+     "text": "want",
+     "startSec": 57.115,
+     "endSec": 57.275
+    },
+    {
+     "text": "to",
+     "startSec": 57.275,
+     "endSec": 57.415
+    },
+    {
+     "text": "make",
+     "startSec": 57.415,
+     "endSec": 57.575
+    },
+    {
+     "text": "one",
+     "startSec": 57.575,
+     "endSec": 57.855
+    },
+    {
+     "text": "more",
+     "startSec": 57.855,
+     "endSec": 58.055
+    },
+    {
+     "text": "plate",
+     "startSec": 58.055,
+     "endSec": 58.315
+    },
+    {
+     "text": "for",
+     "startSec": 58.315,
+     "endSec": 58.595
+    },
+    {
+     "text": "my",
+     "startSec": 58.595,
+     "endSec": 58.735
+    },
+    {
+     "text": "kitchen.",
+     "startSec": 58.735,
+     "endSec": 59.035
+    }
+   ],
+   "linking": [
+    {
+     "span": "want to",
+     "type": "reduction",
+     "ipa": "/ˈwɑnə/",
+     "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
+    },
+    {
+     "span": "one more",
+     "type": "assimilation",
+     "ipa": "/wʌm mɔr/",
+     "noteJa": "one の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「ワン モア」ではなく「ワム モア」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

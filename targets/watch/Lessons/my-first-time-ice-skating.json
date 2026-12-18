@@ -1,0 +1,1390 @@
+{
+ "id": "my-first-time-ice-skating",
+ "title": "My First Time Ice Skating",
+ "titleJa": "初めてのアイススケート",
+ "type": "monologue",
+ "level": "beginner",
+ "category": "ice-skating",
+ "audio": "audio.m4a",
+ "durationSec": 61.03,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-18T21:37:01Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 4.249,
+   "text": "Last winter, my friend Kate asked me to go ice skating with her.",
+   "translationJa": "去年の冬、友だちのケイトにアイススケートに誘われました。",
+   "chunks": [
+    {
+     "text": "Last winter,",
+     "startSec": 0.0,
+     "endSec": 0.56
+    },
+    {
+     "text": "my friend Kate asked me",
+     "startSec": 0.88,
+     "endSec": 2.18
+    },
+    {
+     "text": "to go ice skating with her.",
+     "startSec": 2.18,
+     "endSec": 3.44
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.22
+    },
+    {
+     "text": "winter,",
+     "startSec": 0.22,
+     "endSec": 0.56
+    },
+    {
+     "text": "my",
+     "startSec": 0.88,
+     "endSec": 0.98
+    },
+    {
+     "text": "friend",
+     "startSec": 0.98,
+     "endSec": 1.26
+    },
+    {
+     "text": "Kate",
+     "startSec": 1.26,
+     "endSec": 1.56
+    },
+    {
+     "text": "asked",
+     "startSec": 1.56,
+     "endSec": 1.94
+    },
+    {
+     "text": "me",
+     "startSec": 1.94,
+     "endSec": 2.18
+    },
+    {
+     "text": "to",
+     "startSec": 2.18,
+     "endSec": 2.32
+    },
+    {
+     "text": "go",
+     "startSec": 2.32,
+     "endSec": 2.46
+    },
+    {
+     "text": "ice",
+     "startSec": 2.46,
+     "endSec": 2.66
+    },
+    {
+     "text": "skating",
+     "startSec": 2.66,
+     "endSec": 2.94
+    },
+    {
+     "text": "with",
+     "startSec": 2.94,
+     "endSec": 3.24
+    },
+    {
+     "text": "her.",
+     "startSec": 3.24,
+     "endSec": 3.44
+    }
+   ],
+   "linking": [
+    {
+     "span": "Last winter,",
+     "type": "elision",
+     "ipa": "/læs ˈwɪntər/",
+     "noteJa": "Last の語尾の /t/ が /s/ と次の winter の /w/ に挟まれて脱落し、「ラスト ウィンター」ではなく「ラス ウィンター」のように聞こえます。"
+    },
+    {
+     "span": "go ice",
+     "type": "intrusion",
+     "ipa": "/ɡoʊ‿w‿aɪs/",
+     "noteJa": "go の語尾の母音 /oʊ/ の後ろに /w/ が挟まって ice につながり、「ゴー アイス」と区切らず、「ゴーワイス」のように切れ目なく聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 4.749,
+   "endSec": 8.752,
+   "text": "I had never tried it before, so I was kind of nervous.",
+   "translationJa": "それまで一度もやったことがなかったので、少し緊張していました。",
+   "chunks": [
+    {
+     "text": "I had never tried it before,",
+     "startSec": 4.749,
+     "endSec": 6.189
+    },
+    {
+     "text": "so I was kind of nervous.",
+     "startSec": 6.609,
+     "endSec": 7.729
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 4.749,
+     "endSec": 4.829
+    },
+    {
+     "text": "had",
+     "startSec": 4.829,
+     "endSec": 5.009
+    },
+    {
+     "text": "never",
+     "startSec": 5.009,
+     "endSec": 5.289
+    },
+    {
+     "text": "tried",
+     "startSec": 5.289,
+     "endSec": 5.649
+    },
+    {
+     "text": "it",
+     "startSec": 5.649,
+     "endSec": 5.809
+    },
+    {
+     "text": "before,",
+     "startSec": 5.809,
+     "endSec": 6.189
+    },
+    {
+     "text": "so",
+     "startSec": 6.609,
+     "endSec": 6.749
+    },
+    {
+     "text": "I",
+     "startSec": 6.749,
+     "endSec": 6.889
+    },
+    {
+     "text": "was",
+     "startSec": 6.889,
+     "endSec": 7.029
+    },
+    {
+     "text": "kind",
+     "startSec": 7.029,
+     "endSec": 7.249
+    },
+    {
+     "text": "of",
+     "startSec": 7.249,
+     "endSec": 7.409
+    },
+    {
+     "text": "nervous.",
+     "startSec": 7.409,
+     "endSec": 7.729
+    }
+   ],
+   "linking": [
+    {
+     "span": "tried it",
+     "type": "flapping",
+     "ipa": "/ˈtraɪɾ‿ɪt/",
+     "noteJa": "tried の語尾の /d/ が次の it の母音との間で日本語の「ラ」に近い弾音になり、「トライド イット」ではなく「トライリット」のように聞こえます。"
+    },
+    {
+     "span": "kind of",
+     "type": "reduction",
+     "ipa": "/ˈkaɪndə/",
+     "noteJa": "kind of が /kaɪnd əv/ から /ˈkaɪndə/ に縮まり、「カインド オブ」ではなく「カインダ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 9.252,
+   "endSec": 13.416,
+   "text": "When we arrived at the rink, there were a lot of people on the ice.",
+   "translationJa": "スケートリンクに着くと、氷の上にはたくさんの人がいました。",
+   "chunks": [
+    {
+     "text": "When we arrived at the rink,",
+     "startSec": 9.252,
+     "endSec": 10.552
+    },
+    {
+     "text": "there were a lot of people",
+     "startSec": 10.872,
+     "endSec": 11.812
+    },
+    {
+     "text": "on the ice.",
+     "startSec": 11.812,
+     "endSec": 12.412
+    }
+   ],
+   "words": [
+    {
+     "text": "When",
+     "startSec": 9.252,
+     "endSec": 9.412
+    },
+    {
+     "text": "we",
+     "startSec": 9.412,
+     "endSec": 9.552
+    },
+    {
+     "text": "arrived",
+     "startSec": 9.552,
+     "endSec": 9.912
+    },
+    {
+     "text": "at",
+     "startSec": 9.912,
+     "endSec": 10.152
+    },
+    {
+     "text": "the",
+     "startSec": 10.152,
+     "endSec": 10.272
+    },
+    {
+     "text": "rink,",
+     "startSec": 10.272,
+     "endSec": 10.552
+    },
+    {
+     "text": "there",
+     "startSec": 10.872,
+     "endSec": 10.952
+    },
+    {
+     "text": "were",
+     "startSec": 10.952,
+     "endSec": 11.112
+    },
+    {
+     "text": "a",
+     "startSec": 11.112,
+     "endSec": 11.232
+    },
+    {
+     "text": "lot",
+     "startSec": 11.232,
+     "endSec": 11.412
+    },
+    {
+     "text": "of",
+     "startSec": 11.412,
+     "endSec": 11.552
+    },
+    {
+     "text": "people",
+     "startSec": 11.552,
+     "endSec": 11.812
+    },
+    {
+     "text": "on",
+     "startSec": 11.812,
+     "endSec": 12.092
+    },
+    {
+     "text": "the",
+     "startSec": 12.092,
+     "endSec": 12.212
+    },
+    {
+     "text": "ice.",
+     "startSec": 12.212,
+     "endSec": 12.412
+    }
+   ],
+   "linking": [
+    {
+     "span": "a lot of",
+     "type": "reduction",
+     "ipa": "/əˈlɑɾə/",
+     "noteJa": "a lot of が /ə lɑt əv/ から /əˈlɑɾə/ に縮まり、「ア ロット オブ」ではなく「アララ」のように聞こえます。"
+    },
+    {
+     "span": "people on",
+     "type": "linking",
+     "ipa": "/ˈpipəl‿ɑn/",
+     "noteJa": "people の語尾の /l/ が次の on の母音につながって、「ピープル オン」ではなく「ピープロン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 13.916,
+   "endSec": 18.468,
+   "text": "First, we had to rent skates. Kate helped me find the right size.",
+   "translationJa": "まずスケート靴を借りなければなりませんでした。ケイトが合うサイズを探すのを手伝ってくれました。",
+   "chunks": [
+    {
+     "text": "First, we had to rent skates.",
+     "startSec": 13.916,
+     "endSec": 15.656
+    },
+    {
+     "text": "Kate helped me find the right size.",
+     "startSec": 16.096,
+     "endSec": 17.716
+    }
+   ],
+   "words": [
+    {
+     "text": "First,",
+     "startSec": 13.916,
+     "endSec": 14.276
+    },
+    {
+     "text": "we",
+     "startSec": 14.496,
+     "endSec": 14.596
+    },
+    {
+     "text": "had",
+     "startSec": 14.596,
+     "endSec": 14.796
+    },
+    {
+     "text": "to",
+     "startSec": 14.796,
+     "endSec": 14.916
+    },
+    {
+     "text": "rent",
+     "startSec": 14.916,
+     "endSec": 15.096
+    },
+    {
+     "text": "skates.",
+     "startSec": 15.096,
+     "endSec": 15.656
+    },
+    {
+     "text": "Kate",
+     "startSec": 16.096,
+     "endSec": 16.256
+    },
+    {
+     "text": "helped",
+     "startSec": 16.256,
+     "endSec": 16.536
+    },
+    {
+     "text": "me",
+     "startSec": 16.536,
+     "endSec": 16.776
+    },
+    {
+     "text": "find",
+     "startSec": 16.776,
+     "endSec": 17.076
+    },
+    {
+     "text": "the",
+     "startSec": 17.076,
+     "endSec": 17.236
+    },
+    {
+     "text": "right",
+     "startSec": 17.236,
+     "endSec": 17.416
+    },
+    {
+     "text": "size.",
+     "startSec": 17.416,
+     "endSec": 17.716
+    }
+   ],
+   "linking": [
+    {
+     "span": "had to",
+     "type": "reduction",
+     "ipa": "/ˈhætə/",
+     "noteJa": "had to が /hæd tu/ から /ˈhætə/ に縮まり、「ハッド トゥ」ではなく「ハタ」のように聞こえます。"
+    },
+    {
+     "span": "helped me",
+     "type": "elision",
+     "ipa": "/hɛlp mi/",
+     "noteJa": "helped の語尾の /t/ が /p/ と次の me の /m/ に挟まれて脱落し、「ヘルプト ミー」ではなく「ヘルプ ミー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 18.968,
+   "endSec": 23.83,
+   "text": "I was going to hold on to the wall the whole time, because I was scared of falling.",
+   "translationJa": "ずっと壁につかまっているつもりでした。転ぶのが怖かったからです。",
+   "chunks": [
+    {
+     "text": "I was going to hold on to the wall the whole time,",
+     "startSec": 18.968,
+     "endSec": 21.388
+    },
+    {
+     "text": "because I was scared of falling.",
+     "startSec": 21.648,
+     "endSec": 22.948
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 18.968,
+     "endSec": 19.048
+    },
+    {
+     "text": "was",
+     "startSec": 19.048,
+     "endSec": 19.208
+    },
+    {
+     "text": "going",
+     "startSec": 19.208,
+     "endSec": 19.468
+    },
+    {
+     "text": "to",
+     "startSec": 19.468,
+     "endSec": 19.648
+    },
+    {
+     "text": "hold",
+     "startSec": 19.648,
+     "endSec": 19.868
+    },
+    {
+     "text": "on",
+     "startSec": 19.868,
+     "endSec": 20.108
+    },
+    {
+     "text": "to",
+     "startSec": 20.108,
+     "endSec": 20.248
+    },
+    {
+     "text": "the",
+     "startSec": 20.248,
+     "endSec": 20.348
+    },
+    {
+     "text": "wall",
+     "startSec": 20.348,
+     "endSec": 20.548
+    },
+    {
+     "text": "the",
+     "startSec": 20.548,
+     "endSec": 20.768
+    },
+    {
+     "text": "whole",
+     "startSec": 20.768,
+     "endSec": 20.908
+    },
+    {
+     "text": "time,",
+     "startSec": 20.908,
+     "endSec": 21.388
+    },
+    {
+     "text": "because",
+     "startSec": 21.648,
+     "endSec": 21.848
+    },
+    {
+     "text": "I",
+     "startSec": 21.848,
+     "endSec": 21.988
+    },
+    {
+     "text": "was",
+     "startSec": 21.988,
+     "endSec": 22.128
+    },
+    {
+     "text": "scared",
+     "startSec": 22.128,
+     "endSec": 22.408
+    },
+    {
+     "text": "of",
+     "startSec": 22.408,
+     "endSec": 22.608
+    },
+    {
+     "text": "falling.",
+     "startSec": 22.608,
+     "endSec": 22.948
+    }
+   ],
+   "linking": [
+    {
+     "span": "going to",
+     "type": "reduction",
+     "ipa": "/ˈɡənə/",
+     "noteJa": "going to が /ˈɡoʊɪŋ tu/ から /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+    },
+    {
+     "span": "scared of",
+     "type": "reduction",
+     "ipa": "/ˈskɛrdə/",
+     "noteJa": "scared of が /skɛrd əv/ から /ˈskɛrdə/ に縮まり、「スケアード オブ」ではなく「スケアダ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 24.33,
+   "endSec": 28.738,
+   "text": "But Kate held both of my hands and told me to look up, not down.",
+   "translationJa": "でもケイトは私の両手を持って、下ではなく顔を上げるように言ってくれました。",
+   "chunks": [
+    {
+     "text": "But Kate held both of my hands",
+     "startSec": 24.33,
+     "endSec": 25.95
+    },
+    {
+     "text": "and told me to look up,",
+     "startSec": 25.95,
+     "endSec": 27.07
+    },
+    {
+     "text": "not down.",
+     "startSec": 27.33,
+     "endSec": 27.85
+    }
+   ],
+   "words": [
+    {
+     "text": "But",
+     "startSec": 24.33,
+     "endSec": 24.45
+    },
+    {
+     "text": "Kate",
+     "startSec": 24.45,
+     "endSec": 24.65
+    },
+    {
+     "text": "held",
+     "startSec": 24.65,
+     "endSec": 25.01
+    },
+    {
+     "text": "both",
+     "startSec": 25.01,
+     "endSec": 25.29
+    },
+    {
+     "text": "of",
+     "startSec": 25.29,
+     "endSec": 25.47
+    },
+    {
+     "text": "my",
+     "startSec": 25.47,
+     "endSec": 25.63
+    },
+    {
+     "text": "hands",
+     "startSec": 25.63,
+     "endSec": 25.95
+    },
+    {
+     "text": "and",
+     "startSec": 25.95,
+     "endSec": 26.17
+    },
+    {
+     "text": "told",
+     "startSec": 26.17,
+     "endSec": 26.37
+    },
+    {
+     "text": "me",
+     "startSec": 26.37,
+     "endSec": 26.57
+    },
+    {
+     "text": "to",
+     "startSec": 26.57,
+     "endSec": 26.69
+    },
+    {
+     "text": "look",
+     "startSec": 26.69,
+     "endSec": 26.87
+    },
+    {
+     "text": "up,",
+     "startSec": 26.87,
+     "endSec": 27.07
+    },
+    {
+     "text": "not",
+     "startSec": 27.33,
+     "endSec": 27.51
+    },
+    {
+     "text": "down.",
+     "startSec": 27.51,
+     "endSec": 27.85
+    }
+   ],
+   "linking": [
+    {
+     "span": "both of",
+     "type": "reduction",
+     "ipa": "/ˈboʊθə/",
+     "noteJa": "both of が /boʊθ əv/ から /ˈboʊθə/ に縮まり、「ボウス オブ」ではなく「ボウサ」のように聞こえます。"
+    },
+    {
+     "span": "look up,",
+     "type": "linking",
+     "ipa": "/lʊk‿ʌp/",
+     "noteJa": "look の語尾の /k/ が次の up の母音につながって、「ルック アップ」ではなく「ルカップ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 29.238,
+   "endSec": 34.411,
+   "text": "After a few minutes, I fell down. It was sort of funny, and we both laughed.",
+   "translationJa": "数分後、私は転んでしまいました。ちょっとおかしくて、2 人で笑いました。",
+   "chunks": [
+    {
+     "text": "After a few minutes, I fell down.",
+     "startSec": 29.238,
+     "endSec": 31.138
+    },
+    {
+     "text": "It was sort of funny,",
+     "startSec": 31.618,
+     "endSec": 32.598
+    },
+    {
+     "text": "and we both laughed.",
+     "startSec": 32.898,
+     "endSec": 33.738
+    }
+   ],
+   "words": [
+    {
+     "text": "After",
+     "startSec": 29.238,
+     "endSec": 29.518
+    },
+    {
+     "text": "a",
+     "startSec": 29.518,
+     "endSec": 29.638
+    },
+    {
+     "text": "few",
+     "startSec": 29.638,
+     "endSec": 29.818
+    },
+    {
+     "text": "minutes,",
+     "startSec": 29.818,
+     "endSec": 30.158
+    },
+    {
+     "text": "I",
+     "startSec": 30.158,
+     "endSec": 30.538
+    },
+    {
+     "text": "fell",
+     "startSec": 30.538,
+     "endSec": 30.758
+    },
+    {
+     "text": "down.",
+     "startSec": 30.758,
+     "endSec": 31.138
+    },
+    {
+     "text": "It",
+     "startSec": 31.618,
+     "endSec": 31.738
+    },
+    {
+     "text": "was",
+     "startSec": 31.738,
+     "endSec": 31.878
+    },
+    {
+     "text": "sort",
+     "startSec": 31.878,
+     "endSec": 32.118
+    },
+    {
+     "text": "of",
+     "startSec": 32.118,
+     "endSec": 32.278
+    },
+    {
+     "text": "funny,",
+     "startSec": 32.278,
+     "endSec": 32.598
+    },
+    {
+     "text": "and",
+     "startSec": 32.898,
+     "endSec": 32.998
+    },
+    {
+     "text": "we",
+     "startSec": 32.998,
+     "endSec": 33.138
+    },
+    {
+     "text": "both",
+     "startSec": 33.138,
+     "endSec": 33.358
+    },
+    {
+     "text": "laughed.",
+     "startSec": 33.358,
+     "endSec": 33.738
+    }
+   ],
+   "linking": [
+    {
+     "span": "After a",
+     "type": "linking",
+     "ipa": "/ˈæftər‿ə/",
+     "noteJa": "After の語尾の /r/ が次の a の母音につながって、「アフター ア」ではなく「アフタラ」のように一息で聞こえます。"
+    },
+    {
+     "span": "sort of",
+     "type": "reduction",
+     "ipa": "/ˈsɔrɾə/",
+     "noteJa": "sort of が /sɔrt əv/ から /ˈsɔrɾə/ に縮まり、「ソート オブ」ではなく「ソーラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 34.911,
+   "endSec": 40.063,
+   "text": "Then I got up and tried again. Little by little, I started to move on my own.",
+   "translationJa": "それから立ち上がって、もう一度やってみました。少しずつ、1 人で進めるようになりました。",
+   "chunks": [
+    {
+     "text": "Then I got up and tried again.",
+     "startSec": 34.911,
+     "endSec": 36.571
+    },
+    {
+     "text": "Little by little,",
+     "startSec": 37.091,
+     "endSec": 37.851
+    },
+    {
+     "text": "I started to move on my own.",
+     "startSec": 37.851,
+     "endSec": 39.571
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 34.911,
+     "endSec": 35.111
+    },
+    {
+     "text": "I",
+     "startSec": 35.111,
+     "endSec": 35.271
+    },
+    {
+     "text": "got",
+     "startSec": 35.271,
+     "endSec": 35.471
+    },
+    {
+     "text": "up",
+     "startSec": 35.471,
+     "endSec": 35.691
+    },
+    {
+     "text": "and",
+     "startSec": 35.691,
+     "endSec": 35.931
+    },
+    {
+     "text": "tried",
+     "startSec": 35.931,
+     "endSec": 36.191
+    },
+    {
+     "text": "again.",
+     "startSec": 36.191,
+     "endSec": 36.571
+    },
+    {
+     "text": "Little",
+     "startSec": 37.091,
+     "endSec": 37.271
+    },
+    {
+     "text": "by",
+     "startSec": 37.271,
+     "endSec": 37.551
+    },
+    {
+     "text": "little,",
+     "startSec": 37.551,
+     "endSec": 37.851
+    },
+    {
+     "text": "I",
+     "startSec": 37.851,
+     "endSec": 38.251
+    },
+    {
+     "text": "started",
+     "startSec": 38.251,
+     "endSec": 38.571
+    },
+    {
+     "text": "to",
+     "startSec": 38.571,
+     "endSec": 38.771
+    },
+    {
+     "text": "move",
+     "startSec": 38.771,
+     "endSec": 38.971
+    },
+    {
+     "text": "on",
+     "startSec": 38.971,
+     "endSec": 39.151
+    },
+    {
+     "text": "my",
+     "startSec": 39.151,
+     "endSec": 39.311
+    },
+    {
+     "text": "own.",
+     "startSec": 39.311,
+     "endSec": 39.571
+    }
+   ],
+   "linking": [
+    {
+     "span": "got up",
+     "type": "flapping",
+     "ipa": "/ɡɑɾ‿ʌp/",
+     "noteJa": "got の /t/ が次の up の母音との間で日本語の「ラ」に近い弾音になり、「ガット アップ」ではなく「ガラップ」のように聞こえます。"
+    },
+    {
+     "span": "my own.",
+     "type": "intrusion",
+     "ipa": "/maɪ‿j‿oʊn/",
+     "noteJa": "my の語尾の母音 /aɪ/ の後ろに /j/ が挟まって own につながり、「マイ オウン」と区切らず、「マイヨウン」のように切れ目なく聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 40.563,
+   "endSec": 45.912,
+   "text": "By the end of the day, I was having so much fun. I didn't want to leave the rink.",
+   "translationJa": "その日の終わりには、すっかり楽しくなっていました。リンクから帰りたくありませんでした。",
+   "chunks": [
+    {
+     "text": "By the end of the day,",
+     "startSec": 40.563,
+     "endSec": 41.543
+    },
+    {
+     "text": "I was having so much fun.",
+     "startSec": 41.803,
+     "endSec": 43.183
+    },
+    {
+     "text": "I didn't want to leave the rink.",
+     "startSec": 43.763,
+     "endSec": 45.363
+    }
+   ],
+   "words": [
+    {
+     "text": "By",
+     "startSec": 40.563,
+     "endSec": 40.703
+    },
+    {
+     "text": "the",
+     "startSec": 40.703,
+     "endSec": 40.843
+    },
+    {
+     "text": "end",
+     "startSec": 40.843,
+     "endSec": 41.043
+    },
+    {
+     "text": "of",
+     "startSec": 41.043,
+     "endSec": 41.183
+    },
+    {
+     "text": "the",
+     "startSec": 41.183,
+     "endSec": 41.283
+    },
+    {
+     "text": "day,",
+     "startSec": 41.283,
+     "endSec": 41.543
+    },
+    {
+     "text": "I",
+     "startSec": 41.803,
+     "endSec": 41.903
+    },
+    {
+     "text": "was",
+     "startSec": 41.903,
+     "endSec": 42.043
+    },
+    {
+     "text": "having",
+     "startSec": 42.043,
+     "endSec": 42.303
+    },
+    {
+     "text": "so",
+     "startSec": 42.303,
+     "endSec": 42.643
+    },
+    {
+     "text": "much",
+     "startSec": 42.643,
+     "endSec": 42.883
+    },
+    {
+     "text": "fun.",
+     "startSec": 42.883,
+     "endSec": 43.183
+    },
+    {
+     "text": "I",
+     "startSec": 43.763,
+     "endSec": 44.163
+    },
+    {
+     "text": "didn't",
+     "startSec": 44.163,
+     "endSec": 44.483
+    },
+    {
+     "text": "want",
+     "startSec": 44.483,
+     "endSec": 44.643
+    },
+    {
+     "text": "to",
+     "startSec": 44.643,
+     "endSec": 44.803
+    },
+    {
+     "text": "leave",
+     "startSec": 44.803,
+     "endSec": 44.963
+    },
+    {
+     "text": "the",
+     "startSec": 44.963,
+     "endSec": 45.143
+    },
+    {
+     "text": "rink.",
+     "startSec": 45.143,
+     "endSec": 45.363
+    }
+   ],
+   "linking": [
+    {
+     "span": "end of",
+     "type": "linking",
+     "ipa": "/ɛnd‿əv/",
+     "noteJa": "end の語尾の /d/ が次の of の母音につながって、「エンド オブ」ではなく「エンダヴ」のように一息で聞こえます。"
+    },
+    {
+     "span": "want to",
+     "type": "reduction",
+     "ipa": "/ˈwɑnə/",
+     "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 46.412,
+   "endSec": 50.902,
+   "text": "My legs were tired, and I was out of breath, but I felt proud.",
+   "translationJa": "脚は疲れていて息も切れていましたが、誇らしい気持ちでした。",
+   "chunks": [
+    {
+     "text": "My legs were tired,",
+     "startSec": 46.412,
+     "endSec": 47.512
+    },
+    {
+     "text": "and I was out of breath,",
+     "startSec": 47.792,
+     "endSec": 48.752
+    },
+    {
+     "text": "but I felt proud.",
+     "startSec": 49.112,
+     "endSec": 49.952
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 46.412,
+     "endSec": 46.552
+    },
+    {
+     "text": "legs",
+     "startSec": 46.552,
+     "endSec": 46.832
+    },
+    {
+     "text": "were",
+     "startSec": 46.832,
+     "endSec": 47.092
+    },
+    {
+     "text": "tired,",
+     "startSec": 47.092,
+     "endSec": 47.512
+    },
+    {
+     "text": "and",
+     "startSec": 47.792,
+     "endSec": 47.892
+    },
+    {
+     "text": "I",
+     "startSec": 47.892,
+     "endSec": 48.032
+    },
+    {
+     "text": "was",
+     "startSec": 48.032,
+     "endSec": 48.212
+    },
+    {
+     "text": "out",
+     "startSec": 48.212,
+     "endSec": 48.372
+    },
+    {
+     "text": "of",
+     "startSec": 48.372,
+     "endSec": 48.492
+    },
+    {
+     "text": "breath,",
+     "startSec": 48.492,
+     "endSec": 48.752
+    },
+    {
+     "text": "but",
+     "startSec": 49.112,
+     "endSec": 49.232
+    },
+    {
+     "text": "I",
+     "startSec": 49.232,
+     "endSec": 49.352
+    },
+    {
+     "text": "felt",
+     "startSec": 49.352,
+     "endSec": 49.592
+    },
+    {
+     "text": "proud.",
+     "startSec": 49.592,
+     "endSec": 49.952
+    }
+   ],
+   "linking": [
+    {
+     "span": "out of",
+     "type": "reduction",
+     "ipa": "/ˈaʊɾə/",
+     "noteJa": "out of が /aʊt əv/ から /ˈaʊɾə/ に縮まり、「アウト オブ」ではなく「アウラ」のように聞こえます。"
+    },
+    {
+     "span": "but I",
+     "type": "flapping",
+     "ipa": "/bʌɾ‿aɪ/",
+     "noteJa": "but の /t/ が次の I の母音との間で日本語の「ラ」に近い弾音になり、「バット アイ」ではなく「バライ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 51.402,
+   "endSec": 56.503,
+   "text": "Now Kate and I go skating every Sunday. I've got to buy my own skates soon.",
+   "translationJa": "今ではケイトと毎週日曜日にスケートに行っています。そろそろ自分のスケート靴を買わなければなりません。",
+   "chunks": [
+    {
+     "text": "Now Kate and I go skating every Sunday.",
+     "startSec": 51.402,
+     "endSec": 53.542
+    },
+    {
+     "text": "I've got to buy my own skates soon.",
+     "startSec": 54.122,
+     "endSec": 55.962
+    }
+   ],
+   "words": [
+    {
+     "text": "Now",
+     "startSec": 51.402,
+     "endSec": 51.622
+    },
+    {
+     "text": "Kate",
+     "startSec": 51.622,
+     "endSec": 51.902
+    },
+    {
+     "text": "and",
+     "startSec": 51.902,
+     "endSec": 52.162
+    },
+    {
+     "text": "I",
+     "startSec": 52.162,
+     "endSec": 52.302
+    },
+    {
+     "text": "go",
+     "startSec": 52.302,
+     "endSec": 52.482
+    },
+    {
+     "text": "skating",
+     "startSec": 52.482,
+     "endSec": 52.762
+    },
+    {
+     "text": "every",
+     "startSec": 52.762,
+     "endSec": 53.222
+    },
+    {
+     "text": "Sunday.",
+     "startSec": 53.222,
+     "endSec": 53.542
+    },
+    {
+     "text": "I've",
+     "startSec": 54.122,
+     "endSec": 54.322
+    },
+    {
+     "text": "got",
+     "startSec": 54.322,
+     "endSec": 54.462
+    },
+    {
+     "text": "to",
+     "startSec": 54.462,
+     "endSec": 54.642
+    },
+    {
+     "text": "buy",
+     "startSec": 54.642,
+     "endSec": 54.802
+    },
+    {
+     "text": "my",
+     "startSec": 54.802,
+     "endSec": 55.002
+    },
+    {
+     "text": "own",
+     "startSec": 55.002,
+     "endSec": 55.242
+    },
+    {
+     "text": "skates",
+     "startSec": 55.242,
+     "endSec": 55.682
+    },
+    {
+     "text": "soon.",
+     "startSec": 55.682,
+     "endSec": 55.962
+    }
+   ],
+   "linking": [
+    {
+     "span": "Kate and",
+     "type": "flapping",
+     "ipa": "/ˈkeɪɾ‿ən/",
+     "noteJa": "Kate の /t/ が次の and の母音との間で日本語の「ラ」に近い弾音になり、「ケイト アンド」ではなく「ケイラン」のように聞こえます。"
+    },
+    {
+     "span": "got to",
+     "type": "reduction",
+     "ipa": "/ˈɡɑɾə/",
+     "noteJa": "got to が /ɡɑt tu/ から /ˈɡɑɾə/ に縮まり、「ガット トゥ」ではなく「ガラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 57.003,
+   "endSec": 61.03,
+   "text": "I'm going to keep practicing, because skating is a lot of fun.",
+   "translationJa": "スケートはとても楽しいので、これからも練習を続けるつもりです。",
+   "chunks": [
+    {
+     "text": "I'm going to keep practicing,",
+     "startSec": 57.003,
+     "endSec": 58.283
+    },
+    {
+     "text": "because skating is a lot of fun.",
+     "startSec": 58.643,
+     "endSec": 60.163
+    }
+   ],
+   "words": [
+    {
+     "text": "I'm",
+     "startSec": 57.003,
+     "endSec": 57.163
+    },
+    {
+     "text": "going",
+     "startSec": 57.163,
+     "endSec": 57.343
+    },
+    {
+     "text": "to",
+     "startSec": 57.343,
+     "endSec": 57.543
+    },
+    {
+     "text": "keep",
+     "startSec": 57.543,
+     "endSec": 57.743
+    },
+    {
+     "text": "practicing,",
+     "startSec": 57.743,
+     "endSec": 58.283
+    },
+    {
+     "text": "because",
+     "startSec": 58.643,
+     "endSec": 58.843
+    },
+    {
+     "text": "skating",
+     "startSec": 58.843,
+     "endSec": 59.123
+    },
+    {
+     "text": "is",
+     "startSec": 59.123,
+     "endSec": 59.463
+    },
+    {
+     "text": "a",
+     "startSec": 59.463,
+     "endSec": 59.583
+    },
+    {
+     "text": "lot",
+     "startSec": 59.583,
+     "endSec": 59.763
+    },
+    {
+     "text": "of",
+     "startSec": 59.763,
+     "endSec": 59.903
+    },
+    {
+     "text": "fun.",
+     "startSec": 59.903,
+     "endSec": 60.163
+    }
+   ],
+   "linking": [
+    {
+     "span": "going to",
+     "type": "reduction",
+     "ipa": "/ˈɡənə/",
+     "noteJa": "going to が /ˈɡoʊɪŋ tu/ から /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+    },
+    {
+     "span": "a lot of",
+     "type": "reduction",
+     "ipa": "/əˈlɑɾə/",
+     "noteJa": "a lot of が /ə lɑt əv/ から /əˈlɑɾə/ に縮まり、「ア ロット オブ」ではなく「アララ」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}
