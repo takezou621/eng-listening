@@ -6,7 +6,7 @@
  "level": "beginner",
  "category": "vet",
  "audio": "audio.m4a",
- "durationSec": 51.26,
+ "durationSec": 53.613,
  "speakerNames": {
   "female": "Lisa",
   "male": "Tom"
@@ -18,7 +18,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-18T21:24:00Z",
+ "generatedAtUtc": "2026-12-18T21:29:01Z",
  "sentences": [
   {
    "index": 0,
@@ -95,9 +95,9 @@
    "index": 1,
    "speaker": "male",
    "startSec": 3.12,
-   "endSec": 7.587,
-   "text": "Hi. My cat hasn't been eating, and she sleeps in my bed all day.",
-   "translationJa": "こんにちは。うちの猫がご飯を食べなくて、一日中私のベッドで寝ているんです。",
+   "endSec": 9.94,
+   "text": "Hi. My cat hasn't been eating, and she sleeps in my bed all day. She also has a small bump on her leg.",
+   "translationJa": "こんにちは。うちの猫がご飯を食べなくて、一日中私のベッドで寝ているんです。脚に小さなこぶもあります。",
    "chunks": [
     {
      "text": "Hi. My cat hasn't been eating,",
@@ -106,8 +106,13 @@
     },
     {
      "text": "and she sleeps in my bed all day.",
-     "startSec": 4.9,
-     "endSec": 6.7
+     "startSec": 5.16,
+     "endSec": 6.72
+    },
+    {
+     "text": "She also has a small bump on her leg.",
+     "startSec": 7.6,
+     "endSec": 9.44
     }
    ],
    "words": [
@@ -143,12 +148,12 @@
     },
     {
      "text": "and",
-     "startSec": 4.9,
-     "endSec": 5.22
+     "startSec": 5.16,
+     "endSec": 5.24
     },
     {
      "text": "she",
-     "startSec": 5.22,
+     "startSec": 5.24,
      "endSec": 5.36
     },
     {
@@ -179,7 +184,52 @@
     {
      "text": "day.",
      "startSec": 6.44,
-     "endSec": 6.7
+     "endSec": 6.72
+    },
+    {
+     "text": "She",
+     "startSec": 7.6,
+     "endSec": 7.72
+    },
+    {
+     "text": "also",
+     "startSec": 7.72,
+     "endSec": 7.86
+    },
+    {
+     "text": "has",
+     "startSec": 7.86,
+     "endSec": 8.18
+    },
+    {
+     "text": "a",
+     "startSec": 8.18,
+     "endSec": 8.32
+    },
+    {
+     "text": "small",
+     "startSec": 8.32,
+     "endSec": 8.58
+    },
+    {
+     "text": "bump",
+     "startSec": 8.58,
+     "endSec": 8.86
+    },
+    {
+     "text": "on",
+     "startSec": 8.86,
+     "endSec": 9.08
+    },
+    {
+     "text": "her",
+     "startSec": 9.08,
+     "endSec": 9.2
+    },
+    {
+     "text": "leg.",
+     "startSec": 9.2,
+     "endSec": 9.44
     }
    ],
    "linking": [
@@ -200,122 +250,122 @@
   {
    "index": 2,
    "speaker": "female",
-   "startSec": 8.087,
-   "endSec": 13.428,
+   "startSec": 10.44,
+   "endSec": 15.781,
    "text": "I see. Can you put her on the green blanket? I'll take a look. When did this start?",
    "translationJa": "わかりました。緑の毛布の上に乗せてもらえますか? 診てみますね。いつからですか?",
    "chunks": [
     {
      "text": "I see.",
-     "startSec": 8.087,
-     "endSec": 8.487
+     "startSec": 10.44,
+     "endSec": 10.84
     },
     {
      "text": "Can you put her on the green blanket?",
-     "startSec": 8.947,
-     "endSec": 10.227
+     "startSec": 11.3,
+     "endSec": 12.58
     },
     {
      "text": "I'll take a look.",
-     "startSec": 10.887,
-     "endSec": 11.747
+     "startSec": 13.24,
+     "endSec": 14.1
     },
     {
      "text": "When did this start?",
-     "startSec": 12.167,
-     "endSec": 12.947
+     "startSec": 14.52,
+     "endSec": 15.3
     }
    ],
    "words": [
     {
      "text": "I",
-     "startSec": 8.087,
-     "endSec": 8.207
+     "startSec": 10.44,
+     "endSec": 10.56
     },
     {
      "text": "see.",
-     "startSec": 8.207,
-     "endSec": 8.487
+     "startSec": 10.56,
+     "endSec": 10.84
     },
     {
      "text": "Can",
-     "startSec": 8.947,
-     "endSec": 9.087
+     "startSec": 11.3,
+     "endSec": 11.44
     },
     {
      "text": "you",
-     "startSec": 9.087,
-     "endSec": 9.187
+     "startSec": 11.44,
+     "endSec": 11.54
     },
     {
      "text": "put",
-     "startSec": 9.187,
-     "endSec": 9.387
+     "startSec": 11.54,
+     "endSec": 11.74
     },
     {
      "text": "her",
-     "startSec": 9.387,
-     "endSec": 9.507
+     "startSec": 11.74,
+     "endSec": 11.86
     },
     {
      "text": "on",
-     "startSec": 9.507,
-     "endSec": 9.647
+     "startSec": 11.86,
+     "endSec": 12.0
     },
     {
      "text": "the",
-     "startSec": 9.647,
-     "endSec": 9.747
+     "startSec": 12.0,
+     "endSec": 12.1
     },
     {
      "text": "green",
-     "startSec": 9.747,
-     "endSec": 9.927
+     "startSec": 12.1,
+     "endSec": 12.28
     },
     {
      "text": "blanket?",
-     "startSec": 9.927,
-     "endSec": 10.227
+     "startSec": 12.28,
+     "endSec": 12.58
     },
     {
      "text": "I'll",
-     "startSec": 10.887,
-     "endSec": 11.167
+     "startSec": 13.24,
+     "endSec": 13.52
     },
     {
      "text": "take",
-     "startSec": 11.167,
-     "endSec": 11.367
+     "startSec": 13.52,
+     "endSec": 13.72
     },
     {
      "text": "a",
-     "startSec": 11.367,
-     "endSec": 11.527
+     "startSec": 13.72,
+     "endSec": 13.88
     },
     {
      "text": "look.",
-     "startSec": 11.527,
-     "endSec": 11.747
+     "startSec": 13.88,
+     "endSec": 14.1
     },
     {
      "text": "When",
-     "startSec": 12.167,
-     "endSec": 12.307
+     "startSec": 14.52,
+     "endSec": 14.66
     },
     {
      "text": "did",
-     "startSec": 12.307,
-     "endSec": 12.467
+     "startSec": 14.66,
+     "endSec": 14.82
     },
     {
      "text": "this",
-     "startSec": 12.467,
-     "endSec": 12.627
+     "startSec": 14.82,
+     "endSec": 14.98
     },
     {
      "text": "start?",
-     "startSec": 12.627,
-     "endSec": 12.947
+     "startSec": 14.98,
+     "endSec": 15.3
     }
    ],
    "linking": [
@@ -336,87 +386,87 @@
   {
    "index": 3,
    "speaker": "male",
-   "startSec": 13.928,
-   "endSec": 18.495,
+   "startSec": 16.281,
+   "endSec": 20.848,
    "text": "Sure. It started on Monday, right after a long drive in our car.",
    "translationJa": "はい。月曜日、車で長い時間移動したすぐ後から始まりました。",
    "chunks": [
     {
      "text": "Sure. It started on Monday,",
-     "startSec": 13.928,
-     "endSec": 15.568
+     "startSec": 16.281,
+     "endSec": 17.921
     },
     {
      "text": "right after a long drive in our car.",
-     "startSec": 15.868,
-     "endSec": 17.548
+     "startSec": 18.221,
+     "endSec": 19.901
     }
    ],
    "words": [
     {
      "text": "Sure.",
-     "startSec": 13.928,
-     "endSec": 14.188
+     "startSec": 16.281,
+     "endSec": 16.541
     },
     {
      "text": "It",
-     "startSec": 14.508,
-     "endSec": 14.628
+     "startSec": 16.861,
+     "endSec": 16.981
     },
     {
      "text": "started",
-     "startSec": 14.628,
-     "endSec": 14.888
+     "startSec": 16.981,
+     "endSec": 17.241
     },
     {
      "text": "on",
-     "startSec": 14.888,
-     "endSec": 15.188
+     "startSec": 17.241,
+     "endSec": 17.541
     },
     {
      "text": "Monday,",
-     "startSec": 15.188,
-     "endSec": 15.568
+     "startSec": 17.541,
+     "endSec": 17.921
     },
     {
      "text": "right",
-     "startSec": 15.868,
-     "endSec": 16.028
+     "startSec": 18.221,
+     "endSec": 18.381
     },
     {
      "text": "after",
-     "startSec": 16.028,
-     "endSec": 16.328
+     "startSec": 18.381,
+     "endSec": 18.681
     },
     {
      "text": "a",
-     "startSec": 16.328,
-     "endSec": 16.448
+     "startSec": 18.681,
+     "endSec": 18.801
     },
     {
      "text": "long",
-     "startSec": 16.448,
-     "endSec": 16.708
+     "startSec": 18.801,
+     "endSec": 19.061
     },
     {
      "text": "drive",
-     "startSec": 16.708,
-     "endSec": 17.008
+     "startSec": 19.061,
+     "endSec": 19.361
     },
     {
      "text": "in",
-     "startSec": 17.008,
-     "endSec": 17.208
+     "startSec": 19.361,
+     "endSec": 19.561
     },
     {
      "text": "our",
-     "startSec": 17.208,
-     "endSec": 17.328
+     "startSec": 19.561,
+     "endSec": 19.681
     },
     {
      "text": "car.",
-     "startSec": 17.328,
-     "endSec": 17.548
+     "startSec": 19.681,
+     "endSec": 19.901
     }
    ],
    "linking": [
@@ -437,102 +487,102 @@
   {
    "index": 4,
    "speaker": "female",
-   "startSec": 18.995,
-   "endSec": 23.986,
+   "startSec": 21.348,
+   "endSec": 26.339,
    "text": "Well, her heart sounds fine, and that bump on her leg is not a problem.",
    "translationJa": "そうですね、心臓の音は問題ありませんし、脚のこぶも心配いりません。",
    "chunks": [
     {
      "text": "Well, her heart sounds fine,",
-     "startSec": 18.995,
-     "endSec": 20.755
+     "startSec": 21.348,
+     "endSec": 23.108
     },
     {
      "text": "and that bump on her leg",
-     "startSec": 21.055,
-     "endSec": 22.195
+     "startSec": 23.408,
+     "endSec": 24.548
     },
     {
      "text": "is not a problem.",
-     "startSec": 22.195,
-     "endSec": 23.055
+     "startSec": 24.548,
+     "endSec": 25.408
     }
    ],
    "words": [
     {
      "text": "Well,",
-     "startSec": 18.995,
-     "endSec": 19.275
+     "startSec": 21.348,
+     "endSec": 21.628
     },
     {
      "text": "her",
-     "startSec": 19.615,
-     "endSec": 19.735
+     "startSec": 21.968,
+     "endSec": 22.088
     },
     {
      "text": "heart",
-     "startSec": 19.735,
-     "endSec": 19.955
+     "startSec": 22.088,
+     "endSec": 22.308
     },
     {
      "text": "sounds",
-     "startSec": 19.955,
-     "endSec": 20.295
+     "startSec": 22.308,
+     "endSec": 22.648
     },
     {
      "text": "fine,",
-     "startSec": 20.295,
-     "endSec": 20.755
+     "startSec": 22.648,
+     "endSec": 23.108
     },
     {
      "text": "and",
-     "startSec": 21.055,
-     "endSec": 21.215
+     "startSec": 23.408,
+     "endSec": 23.568
     },
     {
      "text": "that",
-     "startSec": 21.215,
-     "endSec": 21.355
+     "startSec": 23.568,
+     "endSec": 23.708
     },
     {
      "text": "bump",
-     "startSec": 21.355,
-     "endSec": 21.615
+     "startSec": 23.708,
+     "endSec": 23.968
     },
     {
      "text": "on",
-     "startSec": 21.615,
-     "endSec": 21.835
+     "startSec": 23.968,
+     "endSec": 24.188
     },
     {
      "text": "her",
-     "startSec": 21.835,
-     "endSec": 21.975
+     "startSec": 24.188,
+     "endSec": 24.328
     },
     {
      "text": "leg",
-     "startSec": 21.975,
-     "endSec": 22.195
+     "startSec": 24.328,
+     "endSec": 24.548
     },
     {
      "text": "is",
-     "startSec": 22.195,
-     "endSec": 22.375
+     "startSec": 24.548,
+     "endSec": 24.728
     },
     {
      "text": "not",
-     "startSec": 22.375,
-     "endSec": 22.575
+     "startSec": 24.728,
+     "endSec": 24.928
     },
     {
      "text": "a",
-     "startSec": 22.575,
-     "endSec": 22.735
+     "startSec": 24.928,
+     "endSec": 25.088
     },
     {
      "text": "problem.",
-     "startSec": 22.735,
-     "endSec": 23.055
+     "startSec": 25.088,
+     "endSec": 25.408
     }
    ],
    "linking": [
@@ -553,77 +603,77 @@
   {
    "index": 5,
    "speaker": "male",
-   "startSec": 24.486,
-   "endSec": 27.602,
+   "startSec": 26.839,
+   "endSec": 29.955,
    "text": "That's a relief. Could it be stress from the long drive?",
    "translationJa": "それを聞いて安心しました。長いドライブのストレスでしょうか?",
    "chunks": [
     {
      "text": "That's a relief.",
-     "startSec": 24.486,
-     "endSec": 25.146
+     "startSec": 26.839,
+     "endSec": 27.499
     },
     {
      "text": "Could it be stress from the long drive?",
-     "startSec": 25.146,
-     "endSec": 27.066
+     "startSec": 27.499,
+     "endSec": 29.419
     }
    ],
    "words": [
     {
      "text": "That's",
-     "startSec": 24.486,
-     "endSec": 24.726
+     "startSec": 26.839,
+     "endSec": 27.079
     },
     {
      "text": "a",
-     "startSec": 24.726,
-     "endSec": 24.786
+     "startSec": 27.079,
+     "endSec": 27.139
     },
     {
      "text": "relief.",
-     "startSec": 24.786,
-     "endSec": 25.146
+     "startSec": 27.139,
+     "endSec": 27.499
     },
     {
      "text": "Could",
-     "startSec": 25.146,
-     "endSec": 25.706
+     "startSec": 27.499,
+     "endSec": 28.059
     },
     {
      "text": "it",
-     "startSec": 25.706,
-     "endSec": 25.806
+     "startSec": 28.059,
+     "endSec": 28.159
     },
     {
      "text": "be",
-     "startSec": 25.806,
-     "endSec": 25.926
+     "startSec": 28.159,
+     "endSec": 28.279
     },
     {
      "text": "stress",
-     "startSec": 25.926,
-     "endSec": 26.206
+     "startSec": 28.279,
+     "endSec": 28.559
     },
     {
      "text": "from",
-     "startSec": 26.206,
-     "endSec": 26.486
+     "startSec": 28.559,
+     "endSec": 28.839
     },
     {
      "text": "the",
-     "startSec": 26.486,
-     "endSec": 26.586
+     "startSec": 28.839,
+     "endSec": 28.939
     },
     {
      "text": "long",
-     "startSec": 26.586,
-     "endSec": 26.786
+     "startSec": 28.939,
+     "endSec": 29.139
     },
     {
      "text": "drive?",
-     "startSec": 26.786,
-     "endSec": 27.066
+     "startSec": 29.139,
+     "endSec": 29.419
     }
    ],
    "linking": [
@@ -644,72 +694,72 @@
   {
    "index": 6,
    "speaker": "female",
-   "startSec": 28.102,
-   "endSec": 32.406,
+   "startSec": 30.455,
+   "endSec": 34.759,
    "text": "Yes, I think so. Cats often get upset in cars.",
    "translationJa": "はい、そうだと思います。猫は車に乗ると不安になりやすいんです。",
    "chunks": [
     {
      "text": "Yes, I think so.",
-     "startSec": 28.102,
-     "endSec": 29.582
+     "startSec": 30.455,
+     "endSec": 31.935
     },
     {
      "text": "Cats often get upset in cars.",
-     "startSec": 30.022,
-     "endSec": 31.742
+     "startSec": 32.375,
+     "endSec": 34.095
     }
    ],
    "words": [
     {
      "text": "Yes,",
-     "startSec": 28.102,
-     "endSec": 28.362
+     "startSec": 30.455,
+     "endSec": 30.715
     },
     {
      "text": "I",
-     "startSec": 28.762,
-     "endSec": 28.922
+     "startSec": 31.115,
+     "endSec": 31.275
     },
     {
      "text": "think",
-     "startSec": 28.922,
-     "endSec": 29.162
+     "startSec": 31.275,
+     "endSec": 31.515
     },
     {
      "text": "so.",
-     "startSec": 29.162,
-     "endSec": 29.582
+     "startSec": 31.515,
+     "endSec": 31.935
     },
     {
      "text": "Cats",
-     "startSec": 30.022,
-     "endSec": 30.222
+     "startSec": 32.375,
+     "endSec": 32.575
     },
     {
      "text": "often",
-     "startSec": 30.222,
-     "endSec": 30.562
+     "startSec": 32.575,
+     "endSec": 32.915
     },
     {
      "text": "get",
-     "startSec": 30.562,
-     "endSec": 30.862
+     "startSec": 32.915,
+     "endSec": 33.215
     },
     {
      "text": "upset",
-     "startSec": 30.862,
-     "endSec": 31.042
+     "startSec": 33.215,
+     "endSec": 33.395
     },
     {
      "text": "in",
-     "startSec": 31.042,
-     "endSec": 31.482
+     "startSec": 33.395,
+     "endSec": 33.835
     },
     {
      "text": "cars.",
-     "startSec": 31.482,
-     "endSec": 31.742
+     "startSec": 33.835,
+     "endSec": 34.095
     }
    ],
    "linking": [
@@ -730,82 +780,82 @@
   {
    "index": 7,
    "speaker": "male",
-   "startSec": 32.906,
-   "endSec": 35.574,
+   "startSec": 35.259,
+   "endSec": 37.927,
    "text": "I see. What can I do to help her eat again?",
    "translationJa": "そうなんですね。また食べるようにするには、どうしたらいいですか?",
    "chunks": [
     {
      "text": "I see.",
-     "startSec": 32.906,
-     "endSec": 33.226
+     "startSec": 35.259,
+     "endSec": 35.579
     },
     {
      "text": "What can I do",
-     "startSec": 33.666,
-     "endSec": 34.186
+     "startSec": 36.019,
+     "endSec": 36.539
     },
     {
      "text": "to help her eat again?",
-     "startSec": 34.186,
-     "endSec": 35.026
+     "startSec": 36.539,
+     "endSec": 37.379
     }
    ],
    "words": [
     {
      "text": "I",
-     "startSec": 32.906,
-     "endSec": 32.986
+     "startSec": 35.259,
+     "endSec": 35.339
     },
     {
      "text": "see.",
-     "startSec": 32.986,
-     "endSec": 33.226
+     "startSec": 35.339,
+     "endSec": 35.579
     },
     {
      "text": "What",
-     "startSec": 33.666,
-     "endSec": 33.786
+     "startSec": 36.019,
+     "endSec": 36.139
     },
     {
      "text": "can",
-     "startSec": 33.786,
-     "endSec": 33.926
+     "startSec": 36.139,
+     "endSec": 36.279
     },
     {
      "text": "I",
-     "startSec": 33.926,
-     "endSec": 34.026
+     "startSec": 36.279,
+     "endSec": 36.379
     },
     {
      "text": "do",
-     "startSec": 34.026,
-     "endSec": 34.186
+     "startSec": 36.379,
+     "endSec": 36.539
     },
     {
      "text": "to",
-     "startSec": 34.186,
-     "endSec": 34.326
+     "startSec": 36.539,
+     "endSec": 36.679
     },
     {
      "text": "help",
-     "startSec": 34.326,
-     "endSec": 34.486
+     "startSec": 36.679,
+     "endSec": 36.839
     },
     {
      "text": "her",
-     "startSec": 34.486,
-     "endSec": 34.606
+     "startSec": 36.839,
+     "endSec": 36.959
     },
     {
      "text": "eat",
-     "startSec": 34.606,
-     "endSec": 34.786
+     "startSec": 36.959,
+     "endSec": 37.139
     },
     {
      "text": "again?",
-     "startSec": 34.786,
-     "endSec": 35.026
+     "startSec": 37.139,
+     "endSec": 37.379
     }
    ],
    "linking": [
@@ -826,87 +876,87 @@
   {
    "index": 8,
    "speaker": "female",
-   "startSec": 36.074,
-   "endSec": 40.206,
+   "startSec": 38.427,
+   "endSec": 42.558,
    "text": "Try one bowl of wet food, and put it in a quiet place.",
    "translationJa": "ウェットフードを 1 皿用意して、静かな場所に置いてあげてください。",
    "chunks": [
     {
      "text": "Try one bowl of wet food,",
-     "startSec": 36.074,
-     "endSec": 37.494
+     "startSec": 38.427,
+     "endSec": 39.847
     },
     {
      "text": "and put it in a quiet place.",
-     "startSec": 37.794,
-     "endSec": 39.174
+     "startSec": 40.147,
+     "endSec": 41.527
     }
    ],
    "words": [
     {
      "text": "Try",
-     "startSec": 36.074,
-     "endSec": 36.274
+     "startSec": 38.427,
+     "endSec": 38.627
     },
     {
      "text": "one",
-     "startSec": 36.274,
-     "endSec": 36.534
+     "startSec": 38.627,
+     "endSec": 38.887
     },
     {
      "text": "bowl",
-     "startSec": 36.534,
-     "endSec": 36.774
+     "startSec": 38.887,
+     "endSec": 39.127
     },
     {
      "text": "of",
-     "startSec": 36.774,
-     "endSec": 36.974
+     "startSec": 39.127,
+     "endSec": 39.327
     },
     {
      "text": "wet",
-     "startSec": 36.974,
-     "endSec": 37.134
+     "startSec": 39.327,
+     "endSec": 39.487
     },
     {
      "text": "food,",
-     "startSec": 37.134,
-     "endSec": 37.494
+     "startSec": 39.487,
+     "endSec": 39.847
     },
     {
      "text": "and",
-     "startSec": 37.794,
-     "endSec": 37.954
+     "startSec": 40.147,
+     "endSec": 40.307
     },
     {
      "text": "put",
-     "startSec": 37.954,
-     "endSec": 38.134
+     "startSec": 40.307,
+     "endSec": 40.487
     },
     {
      "text": "it",
-     "startSec": 38.134,
-     "endSec": 38.274
+     "startSec": 40.487,
+     "endSec": 40.627
     },
     {
      "text": "in",
-     "startSec": 38.274,
-     "endSec": 38.414
+     "startSec": 40.627,
+     "endSec": 40.767
     },
     {
      "text": "a",
-     "startSec": 38.414,
-     "endSec": 38.494
+     "startSec": 40.767,
+     "endSec": 40.847
     },
     {
      "text": "quiet",
-     "startSec": 38.494,
-     "endSec": 38.814
+     "startSec": 40.847,
+     "endSec": 41.167
     },
     {
      "text": "place.",
-     "startSec": 38.814,
-     "endSec": 39.174
+     "startSec": 41.167,
+     "endSec": 41.527
     }
    ],
    "linking": [
@@ -927,57 +977,57 @@
   {
    "index": 9,
    "speaker": "male",
-   "startSec": 40.706,
-   "endSec": 42.891,
+   "startSec": 43.058,
+   "endSec": 45.244,
    "text": "Okay. When can I bring her back?",
    "translationJa": "わかりました。いつまた連れてくればいいですか?",
    "chunks": [
     {
      "text": "Okay.",
-     "startSec": 40.706,
-     "endSec": 40.946
+     "startSec": 43.058,
+     "endSec": 43.298
     },
     {
      "text": "When can I bring her back?",
-     "startSec": 41.326,
-     "endSec": 42.366
+     "startSec": 43.678,
+     "endSec": 44.718
     }
    ],
    "words": [
     {
      "text": "Okay.",
-     "startSec": 40.706,
-     "endSec": 40.946
+     "startSec": 43.058,
+     "endSec": 43.298
     },
     {
      "text": "When",
-     "startSec": 41.326,
-     "endSec": 41.506
+     "startSec": 43.678,
+     "endSec": 43.858
     },
     {
      "text": "can",
-     "startSec": 41.506,
-     "endSec": 41.666
+     "startSec": 43.858,
+     "endSec": 44.018
     },
     {
      "text": "I",
-     "startSec": 41.666,
-     "endSec": 41.786
+     "startSec": 44.018,
+     "endSec": 44.138
     },
     {
      "text": "bring",
-     "startSec": 41.786,
-     "endSec": 41.946
+     "startSec": 44.138,
+     "endSec": 44.298
     },
     {
      "text": "her",
-     "startSec": 41.946,
-     "endSec": 42.106
+     "startSec": 44.298,
+     "endSec": 44.458
     },
     {
      "text": "back?",
-     "startSec": 42.106,
-     "endSec": 42.366
+     "startSec": 44.458,
+     "endSec": 44.718
     }
    ],
    "linking": [
@@ -998,107 +1048,107 @@
   {
    "index": 10,
    "speaker": "female",
-   "startSec": 43.391,
-   "endSec": 48.355,
+   "startSec": 45.744,
+   "endSec": 50.708,
    "text": "If she still won't eat, you can bring her in on Friday. She should be fine.",
    "translationJa": "それでも食べなければ、金曜日に連れてきてください。きっと大丈夫ですよ。",
    "chunks": [
     {
      "text": "If she still won't eat,",
-     "startSec": 43.391,
-     "endSec": 44.471
+     "startSec": 45.744,
+     "endSec": 46.824
     },
     {
      "text": "you can bring her in on Friday.",
-     "startSec": 44.791,
-     "endSec": 46.031
+     "startSec": 47.144,
+     "endSec": 48.384
     },
     {
      "text": "She should be fine.",
-     "startSec": 46.811,
-     "endSec": 47.911
+     "startSec": 49.164,
+     "endSec": 50.264
     }
    ],
    "words": [
     {
      "text": "If",
-     "startSec": 43.391,
-     "endSec": 43.511
+     "startSec": 45.744,
+     "endSec": 45.864
     },
     {
      "text": "she",
-     "startSec": 43.511,
-     "endSec": 43.671
+     "startSec": 45.864,
+     "endSec": 46.024
     },
     {
      "text": "still",
-     "startSec": 43.671,
-     "endSec": 43.951
+     "startSec": 46.024,
+     "endSec": 46.304
     },
     {
      "text": "won't",
-     "startSec": 43.951,
-     "endSec": 44.291
+     "startSec": 46.304,
+     "endSec": 46.644
     },
     {
      "text": "eat,",
-     "startSec": 44.291,
-     "endSec": 44.471
+     "startSec": 46.644,
+     "endSec": 46.824
     },
     {
      "text": "you",
-     "startSec": 44.791,
-     "endSec": 44.911
+     "startSec": 47.144,
+     "endSec": 47.264
     },
     {
      "text": "can",
-     "startSec": 44.911,
-     "endSec": 45.051
+     "startSec": 47.264,
+     "endSec": 47.404
     },
     {
      "text": "bring",
-     "startSec": 45.051,
-     "endSec": 45.211
+     "startSec": 47.404,
+     "endSec": 47.564
     },
     {
      "text": "her",
-     "startSec": 45.211,
-     "endSec": 45.411
+     "startSec": 47.564,
+     "endSec": 47.764
     },
     {
      "text": "in",
-     "startSec": 45.411,
-     "endSec": 45.591
+     "startSec": 47.764,
+     "endSec": 47.944
     },
     {
      "text": "on",
-     "startSec": 45.591,
-     "endSec": 45.731
+     "startSec": 47.944,
+     "endSec": 48.084
     },
     {
      "text": "Friday.",
-     "startSec": 45.731,
-     "endSec": 46.031
+     "startSec": 48.084,
+     "endSec": 48.384
     },
     {
      "text": "She",
-     "startSec": 46.811,
-     "endSec": 47.211
+     "startSec": 49.164,
+     "endSec": 49.564
     },
     {
      "text": "should",
-     "startSec": 47.211,
-     "endSec": 47.451
+     "startSec": 49.564,
+     "endSec": 49.804
     },
     {
      "text": "be",
-     "startSec": 47.451,
-     "endSec": 47.611
+     "startSec": 49.804,
+     "endSec": 49.964
     },
     {
      "text": "fine.",
-     "startSec": 47.611,
-     "endSec": 47.911
+     "startSec": 49.964,
+     "endSec": 50.264
     }
    ],
    "linking": [
@@ -1119,67 +1169,67 @@
   {
    "index": 11,
    "speaker": "male",
-   "startSec": 48.855,
-   "endSec": 51.26,
+   "startSec": 51.208,
+   "endSec": 53.613,
    "text": "Thank you. I'll keep her in my room tonight.",
    "translationJa": "ありがとうございます。今夜は私の部屋で休ませます。",
    "chunks": [
     {
      "text": "Thank you.",
-     "startSec": 48.855,
-     "endSec": 49.235
+     "startSec": 51.208,
+     "endSec": 51.588
     },
     {
      "text": "I'll keep her in my room tonight.",
-     "startSec": 49.515,
-     "endSec": 50.655
+     "startSec": 51.868,
+     "endSec": 53.008
     }
    ],
    "words": [
     {
      "text": "Thank",
-     "startSec": 48.855,
-     "endSec": 48.995
+     "startSec": 51.208,
+     "endSec": 51.348
     },
     {
      "text": "you.",
-     "startSec": 48.995,
-     "endSec": 49.235
+     "startSec": 51.348,
+     "endSec": 51.588
     },
     {
      "text": "I'll",
-     "startSec": 49.515,
-     "endSec": 49.655
+     "startSec": 51.868,
+     "endSec": 52.008
     },
     {
      "text": "keep",
-     "startSec": 49.655,
-     "endSec": 49.835
+     "startSec": 52.008,
+     "endSec": 52.188
     },
     {
      "text": "her",
-     "startSec": 49.835,
-     "endSec": 49.975
+     "startSec": 52.188,
+     "endSec": 52.328
     },
     {
      "text": "in",
-     "startSec": 49.975,
-     "endSec": 50.095
+     "startSec": 52.328,
+     "endSec": 52.448
     },
     {
      "text": "my",
-     "startSec": 50.095,
-     "endSec": 50.195
+     "startSec": 52.448,
+     "endSec": 52.548
     },
     {
      "text": "room",
-     "startSec": 50.195,
-     "endSec": 50.395
+     "startSec": 52.548,
+     "endSec": 52.748
     },
     {
      "text": "tonight.",
-     "startSec": 50.395,
-     "endSec": 50.655
+     "startSec": 52.748,
+     "endSec": 53.008
     }
    ],
    "linking": [
