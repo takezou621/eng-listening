@@ -1,0 +1,127 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "signing-up-for-swimming-lessons",
+ "lines": {
+  "L01_male.wav": {
+   "index": 1,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Hi there. Did you call earlier about our swimming lessons for kids?",
+   "chars": 67,
+   "durationSec": 3.628,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_female.wav": {
+   "index": 2,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Yes, that was me. My son turns seven this year, and he can't swim yet.",
+   "chars": 70,
+   "durationSec": 5.637,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_male.wav": {
+   "index": 3,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "No problem. Would you like a group class or private lessons?",
+   "chars": 60,
+   "durationSec": 3.518,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_female.wav": {
+   "index": 4,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "A group class, please. Could you tell me when the classes are?",
+   "chars": 62,
+   "durationSec": 4.051,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_male.wav": {
+   "index": 5,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "We have classes on Saturdays and Wednesdays. Which day would your son like?",
+   "chars": 75,
+   "durationSec": 4.342,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_female.wav": {
+   "index": 6,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Saturday is better. Last year, he took a few lessons at another pool.",
+   "chars": 69,
+   "durationSec": 4.614,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_male.wav": {
+   "index": 7,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "OK. Is your son comfortable with water on his face?",
+   "chars": 51,
+   "durationSec": 3.393,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_female.wav": {
+   "index": 8,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Mostly, yes, but he doesn't like water in his eyes.",
+   "chars": 51,
+   "durationSec": 4.048,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_male.wav": {
+   "index": 9,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Then goggles will help. I also need you to fill out this form.",
+   "chars": 62,
+   "durationSec": 3.599,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_female.wav": {
+   "index": 10,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Sure. I heard you offer a free trial class. Is that right?",
+   "chars": 58,
+   "durationSec": 4.2,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_male.wav": {
+   "index": 11,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Yes, that's right. We'll meet you and your son here on Saturday at ten.",
+   "chars": 71,
+   "durationSec": 4.016,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L12_female.wav": {
+   "index": 12,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Perfect. I'll let you know if anything changes. Thanks!",
+   "chars": 55,
+   "durationSec": 4.038,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 58,
+  "lessonRequests": 1,
+  "monthChars": 75715,
+  "monthRequests": 1003,
+  "monthlyStopChars": 900000
+ }
+}

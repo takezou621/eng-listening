@@ -1,0 +1,1424 @@
+{
+ "id": "working-from-home",
+ "title": "Working from Home",
+ "titleJa": "在宅勤務を始めて",
+ "type": "monologue",
+ "level": "intermediate",
+ "category": "remote-work",
+ "audio": "audio.m4a",
+ "durationSec": 66.312,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-18T06:37:49Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 4.795,
+   "text": "Last year, my company told us we could work from home three days a week.",
+   "translationJa": "去年、会社から週 3 日は在宅勤務をしてよいと言われました。",
+   "chunks": [
+    {
+     "text": "Last year,",
+     "startSec": 0.0,
+     "endSec": 0.6
+    },
+    {
+     "text": "my company told us",
+     "startSec": 0.84,
+     "endSec": 1.86
+    },
+    {
+     "text": "we could work from home three days a week.",
+     "startSec": 1.86,
+     "endSec": 3.94
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.22
+    },
+    {
+     "text": "year,",
+     "startSec": 0.22,
+     "endSec": 0.6
+    },
+    {
+     "text": "my",
+     "startSec": 0.84,
+     "endSec": 0.96
+    },
+    {
+     "text": "company",
+     "startSec": 0.96,
+     "endSec": 1.32
+    },
+    {
+     "text": "told",
+     "startSec": 1.32,
+     "endSec": 1.68
+    },
+    {
+     "text": "us",
+     "startSec": 1.68,
+     "endSec": 1.86
+    },
+    {
+     "text": "we",
+     "startSec": 1.86,
+     "endSec": 2.06
+    },
+    {
+     "text": "could",
+     "startSec": 2.06,
+     "endSec": 2.22
+    },
+    {
+     "text": "work",
+     "startSec": 2.22,
+     "endSec": 2.48
+    },
+    {
+     "text": "from",
+     "startSec": 2.48,
+     "endSec": 2.72
+    },
+    {
+     "text": "home",
+     "startSec": 2.72,
+     "endSec": 2.98
+    },
+    {
+     "text": "three",
+     "startSec": 2.98,
+     "endSec": 3.32
+    },
+    {
+     "text": "days",
+     "startSec": 3.32,
+     "endSec": 3.56
+    },
+    {
+     "text": "a",
+     "startSec": 3.56,
+     "endSec": 3.74
+    },
+    {
+     "text": "week.",
+     "startSec": 3.74,
+     "endSec": 3.94
+    }
+   ],
+   "linking": [
+    {
+     "span": "Last year,",
+     "type": "palatalization",
+     "ipa": "/læʃ jɪr/",
+     "noteJa": "Last の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ラスト イヤー」ではなく「ラッシュ イヤー」のように聞こえます。"
+    },
+    {
+     "span": "told us",
+     "type": "linking",
+     "ipa": "/toʊld‿ʌs/",
+     "noteJa": "told の語尾の /d/ が次の us の母音につながって、「トールド アス」ではなく「トールダス」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 5.295,
+   "endSec": 10.021,
+   "text": "My friends asked me, \"Won't you get lonely at home?\" but I just laughed.",
+   "translationJa": "友人には「家にいたら寂しくならない?」と聞かれましたが、私は笑って流しました。",
+   "chunks": [
+    {
+     "text": "My friends asked me,",
+     "startSec": 5.295,
+     "endSec": 6.375
+    },
+    {
+     "text": "\"Won't you get lonely at home?\"",
+     "startSec": 6.575,
+     "endSec": 7.975
+    },
+    {
+     "text": "but I just laughed.",
+     "startSec": 8.275,
+     "endSec": 9.075
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 5.295,
+     "endSec": 5.395
+    },
+    {
+     "text": "friends",
+     "startSec": 5.395,
+     "endSec": 5.735
+    },
+    {
+     "text": "asked",
+     "startSec": 5.735,
+     "endSec": 6.035
+    },
+    {
+     "text": "me,",
+     "startSec": 6.035,
+     "endSec": 6.375
+    },
+    {
+     "text": "\"Won't",
+     "startSec": 6.575,
+     "endSec": 6.855
+    },
+    {
+     "text": "you",
+     "startSec": 6.855,
+     "endSec": 6.955
+    },
+    {
+     "text": "get",
+     "startSec": 6.955,
+     "endSec": 7.115
+    },
+    {
+     "text": "lonely",
+     "startSec": 7.115,
+     "endSec": 7.355
+    },
+    {
+     "text": "at",
+     "startSec": 7.355,
+     "endSec": 7.715
+    },
+    {
+     "text": "home?\"",
+     "startSec": 7.715,
+     "endSec": 7.975
+    },
+    {
+     "text": "but",
+     "startSec": 8.275,
+     "endSec": 8.375
+    },
+    {
+     "text": "I",
+     "startSec": 8.375,
+     "endSec": 8.475
+    },
+    {
+     "text": "just",
+     "startSec": 8.475,
+     "endSec": 8.695
+    },
+    {
+     "text": "laughed.",
+     "startSec": 8.695,
+     "endSec": 9.075
+    }
+   ],
+   "linking": [
+    {
+     "span": "\"Won't you",
+     "type": "palatalization",
+     "ipa": "/ˈwoʊntʃu/",
+     "noteJa": "Won't の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「ウォント ユー」ではなく「ウォンチュー」のように聞こえます。"
+    },
+    {
+     "span": "just laughed.",
+     "type": "elision",
+     "ipa": "/dʒʌs læft/",
+     "noteJa": "just の語尾の /t/ が次の子音 /l/ の前で落ちて、「ジャスト ラフト」ではなく「ジャス ラフト」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 10.521,
+   "endSec": 15.089,
+   "text": "For the first week, I loved it. I could start work right after breakfast.",
+   "translationJa": "最初の 1 週間は最高でした。朝ごはんのすぐ後に仕事を始められたからです。",
+   "chunks": [
+    {
+     "text": "For the first week, I loved it.",
+     "startSec": 10.521,
+     "endSec": 12.241
+    },
+    {
+     "text": "I could start work right after breakfast.",
+     "startSec": 12.581,
+     "endSec": 14.361
+    }
+   ],
+   "words": [
+    {
+     "text": "For",
+     "startSec": 10.521,
+     "endSec": 10.621
+    },
+    {
+     "text": "the",
+     "startSec": 10.621,
+     "endSec": 10.741
+    },
+    {
+     "text": "first",
+     "startSec": 10.741,
+     "endSec": 11.001
+    },
+    {
+     "text": "week,",
+     "startSec": 11.001,
+     "endSec": 11.341
+    },
+    {
+     "text": "I",
+     "startSec": 11.641,
+     "endSec": 11.721
+    },
+    {
+     "text": "loved",
+     "startSec": 11.721,
+     "endSec": 11.961
+    },
+    {
+     "text": "it.",
+     "startSec": 11.961,
+     "endSec": 12.241
+    },
+    {
+     "text": "I",
+     "startSec": 12.581,
+     "endSec": 12.721
+    },
+    {
+     "text": "could",
+     "startSec": 12.721,
+     "endSec": 12.881
+    },
+    {
+     "text": "start",
+     "startSec": 12.881,
+     "endSec": 13.121
+    },
+    {
+     "text": "work",
+     "startSec": 13.121,
+     "endSec": 13.421
+    },
+    {
+     "text": "right",
+     "startSec": 13.421,
+     "endSec": 13.721
+    },
+    {
+     "text": "after",
+     "startSec": 13.721,
+     "endSec": 14.001
+    },
+    {
+     "text": "breakfast.",
+     "startSec": 14.001,
+     "endSec": 14.361
+    }
+   ],
+   "linking": [
+    {
+     "span": "loved it.",
+     "type": "linking",
+     "ipa": "/lʌvd‿ɪt/",
+     "noteJa": "loved の語尾の /d/ が次の it の母音につながって、「ラブド イット」ではなく「ラヴディット」のように一息で聞こえます。"
+    },
+    {
+     "span": "right after",
+     "type": "flapping",
+     "ipa": "/raɪɾ‿ˈæftər/",
+     "noteJa": "right の語尾の /t/ が母音に挟まれて日本語の「ラ」行に近い音になり、「ライト アフター」ではなく「ライラフター」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 15.589,
+   "endSec": 20.629,
+   "text": "But soon, my manager started sending me messages like, \"Did you see my email?\"",
+   "translationJa": "でもすぐに、上司から「私のメール見た?」というメッセージが届くようになりました。",
+   "chunks": [
+    {
+     "text": "But soon, my manager started sending me messages like,",
+     "startSec": 15.589,
+     "endSec": 18.529
+    },
+    {
+     "text": "\"Did you see my email?\"",
+     "startSec": 18.809,
+     "endSec": 19.689
+    }
+   ],
+   "words": [
+    {
+     "text": "But",
+     "startSec": 15.589,
+     "endSec": 15.709
+    },
+    {
+     "text": "soon,",
+     "startSec": 15.709,
+     "endSec": 16.029
+    },
+    {
+     "text": "my",
+     "startSec": 16.329,
+     "endSec": 16.449
+    },
+    {
+     "text": "manager",
+     "startSec": 16.449,
+     "endSec": 16.829
+    },
+    {
+     "text": "started",
+     "startSec": 16.829,
+     "endSec": 17.149
+    },
+    {
+     "text": "sending",
+     "startSec": 17.149,
+     "endSec": 17.529
+    },
+    {
+     "text": "me",
+     "startSec": 17.529,
+     "endSec": 17.829
+    },
+    {
+     "text": "messages",
+     "startSec": 17.829,
+     "endSec": 18.149
+    },
+    {
+     "text": "like,",
+     "startSec": 18.149,
+     "endSec": 18.529
+    },
+    {
+     "text": "\"Did",
+     "startSec": 18.809,
+     "endSec": 18.969
+    },
+    {
+     "text": "you",
+     "startSec": 18.969,
+     "endSec": 19.089
+    },
+    {
+     "text": "see",
+     "startSec": 19.089,
+     "endSec": 19.269
+    },
+    {
+     "text": "my",
+     "startSec": 19.269,
+     "endSec": 19.449
+    },
+    {
+     "text": "email?\"",
+     "startSec": 19.449,
+     "endSec": 19.689
+    }
+   ],
+   "linking": [
+    {
+     "span": "\"Did you",
+     "type": "palatalization",
+     "ipa": "/ˈdɪdʒu/",
+     "noteJa": "Did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジュー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 21.129,
+   "endSec": 25.64,
+   "text": "My mom also called every day and asked, \"Don't you miss your coworkers?\"",
+   "translationJa": "母も毎日電話してきて、「同僚に会えなくて寂しくないの?」と聞いてきました。",
+   "chunks": [
+    {
+     "text": "My mom also called every day and asked,",
+     "startSec": 21.129,
+     "endSec": 23.129
+    },
+    {
+     "text": "\"Don't you miss your coworkers?\"",
+     "startSec": 23.469,
+     "endSec": 24.629
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 21.129,
+     "endSec": 21.249
+    },
+    {
+     "text": "mom",
+     "startSec": 21.249,
+     "endSec": 21.449
+    },
+    {
+     "text": "also",
+     "startSec": 21.449,
+     "endSec": 21.809
+    },
+    {
+     "text": "called",
+     "startSec": 21.809,
+     "endSec": 22.129
+    },
+    {
+     "text": "every",
+     "startSec": 22.129,
+     "endSec": 22.449
+    },
+    {
+     "text": "day",
+     "startSec": 22.449,
+     "endSec": 22.669
+    },
+    {
+     "text": "and",
+     "startSec": 22.669,
+     "endSec": 22.829
+    },
+    {
+     "text": "asked,",
+     "startSec": 22.829,
+     "endSec": 23.129
+    },
+    {
+     "text": "\"Don't",
+     "startSec": 23.469,
+     "endSec": 23.689
+    },
+    {
+     "text": "you",
+     "startSec": 23.689,
+     "endSec": 23.769
+    },
+    {
+     "text": "miss",
+     "startSec": 23.769,
+     "endSec": 23.969
+    },
+    {
+     "text": "your",
+     "startSec": 23.969,
+     "endSec": 24.169
+    },
+    {
+     "text": "coworkers?\"",
+     "startSec": 24.169,
+     "endSec": 24.629
+    }
+   ],
+   "linking": [
+    {
+     "span": "\"Don't you",
+     "type": "palatalization",
+     "ipa": "/ˈdoʊntʃu/",
+     "noteJa": "Don't の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「ドント ユー」ではなく「ドンチュー」のように聞こえます。"
+    },
+    {
+     "span": "miss your",
+     "type": "palatalization",
+     "ipa": "/mɪʃ jər/",
+     "noteJa": "miss の語尾の /s/ が次の your の /j/ と混ざって /ʃ/ になり、「ミス ユア」ではなく「ミッシュア」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 26.14,
+   "endSec": 30.624,
+   "text": "Honestly, I did. I missed the small talk and the lunches with my team.",
+   "translationJa": "正直に言うと、寂しかったです。ちょっとした雑談や、チームとのランチが恋しくなりました。",
+   "chunks": [
+    {
+     "text": "Honestly, I did.",
+     "startSec": 26.14,
+     "endSec": 27.24
+    },
+    {
+     "text": "I missed the small talk",
+     "startSec": 27.54,
+     "endSec": 28.7
+    },
+    {
+     "text": "and the lunches with my team.",
+     "startSec": 28.7,
+     "endSec": 30.06
+    }
+   ],
+   "words": [
+    {
+     "text": "Honestly,",
+     "startSec": 26.14,
+     "endSec": 26.44
+    },
+    {
+     "text": "I",
+     "startSec": 26.86,
+     "endSec": 26.98
+    },
+    {
+     "text": "did.",
+     "startSec": 26.98,
+     "endSec": 27.24
+    },
+    {
+     "text": "I",
+     "startSec": 27.54,
+     "endSec": 27.66
+    },
+    {
+     "text": "missed",
+     "startSec": 27.66,
+     "endSec": 27.88
+    },
+    {
+     "text": "the",
+     "startSec": 27.88,
+     "endSec": 28.14
+    },
+    {
+     "text": "small",
+     "startSec": 28.14,
+     "endSec": 28.4
+    },
+    {
+     "text": "talk",
+     "startSec": 28.4,
+     "endSec": 28.7
+    },
+    {
+     "text": "and",
+     "startSec": 28.7,
+     "endSec": 28.98
+    },
+    {
+     "text": "the",
+     "startSec": 28.98,
+     "endSec": 29.1
+    },
+    {
+     "text": "lunches",
+     "startSec": 29.1,
+     "endSec": 29.44
+    },
+    {
+     "text": "with",
+     "startSec": 29.44,
+     "endSec": 29.66
+    },
+    {
+     "text": "my",
+     "startSec": 29.66,
+     "endSec": 29.82
+    },
+    {
+     "text": "team.",
+     "startSec": 29.82,
+     "endSec": 30.06
+    }
+   ],
+   "linking": [
+    {
+     "span": "missed the",
+     "type": "elision",
+     "ipa": "/mɪs ðə/",
+     "noteJa": "missed の語尾の /t/ が次の子音 /ð/ の前で落ちて、「ミスト ザ」ではなく「ミス ザ」のように聞こえます。"
+    },
+    {
+     "span": "talk and",
+     "type": "linking",
+     "ipa": "/tɔk‿ənd/",
+     "noteJa": "talk の語尾の /k/ が次の and の母音につながって、「トーク アンド」ではなく「トーカンド」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 31.124,
+   "endSec": 35.605,
+   "text": "So I asked my team, \"Would you like to have lunch together on Fridays?\"",
+   "translationJa": "そこでチームに「金曜日は一緒にランチをしませんか?」と声をかけました。",
+   "chunks": [
+    {
+     "text": "So I asked my team,",
+     "startSec": 31.124,
+     "endSec": 32.244
+    },
+    {
+     "text": "\"Would you like to have lunch together on Fridays?\"",
+     "startSec": 32.244,
+     "endSec": 34.544
+    }
+   ],
+   "words": [
+    {
+     "text": "So",
+     "startSec": 31.124,
+     "endSec": 31.264
+    },
+    {
+     "text": "I",
+     "startSec": 31.264,
+     "endSec": 31.444
+    },
+    {
+     "text": "asked",
+     "startSec": 31.444,
+     "endSec": 31.724
+    },
+    {
+     "text": "my",
+     "startSec": 31.724,
+     "endSec": 31.944
+    },
+    {
+     "text": "team,",
+     "startSec": 31.944,
+     "endSec": 32.244
+    },
+    {
+     "text": "\"Would",
+     "startSec": 32.244,
+     "endSec": 32.704
+    },
+    {
+     "text": "you",
+     "startSec": 32.704,
+     "endSec": 32.844
+    },
+    {
+     "text": "like",
+     "startSec": 32.844,
+     "endSec": 33.004
+    },
+    {
+     "text": "to",
+     "startSec": 33.004,
+     "endSec": 33.144
+    },
+    {
+     "text": "have",
+     "startSec": 33.144,
+     "endSec": 33.284
+    },
+    {
+     "text": "lunch",
+     "startSec": 33.284,
+     "endSec": 33.484
+    },
+    {
+     "text": "together",
+     "startSec": 33.484,
+     "endSec": 33.904
+    },
+    {
+     "text": "on",
+     "startSec": 33.904,
+     "endSec": 34.224
+    },
+    {
+     "text": "Fridays?\"",
+     "startSec": 34.224,
+     "endSec": 34.544
+    }
+   ],
+   "linking": [
+    {
+     "span": "asked my",
+     "type": "elision",
+     "ipa": "/æsk maɪ/",
+     "noteJa": "asked の語尾の /t/ が次の子音 /m/ の前で落ちて、「アスクト マイ」ではなく「アスク マイ」のように聞こえます。"
+    },
+    {
+     "span": "\"Would you",
+     "type": "palatalization",
+     "ipa": "/ˈwʊdʒu/",
+     "noteJa": "Would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウッジュー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 36.105,
+   "endSec": 40.0,
+   "text": "Everyone said yes, and now it's the best part of my week.",
+   "translationJa": "みんな賛成してくれて、今では 1 週間でいちばん楽しみな時間です。",
+   "chunks": [
+    {
+     "text": "Everyone said yes,",
+     "startSec": 36.105,
+     "endSec": 37.065
+    },
+    {
+     "text": "and now it's the best part of my week.",
+     "startSec": 37.385,
+     "endSec": 39.125
+    }
+   ],
+   "words": [
+    {
+     "text": "Everyone",
+     "startSec": 36.105,
+     "endSec": 36.365
+    },
+    {
+     "text": "said",
+     "startSec": 36.365,
+     "endSec": 36.725
+    },
+    {
+     "text": "yes,",
+     "startSec": 36.725,
+     "endSec": 37.065
+    },
+    {
+     "text": "and",
+     "startSec": 37.385,
+     "endSec": 37.505
+    },
+    {
+     "text": "now",
+     "startSec": 37.505,
+     "endSec": 37.725
+    },
+    {
+     "text": "it's",
+     "startSec": 37.725,
+     "endSec": 37.985
+    },
+    {
+     "text": "the",
+     "startSec": 37.985,
+     "endSec": 38.085
+    },
+    {
+     "text": "best",
+     "startSec": 38.085,
+     "endSec": 38.305
+    },
+    {
+     "text": "part",
+     "startSec": 38.305,
+     "endSec": 38.605
+    },
+    {
+     "text": "of",
+     "startSec": 38.605,
+     "endSec": 38.745
+    },
+    {
+     "text": "my",
+     "startSec": 38.745,
+     "endSec": 38.885
+    },
+    {
+     "text": "week.",
+     "startSec": 38.885,
+     "endSec": 39.125
+    }
+   ],
+   "linking": [
+    {
+     "span": "best part",
+     "type": "elision",
+     "ipa": "/bɛs pɑrt/",
+     "noteJa": "best の語尾の /t/ が次の子音 /p/ の前で落ちて、「ベスト パート」ではなく「ベスパート」のように聞こえます。"
+    },
+    {
+     "span": "part of",
+     "type": "flapping",
+     "ipa": "/pɑrɾ‿əv/",
+     "noteJa": "part の語尾の /t/ が母音に挟まれて日本語の「ラ」行に近い音になり、「パート オブ」ではなく「パーラブ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 40.5,
+   "endSec": 45.268,
+   "text": "I also bought a better chair. My back used to hurt, but not this year.",
+   "translationJa": "いい椅子も買いました。前は腰が痛かったのですが、今年は平気です。",
+   "chunks": [
+    {
+     "text": "I also bought a better chair.",
+     "startSec": 40.5,
+     "endSec": 41.94
+    },
+    {
+     "text": "My back used to hurt,",
+     "startSec": 42.48,
+     "endSec": 43.62
+    },
+    {
+     "text": "but not this year.",
+     "startSec": 43.92,
+     "endSec": 44.76
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 40.5,
+     "endSec": 40.58
+    },
+    {
+     "text": "also",
+     "startSec": 40.58,
+     "endSec": 40.9
+    },
+    {
+     "text": "bought",
+     "startSec": 40.9,
+     "endSec": 41.18
+    },
+    {
+     "text": "a",
+     "startSec": 41.18,
+     "endSec": 41.34
+    },
+    {
+     "text": "better",
+     "startSec": 41.34,
+     "endSec": 41.56
+    },
+    {
+     "text": "chair.",
+     "startSec": 41.56,
+     "endSec": 41.94
+    },
+    {
+     "text": "My",
+     "startSec": 42.48,
+     "endSec": 42.6
+    },
+    {
+     "text": "back",
+     "startSec": 42.6,
+     "endSec": 42.84
+    },
+    {
+     "text": "used",
+     "startSec": 42.84,
+     "endSec": 43.14
+    },
+    {
+     "text": "to",
+     "startSec": 43.14,
+     "endSec": 43.38
+    },
+    {
+     "text": "hurt,",
+     "startSec": 43.38,
+     "endSec": 43.62
+    },
+    {
+     "text": "but",
+     "startSec": 43.92,
+     "endSec": 44.02
+    },
+    {
+     "text": "not",
+     "startSec": 44.02,
+     "endSec": 44.22
+    },
+    {
+     "text": "this",
+     "startSec": 44.22,
+     "endSec": 44.46
+    },
+    {
+     "text": "year.",
+     "startSec": 44.46,
+     "endSec": 44.76
+    }
+   ],
+   "linking": [
+    {
+     "span": "used to",
+     "type": "reduction",
+     "ipa": "/ˈjustə/",
+     "noteJa": "used to が縮まって、「ユーズド トゥー」ではなく「ユースタ」のように聞こえます。"
+    },
+    {
+     "span": "this year.",
+     "type": "palatalization",
+     "ipa": "/ðɪʃ jɪr/",
+     "noteJa": "this の語尾の /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ディス イヤー」ではなく「ディッシュ イヤー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 45.768,
+   "endSec": 50.148,
+   "text": "My partner laughed and said, \"I told you months ago to buy a new one.\"",
+   "translationJa": "パートナーには「何か月も前に買えって言ったでしょ」と笑われました。",
+   "chunks": [
+    {
+     "text": "My partner laughed and said,",
+     "startSec": 45.768,
+     "endSec": 47.208
+    },
+    {
+     "text": "\"I told you months ago to buy a new one.\"",
+     "startSec": 47.448,
+     "endSec": 49.348
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 45.768,
+     "endSec": 45.888
+    },
+    {
+     "text": "partner",
+     "startSec": 45.888,
+     "endSec": 46.248
+    },
+    {
+     "text": "laughed",
+     "startSec": 46.248,
+     "endSec": 46.588
+    },
+    {
+     "text": "and",
+     "startSec": 46.588,
+     "endSec": 46.908
+    },
+    {
+     "text": "said,",
+     "startSec": 46.908,
+     "endSec": 47.208
+    },
+    {
+     "text": "\"I",
+     "startSec": 47.448,
+     "endSec": 47.568
+    },
+    {
+     "text": "told",
+     "startSec": 47.568,
+     "endSec": 47.768
+    },
+    {
+     "text": "you",
+     "startSec": 47.768,
+     "endSec": 47.968
+    },
+    {
+     "text": "months",
+     "startSec": 47.968,
+     "endSec": 48.128
+    },
+    {
+     "text": "ago",
+     "startSec": 48.128,
+     "endSec": 48.448
+    },
+    {
+     "text": "to",
+     "startSec": 48.448,
+     "endSec": 48.628
+    },
+    {
+     "text": "buy",
+     "startSec": 48.628,
+     "endSec": 48.788
+    },
+    {
+     "text": "a",
+     "startSec": 48.788,
+     "endSec": 48.948
+    },
+    {
+     "text": "new",
+     "startSec": 48.948,
+     "endSec": 49.088
+    },
+    {
+     "text": "one.\"",
+     "startSec": 49.088,
+     "endSec": 49.348
+    }
+   ],
+   "linking": [
+    {
+     "span": "laughed and",
+     "type": "linking",
+     "ipa": "/læft‿ənd/",
+     "noteJa": "laughed の語尾の /t/ が次の and の母音につながって、「ラフト アンド」ではなく「ラフタンド」のように一息で聞こえます。"
+    },
+    {
+     "span": "told you",
+     "type": "palatalization",
+     "ipa": "/ˈtoʊldʒə/",
+     "noteJa": "told の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「トールド ユー」ではなく「トールジャ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 50.648,
+   "endSec": 56.705,
+   "text": "When friends ask me for advice, I say, \"Set your own hours, but don't stay home all week.\"",
+   "translationJa": "友人にアドバイスを求められたら、「時間は自分で決めていいけど、1 週間ずっと家にいるのはやめたほうがいい」と答えています。",
+   "chunks": [
+    {
+     "text": "When friends ask me for advice, I say,",
+     "startSec": 50.648,
+     "endSec": 52.928
+    },
+    {
+     "text": "\"Set your own hours,",
+     "startSec": 53.328,
+     "endSec": 54.148
+    },
+    {
+     "text": "but don't stay home all week.\"",
+     "startSec": 54.468,
+     "endSec": 55.868
+    }
+   ],
+   "words": [
+    {
+     "text": "When",
+     "startSec": 50.648,
+     "endSec": 50.768
+    },
+    {
+     "text": "friends",
+     "startSec": 50.768,
+     "endSec": 51.128
+    },
+    {
+     "text": "ask",
+     "startSec": 51.128,
+     "endSec": 51.368
+    },
+    {
+     "text": "me",
+     "startSec": 51.368,
+     "endSec": 51.628
+    },
+    {
+     "text": "for",
+     "startSec": 51.628,
+     "endSec": 51.788
+    },
+    {
+     "text": "advice,",
+     "startSec": 51.788,
+     "endSec": 52.208
+    },
+    {
+     "text": "I",
+     "startSec": 52.548,
+     "endSec": 52.668
+    },
+    {
+     "text": "say,",
+     "startSec": 52.668,
+     "endSec": 52.928
+    },
+    {
+     "text": "\"Set",
+     "startSec": 53.328,
+     "endSec": 53.448
+    },
+    {
+     "text": "your",
+     "startSec": 53.448,
+     "endSec": 53.628
+    },
+    {
+     "text": "own",
+     "startSec": 53.628,
+     "endSec": 53.808
+    },
+    {
+     "text": "hours,",
+     "startSec": 53.808,
+     "endSec": 54.148
+    },
+    {
+     "text": "but",
+     "startSec": 54.468,
+     "endSec": 54.628
+    },
+    {
+     "text": "don't",
+     "startSec": 54.628,
+     "endSec": 54.908
+    },
+    {
+     "text": "stay",
+     "startSec": 54.908,
+     "endSec": 55.108
+    },
+    {
+     "text": "home",
+     "startSec": 55.108,
+     "endSec": 55.348
+    },
+    {
+     "text": "all",
+     "startSec": 55.348,
+     "endSec": 55.608
+    },
+    {
+     "text": "week.\"",
+     "startSec": 55.608,
+     "endSec": 55.868
+    }
+   ],
+   "linking": [
+    {
+     "span": "\"Set your",
+     "type": "palatalization",
+     "ipa": "/ˈsɛtʃər/",
+     "noteJa": "Set の語尾の /t/ が次の your の /j/ と混ざって /tʃ/ になり、「セット ユア」ではなく「セッチャ」のように聞こえます。"
+    },
+    {
+     "span": "don't stay",
+     "type": "elision",
+     "ipa": "/doʊn steɪ/",
+     "noteJa": "don't の語尾の /t/ が次の子音 /s/ の前でほとんど聞こえなくなり、「ドント ステイ」ではなく「ドン ステイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 57.205,
+   "endSec": 61.299,
+   "text": "It took a while, but I think I've finally found the right balance.",
+   "translationJa": "時間はかかりましたが、ようやくちょうどいいバランスが見つかったと思います。",
+   "chunks": [
+    {
+     "text": "It took a while,",
+     "startSec": 57.205,
+     "endSec": 57.965
+    },
+    {
+     "text": "but I think I've finally found the right balance.",
+     "startSec": 57.965,
+     "endSec": 60.305
+    }
+   ],
+   "words": [
+    {
+     "text": "It",
+     "startSec": 57.205,
+     "endSec": 57.285
+    },
+    {
+     "text": "took",
+     "startSec": 57.285,
+     "endSec": 57.485
+    },
+    {
+     "text": "a",
+     "startSec": 57.485,
+     "endSec": 57.645
+    },
+    {
+     "text": "while,",
+     "startSec": 57.645,
+     "endSec": 57.965
+    },
+    {
+     "text": "but",
+     "startSec": 57.965,
+     "endSec": 58.305
+    },
+    {
+     "text": "I",
+     "startSec": 58.305,
+     "endSec": 58.425
+    },
+    {
+     "text": "think",
+     "startSec": 58.425,
+     "endSec": 58.645
+    },
+    {
+     "text": "I've",
+     "startSec": 58.645,
+     "endSec": 58.885
+    },
+    {
+     "text": "finally",
+     "startSec": 58.885,
+     "endSec": 59.185
+    },
+    {
+     "text": "found",
+     "startSec": 59.185,
+     "endSec": 59.545
+    },
+    {
+     "text": "the",
+     "startSec": 59.545,
+     "endSec": 59.725
+    },
+    {
+     "text": "right",
+     "startSec": 59.725,
+     "endSec": 59.885
+    },
+    {
+     "text": "balance.",
+     "startSec": 59.885,
+     "endSec": 60.305
+    }
+   ],
+   "linking": [
+    {
+     "span": "took a",
+     "type": "linking",
+     "ipa": "/tʊk‿ə/",
+     "noteJa": "took の語尾の /k/ が次の a につながって、「トゥック ア」ではなく「トゥッカ」のように一息で聞こえます。"
+    },
+    {
+     "span": "found the",
+     "type": "elision",
+     "ipa": "/faʊn ðə/",
+     "noteJa": "found の語尾の /d/ が次の子音 /ð/ の前で落ちて、「ファウンド ザ」ではなく「ファウン ザ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "speaker": "narrator",
+   "startSec": 61.799,
+   "endSec": 66.312,
+   "text": "If you start working from home next year, I hope my story helps.",
+   "translationJa": "来年から在宅勤務を始める人がいたら、私の話が役に立つとうれしいです。",
+   "chunks": [
+    {
+     "text": "If you start working from home next year,",
+     "startSec": 61.799,
+     "endSec": 63.799
+    },
+    {
+     "text": "I hope my story helps.",
+     "startSec": 64.119,
+     "endSec": 65.339
+    }
+   ],
+   "words": [
+    {
+     "text": "If",
+     "startSec": 61.799,
+     "endSec": 61.919
+    },
+    {
+     "text": "you",
+     "startSec": 61.919,
+     "endSec": 62.039
+    },
+    {
+     "text": "start",
+     "startSec": 62.039,
+     "endSec": 62.279
+    },
+    {
+     "text": "working",
+     "startSec": 62.279,
+     "endSec": 62.639
+    },
+    {
+     "text": "from",
+     "startSec": 62.639,
+     "endSec": 62.959
+    },
+    {
+     "text": "home",
+     "startSec": 62.959,
+     "endSec": 63.159
+    },
+    {
+     "text": "next",
+     "startSec": 63.159,
+     "endSec": 63.459
+    },
+    {
+     "text": "year,",
+     "startSec": 63.459,
+     "endSec": 63.799
+    },
+    {
+     "text": "I",
+     "startSec": 64.119,
+     "endSec": 64.219
+    },
+    {
+     "text": "hope",
+     "startSec": 64.219,
+     "endSec": 64.399
+    },
+    {
+     "text": "my",
+     "startSec": 64.399,
+     "endSec": 64.599
+    },
+    {
+     "text": "story",
+     "startSec": 64.599,
+     "endSec": 64.879
+    },
+    {
+     "text": "helps.",
+     "startSec": 64.879,
+     "endSec": 65.339
+    }
+   ],
+   "linking": [
+    {
+     "span": "next year,",
+     "type": "palatalization",
+     "ipa": "/nɛkʃ jɪr/",
+     "noteJa": "next の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ネクスト イヤー」ではなく「ネクシュ イヤー」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

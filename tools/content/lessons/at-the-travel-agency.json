@@ -1,0 +1,312 @@
+{
+  "id": "at-the-travel-agency",
+  "title": "At the Travel Agency",
+  "titleJa": "旅行代理店で記念旅行を相談する",
+  "type": "conversation",
+  "level": "intermediate",
+  "category": "travel-agency",
+  "speakerNames": {
+    "female": "Maya",
+    "male": "Ken"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "female",
+      "text": "Good morning. Do you already have an idea of where you want to go?",
+      "chunks": [
+        "Good morning.",
+        "Do you already have an idea",
+        "of where you want to go?"
+      ],
+      "translationJa": "おはようございます。行きたい場所はもう決まっていますか?",
+      "linking": [
+        {
+          "span": "you already",
+          "type": "intrusion",
+          "ipa": "/ju‿w‿ɔlˈrɛdi/",
+          "noteJa": "you の母音 /u/ の後ろに /w/ が挟まって already につながり、「ユー オールレディ」ではなく「ユーウォールレディ」のように聞こえます。"
+        },
+        {
+          "span": "an idea",
+          "type": "linking",
+          "ipa": "/ən‿aɪˈdiə/",
+          "noteJa": "an の語尾の /n/ が次の idea の母音につながって、「アン アイディア」ではなく「アナイディア」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "male",
+      "text": "Yes, my wife and I want to go to Italy in April for our anniversary.",
+      "chunks": [
+        "Yes, my wife and I",
+        "want to go to Italy in April",
+        "for our anniversary."
+      ],
+      "translationJa": "はい。結婚記念日のお祝いに、4 月に妻とイタリアへ行きたいんです。",
+      "linking": [
+        {
+          "span": "wife and",
+          "type": "linking",
+          "ipa": "/waɪf‿ənd/",
+          "noteJa": "wife の語尾の /f/ が次の and の母音につながって、「ワイフ アンド」ではなく「ワイファンド」のように一息で聞こえます。"
+        },
+        {
+          "span": "Italy in",
+          "type": "intrusion",
+          "ipa": "/ˈɪɾəli‿j‿ɪn/",
+          "noteJa": "Italy の語尾の母音 /i/ の後ろに /j/ が挟まって in につながり、「イタリー イン」と区切らず、「イタリーイン」のように切れ目なく聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "female",
+      "text": "How lovely. How about flying into Rome and then taking a train to Florence?",
+      "chunks": [
+        "How lovely.",
+        "How about flying into Rome",
+        "and then taking a train to Florence?"
+      ],
+      "translationJa": "すてきですね。ローマに飛行機で入って、そこから電車でフィレンツェへ行くのはいかがですか?",
+      "linking": [
+        {
+          "span": "How about",
+          "type": "intrusion",
+          "ipa": "/haʊ‿w‿əˈbaʊt/",
+          "noteJa": "How の母音 /aʊ/ の後ろに /w/ が挟まって about につながり、「ハウ アバウト」ではなく「ハウワバウト」のように聞こえます。"
+        },
+        {
+          "span": "flying into",
+          "type": "linking",
+          "ipa": "/ˈflaɪɪŋ‿ˈɪntu/",
+          "noteJa": "flying の語尾の /ŋ/ が次の into の母音につながって、「フライング イントゥ」ではなく「フライインギントゥ」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "male",
+      "text": "That sounds good. We'd also like to stay in the countryside for a few days.",
+      "chunks": [
+        "That sounds good.",
+        "We'd also like to stay in the countryside",
+        "for a few days."
+      ],
+      "translationJa": "いいですね。田舎のほうにも数日泊まりたいです。",
+      "linking": [
+        {
+          "span": "stay in",
+          "type": "intrusion",
+          "ipa": "/steɪ‿j‿ɪn/",
+          "noteJa": "stay の母音 /eɪ/ の後ろに /j/ が挟まって in につながり、「ステイ イン」ではなく「ステイィン」のように聞こえます。"
+        },
+        {
+          "span": "for a",
+          "type": "linking",
+          "ipa": "/fər‿ə/",
+          "noteJa": "for の語尾の /r/ が次の a につながって、「フォー ア」ではなく「フォラ」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "female",
+      "text": "Then you can rent a car and visit the old hill towns near Siena.",
+      "chunks": [
+        "Then you can rent a car",
+        "and visit the old hill towns",
+        "near Siena."
+      ],
+      "translationJa": "それならレンタカーを借りて、シエナ近くの古い丘の町を回れますよ。",
+      "linking": [
+        {
+          "span": "rent a",
+          "type": "linking",
+          "ipa": "/rɛnt‿ə/",
+          "noteJa": "rent の語尾の /t/ が次の a の母音につながって、「レント ア」ではなく「レンタ」のように一息で聞こえます。"
+        },
+        {
+          "span": "the old",
+          "type": "intrusion",
+          "ipa": "/ði‿j‿oʊld/",
+          "noteJa": "母音の前の the は /ði/ になり、その後ろに /j/ が挟まって old につながるため、「ザ オールド」ではなく「ディヨウルド」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "male",
+      "text": "That's a great idea. So is it easy to drive in the area?",
+      "chunks": [
+        "That's a great idea.",
+        "So is it easy",
+        "to drive in the area?"
+      ],
+      "translationJa": "いい考えですね。そのあたりは運転しやすいですか?",
+      "linking": [
+        {
+          "span": "So is",
+          "type": "intrusion",
+          "ipa": "/soʊ‿w‿ɪz/",
+          "noteJa": "So の母音 /oʊ/ の後ろに /w/ が挟まって is につながり、「ソー イズ」ではなく「ソウウィズ」のように聞こえます。"
+        },
+        {
+          "span": "the area?",
+          "type": "intrusion",
+          "ipa": "/ði‿j‿ˈɛriə/",
+          "noteJa": "母音の前の the は /ði/ になり、その後ろに /j/ が挟まって area につながるため、「ザ エリア」ではなく「ディイェリア」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "female",
+      "text": "Yes, mostly. The only tricky part is parking in the old town centers.",
+      "chunks": [
+        "Yes, mostly.",
+        "The only tricky part",
+        "is parking in the old town centers."
+      ],
+      "translationJa": "ええ、ほとんどは。難しいのは、旧市街の中心部で車を停めることくらいです。",
+      "linking": [
+        {
+          "span": "The only",
+          "type": "intrusion",
+          "ipa": "/ði‿j‿ˈoʊnli/",
+          "noteJa": "母音の前の The は /ði/ になり、その後ろに /j/ が挟まって only につながるため、「ザ オンリー」ではなく「ディヨウンリー」のように聞こえます。"
+        },
+        {
+          "span": "parking in",
+          "type": "linking",
+          "ipa": "/ˈpɑrkɪŋ‿ɪn/",
+          "noteJa": "parking の語尾の /ŋ/ が次の in の母音につながって、「パーキング イン」ではなく「パーキンギン」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "male",
+      "text": "OK. Could you also show me some hotels? We'd like to be on the coast for two or three nights.",
+      "chunks": [
+        "OK. Could you also show me some hotels?",
+        "We'd like to be on the coast",
+        "for two or three nights."
+      ],
+      "translationJa": "わかりました。ホテルもいくつか見せてもらえますか?海辺に 2、3 泊したいんです。",
+      "linking": [
+        {
+          "span": "be on",
+          "type": "intrusion",
+          "ipa": "/bi‿j‿ɑn/",
+          "noteJa": "be の母音 /i/ の後ろに /j/ が挟まって on につながり、「ビー オン」ではなく「ビーヨン」のように聞こえます。"
+        },
+        {
+          "span": "two or",
+          "type": "intrusion",
+          "ipa": "/tu‿w‿ɔr/",
+          "noteJa": "two の母音 /u/ の後ろに /w/ が挟まって or につながり、「トゥー オア」ではなく「トゥーウォア」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "female",
+      "text": "Sure. This hotel is right on the sea and every room has a balcony.",
+      "chunks": [
+        "Sure. This hotel is right on the sea",
+        "and every room has a balcony."
+      ],
+      "translationJa": "もちろんです。こちらのホテルは海のすぐそばで、全室にバルコニーがあります。",
+      "linking": [
+        {
+          "span": "right on",
+          "type": "flapping",
+          "ipa": "/raɪɾ‿ɑn/",
+          "noteJa": "right の語尾の /t/ が母音に挟まれて日本語の「ラ」行に近い音になり、「ライト オン」ではなく「ライロン」のように聞こえます。"
+        },
+        {
+          "span": "sea and",
+          "type": "intrusion",
+          "ipa": "/si‿j‿ænd/",
+          "noteJa": "sea の母音 /i/ の後ろに /j/ が挟まって and につながり、「シー アンド」ではなく「シーヤンド」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "male",
+      "text": "That's perfect. How much is it per night, and when do I need to pay?",
+      "chunks": [
+        "That's perfect.",
+        "How much is it per night,",
+        "and when do I need to pay?"
+      ],
+      "translationJa": "完璧です。1 泊いくらですか?それと、支払いはいつまでにすればいいですか?",
+      "linking": [
+        {
+          "span": "is it",
+          "type": "linking",
+          "ipa": "/ɪz‿ɪt/",
+          "noteJa": "is の語尾の /z/ が次の it の母音につながって、「イズ イット」ではなく「イズィット」のように一息で聞こえます。"
+        },
+        {
+          "span": "do I",
+          "type": "intrusion",
+          "ipa": "/du‿w‿aɪ/",
+          "noteJa": "do の母音 /u/ の後ろに /w/ が挟まって I につながり、「ドゥー アイ」ではなく「ドゥーワイ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "female",
+      "text": "It's two hundred euros a night. You pay a deposit now and the rest in March.",
+      "chunks": [
+        "It's two hundred euros a night.",
+        "You pay a deposit now",
+        "and the rest in March."
+      ],
+      "translationJa": "1 泊 200 ユーロです。今は手付金をお支払いいただき、残りは 3 月にお願いします。",
+      "linking": [
+        {
+          "span": "euros a",
+          "type": "linking",
+          "ipa": "/ˈjʊroʊz‿ə/",
+          "noteJa": "euros の語尾の /z/ が次の a につながって、「ユーロズ ア」ではなく「ユーロザ」のように一息で聞こえます。"
+        },
+        {
+          "span": "pay a",
+          "type": "intrusion",
+          "ipa": "/peɪ‿j‿ə/",
+          "noteJa": "pay の母音 /eɪ/ の後ろに /j/ が挟まって a につながり、「ペイ ア」ではなく「ペイヤ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "speaker": "male",
+      "text": "Great. Let's go ahead and book it. My wife is going to be so excited.",
+      "chunks": [
+        "Great. Let's go ahead and book it.",
+        "My wife is going to be so excited."
+      ],
+      "translationJa": "よかった。それで予約をお願いします。妻もきっと大喜びします。",
+      "linking": [
+        {
+          "span": "go ahead",
+          "type": "intrusion",
+          "ipa": "/ɡoʊ‿w‿əˈhɛd/",
+          "noteJa": "go の母音 /oʊ/ の後ろに /w/ が挟まって ahead につながり、「ゴー アヘッド」ではなく「ゴウワヘッド」のように聞こえます。"
+        },
+        {
+          "span": "book it.",
+          "type": "linking",
+          "ipa": "/bʊk‿ɪt/",
+          "noteJa": "book の語尾の /k/ が次の it の母音につながって、「ブック イット」ではなく「ブキット」のように一息で聞こえます。"
+        }
+      ]
+    }
+  ]
+}

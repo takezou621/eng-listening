@@ -1,0 +1,311 @@
+{
+  "id": "signing-up-for-swimming-lessons",
+  "title": "Signing Up for Swimming Lessons",
+  "titleJa": "子どもの水泳教室に申し込む",
+  "type": "conversation",
+  "level": "beginner",
+  "category": "swim-school",
+  "speakerNames": {
+    "female": "Anna",
+    "male": "Tom"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "male",
+      "text": "Hi there. Did you call earlier about our swimming lessons for kids?",
+      "chunks": [
+        "Hi there.",
+        "Did you call earlier",
+        "about our swimming lessons for kids?"
+      ],
+      "translationJa": "こんにちは。子ども向けの水泳教室のことで、先ほどお電話いただいた方ですか?",
+      "linking": [
+        {
+          "span": "Did you",
+          "type": "palatalization",
+          "ipa": "/ˈdɪdʒu/",
+          "noteJa": "Did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジュー」のように聞こえます。"
+        },
+        {
+          "span": "call earlier",
+          "type": "linking",
+          "ipa": "/kɔl‿ˈɝliər/",
+          "noteJa": "call の語尾の /l/ が次の earlier の母音につながって、「コール アーリアー」ではなく「コーラーリアー」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "female",
+      "text": "Yes, that was me. My son turns seven this year, and he can't swim yet.",
+      "chunks": [
+        "Yes, that was me.",
+        "My son turns seven this year,",
+        "and he can't swim yet."
+      ],
+      "translationJa": "はい、私です。息子が今年 7 歳になるんですが、まだ泳げないんです。",
+      "linking": [
+        {
+          "span": "this year,",
+          "type": "palatalization",
+          "ipa": "/ðɪʃ jɪr/",
+          "noteJa": "this の語尾の /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ディス イヤー」ではなく「ディッシュ イヤー」のように聞こえます。"
+        },
+        {
+          "span": "can't swim",
+          "type": "elision",
+          "ipa": "/kæn swɪm/",
+          "noteJa": "can't の語尾の /t/ が次の子音 /s/ の前でほとんど聞こえなくなり、「キャント スウィム」ではなく「キャン スウィム」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "male",
+      "text": "No problem. Would you like a group class or private lessons?",
+      "chunks": [
+        "No problem.",
+        "Would you like a group class",
+        "or private lessons?"
+      ],
+      "translationJa": "大丈夫ですよ。グループレッスンと個人レッスン、どちらがいいですか?",
+      "linking": [
+        {
+          "span": "Would you",
+          "type": "palatalization",
+          "ipa": "/ˈwʊdʒu/",
+          "noteJa": "Would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウッジュー」のように聞こえます。"
+        },
+        {
+          "span": "like a",
+          "type": "linking",
+          "ipa": "/laɪk‿ə/",
+          "noteJa": "like の語尾の /k/ が次の a につながって、「ライク ア」ではなく「ライカ」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "female",
+      "text": "A group class, please. Could you tell me when the classes are?",
+      "chunks": [
+        "A group class, please.",
+        "Could you tell me",
+        "when the classes are?"
+      ],
+      "translationJa": "グループレッスンでお願いします。いつクラスがあるか教えてもらえますか?",
+      "linking": [
+        {
+          "span": "Could you",
+          "type": "palatalization",
+          "ipa": "/ˈkʊdʒu/",
+          "noteJa": "Could の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「クッド ユー」ではなく「クッジュー」のように聞こえます。"
+        },
+        {
+          "span": "classes are?",
+          "type": "linking",
+          "ipa": "/ˈklæsɪz‿ɑr/",
+          "noteJa": "classes の語尾の /z/ が次の are の母音につながって、「クラシズ アー」ではなく「クラスィザー」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "male",
+      "text": "We have classes on Saturdays and Wednesdays. Which day would your son like?",
+      "chunks": [
+        "We have classes on Saturdays and Wednesdays.",
+        "Which day would your son like?"
+      ],
+      "translationJa": "土曜と水曜にクラスがあります。息子さんはどちらの曜日がいいですか?",
+      "linking": [
+        {
+          "span": "classes on",
+          "type": "linking",
+          "ipa": "/ˈklæsɪz‿ɑn/",
+          "noteJa": "classes の語尾の /z/ が次の on の母音につながって、「クラシズ オン」ではなく「クラスィゾン」のように一息で聞こえます。"
+        },
+        {
+          "span": "would your",
+          "type": "palatalization",
+          "ipa": "/wʊdʒər/",
+          "noteJa": "would の語尾の /d/ が次の your の /j/ と混ざって /dʒ/ になり、「ウッド ユア」ではなく「ウッジャ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "female",
+      "text": "Saturday is better. Last year, he took a few lessons at another pool.",
+      "chunks": [
+        "Saturday is better.",
+        "Last year,",
+        "he took a few lessons at another pool."
+      ],
+      "translationJa": "土曜がいいです。去年、別のプールで何回かレッスンを受けたことがあります。",
+      "linking": [
+        {
+          "span": "Last year,",
+          "type": "palatalization",
+          "ipa": "/læʃ jɪr/",
+          "noteJa": "Last の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ラスト イヤー」ではなく「ラッシュ イヤー」のように聞こえます。"
+        },
+        {
+          "span": "took a",
+          "type": "linking",
+          "ipa": "/tʊk‿ə/",
+          "noteJa": "took の語尾の /k/ が次の a につながって、「トゥック ア」ではなく「トゥッカ」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "male",
+      "text": "OK. Is your son comfortable with water on his face?",
+      "chunks": [
+        "OK. Is your son comfortable",
+        "with water on his face?"
+      ],
+      "translationJa": "わかりました。息子さんは顔に水がかかっても平気ですか?",
+      "linking": [
+        {
+          "span": "Is your",
+          "type": "palatalization",
+          "ipa": "/ɪʒ jər/",
+          "noteJa": "Is の語尾の /z/ が次の your の /j/ と混ざって /ʒ/ になり、「イズ ユア」ではなく「イジャ」のように聞こえます。"
+        },
+        {
+          "span": "water on",
+          "type": "flapping",
+          "ipa": "/ˈwɔɾər‿ɑn/",
+          "noteJa": "water の /t/ が母音に挟まれて日本語の「ラ」行に近い音になり、次の on にもつながって、「ウォーター オン」ではなく「ウォーラロン」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "female",
+      "text": "Mostly, yes, but he doesn't like water in his eyes.",
+      "chunks": [
+        "Mostly, yes,",
+        "but he doesn't like water in his eyes."
+      ],
+      "translationJa": "だいたい大丈夫ですが、目に水が入るのは苦手です。",
+      "linking": [
+        {
+          "span": "doesn't like",
+          "type": "elision",
+          "ipa": "/ˈdʌzən laɪk/",
+          "noteJa": "doesn't の語尾の /t/ が次の子音 /l/ の前でほとんど聞こえなくなり、「ダズント ライク」ではなく「ダズン ライク」のように聞こえます。"
+        },
+        {
+          "span": "in his",
+          "type": "weak-form",
+          "ipa": "/ɪn‿ɪz/",
+          "noteJa": "his が弱く発音されて /h/ が落ち、前の in につながって、「イン ヒズ」ではなく「イニズ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "male",
+      "text": "Then goggles will help. I also need you to fill out this form.",
+      "chunks": [
+        "Then goggles will help.",
+        "I also need you",
+        "to fill out this form."
+      ],
+      "translationJa": "それならゴーグルがあると楽ですよ。それと、この用紙に記入していただく必要があります。",
+      "linking": [
+        {
+          "span": "need you",
+          "type": "palatalization",
+          "ipa": "/ˈnidʒu/",
+          "noteJa": "need の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ニード ユー」ではなく「ニージュー」のように聞こえます。"
+        },
+        {
+          "span": "fill out",
+          "type": "linking",
+          "ipa": "/fɪl‿aʊt/",
+          "noteJa": "fill の語尾の /l/ が次の out の母音につながって、「フィル アウト」ではなく「フィラウト」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "female",
+      "text": "Sure. I heard you offer a free trial class. Is that right?",
+      "chunks": [
+        "Sure.",
+        "I heard you offer a free trial class.",
+        "Is that right?"
+      ],
+      "translationJa": "わかりました。無料の体験クラスがあると聞いたんですが、本当ですか?",
+      "linking": [
+        {
+          "span": "heard you",
+          "type": "palatalization",
+          "ipa": "/ˈhɝdʒu/",
+          "noteJa": "heard の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ハード ユー」ではなく「ハージュー」のように聞こえます。"
+        },
+        {
+          "span": "offer a",
+          "type": "linking",
+          "ipa": "/ˈɔfər‿ə/",
+          "noteJa": "offer の語尾の /r/ が次の a につながって、「オファー ア」ではなく「オファラ」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "male",
+      "text": "Yes, that's right. We'll meet you and your son here on Saturday at ten.",
+      "chunks": [
+        "Yes, that's right.",
+        "We'll meet you and your son here",
+        "on Saturday at ten."
+      ],
+      "translationJa": "はい、そのとおりです。では土曜の 10 時に、ここでお二人をお待ちしています。",
+      "linking": [
+        {
+          "span": "meet you",
+          "type": "palatalization",
+          "ipa": "/ˈmitʃu/",
+          "noteJa": "meet の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「ミート ユー」ではなく「ミーチュー」のように聞こえます。"
+        },
+        {
+          "span": "here on",
+          "type": "linking",
+          "ipa": "/hɪr‿ɑn/",
+          "noteJa": "here の語尾の /r/ が次の on の母音につながって、「ヒア オン」ではなく「ヒアロン」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "speaker": "female",
+      "text": "Perfect. I'll let you know if anything changes. Thanks!",
+      "chunks": [
+        "Perfect.",
+        "I'll let you know if anything changes.",
+        "Thanks!"
+      ],
+      "translationJa": "よかった。予定が変わったらお知らせしますね。ありがとうございます!",
+      "linking": [
+        {
+          "span": "let you",
+          "type": "palatalization",
+          "ipa": "/ˈlɛtʃu/",
+          "noteJa": "let の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「レット ユー」ではなく「レッチュー」のように聞こえます。"
+        },
+        {
+          "span": "if anything",
+          "type": "linking",
+          "ipa": "/ɪf‿ˈɛniθɪŋ/",
+          "noteJa": "if の語尾の /f/ が次の anything の母音につながって、「イフ エニシング」ではなく「イフェニシング」のように一息で聞こえます。"
+        }
+      ]
+    }
+  ]
+}

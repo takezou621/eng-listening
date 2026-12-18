@@ -1,0 +1,1240 @@
+{
+ "id": "my-new-puppy",
+ "title": "My New Puppy",
+ "titleJa": "子犬が家にやってきた",
+ "type": "monologue",
+ "level": "beginner",
+ "category": "pet",
+ "audio": "audio.m4a",
+ "durationSec": 53.161,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-18T06:37:34Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 4.599,
+   "text": "Last month, my family got a puppy from the animal shelter in our town.",
+   "translationJa": "先月、うちの家族は町の動物保護施設から子犬を迎えました。",
+   "chunks": [
+    {
+     "text": "Last month,",
+     "startSec": 0.0,
+     "endSec": 0.56
+    },
+    {
+     "text": "my family got a puppy",
+     "startSec": 0.82,
+     "endSec": 1.88
+    },
+    {
+     "text": "from the animal shelter in our town.",
+     "startSec": 1.88,
+     "endSec": 3.68
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.22
+    },
+    {
+     "text": "month,",
+     "startSec": 0.22,
+     "endSec": 0.56
+    },
+    {
+     "text": "my",
+     "startSec": 0.82,
+     "endSec": 0.92
+    },
+    {
+     "text": "family",
+     "startSec": 0.92,
+     "endSec": 1.26
+    },
+    {
+     "text": "got",
+     "startSec": 1.26,
+     "endSec": 1.5
+    },
+    {
+     "text": "a",
+     "startSec": 1.5,
+     "endSec": 1.64
+    },
+    {
+     "text": "puppy",
+     "startSec": 1.64,
+     "endSec": 1.88
+    },
+    {
+     "text": "from",
+     "startSec": 1.88,
+     "endSec": 2.2
+    },
+    {
+     "text": "the",
+     "startSec": 2.2,
+     "endSec": 2.34
+    },
+    {
+     "text": "animal",
+     "startSec": 2.34,
+     "endSec": 2.6
+    },
+    {
+     "text": "shelter",
+     "startSec": 2.6,
+     "endSec": 2.94
+    },
+    {
+     "text": "in",
+     "startSec": 2.94,
+     "endSec": 3.26
+    },
+    {
+     "text": "our",
+     "startSec": 3.26,
+     "endSec": 3.4
+    },
+    {
+     "text": "town.",
+     "startSec": 3.4,
+     "endSec": 3.68
+    }
+   ],
+   "linking": [
+    {
+     "span": "got a",
+     "type": "flapping",
+     "ipa": "/ɡɑɾ‿ə/",
+     "noteJa": "got の語尾の /t/ が母音に挟まれて日本語の「ラ」行に近い音になり、「ガット ア」ではなく「ガラ」のように聞こえます。"
+    },
+    {
+     "span": "the animal",
+     "type": "intrusion",
+     "ipa": "/ði‿j‿ˈænəməl/",
+     "noteJa": "母音の前の the は /ði/ になり、その後ろに /j/ が挟まって animal につながるため、「ザ アニマル」ではなく「ディヤニマル」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 5.099,
+   "endSec": 9.897,
+   "text": "He is a small brown dog, and we named him Leo after my grandfather.",
+   "translationJa": "茶色の小さな犬で、祖父にちなんでレオと名づけました。",
+   "chunks": [
+    {
+     "text": "He is a small brown dog,",
+     "startSec": 5.099,
+     "endSec": 6.539
+    },
+    {
+     "text": "and we named him Leo",
+     "startSec": 6.859,
+     "endSec": 7.779
+    },
+    {
+     "text": "after my grandfather.",
+     "startSec": 7.779,
+     "endSec": 8.879
+    }
+   ],
+   "words": [
+    {
+     "text": "He",
+     "startSec": 5.099,
+     "endSec": 5.219
+    },
+    {
+     "text": "is",
+     "startSec": 5.219,
+     "endSec": 5.339
+    },
+    {
+     "text": "a",
+     "startSec": 5.339,
+     "endSec": 5.459
+    },
+    {
+     "text": "small",
+     "startSec": 5.459,
+     "endSec": 5.759
+    },
+    {
+     "text": "brown",
+     "startSec": 5.759,
+     "endSec": 6.039
+    },
+    {
+     "text": "dog,",
+     "startSec": 6.039,
+     "endSec": 6.539
+    },
+    {
+     "text": "and",
+     "startSec": 6.859,
+     "endSec": 6.979
+    },
+    {
+     "text": "we",
+     "startSec": 6.979,
+     "endSec": 7.099
+    },
+    {
+     "text": "named",
+     "startSec": 7.099,
+     "endSec": 7.299
+    },
+    {
+     "text": "him",
+     "startSec": 7.299,
+     "endSec": 7.539
+    },
+    {
+     "text": "Leo",
+     "startSec": 7.539,
+     "endSec": 7.779
+    },
+    {
+     "text": "after",
+     "startSec": 7.779,
+     "endSec": 8.219
+    },
+    {
+     "text": "my",
+     "startSec": 8.219,
+     "endSec": 8.399
+    },
+    {
+     "text": "grandfather.",
+     "startSec": 8.399,
+     "endSec": 8.879
+    }
+   ],
+   "linking": [
+    {
+     "span": "He is",
+     "type": "intrusion",
+     "ipa": "/hi‿j‿ɪz/",
+     "noteJa": "He の母音 /i/ の後ろに /j/ が挟まって is につながり、「ヒー イズ」と区切らず、「ヒーイズ」のように切れ目なく聞こえます。"
+    },
+    {
+     "span": "Leo after",
+     "type": "intrusion",
+     "ipa": "/ˈlioʊ‿w‿ˈæftər/",
+     "noteJa": "Leo の語尾の母音 /oʊ/ の後ろに /w/ が挟まって after につながり、「レオ アフター」ではなく「リオウワフター」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 10.397,
+   "endSec": 14.47,
+   "text": "On the first day, he was too afraid to come out of his box.",
+   "translationJa": "初日は怖がって、箱から出てこられませんでした。",
+   "chunks": [
+    {
+     "text": "On the first day,",
+     "startSec": 10.397,
+     "endSec": 11.257
+    },
+    {
+     "text": "he was too afraid",
+     "startSec": 11.517,
+     "endSec": 12.317
+    },
+    {
+     "text": "to come out of his box.",
+     "startSec": 12.317,
+     "endSec": 13.437
+    }
+   ],
+   "words": [
+    {
+     "text": "On",
+     "startSec": 10.397,
+     "endSec": 10.517
+    },
+    {
+     "text": "the",
+     "startSec": 10.517,
+     "endSec": 10.637
+    },
+    {
+     "text": "first",
+     "startSec": 10.637,
+     "endSec": 10.897
+    },
+    {
+     "text": "day,",
+     "startSec": 10.897,
+     "endSec": 11.257
+    },
+    {
+     "text": "he",
+     "startSec": 11.517,
+     "endSec": 11.617
+    },
+    {
+     "text": "was",
+     "startSec": 11.617,
+     "endSec": 11.757
+    },
+    {
+     "text": "too",
+     "startSec": 11.757,
+     "endSec": 11.957
+    },
+    {
+     "text": "afraid",
+     "startSec": 11.957,
+     "endSec": 12.317
+    },
+    {
+     "text": "to",
+     "startSec": 12.317,
+     "endSec": 12.597
+    },
+    {
+     "text": "come",
+     "startSec": 12.597,
+     "endSec": 12.757
+    },
+    {
+     "text": "out",
+     "startSec": 12.757,
+     "endSec": 12.917
+    },
+    {
+     "text": "of",
+     "startSec": 12.917,
+     "endSec": 13.017
+    },
+    {
+     "text": "his",
+     "startSec": 13.017,
+     "endSec": 13.137
+    },
+    {
+     "text": "box.",
+     "startSec": 13.137,
+     "endSec": 13.437
+    }
+   ],
+   "linking": [
+    {
+     "span": "too afraid",
+     "type": "intrusion",
+     "ipa": "/tu‿w‿əˈfreɪd/",
+     "noteJa": "too の母音 /u/ の後ろに /w/ が挟まって afraid につながり、「トゥー アフレイド」ではなく「トゥーワフレイド」のように聞こえます。"
+    },
+    {
+     "span": "out of",
+     "type": "flapping",
+     "ipa": "/aʊɾ‿əv/",
+     "noteJa": "out の語尾の /t/ が母音に挟まれて日本語の「ラ」行に近い音になり、「アウト オブ」ではなく「アウラブ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 14.97,
+   "endSec": 18.739,
+   "text": "My daughter lay on the floor and talked to him very softly.",
+   "translationJa": "娘が床に寝そべって、とても優しく話しかけていました。",
+   "chunks": [
+    {
+     "text": "My daughter lay on the floor",
+     "startSec": 14.97,
+     "endSec": 16.19
+    },
+    {
+     "text": "and talked to him very softly.",
+     "startSec": 16.19,
+     "endSec": 17.83
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 14.97,
+     "endSec": 15.09
+    },
+    {
+     "text": "daughter",
+     "startSec": 15.09,
+     "endSec": 15.37
+    },
+    {
+     "text": "lay",
+     "startSec": 15.37,
+     "endSec": 15.65
+    },
+    {
+     "text": "on",
+     "startSec": 15.65,
+     "endSec": 15.83
+    },
+    {
+     "text": "the",
+     "startSec": 15.83,
+     "endSec": 15.95
+    },
+    {
+     "text": "floor",
+     "startSec": 15.95,
+     "endSec": 16.19
+    },
+    {
+     "text": "and",
+     "startSec": 16.19,
+     "endSec": 16.49
+    },
+    {
+     "text": "talked",
+     "startSec": 16.49,
+     "endSec": 16.67
+    },
+    {
+     "text": "to",
+     "startSec": 16.67,
+     "endSec": 16.95
+    },
+    {
+     "text": "him",
+     "startSec": 16.95,
+     "endSec": 17.07
+    },
+    {
+     "text": "very",
+     "startSec": 17.07,
+     "endSec": 17.37
+    },
+    {
+     "text": "softly.",
+     "startSec": 17.37,
+     "endSec": 17.83
+    }
+   ],
+   "linking": [
+    {
+     "span": "lay on",
+     "type": "intrusion",
+     "ipa": "/leɪ‿j‿ɑn/",
+     "noteJa": "lay の母音 /eɪ/ の後ろに /j/ が挟まって on につながり、「レイ オン」ではなく「レイヨン」のように聞こえます。"
+    },
+    {
+     "span": "talked to",
+     "type": "elision",
+     "ipa": "/tɔk tə/",
+     "noteJa": "talked の語尾の /t/ と次の to の /t/ が重なって 1 回分になり、「トークト トゥー」ではなく「トークタ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 19.239,
+   "endSec": 23.742,
+   "text": "After an hour, he slowly came out, and he even ate a little food.",
+   "translationJa": "1 時間ほどして、ゆっくり出てきて、少しごはんも食べてくれました。",
+   "chunks": [
+    {
+     "text": "After an hour,",
+     "startSec": 19.239,
+     "endSec": 19.899
+    },
+    {
+     "text": "he slowly came out,",
+     "startSec": 20.179,
+     "endSec": 21.239
+    },
+    {
+     "text": "and he even ate a little food.",
+     "startSec": 21.519,
+     "endSec": 22.839
+    }
+   ],
+   "words": [
+    {
+     "text": "After",
+     "startSec": 19.239,
+     "endSec": 19.519
+    },
+    {
+     "text": "an",
+     "startSec": 19.519,
+     "endSec": 19.639
+    },
+    {
+     "text": "hour,",
+     "startSec": 19.639,
+     "endSec": 19.899
+    },
+    {
+     "text": "he",
+     "startSec": 20.179,
+     "endSec": 20.259
+    },
+    {
+     "text": "slowly",
+     "startSec": 20.259,
+     "endSec": 20.539
+    },
+    {
+     "text": "came",
+     "startSec": 20.539,
+     "endSec": 20.899
+    },
+    {
+     "text": "out,",
+     "startSec": 20.899,
+     "endSec": 21.239
+    },
+    {
+     "text": "and",
+     "startSec": 21.519,
+     "endSec": 21.619
+    },
+    {
+     "text": "he",
+     "startSec": 21.619,
+     "endSec": 21.719
+    },
+    {
+     "text": "even",
+     "startSec": 21.719,
+     "endSec": 21.959
+    },
+    {
+     "text": "ate",
+     "startSec": 21.959,
+     "endSec": 22.199
+    },
+    {
+     "text": "a",
+     "startSec": 22.199,
+     "endSec": 22.339
+    },
+    {
+     "text": "little",
+     "startSec": 22.339,
+     "endSec": 22.539
+    },
+    {
+     "text": "food.",
+     "startSec": 22.539,
+     "endSec": 22.839
+    }
+   ],
+   "linking": [
+    {
+     "span": "came out,",
+     "type": "linking",
+     "ipa": "/keɪm‿aʊt/",
+     "noteJa": "came の語尾の /m/ が次の out の母音につながって、「ケイム アウト」ではなく「ケイマウト」のように一息で聞こえます。"
+    },
+    {
+     "span": "he even",
+     "type": "intrusion",
+     "ipa": "/hi‿j‿ˈivən/",
+     "noteJa": "he の母音 /i/ の後ろに /j/ が挟まって even につながり、「ヒー イーブン」と区切らず、「ヒーイーヴン」のように切れ目なく聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 24.242,
+   "endSec": 27.628,
+   "text": "Now he follows me everywhere, even into the bathroom.",
+   "translationJa": "今ではどこへでもついてきます。お風呂場にまで入ってきます。",
+   "chunks": [
+    {
+     "text": "Now he follows me everywhere,",
+     "startSec": 24.242,
+     "endSec": 25.762
+    },
+    {
+     "text": "even into the bathroom.",
+     "startSec": 26.062,
+     "endSec": 27.062
+    }
+   ],
+   "words": [
+    {
+     "text": "Now",
+     "startSec": 24.242,
+     "endSec": 24.422
+    },
+    {
+     "text": "he",
+     "startSec": 24.422,
+     "endSec": 24.622
+    },
+    {
+     "text": "follows",
+     "startSec": 24.622,
+     "endSec": 24.922
+    },
+    {
+     "text": "me",
+     "startSec": 24.922,
+     "endSec": 25.222
+    },
+    {
+     "text": "everywhere,",
+     "startSec": 25.222,
+     "endSec": 25.762
+    },
+    {
+     "text": "even",
+     "startSec": 26.062,
+     "endSec": 26.302
+    },
+    {
+     "text": "into",
+     "startSec": 26.302,
+     "endSec": 26.522
+    },
+    {
+     "text": "the",
+     "startSec": 26.522,
+     "endSec": 26.682
+    },
+    {
+     "text": "bathroom.",
+     "startSec": 26.682,
+     "endSec": 27.062
+    }
+   ],
+   "linking": [
+    {
+     "span": "me everywhere,",
+     "type": "intrusion",
+     "ipa": "/mi‿j‿ˈɛvriwɛr/",
+     "noteJa": "me の母音 /i/ の後ろに /j/ が挟まって everywhere につながり、「ミー エブリウェア」ではなく「ミーイェヴリウェア」のように聞こえます。"
+    },
+    {
+     "span": "even into",
+     "type": "linking",
+     "ipa": "/ˈivən‿ˈɪntu/",
+     "noteJa": "even の語尾の /n/ が次の into の母音につながって、「イーブン イントゥ」ではなく「イーヴニントゥ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 28.128,
+   "endSec": 32.697,
+   "text": "Every morning, my son and I take Leo out for a walk before work.",
+   "translationJa": "毎朝、出勤前に息子と私でレオを散歩に連れて行きます。",
+   "chunks": [
+    {
+     "text": "Every morning,",
+     "startSec": 28.128,
+     "endSec": 28.708
+    },
+    {
+     "text": "my son and I take Leo out for a walk",
+     "startSec": 28.968,
+     "endSec": 31.148
+    },
+    {
+     "text": "before work.",
+     "startSec": 31.148,
+     "endSec": 31.848
+    }
+   ],
+   "words": [
+    {
+     "text": "Every",
+     "startSec": 28.128,
+     "endSec": 28.348
+    },
+    {
+     "text": "morning,",
+     "startSec": 28.348,
+     "endSec": 28.708
+    },
+    {
+     "text": "my",
+     "startSec": 28.968,
+     "endSec": 29.108
+    },
+    {
+     "text": "son",
+     "startSec": 29.108,
+     "endSec": 29.408
+    },
+    {
+     "text": "and",
+     "startSec": 29.408,
+     "endSec": 29.628
+    },
+    {
+     "text": "I",
+     "startSec": 29.628,
+     "endSec": 29.768
+    },
+    {
+     "text": "take",
+     "startSec": 29.768,
+     "endSec": 29.988
+    },
+    {
+     "text": "Leo",
+     "startSec": 29.988,
+     "endSec": 30.228
+    },
+    {
+     "text": "out",
+     "startSec": 30.228,
+     "endSec": 30.608
+    },
+    {
+     "text": "for",
+     "startSec": 30.608,
+     "endSec": 30.808
+    },
+    {
+     "text": "a",
+     "startSec": 30.808,
+     "endSec": 30.928
+    },
+    {
+     "text": "walk",
+     "startSec": 30.928,
+     "endSec": 31.148
+    },
+    {
+     "text": "before",
+     "startSec": 31.148,
+     "endSec": 31.468
+    },
+    {
+     "text": "work.",
+     "startSec": 31.468,
+     "endSec": 31.848
+    }
+   ],
+   "linking": [
+    {
+     "span": "and I",
+     "type": "linking",
+     "ipa": "/ənd‿aɪ/",
+     "noteJa": "and の語尾の /d/ が次の I の母音につながって、「アンド アイ」ではなく「アンダイ」のように一息で聞こえます。"
+    },
+    {
+     "span": "Leo out",
+     "type": "intrusion",
+     "ipa": "/ˈlioʊ‿w‿aʊt/",
+     "noteJa": "Leo の語尾の母音 /oʊ/ の後ろに /w/ が挟まって out につながり、「レオ アウト」ではなく「リオウワウト」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 33.197,
+   "endSec": 36.984,
+   "text": "He's still very young, so we only go around the block.",
+   "translationJa": "まだとても小さいので、近所をひと回りするだけです。",
+   "chunks": [
+    {
+     "text": "He's still very young,",
+     "startSec": 33.197,
+     "endSec": 34.377
+    },
+    {
+     "text": "so we only go around the block.",
+     "startSec": 34.637,
+     "endSec": 36.017
+    }
+   ],
+   "words": [
+    {
+     "text": "He's",
+     "startSec": 33.197,
+     "endSec": 33.417
+    },
+    {
+     "text": "still",
+     "startSec": 33.417,
+     "endSec": 33.657
+    },
+    {
+     "text": "very",
+     "startSec": 33.657,
+     "endSec": 33.917
+    },
+    {
+     "text": "young,",
+     "startSec": 33.917,
+     "endSec": 34.377
+    },
+    {
+     "text": "so",
+     "startSec": 34.637,
+     "endSec": 34.777
+    },
+    {
+     "text": "we",
+     "startSec": 34.777,
+     "endSec": 34.897
+    },
+    {
+     "text": "only",
+     "startSec": 34.897,
+     "endSec": 35.057
+    },
+    {
+     "text": "go",
+     "startSec": 35.057,
+     "endSec": 35.397
+    },
+    {
+     "text": "around",
+     "startSec": 35.397,
+     "endSec": 35.617
+    },
+    {
+     "text": "the",
+     "startSec": 35.617,
+     "endSec": 35.817
+    },
+    {
+     "text": "block.",
+     "startSec": 35.817,
+     "endSec": 36.017
+    }
+   ],
+   "linking": [
+    {
+     "span": "we only",
+     "type": "intrusion",
+     "ipa": "/wi‿j‿ˈoʊnli/",
+     "noteJa": "we の母音 /i/ の後ろに /j/ が挟まって only につながり、「ウィー オンリー」ではなく「ウィーヨウンリー」のように聞こえます。"
+    },
+    {
+     "span": "go around",
+     "type": "intrusion",
+     "ipa": "/ɡoʊ‿w‿əˈraʊnd/",
+     "noteJa": "go の母音 /oʊ/ の後ろに /w/ が挟まって around につながり、「ゴー アラウンド」ではなく「ゴウワラウンド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 37.484,
+   "endSec": 40.643,
+   "text": "Sometimes he sees a cat and wants to go after it.",
+   "translationJa": "ときどき猫を見かけると、追いかけようとします。",
+   "chunks": [
+    {
+     "text": "Sometimes he sees a cat",
+     "startSec": 37.484,
+     "endSec": 38.804
+    },
+    {
+     "text": "and wants to go after it.",
+     "startSec": 38.804,
+     "endSec": 40.284
+    }
+   ],
+   "words": [
+    {
+     "text": "Sometimes",
+     "startSec": 37.484,
+     "endSec": 37.804
+    },
+    {
+     "text": "he",
+     "startSec": 37.804,
+     "endSec": 38.184
+    },
+    {
+     "text": "sees",
+     "startSec": 38.184,
+     "endSec": 38.424
+    },
+    {
+     "text": "a",
+     "startSec": 38.424,
+     "endSec": 38.584
+    },
+    {
+     "text": "cat",
+     "startSec": 38.584,
+     "endSec": 38.804
+    },
+    {
+     "text": "and",
+     "startSec": 38.804,
+     "endSec": 39.104
+    },
+    {
+     "text": "wants",
+     "startSec": 39.104,
+     "endSec": 39.304
+    },
+    {
+     "text": "to",
+     "startSec": 39.304,
+     "endSec": 39.524
+    },
+    {
+     "text": "go",
+     "startSec": 39.524,
+     "endSec": 39.684
+    },
+    {
+     "text": "after",
+     "startSec": 39.684,
+     "endSec": 39.964
+    },
+    {
+     "text": "it.",
+     "startSec": 39.964,
+     "endSec": 40.284
+    }
+   ],
+   "linking": [
+    {
+     "span": "sees a",
+     "type": "linking",
+     "ipa": "/siz‿ə/",
+     "noteJa": "sees の語尾の /z/ が次の a につながって、「シーズ ア」ではなく「シーザ」のように一息で聞こえます。"
+    },
+    {
+     "span": "go after",
+     "type": "intrusion",
+     "ipa": "/ɡoʊ‿w‿ˈæftər/",
+     "noteJa": "go の母音 /oʊ/ の後ろに /w/ が挟まって after につながり、「ゴー アフター」ではなく「ゴウワフター」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 41.143,
+   "endSec": 45.756,
+   "text": "Taking care of a puppy is a lot of work, but he always makes us smile.",
+   "translationJa": "子犬の世話は大変ですが、いつも私たちを笑顔にしてくれます。",
+   "chunks": [
+    {
+     "text": "Taking care of a puppy is a lot of work,",
+     "startSec": 41.143,
+     "endSec": 43.223
+    },
+    {
+     "text": "but he always makes us smile.",
+     "startSec": 43.503,
+     "endSec": 44.783
+    }
+   ],
+   "words": [
+    {
+     "text": "Taking",
+     "startSec": 41.143,
+     "endSec": 41.383
+    },
+    {
+     "text": "care",
+     "startSec": 41.383,
+     "endSec": 41.663
+    },
+    {
+     "text": "of",
+     "startSec": 41.663,
+     "endSec": 41.863
+    },
+    {
+     "text": "a",
+     "startSec": 41.863,
+     "endSec": 41.943
+    },
+    {
+     "text": "puppy",
+     "startSec": 41.943,
+     "endSec": 42.183
+    },
+    {
+     "text": "is",
+     "startSec": 42.183,
+     "endSec": 42.503
+    },
+    {
+     "text": "a",
+     "startSec": 42.503,
+     "endSec": 42.603
+    },
+    {
+     "text": "lot",
+     "startSec": 42.603,
+     "endSec": 42.783
+    },
+    {
+     "text": "of",
+     "startSec": 42.783,
+     "endSec": 42.923
+    },
+    {
+     "text": "work,",
+     "startSec": 42.923,
+     "endSec": 43.223
+    },
+    {
+     "text": "but",
+     "startSec": 43.503,
+     "endSec": 43.623
+    },
+    {
+     "text": "he",
+     "startSec": 43.623,
+     "endSec": 43.723
+    },
+    {
+     "text": "always",
+     "startSec": 43.723,
+     "endSec": 43.943
+    },
+    {
+     "text": "makes",
+     "startSec": 43.943,
+     "endSec": 44.343
+    },
+    {
+     "text": "us",
+     "startSec": 44.343,
+     "endSec": 44.523
+    },
+    {
+     "text": "smile.",
+     "startSec": 44.523,
+     "endSec": 44.783
+    }
+   ],
+   "linking": [
+    {
+     "span": "care of",
+     "type": "linking",
+     "ipa": "/kɛr‿əv/",
+     "noteJa": "care の語尾の /r/ が次の of の母音につながって、「ケア オブ」ではなく「ケアロブ」のように一息で聞こえます。"
+    },
+    {
+     "span": "lot of",
+     "type": "flapping",
+     "ipa": "/lɑɾ‿əv/",
+     "noteJa": "lot の語尾の /t/ が母音に挟まれて日本語の「ラ」行に近い音になり、「ロット オブ」ではなく「ララブ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 46.256,
+   "endSec": 49.798,
+   "text": "My wife says Leo is the happiest member of our family.",
+   "translationJa": "妻は、レオが家族でいちばん幸せそうだと言っています。",
+   "chunks": [
+    {
+     "text": "My wife says",
+     "startSec": 46.256,
+     "endSec": 46.936
+    },
+    {
+     "text": "Leo is the happiest member",
+     "startSec": 46.936,
+     "endSec": 48.476
+    },
+    {
+     "text": "of our family.",
+     "startSec": 48.476,
+     "endSec": 49.296
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 46.256,
+     "endSec": 46.396
+    },
+    {
+     "text": "wife",
+     "startSec": 46.396,
+     "endSec": 46.616
+    },
+    {
+     "text": "says",
+     "startSec": 46.616,
+     "endSec": 46.936
+    },
+    {
+     "text": "Leo",
+     "startSec": 46.936,
+     "endSec": 47.256
+    },
+    {
+     "text": "is",
+     "startSec": 47.256,
+     "endSec": 47.616
+    },
+    {
+     "text": "the",
+     "startSec": 47.616,
+     "endSec": 47.736
+    },
+    {
+     "text": "happiest",
+     "startSec": 47.736,
+     "endSec": 48.076
+    },
+    {
+     "text": "member",
+     "startSec": 48.076,
+     "endSec": 48.476
+    },
+    {
+     "text": "of",
+     "startSec": 48.476,
+     "endSec": 48.776
+    },
+    {
+     "text": "our",
+     "startSec": 48.776,
+     "endSec": 48.896
+    },
+    {
+     "text": "family.",
+     "startSec": 48.896,
+     "endSec": 49.296
+    }
+   ],
+   "linking": [
+    {
+     "span": "Leo is",
+     "type": "intrusion",
+     "ipa": "/ˈlioʊ‿w‿ɪz/",
+     "noteJa": "Leo の語尾の母音 /oʊ/ の後ろに /w/ が挟まって is につながり、「レオ イズ」ではなく「リオウウィズ」のように聞こえます。"
+    },
+    {
+     "span": "member of",
+     "type": "linking",
+     "ipa": "/ˈmɛmbər‿əv/",
+     "noteJa": "member の語尾の /r/ が次の of の母音につながって、「メンバー オブ」ではなく「メンバラブ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 50.298,
+   "endSec": 53.161,
+   "text": "I can't wait to watch him grow up with my kids.",
+   "translationJa": "子どもたちと一緒にレオが大きくなっていくのを見るのが楽しみです。",
+   "chunks": [
+    {
+     "text": "I can't wait",
+     "startSec": 50.298,
+     "endSec": 50.898
+    },
+    {
+     "text": "to watch him grow up with my kids.",
+     "startSec": 50.898,
+     "endSec": 52.578
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 50.298,
+     "endSec": 50.398
+    },
+    {
+     "text": "can't",
+     "startSec": 50.398,
+     "endSec": 50.738
+    },
+    {
+     "text": "wait",
+     "startSec": 50.738,
+     "endSec": 50.898
+    },
+    {
+     "text": "to",
+     "startSec": 50.898,
+     "endSec": 51.118
+    },
+    {
+     "text": "watch",
+     "startSec": 51.118,
+     "endSec": 51.318
+    },
+    {
+     "text": "him",
+     "startSec": 51.318,
+     "endSec": 51.498
+    },
+    {
+     "text": "grow",
+     "startSec": 51.498,
+     "endSec": 51.698
+    },
+    {
+     "text": "up",
+     "startSec": 51.698,
+     "endSec": 51.938
+    },
+    {
+     "text": "with",
+     "startSec": 51.938,
+     "endSec": 52.098
+    },
+    {
+     "text": "my",
+     "startSec": 52.098,
+     "endSec": 52.238
+    },
+    {
+     "text": "kids.",
+     "startSec": 52.238,
+     "endSec": 52.578
+    }
+   ],
+   "linking": [
+    {
+     "span": "can't wait",
+     "type": "elision",
+     "ipa": "/kæn weɪt/",
+     "noteJa": "can't の語尾の /t/ が次の子音 /w/ の前でほとんど聞こえなくなり、「キャント ウェイト」ではなく「キャン ウェイト」のように聞こえます。"
+    },
+    {
+     "span": "grow up",
+     "type": "intrusion",
+     "ipa": "/ɡroʊ‿w‿ʌp/",
+     "noteJa": "grow の母音 /oʊ/ の後ろに /w/ が挟まって up につながり、「グロー アップ」ではなく「グロウワップ」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}
