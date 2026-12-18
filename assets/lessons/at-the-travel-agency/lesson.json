@@ -1,0 +1,1396 @@
+{
+ "id": "at-the-travel-agency",
+ "title": "At the Travel Agency",
+ "titleJa": "旅行代理店で記念旅行を相談する",
+ "type": "conversation",
+ "level": "intermediate",
+ "category": "travel-agency",
+ "audio": "audio.m4a",
+ "durationSec": 59.385,
+ "speakerNames": {
+  "female": "Maya",
+  "male": "Ken"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-18T06:37:28Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "female",
+   "startSec": 0.0,
+   "endSec": 3.924,
+   "text": "Good morning. Do you already have an idea of where you want to go?",
+   "translationJa": "おはようございます。行きたい場所はもう決まっていますか?",
+   "chunks": [
+    {
+     "text": "Good morning.",
+     "startSec": 0.0,
+     "endSec": 0.54
+    },
+    {
+     "text": "Do you already have an idea",
+     "startSec": 0.94,
+     "endSec": 2.04
+    },
+    {
+     "text": "of where you want to go?",
+     "startSec": 2.04,
+     "endSec": 3.06
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 0.0,
+     "endSec": 0.16
+    },
+    {
+     "text": "morning.",
+     "startSec": 0.16,
+     "endSec": 0.54
+    },
+    {
+     "text": "Do",
+     "startSec": 0.94,
+     "endSec": 1.06
+    },
+    {
+     "text": "you",
+     "startSec": 1.06,
+     "endSec": 1.18
+    },
+    {
+     "text": "already",
+     "startSec": 1.18,
+     "endSec": 1.36
+    },
+    {
+     "text": "have",
+     "startSec": 1.36,
+     "endSec": 1.7
+    },
+    {
+     "text": "an",
+     "startSec": 1.7,
+     "endSec": 1.8
+    },
+    {
+     "text": "idea",
+     "startSec": 1.8,
+     "endSec": 2.04
+    },
+    {
+     "text": "of",
+     "startSec": 2.04,
+     "endSec": 2.28
+    },
+    {
+     "text": "where",
+     "startSec": 2.28,
+     "endSec": 2.46
+    },
+    {
+     "text": "you",
+     "startSec": 2.46,
+     "endSec": 2.58
+    },
+    {
+     "text": "want",
+     "startSec": 2.58,
+     "endSec": 2.72
+    },
+    {
+     "text": "to",
+     "startSec": 2.72,
+     "endSec": 2.9
+    },
+    {
+     "text": "go?",
+     "startSec": 2.9,
+     "endSec": 3.06
+    }
+   ],
+   "linking": [
+    {
+     "span": "you already",
+     "type": "intrusion",
+     "ipa": "/ju‿w‿ɔlˈrɛdi/",
+     "noteJa": "you の母音 /u/ の後ろに /w/ が挟まって already につながり、「ユー オールレディ」ではなく「ユーウォールレディ」のように聞こえます。"
+    },
+    {
+     "span": "an idea",
+     "type": "linking",
+     "ipa": "/ən‿aɪˈdiə/",
+     "noteJa": "an の語尾の /n/ が次の idea の母音につながって、「アン アイディア」ではなく「アナイディア」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "male",
+   "startSec": 4.424,
+   "endSec": 8.813,
+   "text": "Yes, my wife and I want to go to Italy in April for our anniversary.",
+   "translationJa": "はい。結婚記念日のお祝いに、4 月に妻とイタリアへ行きたいんです。",
+   "chunks": [
+    {
+     "text": "Yes, my wife and I",
+     "startSec": 4.424,
+     "endSec": 5.644
+    },
+    {
+     "text": "want to go to Italy in April",
+     "startSec": 5.644,
+     "endSec": 6.924
+    },
+    {
+     "text": "for our anniversary.",
+     "startSec": 6.924,
+     "endSec": 7.744
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 4.424,
+     "endSec": 4.644
+    },
+    {
+     "text": "my",
+     "startSec": 4.924,
+     "endSec": 5.064
+    },
+    {
+     "text": "wife",
+     "startSec": 5.064,
+     "endSec": 5.364
+    },
+    {
+     "text": "and",
+     "startSec": 5.364,
+     "endSec": 5.544
+    },
+    {
+     "text": "I",
+     "startSec": 5.544,
+     "endSec": 5.644
+    },
+    {
+     "text": "want",
+     "startSec": 5.644,
+     "endSec": 5.764
+    },
+    {
+     "text": "to",
+     "startSec": 5.764,
+     "endSec": 5.904
+    },
+    {
+     "text": "go",
+     "startSec": 5.904,
+     "endSec": 6.024
+    },
+    {
+     "text": "to",
+     "startSec": 6.024,
+     "endSec": 6.144
+    },
+    {
+     "text": "Italy",
+     "startSec": 6.144,
+     "endSec": 6.324
+    },
+    {
+     "text": "in",
+     "startSec": 6.324,
+     "endSec": 6.664
+    },
+    {
+     "text": "April",
+     "startSec": 6.664,
+     "endSec": 6.924
+    },
+    {
+     "text": "for",
+     "startSec": 6.924,
+     "endSec": 7.204
+    },
+    {
+     "text": "our",
+     "startSec": 7.204,
+     "endSec": 7.324
+    },
+    {
+     "text": "anniversary.",
+     "startSec": 7.324,
+     "endSec": 7.744
+    }
+   ],
+   "linking": [
+    {
+     "span": "wife and",
+     "type": "linking",
+     "ipa": "/waɪf‿ənd/",
+     "noteJa": "wife の語尾の /f/ が次の and の母音につながって、「ワイフ アンド」ではなく「ワイファンド」のように一息で聞こえます。"
+    },
+    {
+     "span": "Italy in",
+     "type": "intrusion",
+     "ipa": "/ˈɪɾəli‿j‿ɪn/",
+     "noteJa": "Italy の語尾の母音 /i/ の後ろに /j/ が挟まって in につながり、「イタリー イン」と区切らず、「イタリーイン」のように切れ目なく聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "startSec": 9.313,
+   "endSec": 14.311,
+   "text": "How lovely. How about flying into Rome and then taking a train to Florence?",
+   "translationJa": "すてきですね。ローマに飛行機で入って、そこから電車でフィレンツェへ行くのはいかがですか?",
+   "chunks": [
+    {
+     "text": "How lovely.",
+     "startSec": 9.313,
+     "endSec": 9.893
+    },
+    {
+     "text": "How about flying into Rome",
+     "startSec": 10.273,
+     "endSec": 11.613
+    },
+    {
+     "text": "and then taking a train to Florence?",
+     "startSec": 11.613,
+     "endSec": 13.213
+    }
+   ],
+   "words": [
+    {
+     "text": "How",
+     "startSec": 9.313,
+     "endSec": 9.493
+    },
+    {
+     "text": "lovely.",
+     "startSec": 9.493,
+     "endSec": 9.893
+    },
+    {
+     "text": "How",
+     "startSec": 10.273,
+     "endSec": 10.533
+    },
+    {
+     "text": "about",
+     "startSec": 10.533,
+     "endSec": 10.693
+    },
+    {
+     "text": "flying",
+     "startSec": 10.693,
+     "endSec": 11.013
+    },
+    {
+     "text": "into",
+     "startSec": 11.013,
+     "endSec": 11.353
+    },
+    {
+     "text": "Rome",
+     "startSec": 11.353,
+     "endSec": 11.613
+    },
+    {
+     "text": "and",
+     "startSec": 11.613,
+     "endSec": 11.853
+    },
+    {
+     "text": "then",
+     "startSec": 11.853,
+     "endSec": 11.993
+    },
+    {
+     "text": "taking",
+     "startSec": 11.993,
+     "endSec": 12.273
+    },
+    {
+     "text": "a",
+     "startSec": 12.273,
+     "endSec": 12.493
+    },
+    {
+     "text": "train",
+     "startSec": 12.493,
+     "endSec": 12.693
+    },
+    {
+     "text": "to",
+     "startSec": 12.693,
+     "endSec": 12.913
+    },
+    {
+     "text": "Florence?",
+     "startSec": 12.913,
+     "endSec": 13.213
+    }
+   ],
+   "linking": [
+    {
+     "span": "How about",
+     "type": "intrusion",
+     "ipa": "/haʊ‿w‿əˈbaʊt/",
+     "noteJa": "How の母音 /aʊ/ の後ろに /w/ が挟まって about につながり、「ハウ アバウト」ではなく「ハウワバウト」のように聞こえます。"
+    },
+    {
+     "span": "flying into",
+     "type": "linking",
+     "ipa": "/ˈflaɪɪŋ‿ˈɪntu/",
+     "noteJa": "flying の語尾の /ŋ/ が次の into の母音につながって、「フライング イントゥ」ではなく「フライインギントゥ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "startSec": 14.811,
+   "endSec": 19.463,
+   "text": "That sounds good. We'd also like to stay in the countryside for a few days.",
+   "translationJa": "いいですね。田舎のほうにも数日泊まりたいです。",
+   "chunks": [
+    {
+     "text": "That sounds good.",
+     "startSec": 14.811,
+     "endSec": 15.591
+    },
+    {
+     "text": "We'd also like to stay in the countryside",
+     "startSec": 15.911,
+     "endSec": 17.451
+    },
+    {
+     "text": "for a few days.",
+     "startSec": 17.451,
+     "endSec": 18.491
+    }
+   ],
+   "words": [
+    {
+     "text": "That",
+     "startSec": 14.811,
+     "endSec": 14.951
+    },
+    {
+     "text": "sounds",
+     "startSec": 14.951,
+     "endSec": 15.211
+    },
+    {
+     "text": "good.",
+     "startSec": 15.211,
+     "endSec": 15.591
+    },
+    {
+     "text": "We'd",
+     "startSec": 15.911,
+     "endSec": 16.131
+    },
+    {
+     "text": "also",
+     "startSec": 16.131,
+     "endSec": 16.291
+    },
+    {
+     "text": "like",
+     "startSec": 16.291,
+     "endSec": 16.551
+    },
+    {
+     "text": "to",
+     "startSec": 16.551,
+     "endSec": 16.691
+    },
+    {
+     "text": "stay",
+     "startSec": 16.691,
+     "endSec": 16.891
+    },
+    {
+     "text": "in",
+     "startSec": 16.891,
+     "endSec": 17.031
+    },
+    {
+     "text": "the",
+     "startSec": 17.031,
+     "endSec": 17.131
+    },
+    {
+     "text": "countryside",
+     "startSec": 17.131,
+     "endSec": 17.451
+    },
+    {
+     "text": "for",
+     "startSec": 17.451,
+     "endSec": 17.971
+    },
+    {
+     "text": "a",
+     "startSec": 17.971,
+     "endSec": 18.071
+    },
+    {
+     "text": "few",
+     "startSec": 18.071,
+     "endSec": 18.211
+    },
+    {
+     "text": "days.",
+     "startSec": 18.211,
+     "endSec": 18.491
+    }
+   ],
+   "linking": [
+    {
+     "span": "stay in",
+     "type": "intrusion",
+     "ipa": "/steɪ‿j‿ɪn/",
+     "noteJa": "stay の母音 /eɪ/ の後ろに /j/ が挟まって in につながり、「ステイ イン」ではなく「ステイィン」のように聞こえます。"
+    },
+    {
+     "span": "for a",
+     "type": "linking",
+     "ipa": "/fər‿ə/",
+     "noteJa": "for の語尾の /r/ が次の a につながって、「フォー ア」ではなく「フォラ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "startSec": 19.963,
+   "endSec": 23.941,
+   "text": "Then you can rent a car and visit the old hill towns near Siena.",
+   "translationJa": "それならレンタカーを借りて、シエナ近くの古い丘の町を回れますよ。",
+   "chunks": [
+    {
+     "text": "Then you can rent a car",
+     "startSec": 19.963,
+     "endSec": 20.983
+    },
+    {
+     "text": "and visit the old hill towns",
+     "startSec": 20.983,
+     "endSec": 22.403
+    },
+    {
+     "text": "near Siena.",
+     "startSec": 22.403,
+     "endSec": 23.063
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 19.963,
+     "endSec": 20.123
+    },
+    {
+     "text": "you",
+     "startSec": 20.123,
+     "endSec": 20.283
+    },
+    {
+     "text": "can",
+     "startSec": 20.283,
+     "endSec": 20.423
+    },
+    {
+     "text": "rent",
+     "startSec": 20.423,
+     "endSec": 20.603
+    },
+    {
+     "text": "a",
+     "startSec": 20.603,
+     "endSec": 20.783
+    },
+    {
+     "text": "car",
+     "startSec": 20.783,
+     "endSec": 20.983
+    },
+    {
+     "text": "and",
+     "startSec": 20.983,
+     "endSec": 21.183
+    },
+    {
+     "text": "visit",
+     "startSec": 21.183,
+     "endSec": 21.423
+    },
+    {
+     "text": "the",
+     "startSec": 21.423,
+     "endSec": 21.643
+    },
+    {
+     "text": "old",
+     "startSec": 21.643,
+     "endSec": 21.843
+    },
+    {
+     "text": "hill",
+     "startSec": 21.843,
+     "endSec": 22.043
+    },
+    {
+     "text": "towns",
+     "startSec": 22.043,
+     "endSec": 22.403
+    },
+    {
+     "text": "near",
+     "startSec": 22.403,
+     "endSec": 22.663
+    },
+    {
+     "text": "Siena.",
+     "startSec": 22.663,
+     "endSec": 23.063
+    }
+   ],
+   "linking": [
+    {
+     "span": "rent a",
+     "type": "linking",
+     "ipa": "/rɛnt‿ə/",
+     "noteJa": "rent の語尾の /t/ が次の a の母音につながって、「レント ア」ではなく「レンタ」のように一息で聞こえます。"
+    },
+    {
+     "span": "the old",
+     "type": "intrusion",
+     "ipa": "/ði‿j‿oʊld/",
+     "noteJa": "母音の前の the は /ði/ になり、その後ろに /j/ が挟まって old につながるため、「ザ オールド」ではなく「ディヨウルド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "startSec": 24.441,
+   "endSec": 27.938,
+   "text": "That's a great idea. So is it easy to drive in the area?",
+   "translationJa": "いい考えですね。そのあたりは運転しやすいですか?",
+   "chunks": [
+    {
+     "text": "That's a great idea.",
+     "startSec": 24.441,
+     "endSec": 25.481
+    },
+    {
+     "text": "So is it easy",
+     "startSec": 25.841,
+     "endSec": 26.381
+    },
+    {
+     "text": "to drive in the area?",
+     "startSec": 26.381,
+     "endSec": 27.401
+    }
+   ],
+   "words": [
+    {
+     "text": "That's",
+     "startSec": 24.441,
+     "endSec": 24.681
+    },
+    {
+     "text": "a",
+     "startSec": 24.681,
+     "endSec": 24.741
+    },
+    {
+     "text": "great",
+     "startSec": 24.741,
+     "endSec": 24.961
+    },
+    {
+     "text": "idea.",
+     "startSec": 24.961,
+     "endSec": 25.481
+    },
+    {
+     "text": "So",
+     "startSec": 25.841,
+     "endSec": 25.961
+    },
+    {
+     "text": "is",
+     "startSec": 25.961,
+     "endSec": 26.101
+    },
+    {
+     "text": "it",
+     "startSec": 26.101,
+     "endSec": 26.201
+    },
+    {
+     "text": "easy",
+     "startSec": 26.201,
+     "endSec": 26.381
+    },
+    {
+     "text": "to",
+     "startSec": 26.381,
+     "endSec": 26.641
+    },
+    {
+     "text": "drive",
+     "startSec": 26.641,
+     "endSec": 26.881
+    },
+    {
+     "text": "in",
+     "startSec": 26.881,
+     "endSec": 27.061
+    },
+    {
+     "text": "the",
+     "startSec": 27.061,
+     "endSec": 27.161
+    },
+    {
+     "text": "area?",
+     "startSec": 27.161,
+     "endSec": 27.401
+    }
+   ],
+   "linking": [
+    {
+     "span": "So is",
+     "type": "intrusion",
+     "ipa": "/soʊ‿w‿ɪz/",
+     "noteJa": "So の母音 /oʊ/ の後ろに /w/ が挟まって is につながり、「ソー イズ」ではなく「ソウウィズ」のように聞こえます。"
+    },
+    {
+     "span": "the area?",
+     "type": "intrusion",
+     "ipa": "/ði‿j‿ˈɛriə/",
+     "noteJa": "母音の前の the は /ði/ になり、その後ろに /j/ が挟まって area につながるため、「ザ エリア」ではなく「ディイェリア」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "startSec": 28.438,
+   "endSec": 33.271,
+   "text": "Yes, mostly. The only tricky part is parking in the old town centers.",
+   "translationJa": "ええ、ほとんどは。難しいのは、旧市街の中心部で車を停めることくらいです。",
+   "chunks": [
+    {
+     "text": "Yes, mostly.",
+     "startSec": 28.438,
+     "endSec": 29.358
+    },
+    {
+     "text": "The only tricky part",
+     "startSec": 29.818,
+     "endSec": 30.878
+    },
+    {
+     "text": "is parking in the old town centers.",
+     "startSec": 30.878,
+     "endSec": 32.618
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 28.438,
+     "endSec": 28.678
+    },
+    {
+     "text": "mostly.",
+     "startSec": 29.018,
+     "endSec": 29.358
+    },
+    {
+     "text": "The",
+     "startSec": 29.818,
+     "endSec": 29.998
+    },
+    {
+     "text": "only",
+     "startSec": 29.998,
+     "endSec": 30.218
+    },
+    {
+     "text": "tricky",
+     "startSec": 30.218,
+     "endSec": 30.518
+    },
+    {
+     "text": "part",
+     "startSec": 30.518,
+     "endSec": 30.878
+    },
+    {
+     "text": "is",
+     "startSec": 30.878,
+     "endSec": 31.058
+    },
+    {
+     "text": "parking",
+     "startSec": 31.058,
+     "endSec": 31.298
+    },
+    {
+     "text": "in",
+     "startSec": 31.298,
+     "endSec": 31.618
+    },
+    {
+     "text": "the",
+     "startSec": 31.618,
+     "endSec": 31.718
+    },
+    {
+     "text": "old",
+     "startSec": 31.718,
+     "endSec": 31.898
+    },
+    {
+     "text": "town",
+     "startSec": 31.898,
+     "endSec": 32.158
+    },
+    {
+     "text": "centers.",
+     "startSec": 32.158,
+     "endSec": 32.618
+    }
+   ],
+   "linking": [
+    {
+     "span": "The only",
+     "type": "intrusion",
+     "ipa": "/ði‿j‿ˈoʊnli/",
+     "noteJa": "母音の前の The は /ði/ になり、その後ろに /j/ が挟まって only につながるため、「ザ オンリー」ではなく「ディヨウンリー」のように聞こえます。"
+    },
+    {
+     "span": "parking in",
+     "type": "linking",
+     "ipa": "/ˈpɑrkɪŋ‿ɪn/",
+     "noteJa": "parking の語尾の /ŋ/ が次の in の母音につながって、「パーキング イン」ではなく「パーキンギン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "startSec": 33.771,
+   "endSec": 39.584,
+   "text": "OK. Could you also show me some hotels? We'd like to be on the coast for two or three nights.",
+   "translationJa": "わかりました。ホテルもいくつか見せてもらえますか?海辺に 2、3 泊したいんです。",
+   "chunks": [
+    {
+     "text": "OK. Could you also show me some hotels?",
+     "startSec": 33.771,
+     "endSec": 35.791
+    },
+    {
+     "text": "We'd like to be on the coast",
+     "startSec": 36.531,
+     "endSec": 37.491
+    },
+    {
+     "text": "for two or three nights.",
+     "startSec": 37.491,
+     "endSec": 38.631
+    }
+   ],
+   "words": [
+    {
+     "text": "OK.",
+     "startSec": 33.771,
+     "endSec": 34.031
+    },
+    {
+     "text": "Could",
+     "startSec": 34.411,
+     "endSec": 34.551
+    },
+    {
+     "text": "you",
+     "startSec": 34.551,
+     "endSec": 34.671
+    },
+    {
+     "text": "also",
+     "startSec": 34.671,
+     "endSec": 34.931
+    },
+    {
+     "text": "show",
+     "startSec": 34.931,
+     "endSec": 35.151
+    },
+    {
+     "text": "me",
+     "startSec": 35.151,
+     "endSec": 35.311
+    },
+    {
+     "text": "some",
+     "startSec": 35.311,
+     "endSec": 35.511
+    },
+    {
+     "text": "hotels?",
+     "startSec": 35.511,
+     "endSec": 35.791
+    },
+    {
+     "text": "We'd",
+     "startSec": 36.531,
+     "endSec": 36.631
+    },
+    {
+     "text": "like",
+     "startSec": 36.631,
+     "endSec": 36.751
+    },
+    {
+     "text": "to",
+     "startSec": 36.751,
+     "endSec": 36.891
+    },
+    {
+     "text": "be",
+     "startSec": 36.891,
+     "endSec": 36.991
+    },
+    {
+     "text": "on",
+     "startSec": 36.991,
+     "endSec": 37.131
+    },
+    {
+     "text": "the",
+     "startSec": 37.131,
+     "endSec": 37.231
+    },
+    {
+     "text": "coast",
+     "startSec": 37.231,
+     "endSec": 37.491
+    },
+    {
+     "text": "for",
+     "startSec": 37.491,
+     "endSec": 37.791
+    },
+    {
+     "text": "two",
+     "startSec": 37.791,
+     "endSec": 37.991
+    },
+    {
+     "text": "or",
+     "startSec": 37.991,
+     "endSec": 38.151
+    },
+    {
+     "text": "three",
+     "startSec": 38.151,
+     "endSec": 38.331
+    },
+    {
+     "text": "nights.",
+     "startSec": 38.331,
+     "endSec": 38.631
+    }
+   ],
+   "linking": [
+    {
+     "span": "be on",
+     "type": "intrusion",
+     "ipa": "/bi‿j‿ɑn/",
+     "noteJa": "be の母音 /i/ の後ろに /j/ が挟まって on につながり、「ビー オン」ではなく「ビーヨン」のように聞こえます。"
+    },
+    {
+     "span": "two or",
+     "type": "intrusion",
+     "ipa": "/tu‿w‿ɔr/",
+     "noteJa": "two の母音 /u/ の後ろに /w/ が挟まって or につながり、「トゥー オア」ではなく「トゥーウォア」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "startSec": 40.084,
+   "endSec": 44.618,
+   "text": "Sure. This hotel is right on the sea and every room has a balcony.",
+   "translationJa": "もちろんです。こちらのホテルは海のすぐそばで、全室にバルコニーがあります。",
+   "chunks": [
+    {
+     "text": "Sure. This hotel is right on the sea",
+     "startSec": 40.084,
+     "endSec": 42.164
+    },
+    {
+     "text": "and every room has a balcony.",
+     "startSec": 42.164,
+     "endSec": 43.604
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 40.084,
+     "endSec": 40.384
+    },
+    {
+     "text": "This",
+     "startSec": 40.724,
+     "endSec": 40.884
+    },
+    {
+     "text": "hotel",
+     "startSec": 40.884,
+     "endSec": 41.164
+    },
+    {
+     "text": "is",
+     "startSec": 41.164,
+     "endSec": 41.464
+    },
+    {
+     "text": "right",
+     "startSec": 41.464,
+     "endSec": 41.644
+    },
+    {
+     "text": "on",
+     "startSec": 41.644,
+     "endSec": 41.844
+    },
+    {
+     "text": "the",
+     "startSec": 41.844,
+     "endSec": 41.944
+    },
+    {
+     "text": "sea",
+     "startSec": 41.944,
+     "endSec": 42.164
+    },
+    {
+     "text": "and",
+     "startSec": 42.164,
+     "endSec": 42.464
+    },
+    {
+     "text": "every",
+     "startSec": 42.464,
+     "endSec": 42.704
+    },
+    {
+     "text": "room",
+     "startSec": 42.704,
+     "endSec": 43.004
+    },
+    {
+     "text": "has",
+     "startSec": 43.004,
+     "endSec": 43.204
+    },
+    {
+     "text": "a",
+     "startSec": 43.204,
+     "endSec": 43.324
+    },
+    {
+     "text": "balcony.",
+     "startSec": 43.324,
+     "endSec": 43.604
+    }
+   ],
+   "linking": [
+    {
+     "span": "right on",
+     "type": "flapping",
+     "ipa": "/raɪɾ‿ɑn/",
+     "noteJa": "right の語尾の /t/ が母音に挟まれて日本語の「ラ」行に近い音になり、「ライト オン」ではなく「ライロン」のように聞こえます。"
+    },
+    {
+     "span": "sea and",
+     "type": "intrusion",
+     "ipa": "/si‿j‿ænd/",
+     "noteJa": "sea の母音 /i/ の後ろに /j/ が挟まって and につながり、「シー アンド」ではなく「シーヤンド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "startSec": 45.118,
+   "endSec": 49.148,
+   "text": "That's perfect. How much is it per night, and when do I need to pay?",
+   "translationJa": "完璧です。1 泊いくらですか?それと、支払いはいつまでにすればいいですか?",
+   "chunks": [
+    {
+     "text": "That's perfect.",
+     "startSec": 45.118,
+     "endSec": 45.698
+    },
+    {
+     "text": "How much is it per night,",
+     "startSec": 46.078,
+     "endSec": 47.058
+    },
+    {
+     "text": "and when do I need to pay?",
+     "startSec": 47.058,
+     "endSec": 48.258
+    }
+   ],
+   "words": [
+    {
+     "text": "That's",
+     "startSec": 45.118,
+     "endSec": 45.338
+    },
+    {
+     "text": "perfect.",
+     "startSec": 45.338,
+     "endSec": 45.698
+    },
+    {
+     "text": "How",
+     "startSec": 46.078,
+     "endSec": 46.218
+    },
+    {
+     "text": "much",
+     "startSec": 46.218,
+     "endSec": 46.378
+    },
+    {
+     "text": "is",
+     "startSec": 46.378,
+     "endSec": 46.558
+    },
+    {
+     "text": "it",
+     "startSec": 46.558,
+     "endSec": 46.678
+    },
+    {
+     "text": "per",
+     "startSec": 46.678,
+     "endSec": 46.798
+    },
+    {
+     "text": "night,",
+     "startSec": 46.798,
+     "endSec": 47.058
+    },
+    {
+     "text": "and",
+     "startSec": 47.058,
+     "endSec": 47.398
+    },
+    {
+     "text": "when",
+     "startSec": 47.398,
+     "endSec": 47.538
+    },
+    {
+     "text": "do",
+     "startSec": 47.538,
+     "endSec": 47.678
+    },
+    {
+     "text": "I",
+     "startSec": 47.678,
+     "endSec": 47.778
+    },
+    {
+     "text": "need",
+     "startSec": 47.778,
+     "endSec": 47.898
+    },
+    {
+     "text": "to",
+     "startSec": 47.898,
+     "endSec": 48.038
+    },
+    {
+     "text": "pay?",
+     "startSec": 48.038,
+     "endSec": 48.258
+    }
+   ],
+   "linking": [
+    {
+     "span": "is it",
+     "type": "linking",
+     "ipa": "/ɪz‿ɪt/",
+     "noteJa": "is の語尾の /z/ が次の it の母音につながって、「イズ イット」ではなく「イズィット」のように一息で聞こえます。"
+    },
+    {
+     "span": "do I",
+     "type": "intrusion",
+     "ipa": "/du‿w‿aɪ/",
+     "noteJa": "do の母音 /u/ の後ろに /w/ が挟まって I につながり、「ドゥー アイ」ではなく「ドゥーワイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "startSec": 49.648,
+   "endSec": 54.497,
+   "text": "It's two hundred euros a night. You pay a deposit now and the rest in March.",
+   "translationJa": "1 泊 200 ユーロです。今は手付金をお支払いいただき、残りは 3 月にお願いします。",
+   "chunks": [
+    {
+     "text": "It's two hundred euros a night.",
+     "startSec": 49.648,
+     "endSec": 51.188
+    },
+    {
+     "text": "You pay a deposit now",
+     "startSec": 51.688,
+     "endSec": 52.868
+    },
+    {
+     "text": "and the rest in March.",
+     "startSec": 52.868,
+     "endSec": 53.828
+    }
+   ],
+   "words": [
+    {
+     "text": "It's",
+     "startSec": 49.648,
+     "endSec": 49.868
+    },
+    {
+     "text": "two",
+     "startSec": 49.868,
+     "endSec": 49.982
+    },
+    {
+     "text": "hundred",
+     "startSec": 49.982,
+     "endSec": 50.248
+    },
+    {
+     "text": "euros",
+     "startSec": 50.248,
+     "endSec": 50.648
+    },
+    {
+     "text": "a",
+     "startSec": 50.648,
+     "endSec": 50.948
+    },
+    {
+     "text": "night.",
+     "startSec": 50.948,
+     "endSec": 51.188
+    },
+    {
+     "text": "You",
+     "startSec": 51.688,
+     "endSec": 51.828
+    },
+    {
+     "text": "pay",
+     "startSec": 51.828,
+     "endSec": 52.028
+    },
+    {
+     "text": "a",
+     "startSec": 52.028,
+     "endSec": 52.168
+    },
+    {
+     "text": "deposit",
+     "startSec": 52.168,
+     "endSec": 52.568
+    },
+    {
+     "text": "now",
+     "startSec": 52.568,
+     "endSec": 52.868
+    },
+    {
+     "text": "and",
+     "startSec": 52.868,
+     "endSec": 53.088
+    },
+    {
+     "text": "the",
+     "startSec": 53.088,
+     "endSec": 53.168
+    },
+    {
+     "text": "rest",
+     "startSec": 53.168,
+     "endSec": 53.348
+    },
+    {
+     "text": "in",
+     "startSec": 53.348,
+     "endSec": 53.608
+    },
+    {
+     "text": "March.",
+     "startSec": 53.608,
+     "endSec": 53.828
+    }
+   ],
+   "linking": [
+    {
+     "span": "euros a",
+     "type": "linking",
+     "ipa": "/ˈjʊroʊz‿ə/",
+     "noteJa": "euros の語尾の /z/ が次の a につながって、「ユーロズ ア」ではなく「ユーロザ」のように一息で聞こえます。"
+    },
+    {
+     "span": "pay a",
+     "type": "intrusion",
+     "ipa": "/peɪ‿j‿ə/",
+     "noteJa": "pay の母音 /eɪ/ の後ろに /j/ が挟まって a につながり、「ペイ ア」ではなく「ペイヤ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "male",
+   "startSec": 54.997,
+   "endSec": 59.385,
+   "text": "Great. Let's go ahead and book it. My wife is going to be so excited.",
+   "translationJa": "よかった。それで予約をお願いします。妻もきっと大喜びします。",
+   "chunks": [
+    {
+     "text": "Great. Let's go ahead and book it.",
+     "startSec": 54.997,
+     "endSec": 56.737
+    },
+    {
+     "text": "My wife is going to be so excited.",
+     "startSec": 57.137,
+     "endSec": 58.797
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 54.997,
+     "endSec": 55.237
+    },
+    {
+     "text": "Let's",
+     "startSec": 55.617,
+     "endSec": 55.837
+    },
+    {
+     "text": "go",
+     "startSec": 55.837,
+     "endSec": 55.937
+    },
+    {
+     "text": "ahead",
+     "startSec": 55.937,
+     "endSec": 56.157
+    },
+    {
+     "text": "and",
+     "startSec": 56.157,
+     "endSec": 56.337
+    },
+    {
+     "text": "book",
+     "startSec": 56.337,
+     "endSec": 56.517
+    },
+    {
+     "text": "it.",
+     "startSec": 56.517,
+     "endSec": 56.737
+    },
+    {
+     "text": "My",
+     "startSec": 57.137,
+     "endSec": 57.257
+    },
+    {
+     "text": "wife",
+     "startSec": 57.257,
+     "endSec": 57.497
+    },
+    {
+     "text": "is",
+     "startSec": 57.497,
+     "endSec": 57.677
+    },
+    {
+     "text": "going",
+     "startSec": 57.677,
+     "endSec": 57.857
+    },
+    {
+     "text": "to",
+     "startSec": 57.857,
+     "endSec": 58.017
+    },
+    {
+     "text": "be",
+     "startSec": 58.017,
+     "endSec": 58.137
+    },
+    {
+     "text": "so",
+     "startSec": 58.137,
+     "endSec": 58.357
+    },
+    {
+     "text": "excited.",
+     "startSec": 58.357,
+     "endSec": 58.797
+    }
+   ],
+   "linking": [
+    {
+     "span": "go ahead",
+     "type": "intrusion",
+     "ipa": "/ɡoʊ‿w‿əˈhɛd/",
+     "noteJa": "go の母音 /oʊ/ の後ろに /w/ が挟まって ahead につながり、「ゴー アヘッド」ではなく「ゴウワヘッド」のように聞こえます。"
+    },
+    {
+     "span": "book it.",
+     "type": "linking",
+     "ipa": "/bʊk‿ɪt/",
+     "noteJa": "book の語尾の /k/ が次の it の母音につながって、「ブック イット」ではなく「ブキット」のように一息で聞こえます。"
+    }
+   ]
+  }
+ ]
+}

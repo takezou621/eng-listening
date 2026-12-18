@@ -1,0 +1,1231 @@
+{
+ "id": "signing-up-for-swimming-lessons",
+ "title": "Signing Up for Swimming Lessons",
+ "titleJa": "子どもの水泳教室に申し込む",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "swim-school",
+ "audio": "audio.m4a",
+ "durationSec": 54.912,
+ "speakerNames": {
+  "female": "Anna",
+  "male": "Tom"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-18T06:37:41Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "male",
+   "startSec": 0.0,
+   "endSec": 3.628,
+   "text": "Hi there. Did you call earlier about our swimming lessons for kids?",
+   "translationJa": "こんにちは。子ども向けの水泳教室のことで、先ほどお電話いただいた方ですか?",
+   "chunks": [
+    {
+     "text": "Hi there.",
+     "startSec": 0.0,
+     "endSec": 0.38
+    },
+    {
+     "text": "Did you call earlier",
+     "startSec": 0.68,
+     "endSec": 1.34
+    },
+    {
+     "text": "about our swimming lessons for kids?",
+     "startSec": 1.34,
+     "endSec": 3.04
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi",
+     "startSec": 0.0,
+     "endSec": 0.14
+    },
+    {
+     "text": "there.",
+     "startSec": 0.14,
+     "endSec": 0.38
+    },
+    {
+     "text": "Did",
+     "startSec": 0.68,
+     "endSec": 0.82
+    },
+    {
+     "text": "you",
+     "startSec": 0.82,
+     "endSec": 0.94
+    },
+    {
+     "text": "call",
+     "startSec": 0.94,
+     "endSec": 1.12
+    },
+    {
+     "text": "earlier",
+     "startSec": 1.12,
+     "endSec": 1.34
+    },
+    {
+     "text": "about",
+     "startSec": 1.34,
+     "endSec": 1.76
+    },
+    {
+     "text": "our",
+     "startSec": 1.76,
+     "endSec": 1.92
+    },
+    {
+     "text": "swimming",
+     "startSec": 1.92,
+     "endSec": 2.18
+    },
+    {
+     "text": "lessons",
+     "startSec": 2.18,
+     "endSec": 2.5
+    },
+    {
+     "text": "for",
+     "startSec": 2.5,
+     "endSec": 2.82
+    },
+    {
+     "text": "kids?",
+     "startSec": 2.82,
+     "endSec": 3.04
+    }
+   ],
+   "linking": [
+    {
+     "span": "Did you",
+     "type": "palatalization",
+     "ipa": "/ˈdɪdʒu/",
+     "noteJa": "Did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジュー」のように聞こえます。"
+    },
+    {
+     "span": "call earlier",
+     "type": "linking",
+     "ipa": "/kɔl‿ˈɝliər/",
+     "noteJa": "call の語尾の /l/ が次の earlier の母音につながって、「コール アーリアー」ではなく「コーラーリアー」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "female",
+   "startSec": 4.128,
+   "endSec": 9.765,
+   "text": "Yes, that was me. My son turns seven this year, and he can't swim yet.",
+   "translationJa": "はい、私です。息子が今年 7 歳になるんですが、まだ泳げないんです。",
+   "chunks": [
+    {
+     "text": "Yes, that was me.",
+     "startSec": 4.128,
+     "endSec": 5.368
+    },
+    {
+     "text": "My son turns seven this year,",
+     "startSec": 5.808,
+     "endSec": 7.468
+    },
+    {
+     "text": "and he can't swim yet.",
+     "startSec": 7.828,
+     "endSec": 8.888
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 4.128,
+     "endSec": 4.388
+    },
+    {
+     "text": "that",
+     "startSec": 4.788,
+     "endSec": 4.948
+    },
+    {
+     "text": "was",
+     "startSec": 4.948,
+     "endSec": 5.108
+    },
+    {
+     "text": "me.",
+     "startSec": 5.108,
+     "endSec": 5.368
+    },
+    {
+     "text": "My",
+     "startSec": 5.808,
+     "endSec": 6.008
+    },
+    {
+     "text": "son",
+     "startSec": 6.008,
+     "endSec": 6.288
+    },
+    {
+     "text": "turns",
+     "startSec": 6.288,
+     "endSec": 6.548
+    },
+    {
+     "text": "seven",
+     "startSec": 6.548,
+     "endSec": 6.928
+    },
+    {
+     "text": "this",
+     "startSec": 6.928,
+     "endSec": 7.188
+    },
+    {
+     "text": "year,",
+     "startSec": 7.188,
+     "endSec": 7.468
+    },
+    {
+     "text": "and",
+     "startSec": 7.828,
+     "endSec": 7.928
+    },
+    {
+     "text": "he",
+     "startSec": 7.928,
+     "endSec": 8.048
+    },
+    {
+     "text": "can't",
+     "startSec": 8.048,
+     "endSec": 8.368
+    },
+    {
+     "text": "swim",
+     "startSec": 8.368,
+     "endSec": 8.588
+    },
+    {
+     "text": "yet.",
+     "startSec": 8.588,
+     "endSec": 8.888
+    }
+   ],
+   "linking": [
+    {
+     "span": "this year,",
+     "type": "palatalization",
+     "ipa": "/ðɪʃ jɪr/",
+     "noteJa": "this の語尾の /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ディス イヤー」ではなく「ディッシュ イヤー」のように聞こえます。"
+    },
+    {
+     "span": "can't swim",
+     "type": "elision",
+     "ipa": "/kæn swɪm/",
+     "noteJa": "can't の語尾の /t/ が次の子音 /s/ の前でほとんど聞こえなくなり、「キャント スウィム」ではなく「キャン スウィム」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "startSec": 10.265,
+   "endSec": 13.783,
+   "text": "No problem. Would you like a group class or private lessons?",
+   "translationJa": "大丈夫ですよ。グループレッスンと個人レッスン、どちらがいいですか?",
+   "chunks": [
+    {
+     "text": "No problem.",
+     "startSec": 10.265,
+     "endSec": 10.865
+    },
+    {
+     "text": "Would you like a group class",
+     "startSec": 11.225,
+     "endSec": 12.185
+    },
+    {
+     "text": "or private lessons?",
+     "startSec": 12.185,
+     "endSec": 13.145
+    }
+   ],
+   "words": [
+    {
+     "text": "No",
+     "startSec": 10.265,
+     "endSec": 10.425
+    },
+    {
+     "text": "problem.",
+     "startSec": 10.425,
+     "endSec": 10.865
+    },
+    {
+     "text": "Would",
+     "startSec": 11.225,
+     "endSec": 11.325
+    },
+    {
+     "text": "you",
+     "startSec": 11.325,
+     "endSec": 11.425
+    },
+    {
+     "text": "like",
+     "startSec": 11.425,
+     "endSec": 11.565
+    },
+    {
+     "text": "a",
+     "startSec": 11.565,
+     "endSec": 11.685
+    },
+    {
+     "text": "group",
+     "startSec": 11.685,
+     "endSec": 11.885
+    },
+    {
+     "text": "class",
+     "startSec": 11.885,
+     "endSec": 12.185
+    },
+    {
+     "text": "or",
+     "startSec": 12.185,
+     "endSec": 12.505
+    },
+    {
+     "text": "private",
+     "startSec": 12.505,
+     "endSec": 12.785
+    },
+    {
+     "text": "lessons?",
+     "startSec": 12.785,
+     "endSec": 13.145
+    }
+   ],
+   "linking": [
+    {
+     "span": "Would you",
+     "type": "palatalization",
+     "ipa": "/ˈwʊdʒu/",
+     "noteJa": "Would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウッジュー」のように聞こえます。"
+    },
+    {
+     "span": "like a",
+     "type": "linking",
+     "ipa": "/laɪk‿ə/",
+     "noteJa": "like の語尾の /k/ が次の a につながって、「ライク ア」ではなく「ライカ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "startSec": 14.283,
+   "endSec": 18.334,
+   "text": "A group class, please. Could you tell me when the classes are?",
+   "translationJa": "グループレッスンでお願いします。いつクラスがあるか教えてもらえますか?",
+   "chunks": [
+    {
+     "text": "A group class, please.",
+     "startSec": 14.283,
+     "endSec": 15.643
+    },
+    {
+     "text": "Could you tell me",
+     "startSec": 16.363,
+     "endSec": 16.923
+    },
+    {
+     "text": "when the classes are?",
+     "startSec": 16.923,
+     "endSec": 17.843
+    }
+   ],
+   "words": [
+    {
+     "text": "A",
+     "startSec": 14.283,
+     "endSec": 14.363
+    },
+    {
+     "text": "group",
+     "startSec": 14.363,
+     "endSec": 14.583
+    },
+    {
+     "text": "class,",
+     "startSec": 14.583,
+     "endSec": 15.003
+    },
+    {
+     "text": "please.",
+     "startSec": 15.403,
+     "endSec": 15.643
+    },
+    {
+     "text": "Could",
+     "startSec": 16.363,
+     "endSec": 16.443
+    },
+    {
+     "text": "you",
+     "startSec": 16.443,
+     "endSec": 16.563
+    },
+    {
+     "text": "tell",
+     "startSec": 16.563,
+     "endSec": 16.803
+    },
+    {
+     "text": "me",
+     "startSec": 16.803,
+     "endSec": 16.923
+    },
+    {
+     "text": "when",
+     "startSec": 16.923,
+     "endSec": 17.083
+    },
+    {
+     "text": "the",
+     "startSec": 17.083,
+     "endSec": 17.183
+    },
+    {
+     "text": "classes",
+     "startSec": 17.183,
+     "endSec": 17.483
+    },
+    {
+     "text": "are?",
+     "startSec": 17.483,
+     "endSec": 17.843
+    }
+   ],
+   "linking": [
+    {
+     "span": "Could you",
+     "type": "palatalization",
+     "ipa": "/ˈkʊdʒu/",
+     "noteJa": "Could の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「クッド ユー」ではなく「クッジュー」のように聞こえます。"
+    },
+    {
+     "span": "classes are?",
+     "type": "linking",
+     "ipa": "/ˈklæsɪz‿ɑr/",
+     "noteJa": "classes の語尾の /z/ が次の are の母音につながって、「クラシズ アー」ではなく「クラスィザー」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "startSec": 18.834,
+   "endSec": 23.176,
+   "text": "We have classes on Saturdays and Wednesdays. Which day would your son like?",
+   "translationJa": "土曜と水曜にクラスがあります。息子さんはどちらの曜日がいいですか?",
+   "chunks": [
+    {
+     "text": "We have classes on Saturdays and Wednesdays.",
+     "startSec": 18.834,
+     "endSec": 20.914
+    },
+    {
+     "text": "Which day would your son like?",
+     "startSec": 21.494,
+     "endSec": 22.714
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 18.834,
+     "endSec": 18.934
+    },
+    {
+     "text": "have",
+     "startSec": 18.934,
+     "endSec": 19.054
+    },
+    {
+     "text": "classes",
+     "startSec": 19.054,
+     "endSec": 19.394
+    },
+    {
+     "text": "on",
+     "startSec": 19.394,
+     "endSec": 19.694
+    },
+    {
+     "text": "Saturdays",
+     "startSec": 19.694,
+     "endSec": 20.074
+    },
+    {
+     "text": "and",
+     "startSec": 20.074,
+     "endSec": 20.414
+    },
+    {
+     "text": "Wednesdays.",
+     "startSec": 20.414,
+     "endSec": 20.914
+    },
+    {
+     "text": "Which",
+     "startSec": 21.494,
+     "endSec": 21.654
+    },
+    {
+     "text": "day",
+     "startSec": 21.654,
+     "endSec": 21.874
+    },
+    {
+     "text": "would",
+     "startSec": 21.874,
+     "endSec": 22.074
+    },
+    {
+     "text": "your",
+     "startSec": 22.074,
+     "endSec": 22.194
+    },
+    {
+     "text": "son",
+     "startSec": 22.194,
+     "endSec": 22.414
+    },
+    {
+     "text": "like?",
+     "startSec": 22.414,
+     "endSec": 22.714
+    }
+   ],
+   "linking": [
+    {
+     "span": "classes on",
+     "type": "linking",
+     "ipa": "/ˈklæsɪz‿ɑn/",
+     "noteJa": "classes の語尾の /z/ が次の on の母音につながって、「クラシズ オン」ではなく「クラスィゾン」のように一息で聞こえます。"
+    },
+    {
+     "span": "would your",
+     "type": "palatalization",
+     "ipa": "/wʊdʒər/",
+     "noteJa": "would の語尾の /d/ が次の your の /j/ と混ざって /dʒ/ になり、「ウッド ユア」ではなく「ウッジャ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "startSec": 23.676,
+   "endSec": 28.29,
+   "text": "Saturday is better. Last year, he took a few lessons at another pool.",
+   "translationJa": "土曜がいいです。去年、別のプールで何回かレッスンを受けたことがあります。",
+   "chunks": [
+    {
+     "text": "Saturday is better.",
+     "startSec": 23.676,
+     "endSec": 24.716
+    },
+    {
+     "text": "Last year,",
+     "startSec": 25.076,
+     "endSec": 25.676
+    },
+    {
+     "text": "he took a few lessons at another pool.",
+     "startSec": 25.976,
+     "endSec": 27.716
+    }
+   ],
+   "words": [
+    {
+     "text": "Saturday",
+     "startSec": 23.676,
+     "endSec": 24.056
+    },
+    {
+     "text": "is",
+     "startSec": 24.056,
+     "endSec": 24.396
+    },
+    {
+     "text": "better.",
+     "startSec": 24.396,
+     "endSec": 24.716
+    },
+    {
+     "text": "Last",
+     "startSec": 25.076,
+     "endSec": 25.256
+    },
+    {
+     "text": "year,",
+     "startSec": 25.256,
+     "endSec": 25.676
+    },
+    {
+     "text": "he",
+     "startSec": 25.976,
+     "endSec": 26.076
+    },
+    {
+     "text": "took",
+     "startSec": 26.076,
+     "endSec": 26.256
+    },
+    {
+     "text": "a",
+     "startSec": 26.256,
+     "endSec": 26.396
+    },
+    {
+     "text": "few",
+     "startSec": 26.396,
+     "endSec": 26.576
+    },
+    {
+     "text": "lessons",
+     "startSec": 26.576,
+     "endSec": 26.876
+    },
+    {
+     "text": "at",
+     "startSec": 26.876,
+     "endSec": 27.156
+    },
+    {
+     "text": "another",
+     "startSec": 27.156,
+     "endSec": 27.396
+    },
+    {
+     "text": "pool.",
+     "startSec": 27.396,
+     "endSec": 27.716
+    }
+   ],
+   "linking": [
+    {
+     "span": "Last year,",
+     "type": "palatalization",
+     "ipa": "/læʃ jɪr/",
+     "noteJa": "Last の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ラスト イヤー」ではなく「ラッシュ イヤー」のように聞こえます。"
+    },
+    {
+     "span": "took a",
+     "type": "linking",
+     "ipa": "/tʊk‿ə/",
+     "noteJa": "took の語尾の /k/ が次の a につながって、「トゥック ア」ではなく「トゥッカ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "startSec": 28.79,
+   "endSec": 32.183,
+   "text": "OK. Is your son comfortable with water on his face?",
+   "translationJa": "わかりました。息子さんは顔に水がかかっても平気ですか?",
+   "chunks": [
+    {
+     "text": "OK. Is your son comfortable",
+     "startSec": 28.79,
+     "endSec": 30.39
+    },
+    {
+     "text": "with water on his face?",
+     "startSec": 30.39,
+     "endSec": 31.57
+    }
+   ],
+   "words": [
+    {
+     "text": "OK.",
+     "startSec": 28.79,
+     "endSec": 29.05
+    },
+    {
+     "text": "Is",
+     "startSec": 29.43,
+     "endSec": 29.55
+    },
+    {
+     "text": "your",
+     "startSec": 29.55,
+     "endSec": 29.69
+    },
+    {
+     "text": "son",
+     "startSec": 29.69,
+     "endSec": 29.95
+    },
+    {
+     "text": "comfortable",
+     "startSec": 29.95,
+     "endSec": 30.39
+    },
+    {
+     "text": "with",
+     "startSec": 30.39,
+     "endSec": 30.73
+    },
+    {
+     "text": "water",
+     "startSec": 30.73,
+     "endSec": 30.97
+    },
+    {
+     "text": "on",
+     "startSec": 30.97,
+     "endSec": 31.23
+    },
+    {
+     "text": "his",
+     "startSec": 31.23,
+     "endSec": 31.33
+    },
+    {
+     "text": "face?",
+     "startSec": 31.33,
+     "endSec": 31.57
+    }
+   ],
+   "linking": [
+    {
+     "span": "Is your",
+     "type": "palatalization",
+     "ipa": "/ɪʒ jər/",
+     "noteJa": "Is の語尾の /z/ が次の your の /j/ と混ざって /ʒ/ になり、「イズ ユア」ではなく「イジャ」のように聞こえます。"
+    },
+    {
+     "span": "water on",
+     "type": "flapping",
+     "ipa": "/ˈwɔɾər‿ɑn/",
+     "noteJa": "water の /t/ が母音に挟まれて日本語の「ラ」行に近い音になり、次の on にもつながって、「ウォーター オン」ではなく「ウォーラロン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "startSec": 32.683,
+   "endSec": 36.731,
+   "text": "Mostly, yes, but he doesn't like water in his eyes.",
+   "translationJa": "だいたい大丈夫ですが、目に水が入るのは苦手です。",
+   "chunks": [
+    {
+     "text": "Mostly, yes,",
+     "startSec": 32.683,
+     "endSec": 33.663
+    },
+    {
+     "text": "but he doesn't like water in his eyes.",
+     "startSec": 34.043,
+     "endSec": 35.723
+    }
+   ],
+   "words": [
+    {
+     "text": "Mostly,",
+     "startSec": 32.683,
+     "endSec": 33.023
+    },
+    {
+     "text": "yes,",
+     "startSec": 33.363,
+     "endSec": 33.663
+    },
+    {
+     "text": "but",
+     "startSec": 34.043,
+     "endSec": 34.163
+    },
+    {
+     "text": "he",
+     "startSec": 34.163,
+     "endSec": 34.303
+    },
+    {
+     "text": "doesn't",
+     "startSec": 34.303,
+     "endSec": 34.643
+    },
+    {
+     "text": "like",
+     "startSec": 34.643,
+     "endSec": 34.783
+    },
+    {
+     "text": "water",
+     "startSec": 34.783,
+     "endSec": 35.103
+    },
+    {
+     "text": "in",
+     "startSec": 35.103,
+     "endSec": 35.363
+    },
+    {
+     "text": "his",
+     "startSec": 35.363,
+     "endSec": 35.503
+    },
+    {
+     "text": "eyes.",
+     "startSec": 35.503,
+     "endSec": 35.723
+    }
+   ],
+   "linking": [
+    {
+     "span": "doesn't like",
+     "type": "elision",
+     "ipa": "/ˈdʌzən laɪk/",
+     "noteJa": "doesn't の語尾の /t/ が次の子音 /l/ の前でほとんど聞こえなくなり、「ダズント ライク」ではなく「ダズン ライク」のように聞こえます。"
+    },
+    {
+     "span": "in his",
+     "type": "weak-form",
+     "ipa": "/ɪn‿ɪz/",
+     "noteJa": "his が弱く発音されて /h/ が落ち、前の in につながって、「イン ヒズ」ではなく「イニズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "startSec": 37.231,
+   "endSec": 40.829,
+   "text": "Then goggles will help. I also need you to fill out this form.",
+   "translationJa": "それならゴーグルがあると楽ですよ。それと、この用紙に記入していただく必要があります。",
+   "chunks": [
+    {
+     "text": "Then goggles will help.",
+     "startSec": 37.231,
+     "endSec": 38.371
+    },
+    {
+     "text": "I also need you",
+     "startSec": 38.371,
+     "endSec": 39.371
+    },
+    {
+     "text": "to fill out this form.",
+     "startSec": 39.371,
+     "endSec": 40.291
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 37.231,
+     "endSec": 37.411
+    },
+    {
+     "text": "goggles",
+     "startSec": 37.411,
+     "endSec": 37.691
+    },
+    {
+     "text": "will",
+     "startSec": 37.691,
+     "endSec": 38.051
+    },
+    {
+     "text": "help.",
+     "startSec": 38.051,
+     "endSec": 38.371
+    },
+    {
+     "text": "I",
+     "startSec": 38.371,
+     "endSec": 38.751
+    },
+    {
+     "text": "also",
+     "startSec": 38.751,
+     "endSec": 38.951
+    },
+    {
+     "text": "need",
+     "startSec": 38.951,
+     "endSec": 39.211
+    },
+    {
+     "text": "you",
+     "startSec": 39.211,
+     "endSec": 39.371
+    },
+    {
+     "text": "to",
+     "startSec": 39.371,
+     "endSec": 39.471
+    },
+    {
+     "text": "fill",
+     "startSec": 39.471,
+     "endSec": 39.651
+    },
+    {
+     "text": "out",
+     "startSec": 39.651,
+     "endSec": 39.811
+    },
+    {
+     "text": "this",
+     "startSec": 39.811,
+     "endSec": 39.991
+    },
+    {
+     "text": "form.",
+     "startSec": 39.991,
+     "endSec": 40.291
+    }
+   ],
+   "linking": [
+    {
+     "span": "need you",
+     "type": "palatalization",
+     "ipa": "/ˈnidʒu/",
+     "noteJa": "need の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ニード ユー」ではなく「ニージュー」のように聞こえます。"
+    },
+    {
+     "span": "fill out",
+     "type": "linking",
+     "ipa": "/fɪl‿aʊt/",
+     "noteJa": "fill の語尾の /l/ が次の out の母音につながって、「フィル アウト」ではなく「フィラウト」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "startSec": 41.329,
+   "endSec": 45.858,
+   "text": "Here it is. I heard you offer a free trial class. Is that right?",
+   "translationJa": "はい、どうぞ。無料の体験クラスがあると聞いたんですが、本当ですか?",
+   "chunks": [
+    {
+     "text": "Here it is.",
+     "startSec": 41.329,
+     "endSec": 41.949
+    },
+    {
+     "text": "I heard you offer a free trial class.",
+     "startSec": 42.229,
+     "endSec": 44.229
+    },
+    {
+     "text": "Is that right?",
+     "startSec": 44.809,
+     "endSec": 45.409
+    }
+   ],
+   "words": [
+    {
+     "text": "Here",
+     "startSec": 41.329,
+     "endSec": 41.509
+    },
+    {
+     "text": "it",
+     "startSec": 41.509,
+     "endSec": 41.709
+    },
+    {
+     "text": "is.",
+     "startSec": 41.709,
+     "endSec": 41.949
+    },
+    {
+     "text": "I",
+     "startSec": 42.229,
+     "endSec": 42.409
+    },
+    {
+     "text": "heard",
+     "startSec": 42.409,
+     "endSec": 42.629
+    },
+    {
+     "text": "you",
+     "startSec": 42.629,
+     "endSec": 42.809
+    },
+    {
+     "text": "offer",
+     "startSec": 42.809,
+     "endSec": 43.069
+    },
+    {
+     "text": "a",
+     "startSec": 43.069,
+     "endSec": 43.229
+    },
+    {
+     "text": "free",
+     "startSec": 43.229,
+     "endSec": 43.409
+    },
+    {
+     "text": "trial",
+     "startSec": 43.409,
+     "endSec": 43.749
+    },
+    {
+     "text": "class.",
+     "startSec": 43.749,
+     "endSec": 44.229
+    },
+    {
+     "text": "Is",
+     "startSec": 44.809,
+     "endSec": 44.949
+    },
+    {
+     "text": "that",
+     "startSec": 44.949,
+     "endSec": 45.129
+    },
+    {
+     "text": "right?",
+     "startSec": 45.129,
+     "endSec": 45.409
+    }
+   ],
+   "linking": [
+    {
+     "span": "heard you",
+     "type": "palatalization",
+     "ipa": "/ˈhɝdʒu/",
+     "noteJa": "heard の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ハード ユー」ではなく「ハージュー」のように聞こえます。"
+    },
+    {
+     "span": "offer a",
+     "type": "linking",
+     "ipa": "/ˈɔfər‿ə/",
+     "noteJa": "offer の語尾の /r/ が次の a につながって、「オファー ア」ではなく「オファラ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "male",
+   "startSec": 46.358,
+   "endSec": 50.374,
+   "text": "Yes, that's right. We'll meet you and your son here on Saturday at ten.",
+   "translationJa": "はい、そのとおりです。では土曜の 10 時に、ここでお二人をお待ちしています。",
+   "chunks": [
+    {
+     "text": "Yes, that's right.",
+     "startSec": 46.358,
+     "endSec": 47.218
+    },
+    {
+     "text": "We'll meet you and your son here",
+     "startSec": 47.518,
+     "endSec": 48.758
+    },
+    {
+     "text": "on Saturday at ten.",
+     "startSec": 48.758,
+     "endSec": 49.838
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 46.358,
+     "endSec": 46.538
+    },
+    {
+     "text": "that's",
+     "startSec": 46.778,
+     "endSec": 46.998
+    },
+    {
+     "text": "right.",
+     "startSec": 46.998,
+     "endSec": 47.218
+    },
+    {
+     "text": "We'll",
+     "startSec": 47.518,
+     "endSec": 47.758
+    },
+    {
+     "text": "meet",
+     "startSec": 47.758,
+     "endSec": 47.878
+    },
+    {
+     "text": "you",
+     "startSec": 47.878,
+     "endSec": 48.098
+    },
+    {
+     "text": "and",
+     "startSec": 48.098,
+     "endSec": 48.198
+    },
+    {
+     "text": "your",
+     "startSec": 48.198,
+     "endSec": 48.318
+    },
+    {
+     "text": "son",
+     "startSec": 48.318,
+     "endSec": 48.538
+    },
+    {
+     "text": "here",
+     "startSec": 48.538,
+     "endSec": 48.758
+    },
+    {
+     "text": "on",
+     "startSec": 48.758,
+     "endSec": 48.938
+    },
+    {
+     "text": "Saturday",
+     "startSec": 48.938,
+     "endSec": 49.218
+    },
+    {
+     "text": "at",
+     "startSec": 49.218,
+     "endSec": 49.578
+    },
+    {
+     "text": "ten.",
+     "startSec": 49.578,
+     "endSec": 49.838
+    }
+   ],
+   "linking": [
+    {
+     "span": "meet you",
+     "type": "palatalization",
+     "ipa": "/ˈmitʃu/",
+     "noteJa": "meet の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「ミート ユー」ではなく「ミーチュー」のように聞こえます。"
+    },
+    {
+     "span": "here on",
+     "type": "linking",
+     "ipa": "/hɪr‿ɑn/",
+     "noteJa": "here の語尾の /r/ が次の on の母音につながって、「ヒア オン」ではなく「ヒアロン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "female",
+   "startSec": 50.874,
+   "endSec": 54.912,
+   "text": "Perfect. I'll let you know if anything changes. Thanks!",
+   "translationJa": "よかった。予定が変わったらお知らせしますね。ありがとうございます!",
+   "chunks": [
+    {
+     "text": "Perfect.",
+     "startSec": 50.874,
+     "endSec": 51.234
+    },
+    {
+     "text": "I'll let you know if anything changes.",
+     "startSec": 51.614,
+     "endSec": 53.194
+    },
+    {
+     "text": "Thanks!",
+     "startSec": 53.194,
+     "endSec": 54.454
+    }
+   ],
+   "words": [
+    {
+     "text": "Perfect.",
+     "startSec": 50.874,
+     "endSec": 51.234
+    },
+    {
+     "text": "I'll",
+     "startSec": 51.614,
+     "endSec": 51.894
+    },
+    {
+     "text": "let",
+     "startSec": 51.894,
+     "endSec": 52.054
+    },
+    {
+     "text": "you",
+     "startSec": 52.054,
+     "endSec": 52.174
+    },
+    {
+     "text": "know",
+     "startSec": 52.174,
+     "endSec": 52.354
+    },
+    {
+     "text": "if",
+     "startSec": 52.354,
+     "endSec": 52.534
+    },
+    {
+     "text": "anything",
+     "startSec": 52.534,
+     "endSec": 52.714
+    },
+    {
+     "text": "changes.",
+     "startSec": 52.714,
+     "endSec": 53.194
+    },
+    {
+     "text": "Thanks!",
+     "startSec": 53.194,
+     "endSec": 54.454
+    }
+   ],
+   "linking": [
+    {
+     "span": "let you",
+     "type": "palatalization",
+     "ipa": "/ˈlɛtʃu/",
+     "noteJa": "let の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「レット ユー」ではなく「レッチュー」のように聞こえます。"
+    },
+    {
+     "span": "if anything",
+     "type": "linking",
+     "ipa": "/ɪf‿ˈɛniθɪŋ/",
+     "noteJa": "if の語尾の /f/ が次の anything の母音につながって、「イフ エニシング」ではなく「イフェニシング」のように一息で聞こえます。"
+    }
+   ]
+  }
+ ]
+}

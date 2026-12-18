@@ -2,6 +2,36 @@
 
 ミミトレ (App ID 6837503600) の審査提出記録。run ID・時刻・ゲート結果を残す。
 
+## v1.41 (build 53) — 2026-12-18 (希少音変化レッスン拡充・第 17 波 #104 intrusion 補強 + palatalization 補強 + v1.40 承認記録)
+
+- セッション開始: 2026-12-18 15:25 JST。v1.40 (build 52) の公開検知 (iTunes Lookup jp = 1.40 @ `2026-12-18T06:02:34Z` = `2026-12-18 15:02:34 JST`、監督側 15:19 JST 定期チェック) により自動開始 (オーナー決定 2026-12-07 / 2026-12-14)。提出期限 18:25 JST。release-prep #219。提出経路・時刻・ゲート結果は申請記録 PR で追記する。開始時の Mac mini 負荷は load averages 2.46 / 2.27 / 2.97 (上位は Xcode 同梱 Python 99.7%・zsh 67%・シミュレータの calaccessd 6.6% で、他作業によるものと判断して止めていない)。
+- 内容テーマ: **希少音変化レッスン拡充・第 17 波 (#104) — 第 12〜16 波棚卸し後の最薄タイプ intrusion (侵入) と palatalization (口蓋化) の補強** および **v1.40 (build 52) の承認記録転記**。
+  - 根拠 (本版前の全 73 レッスン / 836 文 / 注釈 1,186 件の実物棚卸し・15:28 JST、`origin/main` = `eddd57b`): linking 261 (67 本) / weak-form 154 (42 本) / elision 142 (39 本) / flapping 138 (49 本) / assimilation 130 (17 本) / reduction 121 (30 本・焦点特化 10 本) / **palatalization 121 (28 本・焦点特化 10 本)** / **intrusion 119 (22 本・焦点特化 9 本)**。最薄は intrusion。次点は palatalization と reduction が同数 121 だったため、出現レッスン数が少ない palatalization (28 本。reduction は 30 本) を 2 つ目に選んだ。v1.40 台帳の見込み (「本版後の最薄は intrusion 119 / palatalization 121 / reduction 121」) と実測は一致した。
+  - 新規レッスン 4 本を既存パイプライン (Google Cloud TTS Neural2 / `configHash = 1b1725b9a69efe25` 不変) で生成し、iPhone 登録表 (`src/features/lesson/registry.ts`) と Apple Watch 同梱資産 (`targets/watch/Lessons/` 154 ファイル、`targets/watch/LocalPlayback.swift` の `orderedIds`) を全 77 本へ更新した。台本はセッション内で執筆した。omp は既定モデルの資格情報がなく (`ZAI_API_KEY` 未設定。15:27 JST に `omp -p` で確認し、`models.yml` かプロバイダのキーを求めるエラーで停止)、指示の例外規定に従い DSH 本体で実施した。検証には `generate_scripts.py` の `validate_script` (focus `{type, minCount}` を含む) と、注釈 span が空白区切りトークン列に一致するかの確認を使った。TTS 前に独立レビュー (Claude サブエージェント) を実施し、要修正 1 件 (`can't swim` の解説のカタカナ) と推奨 6 件 (`flying into` の表記、`buy one months ago` の語順、`asked my` の IPA、`sea, and` の読点を外して渡り音を保つ、訳文 2 か所、計画メモの時間軸) を反映した (you の IPA を /ə/ に統一する推奨は、既存レッスンにも /u/ 形があるため見送り)。
+    - `at-the-travel-agency` (会話・中級・旅行代理店で記念旅行を相談する): 侵入 14 件 (注釈計 24)
+    - `my-new-puppy` (モノローグ・初級・子犬が家にやってきた): 侵入 13 件 (注釈計 24)
+    - `signing-up-for-swimming-lessons` (会話・初級・子どもの水泳教室に申し込む): 口蓋化 11 件 (注釈計 24)
+    - `working-from-home` (モノローグ・中級・在宅勤務を始めて): 口蓋化 10 件 (注釈計 24)
+  - 音変化タイプ別の母数 (前後・全レッスン 73 → 77 本 / 836 → 885 文 / 注釈 1,186 → 1,282 件):
+    - `intrusion` (侵入): **22 → 24 レッスン** / **119 → 146 注釈** (+27)。焦点特化レッスンは **9 → 11 本**。
+    - `palatalization` (口蓋化): **28 → 30 レッスン** / **121 → 142 注釈** (+21)。焦点特化レッスンは **10 → 12 本**。
+    - 参考: linking 261 → 290 件、elision 142 → 152 件、flapping 138 → 145 件、weak-form 154 → 155 件、reduction 121 → 122 件、assimilation 130 件 (変更なし)。会話 45 → 47 本 / モノローグ 28 → 30 本、初級 38 → 40 本 / 中級 35 → 37 本。本版後の最薄は reduction 122 / assimilation 130。
+  - TTS 使用量 (`tools/content/usage/monthly-2026-12.json`): 2026-12 累計 **72,419 → 75,657 文字** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 8.41%)。新規 4 本の初回生成 3,238 文字で、一貫性ゲートは 4 本とも初回で PASS (再生成なし)。
+  - アプリバージョンを `src/config/appConfig.json` で `1.40 → 1.41` に更新。説明文・プロモーションテキスト・レビューノートの収録数を 77 本 / 1,282 か所 (会話 47・モノローグ 30・初級 40・中級 37) に更新した (効果の断言・競合への言及は追加していない。レビューノートは 4,000 文字上限のため 1.36〜1.40 の記述を統合した)。What's New (ja) を追加。価格・課金・法務申告・アプリ本体コードの変更は無し。advanced レベルは導入していない。
+
+### 前版 v1.40 (build 52) の承認・公開 (2026-12-18 15:02 JST 公開 / 15:19 JST 監督側公開確認・15:26 JST v1.41 セッション記録)
+
+v1.40 の申請記録 PR #218 が open のまま v1.40 節を変更しているため、衝突を避けて本節に置いた。
+
+| 項目 | 値 | 取得元・時刻 |
+|---|---|---|
+| 公開日時 | **2026-12-18T06:02:34Z (= 2026-12-18 15:02:34 JST)** / version 1.40 | iTunes Lookup (`id=6837503600&country=jp`、キャッシュバスター付き、`currentVersionReleaseDate`)。監督側の 15:19 JST 定期チェックで実物確認、v1.41 セッションが 15:26 JST に再確認 (jp = 1.40) |
+| reviewSubmission | `5ae50bb9-5cd2-4582-ba72-eb86e34d4e38` (IOS)、submittedDate `2026-12-17T21:18:13.677Z` (= `2026-12-18 06:18:13 JST`)、state = **COMPLETE**、item 1 件 = **APPROVED** | ASC API (`apps/6837503600/reviewSubmissions` + `/reviewSubmissions/{id}/items`) / 2026-12-18 15:26 JST |
+| ASC 版状態 | **v1.40 = READY_FOR_SALE** (version `44ca7e88-ffa2-489b-aae9-441f78dd52c4`、createdDate `2026-12-17T13:17:34-08:00` = `2026-12-18 06:17:34 JST`、`releaseType = AFTER_APPROVAL`) / `appStoreState = READY_FOR_SALE` / `appVersionState = READY_FOR_DISTRIBUTION` | ASC API (`apps/6837503600/appStoreVersions?include=build`) / 2026-12-18 15:26 JST |
+| build | **52** (id `4946ebfe-9d87-4b3b-a27b-5d3fb8d3f593`、`processingState = VALID`、`usesNonExemptEncryption = false`、uploadedDate `2026-12-17T13:11:24-08:00` = `2026-12-18 06:11:24 JST`)。版に割当たる build を `include=build` で確認。ASC の最大 build = 52 → 次は **build 53** | ASC API (`builds?filter[app]=6837503600&sort=-uploadedDate`・`appStoreVersions?…&include=build`) / 2026-12-18 15:26 JST |
+| 申請記録 PR | **PR #218 は open のまま未マージ** (`docs(appstore): v1.40 (build 52) 申請記録を追記`、2026-12-17T21:19:07Z 作成)。v1.40 の提出経路・提出前ゲートの記録は #218 側にある。v1.41 の実施指示でマージ対象として明示されていないため、本セッションでは #218 をマージしていない | `gh pr list --state open` / 2026-12-18 15:25 JST |
+| 所要 | 提出 `2026-12-18 06:18:13 JST` (`submittedDate`) → 公開 `2026-12-18 15:02:34 JST` = **約 8 時間 44 分** (前版 v1.39 は約 9 時間 23 分) | `submittedDate` (ASC API) と公開日時 (Lookup) から算出 |
+
 ## v1.40 (build 52) — 2026-12-18 (希少音変化レッスン拡充・第 16 波 #104 assimilation 補強 + elision 補強 + v1.39 承認記録)
 
 - セッション開始: 2026-12-18 05:34 JST。v1.39 (build 51) の公開検知 (iTunes Lookup jp = 1.39 @ `2026-12-17T20:06:01Z` = `2026-12-18 05:06:01 JST`、監督側 05:29 JST 定期チェック) により自動開始 (オーナー決定 2026-12-07 / 2026-12-14)。提出期限 08:34 JST。release-prep #216。提出経路・時刻・ゲート結果は申請記録 PR で追記する。開始時の Mac mini 負荷は load averages 7.23 / 11.68 / 7.92 (上位は `mds_stores`・Xcode 同梱 Python・`simctl` で、他作業によるものと判断して止めていない)。
