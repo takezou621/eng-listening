@@ -1,0 +1,1296 @@
+{
+ "id": "at-the-tea-shop",
+ "title": "At the Tea Shop",
+ "titleJa": "お茶の専門店で贈り物を選ぶ",
+ "type": "conversation",
+ "level": "intermediate",
+ "category": "tea-shop",
+ "audio": "audio.m4a",
+ "durationSec": 56.525,
+ "speakerNames": {
+  "female": "Nina",
+  "male": "Sam"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-19T07:53:19Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "male",
+   "startSec": 0.0,
+   "endSec": 3.003,
+   "text": "Hi there. Are you looking for a tea to enjoy at home?",
+   "translationJa": "いらっしゃいませ。ご自宅で楽しむお茶をお探しですか?",
+   "chunks": [
+    {
+     "text": "Hi there.",
+     "startSec": 0.0,
+     "endSec": 0.38
+    },
+    {
+     "text": "Are you looking for a tea",
+     "startSec": 0.38,
+     "endSec": 1.6
+    },
+    {
+     "text": "to enjoy at home?",
+     "startSec": 1.6,
+     "endSec": 2.52
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi",
+     "startSec": 0.0,
+     "endSec": 0.16
+    },
+    {
+     "text": "there.",
+     "startSec": 0.16,
+     "endSec": 0.38
+    },
+    {
+     "text": "Are",
+     "startSec": 0.38,
+     "endSec": 0.76
+    },
+    {
+     "text": "you",
+     "startSec": 0.76,
+     "endSec": 0.88
+    },
+    {
+     "text": "looking",
+     "startSec": 0.88,
+     "endSec": 1.1
+    },
+    {
+     "text": "for",
+     "startSec": 1.1,
+     "endSec": 1.32
+    },
+    {
+     "text": "a",
+     "startSec": 1.32,
+     "endSec": 1.4
+    },
+    {
+     "text": "tea",
+     "startSec": 1.4,
+     "endSec": 1.6
+    },
+    {
+     "text": "to",
+     "startSec": 1.6,
+     "endSec": 1.76
+    },
+    {
+     "text": "enjoy",
+     "startSec": 1.76,
+     "endSec": 2.02
+    },
+    {
+     "text": "at",
+     "startSec": 2.02,
+     "endSec": 2.26
+    },
+    {
+     "text": "home?",
+     "startSec": 2.26,
+     "endSec": 2.52
+    }
+   ],
+   "linking": [
+    {
+     "span": "for a",
+     "type": "linking",
+     "ipa": "/fər‿ə/",
+     "noteJa": "for の語尾の /r/ が次の a につながって、「フォー ア」ではなく「フォラ」のように一息で聞こえます。"
+    },
+    {
+     "span": "to enjoy",
+     "type": "intrusion",
+     "ipa": "/tu‿w‿ɪnˈdʒɔɪ/",
+     "noteJa": "to の母音 /u/ の後ろに /w/ が挟まって enjoy につながり、「トゥー エンジョイ」ではなく「トゥーウィンジョイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "female",
+   "startSec": 3.503,
+   "endSec": 8.616,
+   "text": "Actually, I'm buying a gift for my boss. She always drinks tea at her desk.",
+   "translationJa": "実は、上司への贈り物を買いに来たんです。いつも机でお茶を飲んでいるので。",
+   "chunks": [
+    {
+     "text": "Actually, I'm buying a gift for my boss.",
+     "startSec": 3.503,
+     "endSec": 5.683
+    },
+    {
+     "text": "She always drinks tea at her desk.",
+     "startSec": 6.263,
+     "endSec": 7.943
+    }
+   ],
+   "words": [
+    {
+     "text": "Actually,",
+     "startSec": 3.503,
+     "endSec": 3.903
+    },
+    {
+     "text": "I'm",
+     "startSec": 4.223,
+     "endSec": 4.423
+    },
+    {
+     "text": "buying",
+     "startSec": 4.423,
+     "endSec": 4.603
+    },
+    {
+     "text": "a",
+     "startSec": 4.603,
+     "endSec": 4.803
+    },
+    {
+     "text": "gift",
+     "startSec": 4.803,
+     "endSec": 4.983
+    },
+    {
+     "text": "for",
+     "startSec": 4.983,
+     "endSec": 5.243
+    },
+    {
+     "text": "my",
+     "startSec": 5.243,
+     "endSec": 5.383
+    },
+    {
+     "text": "boss.",
+     "startSec": 5.383,
+     "endSec": 5.683
+    },
+    {
+     "text": "She",
+     "startSec": 6.263,
+     "endSec": 6.483
+    },
+    {
+     "text": "always",
+     "startSec": 6.483,
+     "endSec": 6.783
+    },
+    {
+     "text": "drinks",
+     "startSec": 6.783,
+     "endSec": 7.083
+    },
+    {
+     "text": "tea",
+     "startSec": 7.083,
+     "endSec": 7.423
+    },
+    {
+     "text": "at",
+     "startSec": 7.423,
+     "endSec": 7.583
+    },
+    {
+     "text": "her",
+     "startSec": 7.583,
+     "endSec": 7.703
+    },
+    {
+     "text": "desk.",
+     "startSec": 7.703,
+     "endSec": 7.943
+    }
+   ],
+   "linking": [
+    {
+     "span": "buying a",
+     "type": "linking",
+     "ipa": "/ˈbaɪɪŋ‿ə/",
+     "noteJa": "buying の語尾の /ŋ/ が次の a につながって、「バイイング ア」ではなく「バイインガ」のように一息で聞こえます。"
+    },
+    {
+     "span": "She always",
+     "type": "intrusion",
+     "ipa": "/ʃi‿j‿ˈɔlweɪz/",
+     "noteJa": "She の母音 /i/ の後ろに /j/ が挟まって always につながり、「シー オールウェイズ」ではなく「シーヨールウェイズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "startSec": 9.116,
+   "endSec": 13.275,
+   "text": "How about this green tea from Shizuoka? It's one of our most popular.",
+   "translationJa": "こちらの静岡の緑茶はいかがですか? いちばん人気の 1 つです。",
+   "chunks": [
+    {
+     "text": "How about this green tea from Shizuoka?",
+     "startSec": 9.116,
+     "endSec": 10.996
+    },
+    {
+     "text": "It's one of our most popular.",
+     "startSec": 11.496,
+     "endSec": 12.656
+    }
+   ],
+   "words": [
+    {
+     "text": "How",
+     "startSec": 9.116,
+     "endSec": 9.256
+    },
+    {
+     "text": "about",
+     "startSec": 9.256,
+     "endSec": 9.416
+    },
+    {
+     "text": "this",
+     "startSec": 9.416,
+     "endSec": 9.616
+    },
+    {
+     "text": "green",
+     "startSec": 9.616,
+     "endSec": 9.856
+    },
+    {
+     "text": "tea",
+     "startSec": 9.856,
+     "endSec": 10.176
+    },
+    {
+     "text": "from",
+     "startSec": 10.176,
+     "endSec": 10.416
+    },
+    {
+     "text": "Shizuoka?",
+     "startSec": 10.416,
+     "endSec": 10.996
+    },
+    {
+     "text": "It's",
+     "startSec": 11.496,
+     "endSec": 11.636
+    },
+    {
+     "text": "one",
+     "startSec": 11.636,
+     "endSec": 11.736
+    },
+    {
+     "text": "of",
+     "startSec": 11.736,
+     "endSec": 11.856
+    },
+    {
+     "text": "our",
+     "startSec": 11.856,
+     "endSec": 11.956
+    },
+    {
+     "text": "most",
+     "startSec": 11.956,
+     "endSec": 12.156
+    },
+    {
+     "text": "popular.",
+     "startSec": 12.156,
+     "endSec": 12.656
+    }
+   ],
+   "linking": [
+    {
+     "span": "How about",
+     "type": "intrusion",
+     "ipa": "/haʊ‿w‿əˈbaʊt/",
+     "noteJa": "How の母音 /aʊ/ の後ろに /w/ が挟まって about につながり、「ハウ アバウト」ではなく「ハウワバウト」のように聞こえます。"
+    },
+    {
+     "span": "one of",
+     "type": "linking",
+     "ipa": "/wʌn‿əv/",
+     "noteJa": "one の語尾の /n/ が次の of の母音につながって、「ワン オブ」ではなく「ワノブ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "startSec": 13.775,
+   "endSec": 18.88,
+   "text": "It smells lovely. Is it very bitter, though? I don't know if she likes that.",
+   "translationJa": "いい香りですね。でも、すごく苦いですか? 彼女が苦いのを好きかどうか分からなくて。",
+   "chunks": [
+    {
+     "text": "It smells lovely.",
+     "startSec": 13.775,
+     "endSec": 14.755
+    },
+    {
+     "text": "Is it very bitter, though?",
+     "startSec": 15.135,
+     "endSec": 16.495
+    },
+    {
+     "text": "I don't know if she likes that.",
+     "startSec": 16.955,
+     "endSec": 18.395
+    }
+   ],
+   "words": [
+    {
+     "text": "It",
+     "startSec": 13.775,
+     "endSec": 13.895
+    },
+    {
+     "text": "smells",
+     "startSec": 13.895,
+     "endSec": 14.135
+    },
+    {
+     "text": "lovely.",
+     "startSec": 14.135,
+     "endSec": 14.755
+    },
+    {
+     "text": "Is",
+     "startSec": 15.135,
+     "endSec": 15.275
+    },
+    {
+     "text": "it",
+     "startSec": 15.275,
+     "endSec": 15.415
+    },
+    {
+     "text": "very",
+     "startSec": 15.415,
+     "endSec": 15.595
+    },
+    {
+     "text": "bitter,",
+     "startSec": 15.595,
+     "endSec": 16.015
+    },
+    {
+     "text": "though?",
+     "startSec": 16.355,
+     "endSec": 16.495
+    },
+    {
+     "text": "I",
+     "startSec": 16.955,
+     "endSec": 17.075
+    },
+    {
+     "text": "don't",
+     "startSec": 17.075,
+     "endSec": 17.335
+    },
+    {
+     "text": "know",
+     "startSec": 17.335,
+     "endSec": 17.475
+    },
+    {
+     "text": "if",
+     "startSec": 17.475,
+     "endSec": 17.635
+    },
+    {
+     "text": "she",
+     "startSec": 17.635,
+     "endSec": 17.795
+    },
+    {
+     "text": "likes",
+     "startSec": 17.795,
+     "endSec": 18.015
+    },
+    {
+     "text": "that.",
+     "startSec": 18.015,
+     "endSec": 18.395
+    }
+   ],
+   "linking": [
+    {
+     "span": "Is it",
+     "type": "linking",
+     "ipa": "/ɪz‿ɪt/",
+     "noteJa": "Is の語尾の /z/ が次の it の母音につながって、「イズ イット」ではなく「イズィット」のように一息で聞こえます。"
+    },
+    {
+     "span": "know if",
+     "type": "intrusion",
+     "ipa": "/noʊ‿w‿ɪf/",
+     "noteJa": "know の母音 /oʊ/ の後ろに /w/ が挟まって if につながり、「ノウ イフ」ではなく「ノウウィフ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "startSec": 19.38,
+   "endSec": 24.631,
+   "text": "Not really. If you brew it slowly at a lower temperature, it tastes quite sweet.",
+   "translationJa": "それほどでもありません。低めの温度でゆっくり淹れると、かなり甘く感じますよ。",
+   "chunks": [
+    {
+     "text": "Not really.",
+     "startSec": 19.38,
+     "endSec": 19.92
+    },
+    {
+     "text": "If you brew it slowly at a lower temperature,",
+     "startSec": 20.32,
+     "endSec": 22.3
+    },
+    {
+     "text": "it tastes quite sweet.",
+     "startSec": 22.7,
+     "endSec": 23.72
+    }
+   ],
+   "words": [
+    {
+     "text": "Not",
+     "startSec": 19.38,
+     "endSec": 19.54
+    },
+    {
+     "text": "really.",
+     "startSec": 19.54,
+     "endSec": 19.92
+    },
+    {
+     "text": "If",
+     "startSec": 20.32,
+     "endSec": 20.46
+    },
+    {
+     "text": "you",
+     "startSec": 20.46,
+     "endSec": 20.56
+    },
+    {
+     "text": "brew",
+     "startSec": 20.56,
+     "endSec": 20.74
+    },
+    {
+     "text": "it",
+     "startSec": 20.74,
+     "endSec": 20.94
+    },
+    {
+     "text": "slowly",
+     "startSec": 20.94,
+     "endSec": 21.2
+    },
+    {
+     "text": "at",
+     "startSec": 21.2,
+     "endSec": 21.54
+    },
+    {
+     "text": "a",
+     "startSec": 21.54,
+     "endSec": 21.62
+    },
+    {
+     "text": "lower",
+     "startSec": 21.62,
+     "endSec": 21.82
+    },
+    {
+     "text": "temperature,",
+     "startSec": 21.82,
+     "endSec": 22.3
+    },
+    {
+     "text": "it",
+     "startSec": 22.7,
+     "endSec": 22.78
+    },
+    {
+     "text": "tastes",
+     "startSec": 22.78,
+     "endSec": 22.96
+    },
+    {
+     "text": "quite",
+     "startSec": 22.96,
+     "endSec": 23.34
+    },
+    {
+     "text": "sweet.",
+     "startSec": 23.34,
+     "endSec": 23.72
+    }
+   ],
+   "linking": [
+    {
+     "span": "brew it",
+     "type": "intrusion",
+     "ipa": "/bru‿w‿ɪt/",
+     "noteJa": "brew の母音 /u/ の後ろに /w/ が挟まって it につながり、「ブルー イット」ではなく「ブルーウィット」のように聞こえます。"
+    },
+    {
+     "span": "slowly at",
+     "type": "intrusion",
+     "ipa": "/ˈsloʊli‿j‿æt/",
+     "noteJa": "slowly の母音 /i/ の後ろに /j/ が挟まって at につながり、「スローリー アット」ではなく「スロウリーヤット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "startSec": 25.131,
+   "endSec": 29.011,
+   "text": "That sounds nice. Do you also have a tea that's good in the evening?",
+   "translationJa": "いいですね。夜に飲んでもいいお茶もありますか?",
+   "chunks": [
+    {
+     "text": "That sounds nice.",
+     "startSec": 25.131,
+     "endSec": 25.991
+    },
+    {
+     "text": "Do you also have a tea",
+     "startSec": 26.531,
+     "endSec": 27.451
+    },
+    {
+     "text": "that's good in the evening?",
+     "startSec": 27.451,
+     "endSec": 28.371
+    }
+   ],
+   "words": [
+    {
+     "text": "That",
+     "startSec": 25.131,
+     "endSec": 25.291
+    },
+    {
+     "text": "sounds",
+     "startSec": 25.291,
+     "endSec": 25.631
+    },
+    {
+     "text": "nice.",
+     "startSec": 25.631,
+     "endSec": 25.991
+    },
+    {
+     "text": "Do",
+     "startSec": 26.531,
+     "endSec": 26.611
+    },
+    {
+     "text": "you",
+     "startSec": 26.611,
+     "endSec": 26.711
+    },
+    {
+     "text": "also",
+     "startSec": 26.711,
+     "endSec": 26.931
+    },
+    {
+     "text": "have",
+     "startSec": 26.931,
+     "endSec": 27.211
+    },
+    {
+     "text": "a",
+     "startSec": 27.211,
+     "endSec": 27.291
+    },
+    {
+     "text": "tea",
+     "startSec": 27.291,
+     "endSec": 27.451
+    },
+    {
+     "text": "that's",
+     "startSec": 27.451,
+     "endSec": 27.771
+    },
+    {
+     "text": "good",
+     "startSec": 27.771,
+     "endSec": 27.911
+    },
+    {
+     "text": "in",
+     "startSec": 27.911,
+     "endSec": 28.051
+    },
+    {
+     "text": "the",
+     "startSec": 28.051,
+     "endSec": 28.131
+    },
+    {
+     "text": "evening?",
+     "startSec": 28.131,
+     "endSec": 28.371
+    }
+   ],
+   "linking": [
+    {
+     "span": "you also",
+     "type": "intrusion",
+     "ipa": "/ju‿w‿ˈɔlsoʊ/",
+     "noteJa": "you の母音 /u/ の後ろに /w/ が挟まって also につながり、「ユー オールソー」ではなく「ユーウォールソウ」のように聞こえます。"
+    },
+    {
+     "span": "the evening?",
+     "type": "intrusion",
+     "ipa": "/ði‿j‿ˈivnɪŋ/",
+     "noteJa": "母音の前の the は /ði/ になり、その後ろに /j/ が挟まって evening につながるため、「ザ イブニング」ではなく「ディイーヴニング」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "startSec": 29.511,
+   "endSec": 34.498,
+   "text": "Yes. This roasted tea is low in caffeine, so it's easy on the stomach.",
+   "translationJa": "はい。こちらのほうじ茶はカフェインが少ないので、胃にもやさしいです。",
+   "chunks": [
+    {
+     "text": "Yes.",
+     "startSec": 29.511,
+     "endSec": 29.731
+    },
+    {
+     "text": "This roasted tea is low in caffeine,",
+     "startSec": 30.151,
+     "endSec": 32.011
+    },
+    {
+     "text": "so it's easy on the stomach.",
+     "startSec": 32.511,
+     "endSec": 33.611
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes.",
+     "startSec": 29.511,
+     "endSec": 29.731
+    },
+    {
+     "text": "This",
+     "startSec": 30.151,
+     "endSec": 30.331
+    },
+    {
+     "text": "roasted",
+     "startSec": 30.331,
+     "endSec": 30.611
+    },
+    {
+     "text": "tea",
+     "startSec": 30.611,
+     "endSec": 31.091
+    },
+    {
+     "text": "is",
+     "startSec": 31.091,
+     "endSec": 31.311
+    },
+    {
+     "text": "low",
+     "startSec": 31.311,
+     "endSec": 31.511
+    },
+    {
+     "text": "in",
+     "startSec": 31.511,
+     "endSec": 31.691
+    },
+    {
+     "text": "caffeine,",
+     "startSec": 31.691,
+     "endSec": 32.011
+    },
+    {
+     "text": "so",
+     "startSec": 32.511,
+     "endSec": 32.631
+    },
+    {
+     "text": "it's",
+     "startSec": 32.631,
+     "endSec": 32.811
+    },
+    {
+     "text": "easy",
+     "startSec": 32.811,
+     "endSec": 32.951
+    },
+    {
+     "text": "on",
+     "startSec": 32.951,
+     "endSec": 33.211
+    },
+    {
+     "text": "the",
+     "startSec": 33.211,
+     "endSec": 33.311
+    },
+    {
+     "text": "stomach.",
+     "startSec": 33.311,
+     "endSec": 33.611
+    }
+   ],
+   "linking": [
+    {
+     "span": "tea is",
+     "type": "intrusion",
+     "ipa": "/ti‿j‿ɪz/",
+     "noteJa": "tea の母音 /i/ の後ろに /j/ が挟まって is につながり、「ティー イズ」と区切らず、「ティーイズ」のように切れ目なく聞こえます。"
+    },
+    {
+     "span": "so it's",
+     "type": "intrusion",
+     "ipa": "/soʊ‿w‿ɪts/",
+     "noteJa": "so の母音 /oʊ/ の後ろに /w/ が挟まって it's につながり、「ソー イッツ」ではなく「ソウウィッツ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "startSec": 34.998,
+   "endSec": 38.424,
+   "text": "Hmm, can I try a little of both before I decide?",
+   "translationJa": "うーん、決める前に、両方を少しずつ試してもいいですか?",
+   "chunks": [
+    {
+     "text": "Hmm,",
+     "startSec": 34.998,
+     "endSec": 35.218
+    },
+    {
+     "text": "can I try a little of both",
+     "startSec": 35.518,
+     "endSec": 36.658
+    },
+    {
+     "text": "before I decide?",
+     "startSec": 36.658,
+     "endSec": 37.298
+    }
+   ],
+   "words": [
+    {
+     "text": "Hmm,",
+     "startSec": 34.998,
+     "endSec": 35.218
+    },
+    {
+     "text": "can",
+     "startSec": 35.518,
+     "endSec": 35.718
+    },
+    {
+     "text": "I",
+     "startSec": 35.718,
+     "endSec": 35.838
+    },
+    {
+     "text": "try",
+     "startSec": 35.838,
+     "endSec": 36.018
+    },
+    {
+     "text": "a",
+     "startSec": 36.018,
+     "endSec": 36.158
+    },
+    {
+     "text": "little",
+     "startSec": 36.158,
+     "endSec": 36.318
+    },
+    {
+     "text": "of",
+     "startSec": 36.318,
+     "endSec": 36.498
+    },
+    {
+     "text": "both",
+     "startSec": 36.498,
+     "endSec": 36.658
+    },
+    {
+     "text": "before",
+     "startSec": 36.658,
+     "endSec": 36.998
+    },
+    {
+     "text": "I",
+     "startSec": 36.998,
+     "endSec": 37.158
+    },
+    {
+     "text": "decide?",
+     "startSec": 37.158,
+     "endSec": 37.298
+    }
+   ],
+   "linking": [
+    {
+     "span": "try a",
+     "type": "intrusion",
+     "ipa": "/traɪ‿j‿ə/",
+     "noteJa": "try の母音 /aɪ/ の後ろに /j/ が挟まって a につながり、「トライ ア」ではなく「トライヤ」のように聞こえます。"
+    },
+    {
+     "span": "little of",
+     "type": "linking",
+     "ipa": "/ˈlɪɾəl‿əv/",
+     "noteJa": "little の語尾の /l/ が次の of の母音につながって、「リトル オブ」ではなく「リルロブ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "startSec": 38.924,
+   "endSec": 41.938,
+   "text": "Of course. Let me make you a small cup of each.",
+   "translationJa": "もちろんです。それぞれ小さいカップでお淹れしますね。",
+   "chunks": [
+    {
+     "text": "Of course.",
+     "startSec": 38.924,
+     "endSec": 39.264
+    },
+    {
+     "text": "Let me make you a small cup of each.",
+     "startSec": 39.744,
+     "endSec": 41.364
+    }
+   ],
+   "words": [
+    {
+     "text": "Of",
+     "startSec": 38.924,
+     "endSec": 39.044
+    },
+    {
+     "text": "course.",
+     "startSec": 39.044,
+     "endSec": 39.264
+    },
+    {
+     "text": "Let",
+     "startSec": 39.744,
+     "endSec": 39.924
+    },
+    {
+     "text": "me",
+     "startSec": 39.924,
+     "endSec": 40.044
+    },
+    {
+     "text": "make",
+     "startSec": 40.044,
+     "endSec": 40.264
+    },
+    {
+     "text": "you",
+     "startSec": 40.264,
+     "endSec": 40.364
+    },
+    {
+     "text": "a",
+     "startSec": 40.364,
+     "endSec": 40.484
+    },
+    {
+     "text": "small",
+     "startSec": 40.484,
+     "endSec": 40.744
+    },
+    {
+     "text": "cup",
+     "startSec": 40.744,
+     "endSec": 41.004
+    },
+    {
+     "text": "of",
+     "startSec": 41.004,
+     "endSec": 41.184
+    },
+    {
+     "text": "each.",
+     "startSec": 41.184,
+     "endSec": 41.364
+    }
+   ],
+   "linking": [
+    {
+     "span": "Let me",
+     "type": "reduction",
+     "ipa": "/ˈlɛmi/",
+     "noteJa": "let me が /lɛt mi/ から /ˈlɛmi/ に縮まり、「レット ミー」ではなく「レミ」のように聞こえます。"
+    },
+    {
+     "span": "cup of",
+     "type": "linking",
+     "ipa": "/kʌp‿əv/",
+     "noteJa": "cup の語尾の /p/ が次の of の母音につながって、「カップ オブ」ではなく「カッポブ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "startSec": 42.438,
+   "endSec": 47.206,
+   "text": "Mm, this is good. So I'll take the roasted one. She'll enjoy it.",
+   "translationJa": "うん、おいしい。じゃあ、ほうじ茶にします。きっと喜んでくれます。",
+   "chunks": [
+    {
+     "text": "Mm, this is good.",
+     "startSec": 42.438,
+     "endSec": 43.558
+    },
+    {
+     "text": "So I'll take the roasted one.",
+     "startSec": 44.118,
+     "endSec": 45.478
+    },
+    {
+     "text": "She'll enjoy it.",
+     "startSec": 45.918,
+     "endSec": 46.958
+    }
+   ],
+   "words": [
+    {
+     "text": "Mm,",
+     "startSec": 42.438,
+     "endSec": 42.618
+    },
+    {
+     "text": "this",
+     "startSec": 42.918,
+     "endSec": 43.118
+    },
+    {
+     "text": "is",
+     "startSec": 43.118,
+     "endSec": 43.278
+    },
+    {
+     "text": "good.",
+     "startSec": 43.278,
+     "endSec": 43.558
+    },
+    {
+     "text": "So",
+     "startSec": 44.118,
+     "endSec": 44.238
+    },
+    {
+     "text": "I'll",
+     "startSec": 44.238,
+     "endSec": 44.438
+    },
+    {
+     "text": "take",
+     "startSec": 44.438,
+     "endSec": 44.638
+    },
+    {
+     "text": "the",
+     "startSec": 44.638,
+     "endSec": 44.798
+    },
+    {
+     "text": "roasted",
+     "startSec": 44.798,
+     "endSec": 45.038
+    },
+    {
+     "text": "one.",
+     "startSec": 45.038,
+     "endSec": 45.478
+    },
+    {
+     "text": "She'll",
+     "startSec": 45.918,
+     "endSec": 46.298
+    },
+    {
+     "text": "enjoy",
+     "startSec": 46.298,
+     "endSec": 46.558
+    },
+    {
+     "text": "it.",
+     "startSec": 46.558,
+     "endSec": 46.958
+    }
+   ],
+   "linking": [
+    {
+     "span": "So I'll",
+     "type": "intrusion",
+     "ipa": "/soʊ‿w‿aɪl/",
+     "noteJa": "So の母音 /oʊ/ の後ろに /w/ が挟まって I'll につながり、「ソー アイル」ではなく「ソウワイル」のように聞こえます。"
+    },
+    {
+     "span": "enjoy it.",
+     "type": "intrusion",
+     "ipa": "/ɪnˈdʒɔɪ‿j‿ɪt/",
+     "noteJa": "enjoy の母音 /ɔɪ/ の後ろに /j/ が挟まって it につながり、「エンジョイ イット」と区切らず、「エンジョイイット」のように切れ目なく聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "male",
+   "startSec": 47.706,
+   "endSec": 50.623,
+   "text": "Great choice. Shall I wrap it as a gift for you?",
+   "translationJa": "いいものを選ばれましたね。贈り物用にお包みしましょうか?",
+   "chunks": [
+    {
+     "text": "Great choice.",
+     "startSec": 47.706,
+     "endSec": 48.346
+    },
+    {
+     "text": "Shall I wrap it as a gift for you?",
+     "startSec": 48.746,
+     "endSec": 50.186
+    }
+   ],
+   "words": [
+    {
+     "text": "Great",
+     "startSec": 47.706,
+     "endSec": 47.946
+    },
+    {
+     "text": "choice.",
+     "startSec": 47.946,
+     "endSec": 48.346
+    },
+    {
+     "text": "Shall",
+     "startSec": 48.746,
+     "endSec": 48.966
+    },
+    {
+     "text": "I",
+     "startSec": 48.966,
+     "endSec": 49.086
+    },
+    {
+     "text": "wrap",
+     "startSec": 49.086,
+     "endSec": 49.286
+    },
+    {
+     "text": "it",
+     "startSec": 49.286,
+     "endSec": 49.426
+    },
+    {
+     "text": "as",
+     "startSec": 49.426,
+     "endSec": 49.526
+    },
+    {
+     "text": "a",
+     "startSec": 49.526,
+     "endSec": 49.626
+    },
+    {
+     "text": "gift",
+     "startSec": 49.626,
+     "endSec": 49.766
+    },
+    {
+     "text": "for",
+     "startSec": 49.766,
+     "endSec": 50.026
+    },
+    {
+     "text": "you?",
+     "startSec": 50.026,
+     "endSec": 50.186
+    }
+   ],
+   "linking": [
+    {
+     "span": "Shall I",
+     "type": "linking",
+     "ipa": "/ʃəl‿aɪ/",
+     "noteJa": "Shall の語尾の /l/ が次の I の母音につながって、「シャル アイ」ではなく「シャライ」のように一息で聞こえます。"
+    },
+    {
+     "span": "wrap it",
+     "type": "linking",
+     "ipa": "/ræp‿ɪt/",
+     "noteJa": "wrap の語尾の /p/ が次の it の母音につながって、「ラップ イット」ではなく「ラピット」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "female",
+   "startSec": 51.123,
+   "endSec": 56.525,
+   "text": "Yes, please. Could you also add a card? I'd like to write a short thank-you note.",
+   "translationJa": "はい、お願いします。カードも付けてもらえますか? 短いお礼の言葉を書きたいので。",
+   "chunks": [
+    {
+     "text": "Yes, please.",
+     "startSec": 51.123,
+     "endSec": 52.063
+    },
+    {
+     "text": "Could you also add a card?",
+     "startSec": 52.503,
+     "endSec": 53.703
+    },
+    {
+     "text": "I'd like to write a short thank-you note.",
+     "startSec": 54.243,
+     "endSec": 56.003
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 51.123,
+     "endSec": 51.363
+    },
+    {
+     "text": "please.",
+     "startSec": 51.683,
+     "endSec": 52.063
+    },
+    {
+     "text": "Could",
+     "startSec": 52.503,
+     "endSec": 52.683
+    },
+    {
+     "text": "you",
+     "startSec": 52.683,
+     "endSec": 52.803
+    },
+    {
+     "text": "also",
+     "startSec": 52.803,
+     "endSec": 53.143
+    },
+    {
+     "text": "add",
+     "startSec": 53.143,
+     "endSec": 53.363
+    },
+    {
+     "text": "a",
+     "startSec": 53.363,
+     "endSec": 53.463
+    },
+    {
+     "text": "card?",
+     "startSec": 53.463,
+     "endSec": 53.703
+    },
+    {
+     "text": "I'd",
+     "startSec": 54.243,
+     "endSec": 54.383
+    },
+    {
+     "text": "like",
+     "startSec": 54.383,
+     "endSec": 54.503
+    },
+    {
+     "text": "to",
+     "startSec": 54.503,
+     "endSec": 54.663
+    },
+    {
+     "text": "write",
+     "startSec": 54.663,
+     "endSec": 54.803
+    },
+    {
+     "text": "a",
+     "startSec": 54.803,
+     "endSec": 54.943
+    },
+    {
+     "text": "short",
+     "startSec": 54.943,
+     "endSec": 55.183
+    },
+    {
+     "text": "thank-you",
+     "startSec": 55.183,
+     "endSec": 55.743
+    },
+    {
+     "text": "note.",
+     "startSec": 55.743,
+     "endSec": 56.003
+    }
+   ],
+   "linking": [
+    {
+     "span": "you also",
+     "type": "intrusion",
+     "ipa": "/ju‿w‿ˈɔlsoʊ/",
+     "noteJa": "you の母音 /u/ の後ろに /w/ が挟まって also につながり、「ユー オールソー」ではなく「ユーウォールソウ」のように聞こえます。"
+    },
+    {
+     "span": "add a",
+     "type": "flapping",
+     "ipa": "/æɾ‿ə/",
+     "noteJa": "add の語尾の /d/ が次の a の母音との間で日本語の「ラ」に近い弾音になり、「アッド ア」ではなく「アラ」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

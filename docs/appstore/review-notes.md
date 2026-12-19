@@ -11,7 +11,7 @@ Mimitore is an English listening practice app for Japanese speakers. Short
 English (linking, reduction, flapping, assimilation, palatalization, elision,
 intrusion, and weak forms) with karaoke-style word highlighting.
 
-- No account or sign-in is required. All 81 lessons are free, with no limit on
+- No account or sign-in is required. All 85 lessons are free, with no limit on
   the number of lessons per day.
 - The premium subscription unlocks only the detailed weakness analysis on the
   Progress tab. Billing goes through Apple in-app purchases managed with
@@ -50,8 +50,8 @@ New in versions 1.26-1.33: 32 additional pre-generated AI lessons (total 53) wer
 
 New in version 1.35: the Japanese App Store description and promotional text were updated to match the current content (53 lessons, 8 types of sound changes).
 
-New in versions 1.36-1.41: 24 additional pre-generated AI lessons (total 77) expand practice for flapping, reduction, palatalization, weak forms, assimilation, elision, and intrusion; the Japanese description was updated to match.
+New in versions 1.36-1.42: 28 additional pre-generated AI lessons (total 81) expand practice for flapping, reduction, palatalization, weak forms, assimilation, elision, and intrusion; the Japanese description was updated to match.
 
-New in version 1.42: four additional pre-generated AI lessons (total 81) expand practice for reduction and assimilation on iPhone and Apple Watch. The Japanese description and promotional text were updated to match (81 lessons, 1,380 annotations). No changes to permissions, billing, or analytics.
+New in version 1.43: four additional pre-generated AI lessons (total 85) expand practice for palatalization and intrusion on iPhone and Apple Watch. The Japanese description and promotional text were updated to match (85 lessons, 1,477 annotations). No changes to permissions, billing, or analytics.
 
 ---

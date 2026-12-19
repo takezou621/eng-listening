@@ -1,0 +1,307 @@
+{
+  "id": "my-first-yoga-class",
+  "title": "My First Yoga Class",
+  "titleJa": "初めてのヨガ教室",
+  "type": "monologue",
+  "level": "beginner",
+  "category": "yoga",
+  "speakerNames": {
+    "narrator": "Narrator"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "narrator",
+      "text": "Last month, I went to a yoga class with my sister Yuki.",
+      "chunks": [
+        "Last month,",
+        "I went to a yoga class",
+        "with my sister Yuki."
+      ],
+      "translationJa": "先月、妹のユキと一緒にヨガ教室に行きました。",
+      "linking": [
+        {
+          "span": "Last month,",
+          "type": "elision",
+          "ipa": "/læs mʌnθ/",
+          "noteJa": "Last の語尾の /t/ が次の子音 /m/ の前で落ちて、「ラスト マンス」ではなく「ラス マンス」のように聞こえます。"
+        },
+        {
+          "span": "went to",
+          "type": "elision",
+          "ipa": "/wɛn tə/",
+          "noteJa": "went の語尾の /t/ が次の子音 /t/ の前で落ちて、「ウェント トゥー」ではなく「ウェン トゥー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "narrator",
+      "text": "We were both a little nervous, because we are not very flexible.",
+      "chunks": [
+        "We were both a little nervous,",
+        "because we are not very flexible."
+      ],
+      "translationJa": "2 人とも体がそれほど柔らかくないので、少し緊張していました。",
+      "linking": [
+        {
+          "span": "both a",
+          "type": "linking",
+          "ipa": "/boʊθ‿ə/",
+          "noteJa": "both の語尾の /θ/ が次の a につながって、「ボース ア」ではなく「ボウサ」のように一息で聞こえます。"
+        },
+        {
+          "span": "we are",
+          "type": "intrusion",
+          "ipa": "/wi‿j‿ɑr/",
+          "noteJa": "we の母音 /i/ の後ろに /j/ が挟まって are につながり、「ウィー アー」ではなく「ウィーヤー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "narrator",
+      "text": "The instructor was kind, and she smiled at us when we walked in.",
+      "chunks": [
+        "The instructor was kind,",
+        "and she smiled at us",
+        "when we walked in."
+      ],
+      "translationJa": "先生はやさしくて、私たちが入っていくとにっこり笑ってくれました。",
+      "linking": [
+        {
+          "span": "The instructor",
+          "type": "intrusion",
+          "ipa": "/ði‿j‿ɪnˈstrʌktər/",
+          "noteJa": "母音の前の The は /ði/ になり、その後ろに /j/ が挟まって instructor につながるため、「ザ インストラクター」ではなく「ディインストラクター」のように聞こえます。"
+        },
+        {
+          "span": "smiled at",
+          "type": "linking",
+          "ipa": "/smaɪld‿æt/",
+          "noteJa": "smiled の語尾の /d/ が次の at の母音につながって、「スマイルド アット」ではなく「スマイルダット」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "narrator",
+      "text": "First, she asked us to lie on our mats and close our eyes.",
+      "chunks": [
+        "First,",
+        "she asked us to lie on our mats",
+        "and close our eyes."
+      ],
+      "translationJa": "まず、マットの上に横になって目を閉じるように言われました。",
+      "linking": [
+        {
+          "span": "lie on",
+          "type": "intrusion",
+          "ipa": "/laɪ‿j‿ɑn/",
+          "noteJa": "lie の母音 /aɪ/ の後ろに /j/ が挟まって on につながり、「ライ オン」ではなく「ライヨン」のように聞こえます。"
+        },
+        {
+          "span": "our eyes.",
+          "type": "linking",
+          "ipa": "/ɑr‿aɪz/",
+          "noteJa": "our の語尾の /r/ が次の eyes の母音につながって、「アワー アイズ」ではなく「アーライズ」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "narrator",
+      "text": "Then we did a pose called the tree, where you stand on one leg.",
+      "chunks": [
+        "Then we did a pose called the tree,",
+        "where you stand on one leg."
+      ],
+      "translationJa": "それから、片足で立つ「木のポーズ」をしました。",
+      "linking": [
+        {
+          "span": "did a",
+          "type": "flapping",
+          "ipa": "/dɪɾ‿ə/",
+          "noteJa": "did の語尾の /d/ が次の a の母音との間で日本語の「ラ」に近い弾音になり、「ディッド ア」ではなく「ディラ」のように聞こえます。"
+        },
+        {
+          "span": "stand on",
+          "type": "linking",
+          "ipa": "/stænd‿ɑn/",
+          "noteJa": "stand の語尾の /d/ が次の on の母音につながって、「スタンド オン」ではなく「スタンドン」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "narrator",
+      "text": "My sister fell over two or three times, and we both started to laugh.",
+      "chunks": [
+        "My sister fell over two or three times,",
+        "and we both started to laugh."
+      ],
+      "translationJa": "妹は 2、3 回転んでしまい、2 人とも笑い出してしまいました。",
+      "linking": [
+        {
+          "span": "fell over",
+          "type": "linking",
+          "ipa": "/fɛl‿ˈoʊvər/",
+          "noteJa": "fell の語尾の /l/ が次の over の母音につながって、「フェル オーバー」ではなく「フェローヴァー」のように一息で聞こえます。"
+        },
+        {
+          "span": "two or",
+          "type": "intrusion",
+          "ipa": "/tu‿w‿ɔr/",
+          "noteJa": "two の母音 /u/ の後ろに /w/ が挟まって or につながり、「トゥー オア」ではなく「トゥーウォア」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "narrator",
+      "text": "The instructor told us that everyone falls at first.",
+      "chunks": [
+        "The instructor told us",
+        "that everyone falls at first."
+      ],
+      "translationJa": "先生は、最初はみんな転ぶものだと言ってくれました。",
+      "linking": [
+        {
+          "span": "The instructor",
+          "type": "intrusion",
+          "ipa": "/ði‿j‿ɪnˈstrʌktər/",
+          "noteJa": "母音の前の The は /ði/ になり、その後ろに /j/ が挟まって instructor につながるため、「ザ インストラクター」ではなく「ディインストラクター」のように聞こえます。"
+        },
+        {
+          "span": "falls at",
+          "type": "linking",
+          "ipa": "/fɔlz‿æt/",
+          "noteJa": "falls の語尾の /z/ が次の at の母音につながって、「フォールズ アット」ではなく「フォールザット」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "narrator",
+      "text": "At the end, we lay on our backs and relaxed for ten minutes.",
+      "chunks": [
+        "At the end,",
+        "we lay on our backs",
+        "and relaxed for ten minutes."
+      ],
+      "translationJa": "最後に、あおむけになって 10 分間リラックスしました。",
+      "linking": [
+        {
+          "span": "the end,",
+          "type": "intrusion",
+          "ipa": "/ði‿j‿ɛnd/",
+          "noteJa": "母音の前の the は /ði/ になり、その後ろに /j/ が挟まって end につながるため、「ザ エンド」ではなく「ディイェンド」のように聞こえます。"
+        },
+        {
+          "span": "lay on",
+          "type": "intrusion",
+          "ipa": "/leɪ‿j‿ɑn/",
+          "noteJa": "lay の母音 /eɪ/ の後ろに /j/ が挟まって on につながり、「レイ オン」ではなく「レイヨン」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "narrator",
+      "text": "I almost fell asleep, so I tried hard to keep my eyes open.",
+      "chunks": [
+        "I almost fell asleep,",
+        "so I tried hard",
+        "to keep my eyes open."
+      ],
+      "translationJa": "眠ってしまいそうだったので、がんばって目を開けていました。",
+      "linking": [
+        {
+          "span": "fell asleep,",
+          "type": "linking",
+          "ipa": "/fɛl‿əˈslip/",
+          "noteJa": "fell の語尾の /l/ が次の asleep の母音につながって、「フェル アスリープ」ではなく「フェラスリープ」のように一息で聞こえます。"
+        },
+        {
+          "span": "so I",
+          "type": "intrusion",
+          "ipa": "/soʊ‿w‿aɪ/",
+          "noteJa": "so の母音 /oʊ/ の後ろに /w/ が挟まって I につながり、「ソー アイ」ではなく「ソウワイ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "narrator",
+      "text": "Now we go every Saturday morning, and it's the best part of my week.",
+      "chunks": [
+        "Now we go every Saturday morning,",
+        "and it's the best part of my week."
+      ],
+      "translationJa": "今では毎週土曜の朝に通っていて、1 週間でいちばん楽しみな時間です。",
+      "linking": [
+        {
+          "span": "go every",
+          "type": "intrusion",
+          "ipa": "/ɡoʊ‿w‿ˈɛvri/",
+          "noteJa": "go の母音 /oʊ/ の後ろに /w/ が挟まって every につながり、「ゴー エブリ」ではなく「ゴウウェヴリ」のように聞こえます。"
+        },
+        {
+          "span": "part of",
+          "type": "flapping",
+          "ipa": "/pɑrɾ‿əv/",
+          "noteJa": "part の語尾の /t/ が母音に挟まれて日本語の「ラ」行に近い音になり、「パート オブ」ではなく「パーラブ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "narrator",
+      "text": "Yuki is good at the tree pose now, but I still fall over.",
+      "chunks": [
+        "Yuki is good at the tree pose now,",
+        "but I still fall over."
+      ],
+      "translationJa": "ユキは今では木のポーズが得意ですが、私はまだ転んでしまいます。",
+      "linking": [
+        {
+          "span": "Yuki is",
+          "type": "intrusion",
+          "ipa": "/ˈjuki‿j‿ɪz/",
+          "noteJa": "Yuki の母音 /i/ の後ろに /j/ が挟まって is につながり、「ユーキー イズ」と区切らず、「ユーキーイズ」のように切れ目なく聞こえます。"
+        },
+        {
+          "span": "fall over.",
+          "type": "linking",
+          "ipa": "/fɔl‿ˈoʊvər/",
+          "noteJa": "fall の語尾の /l/ が次の over の母音につながって、「フォール オーバー」ではなく「フォーローヴァー」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "speaker": "narrator",
+      "text": "Maybe I'll be able to do it by the end of the year. Until then, I'll keep trying.",
+      "chunks": [
+        "Maybe I'll be able",
+        "to do it by the end of the year.",
+        "Until then, I'll keep trying."
+      ],
+      "translationJa": "年末までには、私もできるようになるかもしれません。それまで、がんばって続けます。",
+      "linking": [
+        {
+          "span": "Maybe I'll",
+          "type": "intrusion",
+          "ipa": "/ˈmeɪbi‿j‿aɪl/",
+          "noteJa": "Maybe の母音 /i/ の後ろに /j/ が挟まって I'll につながり、「メイビー アイル」ではなく「メイビーヤイル」のように聞こえます。"
+        },
+        {
+          "span": "do it",
+          "type": "intrusion",
+          "ipa": "/du‿w‿ɪt/",
+          "noteJa": "do の母音 /u/ の後ろに /w/ が挟まって it につながり、「ドゥー イット」ではなく「ドゥーウィット」のように聞こえます。"
+        }
+      ]
+    }
+  ]
+}

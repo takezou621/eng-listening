@@ -79,12 +79,16 @@ import phoneStoreJson from '@/assets/lessons/at-the-phone-store/lesson.json';
 import iceSkatingJson from '@/assets/lessons/my-first-time-ice-skating/lesson.json';
 import vetJson from '@/assets/lessons/at-the-vet/lesson.json';
 import potteryClassJson from '@/assets/lessons/my-first-pottery-class/lesson.json';
+import cityHallJson from '@/assets/lessons/at-the-city-hall/lesson.json';
+import movingCityJson from '@/assets/lessons/moving-to-a-new-city/lesson.json';
+import teaShopJson from '@/assets/lessons/at-the-tea-shop/lesson.json';
+import yogaClassJson from '@/assets/lessons/my-first-yoga-class/lesson.json';
 import { assertValidLesson, type LessonData } from '@/features/lesson/types';
 
 /**
- * パイプライン生成レッスンの登録表 (v1.0 12 本 + v1.2 希少音変化特化 3 本 + v1.22 第 2 波 3 本 + v1.23 第 3 波 3 本 + v1.26 第 4 波 4 本 + v1.27 第 5 波 4 本 + v1.28 第 6 波 4 本 + v1.29 第 7 波 4 本 + v1.30 第 8 波 4 本 + v1.31 第 9 波 4 本 + v1.32 第 10 波 4 本 + v1.33 第 11 波 4 本 + v1.36 第 12 波 4 本 + v1.37 第 13 波 4 本 + v1.38 第 14 波 4 本 + v1.39 第 15 波 4 本 + v1.40 第 16 波 4 本 + v1.41 第 17 波 4 本 + v1.42 第 18 波 4 本 = 81 本)。
+ * パイプライン生成レッスンの登録表 (v1.0 12 本 + v1.2 希少音変化特化 3 本 + v1.22 第 2 波 3 本 + v1.23 第 3 波 3 本 + v1.26 第 4 波 4 本 + v1.27 第 5 波 4 本 + v1.28 第 6 波 4 本 + v1.29 第 7 波 4 本 + v1.30 第 8 波 4 本 + v1.31 第 9 波 4 本 + v1.32 第 10 波 4 本 + v1.33 第 11 波 4 本 + v1.36 第 12 波 4 本 + v1.37 第 13 波 4 本 + v1.38 第 14 波 4 本 + v1.39 第 15 波 4 本 + v1.40 第 16 波 4 本 + v1.41 第 17 波 4 本 + v1.42 第 18 波 4 本 + v1.43 第 19 波 4 本 = 85 本)。
  *
- * - CATALOG が計画の全 81 本。BUNDLES は音声付きで同梱済みのもの。
+ * - CATALOG が計画の全 85 本。BUNDLES は音声付きで同梱済みのもの。
  * - BUNDLES に無いレッスンは「準備中」表示になり、クラッシュしない
  *   (音声の生成は tools/content/ のパイプラインで行う。docs/content-pipeline.md)。
  * - Metro がアセットを静的に解決するため、require のパスはリテラルで書く。
@@ -181,6 +185,10 @@ export const LESSON_CATALOG: CatalogEntry[] = [
   { id: 'my-first-time-ice-skating', title: 'My First Time Ice Skating', titleJa: '初めてのアイススケート', type: 'monologue', level: 'beginner' },
   { id: 'at-the-vet', title: 'At the Vet', titleJa: '動物病院で猫を診てもらう', type: 'conversation', level: 'beginner' },
   { id: 'my-first-pottery-class', title: 'My First Pottery Class', titleJa: '初めての陶芸教室', type: 'monologue', level: 'intermediate' },
+  { id: 'at-the-city-hall', title: 'At the City Hall', titleJa: '市役所で転入の手続きをする', type: 'conversation', level: 'beginner' },
+  { id: 'moving-to-a-new-city', title: 'Moving to a New City', titleJa: '新しい街に引っ越して', type: 'monologue', level: 'intermediate' },
+  { id: 'at-the-tea-shop', title: 'At the Tea Shop', titleJa: 'お茶の専門店で贈り物を選ぶ', type: 'conversation', level: 'intermediate' },
+  { id: 'my-first-yoga-class', title: 'My First Yoga Class', titleJa: '初めてのヨガ教室', type: 'monologue', level: 'beginner' },
 ];
 
 function loadLesson(json: unknown, id: string): LessonData {
@@ -523,6 +531,22 @@ export const BUNDLES: Record<string, LessonBundle> = {
     data: loadLesson(potteryClassJson, 'my-first-pottery-class'),
     audio: require('@/assets/lessons/my-first-pottery-class/audio.m4a') as number,
   },
+  'at-the-city-hall': {
+    data: loadLesson(cityHallJson, 'at-the-city-hall'),
+    audio: require('@/assets/lessons/at-the-city-hall/audio.m4a') as number,
+  },
+  'moving-to-a-new-city': {
+    data: loadLesson(movingCityJson, 'moving-to-a-new-city'),
+    audio: require('@/assets/lessons/moving-to-a-new-city/audio.m4a') as number,
+  },
+  'at-the-tea-shop': {
+    data: loadLesson(teaShopJson, 'at-the-tea-shop'),
+    audio: require('@/assets/lessons/at-the-tea-shop/audio.m4a') as number,
+  },
+  'my-first-yoga-class': {
+    data: loadLesson(yogaClassJson, 'my-first-yoga-class'),
+    audio: require('@/assets/lessons/my-first-yoga-class/audio.m4a') as number,
+  },
 };
 
 export const DEFAULT_LESSON_ID = 'cafe-ordering';
@@ -533,7 +557,7 @@ export interface LessonListItem {
   bundle: LessonBundle | null;
 }
 
-/** 計画 81 本の一覧。音声の有無を含めて返す */
+/** 計画 85 本の一覧。音声の有無を含めて返す */
 export function getLessonList(): LessonListItem[] {
   return LESSON_CATALOG.map((entry) => ({
     entry,
