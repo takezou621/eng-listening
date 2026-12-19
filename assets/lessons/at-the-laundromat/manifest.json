@@ -1,0 +1,109 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "at-the-laundromat",
+ "lines": {
+  "L01_female.wav": {
+   "index": 1,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Hi there. Do you need some help with the machines?",
+   "chars": 50,
+   "durationSec": 2.919,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_male.wav": {
+   "index": 2,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Yes, please. This is my first time here, and I don't know how to start.",
+   "chars": 71,
+   "durationSec": 4.42,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_female.wav": {
+   "index": 3,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "No problem. First, you have to put your clothes in this machine and close the door.",
+   "chars": 83,
+   "durationSec": 5.507,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_male.wav": {
+   "index": 4,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Got it. How much soap do I need? I've got a lot of towels.",
+   "chars": 58,
+   "durationSec": 3.793,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_female.wav": {
+   "index": 5,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Just one cup. Let me show you. Pour it in here, and then push the green button.",
+   "chars": 79,
+   "durationSec": 5.311,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_male.wav": {
+   "index": 6,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Thanks. How long is it going to take?",
+   "chars": 37,
+   "durationSec": 2.389,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_female.wav": {
+   "index": 7,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "About forty minutes. After that, you ought to use the big dryer in the back.",
+   "chars": 76,
+   "durationSec": 5.136,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_male.wav": {
+   "index": 8,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "OK. Could you give me some coins for the dryer? I only have a ten-dollar bill.",
+   "chars": 78,
+   "durationSec": 4.859,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_female.wav": {
+   "index": 9,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Sure. The change machine is out of order today, so I'll get them for you from the desk.",
+   "chars": 87,
+   "durationSec": 5.317,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_male.wav": {
+   "index": 10,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Thanks a lot. I've got to say, this place is really nice.",
+   "chars": 57,
+   "durationSec": 3.575,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 676,
+  "lessonRequests": 10,
+  "monthChars": 82942,
+  "monthRequests": 1116,
+  "monthlyStopChars": 900000
+ }
+}

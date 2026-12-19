@@ -83,12 +83,16 @@ import cityHallJson from '@/assets/lessons/at-the-city-hall/lesson.json';
 import movingCityJson from '@/assets/lessons/moving-to-a-new-city/lesson.json';
 import teaShopJson from '@/assets/lessons/at-the-tea-shop/lesson.json';
 import yogaClassJson from '@/assets/lessons/my-first-yoga-class/lesson.json';
+import laundromatJson from '@/assets/lessons/at-the-laundromat/lesson.json';
+import fishingTripJson from '@/assets/lessons/my-first-fishing-trip/lesson.json';
+import furnitureStoreJson from '@/assets/lessons/at-the-furniture-store/lesson.json';
+import bowlingNightJson from '@/assets/lessons/my-first-bowling-night/lesson.json';
 import { assertValidLesson, type LessonData } from '@/features/lesson/types';
 
 /**
- * パイプライン生成レッスンの登録表 (v1.0 12 本 + v1.2 希少音変化特化 3 本 + v1.22 第 2 波 3 本 + v1.23 第 3 波 3 本 + v1.26 第 4 波 4 本 + v1.27 第 5 波 4 本 + v1.28 第 6 波 4 本 + v1.29 第 7 波 4 本 + v1.30 第 8 波 4 本 + v1.31 第 9 波 4 本 + v1.32 第 10 波 4 本 + v1.33 第 11 波 4 本 + v1.36 第 12 波 4 本 + v1.37 第 13 波 4 本 + v1.38 第 14 波 4 本 + v1.39 第 15 波 4 本 + v1.40 第 16 波 4 本 + v1.41 第 17 波 4 本 + v1.42 第 18 波 4 本 + v1.43 第 19 波 4 本 = 85 本)。
+ * パイプライン生成レッスンの登録表 (v1.0 12 本 + v1.2 希少音変化特化 3 本 + v1.22 第 2 波 3 本 + v1.23 第 3 波 3 本 + v1.26 第 4 波 4 本 + v1.27 第 5 波 4 本 + v1.28 第 6 波 4 本 + v1.29 第 7 波 4 本 + v1.30 第 8 波 4 本 + v1.31 第 9 波 4 本 + v1.32 第 10 波 4 本 + v1.33 第 11 波 4 本 + v1.36 第 12 波 4 本 + v1.37 第 13 波 4 本 + v1.38 第 14 波 4 本 + v1.39 第 15 波 4 本 + v1.40 第 16 波 4 本 + v1.41 第 17 波 4 本 + v1.42 第 18 波 4 本 + v1.43 第 19 波 4 本 + v1.44 第 20 波 4 本 = 89 本)。
  *
- * - CATALOG が計画の全 85 本。BUNDLES は音声付きで同梱済みのもの。
+ * - CATALOG が計画の全 89 本。BUNDLES は音声付きで同梱済みのもの。
  * - BUNDLES に無いレッスンは「準備中」表示になり、クラッシュしない
  *   (音声の生成は tools/content/ のパイプラインで行う。docs/content-pipeline.md)。
  * - Metro がアセットを静的に解決するため、require のパスはリテラルで書く。
@@ -189,6 +193,10 @@ export const LESSON_CATALOG: CatalogEntry[] = [
   { id: 'moving-to-a-new-city', title: 'Moving to a New City', titleJa: '新しい街に引っ越して', type: 'monologue', level: 'intermediate' },
   { id: 'at-the-tea-shop', title: 'At the Tea Shop', titleJa: 'お茶の専門店で贈り物を選ぶ', type: 'conversation', level: 'intermediate' },
   { id: 'my-first-yoga-class', title: 'My First Yoga Class', titleJa: '初めてのヨガ教室', type: 'monologue', level: 'beginner' },
+  { id: 'at-the-laundromat', title: 'At the Laundromat', titleJa: 'コインランドリーで洗濯する', type: 'conversation', level: 'beginner' },
+  { id: 'my-first-fishing-trip', title: 'My First Fishing Trip', titleJa: '初めての釣り', type: 'monologue', level: 'intermediate' },
+  { id: 'at-the-furniture-store', title: 'At the Furniture Store', titleJa: '家具店でソファを選ぶ', type: 'conversation', level: 'intermediate' },
+  { id: 'my-first-bowling-night', title: 'My First Bowling Night', titleJa: '初めてのボウリングの夜', type: 'monologue', level: 'beginner' },
 ];
 
 function loadLesson(json: unknown, id: string): LessonData {
@@ -547,6 +555,22 @@ export const BUNDLES: Record<string, LessonBundle> = {
     data: loadLesson(yogaClassJson, 'my-first-yoga-class'),
     audio: require('@/assets/lessons/my-first-yoga-class/audio.m4a') as number,
   },
+  'at-the-laundromat': {
+    data: loadLesson(laundromatJson, 'at-the-laundromat'),
+    audio: require('@/assets/lessons/at-the-laundromat/audio.m4a') as number,
+  },
+  'my-first-fishing-trip': {
+    data: loadLesson(fishingTripJson, 'my-first-fishing-trip'),
+    audio: require('@/assets/lessons/my-first-fishing-trip/audio.m4a') as number,
+  },
+  'at-the-furniture-store': {
+    data: loadLesson(furnitureStoreJson, 'at-the-furniture-store'),
+    audio: require('@/assets/lessons/at-the-furniture-store/audio.m4a') as number,
+  },
+  'my-first-bowling-night': {
+    data: loadLesson(bowlingNightJson, 'my-first-bowling-night'),
+    audio: require('@/assets/lessons/my-first-bowling-night/audio.m4a') as number,
+  },
 };
 
 export const DEFAULT_LESSON_ID = 'cafe-ordering';
@@ -557,7 +581,7 @@ export interface LessonListItem {
   bundle: LessonBundle | null;
 }
 
-/** 計画 85 本の一覧。音声の有無を含めて返す */
+/** 計画 89 本の一覧。音声の有無を含めて返す */
 export function getLessonList(): LessonListItem[] {
   return LESSON_CATALOG.map((entry) => ({
     entry,

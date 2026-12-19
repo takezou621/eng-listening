@@ -1,0 +1,1349 @@
+{
+ "id": "my-first-fishing-trip",
+ "title": "My First Fishing Trip",
+ "titleJa": "初めての釣り",
+ "type": "monologue",
+ "level": "intermediate",
+ "category": "fishing",
+ "audio": "audio.m4a",
+ "durationSec": 57.366,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-19T20:43:46Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 4.737,
+   "text": "Last summer, my uncle took me fishing for the first time at a quiet lake.",
+   "translationJa": "去年の夏、叔父が静かな湖へ初めて釣りに連れて行ってくれました。",
+   "chunks": [
+    {
+     "text": "Last summer,",
+     "startSec": 0.0,
+     "endSec": 0.62
+    },
+    {
+     "text": "my uncle took me fishing for the first time",
+     "startSec": 0.86,
+     "endSec": 3.04
+    },
+    {
+     "text": "at a quiet lake.",
+     "startSec": 3.04,
+     "endSec": 3.84
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.18
+    },
+    {
+     "text": "summer,",
+     "startSec": 0.18,
+     "endSec": 0.62
+    },
+    {
+     "text": "my",
+     "startSec": 0.86,
+     "endSec": 0.98
+    },
+    {
+     "text": "uncle",
+     "startSec": 0.98,
+     "endSec": 1.22
+    },
+    {
+     "text": "took",
+     "startSec": 1.22,
+     "endSec": 1.5
+    },
+    {
+     "text": "me",
+     "startSec": 1.5,
+     "endSec": 1.72
+    },
+    {
+     "text": "fishing",
+     "startSec": 1.72,
+     "endSec": 1.98
+    },
+    {
+     "text": "for",
+     "startSec": 1.98,
+     "endSec": 2.32
+    },
+    {
+     "text": "the",
+     "startSec": 2.32,
+     "endSec": 2.44
+    },
+    {
+     "text": "first",
+     "startSec": 2.44,
+     "endSec": 2.66
+    },
+    {
+     "text": "time",
+     "startSec": 2.66,
+     "endSec": 3.04
+    },
+    {
+     "text": "at",
+     "startSec": 3.04,
+     "endSec": 3.2
+    },
+    {
+     "text": "a",
+     "startSec": 3.2,
+     "endSec": 3.28
+    },
+    {
+     "text": "quiet",
+     "startSec": 3.28,
+     "endSec": 3.5
+    },
+    {
+     "text": "lake.",
+     "startSec": 3.5,
+     "endSec": 3.84
+    }
+   ],
+   "linking": [
+    {
+     "span": "Last summer,",
+     "type": "elision",
+     "ipa": "/læs ˈsʌmər/",
+     "noteJa": "Last の語尾の /t/ が次の子音の前で脱落し、「ラスト サマー」ではなく「ラッサマー」のように聞こえます。"
+    },
+    {
+     "span": "at a",
+     "type": "flapping",
+     "ipa": "/ˈæɾə/",
+     "noteJa": "at の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「アット ア」ではなく「アラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 5.237,
+   "endSec": 9.42,
+   "text": "I was kind of nervous, because I didn't know what to do with the worms.",
+   "translationJa": "餌のミミズをどう扱えばいいかわからなくて、ちょっと緊張していました。",
+   "chunks": [
+    {
+     "text": "I was kind of nervous,",
+     "startSec": 5.237,
+     "endSec": 6.337
+    },
+    {
+     "text": "because I didn't know what to do with the worms.",
+     "startSec": 6.337,
+     "endSec": 8.377
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 5.237,
+     "endSec": 5.337
+    },
+    {
+     "text": "was",
+     "startSec": 5.337,
+     "endSec": 5.477
+    },
+    {
+     "text": "kind",
+     "startSec": 5.477,
+     "endSec": 5.697
+    },
+    {
+     "text": "of",
+     "startSec": 5.697,
+     "endSec": 5.897
+    },
+    {
+     "text": "nervous,",
+     "startSec": 5.897,
+     "endSec": 6.337
+    },
+    {
+     "text": "because",
+     "startSec": 6.337,
+     "endSec": 6.737
+    },
+    {
+     "text": "I",
+     "startSec": 6.737,
+     "endSec": 6.937
+    },
+    {
+     "text": "didn't",
+     "startSec": 6.937,
+     "endSec": 7.237
+    },
+    {
+     "text": "know",
+     "startSec": 7.237,
+     "endSec": 7.397
+    },
+    {
+     "text": "what",
+     "startSec": 7.397,
+     "endSec": 7.597
+    },
+    {
+     "text": "to",
+     "startSec": 7.597,
+     "endSec": 7.717
+    },
+    {
+     "text": "do",
+     "startSec": 7.717,
+     "endSec": 7.857
+    },
+    {
+     "text": "with",
+     "startSec": 7.857,
+     "endSec": 8.017
+    },
+    {
+     "text": "the",
+     "startSec": 8.017,
+     "endSec": 8.137
+    },
+    {
+     "text": "worms.",
+     "startSec": 8.137,
+     "endSec": 8.377
+    }
+   ],
+   "linking": [
+    {
+     "span": "kind of",
+     "type": "reduction",
+     "ipa": "/ˈkaɪndə/",
+     "noteJa": "kind of が /kaɪnd əv/ から /ˈkaɪndə/ に縮まり、「カインド オブ」ではなく「カインダ」のように聞こえます。"
+    },
+    {
+     "span": "what to",
+     "type": "reduction",
+     "ipa": "/ˈwʌɾə/",
+     "noteJa": "what to が /wʌt tu/ から /ˈwʌɾə/ に縮まり、「ワット トゥ」ではなく「ワラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 9.92,
+   "endSec": 14.525,
+   "text": "We had to wake up at four, and it was still dark when we reached the lake.",
+   "translationJa": "4 時に起きなければならず、湖に着いたときはまだ暗かったです。",
+   "chunks": [
+    {
+     "text": "We had to wake up at four,",
+     "startSec": 9.92,
+     "endSec": 11.16
+    },
+    {
+     "text": "and it was still dark",
+     "startSec": 11.52,
+     "endSec": 12.5
+    },
+    {
+     "text": "when we reached the lake.",
+     "startSec": 12.5,
+     "endSec": 13.64
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 9.92,
+     "endSec": 10.02
+    },
+    {
+     "text": "had",
+     "startSec": 10.02,
+     "endSec": 10.2
+    },
+    {
+     "text": "to",
+     "startSec": 10.2,
+     "endSec": 10.34
+    },
+    {
+     "text": "wake",
+     "startSec": 10.34,
+     "endSec": 10.52
+    },
+    {
+     "text": "up",
+     "startSec": 10.52,
+     "endSec": 10.72
+    },
+    {
+     "text": "at",
+     "startSec": 10.72,
+     "endSec": 10.88
+    },
+    {
+     "text": "four,",
+     "startSec": 10.88,
+     "endSec": 11.16
+    },
+    {
+     "text": "and",
+     "startSec": 11.52,
+     "endSec": 11.68
+    },
+    {
+     "text": "it",
+     "startSec": 11.68,
+     "endSec": 11.78
+    },
+    {
+     "text": "was",
+     "startSec": 11.78,
+     "endSec": 11.92
+    },
+    {
+     "text": "still",
+     "startSec": 11.92,
+     "endSec": 12.18
+    },
+    {
+     "text": "dark",
+     "startSec": 12.18,
+     "endSec": 12.5
+    },
+    {
+     "text": "when",
+     "startSec": 12.5,
+     "endSec": 12.82
+    },
+    {
+     "text": "we",
+     "startSec": 12.82,
+     "endSec": 12.98
+    },
+    {
+     "text": "reached",
+     "startSec": 12.98,
+     "endSec": 13.26
+    },
+    {
+     "text": "the",
+     "startSec": 13.26,
+     "endSec": 13.46
+    },
+    {
+     "text": "lake.",
+     "startSec": 13.46,
+     "endSec": 13.64
+    }
+   ],
+   "linking": [
+    {
+     "span": "had to",
+     "type": "reduction",
+     "ipa": "/ˈhætə/",
+     "noteJa": "had to が /hæd tu/ から /ˈhætə/ に縮まり、「ハッド トゥ」ではなく「ハッタ」のように聞こえます。"
+    },
+    {
+     "span": "wake up",
+     "type": "linking",
+     "ipa": "/weɪk‿ʌp/",
+     "noteJa": "wake の語尾の /k/ が次の up の母音につながって、「ウェイク アップ」ではなく「ウェイカップ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 15.025,
+   "endSec": 20.533,
+   "text": "My uncle always says you've got to be patient and quiet, because fish don't like noise.",
+   "translationJa": "魚は音が嫌いだから、辛抱強く静かにしていないといけない、と叔父はいつも言います。",
+   "chunks": [
+    {
+     "text": "My uncle always says",
+     "startSec": 15.025,
+     "endSec": 16.145
+    },
+    {
+     "text": "you've got to be patient and quiet,",
+     "startSec": 16.145,
+     "endSec": 17.805
+    },
+    {
+     "text": "because fish don't like noise.",
+     "startSec": 18.165,
+     "endSec": 19.485
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 15.025,
+     "endSec": 15.145
+    },
+    {
+     "text": "uncle",
+     "startSec": 15.145,
+     "endSec": 15.405
+    },
+    {
+     "text": "always",
+     "startSec": 15.405,
+     "endSec": 15.845
+    },
+    {
+     "text": "says",
+     "startSec": 15.845,
+     "endSec": 16.145
+    },
+    {
+     "text": "you've",
+     "startSec": 16.145,
+     "endSec": 16.465
+    },
+    {
+     "text": "got",
+     "startSec": 16.465,
+     "endSec": 16.625
+    },
+    {
+     "text": "to",
+     "startSec": 16.625,
+     "endSec": 16.765
+    },
+    {
+     "text": "be",
+     "startSec": 16.765,
+     "endSec": 16.885
+    },
+    {
+     "text": "patient",
+     "startSec": 16.885,
+     "endSec": 17.265
+    },
+    {
+     "text": "and",
+     "startSec": 17.265,
+     "endSec": 17.465
+    },
+    {
+     "text": "quiet,",
+     "startSec": 17.465,
+     "endSec": 17.805
+    },
+    {
+     "text": "because",
+     "startSec": 18.165,
+     "endSec": 18.385
+    },
+    {
+     "text": "fish",
+     "startSec": 18.385,
+     "endSec": 18.665
+    },
+    {
+     "text": "don't",
+     "startSec": 18.665,
+     "endSec": 19.085
+    },
+    {
+     "text": "like",
+     "startSec": 19.085,
+     "endSec": 19.205
+    },
+    {
+     "text": "noise.",
+     "startSec": 19.205,
+     "endSec": 19.485
+    }
+   ],
+   "linking": [
+    {
+     "span": "got to",
+     "type": "reduction",
+     "ipa": "/ˈɡɑɾə/",
+     "noteJa": "got to が /ɡɑt tu/ から /ˈɡɑɾə/ に縮まり、「ガット トゥ」ではなく「ガラ」のように聞こえます。"
+    },
+    {
+     "span": "don't like",
+     "type": "elision",
+     "ipa": "/doʊn laɪk/",
+     "noteJa": "don't の語尾の /t/ が次の子音の前で脱落し、「ドント ライク」ではなく「ドンライク」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 21.033,
+   "endSec": 24.731,
+   "text": "So we sat in the boat for a long time without talking.",
+   "translationJa": "だから、私たちは長い間しゃべらずにボートに座っていました。",
+   "chunks": [
+    {
+     "text": "So we sat in the boat",
+     "startSec": 21.033,
+     "endSec": 22.153
+    },
+    {
+     "text": "for a long time without talking.",
+     "startSec": 22.153,
+     "endSec": 23.913
+    }
+   ],
+   "words": [
+    {
+     "text": "So",
+     "startSec": 21.033,
+     "endSec": 21.213
+    },
+    {
+     "text": "we",
+     "startSec": 21.213,
+     "endSec": 21.373
+    },
+    {
+     "text": "sat",
+     "startSec": 21.373,
+     "endSec": 21.633
+    },
+    {
+     "text": "in",
+     "startSec": 21.633,
+     "endSec": 21.833
+    },
+    {
+     "text": "the",
+     "startSec": 21.833,
+     "endSec": 21.933
+    },
+    {
+     "text": "boat",
+     "startSec": 21.933,
+     "endSec": 22.153
+    },
+    {
+     "text": "for",
+     "startSec": 22.153,
+     "endSec": 22.433
+    },
+    {
+     "text": "a",
+     "startSec": 22.433,
+     "endSec": 22.553
+    },
+    {
+     "text": "long",
+     "startSec": 22.553,
+     "endSec": 22.793
+    },
+    {
+     "text": "time",
+     "startSec": 22.793,
+     "endSec": 23.133
+    },
+    {
+     "text": "without",
+     "startSec": 23.133,
+     "endSec": 23.393
+    },
+    {
+     "text": "talking.",
+     "startSec": 23.393,
+     "endSec": 23.913
+    }
+   ],
+   "linking": [
+    {
+     "span": "sat in",
+     "type": "flapping",
+     "ipa": "/ˈsæɾɪn/",
+     "noteJa": "sat の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「サット イン」ではなく「サリン」のように聞こえます。"
+    },
+    {
+     "span": "for a",
+     "type": "linking",
+     "ipa": "/fər‿ə/",
+     "noteJa": "for の語尾の /r/ が次の a の母音につながって、「フォー ア」ではなく「フォラ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 25.231,
+   "endSec": 30.844,
+   "text": "After about an hour, I felt something pull on my line, and I thought I was going to scream.",
+   "translationJa": "1 時間ほどして、糸が引っぱられるのを感じて、思わず叫んでしまいそうでした。",
+   "chunks": [
+    {
+     "text": "After about an hour,",
+     "startSec": 25.231,
+     "endSec": 26.271
+    },
+    {
+     "text": "I felt something pull on my line,",
+     "startSec": 26.531,
+     "endSec": 28.091
+    },
+    {
+     "text": "and I thought I was going to scream.",
+     "startSec": 28.471,
+     "endSec": 29.871
+    }
+   ],
+   "words": [
+    {
+     "text": "After",
+     "startSec": 25.231,
+     "endSec": 25.491
+    },
+    {
+     "text": "about",
+     "startSec": 25.491,
+     "endSec": 25.751
+    },
+    {
+     "text": "an",
+     "startSec": 25.751,
+     "endSec": 25.951
+    },
+    {
+     "text": "hour,",
+     "startSec": 25.951,
+     "endSec": 26.271
+    },
+    {
+     "text": "I",
+     "startSec": 26.531,
+     "endSec": 26.611
+    },
+    {
+     "text": "felt",
+     "startSec": 26.611,
+     "endSec": 26.811
+    },
+    {
+     "text": "something",
+     "startSec": 26.811,
+     "endSec": 27.151
+    },
+    {
+     "text": "pull",
+     "startSec": 27.151,
+     "endSec": 27.451
+    },
+    {
+     "text": "on",
+     "startSec": 27.451,
+     "endSec": 27.651
+    },
+    {
+     "text": "my",
+     "startSec": 27.651,
+     "endSec": 27.791
+    },
+    {
+     "text": "line,",
+     "startSec": 27.791,
+     "endSec": 28.091
+    },
+    {
+     "text": "and",
+     "startSec": 28.471,
+     "endSec": 28.571
+    },
+    {
+     "text": "I",
+     "startSec": 28.571,
+     "endSec": 28.671
+    },
+    {
+     "text": "thought",
+     "startSec": 28.671,
+     "endSec": 28.911
+    },
+    {
+     "text": "I",
+     "startSec": 28.911,
+     "endSec": 29.071
+    },
+    {
+     "text": "was",
+     "startSec": 29.071,
+     "endSec": 29.191
+    },
+    {
+     "text": "going",
+     "startSec": 29.191,
+     "endSec": 29.431
+    },
+    {
+     "text": "to",
+     "startSec": 29.431,
+     "endSec": 29.611
+    },
+    {
+     "text": "scream.",
+     "startSec": 29.611,
+     "endSec": 29.871
+    }
+   ],
+   "linking": [
+    {
+     "span": "about an",
+     "type": "flapping",
+     "ipa": "/əˈbaʊɾən/",
+     "noteJa": "about の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「アバウト アン」ではなく「アバウラン」のように聞こえます。"
+    },
+    {
+     "span": "going to",
+     "type": "reduction",
+     "ipa": "/ˈɡənə/",
+     "noteJa": "going to が /ˈɡoʊɪŋ tu/ から /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 31.344,
+   "endSec": 35.37,
+   "text": "My uncle offered to help, but I wanted to do it by myself.",
+   "translationJa": "叔父が手伝おうかと言ってくれましたが、私は自分でやりたかったんです。",
+   "chunks": [
+    {
+     "text": "My uncle offered to help,",
+     "startSec": 31.344,
+     "endSec": 32.624
+    },
+    {
+     "text": "but I wanted to do it by myself.",
+     "startSec": 32.624,
+     "endSec": 34.404
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 31.344,
+     "endSec": 31.464
+    },
+    {
+     "text": "uncle",
+     "startSec": 31.464,
+     "endSec": 31.704
+    },
+    {
+     "text": "offered",
+     "startSec": 31.704,
+     "endSec": 32.144
+    },
+    {
+     "text": "to",
+     "startSec": 32.144,
+     "endSec": 32.364
+    },
+    {
+     "text": "help,",
+     "startSec": 32.364,
+     "endSec": 32.624
+    },
+    {
+     "text": "but",
+     "startSec": 32.624,
+     "endSec": 33.004
+    },
+    {
+     "text": "I",
+     "startSec": 33.004,
+     "endSec": 33.124
+    },
+    {
+     "text": "wanted",
+     "startSec": 33.124,
+     "endSec": 33.344
+    },
+    {
+     "text": "to",
+     "startSec": 33.344,
+     "endSec": 33.524
+    },
+    {
+     "text": "do",
+     "startSec": 33.524,
+     "endSec": 33.684
+    },
+    {
+     "text": "it",
+     "startSec": 33.684,
+     "endSec": 33.804
+    },
+    {
+     "text": "by",
+     "startSec": 33.804,
+     "endSec": 33.964
+    },
+    {
+     "text": "myself.",
+     "startSec": 33.964,
+     "endSec": 34.404
+    }
+   ],
+   "linking": [
+    {
+     "span": "wanted to",
+     "type": "reduction",
+     "ipa": "/ˈwɑnəɾə/",
+     "noteJa": "wanted to が /ˈwɑntɪd tu/ から /ˈwɑnəɾə/ に縮まり、「ウォンテッド トゥ」ではなく「ワナラ」のように聞こえます。"
+    },
+    {
+     "span": "do it",
+     "type": "intrusion",
+     "ipa": "/du‿wɪt/",
+     "noteJa": "do の語尾の /u/ と it の母音の間に軽い /w/ が入り、「ドゥー イット」ではなく「ドゥウィット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 35.87,
+   "endSec": 40.687,
+   "text": "It took a lot of time, but I finally pulled out a small, shiny fish.",
+   "translationJa": "時間はかかりましたが、ついに小さくてぴかぴかの魚を釣り上げました。",
+   "chunks": [
+    {
+     "text": "It took a lot of time,",
+     "startSec": 35.87,
+     "endSec": 37.03
+    },
+    {
+     "text": "but I finally pulled out",
+     "startSec": 37.25,
+     "endSec": 38.35
+    },
+    {
+     "text": "a small, shiny fish.",
+     "startSec": 38.35,
+     "endSec": 39.67
+    }
+   ],
+   "words": [
+    {
+     "text": "It",
+     "startSec": 35.87,
+     "endSec": 35.97
+    },
+    {
+     "text": "took",
+     "startSec": 35.97,
+     "endSec": 36.15
+    },
+    {
+     "text": "a",
+     "startSec": 36.15,
+     "endSec": 36.33
+    },
+    {
+     "text": "lot",
+     "startSec": 36.33,
+     "endSec": 36.51
+    },
+    {
+     "text": "of",
+     "startSec": 36.51,
+     "endSec": 36.65
+    },
+    {
+     "text": "time,",
+     "startSec": 36.65,
+     "endSec": 37.03
+    },
+    {
+     "text": "but",
+     "startSec": 37.25,
+     "endSec": 37.35
+    },
+    {
+     "text": "I",
+     "startSec": 37.35,
+     "endSec": 37.47
+    },
+    {
+     "text": "finally",
+     "startSec": 37.47,
+     "endSec": 37.81
+    },
+    {
+     "text": "pulled",
+     "startSec": 37.81,
+     "endSec": 38.13
+    },
+    {
+     "text": "out",
+     "startSec": 38.13,
+     "endSec": 38.35
+    },
+    {
+     "text": "a",
+     "startSec": 38.35,
+     "endSec": 38.47
+    },
+    {
+     "text": "small,",
+     "startSec": 38.47,
+     "endSec": 38.79
+    },
+    {
+     "text": "shiny",
+     "startSec": 39.07,
+     "endSec": 39.31
+    },
+    {
+     "text": "fish.",
+     "startSec": 39.31,
+     "endSec": 39.67
+    }
+   ],
+   "linking": [
+    {
+     "span": "a lot of",
+     "type": "reduction",
+     "ipa": "/əˈlɑɾə/",
+     "noteJa": "a lot of が /ə lɑt əv/ から /əˈlɑɾə/ に縮まり、「ア ロット オブ」ではなく「アララ」のように聞こえます。"
+    },
+    {
+     "span": "pulled out",
+     "type": "linking",
+     "ipa": "/pʊld‿aʊt/",
+     "noteJa": "pulled の語尾の /d/ が次の out の母音につながって、「プルド アウト」ではなく「プルダウト」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 41.187,
+   "endSec": 45.4,
+   "text": "I was so proud of it that I asked my uncle to take a picture of me.",
+   "translationJa": "とても誇らしくて、叔父に写真を撮ってもらいました。",
+   "chunks": [
+    {
+     "text": "I was so proud of it",
+     "startSec": 41.187,
+     "endSec": 42.287
+    },
+    {
+     "text": "that I asked my uncle",
+     "startSec": 42.287,
+     "endSec": 43.387
+    },
+    {
+     "text": "to take a picture of me.",
+     "startSec": 43.387,
+     "endSec": 44.607
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 41.187,
+     "endSec": 41.267
+    },
+    {
+     "text": "was",
+     "startSec": 41.267,
+     "endSec": 41.427
+    },
+    {
+     "text": "so",
+     "startSec": 41.427,
+     "endSec": 41.667
+    },
+    {
+     "text": "proud",
+     "startSec": 41.667,
+     "endSec": 41.967
+    },
+    {
+     "text": "of",
+     "startSec": 41.967,
+     "endSec": 42.167
+    },
+    {
+     "text": "it",
+     "startSec": 42.167,
+     "endSec": 42.287
+    },
+    {
+     "text": "that",
+     "startSec": 42.287,
+     "endSec": 42.447
+    },
+    {
+     "text": "I",
+     "startSec": 42.447,
+     "endSec": 42.587
+    },
+    {
+     "text": "asked",
+     "startSec": 42.587,
+     "endSec": 42.827
+    },
+    {
+     "text": "my",
+     "startSec": 42.827,
+     "endSec": 43.087
+    },
+    {
+     "text": "uncle",
+     "startSec": 43.087,
+     "endSec": 43.387
+    },
+    {
+     "text": "to",
+     "startSec": 43.387,
+     "endSec": 43.647
+    },
+    {
+     "text": "take",
+     "startSec": 43.647,
+     "endSec": 43.827
+    },
+    {
+     "text": "a",
+     "startSec": 43.827,
+     "endSec": 43.967
+    },
+    {
+     "text": "picture",
+     "startSec": 43.967,
+     "endSec": 44.207
+    },
+    {
+     "text": "of",
+     "startSec": 44.207,
+     "endSec": 44.427
+    },
+    {
+     "text": "me.",
+     "startSec": 44.427,
+     "endSec": 44.607
+    }
+   ],
+   "linking": [
+    {
+     "span": "proud of it",
+     "type": "linking",
+     "ipa": "/praʊd‿əv‿ɪt/",
+     "noteJa": "proud の語尾の /d/ が次の of の母音につながって、「プラウド オブ イット」ではなく「プラウダヴィット」のように一息で聞こえます。"
+    },
+    {
+     "span": "picture of",
+     "type": "reduction",
+     "ipa": "/ˈpɪktʃərə/",
+     "noteJa": "picture of が /ˈpɪktʃər əv/ から /ˈpɪktʃərə/ に縮まり、「ピクチャー オブ」ではなく「ピクチャラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 45.9,
+   "endSec": 49.568,
+   "text": "Then we let it go, because it was too small to keep.",
+   "translationJa": "それから、持ち帰るには小さすぎたので、逃がしてあげました。",
+   "chunks": [
+    {
+     "text": "Then we let it go,",
+     "startSec": 45.9,
+     "endSec": 46.86
+    },
+    {
+     "text": "because it was too small to keep.",
+     "startSec": 47.14,
+     "endSec": 48.68
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 45.9,
+     "endSec": 46.1
+    },
+    {
+     "text": "we",
+     "startSec": 46.1,
+     "endSec": 46.26
+    },
+    {
+     "text": "let",
+     "startSec": 46.26,
+     "endSec": 46.46
+    },
+    {
+     "text": "it",
+     "startSec": 46.46,
+     "endSec": 46.58
+    },
+    {
+     "text": "go,",
+     "startSec": 46.58,
+     "endSec": 46.86
+    },
+    {
+     "text": "because",
+     "startSec": 47.14,
+     "endSec": 47.36
+    },
+    {
+     "text": "it",
+     "startSec": 47.36,
+     "endSec": 47.54
+    },
+    {
+     "text": "was",
+     "startSec": 47.54,
+     "endSec": 47.68
+    },
+    {
+     "text": "too",
+     "startSec": 47.68,
+     "endSec": 47.9
+    },
+    {
+     "text": "small",
+     "startSec": 47.9,
+     "endSec": 48.24
+    },
+    {
+     "text": "to",
+     "startSec": 48.24,
+     "endSec": 48.46
+    },
+    {
+     "text": "keep.",
+     "startSec": 48.46,
+     "endSec": 48.68
+    }
+   ],
+   "linking": [
+    {
+     "span": "let it",
+     "type": "flapping",
+     "ipa": "/ˈlɛɾɪt/",
+     "noteJa": "let の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「レット イット」ではなく「レリット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 50.068,
+   "endSec": 52.79,
+   "text": "Now I want to go fishing with him every summer.",
+   "translationJa": "今では、毎年夏に叔父と釣りに行きたいと思っています。",
+   "chunks": [
+    {
+     "text": "Now I want to go fishing",
+     "startSec": 50.068,
+     "endSec": 51.168
+    },
+    {
+     "text": "with him every summer.",
+     "startSec": 51.168,
+     "endSec": 52.208
+    }
+   ],
+   "words": [
+    {
+     "text": "Now",
+     "startSec": 50.068,
+     "endSec": 50.228
+    },
+    {
+     "text": "I",
+     "startSec": 50.228,
+     "endSec": 50.408
+    },
+    {
+     "text": "want",
+     "startSec": 50.408,
+     "endSec": 50.588
+    },
+    {
+     "text": "to",
+     "startSec": 50.588,
+     "endSec": 50.728
+    },
+    {
+     "text": "go",
+     "startSec": 50.728,
+     "endSec": 50.868
+    },
+    {
+     "text": "fishing",
+     "startSec": 50.868,
+     "endSec": 51.168
+    },
+    {
+     "text": "with",
+     "startSec": 51.168,
+     "endSec": 51.448
+    },
+    {
+     "text": "him",
+     "startSec": 51.448,
+     "endSec": 51.608
+    },
+    {
+     "text": "every",
+     "startSec": 51.608,
+     "endSec": 51.888
+    },
+    {
+     "text": "summer.",
+     "startSec": 51.888,
+     "endSec": 52.208
+    }
+   ],
+   "linking": [
+    {
+     "span": "want to",
+     "type": "reduction",
+     "ipa": "/ˈwɑnə/",
+     "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
+    },
+    {
+     "span": "with him",
+     "type": "weak-form",
+     "ipa": "/wɪð ɪm/",
+     "noteJa": "him の /h/ が落ちて弱形 /ɪm/ になり、「ウィズ ヒム」ではなく「ウィズィム」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 53.29,
+   "endSec": 57.366,
+   "text": "Next time, I'm going to catch a fish that's big enough for dinner.",
+   "translationJa": "次は、夕飯になるくらい大きな魚を釣るつもりです。",
+   "chunks": [
+    {
+     "text": "Next time,",
+     "startSec": 53.29,
+     "endSec": 53.87
+    },
+    {
+     "text": "I'm going to catch a fish that's big enough for dinner.",
+     "startSec": 54.09,
+     "endSec": 56.43
+    }
+   ],
+   "words": [
+    {
+     "text": "Next",
+     "startSec": 53.29,
+     "endSec": 53.45
+    },
+    {
+     "text": "time,",
+     "startSec": 53.45,
+     "endSec": 53.87
+    },
+    {
+     "text": "I'm",
+     "startSec": 54.09,
+     "endSec": 54.27
+    },
+    {
+     "text": "going",
+     "startSec": 54.27,
+     "endSec": 54.43
+    },
+    {
+     "text": "to",
+     "startSec": 54.43,
+     "endSec": 54.57
+    },
+    {
+     "text": "catch",
+     "startSec": 54.57,
+     "endSec": 54.79
+    },
+    {
+     "text": "a",
+     "startSec": 54.79,
+     "endSec": 54.95
+    },
+    {
+     "text": "fish",
+     "startSec": 54.95,
+     "endSec": 55.17
+    },
+    {
+     "text": "that's",
+     "startSec": 55.17,
+     "endSec": 55.61
+    },
+    {
+     "text": "big",
+     "startSec": 55.61,
+     "endSec": 55.77
+    },
+    {
+     "text": "enough",
+     "startSec": 55.77,
+     "endSec": 56.03
+    },
+    {
+     "text": "for",
+     "startSec": 56.03,
+     "endSec": 56.23
+    },
+    {
+     "text": "dinner.",
+     "startSec": 56.23,
+     "endSec": 56.43
+    }
+   ],
+   "linking": [
+    {
+     "span": "going to",
+     "type": "reduction",
+     "ipa": "/ˈɡənə/",
+     "noteJa": "going to が /ˈɡoʊɪŋ tu/ から /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+    },
+    {
+     "span": "big enough",
+     "type": "linking",
+     "ipa": "/bɪɡ‿ɪˈnʌf/",
+     "noteJa": "big の語尾の /ɡ/ が次の enough の母音につながって、「ビッグ イナフ」ではなく「ビギナフ」のように一息で聞こえます。"
+    }
+   ]
+  }
+ ]
+}

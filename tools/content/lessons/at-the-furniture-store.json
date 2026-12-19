@@ -1,0 +1,281 @@
+{
+  "id": "at-the-furniture-store",
+  "title": "At the Furniture Store",
+  "titleJa": "家具店でソファを選ぶ",
+  "type": "conversation",
+  "level": "intermediate",
+  "category": "furniture-store",
+  "speakerNames": {
+    "female": "Nina",
+    "male": "Sam"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "female",
+      "text": "Good morning. Are you looking for anything special today?",
+      "chunks": [
+        "Good morning.",
+        "Are you looking for anything special today?"
+      ],
+      "translationJa": "おはようございます。今日は何かお探しですか?",
+      "linking": [
+        {
+          "span": "Good morning.",
+          "type": "assimilation",
+          "ipa": "/ɡʊb ˈmɔrnɪŋ/",
+          "noteJa": "Good の語尾の /d/ が次の両唇音 /m/ の影響で /b/ に近づき、破裂せずに次へ移るため、「グッド モーニング」ではなく「グッモーニング」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "male",
+      "text": "Yes. I just moved in, and I need a couch for my living room. Something in gray, maybe.",
+      "chunks": [
+        "Yes.",
+        "I just moved in,",
+        "and I need a couch for my living room.",
+        "Something in gray, maybe."
+      ],
+      "translationJa": "はい。引っ越したばかりで、リビング用のソファが要るんです。グレーのものがいいかな。",
+      "linking": [
+        {
+          "span": "just moved",
+          "type": "elision",
+          "ipa": "/dʒʌs muːvd/",
+          "noteJa": "just の語尾の /t/ が次の子音の前で脱落し、「ジャスト ムーブド」ではなく「ジャスムーブド」のように聞こえます。"
+        },
+        {
+          "span": "in gray,",
+          "type": "assimilation",
+          "ipa": "/ɪŋ ɡreɪ/",
+          "noteJa": "in の語尾の /n/ が次の軟口蓋音 /ɡ/ に合わせて /ŋ/ に変わり、「イングレイ」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "female",
+      "text": "Then you should see this one. It comes in green, brown, and gray, and it's ten percent off this week.",
+      "chunks": [
+        "Then you should see this one.",
+        "It comes in green, brown, and gray,",
+        "and it's ten percent off this week."
+      ],
+      "translationJa": "でしたら、こちらをご覧ください。緑・茶・グレーがあって、今週は 10% 引きです。",
+      "linking": [
+        {
+          "span": "in green,",
+          "type": "assimilation",
+          "ipa": "/ɪŋ ɡrin/",
+          "noteJa": "in の語尾の /n/ が次の軟口蓋音 /ɡ/ に合わせて /ŋ/ に変わり、「イングリーン」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+        },
+        {
+          "span": "ten percent",
+          "type": "assimilation",
+          "ipa": "/tɛm pərˈsɛnt/",
+          "noteJa": "ten の語尾の /n/ が次の両唇音 /p/ に合わせて /m/ に変わり、「テン パーセント」ではなく「テム パーセント」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "male",
+      "text": "That couch looks great. But is it big enough for three people?",
+      "chunks": [
+        "That couch looks great.",
+        "But is it big enough for three people?"
+      ],
+      "translationJa": "そのソファ、いいですね。でも 3 人座れる大きさですか?",
+      "linking": [
+        {
+          "span": "That couch",
+          "type": "assimilation",
+          "ipa": "/ðæk kaʊtʃ/",
+          "noteJa": "That の語尾の /t/ が次の軟口蓋音 /k/ の影響で /k/ に近づき、破裂せずに次へ移るため、「ザット カウチ」ではなく「ザッカウチ」のように聞こえます。"
+        },
+        {
+          "span": "big enough",
+          "type": "linking",
+          "ipa": "/bɪɡ‿ɪˈnʌf/",
+          "noteJa": "big の語尾の /ɡ/ が次の enough の母音につながって、「ビッグ イナフ」ではなく「ビギナフ」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "female",
+      "text": "Sure. Why don't you sit on it and see? It can fit three adults with no problem.",
+      "chunks": [
+        "Sure.",
+        "Why don't you sit on it and see?",
+        "It can fit three adults",
+        "with no problem."
+      ],
+      "translationJa": "もちろんです。座って試してみませんか? 大人 3 人でも問題なく座れますよ。",
+      "linking": [
+        {
+          "span": "don't you",
+          "type": "palatalization",
+          "ipa": "/ˈdoʊntʃə/",
+          "noteJa": "don't の語尾の /t/ と you の /j/ が混ざって /tʃ/ になり、「ドント ユー」ではなく「ドンチュ」のように聞こえます。"
+        },
+        {
+          "span": "sit on it",
+          "type": "flapping",
+          "ipa": "/ˈsɪɾɑnɪt/",
+          "noteJa": "sit の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「シット オン イット」ではなく「シラニット」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "male",
+      "text": "Wow, it's really soft. What brand is it, and can you bring it to my apartment?",
+      "chunks": [
+        "Wow, it's really soft.",
+        "What brand is it,",
+        "and can you bring it to my apartment?"
+      ],
+      "translationJa": "わあ、すごく柔らかい。どこのブランドですか? それと、アパートまで運んでもらえますか?",
+      "linking": [
+        {
+          "span": "What brand",
+          "type": "assimilation",
+          "ipa": "/wʌp brænd/",
+          "noteJa": "What の語尾の /t/ が次の両唇音 /b/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ワット ブランド」ではなく「ワッブランド」のように聞こえます。"
+        },
+        {
+          "span": "bring it",
+          "type": "linking",
+          "ipa": "/brɪŋ‿ɪt/",
+          "noteJa": "bring の語尾の /ŋ/ が次の it の母音につながって、「ブリング イット」ではなく「ブリンギット」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "female",
+      "text": "It's from a brand called Oak Home. We can bring it next Monday, between ten and noon.",
+      "chunks": [
+        "It's from a brand called Oak Home.",
+        "We can bring it next Monday,",
+        "between ten and noon."
+      ],
+      "translationJa": "オークホームというブランドです。来週の月曜日、10 時から 12 時の間にお届けできます。",
+      "linking": [
+        {
+          "span": "can bring",
+          "type": "assimilation",
+          "ipa": "/kəm brɪŋ/",
+          "noteJa": "can の語尾の /n/ が次の両唇音 /b/ に合わせて /m/ に変わり、「キャン ブリング」ではなく「カム ブリング」のように聞こえます。"
+        },
+        {
+          "span": "next Monday,",
+          "type": "elision",
+          "ipa": "/nɛks ˈmʌndeɪ/",
+          "noteJa": "next の語尾の /t/ が次の子音の前で脱落し、「ネクスト マンデイ」ではなく「ネクスマンデイ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "male",
+      "text": "Monday works. I'd also like that brown pillow on the shelf.",
+      "chunks": [
+        "Monday works.",
+        "I'd also like that brown pillow on the shelf."
+      ],
+      "translationJa": "月曜で大丈夫です。棚にあるあの茶色のクッションも欲しいです。",
+      "linking": [
+        {
+          "span": "I'd also",
+          "type": "linking",
+          "ipa": "/aɪd‿ˈɔlsoʊ/",
+          "noteJa": "I'd の語尾の /d/ が次の also の母音につながって、「アイド オールソウ」ではなく「アイドールソウ」のように一息で聞こえます。"
+        },
+        {
+          "span": "brown pillow",
+          "type": "assimilation",
+          "ipa": "/braʊm ˈpɪloʊ/",
+          "noteJa": "brown の語尾の /n/ が次の両唇音 /p/ に合わせて /m/ に変わり、「ブラウン ピロウ」ではなく「ブラウム ピロウ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "female",
+      "text": "Good choice. If you buy one pillow, you can get a second one for half price.",
+      "chunks": [
+        "Good choice.",
+        "If you buy one pillow,",
+        "you can get a second one for half price."
+      ],
+      "translationJa": "いいですね。クッションを 1 つ買うと、2 つ目は半額になります。",
+      "linking": [
+        {
+          "span": "one pillow,",
+          "type": "assimilation",
+          "ipa": "/wʌm ˈpɪloʊ/",
+          "noteJa": "one の語尾の /n/ が次の両唇音 /p/ に合わせて /m/ に変わり、「ワン ピロウ」ではなく「ワム ピロウ」のように聞こえます。"
+        },
+        {
+          "span": "get a",
+          "type": "flapping",
+          "ipa": "/ˈɡɛɾə/",
+          "noteJa": "get の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「ゲット ア」ではなく「ゲラ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "male",
+      "text": "Then I'll take one more. Can I pay with my card?",
+      "chunks": [
+        "Then I'll take one more.",
+        "Can I pay with my card?"
+      ],
+      "translationJa": "じゃあ、もう 1 つ買います。カードで払えますか?",
+      "linking": [
+        {
+          "span": "one more.",
+          "type": "assimilation",
+          "ipa": "/wʌm mɔr/",
+          "noteJa": "one の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「ワン モア」ではなく「ワム モア」のように聞こえます。"
+        },
+        {
+          "span": "Can I",
+          "type": "linking",
+          "ipa": "/kən‿aɪ/",
+          "noteJa": "Can の語尾の /n/ が次の I の母音につながって、「キャン アイ」ではなく「キャナイ」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "female",
+      "text": "Of course. Just sign your name here, and you're all set.",
+      "chunks": [
+        "Of course.",
+        "Just sign your name here,",
+        "and you're all set."
+      ],
+      "translationJa": "もちろんです。こちらにお名前をご記入いただければ、手続きは完了です。",
+      "linking": [
+        {
+          "span": "Just sign",
+          "type": "elision",
+          "ipa": "/dʒʌs saɪn/",
+          "noteJa": "Just の語尾の /t/ が次の子音の前で脱落し、「ジャスト サイン」ではなく「ジャッサイン」のように聞こえます。"
+        },
+        {
+          "span": "you're all",
+          "type": "linking",
+          "ipa": "/jʊr‿ɔl/",
+          "noteJa": "you're の語尾の /r/ が次の all の母音につながって、「ユア オール」ではなく「ユアロール」のように一息で聞こえます。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "id": "at-the-laundromat",
+  "title": "At the Laundromat",
+  "titleJa": "コインランドリーで洗濯する",
+  "type": "conversation",
+  "level": "beginner",
+  "category": "laundromat",
+  "speakerNames": {
+    "female": "Grace",
+    "male": "Ben"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "female",
+      "text": "Hi there. Do you need some help with the machines?",
+      "chunks": [
+        "Hi there.",
+        "Do you need some help with the machines?"
+      ],
+      "translationJa": "こんにちは。機械の使い方、お手伝いしましょうか?",
+      "linking": [
+        {
+          "span": "Do you",
+          "type": "reduction",
+          "ipa": "/ˈdəjə/",
+          "noteJa": "Do you が /du ju/ から /ˈdəjə/ に縮まり、「ドゥー ユー」ではなく「ダヤ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "male",
+      "text": "Yes, please. This is my first time here, and I don't know how to start.",
+      "chunks": [
+        "Yes, please.",
+        "This is my first time here,",
+        "and I don't know how to start."
+      ],
+      "translationJa": "はい、お願いします。ここは初めてで、どう始めればいいかわからなくて。",
+      "linking": [
+        {
+          "span": "first time",
+          "type": "elision",
+          "ipa": "/fɜrs taɪm/",
+          "noteJa": "first の語尾の /t/ が次の子音の前で脱落し、「ファースト タイム」ではなく「ファースタイム」のように聞こえます。"
+        },
+        {
+          "span": "don't know",
+          "type": "reduction",
+          "ipa": "/dəˈnoʊ/",
+          "noteJa": "don't know が /doʊnt noʊ/ から /dəˈnoʊ/ に縮まり、「ドント ノウ」ではなく「ダノウ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "female",
+      "text": "No problem. First, you have to put your clothes in this machine and close the door.",
+      "chunks": [
+        "No problem.",
+        "First, you have to put your clothes",
+        "in this machine",
+        "and close the door."
+      ],
+      "translationJa": "大丈夫ですよ。まず、服をこの洗濯機に入れて、扉を閉めてください。",
+      "linking": [
+        {
+          "span": "have to",
+          "type": "reduction",
+          "ipa": "/ˈhæftə/",
+          "noteJa": "have to が /hæv tu/ から /ˈhæftə/ に縮まり、「ハブ トゥ」ではなく「ハフタ」のように聞こえます。"
+        },
+        {
+          "span": "put your",
+          "type": "palatalization",
+          "ipa": "/ˈpʊtʃər/",
+          "noteJa": "put の語尾の /t/ と your の /j/ が混ざって /tʃ/ になり、「プット ユア」ではなく「プチャー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "male",
+      "text": "Got it. How much soap do I need? I've got a lot of towels.",
+      "chunks": [
+        "Got it.",
+        "How much soap do I need?",
+        "I've got a lot of towels."
+      ],
+      "translationJa": "わかりました。洗剤はどれくらい要りますか? タオルがたくさんあるんです。",
+      "linking": [
+        {
+          "span": "Got it.",
+          "type": "flapping",
+          "ipa": "/ˈɡɑɾɪt/",
+          "noteJa": "Got の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「ガット イット」ではなく「ガリッ」のように聞こえます。"
+        },
+        {
+          "span": "a lot of",
+          "type": "reduction",
+          "ipa": "/əˈlɑɾə/",
+          "noteJa": "a lot of が /ə lɑt əv/ から /əˈlɑɾə/ に縮まり、「ア ロット オブ」ではなく「アララ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "female",
+      "text": "Just one cup. Let me show you. Pour it in here, and then push the green button.",
+      "chunks": [
+        "Just one cup.",
+        "Let me show you.",
+        "Pour it in here,",
+        "and then push the green button."
+      ],
+      "translationJa": "1 杯だけです。お見せしますね。ここに入れて、緑のボタンを押してください。",
+      "linking": [
+        {
+          "span": "Let me",
+          "type": "reduction",
+          "ipa": "/ˈlɛmi/",
+          "noteJa": "Let me が /lɛt mi/ から /ˈlɛmi/ に縮まり、「レット ミー」ではなく「レミ」のように聞こえます。"
+        },
+        {
+          "span": "Pour it",
+          "type": "linking",
+          "ipa": "/pɔr‿ɪt/",
+          "noteJa": "Pour の語尾の /r/ が次の it の母音につながって、「ポア イット」ではなく「ポーリット」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "male",
+      "text": "Thanks. How long is it going to take?",
+      "chunks": [
+        "Thanks.",
+        "How long is it going to take?"
+      ],
+      "translationJa": "ありがとうございます。どれくらいかかりますか?",
+      "linking": [
+        {
+          "span": "is it",
+          "type": "linking",
+          "ipa": "/ɪz‿ɪt/",
+          "noteJa": "is の語尾の /z/ が次の it の母音につながって、「イズ イット」ではなく「イズィット」のように一息で聞こえます。"
+        },
+        {
+          "span": "going to",
+          "type": "reduction",
+          "ipa": "/ˈɡənə/",
+          "noteJa": "going to が /ˈɡoʊɪŋ tu/ から /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "female",
+      "text": "About forty minutes. After that, you ought to use the big dryer in the back.",
+      "chunks": [
+        "About forty minutes.",
+        "After that, you ought to use",
+        "the big dryer in the back."
+      ],
+      "translationJa": "40 分くらいです。そのあとは、奥の大きい乾燥機を使うといいですよ。",
+      "linking": [
+        {
+          "span": "ought to",
+          "type": "reduction",
+          "ipa": "/ˈɑɾə/",
+          "noteJa": "ought to が /ɑt tu/ から /ˈɑɾə/ に縮まり、「アート トゥ」ではなく「アーラ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "male",
+      "text": "OK. Could you give me some coins for the dryer? I only have a ten-dollar bill.",
+      "chunks": [
+        "OK.",
+        "Could you give me some coins for the dryer?",
+        "I only have a ten-dollar bill."
+      ],
+      "translationJa": "わかりました。乾燥機用に小銭に両替してもらえますか? 10 ドル札しかなくて。",
+      "linking": [
+        {
+          "span": "Could you",
+          "type": "palatalization",
+          "ipa": "/ˈkʊdʒə/",
+          "noteJa": "Could の語尾の /d/ と you の /j/ が混ざって /dʒ/ になり、「クッド ユー」ではなく「クジュ」のように聞こえます。"
+        },
+        {
+          "span": "give me",
+          "type": "reduction",
+          "ipa": "/ˈɡɪmi/",
+          "noteJa": "give me が /ɡɪv mi/ から /ˈɡɪmi/ に縮まり、「ギブ ミー」ではなく「ギミ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "female",
+      "text": "Sure. The change machine is out of order today, so I'll get them for you from the desk.",
+      "chunks": [
+        "Sure.",
+        "The change machine is out of order today,",
+        "so I'll get them for you from the desk."
+      ],
+      "translationJa": "いいですよ。両替機が今日は故障中なので、カウンターから持ってきますね。",
+      "linking": [
+        {
+          "span": "out of",
+          "type": "reduction",
+          "ipa": "/ˈaʊɾəv/",
+          "noteJa": "out of が /aʊt əv/ から /ˈaʊɾəv/ に縮まり、「アウト オブ」ではなく「アウラヴ」のように聞こえます。"
+        },
+        {
+          "span": "get them",
+          "type": "weak-form",
+          "ipa": "/ˈɡɛɾəm/",
+          "noteJa": "them の /ð/ が落ちて弱形 /əm/ になり、get の /t/ もはじいて、「ゲット ゼム」ではなく「ゲラム」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "male",
+      "text": "Thanks a lot. I've got to say, this place is really nice.",
+      "chunks": [
+        "Thanks a lot.",
+        "I've got to say,",
+        "this place is really nice."
+      ],
+      "translationJa": "本当にありがとうございます。それにしても、ここはすごくいいお店ですね。",
+      "linking": [
+        {
+          "span": "Thanks a",
+          "type": "linking",
+          "ipa": "/θæŋks‿ə/",
+          "noteJa": "Thanks の語尾の /s/ が次の a の母音につながって、「サンクス ア」ではなく「サンクサ」のように一息で聞こえます。"
+        },
+        {
+          "span": "got to",
+          "type": "reduction",
+          "ipa": "/ˈɡɑɾə/",
+          "noteJa": "got to が /ɡɑt tu/ から /ˈɡɑɾə/ に縮まり、「ガット トゥ」ではなく「ガラ」のように聞こえます。"
+        }
+      ]
+    }
+  ]
+}
