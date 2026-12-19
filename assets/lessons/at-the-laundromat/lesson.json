@@ -1,0 +1,1127 @@
+{
+ "id": "at-the-laundromat",
+ "title": "At the Laundromat",
+ "titleJa": "コインランドリーで洗濯する",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "laundromat",
+ "audio": "audio.m4a",
+ "durationSec": 47.725,
+ "speakerNames": {
+  "female": "Grace",
+  "male": "Ben"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-19T20:43:38Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "female",
+   "startSec": 0.0,
+   "endSec": 2.919,
+   "text": "Hi there. Do you need some help with the machines?",
+   "translationJa": "こんにちは。機械の使い方、お手伝いしましょうか?",
+   "chunks": [
+    {
+     "text": "Hi there.",
+     "startSec": 0.0,
+     "endSec": 0.5
+    },
+    {
+     "text": "Do you need some help with the machines?",
+     "startSec": 0.8,
+     "endSec": 2.16
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi",
+     "startSec": 0.0,
+     "endSec": 0.22
+    },
+    {
+     "text": "there.",
+     "startSec": 0.22,
+     "endSec": 0.5
+    },
+    {
+     "text": "Do",
+     "startSec": 0.8,
+     "endSec": 0.94
+    },
+    {
+     "text": "you",
+     "startSec": 0.94,
+     "endSec": 1.06
+    },
+    {
+     "text": "need",
+     "startSec": 1.06,
+     "endSec": 1.22
+    },
+    {
+     "text": "some",
+     "startSec": 1.22,
+     "endSec": 1.38
+    },
+    {
+     "text": "help",
+     "startSec": 1.38,
+     "endSec": 1.58
+    },
+    {
+     "text": "with",
+     "startSec": 1.58,
+     "endSec": 1.78
+    },
+    {
+     "text": "the",
+     "startSec": 1.78,
+     "endSec": 1.9
+    },
+    {
+     "text": "machines?",
+     "startSec": 1.9,
+     "endSec": 2.16
+    }
+   ],
+   "linking": [
+    {
+     "span": "Do you",
+     "type": "reduction",
+     "ipa": "/ˈdəjə/",
+     "noteJa": "Do you が /du ju/ から /ˈdəjə/ に縮まり、「ドゥー ユー」ではなく「ダヤ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "male",
+   "startSec": 3.419,
+   "endSec": 7.839,
+   "text": "Yes, please. This is my first time here, and I don't know how to start.",
+   "translationJa": "はい、お願いします。ここは初めてで、どう始めればいいかわからなくて。",
+   "chunks": [
+    {
+     "text": "Yes, please.",
+     "startSec": 3.419,
+     "endSec": 4.039
+    },
+    {
+     "text": "This is my first time here,",
+     "startSec": 4.579,
+     "endSec": 5.739
+    },
+    {
+     "text": "and I don't know how to start.",
+     "startSec": 5.959,
+     "endSec": 6.959
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 3.419,
+     "endSec": 3.599
+    },
+    {
+     "text": "please.",
+     "startSec": 3.819,
+     "endSec": 4.039
+    },
+    {
+     "text": "This",
+     "startSec": 4.579,
+     "endSec": 4.699
+    },
+    {
+     "text": "is",
+     "startSec": 4.699,
+     "endSec": 4.799
+    },
+    {
+     "text": "my",
+     "startSec": 4.799,
+     "endSec": 4.959
+    },
+    {
+     "text": "first",
+     "startSec": 4.959,
+     "endSec": 5.199
+    },
+    {
+     "text": "time",
+     "startSec": 5.199,
+     "endSec": 5.479
+    },
+    {
+     "text": "here,",
+     "startSec": 5.479,
+     "endSec": 5.739
+    },
+    {
+     "text": "and",
+     "startSec": 5.959,
+     "endSec": 6.039
+    },
+    {
+     "text": "I",
+     "startSec": 6.039,
+     "endSec": 6.119
+    },
+    {
+     "text": "don't",
+     "startSec": 6.119,
+     "endSec": 6.319
+    },
+    {
+     "text": "know",
+     "startSec": 6.319,
+     "endSec": 6.419
+    },
+    {
+     "text": "how",
+     "startSec": 6.419,
+     "endSec": 6.579
+    },
+    {
+     "text": "to",
+     "startSec": 6.579,
+     "endSec": 6.659
+    },
+    {
+     "text": "start.",
+     "startSec": 6.659,
+     "endSec": 6.959
+    }
+   ],
+   "linking": [
+    {
+     "span": "first time",
+     "type": "elision",
+     "ipa": "/fɜrs taɪm/",
+     "noteJa": "first の語尾の /t/ が次の子音の前で脱落し、「ファースト タイム」ではなく「ファースタイム」のように聞こえます。"
+    },
+    {
+     "span": "don't know",
+     "type": "reduction",
+     "ipa": "/dəˈnoʊ/",
+     "noteJa": "don't know が /doʊnt noʊ/ から /dəˈnoʊ/ に縮まり、「ドント ノウ」ではなく「ダノウ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "startSec": 8.339,
+   "endSec": 13.845,
+   "text": "No problem. First, you have to put your clothes in this machine and close the door.",
+   "translationJa": "大丈夫ですよ。まず、服をこの洗濯機に入れて、扉を閉めてください。",
+   "chunks": [
+    {
+     "text": "No problem.",
+     "startSec": 8.339,
+     "endSec": 8.979
+    },
+    {
+     "text": "First, you have to put your clothes",
+     "startSec": 9.399,
+     "endSec": 11.159
+    },
+    {
+     "text": "in this machine",
+     "startSec": 11.159,
+     "endSec": 11.979
+    },
+    {
+     "text": "and close the door.",
+     "startSec": 11.979,
+     "endSec": 12.959
+    }
+   ],
+   "words": [
+    {
+     "text": "No",
+     "startSec": 8.339,
+     "endSec": 8.519
+    },
+    {
+     "text": "problem.",
+     "startSec": 8.519,
+     "endSec": 8.979
+    },
+    {
+     "text": "First,",
+     "startSec": 9.399,
+     "endSec": 9.739
+    },
+    {
+     "text": "you",
+     "startSec": 10.119,
+     "endSec": 10.259
+    },
+    {
+     "text": "have",
+     "startSec": 10.259,
+     "endSec": 10.439
+    },
+    {
+     "text": "to",
+     "startSec": 10.439,
+     "endSec": 10.579
+    },
+    {
+     "text": "put",
+     "startSec": 10.579,
+     "endSec": 10.739
+    },
+    {
+     "text": "your",
+     "startSec": 10.739,
+     "endSec": 10.879
+    },
+    {
+     "text": "clothes",
+     "startSec": 10.879,
+     "endSec": 11.159
+    },
+    {
+     "text": "in",
+     "startSec": 11.159,
+     "endSec": 11.419
+    },
+    {
+     "text": "this",
+     "startSec": 11.419,
+     "endSec": 11.559
+    },
+    {
+     "text": "machine",
+     "startSec": 11.559,
+     "endSec": 11.979
+    },
+    {
+     "text": "and",
+     "startSec": 11.979,
+     "endSec": 12.279
+    },
+    {
+     "text": "close",
+     "startSec": 12.279,
+     "endSec": 12.519
+    },
+    {
+     "text": "the",
+     "startSec": 12.519,
+     "endSec": 12.779
+    },
+    {
+     "text": "door.",
+     "startSec": 12.779,
+     "endSec": 12.959
+    }
+   ],
+   "linking": [
+    {
+     "span": "have to",
+     "type": "reduction",
+     "ipa": "/ˈhæftə/",
+     "noteJa": "have to が /hæv tu/ から /ˈhæftə/ に縮まり、「ハブ トゥ」ではなく「ハフタ」のように聞こえます。"
+    },
+    {
+     "span": "put your",
+     "type": "palatalization",
+     "ipa": "/ˈpʊtʃər/",
+     "noteJa": "put の語尾の /t/ と your の /j/ が混ざって /tʃ/ になり、「プット ユア」ではなく「プチャー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "startSec": 14.345,
+   "endSec": 18.138,
+   "text": "Got it. How much soap do I need? I've got a lot of towels.",
+   "translationJa": "わかりました。洗剤はどれくらい要りますか? タオルがたくさんあるんです。",
+   "chunks": [
+    {
+     "text": "Got it.",
+     "startSec": 14.345,
+     "endSec": 14.685
+    },
+    {
+     "text": "How much soap do I need?",
+     "startSec": 14.965,
+     "endSec": 15.985
+    },
+    {
+     "text": "I've got a lot of towels.",
+     "startSec": 16.505,
+     "endSec": 17.445
+    }
+   ],
+   "words": [
+    {
+     "text": "Got",
+     "startSec": 14.345,
+     "endSec": 14.545
+    },
+    {
+     "text": "it.",
+     "startSec": 14.545,
+     "endSec": 14.685
+    },
+    {
+     "text": "How",
+     "startSec": 14.965,
+     "endSec": 15.085
+    },
+    {
+     "text": "much",
+     "startSec": 15.085,
+     "endSec": 15.225
+    },
+    {
+     "text": "soap",
+     "startSec": 15.225,
+     "endSec": 15.485
+    },
+    {
+     "text": "do",
+     "startSec": 15.485,
+     "endSec": 15.685
+    },
+    {
+     "text": "I",
+     "startSec": 15.685,
+     "endSec": 15.785
+    },
+    {
+     "text": "need?",
+     "startSec": 15.785,
+     "endSec": 15.985
+    },
+    {
+     "text": "I've",
+     "startSec": 16.505,
+     "endSec": 16.685
+    },
+    {
+     "text": "got",
+     "startSec": 16.685,
+     "endSec": 16.765
+    },
+    {
+     "text": "a",
+     "startSec": 16.765,
+     "endSec": 16.905
+    },
+    {
+     "text": "lot",
+     "startSec": 16.905,
+     "endSec": 17.065
+    },
+    {
+     "text": "of",
+     "startSec": 17.065,
+     "endSec": 17.165
+    },
+    {
+     "text": "towels.",
+     "startSec": 17.165,
+     "endSec": 17.445
+    }
+   ],
+   "linking": [
+    {
+     "span": "Got it.",
+     "type": "flapping",
+     "ipa": "/ˈɡɑɾɪt/",
+     "noteJa": "Got の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「ガット イット」ではなく「ガリッ」のように聞こえます。"
+    },
+    {
+     "span": "a lot of",
+     "type": "reduction",
+     "ipa": "/əˈlɑɾə/",
+     "noteJa": "a lot of が /ə lɑt əv/ から /əˈlɑɾə/ に縮まり、「ア ロット オブ」ではなく「アララ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "startSec": 18.638,
+   "endSec": 23.949,
+   "text": "Just one cup. Let me show you. Pour it in here, and then push the green button.",
+   "translationJa": "1 杯だけです。お見せしますね。ここに入れて、緑のボタンを押してください。",
+   "chunks": [
+    {
+     "text": "Just one cup.",
+     "startSec": 18.638,
+     "endSec": 19.518
+    },
+    {
+     "text": "Let me show you.",
+     "startSec": 19.838,
+     "endSec": 20.758
+    },
+    {
+     "text": "Pour it in here,",
+     "startSec": 21.038,
+     "endSec": 21.838
+    },
+    {
+     "text": "and then push the green button.",
+     "startSec": 22.118,
+     "endSec": 23.358
+    }
+   ],
+   "words": [
+    {
+     "text": "Just",
+     "startSec": 18.638,
+     "endSec": 18.918
+    },
+    {
+     "text": "one",
+     "startSec": 18.918,
+     "endSec": 19.178
+    },
+    {
+     "text": "cup.",
+     "startSec": 19.178,
+     "endSec": 19.518
+    },
+    {
+     "text": "Let",
+     "startSec": 19.838,
+     "endSec": 20.058
+    },
+    {
+     "text": "me",
+     "startSec": 20.058,
+     "endSec": 20.218
+    },
+    {
+     "text": "show",
+     "startSec": 20.218,
+     "endSec": 20.518
+    },
+    {
+     "text": "you.",
+     "startSec": 20.518,
+     "endSec": 20.758
+    },
+    {
+     "text": "Pour",
+     "startSec": 21.038,
+     "endSec": 21.278
+    },
+    {
+     "text": "it",
+     "startSec": 21.278,
+     "endSec": 21.438
+    },
+    {
+     "text": "in",
+     "startSec": 21.438,
+     "endSec": 21.558
+    },
+    {
+     "text": "here,",
+     "startSec": 21.558,
+     "endSec": 21.838
+    },
+    {
+     "text": "and",
+     "startSec": 22.118,
+     "endSec": 22.238
+    },
+    {
+     "text": "then",
+     "startSec": 22.238,
+     "endSec": 22.378
+    },
+    {
+     "text": "push",
+     "startSec": 22.378,
+     "endSec": 22.638
+    },
+    {
+     "text": "the",
+     "startSec": 22.638,
+     "endSec": 22.858
+    },
+    {
+     "text": "green",
+     "startSec": 22.858,
+     "endSec": 23.038
+    },
+    {
+     "text": "button.",
+     "startSec": 23.038,
+     "endSec": 23.358
+    }
+   ],
+   "linking": [
+    {
+     "span": "Let me",
+     "type": "reduction",
+     "ipa": "/ˈlɛmi/",
+     "noteJa": "Let me が /lɛt mi/ から /ˈlɛmi/ に縮まり、「レット ミー」ではなく「レミ」のように聞こえます。"
+    },
+    {
+     "span": "Pour it",
+     "type": "linking",
+     "ipa": "/pɔr‿ɪt/",
+     "noteJa": "Pour の語尾の /r/ が次の it の母音につながって、「ポア イット」ではなく「ポーリット」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "startSec": 24.449,
+   "endSec": 26.839,
+   "text": "Thanks. How long is it going to take?",
+   "translationJa": "ありがとうございます。どれくらいかかりますか?",
+   "chunks": [
+    {
+     "text": "Thanks.",
+     "startSec": 24.449,
+     "endSec": 24.669
+    },
+    {
+     "text": "How long is it going to take?",
+     "startSec": 25.069,
+     "endSec": 26.329
+    }
+   ],
+   "words": [
+    {
+     "text": "Thanks.",
+     "startSec": 24.449,
+     "endSec": 24.669
+    },
+    {
+     "text": "How",
+     "startSec": 25.069,
+     "endSec": 25.269
+    },
+    {
+     "text": "long",
+     "startSec": 25.269,
+     "endSec": 25.449
+    },
+    {
+     "text": "is",
+     "startSec": 25.449,
+     "endSec": 25.649
+    },
+    {
+     "text": "it",
+     "startSec": 25.649,
+     "endSec": 25.729
+    },
+    {
+     "text": "going",
+     "startSec": 25.729,
+     "endSec": 25.889
+    },
+    {
+     "text": "to",
+     "startSec": 25.889,
+     "endSec": 26.049
+    },
+    {
+     "text": "take?",
+     "startSec": 26.049,
+     "endSec": 26.329
+    }
+   ],
+   "linking": [
+    {
+     "span": "is it",
+     "type": "linking",
+     "ipa": "/ɪz‿ɪt/",
+     "noteJa": "is の語尾の /z/ が次の it の母音につながって、「イズ イット」ではなく「イズィット」のように一息で聞こえます。"
+    },
+    {
+     "span": "going to",
+     "type": "reduction",
+     "ipa": "/ˈɡənə/",
+     "noteJa": "going to が /ˈɡoʊɪŋ tu/ から /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "startSec": 27.339,
+   "endSec": 32.475,
+   "text": "About forty minutes. After that, you ought to use the big dryer in the back.",
+   "translationJa": "40 分くらいです。そのあとは、奥の大きい乾燥機を使うといいですよ。",
+   "chunks": [
+    {
+     "text": "About forty minutes.",
+     "startSec": 27.339,
+     "endSec": 28.299
+    },
+    {
+     "text": "After that, you ought to use",
+     "startSec": 28.859,
+     "endSec": 30.319
+    },
+    {
+     "text": "the big dryer in the back.",
+     "startSec": 30.319,
+     "endSec": 31.559
+    }
+   ],
+   "words": [
+    {
+     "text": "About",
+     "startSec": 27.339,
+     "endSec": 27.559
+    },
+    {
+     "text": "forty",
+     "startSec": 27.559,
+     "endSec": 27.919
+    },
+    {
+     "text": "minutes.",
+     "startSec": 27.919,
+     "endSec": 28.299
+    },
+    {
+     "text": "After",
+     "startSec": 28.859,
+     "endSec": 29.119
+    },
+    {
+     "text": "that,",
+     "startSec": 29.119,
+     "endSec": 29.459
+    },
+    {
+     "text": "you",
+     "startSec": 29.699,
+     "endSec": 29.839
+    },
+    {
+     "text": "ought",
+     "startSec": 29.839,
+     "endSec": 29.979
+    },
+    {
+     "text": "to",
+     "startSec": 29.979,
+     "endSec": 30.139
+    },
+    {
+     "text": "use",
+     "startSec": 30.139,
+     "endSec": 30.319
+    },
+    {
+     "text": "the",
+     "startSec": 30.319,
+     "endSec": 30.459
+    },
+    {
+     "text": "big",
+     "startSec": 30.459,
+     "endSec": 30.659
+    },
+    {
+     "text": "dryer",
+     "startSec": 30.659,
+     "endSec": 31.119
+    },
+    {
+     "text": "in",
+     "startSec": 31.119,
+     "endSec": 31.239
+    },
+    {
+     "text": "the",
+     "startSec": 31.239,
+     "endSec": 31.319
+    },
+    {
+     "text": "back.",
+     "startSec": 31.319,
+     "endSec": 31.559
+    }
+   ],
+   "linking": [
+    {
+     "span": "ought to",
+     "type": "reduction",
+     "ipa": "/ˈɑɾə/",
+     "noteJa": "ought to が /ɑt tu/ から /ˈɑɾə/ に縮まり、「アート トゥ」ではなく「アーラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "startSec": 32.975,
+   "endSec": 37.833,
+   "text": "OK. Could you give me some coins for the dryer? I only have a ten-dollar bill.",
+   "translationJa": "わかりました。乾燥機用に小銭に両替してもらえますか? 10 ドル札しかなくて。",
+   "chunks": [
+    {
+     "text": "OK.",
+     "startSec": 32.975,
+     "endSec": 33.235
+    },
+    {
+     "text": "Could you give me some coins for the dryer?",
+     "startSec": 33.615,
+     "endSec": 35.395
+    },
+    {
+     "text": "I only have a ten-dollar bill.",
+     "startSec": 35.395,
+     "endSec": 37.215
+    }
+   ],
+   "words": [
+    {
+     "text": "OK.",
+     "startSec": 32.975,
+     "endSec": 33.235
+    },
+    {
+     "text": "Could",
+     "startSec": 33.615,
+     "endSec": 33.755
+    },
+    {
+     "text": "you",
+     "startSec": 33.755,
+     "endSec": 33.855
+    },
+    {
+     "text": "give",
+     "startSec": 33.855,
+     "endSec": 34.015
+    },
+    {
+     "text": "me",
+     "startSec": 34.015,
+     "endSec": 34.135
+    },
+    {
+     "text": "some",
+     "startSec": 34.135,
+     "endSec": 34.295
+    },
+    {
+     "text": "coins",
+     "startSec": 34.295,
+     "endSec": 34.575
+    },
+    {
+     "text": "for",
+     "startSec": 34.575,
+     "endSec": 34.855
+    },
+    {
+     "text": "the",
+     "startSec": 34.855,
+     "endSec": 34.955
+    },
+    {
+     "text": "dryer?",
+     "startSec": 34.955,
+     "endSec": 35.395
+    },
+    {
+     "text": "I",
+     "startSec": 35.395,
+     "endSec": 35.855
+    },
+    {
+     "text": "only",
+     "startSec": 35.855,
+     "endSec": 35.995
+    },
+    {
+     "text": "have",
+     "startSec": 35.995,
+     "endSec": 36.295
+    },
+    {
+     "text": "a",
+     "startSec": 36.295,
+     "endSec": 36.395
+    },
+    {
+     "text": "ten-dollar",
+     "startSec": 36.395,
+     "endSec": 36.655
+    },
+    {
+     "text": "bill.",
+     "startSec": 36.655,
+     "endSec": 37.215
+    }
+   ],
+   "linking": [
+    {
+     "span": "Could you",
+     "type": "palatalization",
+     "ipa": "/ˈkʊdʒə/",
+     "noteJa": "Could の語尾の /d/ と you の /j/ が混ざって /dʒ/ になり、「クッド ユー」ではなく「クジュ」のように聞こえます。"
+    },
+    {
+     "span": "give me",
+     "type": "reduction",
+     "ipa": "/ˈɡɪmi/",
+     "noteJa": "give me が /ɡɪv mi/ から /ˈɡɪmi/ に縮まり、「ギブ ミー」ではなく「ギミ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "startSec": 38.333,
+   "endSec": 43.651,
+   "text": "Sure. The change machine is out of order today, so I'll get them for you from the desk.",
+   "translationJa": "いいですよ。両替機が今日は故障中なので、カウンターから持ってきますね。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 38.333,
+     "endSec": 38.633
+    },
+    {
+     "text": "The change machine is out of order today,",
+     "startSec": 38.953,
+     "endSec": 40.893
+    },
+    {
+     "text": "so I'll get them for you from the desk.",
+     "startSec": 41.233,
+     "endSec": 42.633
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 38.333,
+     "endSec": 38.633
+    },
+    {
+     "text": "The",
+     "startSec": 38.953,
+     "endSec": 39.093
+    },
+    {
+     "text": "change",
+     "startSec": 39.093,
+     "endSec": 39.333
+    },
+    {
+     "text": "machine",
+     "startSec": 39.333,
+     "endSec": 39.713
+    },
+    {
+     "text": "is",
+     "startSec": 39.713,
+     "endSec": 39.993
+    },
+    {
+     "text": "out",
+     "startSec": 39.993,
+     "endSec": 40.153
+    },
+    {
+     "text": "of",
+     "startSec": 40.153,
+     "endSec": 40.273
+    },
+    {
+     "text": "order",
+     "startSec": 40.273,
+     "endSec": 40.453
+    },
+    {
+     "text": "today,",
+     "startSec": 40.453,
+     "endSec": 40.893
+    },
+    {
+     "text": "so",
+     "startSec": 41.233,
+     "endSec": 41.373
+    },
+    {
+     "text": "I'll",
+     "startSec": 41.373,
+     "endSec": 41.513
+    },
+    {
+     "text": "get",
+     "startSec": 41.513,
+     "endSec": 41.673
+    },
+    {
+     "text": "them",
+     "startSec": 41.673,
+     "endSec": 41.833
+    },
+    {
+     "text": "for",
+     "startSec": 41.833,
+     "endSec": 41.993
+    },
+    {
+     "text": "you",
+     "startSec": 41.993,
+     "endSec": 42.113
+    },
+    {
+     "text": "from",
+     "startSec": 42.113,
+     "endSec": 42.293
+    },
+    {
+     "text": "the",
+     "startSec": 42.293,
+     "endSec": 42.413
+    },
+    {
+     "text": "desk.",
+     "startSec": 42.413,
+     "endSec": 42.633
+    }
+   ],
+   "linking": [
+    {
+     "span": "out of",
+     "type": "reduction",
+     "ipa": "/ˈaʊɾəv/",
+     "noteJa": "out of が /aʊt əv/ から /ˈaʊɾəv/ に縮まり、次の order にもつながって、「アウト オブ」ではなく「アウラヴ」のように聞こえます。"
+    },
+    {
+     "span": "get them",
+     "type": "weak-form",
+     "ipa": "/ˈɡɛɾəm/",
+     "noteJa": "them の /ð/ が落ちて弱形 /əm/ になり、get の /t/ もはじいて、「ゲット ゼム」ではなく「ゲラム」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "startSec": 44.151,
+   "endSec": 47.725,
+   "text": "Thanks a lot. I've got to say, this place is really nice.",
+   "translationJa": "本当にありがとうございます。それにしても、ここはすごくいいお店ですね。",
+   "chunks": [
+    {
+     "text": "Thanks a lot.",
+     "startSec": 44.151,
+     "endSec": 44.691
+    },
+    {
+     "text": "I've got to say,",
+     "startSec": 45.011,
+     "endSec": 45.711
+    },
+    {
+     "text": "this place is really nice.",
+     "startSec": 45.991,
+     "endSec": 47.111
+    }
+   ],
+   "words": [
+    {
+     "text": "Thanks",
+     "startSec": 44.151,
+     "endSec": 44.291
+    },
+    {
+     "text": "a",
+     "startSec": 44.291,
+     "endSec": 44.471
+    },
+    {
+     "text": "lot.",
+     "startSec": 44.471,
+     "endSec": 44.691
+    },
+    {
+     "text": "I've",
+     "startSec": 45.011,
+     "endSec": 45.211
+    },
+    {
+     "text": "got",
+     "startSec": 45.211,
+     "endSec": 45.311
+    },
+    {
+     "text": "to",
+     "startSec": 45.311,
+     "endSec": 45.471
+    },
+    {
+     "text": "say,",
+     "startSec": 45.471,
+     "endSec": 45.711
+    },
+    {
+     "text": "this",
+     "startSec": 45.991,
+     "endSec": 46.111
+    },
+    {
+     "text": "place",
+     "startSec": 46.111,
+     "endSec": 46.371
+    },
+    {
+     "text": "is",
+     "startSec": 46.371,
+     "endSec": 46.551
+    },
+    {
+     "text": "really",
+     "startSec": 46.551,
+     "endSec": 46.731
+    },
+    {
+     "text": "nice.",
+     "startSec": 46.731,
+     "endSec": 47.111
+    }
+   ],
+   "linking": [
+    {
+     "span": "Thanks a",
+     "type": "linking",
+     "ipa": "/θæŋks‿ə/",
+     "noteJa": "Thanks の語尾の /s/ が次の a の母音につながって、「サンクス ア」ではなく「サンクサ」のように一息で聞こえます。"
+    },
+    {
+     "span": "got to",
+     "type": "reduction",
+     "ipa": "/ˈɡɑɾə/",
+     "noteJa": "got to が /ɡɑt tu/ から /ˈɡɑɾə/ に縮まり、「ガット トゥ」ではなく「ガラ」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

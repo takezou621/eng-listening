@@ -1,0 +1,1249 @@
+{
+ "id": "at-the-furniture-store",
+ "title": "At the Furniture Store",
+ "titleJa": "家具店でソファを選ぶ",
+ "type": "conversation",
+ "level": "intermediate",
+ "category": "furniture-store",
+ "audio": "audio.m4a",
+ "durationSec": 56.268,
+ "speakerNames": {
+  "female": "Nina",
+  "male": "Sam"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-19T20:43:52Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "female",
+   "startSec": 0.0,
+   "endSec": 3.3,
+   "text": "Good morning. Are you looking for anything special today?",
+   "translationJa": "おはようございます。今日は何かお探しですか?",
+   "chunks": [
+    {
+     "text": "Good morning.",
+     "startSec": 0.0,
+     "endSec": 0.54
+    },
+    {
+     "text": "Are you looking for anything special today?",
+     "startSec": 0.92,
+     "endSec": 2.76
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 0.0,
+     "endSec": 0.16
+    },
+    {
+     "text": "morning.",
+     "startSec": 0.16,
+     "endSec": 0.54
+    },
+    {
+     "text": "Are",
+     "startSec": 0.92,
+     "endSec": 1.04
+    },
+    {
+     "text": "you",
+     "startSec": 1.04,
+     "endSec": 1.18
+    },
+    {
+     "text": "looking",
+     "startSec": 1.18,
+     "endSec": 1.42
+    },
+    {
+     "text": "for",
+     "startSec": 1.42,
+     "endSec": 1.64
+    },
+    {
+     "text": "anything",
+     "startSec": 1.64,
+     "endSec": 1.88
+    },
+    {
+     "text": "special",
+     "startSec": 1.88,
+     "endSec": 2.36
+    },
+    {
+     "text": "today?",
+     "startSec": 2.36,
+     "endSec": 2.76
+    }
+   ],
+   "linking": [
+    {
+     "span": "Good morning.",
+     "type": "assimilation",
+     "ipa": "/ɡʊb ˈmɔrnɪŋ/",
+     "noteJa": "Good の語尾の /d/ が次の両唇音 /m/ の影響で /b/ に近づき、破裂せずに次へ移るため、「グッド モーニング」ではなく「グッモーニング」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "male",
+   "startSec": 3.8,
+   "endSec": 9.796,
+   "text": "Yes. I just moved in, and I need a couch for my living room. Something in gray, maybe.",
+   "translationJa": "はい。引っ越したばかりで、リビング用のソファが要るんです。グレーのものがいいかな。",
+   "chunks": [
+    {
+     "text": "Yes.",
+     "startSec": 3.8,
+     "endSec": 4.02
+    },
+    {
+     "text": "I just moved in,",
+     "startSec": 4.42,
+     "endSec": 5.3
+    },
+    {
+     "text": "and I need a couch for my living room.",
+     "startSec": 5.56,
+     "endSec": 7.06
+    },
+    {
+     "text": "Something in gray, maybe.",
+     "startSec": 7.78,
+     "endSec": 9.16
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes.",
+     "startSec": 3.8,
+     "endSec": 4.02
+    },
+    {
+     "text": "I",
+     "startSec": 4.42,
+     "endSec": 4.54
+    },
+    {
+     "text": "just",
+     "startSec": 4.54,
+     "endSec": 4.72
+    },
+    {
+     "text": "moved",
+     "startSec": 4.72,
+     "endSec": 5.0
+    },
+    {
+     "text": "in,",
+     "startSec": 5.0,
+     "endSec": 5.3
+    },
+    {
+     "text": "and",
+     "startSec": 5.56,
+     "endSec": 5.64
+    },
+    {
+     "text": "I",
+     "startSec": 5.64,
+     "endSec": 5.74
+    },
+    {
+     "text": "need",
+     "startSec": 5.74,
+     "endSec": 5.88
+    },
+    {
+     "text": "a",
+     "startSec": 5.88,
+     "endSec": 5.98
+    },
+    {
+     "text": "couch",
+     "startSec": 5.98,
+     "endSec": 6.2
+    },
+    {
+     "text": "for",
+     "startSec": 6.2,
+     "endSec": 6.42
+    },
+    {
+     "text": "my",
+     "startSec": 6.42,
+     "endSec": 6.54
+    },
+    {
+     "text": "living",
+     "startSec": 6.54,
+     "endSec": 6.78
+    },
+    {
+     "text": "room.",
+     "startSec": 6.78,
+     "endSec": 7.06
+    },
+    {
+     "text": "Something",
+     "startSec": 7.78,
+     "endSec": 8.16
+    },
+    {
+     "text": "in",
+     "startSec": 8.16,
+     "endSec": 8.34
+    },
+    {
+     "text": "gray,",
+     "startSec": 8.34,
+     "endSec": 8.6
+    },
+    {
+     "text": "maybe.",
+     "startSec": 8.96,
+     "endSec": 9.16
+    }
+   ],
+   "linking": [
+    {
+     "span": "just moved",
+     "type": "elision",
+     "ipa": "/dʒʌs muːvd/",
+     "noteJa": "just の語尾の /t/ が次の子音の前で脱落し、「ジャスト ムーブド」ではなく「ジャスムーブド」のように聞こえます。"
+    },
+    {
+     "span": "in gray,",
+     "type": "assimilation",
+     "ipa": "/ɪŋ ɡreɪ/",
+     "noteJa": "in の語尾の /n/ が次の軟口蓋音 /ɡ/ に合わせて /ŋ/ に変わり、「イングレイ」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "startSec": 10.296,
+   "endSec": 17.289,
+   "text": "Then you should see this one. It comes in green, brown, and gray, and it's ten percent off this week.",
+   "translationJa": "でしたら、こちらをご覧ください。緑・茶・グレーがあって、今週は 10% 引きです。",
+   "chunks": [
+    {
+     "text": "Then you should see this one.",
+     "startSec": 10.296,
+     "endSec": 11.576
+    },
+    {
+     "text": "It comes in green, brown, and gray,",
+     "startSec": 12.116,
+     "endSec": 14.356
+    },
+    {
+     "text": "and it's ten percent off this week.",
+     "startSec": 14.716,
+     "endSec": 16.396
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 10.296,
+     "endSec": 10.476
+    },
+    {
+     "text": "you",
+     "startSec": 10.476,
+     "endSec": 10.636
+    },
+    {
+     "text": "should",
+     "startSec": 10.636,
+     "endSec": 10.836
+    },
+    {
+     "text": "see",
+     "startSec": 10.836,
+     "endSec": 11.036
+    },
+    {
+     "text": "this",
+     "startSec": 11.036,
+     "endSec": 11.296
+    },
+    {
+     "text": "one.",
+     "startSec": 11.296,
+     "endSec": 11.576
+    },
+    {
+     "text": "It",
+     "startSec": 12.116,
+     "endSec": 12.196
+    },
+    {
+     "text": "comes",
+     "startSec": 12.196,
+     "endSec": 12.416
+    },
+    {
+     "text": "in",
+     "startSec": 12.416,
+     "endSec": 12.656
+    },
+    {
+     "text": "green,",
+     "startSec": 12.656,
+     "endSec": 12.896
+    },
+    {
+     "text": "brown,",
+     "startSec": 13.316,
+     "endSec": 13.556
+    },
+    {
+     "text": "and",
+     "startSec": 13.936,
+     "endSec": 14.076
+    },
+    {
+     "text": "gray,",
+     "startSec": 14.076,
+     "endSec": 14.356
+    },
+    {
+     "text": "and",
+     "startSec": 14.716,
+     "endSec": 14.896
+    },
+    {
+     "text": "it's",
+     "startSec": 14.896,
+     "endSec": 15.116
+    },
+    {
+     "text": "ten",
+     "startSec": 15.116,
+     "endSec": 15.182
+    },
+    {
+     "text": "percent",
+     "startSec": 15.182,
+     "endSec": 15.336
+    },
+    {
+     "text": "off",
+     "startSec": 15.676,
+     "endSec": 15.936
+    },
+    {
+     "text": "this",
+     "startSec": 15.936,
+     "endSec": 16.116
+    },
+    {
+     "text": "week.",
+     "startSec": 16.116,
+     "endSec": 16.396
+    }
+   ],
+   "linking": [
+    {
+     "span": "in green,",
+     "type": "assimilation",
+     "ipa": "/ɪŋ ɡrin/",
+     "noteJa": "in の語尾の /n/ が次の軟口蓋音 /ɡ/ に合わせて /ŋ/ に変わり、「イングリーン」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+    },
+    {
+     "span": "ten percent",
+     "type": "assimilation",
+     "ipa": "/tɛm pərˈsɛnt/",
+     "noteJa": "ten の語尾の /n/ が次の両唇音 /p/ に合わせて /m/ に変わり、「テン パーセント」ではなく「テム パーセント」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "startSec": 17.789,
+   "endSec": 21.283,
+   "text": "That couch looks great. But is it big enough for three people?",
+   "translationJa": "そのソファ、いいですね。でも 3 人座れる大きさですか?",
+   "chunks": [
+    {
+     "text": "That couch looks great.",
+     "startSec": 17.789,
+     "endSec": 18.889
+    },
+    {
+     "text": "But is it big enough for three people?",
+     "startSec": 19.209,
+     "endSec": 20.789
+    }
+   ],
+   "words": [
+    {
+     "text": "That",
+     "startSec": 17.789,
+     "endSec": 17.949
+    },
+    {
+     "text": "couch",
+     "startSec": 17.949,
+     "endSec": 18.149
+    },
+    {
+     "text": "looks",
+     "startSec": 18.149,
+     "endSec": 18.489
+    },
+    {
+     "text": "great.",
+     "startSec": 18.489,
+     "endSec": 18.889
+    },
+    {
+     "text": "But",
+     "startSec": 19.209,
+     "endSec": 19.329
+    },
+    {
+     "text": "is",
+     "startSec": 19.329,
+     "endSec": 19.449
+    },
+    {
+     "text": "it",
+     "startSec": 19.449,
+     "endSec": 19.569
+    },
+    {
+     "text": "big",
+     "startSec": 19.569,
+     "endSec": 19.749
+    },
+    {
+     "text": "enough",
+     "startSec": 19.749,
+     "endSec": 20.029
+    },
+    {
+     "text": "for",
+     "startSec": 20.029,
+     "endSec": 20.249
+    },
+    {
+     "text": "three",
+     "startSec": 20.249,
+     "endSec": 20.449
+    },
+    {
+     "text": "people?",
+     "startSec": 20.449,
+     "endSec": 20.789
+    }
+   ],
+   "linking": [
+    {
+     "span": "That couch",
+     "type": "assimilation",
+     "ipa": "/ðæk kaʊtʃ/",
+     "noteJa": "That の語尾の /t/ が次の軟口蓋音 /k/ の影響で /k/ に近づき、破裂せずに次へ移るため、「ザット カウチ」ではなく「ザッカウチ」のように聞こえます。"
+    },
+    {
+     "span": "big enough",
+     "type": "linking",
+     "ipa": "/bɪɡ‿ɪˈnʌf/",
+     "noteJa": "big の語尾の /ɡ/ が次の enough の母音につながって、「ビッグ イナフ」ではなく「ビギナフ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "startSec": 21.783,
+   "endSec": 27.011,
+   "text": "Sure. Why don't you sit on it and see? It can fit three adults with no problem.",
+   "translationJa": "もちろんです。座って試してみませんか? 大人 3 人でも問題なく座れますよ。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 21.783,
+     "endSec": 22.063
+    },
+    {
+     "text": "Why don't you sit on it and see?",
+     "startSec": 22.403,
+     "endSec": 23.823
+    },
+    {
+     "text": "It can fit three adults",
+     "startSec": 24.323,
+     "endSec": 25.463
+    },
+    {
+     "text": "with no problem.",
+     "startSec": 25.463,
+     "endSec": 26.383
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 21.783,
+     "endSec": 22.063
+    },
+    {
+     "text": "Why",
+     "startSec": 22.403,
+     "endSec": 22.623
+    },
+    {
+     "text": "don't",
+     "startSec": 22.623,
+     "endSec": 22.863
+    },
+    {
+     "text": "you",
+     "startSec": 22.863,
+     "endSec": 22.943
+    },
+    {
+     "text": "sit",
+     "startSec": 22.943,
+     "endSec": 23.123
+    },
+    {
+     "text": "on",
+     "startSec": 23.123,
+     "endSec": 23.303
+    },
+    {
+     "text": "it",
+     "startSec": 23.303,
+     "endSec": 23.443
+    },
+    {
+     "text": "and",
+     "startSec": 23.443,
+     "endSec": 23.603
+    },
+    {
+     "text": "see?",
+     "startSec": 23.603,
+     "endSec": 23.823
+    },
+    {
+     "text": "It",
+     "startSec": 24.323,
+     "endSec": 24.503
+    },
+    {
+     "text": "can",
+     "startSec": 24.503,
+     "endSec": 24.663
+    },
+    {
+     "text": "fit",
+     "startSec": 24.663,
+     "endSec": 24.843
+    },
+    {
+     "text": "three",
+     "startSec": 24.843,
+     "endSec": 25.163
+    },
+    {
+     "text": "adults",
+     "startSec": 25.163,
+     "endSec": 25.463
+    },
+    {
+     "text": "with",
+     "startSec": 25.463,
+     "endSec": 25.783
+    },
+    {
+     "text": "no",
+     "startSec": 25.783,
+     "endSec": 26.023
+    },
+    {
+     "text": "problem.",
+     "startSec": 26.023,
+     "endSec": 26.383
+    }
+   ],
+   "linking": [
+    {
+     "span": "don't you",
+     "type": "palatalization",
+     "ipa": "/ˈdoʊntʃə/",
+     "noteJa": "don't の語尾の /t/ と you の /j/ が混ざって /tʃ/ になり、「ドント ユー」ではなく「ドンチュ」のように聞こえます。"
+    },
+    {
+     "span": "sit on it",
+     "type": "flapping",
+     "ipa": "/ˈsɪɾɑnɪt/",
+     "noteJa": "sit の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「シット オン イット」ではなく「シラニット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "startSec": 27.511,
+   "endSec": 32.454,
+   "text": "Wow, it's really soft. What brand is it, and can you bring it to my apartment?",
+   "translationJa": "わあ、すごく柔らかい。どこのブランドですか? それと、アパートまで運んでもらえますか?",
+   "chunks": [
+    {
+     "text": "Wow, it's really soft.",
+     "startSec": 27.511,
+     "endSec": 28.751
+    },
+    {
+     "text": "What brand is it,",
+     "startSec": 29.311,
+     "endSec": 30.091
+    },
+    {
+     "text": "and can you bring it to my apartment?",
+     "startSec": 30.091,
+     "endSec": 31.511
+    }
+   ],
+   "words": [
+    {
+     "text": "Wow,",
+     "startSec": 27.511,
+     "endSec": 27.751
+    },
+    {
+     "text": "it's",
+     "startSec": 27.971,
+     "endSec": 28.131
+    },
+    {
+     "text": "really",
+     "startSec": 28.131,
+     "endSec": 28.331
+    },
+    {
+     "text": "soft.",
+     "startSec": 28.331,
+     "endSec": 28.751
+    },
+    {
+     "text": "What",
+     "startSec": 29.311,
+     "endSec": 29.411
+    },
+    {
+     "text": "brand",
+     "startSec": 29.411,
+     "endSec": 29.631
+    },
+    {
+     "text": "is",
+     "startSec": 29.631,
+     "endSec": 29.891
+    },
+    {
+     "text": "it,",
+     "startSec": 29.891,
+     "endSec": 30.091
+    },
+    {
+     "text": "and",
+     "startSec": 30.091,
+     "endSec": 30.391
+    },
+    {
+     "text": "can",
+     "startSec": 30.391,
+     "endSec": 30.511
+    },
+    {
+     "text": "you",
+     "startSec": 30.511,
+     "endSec": 30.631
+    },
+    {
+     "text": "bring",
+     "startSec": 30.631,
+     "endSec": 30.791
+    },
+    {
+     "text": "it",
+     "startSec": 30.791,
+     "endSec": 30.931
+    },
+    {
+     "text": "to",
+     "startSec": 30.931,
+     "endSec": 31.031
+    },
+    {
+     "text": "my",
+     "startSec": 31.031,
+     "endSec": 31.151
+    },
+    {
+     "text": "apartment?",
+     "startSec": 31.151,
+     "endSec": 31.511
+    }
+   ],
+   "linking": [
+    {
+     "span": "What brand",
+     "type": "assimilation",
+     "ipa": "/wʌp brænd/",
+     "noteJa": "What の語尾の /t/ が次の両唇音 /b/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ワット ブランド」ではなく「ワッブランド」のように聞こえます。"
+    },
+    {
+     "span": "bring it",
+     "type": "linking",
+     "ipa": "/brɪŋ‿ɪt/",
+     "noteJa": "bring の語尾の /ŋ/ が次の it の母音につながって、「ブリング イット」ではなく「ブリンギット」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "startSec": 32.954,
+   "endSec": 38.361,
+   "text": "It's from a brand called Oak Home. We can bring it next Monday, between ten and noon.",
+   "translationJa": "オークホームというブランドです。来週の月曜日、10 時から 12 時の間にお届けできます。",
+   "chunks": [
+    {
+     "text": "It's from a brand called Oak Home.",
+     "startSec": 32.954,
+     "endSec": 34.614
+    },
+    {
+     "text": "We can bring it next Monday,",
+     "startSec": 35.134,
+     "endSec": 36.434
+    },
+    {
+     "text": "between ten and noon.",
+     "startSec": 36.814,
+     "endSec": 37.814
+    }
+   ],
+   "words": [
+    {
+     "text": "It's",
+     "startSec": 32.954,
+     "endSec": 33.154
+    },
+    {
+     "text": "from",
+     "startSec": 33.154,
+     "endSec": 33.274
+    },
+    {
+     "text": "a",
+     "startSec": 33.274,
+     "endSec": 33.374
+    },
+    {
+     "text": "brand",
+     "startSec": 33.374,
+     "endSec": 33.574
+    },
+    {
+     "text": "called",
+     "startSec": 33.574,
+     "endSec": 34.034
+    },
+    {
+     "text": "Oak",
+     "startSec": 34.034,
+     "endSec": 34.294
+    },
+    {
+     "text": "Home.",
+     "startSec": 34.294,
+     "endSec": 34.614
+    },
+    {
+     "text": "We",
+     "startSec": 35.134,
+     "endSec": 35.274
+    },
+    {
+     "text": "can",
+     "startSec": 35.274,
+     "endSec": 35.434
+    },
+    {
+     "text": "bring",
+     "startSec": 35.434,
+     "endSec": 35.614
+    },
+    {
+     "text": "it",
+     "startSec": 35.614,
+     "endSec": 35.774
+    },
+    {
+     "text": "next",
+     "startSec": 35.774,
+     "endSec": 35.934
+    },
+    {
+     "text": "Monday,",
+     "startSec": 35.934,
+     "endSec": 36.434
+    },
+    {
+     "text": "between",
+     "startSec": 36.814,
+     "endSec": 37.054
+    },
+    {
+     "text": "ten",
+     "startSec": 37.054,
+     "endSec": 37.414
+    },
+    {
+     "text": "and",
+     "startSec": 37.414,
+     "endSec": 37.594
+    },
+    {
+     "text": "noon.",
+     "startSec": 37.594,
+     "endSec": 37.814
+    }
+   ],
+   "linking": [
+    {
+     "span": "can bring",
+     "type": "assimilation",
+     "ipa": "/kəm brɪŋ/",
+     "noteJa": "can の語尾の /n/ が次の両唇音 /b/ に合わせて /m/ に変わり、「キャン ブリング」ではなく「カム ブリング」のように聞こえます。"
+    },
+    {
+     "span": "next Monday,",
+     "type": "elision",
+     "ipa": "/nɛks ˈmʌndeɪ/",
+     "noteJa": "next の語尾の /t/ が次の子音の前で脱落し、「ネクスト マンデイ」ではなく「ネクスマンデイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "startSec": 38.861,
+   "endSec": 42.707,
+   "text": "Monday works. I'd also like that brown pillow on the shelf.",
+   "translationJa": "月曜で大丈夫です。棚にあるあの茶色のクッションも欲しいです。",
+   "chunks": [
+    {
+     "text": "Monday works.",
+     "startSec": 38.861,
+     "endSec": 39.541
+    },
+    {
+     "text": "I'd also like that brown pillow on the shelf.",
+     "startSec": 40.021,
+     "endSec": 42.081
+    }
+   ],
+   "words": [
+    {
+     "text": "Monday",
+     "startSec": 38.861,
+     "endSec": 39.141
+    },
+    {
+     "text": "works.",
+     "startSec": 39.141,
+     "endSec": 39.541
+    },
+    {
+     "text": "I'd",
+     "startSec": 40.021,
+     "endSec": 40.141
+    },
+    {
+     "text": "also",
+     "startSec": 40.141,
+     "endSec": 40.381
+    },
+    {
+     "text": "like",
+     "startSec": 40.381,
+     "endSec": 40.581
+    },
+    {
+     "text": "that",
+     "startSec": 40.581,
+     "endSec": 40.761
+    },
+    {
+     "text": "brown",
+     "startSec": 40.761,
+     "endSec": 41.041
+    },
+    {
+     "text": "pillow",
+     "startSec": 41.041,
+     "endSec": 41.401
+    },
+    {
+     "text": "on",
+     "startSec": 41.401,
+     "endSec": 41.721
+    },
+    {
+     "text": "the",
+     "startSec": 41.721,
+     "endSec": 41.821
+    },
+    {
+     "text": "shelf.",
+     "startSec": 41.821,
+     "endSec": 42.081
+    }
+   ],
+   "linking": [
+    {
+     "span": "I'd also",
+     "type": "linking",
+     "ipa": "/aɪd‿ˈɔlsoʊ/",
+     "noteJa": "I'd の語尾の /d/ が次の also の母音につながって、「アイド オールソウ」ではなく「アイドールソウ」のように一息で聞こえます。"
+    },
+    {
+     "span": "brown pillow",
+     "type": "assimilation",
+     "ipa": "/braʊm ˈpɪloʊ/",
+     "noteJa": "brown の語尾の /n/ が次の両唇音 /p/ に合わせて /m/ に変わり、「ブラウン ピロウ」ではなく「ブラウム ピロウ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "startSec": 43.207,
+   "endSec": 48.627,
+   "text": "Good choice. If you buy one pillow, you can get a second one for half price.",
+   "translationJa": "いいですね。クッションを 1 つ買うと、2 つ目は半額になります。",
+   "chunks": [
+    {
+     "text": "Good choice.",
+     "startSec": 43.207,
+     "endSec": 43.647
+    },
+    {
+     "text": "If you buy one pillow,",
+     "startSec": 43.647,
+     "endSec": 45.247
+    },
+    {
+     "text": "you can get a second one for half price.",
+     "startSec": 45.747,
+     "endSec": 47.647
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 43.207,
+     "endSec": 43.407
+    },
+    {
+     "text": "choice.",
+     "startSec": 43.407,
+     "endSec": 43.647
+    },
+    {
+     "text": "If",
+     "startSec": 43.647,
+     "endSec": 44.447
+    },
+    {
+     "text": "you",
+     "startSec": 44.447,
+     "endSec": 44.547
+    },
+    {
+     "text": "buy",
+     "startSec": 44.547,
+     "endSec": 44.727
+    },
+    {
+     "text": "one",
+     "startSec": 44.727,
+     "endSec": 45.007
+    },
+    {
+     "text": "pillow,",
+     "startSec": 45.007,
+     "endSec": 45.247
+    },
+    {
+     "text": "you",
+     "startSec": 45.747,
+     "endSec": 45.887
+    },
+    {
+     "text": "can",
+     "startSec": 45.887,
+     "endSec": 46.027
+    },
+    {
+     "text": "get",
+     "startSec": 46.027,
+     "endSec": 46.187
+    },
+    {
+     "text": "a",
+     "startSec": 46.187,
+     "endSec": 46.287
+    },
+    {
+     "text": "second",
+     "startSec": 46.287,
+     "endSec": 46.527
+    },
+    {
+     "text": "one",
+     "startSec": 46.527,
+     "endSec": 46.867
+    },
+    {
+     "text": "for",
+     "startSec": 46.867,
+     "endSec": 47.047
+    },
+    {
+     "text": "half",
+     "startSec": 47.047,
+     "endSec": 47.247
+    },
+    {
+     "text": "price.",
+     "startSec": 47.247,
+     "endSec": 47.647
+    }
+   ],
+   "linking": [
+    {
+     "span": "one pillow,",
+     "type": "assimilation",
+     "ipa": "/wʌm ˈpɪloʊ/",
+     "noteJa": "one の語尾の /n/ が次の両唇音 /p/ に合わせて /m/ に変わり、「ワン ピロウ」ではなく「ワム ピロウ」のように聞こえます。"
+    },
+    {
+     "span": "get a",
+     "type": "flapping",
+     "ipa": "/ˈɡɛɾə/",
+     "noteJa": "get の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「ゲット ア」ではなく「ゲラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "startSec": 49.127,
+   "endSec": 52.03,
+   "text": "Then I'll take one more. Can I pay with my card?",
+   "translationJa": "じゃあ、もう 1 つ買います。カードで払えますか?",
+   "chunks": [
+    {
+     "text": "Then I'll take one more.",
+     "startSec": 49.127,
+     "endSec": 50.087
+    },
+    {
+     "text": "Can I pay with my card?",
+     "startSec": 50.607,
+     "endSec": 51.527
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 49.127,
+     "endSec": 49.267
+    },
+    {
+     "text": "I'll",
+     "startSec": 49.267,
+     "endSec": 49.407
+    },
+    {
+     "text": "take",
+     "startSec": 49.407,
+     "endSec": 49.587
+    },
+    {
+     "text": "one",
+     "startSec": 49.587,
+     "endSec": 49.807
+    },
+    {
+     "text": "more.",
+     "startSec": 49.807,
+     "endSec": 50.087
+    },
+    {
+     "text": "Can",
+     "startSec": 50.607,
+     "endSec": 50.707
+    },
+    {
+     "text": "I",
+     "startSec": 50.707,
+     "endSec": 50.807
+    },
+    {
+     "text": "pay",
+     "startSec": 50.807,
+     "endSec": 50.967
+    },
+    {
+     "text": "with",
+     "startSec": 50.967,
+     "endSec": 51.127
+    },
+    {
+     "text": "my",
+     "startSec": 51.127,
+     "endSec": 51.247
+    },
+    {
+     "text": "card?",
+     "startSec": 51.247,
+     "endSec": 51.527
+    }
+   ],
+   "linking": [
+    {
+     "span": "one more.",
+     "type": "assimilation",
+     "ipa": "/wʌm mɔr/",
+     "noteJa": "one の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「ワン モア」ではなく「ワム モア」のように聞こえます。"
+    },
+    {
+     "span": "Can I",
+     "type": "linking",
+     "ipa": "/kən‿aɪ/",
+     "noteJa": "Can の語尾の /n/ が次の I の母音につながって、「キャン アイ」ではなく「キャナイ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "startSec": 52.53,
+   "endSec": 56.268,
+   "text": "Of course. Just sign your name here, and you're all set.",
+   "translationJa": "もちろんです。こちらにお名前をご記入いただければ、手続きは完了です。",
+   "chunks": [
+    {
+     "text": "Of course.",
+     "startSec": 52.53,
+     "endSec": 52.91
+    },
+    {
+     "text": "Just sign your name here,",
+     "startSec": 53.45,
+     "endSec": 54.69
+    },
+    {
+     "text": "and you're all set.",
+     "startSec": 54.95,
+     "endSec": 55.71
+    }
+   ],
+   "words": [
+    {
+     "text": "Of",
+     "startSec": 52.53,
+     "endSec": 52.65
+    },
+    {
+     "text": "course.",
+     "startSec": 52.65,
+     "endSec": 52.91
+    },
+    {
+     "text": "Just",
+     "startSec": 53.45,
+     "endSec": 53.71
+    },
+    {
+     "text": "sign",
+     "startSec": 53.71,
+     "endSec": 54.01
+    },
+    {
+     "text": "your",
+     "startSec": 54.01,
+     "endSec": 54.19
+    },
+    {
+     "text": "name",
+     "startSec": 54.19,
+     "endSec": 54.41
+    },
+    {
+     "text": "here,",
+     "startSec": 54.41,
+     "endSec": 54.69
+    },
+    {
+     "text": "and",
+     "startSec": 54.95,
+     "endSec": 55.09
+    },
+    {
+     "text": "you're",
+     "startSec": 55.09,
+     "endSec": 55.27
+    },
+    {
+     "text": "all",
+     "startSec": 55.27,
+     "endSec": 55.43
+    },
+    {
+     "text": "set.",
+     "startSec": 55.43,
+     "endSec": 55.71
+    }
+   ],
+   "linking": [
+    {
+     "span": "Just sign",
+     "type": "elision",
+     "ipa": "/dʒʌs saɪn/",
+     "noteJa": "Just の語尾の /t/ が次の子音の前で脱落し、「ジャスト サイン」ではなく「ジャッサイン」のように聞こえます。"
+    },
+    {
+     "span": "you're all",
+     "type": "linking",
+     "ipa": "/jʊr‿ɔl/",
+     "noteJa": "you're の語尾の /r/ が次の all の母音につながって、「ユア オール」ではなく「ユアロール」のように一息で聞こえます。"
+    }
+   ]
+  }
+ ]
+}

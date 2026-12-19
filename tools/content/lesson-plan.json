@@ -1352,6 +1352,72 @@
         "type": "intrusion",
         "minCount": 8
       }
+    },
+    {
+      "id": "at-the-laundromat",
+      "title": "At the Laundromat",
+      "titleJa": "コインランドリーで洗濯する",
+      "type": "conversation",
+      "level": "beginner",
+      "category": "laundromat",
+      "situation": "初めてコインランドリーに来た男性客が、店の係の女性に使い方を教わる。洗濯機への入れ方・洗剤の量・所要時間・乾燥機・両替機の故障と小銭の受け取り・お礼を扱う。音変化注釈は縮約 (reduction) を中心に配置する: 複数の語が弱って 1 つにつながる語組 (Do you / don't know / have to / a lot of / Let me / going to / ought to / give me / out of / got to)。綴りは正規の綴り (wanna / gonna 等は使わない) で書き、縮約前の形と縮約後の形を注釈に書く。レッスン全体で reduction を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "female",
+        "male"
+      ],
+      "focus": {
+        "type": "reduction",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "my-first-fishing-trip",
+      "title": "My First Fishing Trip",
+      "titleJa": "初めての釣り",
+      "type": "monologue",
+      "level": "intermediate",
+      "category": "fishing",
+      "situation": "夏に叔父と初めて湖へ釣りに行った人が、その日を振り返るモノローグ。餌への不安・早起き・静かに待つこと・初めての当たり・自分で釣り上げた魚・写真・逃がした理由・これからの目標を描く。音変化注釈は縮約 (reduction) を中心に配置する: 複数の語が弱って 1 つにつながる語組 (kind of / what to / had to / got to / going to / wanted to / a lot of / picture of / want to)。綴りは正規の綴り (wanna / gonna 等は使わない) で書き、縮約前の形と縮約後の形を注釈に書く。レッスン全体で reduction を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "narrator"
+      ],
+      "focus": {
+        "type": "reduction",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "at-the-furniture-store",
+      "title": "At the Furniture Store",
+      "titleJa": "家具店でソファを選ぶ",
+      "type": "conversation",
+      "level": "intermediate",
+      "category": "furniture-store",
+      "situation": "引っ越したばかりの男性客が、家具店の女性店員とリビング用のソファを選ぶ。色の希望・割引・座り心地と大きさ・ブランド・配送日・クッションのセット割・支払いを扱う。音変化注釈は同化 (assimilation) を中心に配置する: 語尾の子音が次の語頭の子音に合わせて調音位置が変わるもの (d→b: Good morning。n→ŋ: in gray / in green。n→m: ten percent / can bring / brown pillow / one pillow / one more。t→k: That couch。t→p: What brand)。同化が起きない語の組には assimilation を付けない。レッスン全体で assimilation を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "female",
+        "male"
+      ],
+      "focus": {
+        "type": "assimilation",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "my-first-bowling-night",
+      "title": "My First Bowling Night",
+      "titleJa": "初めてのボウリングの夜",
+      "type": "monologue",
+      "level": "beginner",
+      "category": "bowling",
+      "situation": "職場の仲間と久しぶりにボウリングに行った人が、その夜を振り返るモノローグ。緊張・靴とボール選び・最初のガター・同僚のアドバイス・7 本倒した喜び・ストライク・楽しかった時間・月 1 回の約束と次の目標を描く。音変化注釈は同化 (assimilation) を中心に配置する: 語尾の子音が次の語頭の子音に合わせて調音位置が変わるもの (n→m: seven people / On my / When my / seven pins。nt→m: went bowling。n→ŋ: Ken gave / own green。t→p: light pink / but my。d→b: should bend)。同化が起きない語の組には assimilation を付けない。レッスン全体で assimilation を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "narrator"
+      ],
+      "focus": {
+        "type": "assimilation",
+        "minCount": 8
+      }
     }
   ]
 }

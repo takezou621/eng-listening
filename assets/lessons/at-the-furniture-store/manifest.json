@@ -1,0 +1,118 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "at-the-furniture-store",
+ "lines": {
+  "L01_female.wav": {
+   "index": 1,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Good morning. Are you looking for anything special today?",
+   "chars": 57,
+   "durationSec": 3.3,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_male.wav": {
+   "index": 2,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Yes. I just moved in, and I need a couch for my living room. Something in gray, maybe.",
+   "chars": 86,
+   "durationSec": 5.996,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_female.wav": {
+   "index": 3,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Then you should see this one. It comes in green, brown, and gray, and it's ten percent off this week.",
+   "chars": 101,
+   "durationSec": 6.992,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_male.wav": {
+   "index": 4,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "That couch looks great. But is it big enough for three people?",
+   "chars": 62,
+   "durationSec": 3.494,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_female.wav": {
+   "index": 5,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Sure. Why don't you sit on it and see? It can fit three adults with no problem.",
+   "chars": 79,
+   "durationSec": 5.228,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_male.wav": {
+   "index": 6,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Wow, it's really soft. What brand is it, and can you bring it to my apartment?",
+   "chars": 78,
+   "durationSec": 4.942,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_female.wav": {
+   "index": 7,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "It's from a brand called Oak Home. We can bring it next Monday, between ten and noon.",
+   "chars": 85,
+   "durationSec": 5.407,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_male.wav": {
+   "index": 8,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Monday works. I'd also like that brown pillow on the shelf.",
+   "chars": 59,
+   "durationSec": 3.846,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_female.wav": {
+   "index": 9,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Good choice. If you buy one pillow, you can get a second one for half price.",
+   "chars": 76,
+   "durationSec": 5.42,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_male.wav": {
+   "index": 10,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Then I'll take one more. Can I pay with my card?",
+   "chars": 48,
+   "durationSec": 2.903,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_female.wav": {
+   "index": 11,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Of course. Just sign your name here, and you're all set.",
+   "chars": 56,
+   "durationSec": 3.738,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 787,
+  "lessonRequests": 11,
+  "monthChars": 84537,
+  "monthRequests": 1139,
+  "monthlyStopChars": 900000
+ }
+}

@@ -1,0 +1,1089 @@
+{
+ "id": "my-first-bowling-night",
+ "title": "My First Bowling Night",
+ "titleJa": "初めてのボウリングの夜",
+ "type": "monologue",
+ "level": "beginner",
+ "category": "bowling",
+ "audio": "audio.m4a",
+ "durationSec": 48.09,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-19T20:43:59Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 4.249,
+   "text": "Last Friday, I went bowling with seven people from my office.",
+   "translationJa": "先週の金曜日、職場の 7 人とボウリングに行きました。",
+   "chunks": [
+    {
+     "text": "Last Friday,",
+     "startSec": 0.0,
+     "endSec": 0.68
+    },
+    {
+     "text": "I went bowling with seven people from my office.",
+     "startSec": 0.96,
+     "endSec": 3.28
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.24
+    },
+    {
+     "text": "Friday,",
+     "startSec": 0.24,
+     "endSec": 0.68
+    },
+    {
+     "text": "I",
+     "startSec": 0.96,
+     "endSec": 1.06
+    },
+    {
+     "text": "went",
+     "startSec": 1.06,
+     "endSec": 1.24
+    },
+    {
+     "text": "bowling",
+     "startSec": 1.24,
+     "endSec": 1.52
+    },
+    {
+     "text": "with",
+     "startSec": 1.52,
+     "endSec": 1.84
+    },
+    {
+     "text": "seven",
+     "startSec": 1.84,
+     "endSec": 2.06
+    },
+    {
+     "text": "people",
+     "startSec": 2.06,
+     "endSec": 2.54
+    },
+    {
+     "text": "from",
+     "startSec": 2.54,
+     "endSec": 2.76
+    },
+    {
+     "text": "my",
+     "startSec": 2.76,
+     "endSec": 2.94
+    },
+    {
+     "text": "office.",
+     "startSec": 2.94,
+     "endSec": 3.28
+    }
+   ],
+   "linking": [
+    {
+     "span": "went bowling",
+     "type": "assimilation",
+     "ipa": "/wɛm ˈboʊlɪŋ/",
+     "noteJa": "went の語尾の /t/ が落ち、残った /n/ が次の両唇音 /b/ に合わせて /m/ に変わり、「ウェント ボウリング」ではなく「ウェム ボウリング」のように聞こえます。"
+    },
+    {
+     "span": "seven people",
+     "type": "assimilation",
+     "ipa": "/ˈsɛvəm ˈpipəl/",
+     "noteJa": "seven の語尾の /n/ が次の両唇音 /p/ に合わせて /m/ に変わり、「セブン ピープル」ではなく「セブム ピープル」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 4.749,
+   "endSec": 8.427,
+   "text": "I hadn't played in years, so I was a little nervous.",
+   "translationJa": "何年もやっていなかったので、少し緊張していました。",
+   "chunks": [
+    {
+     "text": "I hadn't played in years,",
+     "startSec": 4.749,
+     "endSec": 5.909
+    },
+    {
+     "text": "so I was a little nervous.",
+     "startSec": 6.289,
+     "endSec": 7.409
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 4.749,
+     "endSec": 4.829
+    },
+    {
+     "text": "hadn't",
+     "startSec": 4.829,
+     "endSec": 5.149
+    },
+    {
+     "text": "played",
+     "startSec": 5.149,
+     "endSec": 5.389
+    },
+    {
+     "text": "in",
+     "startSec": 5.389,
+     "endSec": 5.589
+    },
+    {
+     "text": "years,",
+     "startSec": 5.589,
+     "endSec": 5.909
+    },
+    {
+     "text": "so",
+     "startSec": 6.289,
+     "endSec": 6.409
+    },
+    {
+     "text": "I",
+     "startSec": 6.409,
+     "endSec": 6.549
+    },
+    {
+     "text": "was",
+     "startSec": 6.549,
+     "endSec": 6.709
+    },
+    {
+     "text": "a",
+     "startSec": 6.709,
+     "endSec": 6.829
+    },
+    {
+     "text": "little",
+     "startSec": 6.829,
+     "endSec": 7.029
+    },
+    {
+     "text": "nervous.",
+     "startSec": 7.029,
+     "endSec": 7.409
+    }
+   ],
+   "linking": [
+    {
+     "span": "played in",
+     "type": "linking",
+     "ipa": "/pleɪd‿ɪn/",
+     "noteJa": "played の語尾の /d/ が次の in の母音につながって、「プレイド イン」ではなく「プレイディン」のように一息で聞こえます。"
+    },
+    {
+     "span": "a little",
+     "type": "flapping",
+     "ipa": "/əˈlɪɾəl/",
+     "noteJa": "little の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「ア リトル」ではなく「アリル」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 8.927,
+   "endSec": 13.586,
+   "text": "First, we got our shoes and picked a ball. Mine was a light pink one.",
+   "translationJa": "まず靴を借りて、ボールを選びました。私のは薄いピンクのボールでした。",
+   "chunks": [
+    {
+     "text": "First, we got our shoes",
+     "startSec": 8.927,
+     "endSec": 10.207
+    },
+    {
+     "text": "and picked a ball.",
+     "startSec": 10.207,
+     "endSec": 11.027
+    },
+    {
+     "text": "Mine was a light pink one.",
+     "startSec": 11.587,
+     "endSec": 13.087
+    }
+   ],
+   "words": [
+    {
+     "text": "First,",
+     "startSec": 8.927,
+     "endSec": 9.267
+    },
+    {
+     "text": "we",
+     "startSec": 9.487,
+     "endSec": 9.587
+    },
+    {
+     "text": "got",
+     "startSec": 9.587,
+     "endSec": 9.767
+    },
+    {
+     "text": "our",
+     "startSec": 9.767,
+     "endSec": 9.947
+    },
+    {
+     "text": "shoes",
+     "startSec": 9.947,
+     "endSec": 10.207
+    },
+    {
+     "text": "and",
+     "startSec": 10.207,
+     "endSec": 10.487
+    },
+    {
+     "text": "picked",
+     "startSec": 10.487,
+     "endSec": 10.667
+    },
+    {
+     "text": "a",
+     "startSec": 10.667,
+     "endSec": 10.827
+    },
+    {
+     "text": "ball.",
+     "startSec": 10.827,
+     "endSec": 11.027
+    },
+    {
+     "text": "Mine",
+     "startSec": 11.587,
+     "endSec": 11.787
+    },
+    {
+     "text": "was",
+     "startSec": 11.787,
+     "endSec": 12.067
+    },
+    {
+     "text": "a",
+     "startSec": 12.067,
+     "endSec": 12.207
+    },
+    {
+     "text": "light",
+     "startSec": 12.207,
+     "endSec": 12.427
+    },
+    {
+     "text": "pink",
+     "startSec": 12.427,
+     "endSec": 12.687
+    },
+    {
+     "text": "one.",
+     "startSec": 12.687,
+     "endSec": 13.087
+    }
+   ],
+   "linking": [
+    {
+     "span": "got our",
+     "type": "flapping",
+     "ipa": "/ˈɡɑɾ‿aʊr/",
+     "noteJa": "got の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「ガット アワー」ではなく「ガラワー」のように聞こえます。"
+    },
+    {
+     "span": "light pink",
+     "type": "assimilation",
+     "ipa": "/laɪp pɪŋk/",
+     "noteJa": "light の語尾の /t/ が次の両唇音 /p/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ライト ピンク」ではなく「ライッピンク」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 14.086,
+   "endSec": 17.925,
+   "text": "On my first try, the ball went straight into the gutter.",
+   "translationJa": "1 投目、ボールはいきなりガターに落ちました。",
+   "chunks": [
+    {
+     "text": "On my first try,",
+     "startSec": 14.086,
+     "endSec": 15.086
+    },
+    {
+     "text": "the ball went straight into the gutter.",
+     "startSec": 15.386,
+     "endSec": 17.026
+    }
+   ],
+   "words": [
+    {
+     "text": "On",
+     "startSec": 14.086,
+     "endSec": 14.206
+    },
+    {
+     "text": "my",
+     "startSec": 14.206,
+     "endSec": 14.346
+    },
+    {
+     "text": "first",
+     "startSec": 14.346,
+     "endSec": 14.666
+    },
+    {
+     "text": "try,",
+     "startSec": 14.666,
+     "endSec": 15.086
+    },
+    {
+     "text": "the",
+     "startSec": 15.386,
+     "endSec": 15.466
+    },
+    {
+     "text": "ball",
+     "startSec": 15.466,
+     "endSec": 15.706
+    },
+    {
+     "text": "went",
+     "startSec": 15.706,
+     "endSec": 15.986
+    },
+    {
+     "text": "straight",
+     "startSec": 15.986,
+     "endSec": 16.306
+    },
+    {
+     "text": "into",
+     "startSec": 16.306,
+     "endSec": 16.606
+    },
+    {
+     "text": "the",
+     "startSec": 16.606,
+     "endSec": 16.746
+    },
+    {
+     "text": "gutter.",
+     "startSec": 16.746,
+     "endSec": 17.026
+    }
+   ],
+   "linking": [
+    {
+     "span": "On my",
+     "type": "assimilation",
+     "ipa": "/ɑm maɪ/",
+     "noteJa": "On の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「オン マイ」ではなく「オム マイ」のように聞こえます。"
+    },
+    {
+     "span": "went straight",
+     "type": "elision",
+     "ipa": "/wɛn streɪt/",
+     "noteJa": "went の語尾の /t/ が次の子音の前で脱落し、「ウェント ストレイト」ではなく「ウェンストレイト」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 18.425,
+   "endSec": 22.528,
+   "text": "Everyone laughed, but my friend Ken gave me some good tips.",
+   "translationJa": "みんなに笑われましたが、友だちのケンがいいコツを教えてくれました。",
+   "chunks": [
+    {
+     "text": "Everyone laughed,",
+     "startSec": 18.425,
+     "endSec": 19.145
+    },
+    {
+     "text": "but my friend Ken gave me some good tips.",
+     "startSec": 19.465,
+     "endSec": 21.525
+    }
+   ],
+   "words": [
+    {
+     "text": "Everyone",
+     "startSec": 18.425,
+     "endSec": 18.785
+    },
+    {
+     "text": "laughed,",
+     "startSec": 18.785,
+     "endSec": 19.145
+    },
+    {
+     "text": "but",
+     "startSec": 19.465,
+     "endSec": 19.565
+    },
+    {
+     "text": "my",
+     "startSec": 19.565,
+     "endSec": 19.705
+    },
+    {
+     "text": "friend",
+     "startSec": 19.705,
+     "endSec": 20.025
+    },
+    {
+     "text": "Ken",
+     "startSec": 20.025,
+     "endSec": 20.285
+    },
+    {
+     "text": "gave",
+     "startSec": 20.285,
+     "endSec": 20.605
+    },
+    {
+     "text": "me",
+     "startSec": 20.605,
+     "endSec": 20.825
+    },
+    {
+     "text": "some",
+     "startSec": 20.825,
+     "endSec": 21.025
+    },
+    {
+     "text": "good",
+     "startSec": 21.025,
+     "endSec": 21.245
+    },
+    {
+     "text": "tips.",
+     "startSec": 21.245,
+     "endSec": 21.525
+    }
+   ],
+   "linking": [
+    {
+     "span": "but my",
+     "type": "assimilation",
+     "ipa": "/bʌp maɪ/",
+     "noteJa": "but の語尾の /t/ が次の両唇音 /m/ の影響で /p/ に近づき、破裂せずに次へ移るため、「バット マイ」ではなく「バッマイ」のように聞こえます。"
+    },
+    {
+     "span": "Ken gave",
+     "type": "assimilation",
+     "ipa": "/kɛŋ ɡeɪv/",
+     "noteJa": "Ken の語尾の /n/ が次の軟口蓋音 /ɡ/ に合わせて /ŋ/ に変わり、「ケンゲイブ」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 23.028,
+   "endSec": 27.346,
+   "text": "He said I should bend my knees and look at the pins, not the ball.",
+   "translationJa": "ひざを曲げて、ボールではなくピンを見るといいと言われました。",
+   "chunks": [
+    {
+     "text": "He said I should bend my knees",
+     "startSec": 23.028,
+     "endSec": 24.488
+    },
+    {
+     "text": "and look at the pins, not the ball.",
+     "startSec": 24.488,
+     "endSec": 26.428
+    }
+   ],
+   "words": [
+    {
+     "text": "He",
+     "startSec": 23.028,
+     "endSec": 23.148
+    },
+    {
+     "text": "said",
+     "startSec": 23.148,
+     "endSec": 23.368
+    },
+    {
+     "text": "I",
+     "startSec": 23.368,
+     "endSec": 23.528
+    },
+    {
+     "text": "should",
+     "startSec": 23.528,
+     "endSec": 23.728
+    },
+    {
+     "text": "bend",
+     "startSec": 23.728,
+     "endSec": 23.968
+    },
+    {
+     "text": "my",
+     "startSec": 23.968,
+     "endSec": 24.228
+    },
+    {
+     "text": "knees",
+     "startSec": 24.228,
+     "endSec": 24.488
+    },
+    {
+     "text": "and",
+     "startSec": 24.488,
+     "endSec": 24.788
+    },
+    {
+     "text": "look",
+     "startSec": 24.788,
+     "endSec": 24.968
+    },
+    {
+     "text": "at",
+     "startSec": 24.968,
+     "endSec": 25.108
+    },
+    {
+     "text": "the",
+     "startSec": 25.108,
+     "endSec": 25.228
+    },
+    {
+     "text": "pins,",
+     "startSec": 25.228,
+     "endSec": 25.468
+    },
+    {
+     "text": "not",
+     "startSec": 25.868,
+     "endSec": 26.048
+    },
+    {
+     "text": "the",
+     "startSec": 26.048,
+     "endSec": 26.208
+    },
+    {
+     "text": "ball.",
+     "startSec": 26.208,
+     "endSec": 26.428
+    }
+   ],
+   "linking": [
+    {
+     "span": "should bend",
+     "type": "assimilation",
+     "ipa": "/ʃʊb bɛnd/",
+     "noteJa": "should の語尾の /d/ が次の両唇音 /b/ の影響で /b/ に近づき、破裂せずに次へ移るため、「シュッド ベンド」ではなく「シュッベンド」のように聞こえます。"
+    },
+    {
+     "span": "look at",
+     "type": "linking",
+     "ipa": "/lʊk‿æt/",
+     "noteJa": "look の語尾の /k/ が次の at の母音につながって、「ルック アット」ではなく「ルッカット」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 27.846,
+   "endSec": 32.528,
+   "text": "When my turn came again, I hit seven pins, and everyone cheered.",
+   "translationJa": "次の番で 7 本倒すと、みんなが歓声を上げてくれました。",
+   "chunks": [
+    {
+     "text": "When my turn came again,",
+     "startSec": 27.846,
+     "endSec": 29.166
+    },
+    {
+     "text": "I hit seven pins,",
+     "startSec": 29.406,
+     "endSec": 30.446
+    },
+    {
+     "text": "and everyone cheered.",
+     "startSec": 30.446,
+     "endSec": 31.626
+    }
+   ],
+   "words": [
+    {
+     "text": "When",
+     "startSec": 27.846,
+     "endSec": 27.986
+    },
+    {
+     "text": "my",
+     "startSec": 27.986,
+     "endSec": 28.126
+    },
+    {
+     "text": "turn",
+     "startSec": 28.126,
+     "endSec": 28.406
+    },
+    {
+     "text": "came",
+     "startSec": 28.406,
+     "endSec": 28.666
+    },
+    {
+     "text": "again,",
+     "startSec": 28.666,
+     "endSec": 29.166
+    },
+    {
+     "text": "I",
+     "startSec": 29.406,
+     "endSec": 29.506
+    },
+    {
+     "text": "hit",
+     "startSec": 29.506,
+     "endSec": 29.686
+    },
+    {
+     "text": "seven",
+     "startSec": 29.686,
+     "endSec": 30.046
+    },
+    {
+     "text": "pins,",
+     "startSec": 30.046,
+     "endSec": 30.446
+    },
+    {
+     "text": "and",
+     "startSec": 30.446,
+     "endSec": 30.826
+    },
+    {
+     "text": "everyone",
+     "startSec": 30.826,
+     "endSec": 31.146
+    },
+    {
+     "text": "cheered.",
+     "startSec": 31.146,
+     "endSec": 31.626
+    }
+   ],
+   "linking": [
+    {
+     "span": "When my",
+     "type": "assimilation",
+     "ipa": "/wɛm maɪ/",
+     "noteJa": "When の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「ウェン マイ」ではなく「ウェム マイ」のように聞こえます。"
+    },
+    {
+     "span": "seven pins,",
+     "type": "assimilation",
+     "ipa": "/ˈsɛvəm pɪnz/",
+     "noteJa": "seven の語尾の /n/ が次の両唇音 /p/ に合わせて /m/ に変わり、「セブン ピンズ」ではなく「セブム ピンズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 33.028,
+   "endSec": 36.905,
+   "text": "Later that night, I even got a strike. I couldn't believe it.",
+   "translationJa": "その夜はストライクまで取れました。信じられませんでした。",
+   "chunks": [
+    {
+     "text": "Later that night,",
+     "startSec": 33.028,
+     "endSec": 33.788
+    },
+    {
+     "text": "I even got a strike.",
+     "startSec": 33.788,
+     "endSec": 35.028
+    },
+    {
+     "text": "I couldn't believe it.",
+     "startSec": 35.548,
+     "endSec": 36.668
+    }
+   ],
+   "words": [
+    {
+     "text": "Later",
+     "startSec": 33.028,
+     "endSec": 33.248
+    },
+    {
+     "text": "that",
+     "startSec": 33.248,
+     "endSec": 33.488
+    },
+    {
+     "text": "night,",
+     "startSec": 33.488,
+     "endSec": 33.788
+    },
+    {
+     "text": "I",
+     "startSec": 33.788,
+     "endSec": 34.148
+    },
+    {
+     "text": "even",
+     "startSec": 34.148,
+     "endSec": 34.328
+    },
+    {
+     "text": "got",
+     "startSec": 34.328,
+     "endSec": 34.568
+    },
+    {
+     "text": "a",
+     "startSec": 34.568,
+     "endSec": 34.708
+    },
+    {
+     "text": "strike.",
+     "startSec": 34.708,
+     "endSec": 35.028
+    },
+    {
+     "text": "I",
+     "startSec": 35.548,
+     "endSec": 35.668
+    },
+    {
+     "text": "couldn't",
+     "startSec": 35.668,
+     "endSec": 36.048
+    },
+    {
+     "text": "believe",
+     "startSec": 36.048,
+     "endSec": 36.248
+    },
+    {
+     "text": "it.",
+     "startSec": 36.248,
+     "endSec": 36.668
+    }
+   ],
+   "linking": [
+    {
+     "span": "got a",
+     "type": "flapping",
+     "ipa": "/ˈɡɑɾə/",
+     "noteJa": "got の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「ガット ア」ではなく「ガラ」のように聞こえます。"
+    },
+    {
+     "span": "believe it.",
+     "type": "linking",
+     "ipa": "/bɪˈliv‿ɪt/",
+     "noteJa": "believe の語尾の /v/ が次の it の母音につながって、「ビリーブ イット」ではなく「ビリーヴィット」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 37.405,
+   "endSec": 40.896,
+   "text": "I didn't win, but I had a great time with everyone.",
+   "translationJa": "勝てませんでしたが、みんなと最高の時間を過ごせました。",
+   "chunks": [
+    {
+     "text": "I didn't win,",
+     "startSec": 37.405,
+     "endSec": 38.065
+    },
+    {
+     "text": "but I had a great time with everyone.",
+     "startSec": 38.065,
+     "endSec": 40.005
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 37.405,
+     "endSec": 37.485
+    },
+    {
+     "text": "didn't",
+     "startSec": 37.485,
+     "endSec": 37.805
+    },
+    {
+     "text": "win,",
+     "startSec": 37.805,
+     "endSec": 38.065
+    },
+    {
+     "text": "but",
+     "startSec": 38.065,
+     "endSec": 38.445
+    },
+    {
+     "text": "I",
+     "startSec": 38.445,
+     "endSec": 38.565
+    },
+    {
+     "text": "had",
+     "startSec": 38.565,
+     "endSec": 38.765
+    },
+    {
+     "text": "a",
+     "startSec": 38.765,
+     "endSec": 38.905
+    },
+    {
+     "text": "great",
+     "startSec": 38.905,
+     "endSec": 39.105
+    },
+    {
+     "text": "time",
+     "startSec": 39.105,
+     "endSec": 39.445
+    },
+    {
+     "text": "with",
+     "startSec": 39.445,
+     "endSec": 39.625
+    },
+    {
+     "text": "everyone.",
+     "startSec": 39.625,
+     "endSec": 40.005
+    }
+   ],
+   "linking": [
+    {
+     "span": "had a",
+     "type": "flapping",
+     "ipa": "/ˈhæɾə/",
+     "noteJa": "had の /d/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「ハッド ア」ではなく「ハラ」のように聞こえます。"
+    },
+    {
+     "span": "with everyone.",
+     "type": "linking",
+     "ipa": "/wɪð‿ˈɛvriwʌn/",
+     "noteJa": "with の語尾の /ð/ が次の everyone の母音につながって、「ウィズ エブリワン」ではなく「ウィゼブリワン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 41.396,
+   "endSec": 44.635,
+   "text": "Now we want to go bowling once a month as a team.",
+   "translationJa": "今はチームとして月に 1 回ボウリングに行こうと話しています。",
+   "chunks": [
+    {
+     "text": "Now we want to go bowling",
+     "startSec": 41.396,
+     "endSec": 42.536
+    },
+    {
+     "text": "once a month as a team.",
+     "startSec": 42.536,
+     "endSec": 43.776
+    }
+   ],
+   "words": [
+    {
+     "text": "Now",
+     "startSec": 41.396,
+     "endSec": 41.596
+    },
+    {
+     "text": "we",
+     "startSec": 41.596,
+     "endSec": 41.756
+    },
+    {
+     "text": "want",
+     "startSec": 41.756,
+     "endSec": 41.956
+    },
+    {
+     "text": "to",
+     "startSec": 41.956,
+     "endSec": 42.096
+    },
+    {
+     "text": "go",
+     "startSec": 42.096,
+     "endSec": 42.236
+    },
+    {
+     "text": "bowling",
+     "startSec": 42.236,
+     "endSec": 42.536
+    },
+    {
+     "text": "once",
+     "startSec": 42.536,
+     "endSec": 42.896
+    },
+    {
+     "text": "a",
+     "startSec": 42.896,
+     "endSec": 43.056
+    },
+    {
+     "text": "month",
+     "startSec": 43.056,
+     "endSec": 43.256
+    },
+    {
+     "text": "as",
+     "startSec": 43.256,
+     "endSec": 43.436
+    },
+    {
+     "text": "a",
+     "startSec": 43.436,
+     "endSec": 43.536
+    },
+    {
+     "text": "team.",
+     "startSec": 43.536,
+     "endSec": 43.776
+    }
+   ],
+   "linking": [
+    {
+     "span": "want to",
+     "type": "reduction",
+     "ipa": "/ˈwɑnə/",
+     "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
+    },
+    {
+     "span": "once a",
+     "type": "linking",
+     "ipa": "/wʌns‿ə/",
+     "noteJa": "once の語尾の /s/ が次の a の母音につながって、「ワンス ア」ではなく「ワンサ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 45.135,
+   "endSec": 48.09,
+   "text": "Next time, I'm going to bring my own green ball.",
+   "translationJa": "次は、自分の緑のボールを持っていくつもりです。",
+   "chunks": [
+    {
+     "text": "Next time,",
+     "startSec": 45.135,
+     "endSec": 45.715
+    },
+    {
+     "text": "I'm going to bring my own green ball.",
+     "startSec": 45.955,
+     "endSec": 47.555
+    }
+   ],
+   "words": [
+    {
+     "text": "Next",
+     "startSec": 45.135,
+     "endSec": 45.295
+    },
+    {
+     "text": "time,",
+     "startSec": 45.295,
+     "endSec": 45.715
+    },
+    {
+     "text": "I'm",
+     "startSec": 45.955,
+     "endSec": 46.095
+    },
+    {
+     "text": "going",
+     "startSec": 46.095,
+     "endSec": 46.255
+    },
+    {
+     "text": "to",
+     "startSec": 46.255,
+     "endSec": 46.415
+    },
+    {
+     "text": "bring",
+     "startSec": 46.415,
+     "endSec": 46.575
+    },
+    {
+     "text": "my",
+     "startSec": 46.575,
+     "endSec": 46.815
+    },
+    {
+     "text": "own",
+     "startSec": 46.815,
+     "endSec": 47.015
+    },
+    {
+     "text": "green",
+     "startSec": 47.015,
+     "endSec": 47.235
+    },
+    {
+     "text": "ball.",
+     "startSec": 47.235,
+     "endSec": 47.555
+    }
+   ],
+   "linking": [
+    {
+     "span": "going to",
+     "type": "reduction",
+     "ipa": "/ˈɡənə/",
+     "noteJa": "going to が /ˈɡoʊɪŋ tu/ から /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+    },
+    {
+     "span": "own green",
+     "type": "assimilation",
+     "ipa": "/oʊŋ ɡrin/",
+     "noteJa": "own の語尾の /n/ が次の軟口蓋音 /ɡ/ に合わせて /ŋ/ に変わり、「オウングリーン」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+    }
+   ]
+  }
+ ]
+}
