@@ -36,18 +36,18 @@
     {
       "index": 2,
       "speaker": "narrator",
-      "text": "I hadn't played in years, so I was a little nervous.",
+      "text": "It was my first time, so I was a little nervous.",
       "chunks": [
-        "I hadn't played in years,",
+        "It was my first time,",
         "so I was a little nervous."
       ],
-      "translationJa": "何年もやっていなかったので、少し緊張していました。",
+      "translationJa": "初めてだったので、少し緊張していました。",
       "linking": [
         {
-          "span": "played in",
-          "type": "linking",
-          "ipa": "/pleɪd‿ɪn/",
-          "noteJa": "played の語尾の /d/ が次の in の母音につながって、「プレイド イン」ではなく「プレイディン」のように一息で聞こえます。"
+          "span": "first time,",
+          "type": "elision",
+          "ipa": "/fɜrs taɪm/",
+          "noteJa": "first の語尾の /t/ が次の子音の前で脱落し、「ファースト タイム」ではなく「ファースタイム」のように聞こえます。"
         },
         {
           "span": "a little",

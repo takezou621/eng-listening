@@ -6,7 +6,7 @@
  "level": "beginner",
  "category": "bowling",
  "audio": "audio.m4a",
- "durationSec": 48.09,
+ "durationSec": 47.988,
  "speakerNames": {
   "narrator": "Narrator"
  },
@@ -17,7 +17,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-19T20:43:59Z",
+ "generatedAtUtc": "2026-12-19T20:49:17Z",
  "sentences": [
   {
    "index": 0,
@@ -114,84 +114,84 @@
    "index": 1,
    "speaker": "narrator",
    "startSec": 4.749,
-   "endSec": 8.427,
-   "text": "I hadn't played in years, so I was a little nervous.",
-   "translationJa": "何年もやっていなかったので、少し緊張していました。",
+   "endSec": 8.326,
+   "text": "It was my first time, so I was a little nervous.",
+   "translationJa": "初めてだったので、少し緊張していました。",
    "chunks": [
     {
-     "text": "I hadn't played in years,",
+     "text": "It was my first time,",
      "startSec": 4.749,
-     "endSec": 5.909
+     "endSec": 5.929
     },
     {
      "text": "so I was a little nervous.",
-     "startSec": 6.289,
-     "endSec": 7.409
+     "startSec": 6.169,
+     "endSec": 7.309
     }
    ],
    "words": [
     {
-     "text": "I",
+     "text": "It",
      "startSec": 4.749,
-     "endSec": 4.829
-    },
-    {
-     "text": "hadn't",
-     "startSec": 4.829,
-     "endSec": 5.149
-    },
-    {
-     "text": "played",
-     "startSec": 5.149,
-     "endSec": 5.389
-    },
-    {
-     "text": "in",
-     "startSec": 5.389,
-     "endSec": 5.589
-    },
-    {
-     "text": "years,",
-     "startSec": 5.589,
-     "endSec": 5.909
-    },
-    {
-     "text": "so",
-     "startSec": 6.289,
-     "endSec": 6.409
-    },
-    {
-     "text": "I",
-     "startSec": 6.409,
-     "endSec": 6.549
+     "endSec": 4.849
     },
     {
      "text": "was",
-     "startSec": 6.549,
-     "endSec": 6.709
+     "startSec": 4.849,
+     "endSec": 4.989
+    },
+    {
+     "text": "my",
+     "startSec": 4.989,
+     "endSec": 5.189
+    },
+    {
+     "text": "first",
+     "startSec": 5.189,
+     "endSec": 5.489
+    },
+    {
+     "text": "time,",
+     "startSec": 5.489,
+     "endSec": 5.929
+    },
+    {
+     "text": "so",
+     "startSec": 6.169,
+     "endSec": 6.309
+    },
+    {
+     "text": "I",
+     "startSec": 6.309,
+     "endSec": 6.449
+    },
+    {
+     "text": "was",
+     "startSec": 6.449,
+     "endSec": 6.609
     },
     {
      "text": "a",
-     "startSec": 6.709,
-     "endSec": 6.829
+     "startSec": 6.609,
+     "endSec": 6.729
     },
     {
      "text": "little",
-     "startSec": 6.829,
-     "endSec": 7.029
+     "startSec": 6.729,
+     "endSec": 6.929
     },
     {
      "text": "nervous.",
-     "startSec": 7.029,
-     "endSec": 7.409
+     "startSec": 6.929,
+     "endSec": 7.309
     }
    ],
    "linking": [
     {
-     "span": "played in",
-     "type": "linking",
-     "ipa": "/pleɪd‿ɪn/",
-     "noteJa": "played の語尾の /d/ が次の in の母音につながって、「プレイド イン」ではなく「プレイディン」のように一息で聞こえます。"
+     "span": "first time,",
+     "type": "elision",
+     "ipa": "/fɜrs taɪm/",
+     "noteJa": "first の語尾の /t/ が次の子音の前で脱落し、「ファースト タイム」ではなく「ファースタイム」のように聞こえます。"
     },
     {
      "span": "a little",
@@ -204,102 +204,102 @@
   {
    "index": 2,
    "speaker": "narrator",
-   "startSec": 8.927,
-   "endSec": 13.586,
+   "startSec": 8.826,
+   "endSec": 13.485,
    "text": "First, we got our shoes and picked a ball. Mine was a light pink one.",
    "translationJa": "まず靴を借りて、ボールを選びました。私のは薄いピンクのボールでした。",
    "chunks": [
     {
      "text": "First, we got our shoes",
-     "startSec": 8.927,
-     "endSec": 10.207
+     "startSec": 8.826,
+     "endSec": 10.106
     },
     {
      "text": "and picked a ball.",
-     "startSec": 10.207,
-     "endSec": 11.027
+     "startSec": 10.106,
+     "endSec": 10.926
     },
     {
      "text": "Mine was a light pink one.",
-     "startSec": 11.587,
-     "endSec": 13.087
+     "startSec": 11.486,
+     "endSec": 12.986
     }
    ],
    "words": [
     {
      "text": "First,",
-     "startSec": 8.927,
-     "endSec": 9.267
+     "startSec": 8.826,
+     "endSec": 9.166
     },
     {
      "text": "we",
-     "startSec": 9.487,
-     "endSec": 9.587
+     "startSec": 9.386,
+     "endSec": 9.486
     },
     {
      "text": "got",
-     "startSec": 9.587,
-     "endSec": 9.767
+     "startSec": 9.486,
+     "endSec": 9.666
     },
     {
      "text": "our",
-     "startSec": 9.767,
-     "endSec": 9.947
+     "startSec": 9.666,
+     "endSec": 9.846
     },
     {
      "text": "shoes",
-     "startSec": 9.947,
-     "endSec": 10.207
+     "startSec": 9.846,
+     "endSec": 10.106
     },
     {
      "text": "and",
-     "startSec": 10.207,
-     "endSec": 10.487
+     "startSec": 10.106,
+     "endSec": 10.386
     },
     {
      "text": "picked",
-     "startSec": 10.487,
-     "endSec": 10.667
+     "startSec": 10.386,
+     "endSec": 10.566
     },
     {
      "text": "a",
-     "startSec": 10.667,
-     "endSec": 10.827
+     "startSec": 10.566,
+     "endSec": 10.726
     },
     {
      "text": "ball.",
-     "startSec": 10.827,
-     "endSec": 11.027
+     "startSec": 10.726,
+     "endSec": 10.926
     },
     {
      "text": "Mine",
-     "startSec": 11.587,
-     "endSec": 11.787
+     "startSec": 11.486,
+     "endSec": 11.686
     },
     {
      "text": "was",
-     "startSec": 11.787,
-     "endSec": 12.067
+     "startSec": 11.686,
+     "endSec": 11.966
     },
     {
      "text": "a",
-     "startSec": 12.067,
-     "endSec": 12.207
+     "startSec": 11.966,
+     "endSec": 12.106
     },
     {
      "text": "light",
-     "startSec": 12.207,
-     "endSec": 12.427
+     "startSec": 12.106,
+     "endSec": 12.326
     },
     {
      "text": "pink",
-     "startSec": 12.427,
-     "endSec": 12.687
+     "startSec": 12.326,
+     "endSec": 12.586
     },
     {
      "text": "one.",
-     "startSec": 12.687,
-     "endSec": 13.087
+     "startSec": 12.586,
+     "endSec": 12.986
     }
    ],
    "linking": [
@@ -320,77 +320,77 @@
   {
    "index": 3,
    "speaker": "narrator",
-   "startSec": 14.086,
-   "endSec": 17.925,
+   "startSec": 13.985,
+   "endSec": 17.823,
    "text": "On my first try, the ball went straight into the gutter.",
    "translationJa": "1 投目、ボールはいきなりガターに落ちました。",
    "chunks": [
     {
      "text": "On my first try,",
-     "startSec": 14.086,
-     "endSec": 15.086
+     "startSec": 13.985,
+     "endSec": 14.985
     },
     {
      "text": "the ball went straight into the gutter.",
-     "startSec": 15.386,
-     "endSec": 17.026
+     "startSec": 15.285,
+     "endSec": 16.925
     }
    ],
    "words": [
     {
      "text": "On",
-     "startSec": 14.086,
-     "endSec": 14.206
+     "startSec": 13.985,
+     "endSec": 14.105
     },
     {
      "text": "my",
-     "startSec": 14.206,
-     "endSec": 14.346
+     "startSec": 14.105,
+     "endSec": 14.245
     },
     {
      "text": "first",
-     "startSec": 14.346,
-     "endSec": 14.666
+     "startSec": 14.245,
+     "endSec": 14.565
     },
     {
      "text": "try,",
-     "startSec": 14.666,
-     "endSec": 15.086
+     "startSec": 14.565,
+     "endSec": 14.985
     },
     {
      "text": "the",
-     "startSec": 15.386,
-     "endSec": 15.466
+     "startSec": 15.285,
+     "endSec": 15.365
     },
     {
      "text": "ball",
-     "startSec": 15.466,
-     "endSec": 15.706
+     "startSec": 15.365,
+     "endSec": 15.605
     },
     {
      "text": "went",
-     "startSec": 15.706,
-     "endSec": 15.986
+     "startSec": 15.605,
+     "endSec": 15.885
     },
     {
      "text": "straight",
-     "startSec": 15.986,
-     "endSec": 16.306
+     "startSec": 15.885,
+     "endSec": 16.205
     },
     {
      "text": "into",
-     "startSec": 16.306,
-     "endSec": 16.606
+     "startSec": 16.205,
+     "endSec": 16.505
     },
     {
      "text": "the",
-     "startSec": 16.606,
-     "endSec": 16.746
+     "startSec": 16.505,
+     "endSec": 16.645
     },
     {
      "text": "gutter.",
-     "startSec": 16.746,
-     "endSec": 17.026
+     "startSec": 16.645,
+     "endSec": 16.925
     }
    ],
    "linking": [
@@ -411,77 +411,77 @@
   {
    "index": 4,
    "speaker": "narrator",
-   "startSec": 18.425,
-   "endSec": 22.528,
+   "startSec": 18.323,
+   "endSec": 22.427,
    "text": "Everyone laughed, but my friend Ken gave me some good tips.",
    "translationJa": "みんなに笑われましたが、友だちのケンがいいコツを教えてくれました。",
    "chunks": [
     {
      "text": "Everyone laughed,",
-     "startSec": 18.425,
-     "endSec": 19.145
+     "startSec": 18.323,
+     "endSec": 19.043
     },
     {
      "text": "but my friend Ken gave me some good tips.",
-     "startSec": 19.465,
-     "endSec": 21.525
+     "startSec": 19.363,
+     "endSec": 21.423
     }
    ],
    "words": [
     {
      "text": "Everyone",
-     "startSec": 18.425,
-     "endSec": 18.785
+     "startSec": 18.323,
+     "endSec": 18.683
     },
     {
      "text": "laughed,",
-     "startSec": 18.785,
-     "endSec": 19.145
+     "startSec": 18.683,
+     "endSec": 19.043
     },
     {
      "text": "but",
-     "startSec": 19.465,
-     "endSec": 19.565
+     "startSec": 19.363,
+     "endSec": 19.463
     },
     {
      "text": "my",
-     "startSec": 19.565,
-     "endSec": 19.705
+     "startSec": 19.463,
+     "endSec": 19.603
     },
     {
      "text": "friend",
-     "startSec": 19.705,
-     "endSec": 20.025
+     "startSec": 19.603,
+     "endSec": 19.923
     },
     {
      "text": "Ken",
-     "startSec": 20.025,
-     "endSec": 20.285
+     "startSec": 19.923,
+     "endSec": 20.183
     },
     {
      "text": "gave",
-     "startSec": 20.285,
-     "endSec": 20.605
+     "startSec": 20.183,
+     "endSec": 20.503
     },
     {
      "text": "me",
-     "startSec": 20.605,
-     "endSec": 20.825
+     "startSec": 20.503,
+     "endSec": 20.723
     },
     {
      "text": "some",
-     "startSec": 20.825,
-     "endSec": 21.025
+     "startSec": 20.723,
+     "endSec": 20.923
     },
     {
      "text": "good",
-     "startSec": 21.025,
-     "endSec": 21.245
+     "startSec": 20.923,
+     "endSec": 21.143
     },
     {
      "text": "tips.",
-     "startSec": 21.245,
-     "endSec": 21.525
+     "startSec": 21.143,
+     "endSec": 21.423
     }
    ],
    "linking": [
@@ -502,97 +502,97 @@
   {
    "index": 5,
    "speaker": "narrator",
-   "startSec": 23.028,
-   "endSec": 27.346,
+   "startSec": 22.927,
+   "endSec": 27.244,
    "text": "He said I should bend my knees and look at the pins, not the ball.",
    "translationJa": "ひざを曲げて、ボールではなくピンを見るといいと言われました。",
    "chunks": [
     {
      "text": "He said I should bend my knees",
-     "startSec": 23.028,
-     "endSec": 24.488
+     "startSec": 22.927,
+     "endSec": 24.387
     },
     {
      "text": "and look at the pins, not the ball.",
-     "startSec": 24.488,
-     "endSec": 26.428
+     "startSec": 24.387,
+     "endSec": 26.327
     }
    ],
    "words": [
     {
      "text": "He",
-     "startSec": 23.028,
-     "endSec": 23.148
+     "startSec": 22.927,
+     "endSec": 23.047
     },
     {
      "text": "said",
-     "startSec": 23.148,
-     "endSec": 23.368
+     "startSec": 23.047,
+     "endSec": 23.267
     },
     {
      "text": "I",
-     "startSec": 23.368,
-     "endSec": 23.528
+     "startSec": 23.267,
+     "endSec": 23.427
     },
     {
      "text": "should",
-     "startSec": 23.528,
-     "endSec": 23.728
+     "startSec": 23.427,
+     "endSec": 23.627
     },
     {
      "text": "bend",
-     "startSec": 23.728,
-     "endSec": 23.968
+     "startSec": 23.627,
+     "endSec": 23.867
     },
     {
      "text": "my",
-     "startSec": 23.968,
-     "endSec": 24.228
+     "startSec": 23.867,
+     "endSec": 24.127
     },
     {
      "text": "knees",
-     "startSec": 24.228,
-     "endSec": 24.488
+     "startSec": 24.127,
+     "endSec": 24.387
     },
     {
      "text": "and",
-     "startSec": 24.488,
-     "endSec": 24.788
+     "startSec": 24.387,
+     "endSec": 24.687
     },
     {
      "text": "look",
-     "startSec": 24.788,
-     "endSec": 24.968
+     "startSec": 24.687,
+     "endSec": 24.867
     },
     {
      "text": "at",
-     "startSec": 24.968,
-     "endSec": 25.108
+     "startSec": 24.867,
+     "endSec": 25.007
     },
     {
      "text": "the",
-     "startSec": 25.108,
-     "endSec": 25.228
+     "startSec": 25.007,
+     "endSec": 25.127
     },
     {
      "text": "pins,",
-     "startSec": 25.228,
-     "endSec": 25.468
+     "startSec": 25.127,
+     "endSec": 25.367
     },
     {
      "text": "not",
-     "startSec": 25.868,
-     "endSec": 26.048
+     "startSec": 25.767,
+     "endSec": 25.947
     },
     {
      "text": "the",
-     "startSec": 26.048,
-     "endSec": 26.208
+     "startSec": 25.947,
+     "endSec": 26.107
     },
     {
      "text": "ball.",
-     "startSec": 26.208,
-     "endSec": 26.428
+     "startSec": 26.107,
+     "endSec": 26.327
     }
    ],
    "linking": [
@@ -613,87 +613,87 @@
   {
    "index": 6,
    "speaker": "narrator",
-   "startSec": 27.846,
-   "endSec": 32.528,
+   "startSec": 27.744,
+   "endSec": 32.426,
    "text": "When my turn came again, I hit seven pins, and everyone cheered.",
    "translationJa": "次の番で 7 本倒すと、みんなが歓声を上げてくれました。",
    "chunks": [
     {
      "text": "When my turn came again,",
-     "startSec": 27.846,
-     "endSec": 29.166
+     "startSec": 27.744,
+     "endSec": 29.064
     },
     {
      "text": "I hit seven pins,",
-     "startSec": 29.406,
-     "endSec": 30.446
+     "startSec": 29.304,
+     "endSec": 30.344
     },
     {
      "text": "and everyone cheered.",
-     "startSec": 30.446,
-     "endSec": 31.626
+     "startSec": 30.344,
+     "endSec": 31.524
     }
    ],
    "words": [
     {
      "text": "When",
-     "startSec": 27.846,
-     "endSec": 27.986
+     "startSec": 27.744,
+     "endSec": 27.884
     },
     {
      "text": "my",
-     "startSec": 27.986,
-     "endSec": 28.126
+     "startSec": 27.884,
+     "endSec": 28.024
     },
     {
      "text": "turn",
-     "startSec": 28.126,
-     "endSec": 28.406
+     "startSec": 28.024,
+     "endSec": 28.304
     },
     {
      "text": "came",
-     "startSec": 28.406,
-     "endSec": 28.666
+     "startSec": 28.304,
+     "endSec": 28.564
     },
     {
      "text": "again,",
-     "startSec": 28.666,
-     "endSec": 29.166
+     "startSec": 28.564,
+     "endSec": 29.064
     },
     {
      "text": "I",
-     "startSec": 29.406,
-     "endSec": 29.506
+     "startSec": 29.304,
+     "endSec": 29.404
     },
     {
      "text": "hit",
-     "startSec": 29.506,
-     "endSec": 29.686
+     "startSec": 29.404,
+     "endSec": 29.584
     },
     {
      "text": "seven",
-     "startSec": 29.686,
-     "endSec": 30.046
+     "startSec": 29.584,
+     "endSec": 29.944
     },
     {
      "text": "pins,",
-     "startSec": 30.046,
-     "endSec": 30.446
+     "startSec": 29.944,
+     "endSec": 30.344
     },
     {
      "text": "and",
-     "startSec": 30.446,
-     "endSec": 30.826
+     "startSec": 30.344,
+     "endSec": 30.724
     },
     {
      "text": "everyone",
-     "startSec": 30.826,
-     "endSec": 31.146
+     "startSec": 30.724,
+     "endSec": 31.044
     },
     {
      "text": "cheered.",
-     "startSec": 31.146,
-     "endSec": 31.626
+     "startSec": 31.044,
+     "endSec": 31.524
     }
    ],
    "linking": [
@@ -714,87 +714,87 @@
   {
    "index": 7,
    "speaker": "narrator",
-   "startSec": 33.028,
-   "endSec": 36.905,
+   "startSec": 32.926,
+   "endSec": 36.803,
    "text": "Later that night, I even got a strike. I couldn't believe it.",
    "translationJa": "その夜はストライクまで取れました。信じられませんでした。",
    "chunks": [
     {
      "text": "Later that night,",
-     "startSec": 33.028,
-     "endSec": 33.788
+     "startSec": 32.926,
+     "endSec": 33.686
     },
     {
      "text": "I even got a strike.",
-     "startSec": 33.788,
-     "endSec": 35.028
+     "startSec": 33.686,
+     "endSec": 34.926
     },
     {
      "text": "I couldn't believe it.",
-     "startSec": 35.548,
-     "endSec": 36.668
+     "startSec": 35.446,
+     "endSec": 36.566
     }
    ],
    "words": [
     {
      "text": "Later",
-     "startSec": 33.028,
-     "endSec": 33.248
+     "startSec": 32.926,
+     "endSec": 33.146
     },
     {
      "text": "that",
-     "startSec": 33.248,
-     "endSec": 33.488
+     "startSec": 33.146,
+     "endSec": 33.386
     },
     {
      "text": "night,",
-     "startSec": 33.488,
-     "endSec": 33.788
+     "startSec": 33.386,
+     "endSec": 33.686
     },
     {
      "text": "I",
-     "startSec": 33.788,
-     "endSec": 34.148
+     "startSec": 33.686,
+     "endSec": 34.046
     },
     {
      "text": "even",
-     "startSec": 34.148,
-     "endSec": 34.328
+     "startSec": 34.046,
+     "endSec": 34.226
     },
     {
      "text": "got",
-     "startSec": 34.328,
-     "endSec": 34.568
+     "startSec": 34.226,
+     "endSec": 34.466
     },
     {
      "text": "a",
-     "startSec": 34.568,
-     "endSec": 34.708
+     "startSec": 34.466,
+     "endSec": 34.606
     },
     {
      "text": "strike.",
-     "startSec": 34.708,
-     "endSec": 35.028
+     "startSec": 34.606,
+     "endSec": 34.926
     },
     {
      "text": "I",
-     "startSec": 35.548,
-     "endSec": 35.668
+     "startSec": 35.446,
+     "endSec": 35.566
     },
     {
      "text": "couldn't",
-     "startSec": 35.668,
-     "endSec": 36.048
+     "startSec": 35.566,
+     "endSec": 35.946
     },
     {
      "text": "believe",
-     "startSec": 36.048,
-     "endSec": 36.248
+     "startSec": 35.946,
+     "endSec": 36.146
     },
     {
      "text": "it.",
-     "startSec": 36.248,
-     "endSec": 36.668
+     "startSec": 36.146,
+     "endSec": 36.566
     }
    ],
    "linking": [
@@ -815,77 +815,77 @@
   {
    "index": 8,
    "speaker": "narrator",
-   "startSec": 37.405,
-   "endSec": 40.896,
+   "startSec": 37.303,
+   "endSec": 40.794,
    "text": "I didn't win, but I had a great time with everyone.",
    "translationJa": "勝てませんでしたが、みんなと最高の時間を過ごせました。",
    "chunks": [
     {
      "text": "I didn't win,",
-     "startSec": 37.405,
-     "endSec": 38.065
+     "startSec": 37.303,
+     "endSec": 37.963
     },
     {
      "text": "but I had a great time with everyone.",
-     "startSec": 38.065,
-     "endSec": 40.005
+     "startSec": 38.263,
+     "endSec": 39.903
     }
    ],
    "words": [
     {
      "text": "I",
-     "startSec": 37.405,
-     "endSec": 37.485
+     "startSec": 37.303,
+     "endSec": 37.383
     },
     {
      "text": "didn't",
-     "startSec": 37.485,
-     "endSec": 37.805
+     "startSec": 37.383,
+     "endSec": 37.703
     },
     {
      "text": "win,",
-     "startSec": 37.805,
-     "endSec": 38.065
+     "startSec": 37.703,
+     "endSec": 37.963
     },
     {
      "text": "but",
-     "startSec": 38.065,
-     "endSec": 38.445
+     "startSec": 38.263,
+     "endSec": 38.343
     },
     {
      "text": "I",
-     "startSec": 38.445,
-     "endSec": 38.565
+     "startSec": 38.343,
+     "endSec": 38.463
     },
     {
      "text": "had",
-     "startSec": 38.565,
-     "endSec": 38.765
+     "startSec": 38.463,
+     "endSec": 38.663
     },
     {
      "text": "a",
-     "startSec": 38.765,
-     "endSec": 38.905
+     "startSec": 38.663,
+     "endSec": 38.803
     },
     {
      "text": "great",
-     "startSec": 38.905,
-     "endSec": 39.105
+     "startSec": 38.803,
+     "endSec": 39.003
     },
     {
      "text": "time",
-     "startSec": 39.105,
-     "endSec": 39.445
+     "startSec": 39.003,
+     "endSec": 39.343
     },
     {
      "text": "with",
-     "startSec": 39.445,
-     "endSec": 39.625
+     "startSec": 39.343,
+     "endSec": 39.523
     },
     {
      "text": "everyone.",
-     "startSec": 39.625,
-     "endSec": 40.005
+     "startSec": 39.523,
+     "endSec": 39.903
     }
    ],
    "linking": [
@@ -906,82 +906,82 @@
   {
    "index": 9,
    "speaker": "narrator",
-   "startSec": 41.396,
-   "endSec": 44.635,
+   "startSec": 41.294,
+   "endSec": 44.533,
    "text": "Now we want to go bowling once a month as a team.",
    "translationJa": "今はチームとして月に 1 回ボウリングに行こうと話しています。",
    "chunks": [
     {
      "text": "Now we want to go bowling",
-     "startSec": 41.396,
-     "endSec": 42.536
+     "startSec": 41.294,
+     "endSec": 42.434
     },
     {
      "text": "once a month as a team.",
-     "startSec": 42.536,
-     "endSec": 43.776
+     "startSec": 42.434,
+     "endSec": 43.674
     }
    ],
    "words": [
     {
      "text": "Now",
-     "startSec": 41.396,
-     "endSec": 41.596
+     "startSec": 41.294,
+     "endSec": 41.494
     },
     {
      "text": "we",
-     "startSec": 41.596,
-     "endSec": 41.756
+     "startSec": 41.494,
+     "endSec": 41.654
     },
     {
      "text": "want",
-     "startSec": 41.756,
-     "endSec": 41.956
+     "startSec": 41.654,
+     "endSec": 41.854
     },
     {
      "text": "to",
-     "startSec": 41.956,
-     "endSec": 42.096
+     "startSec": 41.854,
+     "endSec": 41.994
     },
     {
      "text": "go",
-     "startSec": 42.096,
-     "endSec": 42.236
+     "startSec": 41.994,
+     "endSec": 42.134
     },
     {
      "text": "bowling",
-     "startSec": 42.236,
-     "endSec": 42.536
+     "startSec": 42.134,
+     "endSec": 42.434
     },
     {
      "text": "once",
-     "startSec": 42.536,
-     "endSec": 42.896
+     "startSec": 42.434,
+     "endSec": 42.794
     },
     {
      "text": "a",
-     "startSec": 42.896,
-     "endSec": 43.056
+     "startSec": 42.794,
+     "endSec": 42.954
     },
     {
      "text": "month",
-     "startSec": 43.056,
-     "endSec": 43.256
+     "startSec": 42.954,
+     "endSec": 43.154
     },
     {
      "text": "as",
-     "startSec": 43.256,
-     "endSec": 43.436
+     "startSec": 43.154,
+     "endSec": 43.334
     },
     {
      "text": "a",
-     "startSec": 43.436,
-     "endSec": 43.536
+     "startSec": 43.334,
+     "endSec": 43.434
     },
     {
      "text": "team.",
-     "startSec": 43.536,
-     "endSec": 43.776
+     "startSec": 43.434,
+     "endSec": 43.674
     }
    ],
    "linking": [
@@ -1002,72 +1002,72 @@
   {
    "index": 10,
    "speaker": "narrator",
-   "startSec": 45.135,
-   "endSec": 48.09,
+   "startSec": 45.033,
+   "endSec": 47.988,
    "text": "Next time, I'm going to bring my own green ball.",
    "translationJa": "次は、自分の緑のボールを持っていくつもりです。",
    "chunks": [
     {
      "text": "Next time,",
-     "startSec": 45.135,
-     "endSec": 45.715
+     "startSec": 45.033,
+     "endSec": 45.613
     },
     {
      "text": "I'm going to bring my own green ball.",
-     "startSec": 45.955,
-     "endSec": 47.555
+     "startSec": 45.853,
+     "endSec": 47.453
     }
    ],
    "words": [
     {
      "text": "Next",
-     "startSec": 45.135,
-     "endSec": 45.295
+     "startSec": 45.033,
+     "endSec": 45.193
     },
     {
      "text": "time,",
-     "startSec": 45.295,
-     "endSec": 45.715
+     "startSec": 45.193,
+     "endSec": 45.613
     },
     {
      "text": "I'm",
-     "startSec": 45.955,
-     "endSec": 46.095
+     "startSec": 45.853,
+     "endSec": 45.993
     },
     {
      "text": "going",
-     "startSec": 46.095,
-     "endSec": 46.255
+     "startSec": 45.993,
+     "endSec": 46.153
     },
     {
      "text": "to",
-     "startSec": 46.255,
-     "endSec": 46.415
+     "startSec": 46.153,
+     "endSec": 46.313
     },
     {
      "text": "bring",
-     "startSec": 46.415,
-     "endSec": 46.575
+     "startSec": 46.313,
+     "endSec": 46.473
     },
     {
      "text": "my",
-     "startSec": 46.575,
-     "endSec": 46.815
+     "startSec": 46.473,
+     "endSec": 46.713
     },
     {
      "text": "own",
-     "startSec": 46.815,
-     "endSec": 47.015
+     "startSec": 46.713,
+     "endSec": 46.913
     },
     {
      "text": "green",
-     "startSec": 47.015,
-     "endSec": 47.235
+     "startSec": 46.913,
+     "endSec": 47.133
     },
     {
      "text": "ball.",
-     "startSec": 47.235,
-     "endSec": 47.555
+     "startSec": 47.133,
+     "endSec": 47.453
     }
    ],
    "linking": [
