@@ -1,0 +1,1275 @@
+{
+ "id": "my-first-yoga-class",
+ "title": "My First Yoga Class",
+ "titleJa": "初めてのヨガ教室",
+ "type": "monologue",
+ "level": "beginner",
+ "category": "yoga",
+ "audio": "audio.m4a",
+ "durationSec": 57.162,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-19T07:53:25Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 4.096,
+   "text": "Last month, I went to a yoga class with my sister Yuki.",
+   "translationJa": "先月、妹のユキと一緒にヨガ教室に行きました。",
+   "chunks": [
+    {
+     "text": "Last month,",
+     "startSec": 0.0,
+     "endSec": 0.56
+    },
+    {
+     "text": "I went to a yoga class",
+     "startSec": 0.56,
+     "endSec": 2.06
+    },
+    {
+     "text": "with my sister Yuki.",
+     "startSec": 2.06,
+     "endSec": 3.24
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.2
+    },
+    {
+     "text": "month,",
+     "startSec": 0.2,
+     "endSec": 0.56
+    },
+    {
+     "text": "I",
+     "startSec": 0.56,
+     "endSec": 0.96
+    },
+    {
+     "text": "went",
+     "startSec": 0.96,
+     "endSec": 1.16
+    },
+    {
+     "text": "to",
+     "startSec": 1.16,
+     "endSec": 1.34
+    },
+    {
+     "text": "a",
+     "startSec": 1.34,
+     "endSec": 1.44
+    },
+    {
+     "text": "yoga",
+     "startSec": 1.44,
+     "endSec": 1.62
+    },
+    {
+     "text": "class",
+     "startSec": 1.62,
+     "endSec": 2.06
+    },
+    {
+     "text": "with",
+     "startSec": 2.06,
+     "endSec": 2.34
+    },
+    {
+     "text": "my",
+     "startSec": 2.34,
+     "endSec": 2.5
+    },
+    {
+     "text": "sister",
+     "startSec": 2.5,
+     "endSec": 2.82
+    },
+    {
+     "text": "Yuki.",
+     "startSec": 2.82,
+     "endSec": 3.24
+    }
+   ],
+   "linking": [
+    {
+     "span": "Last month,",
+     "type": "elision",
+     "ipa": "/læs mʌnθ/",
+     "noteJa": "Last の語尾の /t/ が次の子音 /m/ の前で落ちて、「ラスト マンス」ではなく「ラス マンス」のように聞こえます。"
+    },
+    {
+     "span": "went to",
+     "type": "elision",
+     "ipa": "/wɛn tə/",
+     "noteJa": "went の語尾の /t/ が次の子音 /t/ の前で落ちて、「ウェント トゥー」ではなく「ウェン トゥー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 4.596,
+   "endSec": 8.716,
+   "text": "We were both a little nervous, because we are not very flexible.",
+   "translationJa": "2 人とも体がそれほど柔らかくないので、少し緊張していました。",
+   "chunks": [
+    {
+     "text": "We were both a little nervous,",
+     "startSec": 4.596,
+     "endSec": 5.976
+    },
+    {
+     "text": "because we are not very flexible.",
+     "startSec": 6.276,
+     "endSec": 7.696
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 4.596,
+     "endSec": 4.716
+    },
+    {
+     "text": "were",
+     "startSec": 4.716,
+     "endSec": 4.876
+    },
+    {
+     "text": "both",
+     "startSec": 4.876,
+     "endSec": 5.136
+    },
+    {
+     "text": "a",
+     "startSec": 5.136,
+     "endSec": 5.316
+    },
+    {
+     "text": "little",
+     "startSec": 5.316,
+     "endSec": 5.496
+    },
+    {
+     "text": "nervous,",
+     "startSec": 5.496,
+     "endSec": 5.976
+    },
+    {
+     "text": "because",
+     "startSec": 6.276,
+     "endSec": 6.496
+    },
+    {
+     "text": "we",
+     "startSec": 6.496,
+     "endSec": 6.696
+    },
+    {
+     "text": "are",
+     "startSec": 6.696,
+     "endSec": 6.796
+    },
+    {
+     "text": "not",
+     "startSec": 6.796,
+     "endSec": 6.996
+    },
+    {
+     "text": "very",
+     "startSec": 6.996,
+     "endSec": 7.236
+    },
+    {
+     "text": "flexible.",
+     "startSec": 7.236,
+     "endSec": 7.696
+    }
+   ],
+   "linking": [
+    {
+     "span": "both a",
+     "type": "linking",
+     "ipa": "/boʊθ‿ə/",
+     "noteJa": "both の語尾の /θ/ が次の a につながって、「ボース ア」ではなく「ボウサ」のように一息で聞こえます。"
+    },
+    {
+     "span": "we are",
+     "type": "intrusion",
+     "ipa": "/wi‿j‿ɑr/",
+     "noteJa": "we の母音 /i/ の後ろに /j/ が挟まって are につながり、「ウィー アー」ではなく「ウィーヤー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 9.216,
+   "endSec": 13.555,
+   "text": "The instructor was kind, and she smiled at us when we walked in.",
+   "translationJa": "先生はやさしくて、私たちが入っていくとにっこり笑ってくれました。",
+   "chunks": [
+    {
+     "text": "The instructor was kind,",
+     "startSec": 9.216,
+     "endSec": 10.476
+    },
+    {
+     "text": "and she smiled at us",
+     "startSec": 10.776,
+     "endSec": 11.816
+    },
+    {
+     "text": "when we walked in.",
+     "startSec": 11.816,
+     "endSec": 12.736
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 9.216,
+     "endSec": 9.296
+    },
+    {
+     "text": "instructor",
+     "startSec": 9.296,
+     "endSec": 9.716
+    },
+    {
+     "text": "was",
+     "startSec": 9.716,
+     "endSec": 10.076
+    },
+    {
+     "text": "kind,",
+     "startSec": 10.076,
+     "endSec": 10.476
+    },
+    {
+     "text": "and",
+     "startSec": 10.776,
+     "endSec": 10.856
+    },
+    {
+     "text": "she",
+     "startSec": 10.856,
+     "endSec": 11.036
+    },
+    {
+     "text": "smiled",
+     "startSec": 11.036,
+     "endSec": 11.356
+    },
+    {
+     "text": "at",
+     "startSec": 11.356,
+     "endSec": 11.636
+    },
+    {
+     "text": "us",
+     "startSec": 11.636,
+     "endSec": 11.816
+    },
+    {
+     "text": "when",
+     "startSec": 11.816,
+     "endSec": 12.016
+    },
+    {
+     "text": "we",
+     "startSec": 12.016,
+     "endSec": 12.156
+    },
+    {
+     "text": "walked",
+     "startSec": 12.156,
+     "endSec": 12.396
+    },
+    {
+     "text": "in.",
+     "startSec": 12.396,
+     "endSec": 12.736
+    }
+   ],
+   "linking": [
+    {
+     "span": "The instructor",
+     "type": "intrusion",
+     "ipa": "/ði‿j‿ɪnˈstrʌktər/",
+     "noteJa": "母音の前の The は /ði/ になり、その後ろに /j/ が挟まって instructor につながるため、「ザ インストラクター」ではなく「ディインストラクター」のように聞こえます。"
+    },
+    {
+     "span": "smiled at",
+     "type": "linking",
+     "ipa": "/smaɪld‿æt/",
+     "noteJa": "smiled の語尾の /d/ が次の at の母音につながって、「スマイルド アット」ではなく「スマイルダット」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 14.055,
+   "endSec": 18.179,
+   "text": "First, she asked us to lie on our mats and close our eyes.",
+   "translationJa": "まず、マットの上に横になって目を閉じるように言われました。",
+   "chunks": [
+    {
+     "text": "First,",
+     "startSec": 14.055,
+     "endSec": 14.435
+    },
+    {
+     "text": "she asked us to lie on our mats",
+     "startSec": 14.635,
+     "endSec": 16.115
+    },
+    {
+     "text": "and close our eyes.",
+     "startSec": 16.115,
+     "endSec": 17.235
+    }
+   ],
+   "words": [
+    {
+     "text": "First,",
+     "startSec": 14.055,
+     "endSec": 14.435
+    },
+    {
+     "text": "she",
+     "startSec": 14.635,
+     "endSec": 14.755
+    },
+    {
+     "text": "asked",
+     "startSec": 14.755,
+     "endSec": 14.975
+    },
+    {
+     "text": "us",
+     "startSec": 14.975,
+     "endSec": 15.215
+    },
+    {
+     "text": "to",
+     "startSec": 15.215,
+     "endSec": 15.355
+    },
+    {
+     "text": "lie",
+     "startSec": 15.355,
+     "endSec": 15.515
+    },
+    {
+     "text": "on",
+     "startSec": 15.515,
+     "endSec": 15.715
+    },
+    {
+     "text": "our",
+     "startSec": 15.715,
+     "endSec": 15.855
+    },
+    {
+     "text": "mats",
+     "startSec": 15.855,
+     "endSec": 16.115
+    },
+    {
+     "text": "and",
+     "startSec": 16.115,
+     "endSec": 16.415
+    },
+    {
+     "text": "close",
+     "startSec": 16.415,
+     "endSec": 16.655
+    },
+    {
+     "text": "our",
+     "startSec": 16.655,
+     "endSec": 16.935
+    },
+    {
+     "text": "eyes.",
+     "startSec": 16.935,
+     "endSec": 17.235
+    }
+   ],
+   "linking": [
+    {
+     "span": "lie on",
+     "type": "intrusion",
+     "ipa": "/laɪ‿j‿ɑn/",
+     "noteJa": "lie の母音 /aɪ/ の後ろに /j/ が挟まって on につながり、「ライ オン」ではなく「ライヨン」のように聞こえます。"
+    },
+    {
+     "span": "our eyes.",
+     "type": "linking",
+     "ipa": "/ɑr‿aɪz/",
+     "noteJa": "our の語尾の /r/ が次の eyes の母音につながって、「アワー アイズ」ではなく「アーライズ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 18.679,
+   "endSec": 23.085,
+   "text": "Then we did a pose called the tree, where you stand on one leg.",
+   "translationJa": "それから、片足で立つ「木のポーズ」をしました。",
+   "chunks": [
+    {
+     "text": "Then we did a pose called the tree,",
+     "startSec": 18.679,
+     "endSec": 20.439
+    },
+    {
+     "text": "where you stand on one leg.",
+     "startSec": 20.859,
+     "endSec": 22.239
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 18.679,
+     "endSec": 18.879
+    },
+    {
+     "text": "we",
+     "startSec": 18.879,
+     "endSec": 19.079
+    },
+    {
+     "text": "did",
+     "startSec": 19.079,
+     "endSec": 19.239
+    },
+    {
+     "text": "a",
+     "startSec": 19.239,
+     "endSec": 19.339
+    },
+    {
+     "text": "pose",
+     "startSec": 19.339,
+     "endSec": 19.559
+    },
+    {
+     "text": "called",
+     "startSec": 19.559,
+     "endSec": 19.999
+    },
+    {
+     "text": "the",
+     "startSec": 19.999,
+     "endSec": 20.179
+    },
+    {
+     "text": "tree,",
+     "startSec": 20.179,
+     "endSec": 20.439
+    },
+    {
+     "text": "where",
+     "startSec": 20.859,
+     "endSec": 21.019
+    },
+    {
+     "text": "you",
+     "startSec": 21.019,
+     "endSec": 21.159
+    },
+    {
+     "text": "stand",
+     "startSec": 21.159,
+     "endSec": 21.419
+    },
+    {
+     "text": "on",
+     "startSec": 21.419,
+     "endSec": 21.679
+    },
+    {
+     "text": "one",
+     "startSec": 21.679,
+     "endSec": 21.899
+    },
+    {
+     "text": "leg.",
+     "startSec": 21.899,
+     "endSec": 22.239
+    }
+   ],
+   "linking": [
+    {
+     "span": "did a",
+     "type": "flapping",
+     "ipa": "/dɪɾ‿ə/",
+     "noteJa": "did の語尾の /d/ が次の a の母音との間で日本語の「ラ」に近い弾音になり、「ディッド ア」ではなく「ディラ」のように聞こえます。"
+    },
+    {
+     "span": "stand on",
+     "type": "linking",
+     "ipa": "/stænd‿ɑn/",
+     "noteJa": "stand の語尾の /d/ が次の on の母音につながって、「スタンド オン」ではなく「スタンドン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 23.585,
+   "endSec": 28.555,
+   "text": "My sister fell over two or three times, and we both started to laugh.",
+   "translationJa": "妹は 2、3 回転んでしまい、2 人とも笑い出してしまいました。",
+   "chunks": [
+    {
+     "text": "My sister fell over two or three times,",
+     "startSec": 23.585,
+     "endSec": 25.945
+    },
+    {
+     "text": "and we both started to laugh.",
+     "startSec": 26.165,
+     "endSec": 27.605
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 23.585,
+     "endSec": 23.705
+    },
+    {
+     "text": "sister",
+     "startSec": 23.705,
+     "endSec": 24.025
+    },
+    {
+     "text": "fell",
+     "startSec": 24.025,
+     "endSec": 24.405
+    },
+    {
+     "text": "over",
+     "startSec": 24.405,
+     "endSec": 24.725
+    },
+    {
+     "text": "two",
+     "startSec": 24.725,
+     "endSec": 25.005
+    },
+    {
+     "text": "or",
+     "startSec": 25.005,
+     "endSec": 25.185
+    },
+    {
+     "text": "three",
+     "startSec": 25.185,
+     "endSec": 25.425
+    },
+    {
+     "text": "times,",
+     "startSec": 25.425,
+     "endSec": 25.945
+    },
+    {
+     "text": "and",
+     "startSec": 26.165,
+     "endSec": 26.325
+    },
+    {
+     "text": "we",
+     "startSec": 26.325,
+     "endSec": 26.465
+    },
+    {
+     "text": "both",
+     "startSec": 26.465,
+     "endSec": 26.685
+    },
+    {
+     "text": "started",
+     "startSec": 26.685,
+     "endSec": 27.085
+    },
+    {
+     "text": "to",
+     "startSec": 27.085,
+     "endSec": 27.345
+    },
+    {
+     "text": "laugh.",
+     "startSec": 27.345,
+     "endSec": 27.605
+    }
+   ],
+   "linking": [
+    {
+     "span": "fell over",
+     "type": "linking",
+     "ipa": "/fɛl‿ˈoʊvər/",
+     "noteJa": "fell の語尾の /l/ が次の over の母音につながって、「フェル オーバー」ではなく「フェローヴァー」のように一息で聞こえます。"
+    },
+    {
+     "span": "two or",
+     "type": "intrusion",
+     "ipa": "/tu‿w‿ɔr/",
+     "noteJa": "two の母音 /u/ の後ろに /w/ が挟まって or につながり、「トゥー オア」ではなく「トゥーウォア」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 29.055,
+   "endSec": 32.288,
+   "text": "The instructor told us that everyone falls at first.",
+   "translationJa": "先生は、最初はみんな転ぶものだと言ってくれました。",
+   "chunks": [
+    {
+     "text": "The instructor told us",
+     "startSec": 29.055,
+     "endSec": 30.235
+    },
+    {
+     "text": "that everyone falls at first.",
+     "startSec": 30.235,
+     "endSec": 31.675
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 29.055,
+     "endSec": 29.135
+    },
+    {
+     "text": "instructor",
+     "startSec": 29.135,
+     "endSec": 29.495
+    },
+    {
+     "text": "told",
+     "startSec": 29.495,
+     "endSec": 29.975
+    },
+    {
+     "text": "us",
+     "startSec": 29.975,
+     "endSec": 30.235
+    },
+    {
+     "text": "that",
+     "startSec": 30.235,
+     "endSec": 30.435
+    },
+    {
+     "text": "everyone",
+     "startSec": 30.435,
+     "endSec": 30.695
+    },
+    {
+     "text": "falls",
+     "startSec": 30.695,
+     "endSec": 31.135
+    },
+    {
+     "text": "at",
+     "startSec": 31.135,
+     "endSec": 31.395
+    },
+    {
+     "text": "first.",
+     "startSec": 31.395,
+     "endSec": 31.675
+    }
+   ],
+   "linking": [
+    {
+     "span": "The instructor",
+     "type": "intrusion",
+     "ipa": "/ði‿j‿ɪnˈstrʌktər/",
+     "noteJa": "母音の前の The は /ði/ になり、その後ろに /j/ が挟まって instructor につながるため、「ザ インストラクター」ではなく「ディインストラクター」のように聞こえます。"
+    },
+    {
+     "span": "falls at",
+     "type": "linking",
+     "ipa": "/fɔlz‿æt/",
+     "noteJa": "falls の語尾の /z/ が次の at の母音につながって、「フォールズ アット」ではなく「フォールザット」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 32.788,
+   "endSec": 36.94,
+   "text": "At the end, we lay on our backs and relaxed for ten minutes.",
+   "translationJa": "最後に、あおむけになって 10 分間リラックスしました。",
+   "chunks": [
+    {
+     "text": "At the end,",
+     "startSec": 32.788,
+     "endSec": 33.288
+    },
+    {
+     "text": "we lay on our backs",
+     "startSec": 33.288,
+     "endSec": 34.468
+    },
+    {
+     "text": "and relaxed for ten minutes.",
+     "startSec": 34.468,
+     "endSec": 35.968
+    }
+   ],
+   "words": [
+    {
+     "text": "At",
+     "startSec": 32.788,
+     "endSec": 32.888
+    },
+    {
+     "text": "the",
+     "startSec": 32.888,
+     "endSec": 33.008
+    },
+    {
+     "text": "end,",
+     "startSec": 33.008,
+     "endSec": 33.288
+    },
+    {
+     "text": "we",
+     "startSec": 33.288,
+     "endSec": 33.608
+    },
+    {
+     "text": "lay",
+     "startSec": 33.608,
+     "endSec": 33.808
+    },
+    {
+     "text": "on",
+     "startSec": 33.808,
+     "endSec": 34.028
+    },
+    {
+     "text": "our",
+     "startSec": 34.028,
+     "endSec": 34.148
+    },
+    {
+     "text": "backs",
+     "startSec": 34.148,
+     "endSec": 34.468
+    },
+    {
+     "text": "and",
+     "startSec": 34.468,
+     "endSec": 34.708
+    },
+    {
+     "text": "relaxed",
+     "startSec": 34.708,
+     "endSec": 35.008
+    },
+    {
+     "text": "for",
+     "startSec": 35.008,
+     "endSec": 35.468
+    },
+    {
+     "text": "ten",
+     "startSec": 35.468,
+     "endSec": 35.708
+    },
+    {
+     "text": "minutes.",
+     "startSec": 35.708,
+     "endSec": 35.968
+    }
+   ],
+   "linking": [
+    {
+     "span": "the end,",
+     "type": "intrusion",
+     "ipa": "/ði‿j‿ɛnd/",
+     "noteJa": "母音の前の the は /ði/ になり、その後ろに /j/ が挟まって end につながるため、「ザ エンド」ではなく「ディイェンド」のように聞こえます。"
+    },
+    {
+     "span": "lay on",
+     "type": "intrusion",
+     "ipa": "/leɪ‿j‿ɑn/",
+     "noteJa": "lay の母音 /eɪ/ の後ろに /j/ が挟まって on につながり、「レイ オン」ではなく「レイヨン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 37.44,
+   "endSec": 41.898,
+   "text": "I almost fell asleep, so I tried hard to keep my eyes open.",
+   "translationJa": "眠ってしまいそうだったので、がんばって目を開けていました。",
+   "chunks": [
+    {
+     "text": "I almost fell asleep,",
+     "startSec": 37.44,
+     "endSec": 38.76
+    },
+    {
+     "text": "so I tried hard",
+     "startSec": 39.08,
+     "endSec": 39.86
+    },
+    {
+     "text": "to keep my eyes open.",
+     "startSec": 39.86,
+     "endSec": 41.06
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 37.44,
+     "endSec": 37.52
+    },
+    {
+     "text": "almost",
+     "startSec": 37.52,
+     "endSec": 37.8
+    },
+    {
+     "text": "fell",
+     "startSec": 37.8,
+     "endSec": 38.22
+    },
+    {
+     "text": "asleep,",
+     "startSec": 38.22,
+     "endSec": 38.76
+    },
+    {
+     "text": "so",
+     "startSec": 39.08,
+     "endSec": 39.2
+    },
+    {
+     "text": "I",
+     "startSec": 39.2,
+     "endSec": 39.34
+    },
+    {
+     "text": "tried",
+     "startSec": 39.34,
+     "endSec": 39.56
+    },
+    {
+     "text": "hard",
+     "startSec": 39.56,
+     "endSec": 39.86
+    },
+    {
+     "text": "to",
+     "startSec": 39.86,
+     "endSec": 40.08
+    },
+    {
+     "text": "keep",
+     "startSec": 40.08,
+     "endSec": 40.26
+    },
+    {
+     "text": "my",
+     "startSec": 40.26,
+     "endSec": 40.46
+    },
+    {
+     "text": "eyes",
+     "startSec": 40.46,
+     "endSec": 40.7
+    },
+    {
+     "text": "open.",
+     "startSec": 40.7,
+     "endSec": 41.06
+    }
+   ],
+   "linking": [
+    {
+     "span": "fell asleep,",
+     "type": "linking",
+     "ipa": "/fɛl‿əˈslip/",
+     "noteJa": "fell の語尾の /l/ が次の asleep の母音につながって、「フェル アスリープ」ではなく「フェラスリープ」のように一息で聞こえます。"
+    },
+    {
+     "span": "so I",
+     "type": "intrusion",
+     "ipa": "/soʊ‿w‿aɪ/",
+     "noteJa": "so の母音 /oʊ/ の後ろに /w/ が挟まって I につながり、「ソー アイ」ではなく「ソウワイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 42.398,
+   "endSec": 46.594,
+   "text": "Now we go every Saturday morning, and it's the best part of my week.",
+   "translationJa": "今では毎週土曜の朝に通っていて、1 週間でいちばん楽しみな時間です。",
+   "chunks": [
+    {
+     "text": "Now we go every Saturday morning,",
+     "startSec": 42.398,
+     "endSec": 44.038
+    },
+    {
+     "text": "and it's the best part of my week.",
+     "startSec": 44.338,
+     "endSec": 45.718
+    }
+   ],
+   "words": [
+    {
+     "text": "Now",
+     "startSec": 42.398,
+     "endSec": 42.598
+    },
+    {
+     "text": "we",
+     "startSec": 42.598,
+     "endSec": 42.778
+    },
+    {
+     "text": "go",
+     "startSec": 42.778,
+     "endSec": 42.938
+    },
+    {
+     "text": "every",
+     "startSec": 42.938,
+     "endSec": 43.218
+    },
+    {
+     "text": "Saturday",
+     "startSec": 43.218,
+     "endSec": 43.498
+    },
+    {
+     "text": "morning,",
+     "startSec": 43.498,
+     "endSec": 44.038
+    },
+    {
+     "text": "and",
+     "startSec": 44.338,
+     "endSec": 44.438
+    },
+    {
+     "text": "it's",
+     "startSec": 44.438,
+     "endSec": 44.618
+    },
+    {
+     "text": "the",
+     "startSec": 44.618,
+     "endSec": 44.698
+    },
+    {
+     "text": "best",
+     "startSec": 44.698,
+     "endSec": 44.918
+    },
+    {
+     "text": "part",
+     "startSec": 44.918,
+     "endSec": 45.218
+    },
+    {
+     "text": "of",
+     "startSec": 45.218,
+     "endSec": 45.338
+    },
+    {
+     "text": "my",
+     "startSec": 45.338,
+     "endSec": 45.478
+    },
+    {
+     "text": "week.",
+     "startSec": 45.478,
+     "endSec": 45.718
+    }
+   ],
+   "linking": [
+    {
+     "span": "go every",
+     "type": "intrusion",
+     "ipa": "/ɡoʊ‿w‿ˈɛvri/",
+     "noteJa": "go の母音 /oʊ/ の後ろに /w/ が挟まって every につながり、「ゴー エブリ」ではなく「ゴウウェヴリ」のように聞こえます。"
+    },
+    {
+     "span": "part of",
+     "type": "flapping",
+     "ipa": "/pɑrɾ‿əv/",
+     "noteJa": "part の語尾の /t/ が母音に挟まれて日本語の「ラ」行に近い音になり、「パート オブ」ではなく「パーラブ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 47.094,
+   "endSec": 51.292,
+   "text": "Yuki is good at the tree pose now, but I still fall over.",
+   "translationJa": "ユキは今では木のポーズが得意ですが、私はまだ転んでしまいます。",
+   "chunks": [
+    {
+     "text": "Yuki is good at the tree pose now,",
+     "startSec": 47.094,
+     "endSec": 48.914
+    },
+    {
+     "text": "but I still fall over.",
+     "startSec": 49.234,
+     "endSec": 50.394
+    }
+   ],
+   "words": [
+    {
+     "text": "Yuki",
+     "startSec": 47.094,
+     "endSec": 47.374
+    },
+    {
+     "text": "is",
+     "startSec": 47.374,
+     "endSec": 47.594
+    },
+    {
+     "text": "good",
+     "startSec": 47.594,
+     "endSec": 47.834
+    },
+    {
+     "text": "at",
+     "startSec": 47.834,
+     "endSec": 47.974
+    },
+    {
+     "text": "the",
+     "startSec": 47.974,
+     "endSec": 48.074
+    },
+    {
+     "text": "tree",
+     "startSec": 48.074,
+     "endSec": 48.274
+    },
+    {
+     "text": "pose",
+     "startSec": 48.274,
+     "endSec": 48.594
+    },
+    {
+     "text": "now,",
+     "startSec": 48.594,
+     "endSec": 48.914
+    },
+    {
+     "text": "but",
+     "startSec": 49.234,
+     "endSec": 49.334
+    },
+    {
+     "text": "I",
+     "startSec": 49.334,
+     "endSec": 49.454
+    },
+    {
+     "text": "still",
+     "startSec": 49.454,
+     "endSec": 49.734
+    },
+    {
+     "text": "fall",
+     "startSec": 49.734,
+     "endSec": 50.034
+    },
+    {
+     "text": "over.",
+     "startSec": 50.034,
+     "endSec": 50.394
+    }
+   ],
+   "linking": [
+    {
+     "span": "Yuki is",
+     "type": "intrusion",
+     "ipa": "/ˈjuki‿j‿ɪz/",
+     "noteJa": "Yuki の母音 /i/ の後ろに /j/ が挟まって is につながり、「ユーキー イズ」と区切らず、「ユーキーイズ」のように切れ目なく聞こえます。"
+    },
+    {
+     "span": "fall over.",
+     "type": "linking",
+     "ipa": "/fɔl‿ˈoʊvər/",
+     "noteJa": "fall の語尾の /l/ が次の over の母音につながって、「フォール オーバー」ではなく「フォーローヴァー」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 51.792,
+   "endSec": 57.162,
+   "text": "Maybe I'll be able to do it by the end of the year. Until then, I'll keep trying.",
+   "translationJa": "年末までには、私もできるようになるかもしれません。それまで、がんばって続けます。",
+   "chunks": [
+    {
+     "text": "Maybe I'll be able",
+     "startSec": 51.792,
+     "endSec": 52.592
+    },
+    {
+     "text": "to do it by the end of the year.",
+     "startSec": 52.592,
+     "endSec": 54.092
+    },
+    {
+     "text": "Until then, I'll keep trying.",
+     "startSec": 54.892,
+     "endSec": 56.592
+    }
+   ],
+   "words": [
+    {
+     "text": "Maybe",
+     "startSec": 51.792,
+     "endSec": 51.952
+    },
+    {
+     "text": "I'll",
+     "startSec": 51.952,
+     "endSec": 52.292
+    },
+    {
+     "text": "be",
+     "startSec": 52.292,
+     "endSec": 52.412
+    },
+    {
+     "text": "able",
+     "startSec": 52.412,
+     "endSec": 52.592
+    },
+    {
+     "text": "to",
+     "startSec": 52.592,
+     "endSec": 52.792
+    },
+    {
+     "text": "do",
+     "startSec": 52.792,
+     "endSec": 52.972
+    },
+    {
+     "text": "it",
+     "startSec": 52.972,
+     "endSec": 53.112
+    },
+    {
+     "text": "by",
+     "startSec": 53.112,
+     "endSec": 53.292
+    },
+    {
+     "text": "the",
+     "startSec": 53.292,
+     "endSec": 53.432
+    },
+    {
+     "text": "end",
+     "startSec": 53.432,
+     "endSec": 53.612
+    },
+    {
+     "text": "of",
+     "startSec": 53.612,
+     "endSec": 53.732
+    },
+    {
+     "text": "the",
+     "startSec": 53.732,
+     "endSec": 53.852
+    },
+    {
+     "text": "year.",
+     "startSec": 53.852,
+     "endSec": 54.092
+    },
+    {
+     "text": "Until",
+     "startSec": 54.892,
+     "endSec": 55.252
+    },
+    {
+     "text": "then,",
+     "startSec": 55.252,
+     "endSec": 55.612
+    },
+    {
+     "text": "I'll",
+     "startSec": 55.892,
+     "endSec": 56.012
+    },
+    {
+     "text": "keep",
+     "startSec": 56.012,
+     "endSec": 56.212
+    },
+    {
+     "text": "trying.",
+     "startSec": 56.212,
+     "endSec": 56.592
+    }
+   ],
+   "linking": [
+    {
+     "span": "Maybe I'll",
+     "type": "intrusion",
+     "ipa": "/ˈmeɪbi‿j‿aɪl/",
+     "noteJa": "Maybe の母音 /i/ の後ろに /j/ が挟まって I'll につながり、「メイビー アイル」ではなく「メイビーヤイル」のように聞こえます。"
+    },
+    {
+     "span": "do it",
+     "type": "intrusion",
+     "ipa": "/du‿w‿ɪt/",
+     "noteJa": "do の母音 /u/ の後ろに /w/ が挟まって it につながり、「ドゥー イット」ではなく「ドゥーウィット」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

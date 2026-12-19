@@ -1,0 +1,1195 @@
+{
+ "id": "at-the-city-hall",
+ "title": "At the City Hall",
+ "titleJa": "市役所で転入の手続きをする",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "city-hall",
+ "audio": "audio.m4a",
+ "durationSec": 49.861,
+ "speakerNames": {
+  "female": "Emma",
+  "male": "Daniel"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-19T07:53:04Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "female",
+   "startSec": 0.0,
+   "endSec": 3.289,
+   "text": "Good morning. Did you come to register your new address?",
+   "translationJa": "おはようございます。新しい住所の届け出にいらっしゃいましたか?",
+   "chunks": [
+    {
+     "text": "Good morning.",
+     "startSec": 0.0,
+     "endSec": 0.54
+    },
+    {
+     "text": "Did you come",
+     "startSec": 0.94,
+     "endSec": 1.38
+    },
+    {
+     "text": "to register your new address?",
+     "startSec": 1.38,
+     "endSec": 2.56
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 0.0,
+     "endSec": 0.16
+    },
+    {
+     "text": "morning.",
+     "startSec": 0.16,
+     "endSec": 0.54
+    },
+    {
+     "text": "Did",
+     "startSec": 0.94,
+     "endSec": 1.06
+    },
+    {
+     "text": "you",
+     "startSec": 1.06,
+     "endSec": 1.2
+    },
+    {
+     "text": "come",
+     "startSec": 1.2,
+     "endSec": 1.38
+    },
+    {
+     "text": "to",
+     "startSec": 1.38,
+     "endSec": 1.52
+    },
+    {
+     "text": "register",
+     "startSec": 1.52,
+     "endSec": 1.76
+    },
+    {
+     "text": "your",
+     "startSec": 1.76,
+     "endSec": 2.1
+    },
+    {
+     "text": "new",
+     "startSec": 2.1,
+     "endSec": 2.26
+    },
+    {
+     "text": "address?",
+     "startSec": 2.26,
+     "endSec": 2.56
+    }
+   ],
+   "linking": [
+    {
+     "span": "Good morning.",
+     "type": "assimilation",
+     "ipa": "/ɡʊb ˈmɔrnɪŋ/",
+     "noteJa": "Good の語尾の /d/ が次の両唇音の影響で唇を閉じる /b/ に近づき、破裂せずに次へ移るため、「グッドモーニング」ではなく「グッモーニング」のように聞こえます。"
+    },
+    {
+     "span": "Did you",
+     "type": "palatalization",
+     "ipa": "/ˈdɪdʒu/",
+     "noteJa": "Did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジュー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "male",
+   "startSec": 3.789,
+   "endSec": 7.588,
+   "text": "Yes, I moved here last week. I need your help with the forms.",
+   "translationJa": "はい、先週ここに引っ越してきました。書類の書き方を教えてください。",
+   "chunks": [
+    {
+     "text": "Yes, I moved here last week.",
+     "startSec": 3.789,
+     "endSec": 5.309
+    },
+    {
+     "text": "I need your help",
+     "startSec": 5.749,
+     "endSec": 6.329
+    },
+    {
+     "text": "with the forms.",
+     "startSec": 6.329,
+     "endSec": 6.929
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 3.789,
+     "endSec": 3.989
+    },
+    {
+     "text": "I",
+     "startSec": 4.289,
+     "endSec": 4.409
+    },
+    {
+     "text": "moved",
+     "startSec": 4.409,
+     "endSec": 4.589
+    },
+    {
+     "text": "here",
+     "startSec": 4.589,
+     "endSec": 4.789
+    },
+    {
+     "text": "last",
+     "startSec": 4.789,
+     "endSec": 5.009
+    },
+    {
+     "text": "week.",
+     "startSec": 5.009,
+     "endSec": 5.309
+    },
+    {
+     "text": "I",
+     "startSec": 5.749,
+     "endSec": 5.849
+    },
+    {
+     "text": "need",
+     "startSec": 5.849,
+     "endSec": 5.989
+    },
+    {
+     "text": "your",
+     "startSec": 5.989,
+     "endSec": 6.149
+    },
+    {
+     "text": "help",
+     "startSec": 6.149,
+     "endSec": 6.329
+    },
+    {
+     "text": "with",
+     "startSec": 6.329,
+     "endSec": 6.509
+    },
+    {
+     "text": "the",
+     "startSec": 6.509,
+     "endSec": 6.629
+    },
+    {
+     "text": "forms.",
+     "startSec": 6.629,
+     "endSec": 6.929
+    }
+   ],
+   "linking": [
+    {
+     "span": "last week.",
+     "type": "elision",
+     "ipa": "/læs wiːk/",
+     "noteJa": "last の語尾の /t/ が次の子音 /w/ の前で落ちて、「ラスト ウィーク」ではなく「ラス ウィーク」のように聞こえます。"
+    },
+    {
+     "span": "need your",
+     "type": "palatalization",
+     "ipa": "/ˈnidʒər/",
+     "noteJa": "need の語尾の /d/ が次の your の /j/ と混ざって /dʒ/ になり、「ニード ユア」ではなく「ニージャー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "startSec": 8.088,
+   "endSec": 11.953,
+   "text": "Of course. Could you show me your passport or driver's license?",
+   "translationJa": "かしこまりました。パスポートか運転免許証を見せていただけますか?",
+   "chunks": [
+    {
+     "text": "Of course.",
+     "startSec": 8.088,
+     "endSec": 8.468
+    },
+    {
+     "text": "Could you show me",
+     "startSec": 9.008,
+     "endSec": 9.688
+    },
+    {
+     "text": "your passport or driver's license?",
+     "startSec": 9.688,
+     "endSec": 11.228
+    }
+   ],
+   "words": [
+    {
+     "text": "Of",
+     "startSec": 8.088,
+     "endSec": 8.228
+    },
+    {
+     "text": "course.",
+     "startSec": 8.228,
+     "endSec": 8.468
+    },
+    {
+     "text": "Could",
+     "startSec": 9.008,
+     "endSec": 9.228
+    },
+    {
+     "text": "you",
+     "startSec": 9.228,
+     "endSec": 9.348
+    },
+    {
+     "text": "show",
+     "startSec": 9.348,
+     "endSec": 9.588
+    },
+    {
+     "text": "me",
+     "startSec": 9.588,
+     "endSec": 9.688
+    },
+    {
+     "text": "your",
+     "startSec": 9.688,
+     "endSec": 9.808
+    },
+    {
+     "text": "passport",
+     "startSec": 9.808,
+     "endSec": 10.208
+    },
+    {
+     "text": "or",
+     "startSec": 10.208,
+     "endSec": 10.488
+    },
+    {
+     "text": "driver's",
+     "startSec": 10.488,
+     "endSec": 10.948
+    },
+    {
+     "text": "license?",
+     "startSec": 10.948,
+     "endSec": 11.228
+    }
+   ],
+   "linking": [
+    {
+     "span": "Could you",
+     "type": "palatalization",
+     "ipa": "/ˈkʊdʒu/",
+     "noteJa": "Could の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「クッド ユー」ではなく「クッジュー」のように聞こえます。"
+    },
+    {
+     "span": "passport or",
+     "type": "flapping",
+     "ipa": "/ˈpæspɔrɾ‿ɔr/",
+     "noteJa": "passport の語尾の /t/ が母音に挟まれて日本語の「ラ」行に近い音になり、「パスポート オア」ではなく「パスポーロア」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "startSec": 12.453,
+   "endSec": 16.062,
+   "text": "Here's my passport. I got it last year, so it's still new.",
+   "translationJa": "パスポートです。去年取ったので、まだ新しいです。",
+   "chunks": [
+    {
+     "text": "Here's my passport.",
+     "startSec": 12.453,
+     "endSec": 13.233
+    },
+    {
+     "text": "I got it last year,",
+     "startSec": 13.673,
+     "endSec": 14.573
+    },
+    {
+     "text": "so it's still new.",
+     "startSec": 14.793,
+     "endSec": 15.533
+    }
+   ],
+   "words": [
+    {
+     "text": "Here's",
+     "startSec": 12.453,
+     "endSec": 12.653
+    },
+    {
+     "text": "my",
+     "startSec": 12.653,
+     "endSec": 12.773
+    },
+    {
+     "text": "passport.",
+     "startSec": 12.773,
+     "endSec": 13.233
+    },
+    {
+     "text": "I",
+     "startSec": 13.673,
+     "endSec": 13.773
+    },
+    {
+     "text": "got",
+     "startSec": 13.773,
+     "endSec": 13.913
+    },
+    {
+     "text": "it",
+     "startSec": 13.913,
+     "endSec": 14.053
+    },
+    {
+     "text": "last",
+     "startSec": 14.053,
+     "endSec": 14.213
+    },
+    {
+     "text": "year,",
+     "startSec": 14.213,
+     "endSec": 14.573
+    },
+    {
+     "text": "so",
+     "startSec": 14.793,
+     "endSec": 14.893
+    },
+    {
+     "text": "it's",
+     "startSec": 14.893,
+     "endSec": 15.113
+    },
+    {
+     "text": "still",
+     "startSec": 15.113,
+     "endSec": 15.273
+    },
+    {
+     "text": "new.",
+     "startSec": 15.273,
+     "endSec": 15.533
+    }
+   ],
+   "linking": [
+    {
+     "span": "got it",
+     "type": "flapping",
+     "ipa": "/ɡɑɾ‿ɪt/",
+     "noteJa": "got の語尾の /t/ が母音に挟まれて日本語の「ラ」行に近い音になり、「ガット イット」ではなく「ガリット」のように聞こえます。"
+    },
+    {
+     "span": "last year,",
+     "type": "palatalization",
+     "ipa": "/læʃ jɪr/",
+     "noteJa": "last の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ラスト イヤー」ではなく「ラッシュ イヤー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "startSec": 16.562,
+   "endSec": 20.24,
+   "text": "Thank you. Please write your name and new address on this form.",
+   "translationJa": "ありがとうございます。この用紙にお名前と新しいご住所を書いてください。",
+   "chunks": [
+    {
+     "text": "Thank you.",
+     "startSec": 16.562,
+     "endSec": 17.022
+    },
+    {
+     "text": "Please write your name",
+     "startSec": 17.302,
+     "endSec": 18.202
+    },
+    {
+     "text": "and new address on this form.",
+     "startSec": 18.202,
+     "endSec": 19.702
+    }
+   ],
+   "words": [
+    {
+     "text": "Thank",
+     "startSec": 16.562,
+     "endSec": 16.742
+    },
+    {
+     "text": "you.",
+     "startSec": 16.742,
+     "endSec": 17.022
+    },
+    {
+     "text": "Please",
+     "startSec": 17.302,
+     "endSec": 17.562
+    },
+    {
+     "text": "write",
+     "startSec": 17.562,
+     "endSec": 17.782
+    },
+    {
+     "text": "your",
+     "startSec": 17.782,
+     "endSec": 17.962
+    },
+    {
+     "text": "name",
+     "startSec": 17.962,
+     "endSec": 18.202
+    },
+    {
+     "text": "and",
+     "startSec": 18.202,
+     "endSec": 18.422
+    },
+    {
+     "text": "new",
+     "startSec": 18.422,
+     "endSec": 18.602
+    },
+    {
+     "text": "address",
+     "startSec": 18.602,
+     "endSec": 18.902
+    },
+    {
+     "text": "on",
+     "startSec": 18.902,
+     "endSec": 19.222
+    },
+    {
+     "text": "this",
+     "startSec": 19.222,
+     "endSec": 19.362
+    },
+    {
+     "text": "form.",
+     "startSec": 19.362,
+     "endSec": 19.702
+    }
+   ],
+   "linking": [
+    {
+     "span": "write your",
+     "type": "palatalization",
+     "ipa": "/ˈraɪtʃər/",
+     "noteJa": "write の語尾の /t/ が次の your の /j/ と混ざって /tʃ/ になり、「ライト ユア」ではなく「ライチャー」のように聞こえます。"
+    },
+    {
+     "span": "name and",
+     "type": "linking",
+     "ipa": "/neɪm‿ənd/",
+     "noteJa": "name の語尾の /m/ が次の and の母音につながって、「ネーム アンド」ではなく「ネイマンド」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "startSec": 20.74,
+   "endSec": 24.011,
+   "text": "OK. Should I also write my old address in Osaka?",
+   "translationJa": "わかりました。大阪の前の住所も書いたほうがいいですか?",
+   "chunks": [
+    {
+     "text": "OK.",
+     "startSec": 20.74,
+     "endSec": 20.98
+    },
+    {
+     "text": "Should I also write",
+     "startSec": 21.4,
+     "endSec": 22.12
+    },
+    {
+     "text": "my old address in Osaka?",
+     "startSec": 22.12,
+     "endSec": 23.38
+    }
+   ],
+   "words": [
+    {
+     "text": "OK.",
+     "startSec": 20.74,
+     "endSec": 20.98
+    },
+    {
+     "text": "Should",
+     "startSec": 21.4,
+     "endSec": 21.54
+    },
+    {
+     "text": "I",
+     "startSec": 21.54,
+     "endSec": 21.66
+    },
+    {
+     "text": "also",
+     "startSec": 21.66,
+     "endSec": 21.9
+    },
+    {
+     "text": "write",
+     "startSec": 21.9,
+     "endSec": 22.12
+    },
+    {
+     "text": "my",
+     "startSec": 22.12,
+     "endSec": 22.28
+    },
+    {
+     "text": "old",
+     "startSec": 22.28,
+     "endSec": 22.46
+    },
+    {
+     "text": "address",
+     "startSec": 22.46,
+     "endSec": 22.84
+    },
+    {
+     "text": "in",
+     "startSec": 22.84,
+     "endSec": 23.08
+    },
+    {
+     "text": "Osaka?",
+     "startSec": 23.08,
+     "endSec": 23.38
+    }
+   ],
+   "linking": [
+    {
+     "span": "Should I",
+     "type": "flapping",
+     "ipa": "/ʃʊɾ‿aɪ/",
+     "noteJa": "Should の語尾の /d/ が次の I の母音との間で日本語の「ラ」に近い弾音になり、「シュッド アイ」ではなく「シュライ」のように聞こえます。"
+    },
+    {
+     "span": "old address",
+     "type": "linking",
+     "ipa": "/oʊld‿əˈdrɛs/",
+     "noteJa": "old の語尾の /d/ が次の address の母音につながって、「オールド アドレス」ではなく「オウルダドレス」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "startSec": 24.511,
+   "endSec": 27.956,
+   "text": "Yes, please. And did your family move here with you?",
+   "translationJa": "はい、お願いします。ご家族も一緒に引っ越してこられましたか?",
+   "chunks": [
+    {
+     "text": "Yes, please.",
+     "startSec": 24.511,
+     "endSec": 25.411
+    },
+    {
+     "text": "And did your family",
+     "startSec": 25.871,
+     "endSec": 26.591
+    },
+    {
+     "text": "move here with you?",
+     "startSec": 26.591,
+     "endSec": 27.471
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 24.511,
+     "endSec": 24.751
+    },
+    {
+     "text": "please.",
+     "startSec": 25.111,
+     "endSec": 25.411
+    },
+    {
+     "text": "And",
+     "startSec": 25.871,
+     "endSec": 26.071
+    },
+    {
+     "text": "did",
+     "startSec": 26.071,
+     "endSec": 26.211
+    },
+    {
+     "text": "your",
+     "startSec": 26.211,
+     "endSec": 26.351
+    },
+    {
+     "text": "family",
+     "startSec": 26.351,
+     "endSec": 26.591
+    },
+    {
+     "text": "move",
+     "startSec": 26.591,
+     "endSec": 26.971
+    },
+    {
+     "text": "here",
+     "startSec": 26.971,
+     "endSec": 27.111
+    },
+    {
+     "text": "with",
+     "startSec": 27.111,
+     "endSec": 27.311
+    },
+    {
+     "text": "you?",
+     "startSec": 27.311,
+     "endSec": 27.471
+    }
+   ],
+   "linking": [
+    {
+     "span": "did your",
+     "type": "palatalization",
+     "ipa": "/ˈdɪdʒər/",
+     "noteJa": "did の語尾の /d/ が次の your の /j/ と混ざって /dʒ/ になり、「ディッド ユア」ではなく「ディジャー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "startSec": 28.456,
+   "endSec": 32.416,
+   "text": "My wife and son came with me. Can I put their names on the same form?",
+   "translationJa": "妻と息子も一緒です。2 人の名前も同じ用紙に書けますか?",
+   "chunks": [
+    {
+     "text": "My wife and son came with me.",
+     "startSec": 28.456,
+     "endSec": 29.896
+    },
+    {
+     "text": "Can I put their names",
+     "startSec": 29.896,
+     "endSec": 31.076
+    },
+    {
+     "text": "on the same form?",
+     "startSec": 31.076,
+     "endSec": 31.876
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 28.456,
+     "endSec": 28.556
+    },
+    {
+     "text": "wife",
+     "startSec": 28.556,
+     "endSec": 28.796
+    },
+    {
+     "text": "and",
+     "startSec": 28.796,
+     "endSec": 28.976
+    },
+    {
+     "text": "son",
+     "startSec": 28.976,
+     "endSec": 29.196
+    },
+    {
+     "text": "came",
+     "startSec": 29.196,
+     "endSec": 29.476
+    },
+    {
+     "text": "with",
+     "startSec": 29.476,
+     "endSec": 29.696
+    },
+    {
+     "text": "me.",
+     "startSec": 29.696,
+     "endSec": 29.896
+    },
+    {
+     "text": "Can",
+     "startSec": 29.896,
+     "endSec": 30.456
+    },
+    {
+     "text": "I",
+     "startSec": 30.456,
+     "endSec": 30.576
+    },
+    {
+     "text": "put",
+     "startSec": 30.576,
+     "endSec": 30.716
+    },
+    {
+     "text": "their",
+     "startSec": 30.716,
+     "endSec": 30.876
+    },
+    {
+     "text": "names",
+     "startSec": 30.876,
+     "endSec": 31.076
+    },
+    {
+     "text": "on",
+     "startSec": 31.076,
+     "endSec": 31.316
+    },
+    {
+     "text": "the",
+     "startSec": 31.316,
+     "endSec": 31.436
+    },
+    {
+     "text": "same",
+     "startSec": 31.436,
+     "endSec": 31.616
+    },
+    {
+     "text": "form?",
+     "startSec": 31.616,
+     "endSec": 31.876
+    }
+   ],
+   "linking": [
+    {
+     "span": "wife and",
+     "type": "linking",
+     "ipa": "/waɪf‿ənd/",
+     "noteJa": "wife の語尾の /f/ が次の and の母音につながって、「ワイフ アンド」ではなく「ワイファンド」のように一息で聞こえます。"
+    },
+    {
+     "span": "Can I",
+     "type": "linking",
+     "ipa": "/kən‿aɪ/",
+     "noteJa": "Can の語尾の /n/ が次の I の母音につながって、「キャン アイ」ではなく「キャナイ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "startSec": 32.916,
+   "endSec": 37.424,
+   "text": "Yes, you can. I'll get your documents ready in about ten minutes.",
+   "translationJa": "はい、書けます。書類は 10 分ほどでご用意します。",
+   "chunks": [
+    {
+     "text": "Yes, you can.",
+     "startSec": 32.916,
+     "endSec": 34.056
+    },
+    {
+     "text": "I'll get your documents ready",
+     "startSec": 34.496,
+     "endSec": 35.696
+    },
+    {
+     "text": "in about ten minutes.",
+     "startSec": 35.696,
+     "endSec": 36.736
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 32.916,
+     "endSec": 33.136
+    },
+    {
+     "text": "you",
+     "startSec": 33.536,
+     "endSec": 33.736
+    },
+    {
+     "text": "can.",
+     "startSec": 33.736,
+     "endSec": 34.056
+    },
+    {
+     "text": "I'll",
+     "startSec": 34.496,
+     "endSec": 34.636
+    },
+    {
+     "text": "get",
+     "startSec": 34.636,
+     "endSec": 34.776
+    },
+    {
+     "text": "your",
+     "startSec": 34.776,
+     "endSec": 34.916
+    },
+    {
+     "text": "documents",
+     "startSec": 34.916,
+     "endSec": 35.256
+    },
+    {
+     "text": "ready",
+     "startSec": 35.256,
+     "endSec": 35.696
+    },
+    {
+     "text": "in",
+     "startSec": 35.696,
+     "endSec": 35.916
+    },
+    {
+     "text": "about",
+     "startSec": 35.916,
+     "endSec": 36.116
+    },
+    {
+     "text": "ten",
+     "startSec": 36.116,
+     "endSec": 36.456
+    },
+    {
+     "text": "minutes.",
+     "startSec": 36.456,
+     "endSec": 36.736
+    }
+   ],
+   "linking": [
+    {
+     "span": "get your",
+     "type": "palatalization",
+     "ipa": "/ˈɡɛtʃər/",
+     "noteJa": "get の語尾の /t/ が次の your の /j/ と混ざって /tʃ/ になり、「ゲット ユア」ではなく「ゲッチャー」のように聞こえます。"
+    },
+    {
+     "span": "about ten",
+     "type": "elision",
+     "ipa": "/əˈbaʊ tɛn/",
+     "noteJa": "about の語尾の /t/ が次の子音 /t/ の前で落ちて、「アバウト テン」ではなく「アバウ テン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "startSec": 37.924,
+   "endSec": 41.165,
+   "text": "Great. While I wait, could you tell me about garbage day?",
+   "translationJa": "よかった。待っている間に、ごみの日について教えてもらえますか?",
+   "chunks": [
+    {
+     "text": "Great.",
+     "startSec": 37.924,
+     "endSec": 38.164
+    },
+    {
+     "text": "While I wait,",
+     "startSec": 38.524,
+     "endSec": 39.024
+    },
+    {
+     "text": "could you tell me about garbage day?",
+     "startSec": 39.024,
+     "endSec": 40.664
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 37.924,
+     "endSec": 38.164
+    },
+    {
+     "text": "While",
+     "startSec": 38.524,
+     "endSec": 38.664
+    },
+    {
+     "text": "I",
+     "startSec": 38.664,
+     "endSec": 38.824
+    },
+    {
+     "text": "wait,",
+     "startSec": 38.824,
+     "endSec": 39.024
+    },
+    {
+     "text": "could",
+     "startSec": 39.024,
+     "endSec": 39.444
+    },
+    {
+     "text": "you",
+     "startSec": 39.444,
+     "endSec": 39.544
+    },
+    {
+     "text": "tell",
+     "startSec": 39.544,
+     "endSec": 39.724
+    },
+    {
+     "text": "me",
+     "startSec": 39.724,
+     "endSec": 39.844
+    },
+    {
+     "text": "about",
+     "startSec": 39.844,
+     "endSec": 40.024
+    },
+    {
+     "text": "garbage",
+     "startSec": 40.024,
+     "endSec": 40.284
+    },
+    {
+     "text": "day?",
+     "startSec": 40.284,
+     "endSec": 40.664
+    }
+   ],
+   "linking": [
+    {
+     "span": "While I",
+     "type": "linking",
+     "ipa": "/waɪl‿aɪ/",
+     "noteJa": "While の語尾の /l/ が次の I の母音につながって、「ワイル アイ」ではなく「ワイライ」のように一息で聞こえます。"
+    },
+    {
+     "span": "could you",
+     "type": "palatalization",
+     "ipa": "/ˈkʊdʒu/",
+     "noteJa": "could の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「クッド ユー」ではなく「クッジュー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "startSec": 41.665,
+   "endSec": 46.737,
+   "text": "Sure. Here's your guide. Burnable garbage goes out on Tuesdays and Fridays.",
+   "translationJa": "はい。こちらが案内です。燃えるごみは火曜と金曜に出します。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 41.665,
+     "endSec": 41.945
+    },
+    {
+     "text": "Here's your guide.",
+     "startSec": 42.285,
+     "endSec": 43.125
+    },
+    {
+     "text": "Burnable garbage goes out",
+     "startSec": 43.445,
+     "endSec": 44.785
+    },
+    {
+     "text": "on Tuesdays and Fridays.",
+     "startSec": 44.785,
+     "endSec": 45.905
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 41.665,
+     "endSec": 41.945
+    },
+    {
+     "text": "Here's",
+     "startSec": 42.285,
+     "endSec": 42.645
+    },
+    {
+     "text": "your",
+     "startSec": 42.645,
+     "endSec": 42.745
+    },
+    {
+     "text": "guide.",
+     "startSec": 42.745,
+     "endSec": 43.125
+    },
+    {
+     "text": "Burnable",
+     "startSec": 43.445,
+     "endSec": 43.805
+    },
+    {
+     "text": "garbage",
+     "startSec": 43.805,
+     "endSec": 44.285
+    },
+    {
+     "text": "goes",
+     "startSec": 44.285,
+     "endSec": 44.525
+    },
+    {
+     "text": "out",
+     "startSec": 44.525,
+     "endSec": 44.785
+    },
+    {
+     "text": "on",
+     "startSec": 44.785,
+     "endSec": 44.925
+    },
+    {
+     "text": "Tuesdays",
+     "startSec": 44.925,
+     "endSec": 45.405
+    },
+    {
+     "text": "and",
+     "startSec": 45.405,
+     "endSec": 45.645
+    },
+    {
+     "text": "Fridays.",
+     "startSec": 45.645,
+     "endSec": 45.905
+    }
+   ],
+   "linking": [
+    {
+     "span": "Here's your",
+     "type": "palatalization",
+     "ipa": "/ˈhɪrʒər/",
+     "noteJa": "Here's の語尾の /z/ が次の your の /j/ と混ざって /ʒ/ になり、「ヒアズ ユア」ではなく「ヒアジャー」のように聞こえます。"
+    },
+    {
+     "span": "out on",
+     "type": "flapping",
+     "ipa": "/aʊɾ‿ɑn/",
+     "noteJa": "out の語尾の /t/ が母音に挟まれて日本語の「ラ」行に近い音になり、「アウト オン」ではなく「アウロン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "male",
+   "startSec": 47.237,
+   "endSec": 49.861,
+   "text": "Thanks. I'm glad you made it so easy.",
+   "translationJa": "ありがとうございます。簡単に済ませてもらえて助かりました。",
+   "chunks": [
+    {
+     "text": "Thanks.",
+     "startSec": 47.237,
+     "endSec": 47.437
+    },
+    {
+     "text": "I'm glad you made it so easy.",
+     "startSec": 47.857,
+     "endSec": 49.297
+    }
+   ],
+   "words": [
+    {
+     "text": "Thanks.",
+     "startSec": 47.237,
+     "endSec": 47.437
+    },
+    {
+     "text": "I'm",
+     "startSec": 47.857,
+     "endSec": 48.017
+    },
+    {
+     "text": "glad",
+     "startSec": 48.017,
+     "endSec": 48.237
+    },
+    {
+     "text": "you",
+     "startSec": 48.237,
+     "endSec": 48.417
+    },
+    {
+     "text": "made",
+     "startSec": 48.417,
+     "endSec": 48.577
+    },
+    {
+     "text": "it",
+     "startSec": 48.577,
+     "endSec": 48.737
+    },
+    {
+     "text": "so",
+     "startSec": 48.737,
+     "endSec": 48.937
+    },
+    {
+     "text": "easy.",
+     "startSec": 48.937,
+     "endSec": 49.297
+    }
+   ],
+   "linking": [
+    {
+     "span": "glad you",
+     "type": "palatalization",
+     "ipa": "/ˈɡlædʒu/",
+     "noteJa": "glad の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「グラッド ユー」ではなく「グラジュー」のように聞こえます。"
+    },
+    {
+     "span": "made it",
+     "type": "flapping",
+     "ipa": "/meɪɾ‿ɪt/",
+     "noteJa": "made の語尾の /d/ が次の it の母音との間で日本語の「ラ」に近い弾音になり、「メイド イット」ではなく「メイリット」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

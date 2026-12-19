@@ -1,0 +1,310 @@
+{
+  "id": "at-the-tea-shop",
+  "title": "At the Tea Shop",
+  "titleJa": "お茶の専門店で贈り物を選ぶ",
+  "type": "conversation",
+  "level": "intermediate",
+  "category": "tea-shop",
+  "speakerNames": {
+    "female": "Nina",
+    "male": "Sam"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "male",
+      "text": "Hi there. Are you looking for a tea to enjoy at home?",
+      "chunks": [
+        "Hi there.",
+        "Are you looking for a tea",
+        "to enjoy at home?"
+      ],
+      "translationJa": "いらっしゃいませ。ご自宅で楽しむお茶をお探しですか?",
+      "linking": [
+        {
+          "span": "for a",
+          "type": "linking",
+          "ipa": "/fər‿ə/",
+          "noteJa": "for の語尾の /r/ が次の a につながって、「フォー ア」ではなく「フォラ」のように一息で聞こえます。"
+        },
+        {
+          "span": "to enjoy",
+          "type": "intrusion",
+          "ipa": "/tu‿w‿ɪnˈdʒɔɪ/",
+          "noteJa": "to の母音 /u/ の後ろに /w/ が挟まって enjoy につながり、「トゥー エンジョイ」ではなく「トゥーウィンジョイ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "female",
+      "text": "Actually, I'm buying a gift for my boss. She always drinks tea at her desk.",
+      "chunks": [
+        "Actually, I'm buying a gift for my boss.",
+        "She always drinks tea at her desk."
+      ],
+      "translationJa": "実は、上司への贈り物を買いに来たんです。いつも机でお茶を飲んでいるので。",
+      "linking": [
+        {
+          "span": "buying a",
+          "type": "linking",
+          "ipa": "/ˈbaɪɪŋ‿ə/",
+          "noteJa": "buying の語尾の /ŋ/ が次の a につながって、「バイイング ア」ではなく「バイインガ」のように一息で聞こえます。"
+        },
+        {
+          "span": "She always",
+          "type": "intrusion",
+          "ipa": "/ʃi‿j‿ˈɔlweɪz/",
+          "noteJa": "She の母音 /i/ の後ろに /j/ が挟まって always につながり、「シー オールウェイズ」ではなく「シーヨールウェイズ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "male",
+      "text": "How about this green tea from Shizuoka? It's one of our most popular.",
+      "chunks": [
+        "How about this green tea from Shizuoka?",
+        "It's one of our most popular."
+      ],
+      "translationJa": "こちらの静岡の緑茶はいかがですか? いちばん人気の 1 つです。",
+      "linking": [
+        {
+          "span": "How about",
+          "type": "intrusion",
+          "ipa": "/haʊ‿w‿əˈbaʊt/",
+          "noteJa": "How の母音 /aʊ/ の後ろに /w/ が挟まって about につながり、「ハウ アバウト」ではなく「ハウワバウト」のように聞こえます。"
+        },
+        {
+          "span": "one of",
+          "type": "linking",
+          "ipa": "/wʌn‿əv/",
+          "noteJa": "one の語尾の /n/ が次の of の母音につながって、「ワン オブ」ではなく「ワノブ」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "female",
+      "text": "It smells lovely. Is it very bitter, though? I don't know if she likes that.",
+      "chunks": [
+        "It smells lovely.",
+        "Is it very bitter, though?",
+        "I don't know if she likes that."
+      ],
+      "translationJa": "いい香りですね。でも、すごく苦いですか? 彼女が苦いのを好きかどうか分からなくて。",
+      "linking": [
+        {
+          "span": "Is it",
+          "type": "linking",
+          "ipa": "/ɪz‿ɪt/",
+          "noteJa": "Is の語尾の /z/ が次の it の母音につながって、「イズ イット」ではなく「イズィット」のように一息で聞こえます。"
+        },
+        {
+          "span": "know if",
+          "type": "intrusion",
+          "ipa": "/noʊ‿w‿ɪf/",
+          "noteJa": "know の母音 /oʊ/ の後ろに /w/ が挟まって if につながり、「ノウ イフ」ではなく「ノウウィフ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "male",
+      "text": "Not really. If you brew it slowly at a lower temperature, it tastes quite sweet.",
+      "chunks": [
+        "Not really.",
+        "If you brew it slowly at a lower temperature,",
+        "it tastes quite sweet."
+      ],
+      "translationJa": "それほどでもありません。低めの温度でゆっくり淹れると、かなり甘く感じますよ。",
+      "linking": [
+        {
+          "span": "brew it",
+          "type": "intrusion",
+          "ipa": "/bru‿w‿ɪt/",
+          "noteJa": "brew の母音 /u/ の後ろに /w/ が挟まって it につながり、「ブルー イット」ではなく「ブルーウィット」のように聞こえます。"
+        },
+        {
+          "span": "slowly at",
+          "type": "intrusion",
+          "ipa": "/ˈsloʊli‿j‿æt/",
+          "noteJa": "slowly の母音 /i/ の後ろに /j/ が挟まって at につながり、「スローリー アット」ではなく「スロウリーヤット」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "female",
+      "text": "That sounds nice. Do you also have a tea that's good in the evening?",
+      "chunks": [
+        "That sounds nice.",
+        "Do you also have a tea",
+        "that's good in the evening?"
+      ],
+      "translationJa": "いいですね。夜に飲んでもいいお茶もありますか?",
+      "linking": [
+        {
+          "span": "you also",
+          "type": "intrusion",
+          "ipa": "/ju‿w‿ˈɔlsoʊ/",
+          "noteJa": "you の母音 /u/ の後ろに /w/ が挟まって also につながり、「ユー オールソー」ではなく「ユーウォールソウ」のように聞こえます。"
+        },
+        {
+          "span": "the evening?",
+          "type": "intrusion",
+          "ipa": "/ði‿j‿ˈivnɪŋ/",
+          "noteJa": "母音の前の the は /ði/ になり、その後ろに /j/ が挟まって evening につながるため、「ザ イブニング」ではなく「ディイーヴニング」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "male",
+      "text": "Yes. This roasted tea is low in caffeine, so it's easy on the stomach.",
+      "chunks": [
+        "Yes.",
+        "This roasted tea is low in caffeine,",
+        "so it's easy on the stomach."
+      ],
+      "translationJa": "はい。こちらのほうじ茶はカフェインが少ないので、胃にもやさしいです。",
+      "linking": [
+        {
+          "span": "tea is",
+          "type": "intrusion",
+          "ipa": "/ti‿j‿ɪz/",
+          "noteJa": "tea の母音 /i/ の後ろに /j/ が挟まって is につながり、「ティー イズ」と区切らず、「ティーイズ」のように切れ目なく聞こえます。"
+        },
+        {
+          "span": "so it's",
+          "type": "intrusion",
+          "ipa": "/soʊ‿w‿ɪts/",
+          "noteJa": "so の母音 /oʊ/ の後ろに /w/ が挟まって it's につながり、「ソー イッツ」ではなく「ソウウィッツ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "female",
+      "text": "Hmm, can I try a little of both before I decide?",
+      "chunks": [
+        "Hmm,",
+        "can I try a little of both",
+        "before I decide?"
+      ],
+      "translationJa": "うーん、決める前に、両方を少しずつ試してもいいですか?",
+      "linking": [
+        {
+          "span": "try a",
+          "type": "intrusion",
+          "ipa": "/traɪ‿j‿ə/",
+          "noteJa": "try の母音 /aɪ/ の後ろに /j/ が挟まって a につながり、「トライ ア」ではなく「トライヤ」のように聞こえます。"
+        },
+        {
+          "span": "little of",
+          "type": "linking",
+          "ipa": "/ˈlɪɾəl‿əv/",
+          "noteJa": "little の語尾の /l/ が次の of の母音につながって、「リトル オブ」ではなく「リルロブ」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "male",
+      "text": "Of course. Let me make you a small cup of each.",
+      "chunks": [
+        "Of course.",
+        "Let me make you a small cup of each."
+      ],
+      "translationJa": "もちろんです。それぞれ小さいカップでお淹れしますね。",
+      "linking": [
+        {
+          "span": "Let me",
+          "type": "reduction",
+          "ipa": "/ˈlɛmi/",
+          "noteJa": "let me が /lɛt mi/ から /ˈlɛmi/ に縮まり、「レット ミー」ではなく「レミ」のように聞こえます。"
+        },
+        {
+          "span": "cup of",
+          "type": "linking",
+          "ipa": "/kʌp‿əv/",
+          "noteJa": "cup の語尾の /p/ が次の of の母音につながって、「カップ オブ」ではなく「カッポブ」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "female",
+      "text": "Mm, this is good. So I'll take the roasted one. She'll enjoy it.",
+      "chunks": [
+        "Mm, this is good.",
+        "So I'll take the roasted one.",
+        "She'll enjoy it."
+      ],
+      "translationJa": "うん、おいしい。じゃあ、ほうじ茶にします。きっと喜んでくれます。",
+      "linking": [
+        {
+          "span": "So I'll",
+          "type": "intrusion",
+          "ipa": "/soʊ‿w‿aɪl/",
+          "noteJa": "So の母音 /oʊ/ の後ろに /w/ が挟まって I'll につながり、「ソー アイル」ではなく「ソウワイル」のように聞こえます。"
+        },
+        {
+          "span": "enjoy it.",
+          "type": "intrusion",
+          "ipa": "/ɪnˈdʒɔɪ‿j‿ɪt/",
+          "noteJa": "enjoy の母音 /ɔɪ/ の後ろに /j/ が挟まって it につながり、「エンジョイ イット」と区切らず、「エンジョイイット」のように切れ目なく聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "male",
+      "text": "Great choice. Shall I wrap it as a gift for you?",
+      "chunks": [
+        "Great choice.",
+        "Shall I wrap it as a gift for you?"
+      ],
+      "translationJa": "いいものを選ばれましたね。贈り物用にお包みしましょうか?",
+      "linking": [
+        {
+          "span": "Shall I",
+          "type": "linking",
+          "ipa": "/ʃəl‿aɪ/",
+          "noteJa": "Shall の語尾の /l/ が次の I の母音につながって、「シャル アイ」ではなく「シャライ」のように一息で聞こえます。"
+        },
+        {
+          "span": "wrap it",
+          "type": "linking",
+          "ipa": "/ræp‿ɪt/",
+          "noteJa": "wrap の語尾の /p/ が次の it の母音につながって、「ラップ イット」ではなく「ラピット」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "speaker": "female",
+      "text": "Yes, please. Could you also add a card? I'd like to write a short thank-you note.",
+      "chunks": [
+        "Yes, please.",
+        "Could you also add a card?",
+        "I'd like to write a short thank-you note."
+      ],
+      "translationJa": "はい、お願いします。カードも付けてもらえますか? 短いお礼の言葉を書きたいので。",
+      "linking": [
+        {
+          "span": "you also",
+          "type": "intrusion",
+          "ipa": "/ju‿w‿ˈɔlsoʊ/",
+          "noteJa": "you の母音 /u/ の後ろに /w/ が挟まって also につながり、「ユー オールソー」ではなく「ユーウォールソウ」のように聞こえます。"
+        },
+        {
+          "span": "add a",
+          "type": "flapping",
+          "ipa": "/æɾ‿ə/",
+          "noteJa": "add の語尾の /d/ が次の a の母音との間で日本語の「ラ」に近い弾音になり、「アッド ア」ではなく「アラ」のように聞こえます。"
+        }
+      ]
+    }
+  ]
+}

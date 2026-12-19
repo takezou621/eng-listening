@@ -1,0 +1,1386 @@
+{
+ "id": "moving-to-a-new-city",
+ "title": "Moving to a New City",
+ "titleJa": "新しい街に引っ越して",
+ "type": "monologue",
+ "level": "intermediate",
+ "category": "moving",
+ "audio": "audio.m4a",
+ "durationSec": 62.782,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-19T07:53:12Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 4.496,
+   "text": "Last year, I moved from a small town to Tokyo for a new job.",
+   "translationJa": "去年、新しい仕事のために小さな町から東京へ引っ越しました。",
+   "chunks": [
+    {
+     "text": "Last year,",
+     "startSec": 0.0,
+     "endSec": 0.6
+    },
+    {
+     "text": "I moved from a small town to Tokyo",
+     "startSec": 0.86,
+     "endSec": 2.66
+    },
+    {
+     "text": "for a new job.",
+     "startSec": 2.66,
+     "endSec": 3.64
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.22
+    },
+    {
+     "text": "year,",
+     "startSec": 0.22,
+     "endSec": 0.6
+    },
+    {
+     "text": "I",
+     "startSec": 0.86,
+     "endSec": 0.96
+    },
+    {
+     "text": "moved",
+     "startSec": 0.96,
+     "endSec": 1.2
+    },
+    {
+     "text": "from",
+     "startSec": 1.2,
+     "endSec": 1.44
+    },
+    {
+     "text": "a",
+     "startSec": 1.44,
+     "endSec": 1.56
+    },
+    {
+     "text": "small",
+     "startSec": 1.56,
+     "endSec": 1.82
+    },
+    {
+     "text": "town",
+     "startSec": 1.82,
+     "endSec": 2.1
+    },
+    {
+     "text": "to",
+     "startSec": 2.1,
+     "endSec": 2.34
+    },
+    {
+     "text": "Tokyo",
+     "startSec": 2.34,
+     "endSec": 2.66
+    },
+    {
+     "text": "for",
+     "startSec": 2.66,
+     "endSec": 3.04
+    },
+    {
+     "text": "a",
+     "startSec": 3.04,
+     "endSec": 3.14
+    },
+    {
+     "text": "new",
+     "startSec": 3.14,
+     "endSec": 3.3
+    },
+    {
+     "text": "job.",
+     "startSec": 3.3,
+     "endSec": 3.64
+    }
+   ],
+   "linking": [
+    {
+     "span": "Last year,",
+     "type": "palatalization",
+     "ipa": "/læʃ jɪr/",
+     "noteJa": "Last の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ラスト イヤー」ではなく「ラッシュ イヤー」のように聞こえます。"
+    },
+    {
+     "span": "for a",
+     "type": "linking",
+     "ipa": "/fər‿ə/",
+     "noteJa": "for の語尾の /r/ が次の a につながって、「フォー ア」ではなく「フォラ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 4.996,
+   "endSec": 10.084,
+   "text": "Before I left, my grandmother asked, \"Won't you feel lonely in the big city?\"",
+   "translationJa": "出発の前に、祖母は「大都会でさびしくならないの?」と聞きました。",
+   "chunks": [
+    {
+     "text": "Before I left,",
+     "startSec": 4.996,
+     "endSec": 5.756
+    },
+    {
+     "text": "my grandmother asked,",
+     "startSec": 6.056,
+     "endSec": 6.996
+    },
+    {
+     "text": "\"Won't you feel lonely in the big city?\"",
+     "startSec": 7.416,
+     "endSec": 9.196
+    }
+   ],
+   "words": [
+    {
+     "text": "Before",
+     "startSec": 4.996,
+     "endSec": 5.256
+    },
+    {
+     "text": "I",
+     "startSec": 5.256,
+     "endSec": 5.456
+    },
+    {
+     "text": "left,",
+     "startSec": 5.456,
+     "endSec": 5.756
+    },
+    {
+     "text": "my",
+     "startSec": 6.056,
+     "endSec": 6.176
+    },
+    {
+     "text": "grandmother",
+     "startSec": 6.176,
+     "endSec": 6.556
+    },
+    {
+     "text": "asked,",
+     "startSec": 6.556,
+     "endSec": 6.996
+    },
+    {
+     "text": "\"Won't",
+     "startSec": 7.416,
+     "endSec": 7.676
+    },
+    {
+     "text": "you",
+     "startSec": 7.676,
+     "endSec": 7.756
+    },
+    {
+     "text": "feel",
+     "startSec": 7.756,
+     "endSec": 7.936
+    },
+    {
+     "text": "lonely",
+     "startSec": 7.936,
+     "endSec": 8.236
+    },
+    {
+     "text": "in",
+     "startSec": 8.236,
+     "endSec": 8.636
+    },
+    {
+     "text": "the",
+     "startSec": 8.636,
+     "endSec": 8.756
+    },
+    {
+     "text": "big",
+     "startSec": 8.756,
+     "endSec": 8.936
+    },
+    {
+     "text": "city?\"",
+     "startSec": 8.936,
+     "endSec": 9.196
+    }
+   ],
+   "linking": [
+    {
+     "span": "Before I",
+     "type": "linking",
+     "ipa": "/bɪˈfɔr‿aɪ/",
+     "noteJa": "Before の語尾の /r/ が次の I の母音につながって、「ビフォー アイ」ではなく「ビフォーライ」のように一息で聞こえます。"
+    },
+    {
+     "span": "\"Won't you",
+     "type": "palatalization",
+     "ipa": "/ˈwoʊntʃu/",
+     "noteJa": "Won't の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「ウォント ユー」ではなく「ウォンチュー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 10.584,
+   "endSec": 14.932,
+   "text": "I said I'd be fine, but the first month was harder than I expected.",
+   "translationJa": "大丈夫だと答えましたが、最初の 1 か月は思っていたより大変でした。",
+   "chunks": [
+    {
+     "text": "I said I'd be fine,",
+     "startSec": 10.584,
+     "endSec": 11.644
+    },
+    {
+     "text": "but the first month",
+     "startSec": 11.944,
+     "endSec": 12.704
+    },
+    {
+     "text": "was harder than I expected.",
+     "startSec": 12.704,
+     "endSec": 13.984
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 10.584,
+     "endSec": 10.664
+    },
+    {
+     "text": "said",
+     "startSec": 10.664,
+     "endSec": 10.904
+    },
+    {
+     "text": "I'd",
+     "startSec": 10.904,
+     "endSec": 11.164
+    },
+    {
+     "text": "be",
+     "startSec": 11.164,
+     "endSec": 11.264
+    },
+    {
+     "text": "fine,",
+     "startSec": 11.264,
+     "endSec": 11.644
+    },
+    {
+     "text": "but",
+     "startSec": 11.944,
+     "endSec": 12.044
+    },
+    {
+     "text": "the",
+     "startSec": 12.044,
+     "endSec": 12.144
+    },
+    {
+     "text": "first",
+     "startSec": 12.144,
+     "endSec": 12.384
+    },
+    {
+     "text": "month",
+     "startSec": 12.384,
+     "endSec": 12.704
+    },
+    {
+     "text": "was",
+     "startSec": 12.704,
+     "endSec": 12.964
+    },
+    {
+     "text": "harder",
+     "startSec": 12.964,
+     "endSec": 13.224
+    },
+    {
+     "text": "than",
+     "startSec": 13.224,
+     "endSec": 13.504
+    },
+    {
+     "text": "I",
+     "startSec": 13.504,
+     "endSec": 13.604
+    },
+    {
+     "text": "expected.",
+     "startSec": 13.604,
+     "endSec": 13.984
+    }
+   ],
+   "linking": [
+    {
+     "span": "first month",
+     "type": "elision",
+     "ipa": "/fɝs mʌnθ/",
+     "noteJa": "first の語尾の /t/ が次の子音 /m/ の前で落ちて、「ファースト マンス」ではなく「ファース マンス」のように聞こえます。"
+    },
+    {
+     "span": "than I",
+     "type": "linking",
+     "ipa": "/ðən‿aɪ/",
+     "noteJa": "than の語尾の /n/ が次の I の母音につながって、「ザン アイ」ではなく「ザナイ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 15.432,
+   "endSec": 19.552,
+   "text": "My apartment was tiny, and I didn't know anyone in the building.",
+   "translationJa": "部屋は狭く、建物の中に知り合いは 1 人もいませんでした。",
+   "chunks": [
+    {
+     "text": "My apartment was tiny,",
+     "startSec": 15.432,
+     "endSec": 16.792
+    },
+    {
+     "text": "and I didn't know anyone",
+     "startSec": 17.112,
+     "endSec": 18.132
+    },
+    {
+     "text": "in the building.",
+     "startSec": 18.132,
+     "endSec": 18.692
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 15.432,
+     "endSec": 15.552
+    },
+    {
+     "text": "apartment",
+     "startSec": 15.552,
+     "endSec": 15.992
+    },
+    {
+     "text": "was",
+     "startSec": 15.992,
+     "endSec": 16.352
+    },
+    {
+     "text": "tiny,",
+     "startSec": 16.352,
+     "endSec": 16.792
+    },
+    {
+     "text": "and",
+     "startSec": 17.112,
+     "endSec": 17.192
+    },
+    {
+     "text": "I",
+     "startSec": 17.192,
+     "endSec": 17.312
+    },
+    {
+     "text": "didn't",
+     "startSec": 17.312,
+     "endSec": 17.592
+    },
+    {
+     "text": "know",
+     "startSec": 17.592,
+     "endSec": 17.732
+    },
+    {
+     "text": "anyone",
+     "startSec": 17.732,
+     "endSec": 18.132
+    },
+    {
+     "text": "in",
+     "startSec": 18.132,
+     "endSec": 18.292
+    },
+    {
+     "text": "the",
+     "startSec": 18.292,
+     "endSec": 18.392
+    },
+    {
+     "text": "building.",
+     "startSec": 18.392,
+     "endSec": 18.692
+    }
+   ],
+   "linking": [
+    {
+     "span": "didn't know",
+     "type": "elision",
+     "ipa": "/ˈdɪdn noʊ/",
+     "noteJa": "didn't の語尾の /t/ が次の子音 /n/ の前で落ちて、「ディドント ノウ」ではなく「ディドゥン ノウ」のように聞こえます。"
+    },
+    {
+     "span": "anyone in",
+     "type": "linking",
+     "ipa": "/ˈɛniwʌn‿ɪn/",
+     "noteJa": "anyone の語尾の /n/ が次の in の母音につながって、「エニワン イン」ではなく「エニワニン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 20.052,
+   "endSec": 24.777,
+   "text": "One evening, my neighbor knocked on my door and said, \"Did you just move in?\"",
+   "translationJa": "ある晩、隣の人がドアをノックして「最近引っ越してきたんですか?」と言いました。",
+   "chunks": [
+    {
+     "text": "One evening,",
+     "startSec": 20.052,
+     "endSec": 20.572
+    },
+    {
+     "text": "my neighbor knocked on my door and said,",
+     "startSec": 20.832,
+     "endSec": 22.652
+    },
+    {
+     "text": "\"Did you just move in?\"",
+     "startSec": 22.932,
+     "endSec": 23.912
+    }
+   ],
+   "words": [
+    {
+     "text": "One",
+     "startSec": 20.052,
+     "endSec": 20.192
+    },
+    {
+     "text": "evening,",
+     "startSec": 20.192,
+     "endSec": 20.572
+    },
+    {
+     "text": "my",
+     "startSec": 20.832,
+     "endSec": 20.952
+    },
+    {
+     "text": "neighbor",
+     "startSec": 20.952,
+     "endSec": 21.252
+    },
+    {
+     "text": "knocked",
+     "startSec": 21.252,
+     "endSec": 21.572
+    },
+    {
+     "text": "on",
+     "startSec": 21.572,
+     "endSec": 21.792
+    },
+    {
+     "text": "my",
+     "startSec": 21.792,
+     "endSec": 21.932
+    },
+    {
+     "text": "door",
+     "startSec": 21.932,
+     "endSec": 22.152
+    },
+    {
+     "text": "and",
+     "startSec": 22.152,
+     "endSec": 22.392
+    },
+    {
+     "text": "said,",
+     "startSec": 22.392,
+     "endSec": 22.652
+    },
+    {
+     "text": "\"Did",
+     "startSec": 22.932,
+     "endSec": 23.052
+    },
+    {
+     "text": "you",
+     "startSec": 23.052,
+     "endSec": 23.172
+    },
+    {
+     "text": "just",
+     "startSec": 23.172,
+     "endSec": 23.372
+    },
+    {
+     "text": "move",
+     "startSec": 23.372,
+     "endSec": 23.692
+    },
+    {
+     "text": "in?\"",
+     "startSec": 23.692,
+     "endSec": 23.912
+    }
+   ],
+   "linking": [
+    {
+     "span": "\"Did you",
+     "type": "palatalization",
+     "ipa": "/ˈdɪdʒu/",
+     "noteJa": "Did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジュー」のように聞こえます。"
+    },
+    {
+     "span": "move in?\"",
+     "type": "linking",
+     "ipa": "/muv‿ɪn/",
+     "noteJa": "move の語尾の /v/ が次の in の母音につながって、「ムーブ イン」ではなく「ムーヴィン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 25.277,
+   "endSec": 29.473,
+   "text": "She brought me some cookies and asked, \"Would you like to see the neighborhood?\"",
+   "translationJa": "彼女はクッキーを持ってきてくれて、「この辺りを案内しましょうか?」と聞いてくれました。",
+   "chunks": [
+    {
+     "text": "She brought me some cookies and asked,",
+     "startSec": 25.277,
+     "endSec": 27.017
+    },
+    {
+     "text": "\"Would you like to see the neighborhood?\"",
+     "startSec": 27.357,
+     "endSec": 28.557
+    }
+   ],
+   "words": [
+    {
+     "text": "She",
+     "startSec": 25.277,
+     "endSec": 25.417
+    },
+    {
+     "text": "brought",
+     "startSec": 25.417,
+     "endSec": 25.617
+    },
+    {
+     "text": "me",
+     "startSec": 25.617,
+     "endSec": 25.857
+    },
+    {
+     "text": "some",
+     "startSec": 25.857,
+     "endSec": 26.057
+    },
+    {
+     "text": "cookies",
+     "startSec": 26.057,
+     "endSec": 26.337
+    },
+    {
+     "text": "and",
+     "startSec": 26.337,
+     "endSec": 26.677
+    },
+    {
+     "text": "asked,",
+     "startSec": 26.677,
+     "endSec": 27.017
+    },
+    {
+     "text": "\"Would",
+     "startSec": 27.357,
+     "endSec": 27.477
+    },
+    {
+     "text": "you",
+     "startSec": 27.477,
+     "endSec": 27.597
+    },
+    {
+     "text": "like",
+     "startSec": 27.597,
+     "endSec": 27.757
+    },
+    {
+     "text": "to",
+     "startSec": 27.757,
+     "endSec": 27.917
+    },
+    {
+     "text": "see",
+     "startSec": 27.917,
+     "endSec": 28.057
+    },
+    {
+     "text": "the",
+     "startSec": 28.057,
+     "endSec": 28.197
+    },
+    {
+     "text": "neighborhood?\"",
+     "startSec": 28.197,
+     "endSec": 28.557
+    }
+   ],
+   "linking": [
+    {
+     "span": "cookies and",
+     "type": "linking",
+     "ipa": "/ˈkʊkiz‿ənd/",
+     "noteJa": "cookies の語尾の /z/ が次の and の母音につながって、「クッキーズ アンド」ではなく「クッキーザンド」のように一息で聞こえます。"
+    },
+    {
+     "span": "\"Would you",
+     "type": "palatalization",
+     "ipa": "/ˈwʊdʒu/",
+     "noteJa": "Would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウッジュー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 29.973,
+   "endSec": 34.684,
+   "text": "That weekend, she showed me a bakery and asked, \"What's your favorite bread?\"",
+   "translationJa": "その週末、彼女はパン屋に連れていってくれて、「好きなパンは何?」と聞きました。",
+   "chunks": [
+    {
+     "text": "That weekend,",
+     "startSec": 29.973,
+     "endSec": 30.533
+    },
+    {
+     "text": "she showed me a bakery and asked,",
+     "startSec": 30.873,
+     "endSec": 32.393
+    },
+    {
+     "text": "\"What's your favorite bread?\"",
+     "startSec": 32.773,
+     "endSec": 33.793
+    }
+   ],
+   "words": [
+    {
+     "text": "That",
+     "startSec": 29.973,
+     "endSec": 30.153
+    },
+    {
+     "text": "weekend,",
+     "startSec": 30.153,
+     "endSec": 30.533
+    },
+    {
+     "text": "she",
+     "startSec": 30.873,
+     "endSec": 30.973
+    },
+    {
+     "text": "showed",
+     "startSec": 30.973,
+     "endSec": 31.233
+    },
+    {
+     "text": "me",
+     "startSec": 31.233,
+     "endSec": 31.393
+    },
+    {
+     "text": "a",
+     "startSec": 31.393,
+     "endSec": 31.493
+    },
+    {
+     "text": "bakery",
+     "startSec": 31.493,
+     "endSec": 31.793
+    },
+    {
+     "text": "and",
+     "startSec": 31.793,
+     "endSec": 32.113
+    },
+    {
+     "text": "asked,",
+     "startSec": 32.113,
+     "endSec": 32.393
+    },
+    {
+     "text": "\"What's",
+     "startSec": 32.773,
+     "endSec": 33.073
+    },
+    {
+     "text": "your",
+     "startSec": 33.073,
+     "endSec": 33.153
+    },
+    {
+     "text": "favorite",
+     "startSec": 33.153,
+     "endSec": 33.413
+    },
+    {
+     "text": "bread?\"",
+     "startSec": 33.413,
+     "endSec": 33.793
+    }
+   ],
+   "linking": [
+    {
+     "span": "bakery and",
+     "type": "intrusion",
+     "ipa": "/ˈbeɪkəri‿j‿ənd/",
+     "noteJa": "bakery の母音 /i/ の後ろに /j/ が挟まって and につながり、「ベーカリー アンド」ではなく「ベイカリーヤンド」のように聞こえます。"
+    },
+    {
+     "span": "\"What's your",
+     "type": "palatalization",
+     "ipa": "/ˈwʌtʃər/",
+     "noteJa": "What's の語尾の /t/ と /s/ が次の your の /j/ と混ざって /tʃ/ になり、「ホワッツ ユア」ではなく「ワッチャー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 35.184,
+   "endSec": 39.527,
+   "text": "I told her the truth: I'd been living on convenience store food.",
+   "translationJa": "私は正直に、ずっとコンビニのご飯で暮らしていたと話しました。",
+   "chunks": [
+    {
+     "text": "I told her the truth:",
+     "startSec": 35.184,
+     "endSec": 36.144
+    },
+    {
+     "text": "I'd been living on convenience store food.",
+     "startSec": 36.764,
+     "endSec": 38.704
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 35.184,
+     "endSec": 35.264
+    },
+    {
+     "text": "told",
+     "startSec": 35.264,
+     "endSec": 35.484
+    },
+    {
+     "text": "her",
+     "startSec": 35.484,
+     "endSec": 35.704
+    },
+    {
+     "text": "the",
+     "startSec": 35.704,
+     "endSec": 35.844
+    },
+    {
+     "text": "truth:",
+     "startSec": 35.844,
+     "endSec": 36.144
+    },
+    {
+     "text": "I'd",
+     "startSec": 36.764,
+     "endSec": 36.964
+    },
+    {
+     "text": "been",
+     "startSec": 36.964,
+     "endSec": 37.064
+    },
+    {
+     "text": "living",
+     "startSec": 37.064,
+     "endSec": 37.344
+    },
+    {
+     "text": "on",
+     "startSec": 37.344,
+     "endSec": 37.564
+    },
+    {
+     "text": "convenience",
+     "startSec": 37.564,
+     "endSec": 37.844
+    },
+    {
+     "text": "store",
+     "startSec": 37.844,
+     "endSec": 38.344
+    },
+    {
+     "text": "food.",
+     "startSec": 38.344,
+     "endSec": 38.704
+    }
+   ],
+   "linking": [
+    {
+     "span": "told her",
+     "type": "weak-form",
+     "ipa": "/toʊld ər/",
+     "noteJa": "her が弱形になって /h/ が落ち /ər/ になり、told とつながって「トールド ハー」ではなく「トールダー」のように聞こえます。"
+    },
+    {
+     "span": "living on",
+     "type": "linking",
+     "ipa": "/ˈlɪvɪŋ‿ɑn/",
+     "noteJa": "living の語尾の /ŋ/ が次の on の母音につながって、「リビング オン」ではなく「リヴィンゴン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 40.027,
+   "endSec": 43.772,
+   "text": "She laughed and said, \"I bet you can cook better than that.\"",
+   "translationJa": "彼女は笑って、「あなたならもっといいものを作れるはずよ」と言いました。",
+   "chunks": [
+    {
+     "text": "She laughed and said,",
+     "startSec": 40.027,
+     "endSec": 41.027
+    },
+    {
+     "text": "\"I bet you can cook better than that.\"",
+     "startSec": 41.267,
+     "endSec": 43.007
+    }
+   ],
+   "words": [
+    {
+     "text": "She",
+     "startSec": 40.027,
+     "endSec": 40.167
+    },
+    {
+     "text": "laughed",
+     "startSec": 40.167,
+     "endSec": 40.467
+    },
+    {
+     "text": "and",
+     "startSec": 40.467,
+     "endSec": 40.727
+    },
+    {
+     "text": "said,",
+     "startSec": 40.727,
+     "endSec": 41.027
+    },
+    {
+     "text": "\"I",
+     "startSec": 41.267,
+     "endSec": 41.427
+    },
+    {
+     "text": "bet",
+     "startSec": 41.427,
+     "endSec": 41.627
+    },
+    {
+     "text": "you",
+     "startSec": 41.627,
+     "endSec": 41.807
+    },
+    {
+     "text": "can",
+     "startSec": 41.807,
+     "endSec": 41.947
+    },
+    {
+     "text": "cook",
+     "startSec": 41.947,
+     "endSec": 42.167
+    },
+    {
+     "text": "better",
+     "startSec": 42.167,
+     "endSec": 42.507
+    },
+    {
+     "text": "than",
+     "startSec": 42.507,
+     "endSec": 42.727
+    },
+    {
+     "text": "that.\"",
+     "startSec": 42.727,
+     "endSec": 43.007
+    }
+   ],
+   "linking": [
+    {
+     "span": "laughed and",
+     "type": "linking",
+     "ipa": "/læft‿ənd/",
+     "noteJa": "laughed の語尾の /t/ が次の and の母音につながって、「ラフト アンド」ではなく「ラフタンド」のように一息で聞こえます。"
+    },
+    {
+     "span": "bet you",
+     "type": "palatalization",
+     "ipa": "/ˈbɛtʃu/",
+     "noteJa": "bet の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「ベット ユー」ではなく「ベッチュー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 44.272,
+   "endSec": 48.689,
+   "text": "Now we cook together once a week, and I've learned a lot of new dishes.",
+   "translationJa": "今では週に 1 回一緒に料理をしていて、新しい料理をたくさん覚えました。",
+   "chunks": [
+    {
+     "text": "Now we cook together once a week,",
+     "startSec": 44.272,
+     "endSec": 45.952
+    },
+    {
+     "text": "and I've learned a lot of new dishes.",
+     "startSec": 46.232,
+     "endSec": 47.632
+    }
+   ],
+   "words": [
+    {
+     "text": "Now",
+     "startSec": 44.272,
+     "endSec": 44.472
+    },
+    {
+     "text": "we",
+     "startSec": 44.472,
+     "endSec": 44.652
+    },
+    {
+     "text": "cook",
+     "startSec": 44.652,
+     "endSec": 44.832
+    },
+    {
+     "text": "together",
+     "startSec": 44.832,
+     "endSec": 45.212
+    },
+    {
+     "text": "once",
+     "startSec": 45.212,
+     "endSec": 45.572
+    },
+    {
+     "text": "a",
+     "startSec": 45.572,
+     "endSec": 45.732
+    },
+    {
+     "text": "week,",
+     "startSec": 45.732,
+     "endSec": 45.952
+    },
+    {
+     "text": "and",
+     "startSec": 46.232,
+     "endSec": 46.352
+    },
+    {
+     "text": "I've",
+     "startSec": 46.352,
+     "endSec": 46.572
+    },
+    {
+     "text": "learned",
+     "startSec": 46.572,
+     "endSec": 46.732
+    },
+    {
+     "text": "a",
+     "startSec": 46.732,
+     "endSec": 46.892
+    },
+    {
+     "text": "lot",
+     "startSec": 46.892,
+     "endSec": 47.072
+    },
+    {
+     "text": "of",
+     "startSec": 47.072,
+     "endSec": 47.192
+    },
+    {
+     "text": "new",
+     "startSec": 47.192,
+     "endSec": 47.352
+    },
+    {
+     "text": "dishes.",
+     "startSec": 47.352,
+     "endSec": 47.632
+    }
+   ],
+   "linking": [
+    {
+     "span": "once a",
+     "type": "linking",
+     "ipa": "/wʌns‿ə/",
+     "noteJa": "once の語尾の /s/ が次の a につながって、「ワンス ア」ではなく「ワンサ」のように一息で聞こえます。"
+    },
+    {
+     "span": "lot of",
+     "type": "flapping",
+     "ipa": "/lɑɾ‿əv/",
+     "noteJa": "lot の語尾の /t/ が母音に挟まれて日本語の「ラ」行に近い音になり、「ロット オブ」ではなく「ララブ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 49.189,
+   "endSec": 53.822,
+   "text": "When my grandmother called last week, she asked, \"Aren't you lonely there?\"",
+   "translationJa": "先週祖母から電話があって、「そっちでさびしくないの?」と聞かれました。",
+   "chunks": [
+    {
+     "text": "When my grandmother called last week,",
+     "startSec": 49.189,
+     "endSec": 50.989
+    },
+    {
+     "text": "she asked,",
+     "startSec": 51.249,
+     "endSec": 51.689
+    },
+    {
+     "text": "\"Aren't you lonely there?\"",
+     "startSec": 52.049,
+     "endSec": 52.969
+    }
+   ],
+   "words": [
+    {
+     "text": "When",
+     "startSec": 49.189,
+     "endSec": 49.309
+    },
+    {
+     "text": "my",
+     "startSec": 49.309,
+     "endSec": 49.489
+    },
+    {
+     "text": "grandmother",
+     "startSec": 49.489,
+     "endSec": 49.869
+    },
+    {
+     "text": "called",
+     "startSec": 49.869,
+     "endSec": 50.289
+    },
+    {
+     "text": "last",
+     "startSec": 50.289,
+     "endSec": 50.649
+    },
+    {
+     "text": "week,",
+     "startSec": 50.649,
+     "endSec": 50.989
+    },
+    {
+     "text": "she",
+     "startSec": 51.249,
+     "endSec": 51.369
+    },
+    {
+     "text": "asked,",
+     "startSec": 51.369,
+     "endSec": 51.689
+    },
+    {
+     "text": "\"Aren't",
+     "startSec": 52.049,
+     "endSec": 52.269
+    },
+    {
+     "text": "you",
+     "startSec": 52.269,
+     "endSec": 52.349
+    },
+    {
+     "text": "lonely",
+     "startSec": 52.349,
+     "endSec": 52.569
+    },
+    {
+     "text": "there?\"",
+     "startSec": 52.569,
+     "endSec": 52.969
+    }
+   ],
+   "linking": [
+    {
+     "span": "last week,",
+     "type": "elision",
+     "ipa": "/læs wiːk/",
+     "noteJa": "last の語尾の /t/ が次の子音 /w/ の前で落ちて、「ラスト ウィーク」ではなく「ラス ウィーク」のように聞こえます。"
+    },
+    {
+     "span": "\"Aren't you",
+     "type": "palatalization",
+     "ipa": "/ˈɑrntʃu/",
+     "noteJa": "Aren't の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「アーント ユー」ではなく「アーンチュー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 54.322,
+   "endSec": 58.293,
+   "text": "I said, \"I miss you, but I've found a second family here.\"",
+   "translationJa": "私は「会いたいけど、ここで第二の家族ができたよ」と答えました。",
+   "chunks": [
+    {
+     "text": "I said,",
+     "startSec": 54.322,
+     "endSec": 54.742
+    },
+    {
+     "text": "\"I miss you,",
+     "startSec": 54.962,
+     "endSec": 55.582
+    },
+    {
+     "text": "but I've found a second family here.\"",
+     "startSec": 55.582,
+     "endSec": 57.502
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 54.322,
+     "endSec": 54.402
+    },
+    {
+     "text": "said,",
+     "startSec": 54.402,
+     "endSec": 54.742
+    },
+    {
+     "text": "\"I",
+     "startSec": 54.962,
+     "endSec": 55.082
+    },
+    {
+     "text": "miss",
+     "startSec": 55.082,
+     "endSec": 55.262
+    },
+    {
+     "text": "you,",
+     "startSec": 55.262,
+     "endSec": 55.582
+    },
+    {
+     "text": "but",
+     "startSec": 55.582,
+     "endSec": 55.942
+    },
+    {
+     "text": "I've",
+     "startSec": 55.942,
+     "endSec": 56.122
+    },
+    {
+     "text": "found",
+     "startSec": 56.122,
+     "endSec": 56.342
+    },
+    {
+     "text": "a",
+     "startSec": 56.342,
+     "endSec": 56.482
+    },
+    {
+     "text": "second",
+     "startSec": 56.482,
+     "endSec": 56.782
+    },
+    {
+     "text": "family",
+     "startSec": 56.782,
+     "endSec": 57.102
+    },
+    {
+     "text": "here.\"",
+     "startSec": 57.102,
+     "endSec": 57.502
+    }
+   ],
+   "linking": [
+    {
+     "span": "miss you,",
+     "type": "palatalization",
+     "ipa": "/ˈmɪʃu/",
+     "noteJa": "miss の語尾の /s/ が次の you の /j/ と混ざって /ʃ/ になり、「ミス ユー」ではなく「ミシュー」のように聞こえます。"
+    },
+    {
+     "span": "found a",
+     "type": "linking",
+     "ipa": "/faʊnd‿ə/",
+     "noteJa": "found の語尾の /d/ が次の a につながって、「ファウンド ア」ではなく「ファウンダ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "speaker": "narrator",
+   "startSec": 58.793,
+   "endSec": 62.782,
+   "text": "If you ever move somewhere new, don't let your fears stop you.",
+   "translationJa": "もしあなたが知らない街へ引っ越すことになっても、不安で尻込みしないでください。",
+   "chunks": [
+    {
+     "text": "If you ever move somewhere new,",
+     "startSec": 58.793,
+     "endSec": 60.313
+    },
+    {
+     "text": "don't let your fears stop you.",
+     "startSec": 60.613,
+     "endSec": 61.973
+    }
+   ],
+   "words": [
+    {
+     "text": "If",
+     "startSec": 58.793,
+     "endSec": 58.913
+    },
+    {
+     "text": "you",
+     "startSec": 58.913,
+     "endSec": 59.053
+    },
+    {
+     "text": "ever",
+     "startSec": 59.053,
+     "endSec": 59.273
+    },
+    {
+     "text": "move",
+     "startSec": 59.273,
+     "endSec": 59.573
+    },
+    {
+     "text": "somewhere",
+     "startSec": 59.573,
+     "endSec": 59.833
+    },
+    {
+     "text": "new,",
+     "startSec": 59.833,
+     "endSec": 60.313
+    },
+    {
+     "text": "don't",
+     "startSec": 60.613,
+     "endSec": 60.813
+    },
+    {
+     "text": "let",
+     "startSec": 60.813,
+     "endSec": 60.953
+    },
+    {
+     "text": "your",
+     "startSec": 60.953,
+     "endSec": 61.113
+    },
+    {
+     "text": "fears",
+     "startSec": 61.113,
+     "endSec": 61.333
+    },
+    {
+     "text": "stop",
+     "startSec": 61.333,
+     "endSec": 61.753
+    },
+    {
+     "text": "you.",
+     "startSec": 61.753,
+     "endSec": 61.973
+    }
+   ],
+   "linking": [
+    {
+     "span": "you ever",
+     "type": "intrusion",
+     "ipa": "/ju‿w‿ˈɛvər/",
+     "noteJa": "you の母音 /u/ の後ろに /w/ が挟まって ever につながり、「ユー エバー」ではなく「ユーウェヴァー」のように聞こえます。"
+    },
+    {
+     "span": "let your",
+     "type": "palatalization",
+     "ipa": "/ˈlɛtʃər/",
+     "noteJa": "let の語尾の /t/ が次の your の /j/ と混ざって /tʃ/ になり、「レット ユア」ではなく「レッチャー」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

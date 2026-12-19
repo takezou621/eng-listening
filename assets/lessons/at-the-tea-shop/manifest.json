@@ -1,0 +1,127 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "at-the-tea-shop",
+ "lines": {
+  "L01_male.wav": {
+   "index": 1,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Hi there. Are you looking for a tea to enjoy at home?",
+   "chars": 53,
+   "durationSec": 3.003,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_female.wav": {
+   "index": 2,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Actually, I'm buying a gift for my boss. She always drinks tea at her desk.",
+   "chars": 75,
+   "durationSec": 5.113,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_male.wav": {
+   "index": 3,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "How about this green tea from Shizuoka? It's one of our most popular.",
+   "chars": 69,
+   "durationSec": 4.159,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_female.wav": {
+   "index": 4,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "It smells lovely. Is it very bitter, though? I don't know if she likes that.",
+   "chars": 76,
+   "durationSec": 5.105,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_male.wav": {
+   "index": 5,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Not really. If you brew it slowly at a lower temperature, it tastes quite sweet.",
+   "chars": 80,
+   "durationSec": 5.251,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_female.wav": {
+   "index": 6,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "That sounds nice. Do you also have a tea that's good in the evening?",
+   "chars": 68,
+   "durationSec": 3.88,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_male.wav": {
+   "index": 7,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Yes. This roasted tea is low in caffeine, so it's easy on the stomach.",
+   "chars": 70,
+   "durationSec": 4.987,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_female.wav": {
+   "index": 8,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Hmm, can I try a little of both before I decide?",
+   "chars": 48,
+   "durationSec": 3.426,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_male.wav": {
+   "index": 9,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Of course. Let me make you a small cup of each.",
+   "chars": 47,
+   "durationSec": 3.014,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_female.wav": {
+   "index": 10,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Mm, this is good. So I'll take the roasted one. She'll enjoy it.",
+   "chars": 64,
+   "durationSec": 4.768,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_male.wav": {
+   "index": 11,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Great choice. Shall I wrap it as a gift for you?",
+   "chars": 48,
+   "durationSec": 2.918,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L12_female.wav": {
+   "index": 12,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Yes, please. Could you also add a card? I'd like to write a short thank-you note.",
+   "chars": 81,
+   "durationSec": 5.402,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 48,
+  "lessonRequests": 1,
+  "monthChars": 82133,
+  "monthRequests": 1104,
+  "monthlyStopChars": 900000
+ }
+}

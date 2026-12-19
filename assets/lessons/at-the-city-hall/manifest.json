@@ -1,0 +1,127 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "at-the-city-hall",
+ "lines": {
+  "L01_female.wav": {
+   "index": 1,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Good morning. Did you come to register your new address?",
+   "chars": 56,
+   "durationSec": 3.289,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_male.wav": {
+   "index": 2,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Yes, I moved here last week. I need your help with the forms.",
+   "chars": 61,
+   "durationSec": 3.799,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_female.wav": {
+   "index": 3,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Of course. Could you show me your passport or driver's license?",
+   "chars": 63,
+   "durationSec": 3.866,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_male.wav": {
+   "index": 4,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Here's my passport. I got it last year, so it's still new.",
+   "chars": 58,
+   "durationSec": 3.608,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_female.wav": {
+   "index": 5,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Thank you. Please write your name and new address on this form.",
+   "chars": 63,
+   "durationSec": 3.678,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_male.wav": {
+   "index": 6,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "OK. Should I also write my old address in Osaka?",
+   "chars": 48,
+   "durationSec": 3.272,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_female.wav": {
+   "index": 7,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Yes, please. And did your family move here with you?",
+   "chars": 52,
+   "durationSec": 3.444,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_male.wav": {
+   "index": 8,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "My wife and son came with me. Can I put their names on the same form?",
+   "chars": 69,
+   "durationSec": 3.96,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_female.wav": {
+   "index": 9,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Yes, you can. I'll get your documents ready in about ten minutes.",
+   "chars": 65,
+   "durationSec": 4.509,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_male.wav": {
+   "index": 10,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Great. While I wait, could you tell me about garbage day?",
+   "chars": 57,
+   "durationSec": 3.24,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_female.wav": {
+   "index": 11,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Sure. Here's your guide. Burnable garbage goes out on Tuesdays and Fridays.",
+   "chars": 75,
+   "durationSec": 5.072,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L12_male.wav": {
+   "index": 12,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Thanks. I'm glad you made it so easy.",
+   "chars": 37,
+   "durationSec": 2.625,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 704,
+  "lessonRequests": 12,
+  "monthChars": 79691,
+  "monthRequests": 1066,
+  "monthlyStopChars": 900000
+ }
+}
