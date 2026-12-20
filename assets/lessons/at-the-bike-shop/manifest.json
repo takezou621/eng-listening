@@ -1,0 +1,127 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "at-the-bike-shop",
+ "lines": {
+  "L01_female.wav": {
+   "index": 1,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Hi, did you bring your bike in for a checkup?",
+   "chars": 45,
+   "durationSec": 2.88,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_male.wav": {
+   "index": 2,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Yes. I bought it last year, but the brakes feel weak now.",
+   "chars": 57,
+   "durationSec": 3.927,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_female.wav": {
+   "index": 3,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Let me see. Could you hold the handlebars for a second?",
+   "chars": 55,
+   "durationSec": 3.285,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_male.wav": {
+   "index": 4,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Would you be able to fix it today? I really need it.",
+   "chars": 52,
+   "durationSec": 2.737,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_female.wav": {
+   "index": 5,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "I think so. The pads are worn out. Don't you ride in the rain a lot?",
+   "chars": 68,
+   "durationSec": 4.666,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_male.wav": {
+   "index": 6,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Yes, I ride to work every day. What's your price for new pads?",
+   "chars": 62,
+   "durationSec": 3.986,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_female.wav": {
+   "index": 7,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "It's twenty dollars for the parts and the work. I'll need your phone number, too.",
+   "chars": 81,
+   "durationSec": 4.618,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_male.wav": {
+   "index": 8,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Sure, it's on this card. And when would you like me to come back?",
+   "chars": 65,
+   "durationSec": 3.479,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_female.wav": {
+   "index": 9,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "In about an hour. I'll send you a text when it's ready.",
+   "chars": 55,
+   "durationSec": 3.424,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_male.wav": {
+   "index": 10,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Perfect. Can I get you a coffee from next door before I go?",
+   "chars": 59,
+   "durationSec": 3.736,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_female.wav": {
+   "index": 11,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "That's nice of you, but I'm fine. I just had one.",
+   "chars": 49,
+   "durationSec": 3.589,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L12_male.wav": {
+   "index": 12,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Okay. I'll let you know if I'm going to be late.",
+   "chars": 48,
+   "durationSec": 2.656,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 52,
+  "lessonRequests": 1,
+  "monthChars": 88308,
+  "monthRequests": 1208,
+  "monthlyStopChars": 900000
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "my-first-concert",
+ "lines": {
+  "L01_narrator.wav": {
+   "index": 1,
+   "speaker": "narrator",
+   "voice": "en-US-Neural2-A",
+   "text": "Did you ever go to a concert?",
+   "chars": 29,
+   "durationSec": 2.016,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_narrator.wav": {
+   "index": 2,
+   "speaker": "narrator",
+   "voice": "en-US-Neural2-A",
+   "text": "I went to my first one last year, with my older sister.",
+   "chars": 55,
+   "durationSec": 3.937,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_narrator.wav": {
+   "index": 3,
+   "speaker": "narrator",
+   "voice": "en-US-Neural2-A",
+   "text": "She had the tickets and told me, \"I'll meet you at the gate.\"",
+   "chars": 61,
+   "durationSec": 3.564,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_narrator.wav": {
+   "index": 4,
+   "speaker": "narrator",
+   "voice": "en-US-Neural2-A",
+   "text": "Before I left home, my mom said, \"Don't forget your earplugs!\"",
+   "chars": 62,
+   "durationSec": 4.571,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_narrator.wav": {
+   "index": 5,
+   "speaker": "narrator",
+   "voice": "en-US-Neural2-A",
+   "text": "The line was long, so I'd advise you to get there early.",
+   "chars": 56,
+   "durationSec": 3.71,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_narrator.wav": {
+   "index": 6,
+   "speaker": "narrator",
+   "voice": "en-US-Neural2-A",
+   "text": "When the lights went down, the singer shouted, \"Put your hands up!\"",
+   "chars": 67,
+   "durationSec": 4.215,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_narrator.wav": {
+   "index": 7,
+   "speaker": "narrator",
+   "voice": "en-US-Neural2-A",
+   "text": "The music was so loud, and I could feel it in my chest.",
+   "chars": 55,
+   "durationSec": 3.883,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_narrator.wav": {
+   "index": 8,
+   "speaker": "narrator",
+   "voice": "en-US-Neural2-A",
+   "text": "Between songs, the singer said, \"We're so glad you came tonight!\"",
+   "chars": 65,
+   "durationSec": 4.305,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_narrator.wav": {
+   "index": 9,
+   "speaker": "narrator",
+   "voice": "en-US-Neural2-A",
+   "text": "Then she asked, \"Would you sing with us?\" and everyone sang along.",
+   "chars": 66,
+   "durationSec": 4.174,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_narrator.wav": {
+   "index": 10,
+   "speaker": "narrator",
+   "voice": "en-US-Neural2-A",
+   "text": "At the end, I had lost my voice, but I didn't care.",
+   "chars": 51,
+   "durationSec": 3.907,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_narrator.wav": {
+   "index": 11,
+   "speaker": "narrator",
+   "voice": "en-US-Neural2-A",
+   "text": "On the way home, my sister said, \"I bet you want to go again.\"",
+   "chars": 62,
+   "durationSec": 4.355,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L12_narrator.wav": {
+   "index": 12,
+   "speaker": "narrator",
+   "voice": "en-US-Neural2-A",
+   "text": "She was right. This year, we already have tickets for two more shows.",
+   "chars": 69,
+   "durationSec": 4.487,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 698,
+  "lessonRequests": 12,
+  "monthChars": 87957,
+  "monthRequests": 1200,
+  "monthlyStopChars": 900000
+ }
+}

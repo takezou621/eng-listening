@@ -1,0 +1,997 @@
+{
+ "id": "at-the-movie-theater",
+ "title": "At the Movie Theater",
+ "titleJa": "映画館でチケットを買う",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "movie-theater",
+ "audio": "audio.m4a",
+ "durationSec": 40.819,
+ "speakerNames": {
+  "female": "Lisa",
+  "male": "Clerk"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-20T16:28:22Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "male",
+   "startSec": 0.0,
+   "endSec": 2.276,
+   "text": "Hi there. What can I get for you tonight?",
+   "translationJa": "こんばんは。今夜は何になさいますか？",
+   "chunks": [
+    {
+     "text": "Hi there.",
+     "startSec": 0.0,
+     "endSec": 0.36
+    },
+    {
+     "text": "What can I get for you tonight?",
+     "startSec": 0.64,
+     "endSec": 1.72
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi",
+     "startSec": 0.0,
+     "endSec": 0.16
+    },
+    {
+     "text": "there.",
+     "startSec": 0.16,
+     "endSec": 0.36
+    },
+    {
+     "text": "What",
+     "startSec": 0.64,
+     "endSec": 0.82
+    },
+    {
+     "text": "can",
+     "startSec": 0.82,
+     "endSec": 0.96
+    },
+    {
+     "text": "I",
+     "startSec": 0.96,
+     "endSec": 1.06
+    },
+    {
+     "text": "get",
+     "startSec": 1.06,
+     "endSec": 1.2
+    },
+    {
+     "text": "for",
+     "startSec": 1.2,
+     "endSec": 1.38
+    },
+    {
+     "text": "you",
+     "startSec": 1.38,
+     "endSec": 1.5
+    },
+    {
+     "text": "tonight?",
+     "startSec": 1.5,
+     "endSec": 1.72
+    }
+   ],
+   "linking": [
+    {
+     "span": "can I",
+     "type": "weak-form",
+     "ipa": "/kən aɪ/",
+     "noteJa": "can が弱形になって /kən/ になり、次の I とつながって、「キャン アイ」ではなく「クナイ」のように軽く聞こえます。"
+    },
+    {
+     "span": "for you",
+     "type": "weak-form",
+     "ipa": "/fər ju/",
+     "noteJa": "for が弱形になって /fər/ になり、「フォー ユー」ではなく「ファユ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "female",
+   "startSec": 2.776,
+   "endSec": 5.739,
+   "text": "Two tickets for the seven o'clock show, please.",
+   "translationJa": "7 時の回のチケットを 2 枚お願いします。",
+   "chunks": [
+    {
+     "text": "Two tickets for the seven o'clock show,",
+     "startSec": 2.776,
+     "endSec": 4.556
+    },
+    {
+     "text": "please.",
+     "startSec": 4.856,
+     "endSec": 5.036
+    }
+   ],
+   "words": [
+    {
+     "text": "Two",
+     "startSec": 2.776,
+     "endSec": 2.936
+    },
+    {
+     "text": "tickets",
+     "startSec": 2.936,
+     "endSec": 3.256
+    },
+    {
+     "text": "for",
+     "startSec": 3.256,
+     "endSec": 3.496
+    },
+    {
+     "text": "the",
+     "startSec": 3.496,
+     "endSec": 3.616
+    },
+    {
+     "text": "seven",
+     "startSec": 3.616,
+     "endSec": 3.883
+    },
+    {
+     "text": "o'clock",
+     "startSec": 3.883,
+     "endSec": 4.256
+    },
+    {
+     "text": "show,",
+     "startSec": 4.256,
+     "endSec": 4.556
+    },
+    {
+     "text": "please.",
+     "startSec": 4.856,
+     "endSec": 5.036
+    }
+   ],
+   "linking": [
+    {
+     "span": "for the",
+     "type": "weak-form",
+     "ipa": "/fər ðə/",
+     "noteJa": "for が弱形になって /fər/ になり、the も /ðə/ になって、「フォー ザ」ではなく「ファ ザ」のように軽く聞こえます。"
+    },
+    {
+     "span": "seven o'clock",
+     "type": "linking",
+     "ipa": "/ˈsɛvənəˈklɑk/",
+     "noteJa": "seven の語尾の /n/ が次の o'clock の母音とつながり、「セブン オクロック」ではなく「セブノクロック」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "startSec": 6.239,
+   "endSec": 9.176,
+   "text": "Sure. Would you like seats at the back or in the middle?",
+   "translationJa": "かしこまりました。お席は後ろの方と真ん中のどちらがよろしいですか？",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 6.239,
+     "endSec": 6.499
+    },
+    {
+     "text": "Would you like seats at the back",
+     "startSec": 6.839,
+     "endSec": 8.019
+    },
+    {
+     "text": "or in the middle?",
+     "startSec": 8.019,
+     "endSec": 8.679
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 6.239,
+     "endSec": 6.499
+    },
+    {
+     "text": "Would",
+     "startSec": 6.839,
+     "endSec": 6.939
+    },
+    {
+     "text": "you",
+     "startSec": 6.939,
+     "endSec": 7.059
+    },
+    {
+     "text": "like",
+     "startSec": 7.059,
+     "endSec": 7.179
+    },
+    {
+     "text": "seats",
+     "startSec": 7.179,
+     "endSec": 7.419
+    },
+    {
+     "text": "at",
+     "startSec": 7.419,
+     "endSec": 7.639
+    },
+    {
+     "text": "the",
+     "startSec": 7.639,
+     "endSec": 7.739
+    },
+    {
+     "text": "back",
+     "startSec": 7.739,
+     "endSec": 8.019
+    },
+    {
+     "text": "or",
+     "startSec": 8.019,
+     "endSec": 8.239
+    },
+    {
+     "text": "in",
+     "startSec": 8.239,
+     "endSec": 8.379
+    },
+    {
+     "text": "the",
+     "startSec": 8.379,
+     "endSec": 8.459
+    },
+    {
+     "text": "middle?",
+     "startSec": 8.459,
+     "endSec": 8.679
+    }
+   ],
+   "linking": [
+    {
+     "span": "Would you",
+     "type": "palatalization",
+     "ipa": "/ˈwʊdʒu/",
+     "noteJa": "Would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウッジュー」のように聞こえます。"
+    },
+    {
+     "span": "at the",
+     "type": "weak-form",
+     "ipa": "/ət ðə/",
+     "noteJa": "at が弱形になって /ət/ になり、the も /ðə/ になって、「アット ザ」ではなく「アッ ザ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "startSec": 9.676,
+   "endSec": 14.014,
+   "text": "In the middle, please. My friend and I like to see the whole screen.",
+   "translationJa": "真ん中でお願いします。友達も私も、画面全体が見える席が好きなので。",
+   "chunks": [
+    {
+     "text": "In the middle, please.",
+     "startSec": 9.676,
+     "endSec": 10.756
+    },
+    {
+     "text": "My friend and I like to see the whole screen.",
+     "startSec": 11.396,
+     "endSec": 13.356
+    }
+   ],
+   "words": [
+    {
+     "text": "In",
+     "startSec": 9.676,
+     "endSec": 9.816
+    },
+    {
+     "text": "the",
+     "startSec": 9.816,
+     "endSec": 9.916
+    },
+    {
+     "text": "middle,",
+     "startSec": 9.916,
+     "endSec": 10.176
+    },
+    {
+     "text": "please.",
+     "startSec": 10.496,
+     "endSec": 10.756
+    },
+    {
+     "text": "My",
+     "startSec": 11.396,
+     "endSec": 11.536
+    },
+    {
+     "text": "friend",
+     "startSec": 11.536,
+     "endSec": 11.856
+    },
+    {
+     "text": "and",
+     "startSec": 11.856,
+     "endSec": 12.056
+    },
+    {
+     "text": "I",
+     "startSec": 12.056,
+     "endSec": 12.196
+    },
+    {
+     "text": "like",
+     "startSec": 12.196,
+     "endSec": 12.376
+    },
+    {
+     "text": "to",
+     "startSec": 12.376,
+     "endSec": 12.536
+    },
+    {
+     "text": "see",
+     "startSec": 12.536,
+     "endSec": 12.716
+    },
+    {
+     "text": "the",
+     "startSec": 12.716,
+     "endSec": 12.856
+    },
+    {
+     "text": "whole",
+     "startSec": 12.856,
+     "endSec": 13.016
+    },
+    {
+     "text": "screen.",
+     "startSec": 13.016,
+     "endSec": 13.356
+    }
+   ],
+   "linking": [
+    {
+     "span": "and I",
+     "type": "weak-form",
+     "ipa": "/ən aɪ/",
+     "noteJa": "and が弱形になって /ən/ になり、次の I とつながって、「アンドアイ」ではなく「アナイ」のように聞こえます。"
+    },
+    {
+     "span": "like to",
+     "type": "weak-form",
+     "ipa": "/laɪk tə/",
+     "noteJa": "to が弱形になって /tə/ になり、「ライク トゥー」ではなく「ライクタ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "startSec": 14.514,
+   "endSec": 17.121,
+   "text": "That'll be twenty-four dollars for the two of you.",
+   "translationJa": "お 2 人で 24 ドルになります。",
+   "chunks": [
+    {
+     "text": "That'll be twenty-four dollars",
+     "startSec": 14.514,
+     "endSec": 15.454
+    },
+    {
+     "text": "for the two of you.",
+     "startSec": 15.454,
+     "endSec": 16.634
+    }
+   ],
+   "words": [
+    {
+     "text": "That'll",
+     "startSec": 14.514,
+     "endSec": 14.774
+    },
+    {
+     "text": "be",
+     "startSec": 14.774,
+     "endSec": 14.894
+    },
+    {
+     "text": "twenty-four",
+     "startSec": 14.894,
+     "endSec": 15.236
+    },
+    {
+     "text": "dollars",
+     "startSec": 15.236,
+     "endSec": 15.454
+    },
+    {
+     "text": "for",
+     "startSec": 15.454,
+     "endSec": 16.054
+    },
+    {
+     "text": "the",
+     "startSec": 16.054,
+     "endSec": 16.154
+    },
+    {
+     "text": "two",
+     "startSec": 16.154,
+     "endSec": 16.294
+    },
+    {
+     "text": "of",
+     "startSec": 16.294,
+     "endSec": 16.454
+    },
+    {
+     "text": "you.",
+     "startSec": 16.454,
+     "endSec": 16.634
+    }
+   ],
+   "linking": [
+    {
+     "span": "for the",
+     "type": "weak-form",
+     "ipa": "/fər ðə/",
+     "noteJa": "for が弱形になって /fər/ になり、the も /ðə/ になって、「フォー ザ」ではなく「ファ ザ」のように軽く聞こえます。"
+    },
+    {
+     "span": "twenty-four",
+     "type": "elision",
+     "ipa": "/ˈtwɛniˈfɔr/",
+     "noteJa": "twenty の /nt/ の /t/ が脱落し、「トゥエンティ フォー」ではなく「トゥエニフォー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "startSec": 17.621,
+   "endSec": 19.991,
+   "text": "Okay. Can I pay with my phone?",
+   "translationJa": "わかりました。スマホで払えますか？",
+   "chunks": [
+    {
+     "text": "Okay.",
+     "startSec": 17.621,
+     "endSec": 17.941
+    },
+    {
+     "text": "Can I pay with my phone?",
+     "startSec": 18.301,
+     "endSec": 19.421
+    }
+   ],
+   "words": [
+    {
+     "text": "Okay.",
+     "startSec": 17.621,
+     "endSec": 17.941
+    },
+    {
+     "text": "Can",
+     "startSec": 18.301,
+     "endSec": 18.501
+    },
+    {
+     "text": "I",
+     "startSec": 18.501,
+     "endSec": 18.621
+    },
+    {
+     "text": "pay",
+     "startSec": 18.621,
+     "endSec": 18.821
+    },
+    {
+     "text": "with",
+     "startSec": 18.821,
+     "endSec": 18.981
+    },
+    {
+     "text": "my",
+     "startSec": 18.981,
+     "endSec": 19.121
+    },
+    {
+     "text": "phone?",
+     "startSec": 19.121,
+     "endSec": 19.421
+    }
+   ],
+   "linking": [
+    {
+     "span": "Can I",
+     "type": "weak-form",
+     "ipa": "/kən aɪ/",
+     "noteJa": "Can が弱形になって /kən/ になり、次の I とつながって、「キャン アイ」ではなく「クナイ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "startSec": 20.491,
+   "endSec": 23.14,
+   "text": "Of course. Just hold it up to the reader.",
+   "translationJa": "もちろんです。読み取り機にかざしてください。",
+   "chunks": [
+    {
+     "text": "Of course.",
+     "startSec": 20.491,
+     "endSec": 20.791
+    },
+    {
+     "text": "Just hold it up to the reader.",
+     "startSec": 21.291,
+     "endSec": 22.471
+    }
+   ],
+   "words": [
+    {
+     "text": "Of",
+     "startSec": 20.491,
+     "endSec": 20.591
+    },
+    {
+     "text": "course.",
+     "startSec": 20.591,
+     "endSec": 20.791
+    },
+    {
+     "text": "Just",
+     "startSec": 21.291,
+     "endSec": 21.531
+    },
+    {
+     "text": "hold",
+     "startSec": 21.531,
+     "endSec": 21.791
+    },
+    {
+     "text": "it",
+     "startSec": 21.791,
+     "endSec": 21.951
+    },
+    {
+     "text": "up",
+     "startSec": 21.951,
+     "endSec": 22.051
+    },
+    {
+     "text": "to",
+     "startSec": 22.051,
+     "endSec": 22.211
+    },
+    {
+     "text": "the",
+     "startSec": 22.211,
+     "endSec": 22.291
+    },
+    {
+     "text": "reader.",
+     "startSec": 22.291,
+     "endSec": 22.471
+    }
+   ],
+   "linking": [
+    {
+     "span": "Of course.",
+     "type": "weak-form",
+     "ipa": "/əv ˈkɔrs/",
+     "noteJa": "Of が弱形になって /əv/ になり、「オブ コース」ではなく「アヴ コース」のように軽く聞こえます。"
+    },
+    {
+     "span": "hold it",
+     "type": "linking",
+     "ipa": "/ˈhoʊldɪt/",
+     "noteJa": "hold の語尾の /d/ が次の it の母音とつながり、「ホールド イット」ではなく「ホールディット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "startSec": 23.64,
+   "endSec": 26.533,
+   "text": "Great. And where can we get some popcorn?",
+   "translationJa": "よかった。それと、ポップコーンはどこで買えますか？",
+   "chunks": [
+    {
+     "text": "Great.",
+     "startSec": 23.64,
+     "endSec": 23.94
+    },
+    {
+     "text": "And where can we get some popcorn?",
+     "startSec": 24.34,
+     "endSec": 25.86
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 23.64,
+     "endSec": 23.94
+    },
+    {
+     "text": "And",
+     "startSec": 24.34,
+     "endSec": 24.54
+    },
+    {
+     "text": "where",
+     "startSec": 24.54,
+     "endSec": 24.72
+    },
+    {
+     "text": "can",
+     "startSec": 24.72,
+     "endSec": 24.94
+    },
+    {
+     "text": "we",
+     "startSec": 24.94,
+     "endSec": 25.08
+    },
+    {
+     "text": "get",
+     "startSec": 25.08,
+     "endSec": 25.26
+    },
+    {
+     "text": "some",
+     "startSec": 25.26,
+     "endSec": 25.46
+    },
+    {
+     "text": "popcorn?",
+     "startSec": 25.46,
+     "endSec": 25.86
+    }
+   ],
+   "linking": [
+    {
+     "span": "And where",
+     "type": "weak-form",
+     "ipa": "/ən wɛr/",
+     "noteJa": "And が弱形になって /ən/ になり、「アンド ウェア」ではなく「アン ウェア」のように軽く聞こえます。"
+    },
+    {
+     "span": "some popcorn?",
+     "type": "weak-form",
+     "ipa": "/səm ˈpɑpkɔrn/",
+     "noteJa": "some が弱形になって /səm/ になり、「サム ポップコーン」ではなく「スム ポップコーン」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "startSec": 27.033,
+   "endSec": 30.748,
+   "text": "The snack bar is right next to the entrance of theater three.",
+   "translationJa": "売店は 3 番シアターの入り口のすぐ隣です。",
+   "chunks": [
+    {
+     "text": "The snack bar is right next to the entrance",
+     "startSec": 27.033,
+     "endSec": 28.933
+    },
+    {
+     "text": "of theater three.",
+     "startSec": 28.933,
+     "endSec": 29.853
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 27.033,
+     "endSec": 27.133
+    },
+    {
+     "text": "snack",
+     "startSec": 27.133,
+     "endSec": 27.353
+    },
+    {
+     "text": "bar",
+     "startSec": 27.353,
+     "endSec": 27.673
+    },
+    {
+     "text": "is",
+     "startSec": 27.673,
+     "endSec": 27.913
+    },
+    {
+     "text": "right",
+     "startSec": 27.913,
+     "endSec": 28.113
+    },
+    {
+     "text": "next",
+     "startSec": 28.113,
+     "endSec": 28.433
+    },
+    {
+     "text": "to",
+     "startSec": 28.433,
+     "endSec": 28.613
+    },
+    {
+     "text": "the",
+     "startSec": 28.613,
+     "endSec": 28.693
+    },
+    {
+     "text": "entrance",
+     "startSec": 28.693,
+     "endSec": 28.933
+    },
+    {
+     "text": "of",
+     "startSec": 28.933,
+     "endSec": 29.213
+    },
+    {
+     "text": "theater",
+     "startSec": 29.213,
+     "endSec": 29.473
+    },
+    {
+     "text": "three.",
+     "startSec": 29.473,
+     "endSec": 29.853
+    }
+   ],
+   "linking": [
+    {
+     "span": "next to",
+     "type": "elision",
+     "ipa": "/nɛks tə/",
+     "noteJa": "next の語尾の /t/ が、次の to の /t/ と重なるため落ちて、「ネクスト トゥ」ではなく「ネクス トゥ」のように聞こえます。"
+    },
+    {
+     "span": "of theater",
+     "type": "weak-form",
+     "ipa": "/əv ˈθiəɾər/",
+     "noteJa": "of が弱形になって /əv/ になり、「オブ シアター」ではなく「アブ シアター」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "startSec": 31.248,
+   "endSec": 33.614,
+   "text": "Thanks. Should we get there early?",
+   "translationJa": "ありがとう。早めに行った方がいいですか？",
+   "chunks": [
+    {
+     "text": "Thanks.",
+     "startSec": 31.248,
+     "endSec": 31.588
+    },
+    {
+     "text": "Should we get there early?",
+     "startSec": 32.028,
+     "endSec": 33.068
+    }
+   ],
+   "words": [
+    {
+     "text": "Thanks.",
+     "startSec": 31.248,
+     "endSec": 31.588
+    },
+    {
+     "text": "Should",
+     "startSec": 32.028,
+     "endSec": 32.268
+    },
+    {
+     "text": "we",
+     "startSec": 32.268,
+     "endSec": 32.408
+    },
+    {
+     "text": "get",
+     "startSec": 32.408,
+     "endSec": 32.608
+    },
+    {
+     "text": "there",
+     "startSec": 32.608,
+     "endSec": 32.788
+    },
+    {
+     "text": "early?",
+     "startSec": 32.788,
+     "endSec": 33.068
+    }
+   ],
+   "linking": [
+    {
+     "span": "Should we",
+     "type": "weak-form",
+     "ipa": "/ʃəd wi/",
+     "noteJa": "Should が弱形になって /ʃəd/ になり、「シュッド ウィー」ではなく「シャッ ウィ」のように軽く聞こえます。"
+    },
+    {
+     "span": "there early?",
+     "type": "linking",
+     "ipa": "/ðɛrˈɜrli/",
+     "noteJa": "there の語尾の /r/ が次の early の母音とつながり、「ゼア アーリー」ではなく「ゼアラーリー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "male",
+   "startSec": 34.114,
+   "endSec": 38.069,
+   "text": "The doors open at six forty-five, so you have plenty of time.",
+   "translationJa": "開場は 6 時 45 分なので、時間はたっぷりありますよ。",
+   "chunks": [
+    {
+     "text": "The doors open at six forty-five,",
+     "startSec": 34.114,
+     "endSec": 35.854
+    },
+    {
+     "text": "so you have plenty of time.",
+     "startSec": 36.174,
+     "endSec": 37.234
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 34.114,
+     "endSec": 34.194
+    },
+    {
+     "text": "doors",
+     "startSec": 34.194,
+     "endSec": 34.374
+    },
+    {
+     "text": "open",
+     "startSec": 34.374,
+     "endSec": 34.774
+    },
+    {
+     "text": "at",
+     "startSec": 34.774,
+     "endSec": 34.974
+    },
+    {
+     "text": "six",
+     "startSec": 34.974,
+     "endSec": 35.163
+    },
+    {
+     "text": "forty-five,",
+     "startSec": 35.163,
+     "endSec": 35.854
+    },
+    {
+     "text": "so",
+     "startSec": 36.174,
+     "endSec": 36.294
+    },
+    {
+     "text": "you",
+     "startSec": 36.294,
+     "endSec": 36.394
+    },
+    {
+     "text": "have",
+     "startSec": 36.394,
+     "endSec": 36.494
+    },
+    {
+     "text": "plenty",
+     "startSec": 36.494,
+     "endSec": 36.714
+    },
+    {
+     "text": "of",
+     "startSec": 36.714,
+     "endSec": 36.954
+    },
+    {
+     "text": "time.",
+     "startSec": 36.954,
+     "endSec": 37.234
+    }
+   ],
+   "linking": [
+    {
+     "span": "open at",
+     "type": "linking",
+     "ipa": "/ˈoʊpənət/",
+     "noteJa": "open の語尾の /n/ が次の at の母音とつながり、「オープン アット」ではなく「オープナット」のように聞こえます。"
+    },
+    {
+     "span": "plenty of",
+     "type": "weak-form",
+     "ipa": "/ˈplɛnti əv/",
+     "noteJa": "of が弱形になって /əv/ になり、「プレンティ オブ」ではなく「プレンティアブ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "female",
+   "startSec": 38.569,
+   "endSec": 40.819,
+   "text": "Perfect. Thank you so much.",
+   "translationJa": "よかった。どうもありがとう。",
+   "chunks": [
+    {
+     "text": "Perfect.",
+     "startSec": 38.569,
+     "endSec": 38.909
+    },
+    {
+     "text": "Thank you so much.",
+     "startSec": 39.349,
+     "endSec": 40.389
+    }
+   ],
+   "words": [
+    {
+     "text": "Perfect.",
+     "startSec": 38.569,
+     "endSec": 38.909
+    },
+    {
+     "text": "Thank",
+     "startSec": 39.349,
+     "endSec": 39.569
+    },
+    {
+     "text": "you",
+     "startSec": 39.569,
+     "endSec": 39.809
+    },
+    {
+     "text": "so",
+     "startSec": 39.809,
+     "endSec": 40.029
+    },
+    {
+     "text": "much.",
+     "startSec": 40.029,
+     "endSec": 40.389
+    }
+   ],
+   "linking": []
+  }
+ ]
+}

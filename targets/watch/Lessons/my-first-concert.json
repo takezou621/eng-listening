@@ -1,0 +1,1189 @@
+{
+ "id": "my-first-concert",
+ "title": "My First Concert",
+ "titleJa": "初めてのコンサート",
+ "type": "monologue",
+ "level": "beginner",
+ "category": "concert",
+ "audio": "audio.m4a",
+ "durationSec": 52.623,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-20T16:28:55Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 2.016,
+   "text": "Did you ever go to a concert?",
+   "translationJa": "コンサートに行ったことはありますか？",
+   "chunks": [
+    {
+     "text": "Did you ever go to a concert?",
+     "startSec": 0.0,
+     "endSec": 1.42
+    }
+   ],
+   "words": [
+    {
+     "text": "Did",
+     "startSec": 0.0,
+     "endSec": 0.12
+    },
+    {
+     "text": "you",
+     "startSec": 0.12,
+     "endSec": 0.3
+    },
+    {
+     "text": "ever",
+     "startSec": 0.3,
+     "endSec": 0.5
+    },
+    {
+     "text": "go",
+     "startSec": 0.5,
+     "endSec": 0.84
+    },
+    {
+     "text": "to",
+     "startSec": 0.84,
+     "endSec": 0.98
+    },
+    {
+     "text": "a",
+     "startSec": 0.98,
+     "endSec": 1.08
+    },
+    {
+     "text": "concert?",
+     "startSec": 1.08,
+     "endSec": 1.42
+    }
+   ],
+   "linking": [
+    {
+     "span": "Did you",
+     "type": "palatalization",
+     "ipa": "/ˈdɪdʒu/",
+     "noteJa": "Did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジュー」のように聞こえます。"
+    },
+    {
+     "span": "to a",
+     "type": "weak-form",
+     "ipa": "/tʊ ə/",
+     "noteJa": "to が弱形になって /tʊ/ になり、次の a とつながって、「トゥー ア」ではなく「トゥア」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 2.516,
+   "endSec": 6.453,
+   "text": "I went to my first one last year, with my older sister.",
+   "translationJa": "私が初めて行ったのは去年で、姉と一緒でした。",
+   "chunks": [
+    {
+     "text": "I went to my first one last year,",
+     "startSec": 2.516,
+     "endSec": 4.336
+    },
+    {
+     "text": "with my older sister.",
+     "startSec": 4.336,
+     "endSec": 5.476
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 2.516,
+     "endSec": 2.616
+    },
+    {
+     "text": "went",
+     "startSec": 2.616,
+     "endSec": 2.816
+    },
+    {
+     "text": "to",
+     "startSec": 2.816,
+     "endSec": 2.976
+    },
+    {
+     "text": "my",
+     "startSec": 2.976,
+     "endSec": 3.136
+    },
+    {
+     "text": "first",
+     "startSec": 3.136,
+     "endSec": 3.456
+    },
+    {
+     "text": "one",
+     "startSec": 3.456,
+     "endSec": 3.756
+    },
+    {
+     "text": "last",
+     "startSec": 3.756,
+     "endSec": 3.996
+    },
+    {
+     "text": "year,",
+     "startSec": 3.996,
+     "endSec": 4.336
+    },
+    {
+     "text": "with",
+     "startSec": 4.336,
+     "endSec": 4.656
+    },
+    {
+     "text": "my",
+     "startSec": 4.656,
+     "endSec": 4.836
+    },
+    {
+     "text": "older",
+     "startSec": 4.836,
+     "endSec": 5.076
+    },
+    {
+     "text": "sister.",
+     "startSec": 5.076,
+     "endSec": 5.476
+    }
+   ],
+   "linking": [
+    {
+     "span": "last year,",
+     "type": "palatalization",
+     "ipa": "/læʃ jɪr/",
+     "noteJa": "last の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ラスト イヤー」ではなく「ラッシュ イヤー」のように聞こえます。"
+    },
+    {
+     "span": "first one",
+     "type": "elision",
+     "ipa": "/fɜrs wʌn/",
+     "noteJa": "first の語尾の /t/ が次の子音の前で脱落し、「ファースト ワン」ではなく「ファース ワン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 6.953,
+   "endSec": 10.517,
+   "text": "She had the tickets and told me, \"I'll meet you at the gate.\"",
+   "translationJa": "チケットは姉が持っていて、「ゲートで待ち合わせね」と言われました。",
+   "chunks": [
+    {
+     "text": "She had the tickets and told me,",
+     "startSec": 6.953,
+     "endSec": 8.453
+    },
+    {
+     "text": "\"I'll meet you at the gate.\"",
+     "startSec": 8.693,
+     "endSec": 9.633
+    }
+   ],
+   "words": [
+    {
+     "text": "She",
+     "startSec": 6.953,
+     "endSec": 7.113
+    },
+    {
+     "text": "had",
+     "startSec": 7.113,
+     "endSec": 7.273
+    },
+    {
+     "text": "the",
+     "startSec": 7.273,
+     "endSec": 7.433
+    },
+    {
+     "text": "tickets",
+     "startSec": 7.433,
+     "endSec": 7.693
+    },
+    {
+     "text": "and",
+     "startSec": 7.693,
+     "endSec": 7.993
+    },
+    {
+     "text": "told",
+     "startSec": 7.993,
+     "endSec": 8.173
+    },
+    {
+     "text": "me,",
+     "startSec": 8.173,
+     "endSec": 8.453
+    },
+    {
+     "text": "\"I'll",
+     "startSec": 8.693,
+     "endSec": 8.893
+    },
+    {
+     "text": "meet",
+     "startSec": 8.893,
+     "endSec": 9.033
+    },
+    {
+     "text": "you",
+     "startSec": 9.033,
+     "endSec": 9.233
+    },
+    {
+     "text": "at",
+     "startSec": 9.233,
+     "endSec": 9.333
+    },
+    {
+     "text": "the",
+     "startSec": 9.333,
+     "endSec": 9.433
+    },
+    {
+     "text": "gate.\"",
+     "startSec": 9.433,
+     "endSec": 9.633
+    }
+   ],
+   "linking": [
+    {
+     "span": "meet you",
+     "type": "palatalization",
+     "ipa": "/ˈmitʃu/",
+     "noteJa": "meet の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「ミート ユー」ではなく「ミーチュー」のように聞こえます。"
+    },
+    {
+     "span": "at the",
+     "type": "weak-form",
+     "ipa": "/ət ðə/",
+     "noteJa": "at が弱形になって /ət/ になり、the も /ðə/ になって、「アット ザ」ではなく「アッ ザ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 11.017,
+   "endSec": 15.588,
+   "text": "Before I left home, my mom said, \"Don't forget your earplugs!\"",
+   "translationJa": "家を出る前、母に「耳栓を忘れないでね！」と言われました。",
+   "chunks": [
+    {
+     "text": "Before I left home,",
+     "startSec": 11.017,
+     "endSec": 12.077
+    },
+    {
+     "text": "my mom said,",
+     "startSec": 12.337,
+     "endSec": 13.077
+    },
+    {
+     "text": "\"Don't forget your earplugs!\"",
+     "startSec": 13.337,
+     "endSec": 14.637
+    }
+   ],
+   "words": [
+    {
+     "text": "Before",
+     "startSec": 11.017,
+     "endSec": 11.257
+    },
+    {
+     "text": "I",
+     "startSec": 11.257,
+     "endSec": 11.477
+    },
+    {
+     "text": "left",
+     "startSec": 11.477,
+     "endSec": 11.657
+    },
+    {
+     "text": "home,",
+     "startSec": 11.657,
+     "endSec": 12.077
+    },
+    {
+     "text": "my",
+     "startSec": 12.337,
+     "endSec": 12.457
+    },
+    {
+     "text": "mom",
+     "startSec": 12.457,
+     "endSec": 12.657
+    },
+    {
+     "text": "said,",
+     "startSec": 12.657,
+     "endSec": 13.077
+    },
+    {
+     "text": "\"Don't",
+     "startSec": 13.337,
+     "endSec": 13.577
+    },
+    {
+     "text": "forget",
+     "startSec": 13.577,
+     "endSec": 13.837
+    },
+    {
+     "text": "your",
+     "startSec": 13.837,
+     "endSec": 14.097
+    },
+    {
+     "text": "earplugs!\"",
+     "startSec": 14.097,
+     "endSec": 14.637
+    }
+   ],
+   "linking": [
+    {
+     "span": "forget your",
+     "type": "palatalization",
+     "ipa": "/fərˈɡɛtʃər/",
+     "noteJa": "forget の語尾の /t/ が次の your の /j/ と混ざって /tʃ/ になり、「フォーゲット ユア」ではなく「ファゲッチャー」のように聞こえます。"
+    },
+    {
+     "span": "left home,",
+     "type": "elision",
+     "ipa": "/lɛf hoʊm/",
+     "noteJa": "left の語尾の /t/ が次の子音の前で脱落し、「レフト ホーム」ではなく「レフ ホーム」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 16.088,
+   "endSec": 19.798,
+   "text": "The line was long, so I'd advise you to get there early.",
+   "translationJa": "列が長かったので、早めに行くことをおすすめします。",
+   "chunks": [
+    {
+     "text": "The line was long,",
+     "startSec": 16.088,
+     "endSec": 16.988
+    },
+    {
+     "text": "so I'd advise you to get there early.",
+     "startSec": 17.308,
+     "endSec": 18.968
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 16.088,
+     "endSec": 16.188
+    },
+    {
+     "text": "line",
+     "startSec": 16.188,
+     "endSec": 16.388
+    },
+    {
+     "text": "was",
+     "startSec": 16.388,
+     "endSec": 16.608
+    },
+    {
+     "text": "long,",
+     "startSec": 16.608,
+     "endSec": 16.988
+    },
+    {
+     "text": "so",
+     "startSec": 17.308,
+     "endSec": 17.448
+    },
+    {
+     "text": "I'd",
+     "startSec": 17.448,
+     "endSec": 17.648
+    },
+    {
+     "text": "advise",
+     "startSec": 17.648,
+     "endSec": 17.888
+    },
+    {
+     "text": "you",
+     "startSec": 17.888,
+     "endSec": 18.188
+    },
+    {
+     "text": "to",
+     "startSec": 18.188,
+     "endSec": 18.288
+    },
+    {
+     "text": "get",
+     "startSec": 18.288,
+     "endSec": 18.448
+    },
+    {
+     "text": "there",
+     "startSec": 18.448,
+     "endSec": 18.628
+    },
+    {
+     "text": "early.",
+     "startSec": 18.628,
+     "endSec": 18.968
+    }
+   ],
+   "linking": [
+    {
+     "span": "advise you",
+     "type": "palatalization",
+     "ipa": "/ədˈvaɪʒu/",
+     "noteJa": "advise の語尾の /z/ が次の you の /j/ と混ざって /ʒ/ になり、「アドバイズ ユー」ではなく「アドバイジュー」のように聞こえます。"
+    },
+    {
+     "span": "there early.",
+     "type": "linking",
+     "ipa": "/ðɛrˈɜrli/",
+     "noteJa": "there の語尾の /r/ が次の early の母音とつながり、「ゼア アーリー」ではなく「ゼアラーリー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 20.298,
+   "endSec": 24.513,
+   "text": "When the lights went down, the singer shouted, \"Put your hands up!\"",
+   "translationJa": "照明が暗くなると、歌手が「手を上げて！」と叫びました。",
+   "chunks": [
+    {
+     "text": "When the lights went down,",
+     "startSec": 20.298,
+     "endSec": 21.458
+    },
+    {
+     "text": "the singer shouted,",
+     "startSec": 21.718,
+     "endSec": 22.498
+    },
+    {
+     "text": "\"Put your hands up!\"",
+     "startSec": 22.858,
+     "endSec": 23.658
+    }
+   ],
+   "words": [
+    {
+     "text": "When",
+     "startSec": 20.298,
+     "endSec": 20.438
+    },
+    {
+     "text": "the",
+     "startSec": 20.438,
+     "endSec": 20.558
+    },
+    {
+     "text": "lights",
+     "startSec": 20.558,
+     "endSec": 20.778
+    },
+    {
+     "text": "went",
+     "startSec": 20.778,
+     "endSec": 21.058
+    },
+    {
+     "text": "down,",
+     "startSec": 21.058,
+     "endSec": 21.458
+    },
+    {
+     "text": "the",
+     "startSec": 21.718,
+     "endSec": 21.818
+    },
+    {
+     "text": "singer",
+     "startSec": 21.818,
+     "endSec": 22.018
+    },
+    {
+     "text": "shouted,",
+     "startSec": 22.018,
+     "endSec": 22.498
+    },
+    {
+     "text": "\"Put",
+     "startSec": 22.858,
+     "endSec": 22.958
+    },
+    {
+     "text": "your",
+     "startSec": 22.958,
+     "endSec": 23.138
+    },
+    {
+     "text": "hands",
+     "startSec": 23.138,
+     "endSec": 23.358
+    },
+    {
+     "text": "up!\"",
+     "startSec": 23.358,
+     "endSec": 23.658
+    }
+   ],
+   "linking": [
+    {
+     "span": "\"Put your",
+     "type": "palatalization",
+     "ipa": "/ˈpʊtʃər/",
+     "noteJa": "Put の語尾の /t/ が次の your の /j/ と混ざって /tʃ/ になり、「プット ユア」ではなく「プッチャー」のように聞こえます。"
+    },
+    {
+     "span": "went down,",
+     "type": "elision",
+     "ipa": "/wɛn daʊn/",
+     "noteJa": "went の語尾の /t/ が次の子音の前で脱落し、「ウェント ダウン」ではなく「ウェン ダウン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 25.013,
+   "endSec": 28.896,
+   "text": "The music was so loud, and I could feel it in my chest.",
+   "translationJa": "音がとても大きくて、胸に響くのを感じました。",
+   "chunks": [
+    {
+     "text": "The music was so loud,",
+     "startSec": 25.013,
+     "endSec": 26.353
+    },
+    {
+     "text": "and I could feel it in my chest.",
+     "startSec": 26.553,
+     "endSec": 27.913
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 25.013,
+     "endSec": 25.113
+    },
+    {
+     "text": "music",
+     "startSec": 25.113,
+     "endSec": 25.373
+    },
+    {
+     "text": "was",
+     "startSec": 25.373,
+     "endSec": 25.673
+    },
+    {
+     "text": "so",
+     "startSec": 25.673,
+     "endSec": 25.933
+    },
+    {
+     "text": "loud,",
+     "startSec": 25.933,
+     "endSec": 26.353
+    },
+    {
+     "text": "and",
+     "startSec": 26.553,
+     "endSec": 26.673
+    },
+    {
+     "text": "I",
+     "startSec": 26.673,
+     "endSec": 26.773
+    },
+    {
+     "text": "could",
+     "startSec": 26.773,
+     "endSec": 26.933
+    },
+    {
+     "text": "feel",
+     "startSec": 26.933,
+     "endSec": 27.173
+    },
+    {
+     "text": "it",
+     "startSec": 27.173,
+     "endSec": 27.353
+    },
+    {
+     "text": "in",
+     "startSec": 27.353,
+     "endSec": 27.453
+    },
+    {
+     "text": "my",
+     "startSec": 27.453,
+     "endSec": 27.593
+    },
+    {
+     "text": "chest.",
+     "startSec": 27.593,
+     "endSec": 27.913
+    }
+   ],
+   "linking": [
+    {
+     "span": "and I",
+     "type": "weak-form",
+     "ipa": "/ən aɪ/",
+     "noteJa": "and が弱形になって /ən/ になり、次の I とつながって、「アンドアイ」ではなく「アナイ」のように聞こえます。"
+    },
+    {
+     "span": "feel it",
+     "type": "linking",
+     "ipa": "/ˈfilɪt/",
+     "noteJa": "feel の語尾の /l/ が次の it の母音とつながり、「フィール イット」ではなく「フィーリット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 29.396,
+   "endSec": 33.701,
+   "text": "Between songs, the singer said, \"We're so glad you came tonight!\"",
+   "translationJa": "曲の合間に、歌手が「今夜は来てくれてありがとう！」と言いました。",
+   "chunks": [
+    {
+     "text": "Between songs,",
+     "startSec": 29.396,
+     "endSec": 30.176
+    },
+    {
+     "text": "the singer said,",
+     "startSec": 30.476,
+     "endSec": 31.216
+    },
+    {
+     "text": "\"We're so glad you came tonight!\"",
+     "startSec": 31.476,
+     "endSec": 32.736
+    }
+   ],
+   "words": [
+    {
+     "text": "Between",
+     "startSec": 29.396,
+     "endSec": 29.716
+    },
+    {
+     "text": "songs,",
+     "startSec": 29.716,
+     "endSec": 30.176
+    },
+    {
+     "text": "the",
+     "startSec": 30.476,
+     "endSec": 30.576
+    },
+    {
+     "text": "singer",
+     "startSec": 30.576,
+     "endSec": 30.756
+    },
+    {
+     "text": "said,",
+     "startSec": 30.756,
+     "endSec": 31.216
+    },
+    {
+     "text": "\"We're",
+     "startSec": 31.476,
+     "endSec": 31.636
+    },
+    {
+     "text": "so",
+     "startSec": 31.636,
+     "endSec": 31.816
+    },
+    {
+     "text": "glad",
+     "startSec": 31.816,
+     "endSec": 32.056
+    },
+    {
+     "text": "you",
+     "startSec": 32.056,
+     "endSec": 32.296
+    },
+    {
+     "text": "came",
+     "startSec": 32.296,
+     "endSec": 32.496
+    },
+    {
+     "text": "tonight!\"",
+     "startSec": 32.496,
+     "endSec": 32.736
+    }
+   ],
+   "linking": [
+    {
+     "span": "glad you",
+     "type": "palatalization",
+     "ipa": "/ˈɡlædʒu/",
+     "noteJa": "glad の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「グラッド ユー」ではなく「グラジュー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 34.201,
+   "endSec": 38.375,
+   "text": "Then she asked, \"Would you sing with us?\" and everyone sang along.",
+   "translationJa": "それから「一緒に歌ってくれる？」と呼びかけ、会場のみんなが一緒に歌いました。",
+   "chunks": [
+    {
+     "text": "Then she asked,",
+     "startSec": 34.201,
+     "endSec": 34.981
+    },
+    {
+     "text": "\"Would you sing with us?\"",
+     "startSec": 35.261,
+     "endSec": 36.121
+    },
+    {
+     "text": "and everyone sang along.",
+     "startSec": 36.121,
+     "endSec": 37.521
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 34.201,
+     "endSec": 34.381
+    },
+    {
+     "text": "she",
+     "startSec": 34.381,
+     "endSec": 34.601
+    },
+    {
+     "text": "asked,",
+     "startSec": 34.601,
+     "endSec": 34.981
+    },
+    {
+     "text": "\"Would",
+     "startSec": 35.261,
+     "endSec": 35.361
+    },
+    {
+     "text": "you",
+     "startSec": 35.361,
+     "endSec": 35.501
+    },
+    {
+     "text": "sing",
+     "startSec": 35.501,
+     "endSec": 35.721
+    },
+    {
+     "text": "with",
+     "startSec": 35.721,
+     "endSec": 35.961
+    },
+    {
+     "text": "us?\"",
+     "startSec": 35.961,
+     "endSec": 36.121
+    },
+    {
+     "text": "and",
+     "startSec": 36.121,
+     "endSec": 36.441
+    },
+    {
+     "text": "everyone",
+     "startSec": 36.441,
+     "endSec": 36.741
+    },
+    {
+     "text": "sang",
+     "startSec": 36.741,
+     "endSec": 37.101
+    },
+    {
+     "text": "along.",
+     "startSec": 37.101,
+     "endSec": 37.521
+    }
+   ],
+   "linking": [
+    {
+     "span": "\"Would you",
+     "type": "palatalization",
+     "ipa": "/ˈwʊdʒu/",
+     "noteJa": "Would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウッジュー」のように聞こえます。"
+    },
+    {
+     "span": "sang along.",
+     "type": "linking",
+     "ipa": "/sæŋəˈlɔŋ/",
+     "noteJa": "sang の語尾の /ŋ/ が次の along の母音とつながり、「サング アロング」ではなく「サンガロング」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 38.875,
+   "endSec": 42.781,
+   "text": "At the end, I had lost my voice, but I didn't care.",
+   "translationJa": "最後には声がかれていましたが、気になりませんでした。",
+   "chunks": [
+    {
+     "text": "At the end,",
+     "startSec": 38.875,
+     "endSec": 39.375
+    },
+    {
+     "text": "I had lost my voice,",
+     "startSec": 39.615,
+     "endSec": 40.775
+    },
+    {
+     "text": "but I didn't care.",
+     "startSec": 40.775,
+     "endSec": 41.895
+    }
+   ],
+   "words": [
+    {
+     "text": "At",
+     "startSec": 38.875,
+     "endSec": 38.975
+    },
+    {
+     "text": "the",
+     "startSec": 38.975,
+     "endSec": 39.115
+    },
+    {
+     "text": "end,",
+     "startSec": 39.115,
+     "endSec": 39.375
+    },
+    {
+     "text": "I",
+     "startSec": 39.615,
+     "endSec": 39.715
+    },
+    {
+     "text": "had",
+     "startSec": 39.715,
+     "endSec": 39.875
+    },
+    {
+     "text": "lost",
+     "startSec": 39.875,
+     "endSec": 40.095
+    },
+    {
+     "text": "my",
+     "startSec": 40.095,
+     "endSec": 40.415
+    },
+    {
+     "text": "voice,",
+     "startSec": 40.415,
+     "endSec": 40.775
+    },
+    {
+     "text": "but",
+     "startSec": 40.775,
+     "endSec": 41.195
+    },
+    {
+     "text": "I",
+     "startSec": 41.195,
+     "endSec": 41.315
+    },
+    {
+     "text": "didn't",
+     "startSec": 41.315,
+     "endSec": 41.635
+    },
+    {
+     "text": "care.",
+     "startSec": 41.635,
+     "endSec": 41.895
+    }
+   ],
+   "linking": [
+    {
+     "span": "lost my",
+     "type": "elision",
+     "ipa": "/lɔs maɪ/",
+     "noteJa": "lost の語尾の /t/ が次の子音の前で脱落し、「ロスト マイ」ではなく「ロス マイ」のように聞こえます。"
+    },
+    {
+     "span": "but I",
+     "type": "weak-form",
+     "ipa": "/bət aɪ/",
+     "noteJa": "but が弱形になって /bət/ になり、次の I とつながって、「バット アイ」ではなく「バッタイ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 43.281,
+   "endSec": 47.636,
+   "text": "On the way home, my sister said, \"I bet you want to go again.\"",
+   "translationJa": "帰り道、姉に「また行きたくなったでしょ」と言われました。",
+   "chunks": [
+    {
+     "text": "On the way home,",
+     "startSec": 43.281,
+     "endSec": 44.081
+    },
+    {
+     "text": "my sister said,",
+     "startSec": 44.301,
+     "endSec": 45.161
+    },
+    {
+     "text": "\"I bet you want to go again.\"",
+     "startSec": 45.481,
+     "endSec": 46.821
+    }
+   ],
+   "words": [
+    {
+     "text": "On",
+     "startSec": 43.281,
+     "endSec": 43.401
+    },
+    {
+     "text": "the",
+     "startSec": 43.401,
+     "endSec": 43.521
+    },
+    {
+     "text": "way",
+     "startSec": 43.521,
+     "endSec": 43.701
+    },
+    {
+     "text": "home,",
+     "startSec": 43.701,
+     "endSec": 44.081
+    },
+    {
+     "text": "my",
+     "startSec": 44.301,
+     "endSec": 44.421
+    },
+    {
+     "text": "sister",
+     "startSec": 44.421,
+     "endSec": 44.681
+    },
+    {
+     "text": "said,",
+     "startSec": 44.681,
+     "endSec": 45.161
+    },
+    {
+     "text": "\"I",
+     "startSec": 45.481,
+     "endSec": 45.601
+    },
+    {
+     "text": "bet",
+     "startSec": 45.601,
+     "endSec": 45.801
+    },
+    {
+     "text": "you",
+     "startSec": 45.801,
+     "endSec": 45.981
+    },
+    {
+     "text": "want",
+     "startSec": 45.981,
+     "endSec": 46.121
+    },
+    {
+     "text": "to",
+     "startSec": 46.121,
+     "endSec": 46.281
+    },
+    {
+     "text": "go",
+     "startSec": 46.281,
+     "endSec": 46.421
+    },
+    {
+     "text": "again.\"",
+     "startSec": 46.421,
+     "endSec": 46.821
+    }
+   ],
+   "linking": [
+    {
+     "span": "bet you",
+     "type": "palatalization",
+     "ipa": "/ˈbɛtʃu/",
+     "noteJa": "bet の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「ベット ユー」ではなく「ベッチュー」のように聞こえます。"
+    },
+    {
+     "span": "want to",
+     "type": "reduction",
+     "ipa": "/ˈwɑnə/",
+     "noteJa": "want to が縮まって /ˈwɑnə/ のように発音され、「ウォント トゥー」ではなく「ワナ」に近く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 48.136,
+   "endSec": 52.623,
+   "text": "She was right. This year, we already have tickets for two more shows.",
+   "translationJa": "姉の言う通りでした。今年は、もう 2 公演分のチケットを持っています。",
+   "chunks": [
+    {
+     "text": "She was right.",
+     "startSec": 48.136,
+     "endSec": 48.876
+    },
+    {
+     "text": "This year,",
+     "startSec": 49.216,
+     "endSec": 49.736
+    },
+    {
+     "text": "we already have tickets for two more shows.",
+     "startSec": 49.736,
+     "endSec": 52.016
+    }
+   ],
+   "words": [
+    {
+     "text": "She",
+     "startSec": 48.136,
+     "endSec": 48.316
+    },
+    {
+     "text": "was",
+     "startSec": 48.316,
+     "endSec": 48.496
+    },
+    {
+     "text": "right.",
+     "startSec": 48.496,
+     "endSec": 48.876
+    },
+    {
+     "text": "This",
+     "startSec": 49.216,
+     "endSec": 49.396
+    },
+    {
+     "text": "year,",
+     "startSec": 49.396,
+     "endSec": 49.736
+    },
+    {
+     "text": "we",
+     "startSec": 49.736,
+     "endSec": 50.036
+    },
+    {
+     "text": "already",
+     "startSec": 50.036,
+     "endSec": 50.276
+    },
+    {
+     "text": "have",
+     "startSec": 50.276,
+     "endSec": 50.656
+    },
+    {
+     "text": "tickets",
+     "startSec": 50.656,
+     "endSec": 50.916
+    },
+    {
+     "text": "for",
+     "startSec": 50.916,
+     "endSec": 51.236
+    },
+    {
+     "text": "two",
+     "startSec": 51.236,
+     "endSec": 51.436
+    },
+    {
+     "text": "more",
+     "startSec": 51.436,
+     "endSec": 51.656
+    },
+    {
+     "text": "shows.",
+     "startSec": 51.656,
+     "endSec": 52.016
+    }
+   ],
+   "linking": [
+    {
+     "span": "This year,",
+     "type": "palatalization",
+     "ipa": "/ðɪʃ jɪr/",
+     "noteJa": "This の語尾の /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ディス イヤー」ではなく「ディッシュ イヤー」のように聞こえます。"
+    },
+    {
+     "span": "for two",
+     "type": "weak-form",
+     "ipa": "/fər tu/",
+     "noteJa": "for が弱形になって /fər/ になり、「フォー トゥー」ではなく「ファ トゥー」のように軽く聞こえます。"
+    }
+   ]
+  }
+ ]
+}

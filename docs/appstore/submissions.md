@@ -2,6 +2,36 @@
 
 ミミトレ (App ID 6837503600) の審査提出記録。run ID・時刻・ゲート結果を残す。
 
+## v1.45 (build 57) — 2026-12-21 (希少音変化レッスン拡充・第 21 波 #104 weak-form 補強 + palatalization 補強 + v1.44 承認記録)
+
+- セッション開始: 2026-12-21 01:15 JST。v1.44 (build 56) の公開検知 (iTunes Lookup jp = 1.44 @ `2026-12-20T15:55:12Z` = `2026-12-21 00:55:12 JST`、監督側 01:09 JST 定期チェック) により自動開始 (オーナー決定 2026-12-07 / 2026-12-14)。提出期限 04:15 JST。release-prep #231。提出経路・時刻・ゲート結果は申請記録 PR で追記する。開始時の Mac mini 負荷は load averages 4.90 / 5.37 / 5.29 (上位は Xcode 同梱 Python 97.2%・シミュレータの facetimemessagestored 41.7% / managedappdistributiond 41.3%・mlhostd 41.2%・WindowServer 37.9% で、他作業によるものと判断して止めていない)。
+- 内容テーマ: **希少音変化レッスン拡充・第 21 波 (#104) — 第 12〜20 波棚卸し後の最薄タイプ weak-form (弱形) と palatalization (口蓋化) の補強** および **v1.44 (build 56) の承認記録転記**。
+  - 根拠 (本版前の全 89 レッスン / 1,027 文 / 注釈 1,561 件の実物棚卸し・01:15 JST、`origin/main` = `475181d`): linking 358 (83 本) / flapping 180 (65 本) / assimilation 178 (23 本) / intrusion 178 (30 本) / reduction 172 (38 本) / elision 171 (52 本) / **palatalization 164 (34 本・焦点特化 14 本)** / **weak-form 160 (47 本・焦点特化 4 本)**。最薄は weak-form、次点は palatalization で、v1.44 台帳の見込み (「本版後の最薄は weak-form 160 / palatalization 164」) と一致した。
+  - 新規レッスン 4 本を既存パイプライン (Google Cloud TTS Neural2 / `configHash = 1b1725b9a69efe25` 不変) で生成し、iPhone 登録表 (`src/features/lesson/registry.ts`) と Apple Watch 同梱資産 (`targets/watch/Lessons/` 186 ファイル、`targets/watch/LocalPlayback.swift` の `orderedIds`) を全 93 本へ更新した。台本はセッション内で執筆した。omp は既定モデルの資格情報がなく (`ZAI_API_KEY` 未設定。01:15 JST に `omp -p` で確認し、`models.yml` かプロバイダのキーを求めるエラーで停止)、指示の例外規定に従い DSH 本体で実施した。検証には `generate_scripts.py` の `validate_script` (focus `{type, minCount}` を含む) と、注釈 span が句読点・引用符込みの空白区切りトークン列に一意に一致し、同じ行の span どうしが重ならないかの確認を使った。生成物でも新規 4 本の 92 注釈すべてが単語列と完全一致する (アプリの `wordLinkMap` で表示される) ことを確認した。TTS 前に独立レビュー (Claude サブエージェント) を実施し、要修正 2 件 (ボードゲーム L12 `wanted to` の IPA が `want to` の縮約形 /ˈwɑnə/ になっていた → 既存 `my-first-fishing-trip` と同じ /ˈwɑnəɾə/「ワナラ」に、自転車店 L10 の「待っている間に」が L8・L9・L12 の「一度店を出て後で取りに来る」と矛盾 → `before I go?`) と推奨・軽微 11 件 (自転車店 L6 の応答を `I ride to work every day` に、`of` の弱形のカナを IPA /əv/ に合わせ「アヴ」に、母音の前の弱形 `to` を /tʊ/ に (3 か所)、コンサート L6 の呼びかけを姉ではなく歌手に、`Let me` を既存 11 件と同じ reduction /ˈlɛmi/ に、`near my station` → `near the station`、`for you` のカナ、`asked if` の IPA 表記、`next to` のカナを既存表記に統一、訳文 3 か所) を反映した。`but I` のカナ (「バッタイ」) は既存の基準レッスンと同じ表記のため据え置いた。
+    - `at-the-movie-theater` (会話・初級・映画館でチケットを買う): 弱形 14 件 (注釈計 21)
+    - `my-first-board-game-night` (モノローグ・中級・初めてのボードゲーム会): 弱形 17 件 (注釈計 25)
+    - `at-the-bike-shop` (会話・中級・自転車店でブレーキを直してもらう): 口蓋化 11 件 (注釈計 23)
+    - `my-first-concert` (モノローグ・初級・初めてのコンサート): 口蓋化 10 件 (注釈計 23)
+  - 音変化タイプ別の母数 (前後・全レッスン 89 → 93 本 / 1,027 → 1,076 文 / 注釈 1,561 → 1,653 件):
+    - `weak-form` (弱形): **47 → 51 レッスン** / **160 → 201 注釈** (+41)。焦点特化レッスンは **4 → 6 本**。
+    - `palatalization` (口蓋化): **34 → 37 レッスン** / **164 → 186 注釈** (+22)。焦点特化レッスンは **14 → 16 本**。
+    - 参考: linking 358 → 369 件、flapping 180 → 185 件、elision 171 → 179 件、reduction 172 → 176 件、assimilation 178 → 179 件、intrusion 178 件 (変化なし)。会話 53 → 55 本 / モノローグ 36 → 38 本、初級 46 → 48 本 / 中級 43 → 45 本。本版後の最薄は reduction 176 / intrusion 178。
+  - TTS 使用量 (`tools/content/usage/monthly-2026-12.json`): 2026-12 累計 **85,221 → 88,308 文字 / 1,151 → 1,208 リクエスト** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 9.81%)。内訳は新規 4 本の初回生成 2,736 文字、一貫性ゲート FAIL 行の文面調整と再生成 239 文字 (映画館 L5 話速 2.19 wps・L6 話速 3.69 wps、自転車店 L4 F0 155.3 Hz・L11 話速 2.52 wps。L5 は `That'll be twenty-four dollars for the two of you.`、L6 は冒頭に `Okay.`、L11 は末尾を `I just had one.` に、L4 は冒頭の `Sure.` を外し `I really need it.` を追加。Neural2 は同じ文面だと同じ音声になるため文面を変えた)、および置換スクリプトの失敗で文面を変えないまま 3 行を再生成した 112 文字 (同じ音声で FAIL のまま。作業ミスとして記録)。最終的に 4 本とも GATE PASS。
+  - アプリバージョンを `src/config/appConfig.json` で `1.44 → 1.45` に更新。説明文・プロモーションテキスト・レビューノートの収録数を 93 本 / 1,653 か所 (会話 55・モノローグ 38・初級 48・中級 45) に更新した (効果の断言・競合への言及は追加していない。レビューノートは 4,000 文字上限のため 1.36〜1.44 の記述を統合)。What's New (ja) を追加。価格・課金・法務申告・アプリ本体コードの変更は無し。advanced レベルは導入していない。
+
+### 前版 v1.44 (build 56) の承認・公開 (2026-12-21 00:55 JST 公開 / 01:09 JST 監督側公開確認・01:15 JST v1.45 セッション記録)
+
+v1.44 の申請記録 PR #230 が open のまま v1.44 節を変更しているため、衝突を避けて本節に置いた。
+
+| 項目 | 値 | 取得元・時刻 |
+|---|---|---|
+| 公開日時 | **2026-12-20T15:55:12Z (= 2026-12-21 00:55:12 JST)** / version 1.44 | iTunes Lookup (`id=6837503600&country=jp`、キャッシュバスター付き、`currentVersionReleaseDate`)。監督側の 01:09 JST 定期チェックで実物確認、v1.45 セッションが 01:15 JST に再確認 (jp = 1.44) |
+| reviewSubmission | `f8daf5d1-783b-44cd-b338-d35f06b1145f` (IOS)、submittedDate `2026-12-19T21:11:04.264Z` (= `2026-12-20 06:11:04 JST`)、state = **COMPLETE**、item 1 件 = **APPROVED** | ASC API (`apps/6837503600/reviewSubmissions` + `/reviewSubmissions/{id}/items`) / 2026-12-21 01:15 JST |
+| ASC 版状態 | **v1.44 = READY_FOR_SALE** (version `e1d5aa64-dec3-4810-a46f-4ffd9a4fd32d`、createdDate `2026-12-19T13:10:22-08:00` = `2026-12-20 06:10:22 JST`、`releaseType = AFTER_APPROVAL`) / `appStoreState = READY_FOR_SALE` / `appVersionState = READY_FOR_DISTRIBUTION` | ASC API (`apps/6837503600/appStoreVersions?include=build`) / 2026-12-21 01:15 JST |
+| build | **56** (id `14130e9e-ab55-4a5e-a899-f6d346502b94`、`processingState = VALID`、`usesNonExemptEncryption = false`、uploadedDate `2026-12-19T13:07:27-08:00` = `2026-12-20 06:07:27 JST`)。版に割当たる build を `include=build` で確認。ASC の最大 build = 56 → 次は **build 57** | ASC API (`builds?filter[app]=6837503600&sort=-uploadedDate`・`appStoreVersions?…&include=build`) / 2026-12-21 01:15 JST |
+| 申請記録 PR | **PR #230 は open のまま未マージ** (`docs(appstore): v1.44 (build 56) 申請記録を追記`)。v1.44 の提出経路・提出前ゲートの記録は #230 側にある。v1.45 の実施指示でマージ対象として明示されていないため、本セッションでは #230 をマージしていない | `gh pr list --state all` / 2026-12-21 01:15 JST |
+| 所要 | 提出 `2026-12-20 06:11:04 JST` (`submittedDate`) → 公開 `2026-12-21 00:55:12 JST` = **約 18 時間 44 分** (前版 v1.43 は約 11 時間 58 分) | `submittedDate` (ASC API) と公開日時 (Lookup) から算出 |
+
 ## v1.44 (build 56) — 2026-12-20 (希少音変化レッスン拡充・第 20 波 #104 reduction 補強 + assimilation 補強 + v1.43 承認記録)
 
 - セッション開始: 2026-12-20 05:34 JST。v1.43 (build 55) の公開検知 (iTunes Lookup jp = 1.43 @ `2026-12-19T20:15:49Z` = `2026-12-20 05:15:49 JST`、監督側 05:29 JST 定期チェック) により自動開始 (オーナー決定 2026-12-07 / 2026-12-14)。提出期限 08:34 JST。release-prep #228。提出経路・時刻・ゲート結果は申請記録 PR で追記する。開始時の Mac mini 負荷は load averages 3.31 / 4.13 / 4.15 (上位は Xcode 同梱 Python 97.5%・mlhostd 28%・シミュレータの managedappdistributiond 27.6% / facetimemessagestored 26.8%・WindowServer 20% で、他作業によるものと判断して止めていない)。

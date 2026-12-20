@@ -1418,6 +1418,72 @@
         "type": "assimilation",
         "minCount": 8
       }
+    },
+    {
+      "id": "at-the-movie-theater",
+      "title": "At the Movie Theater",
+      "titleJa": "映画館でチケットを買う",
+      "type": "conversation",
+      "level": "beginner",
+      "category": "movie-theater",
+      "situation": "映画館のチケット売り場で、客 (Lisa) が友人と見る夜 7 時の回のチケットを買い、座席・支払い・売店の場所・開場時刻を確かめる会話。音変化注釈は弱形 (weak-form) を中心に配置する: 機能語が弱く短く発音されるもの (can I / for you / for the / at the / and I / like to / Can I / Of course / And where / some popcorn / of theater / Should we / plenty of)。強く発音される機能語には weak-form を付けない。レッスン全体で weak-form を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "female",
+        "male"
+      ],
+      "focus": {
+        "type": "weak-form",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "my-first-board-game-night",
+      "title": "My First Board Game Night",
+      "titleJa": "初めてのボードゲーム会",
+      "type": "monologue",
+      "level": "intermediate",
+      "category": "board-games",
+      "situation": "駅の近くのカフェで開かれたボードゲーム会に初めて一人で参加した人が、その夜を振り返るモノローグ。知らない人ばかりで緊張したこと・同じテーブルの先生と大学生・ルールの説明と失敗・2 戦目で上達したこと・先生の勝利とほめ言葉・あっという間の 3 時間・来月また来る約束を描く。音変化注釈は弱形 (weak-form) を中心に配置する: 機能語が弱く短く発音されるもの (to a / was a / from the / of them / and the / to me / but I / of my / for sheep / and I / were planning / and a / but she / for almost / to it)。強く発音される機能語には weak-form を付けない。レッスン全体で weak-form を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "narrator"
+      ],
+      "focus": {
+        "type": "weak-form",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "at-the-bike-shop",
+      "title": "At the Bike Shop",
+      "titleJa": "自転車店でブレーキを直してもらう",
+      "type": "conversation",
+      "level": "intermediate",
+      "category": "bike-shop",
+      "situation": "去年買った自転車のブレーキの効きが弱くなった客 (Hiro) が、自転車店の整備士 (Sarah) に点検を頼み、原因・料金・連絡先・受け取りの時間を確かめる会話。音変化注釈は口蓋化 (palatalization) を中心に配置する: 語尾の /t/ /d/ /s/ /z/ が次の you / your / year の /j/ と混ざって /tʃ/ /dʒ/ /ʃ/ /ʒ/ になるもの (did you / last year / Could you / Would you / Don't you / What's your / need your / would you / send you / get you / let you)。口蓋化が起きない語の組には palatalization を付けない。レッスン全体で palatalization を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "female",
+        "male"
+      ],
+      "focus": {
+        "type": "palatalization",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "my-first-concert",
+      "title": "My First Concert",
+      "titleJa": "初めてのコンサート",
+      "type": "monologue",
+      "level": "beginner",
+      "category": "concert",
+      "situation": "去年、姉に誘われて初めてコンサートに行った人が、聞き手に語りかけながら振り返るモノローグ。待ち合わせ・母から耳栓を忘れないよう言われたこと・早めに並ぶ助言・会場の大きな音・歌手の呼びかけと合唱・声がかれたこと・帰り道の姉の一言・今年のチケットを描く。音変化注釈は口蓋化 (palatalization) を中心に配置する: 語尾の /t/ /d/ /s/ /z/ が次の you / your / year の /j/ と混ざって /tʃ/ /dʒ/ /ʃ/ /ʒ/ になるもの (Did you / last year / meet you / forget your / advise you / Put your / glad you / Would you / bet you / This year)。口蓋化が起きない語の組には palatalization を付けない。レッスン全体で palatalization を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "narrator"
+      ],
+      "focus": {
+        "type": "palatalization",
+        "minCount": 8
+      }
     }
   ]
 }

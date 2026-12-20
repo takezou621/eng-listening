@@ -1,0 +1,1220 @@
+{
+ "id": "at-the-bike-shop",
+ "title": "At the Bike Shop",
+ "titleJa": "自転車店でブレーキを直してもらう",
+ "type": "conversation",
+ "level": "intermediate",
+ "category": "bike-shop",
+ "audio": "audio.m4a",
+ "durationSec": 48.482,
+ "speakerNames": {
+  "female": "Sarah",
+  "male": "Hiro"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-20T16:28:45Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "female",
+   "startSec": 0.0,
+   "endSec": 2.88,
+   "text": "Hi, did you bring your bike in for a checkup?",
+   "translationJa": "こんにちは。自転車の点検でいらっしゃいましたか？",
+   "chunks": [
+    {
+     "text": "Hi,",
+     "startSec": 0.0,
+     "endSec": 0.34
+    },
+    {
+     "text": "did you bring your bike in for a checkup?",
+     "startSec": 0.62,
+     "endSec": 2.36
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi,",
+     "startSec": 0.0,
+     "endSec": 0.34
+    },
+    {
+     "text": "did",
+     "startSec": 0.62,
+     "endSec": 0.8
+    },
+    {
+     "text": "you",
+     "startSec": 0.8,
+     "endSec": 0.94
+    },
+    {
+     "text": "bring",
+     "startSec": 0.94,
+     "endSec": 1.1
+    },
+    {
+     "text": "your",
+     "startSec": 1.1,
+     "endSec": 1.26
+    },
+    {
+     "text": "bike",
+     "startSec": 1.26,
+     "endSec": 1.44
+    },
+    {
+     "text": "in",
+     "startSec": 1.44,
+     "endSec": 1.7
+    },
+    {
+     "text": "for",
+     "startSec": 1.7,
+     "endSec": 1.88
+    },
+    {
+     "text": "a",
+     "startSec": 1.88,
+     "endSec": 1.96
+    },
+    {
+     "text": "checkup?",
+     "startSec": 1.96,
+     "endSec": 2.36
+    }
+   ],
+   "linking": [
+    {
+     "span": "did you",
+     "type": "palatalization",
+     "ipa": "/ˈdɪdʒu/",
+     "noteJa": "did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジュー」のように聞こえます。"
+    },
+    {
+     "span": "for a",
+     "type": "weak-form",
+     "ipa": "/fər ə/",
+     "noteJa": "for が弱形になって /fər/ になり、次の a とつながって、「フォー ア」ではなく「ファラ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "male",
+   "startSec": 3.38,
+   "endSec": 7.307,
+   "text": "Yes. I bought it last year, but the brakes feel weak now.",
+   "translationJa": "はい。去年買ったんですが、最近ブレーキの効きが弱くて。",
+   "chunks": [
+    {
+     "text": "Yes.",
+     "startSec": 3.38,
+     "endSec": 3.62
+    },
+    {
+     "text": "I bought it last year,",
+     "startSec": 4.0,
+     "endSec": 4.98
+    },
+    {
+     "text": "but the brakes feel weak now.",
+     "startSec": 5.2,
+     "endSec": 6.42
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes.",
+     "startSec": 3.38,
+     "endSec": 3.62
+    },
+    {
+     "text": "I",
+     "startSec": 4.0,
+     "endSec": 4.14
+    },
+    {
+     "text": "bought",
+     "startSec": 4.14,
+     "endSec": 4.32
+    },
+    {
+     "text": "it",
+     "startSec": 4.32,
+     "endSec": 4.46
+    },
+    {
+     "text": "last",
+     "startSec": 4.46,
+     "endSec": 4.6
+    },
+    {
+     "text": "year,",
+     "startSec": 4.6,
+     "endSec": 4.98
+    },
+    {
+     "text": "but",
+     "startSec": 5.2,
+     "endSec": 5.28
+    },
+    {
+     "text": "the",
+     "startSec": 5.28,
+     "endSec": 5.38
+    },
+    {
+     "text": "brakes",
+     "startSec": 5.38,
+     "endSec": 5.62
+    },
+    {
+     "text": "feel",
+     "startSec": 5.62,
+     "endSec": 5.88
+    },
+    {
+     "text": "weak",
+     "startSec": 5.88,
+     "endSec": 6.1
+    },
+    {
+     "text": "now.",
+     "startSec": 6.1,
+     "endSec": 6.42
+    }
+   ],
+   "linking": [
+    {
+     "span": "last year,",
+     "type": "palatalization",
+     "ipa": "/læʃ jɪr/",
+     "noteJa": "last の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ラスト イヤー」ではなく「ラッシュ イヤー」のように聞こえます。"
+    },
+    {
+     "span": "bought it",
+     "type": "flapping",
+     "ipa": "/ˈbɔɾɪt/",
+     "noteJa": "bought の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「ボート イット」ではなく「ボーリット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "startSec": 7.807,
+   "endSec": 11.092,
+   "text": "Let me see. Could you hold the handlebars for a second?",
+   "translationJa": "見てみますね。ちょっとハンドルを押さえていてもらえますか？",
+   "chunks": [
+    {
+     "text": "Let me see.",
+     "startSec": 7.807,
+     "endSec": 8.427
+    },
+    {
+     "text": "Could you hold the handlebars for a second?",
+     "startSec": 8.747,
+     "endSec": 10.527
+    }
+   ],
+   "words": [
+    {
+     "text": "Let",
+     "startSec": 7.807,
+     "endSec": 7.967
+    },
+    {
+     "text": "me",
+     "startSec": 7.967,
+     "endSec": 8.127
+    },
+    {
+     "text": "see.",
+     "startSec": 8.127,
+     "endSec": 8.427
+    },
+    {
+     "text": "Could",
+     "startSec": 8.747,
+     "endSec": 8.967
+    },
+    {
+     "text": "you",
+     "startSec": 8.967,
+     "endSec": 9.087
+    },
+    {
+     "text": "hold",
+     "startSec": 9.087,
+     "endSec": 9.267
+    },
+    {
+     "text": "the",
+     "startSec": 9.267,
+     "endSec": 9.387
+    },
+    {
+     "text": "handlebars",
+     "startSec": 9.387,
+     "endSec": 9.887
+    },
+    {
+     "text": "for",
+     "startSec": 9.887,
+     "endSec": 10.147
+    },
+    {
+     "text": "a",
+     "startSec": 10.147,
+     "endSec": 10.247
+    },
+    {
+     "text": "second?",
+     "startSec": 10.247,
+     "endSec": 10.527
+    }
+   ],
+   "linking": [
+    {
+     "span": "Let me",
+     "type": "reduction",
+     "ipa": "/ˈlɛmi/",
+     "noteJa": "Let me が /lɛt mi/ から /ˈlɛmi/ に縮まり、「レット ミー」ではなく「レミ」のように聞こえます。"
+    },
+    {
+     "span": "Could you",
+     "type": "palatalization",
+     "ipa": "/ˈkʊdʒu/",
+     "noteJa": "Could の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「クッド ユー」ではなく「クッジュー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "startSec": 11.592,
+   "endSec": 14.329,
+   "text": "Would you be able to fix it today? I really need it.",
+   "translationJa": "今日中に直してもらえそうですか？どうしても必要なんです。",
+   "chunks": [
+    {
+     "text": "Would you be able to fix it today?",
+     "startSec": 11.592,
+     "endSec": 12.872
+    },
+    {
+     "text": "I really need it.",
+     "startSec": 13.312,
+     "endSec": 14.092
+    }
+   ],
+   "words": [
+    {
+     "text": "Would",
+     "startSec": 11.592,
+     "endSec": 11.712
+    },
+    {
+     "text": "you",
+     "startSec": 11.712,
+     "endSec": 11.812
+    },
+    {
+     "text": "be",
+     "startSec": 11.812,
+     "endSec": 11.932
+    },
+    {
+     "text": "able",
+     "startSec": 11.932,
+     "endSec": 12.112
+    },
+    {
+     "text": "to",
+     "startSec": 12.112,
+     "endSec": 12.252
+    },
+    {
+     "text": "fix",
+     "startSec": 12.252,
+     "endSec": 12.472
+    },
+    {
+     "text": "it",
+     "startSec": 12.472,
+     "endSec": 12.612
+    },
+    {
+     "text": "today?",
+     "startSec": 12.612,
+     "endSec": 12.872
+    },
+    {
+     "text": "I",
+     "startSec": 13.312,
+     "endSec": 13.392
+    },
+    {
+     "text": "really",
+     "startSec": 13.392,
+     "endSec": 13.552
+    },
+    {
+     "text": "need",
+     "startSec": 13.552,
+     "endSec": 13.852
+    },
+    {
+     "text": "it.",
+     "startSec": 13.852,
+     "endSec": 14.092
+    }
+   ],
+   "linking": [
+    {
+     "span": "Would you",
+     "type": "palatalization",
+     "ipa": "/ˈwʊdʒu/",
+     "noteJa": "Would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウッジュー」のように聞こえます。"
+    },
+    {
+     "span": "fix it",
+     "type": "linking",
+     "ipa": "/ˈfɪksɪt/",
+     "noteJa": "fix の語尾の /s/ が次の it の母音とつながり、「フィックス イット」ではなく「フィクシット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "startSec": 14.829,
+   "endSec": 19.495,
+   "text": "I think so. The pads are worn out. Don't you ride in the rain a lot?",
+   "translationJa": "大丈夫だと思います。ブレーキパッドがすり減っていますね。雨の日によく乗りませんか？",
+   "chunks": [
+    {
+     "text": "I think so.",
+     "startSec": 14.829,
+     "endSec": 15.569
+    },
+    {
+     "text": "The pads are worn out.",
+     "startSec": 15.889,
+     "endSec": 17.029
+    },
+    {
+     "text": "Don't you ride in the rain a lot?",
+     "startSec": 17.669,
+     "endSec": 18.949
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 14.829,
+     "endSec": 14.909
+    },
+    {
+     "text": "think",
+     "startSec": 14.909,
+     "endSec": 15.169
+    },
+    {
+     "text": "so.",
+     "startSec": 15.169,
+     "endSec": 15.569
+    },
+    {
+     "text": "The",
+     "startSec": 15.889,
+     "endSec": 16.009
+    },
+    {
+     "text": "pads",
+     "startSec": 16.009,
+     "endSec": 16.269
+    },
+    {
+     "text": "are",
+     "startSec": 16.269,
+     "endSec": 16.529
+    },
+    {
+     "text": "worn",
+     "startSec": 16.529,
+     "endSec": 16.749
+    },
+    {
+     "text": "out.",
+     "startSec": 16.749,
+     "endSec": 17.029
+    },
+    {
+     "text": "Don't",
+     "startSec": 17.669,
+     "endSec": 17.869
+    },
+    {
+     "text": "you",
+     "startSec": 17.869,
+     "endSec": 17.949
+    },
+    {
+     "text": "ride",
+     "startSec": 17.949,
+     "endSec": 18.149
+    },
+    {
+     "text": "in",
+     "startSec": 18.149,
+     "endSec": 18.329
+    },
+    {
+     "text": "the",
+     "startSec": 18.329,
+     "endSec": 18.429
+    },
+    {
+     "text": "rain",
+     "startSec": 18.429,
+     "endSec": 18.589
+    },
+    {
+     "text": "a",
+     "startSec": 18.589,
+     "endSec": 18.749
+    },
+    {
+     "text": "lot?",
+     "startSec": 18.749,
+     "endSec": 18.949
+    }
+   ],
+   "linking": [
+    {
+     "span": "worn out.",
+     "type": "linking",
+     "ipa": "/wɔrnˈaʊt/",
+     "noteJa": "worn の語尾の /n/ が次の out の母音とつながり、「ウォーン アウト」ではなく「ウォーナウト」のように聞こえます。"
+    },
+    {
+     "span": "Don't you",
+     "type": "palatalization",
+     "ipa": "/ˈdoʊntʃu/",
+     "noteJa": "Don't の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「ドント ユー」ではなく「ドンチュー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "startSec": 19.995,
+   "endSec": 23.981,
+   "text": "Yes, I ride to work every day. What's your price for new pads?",
+   "translationJa": "はい、毎日通勤で乗っています。新しいパッドはおいくらですか？",
+   "chunks": [
+    {
+     "text": "Yes, I ride to work every day.",
+     "startSec": 19.995,
+     "endSec": 21.615
+    },
+    {
+     "text": "What's your price for new pads?",
+     "startSec": 22.135,
+     "endSec": 23.315
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 19.995,
+     "endSec": 20.195
+    },
+    {
+     "text": "I",
+     "startSec": 20.475,
+     "endSec": 20.575
+    },
+    {
+     "text": "ride",
+     "startSec": 20.575,
+     "endSec": 20.735
+    },
+    {
+     "text": "to",
+     "startSec": 20.735,
+     "endSec": 20.935
+    },
+    {
+     "text": "work",
+     "startSec": 20.935,
+     "endSec": 21.095
+    },
+    {
+     "text": "every",
+     "startSec": 21.095,
+     "endSec": 21.335
+    },
+    {
+     "text": "day.",
+     "startSec": 21.335,
+     "endSec": 21.615
+    },
+    {
+     "text": "What's",
+     "startSec": 22.135,
+     "endSec": 22.335
+    },
+    {
+     "text": "your",
+     "startSec": 22.335,
+     "endSec": 22.435
+    },
+    {
+     "text": "price",
+     "startSec": 22.435,
+     "endSec": 22.655
+    },
+    {
+     "text": "for",
+     "startSec": 22.655,
+     "endSec": 22.915
+    },
+    {
+     "text": "new",
+     "startSec": 22.915,
+     "endSec": 23.035
+    },
+    {
+     "text": "pads?",
+     "startSec": 23.035,
+     "endSec": 23.315
+    }
+   ],
+   "linking": [
+    {
+     "span": "What's your",
+     "type": "palatalization",
+     "ipa": "/ˈwʌtʃər/",
+     "noteJa": "What's の語尾の /t/ と /s/ が次の your の /j/ と混ざって /tʃ/ になり、「ホワッツ ユア」ではなく「ワッチャー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "startSec": 24.481,
+   "endSec": 29.098,
+   "text": "It's twenty dollars for the parts and the work. I'll need your phone number, too.",
+   "translationJa": "部品代と工賃で 20 ドルです。お電話番号もお願いします。",
+   "chunks": [
+    {
+     "text": "It's twenty dollars for the parts and the work.",
+     "startSec": 24.481,
+     "endSec": 26.481
+    },
+    {
+     "text": "I'll need your phone number, too.",
+     "startSec": 27.041,
+     "endSec": 28.541
+    }
+   ],
+   "words": [
+    {
+     "text": "It's",
+     "startSec": 24.481,
+     "endSec": 24.701
+    },
+    {
+     "text": "twenty",
+     "startSec": 24.701,
+     "endSec": 24.867
+    },
+    {
+     "text": "dollars",
+     "startSec": 24.867,
+     "endSec": 25.061
+    },
+    {
+     "text": "for",
+     "startSec": 25.061,
+     "endSec": 25.561
+    },
+    {
+     "text": "the",
+     "startSec": 25.561,
+     "endSec": 25.661
+    },
+    {
+     "text": "parts",
+     "startSec": 25.661,
+     "endSec": 25.901
+    },
+    {
+     "text": "and",
+     "startSec": 25.901,
+     "endSec": 26.161
+    },
+    {
+     "text": "the",
+     "startSec": 26.161,
+     "endSec": 26.281
+    },
+    {
+     "text": "work.",
+     "startSec": 26.281,
+     "endSec": 26.481
+    },
+    {
+     "text": "I'll",
+     "startSec": 27.041,
+     "endSec": 27.241
+    },
+    {
+     "text": "need",
+     "startSec": 27.241,
+     "endSec": 27.361
+    },
+    {
+     "text": "your",
+     "startSec": 27.361,
+     "endSec": 27.541
+    },
+    {
+     "text": "phone",
+     "startSec": 27.541,
+     "endSec": 27.761
+    },
+    {
+     "text": "number,",
+     "startSec": 27.761,
+     "endSec": 28.041
+    },
+    {
+     "text": "too.",
+     "startSec": 28.361,
+     "endSec": 28.541
+    }
+   ],
+   "linking": [
+    {
+     "span": "for the",
+     "type": "weak-form",
+     "ipa": "/fər ðə/",
+     "noteJa": "for が弱形になって /fər/ になり、the も /ðə/ になって、「フォー ザ」ではなく「ファ ザ」のように軽く聞こえます。"
+    },
+    {
+     "span": "need your",
+     "type": "palatalization",
+     "ipa": "/ˈnidʒər/",
+     "noteJa": "need の語尾の /d/ が次の your の /j/ と混ざって /dʒ/ になり、「ニード ユア」ではなく「ニージャー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "startSec": 29.598,
+   "endSec": 33.078,
+   "text": "Sure, it's on this card. And when would you like me to come back?",
+   "translationJa": "はい、このカードに書いてあります。それと、いつ取りに来ればいいですか？",
+   "chunks": [
+    {
+     "text": "Sure, it's on this card.",
+     "startSec": 29.598,
+     "endSec": 30.818
+    },
+    {
+     "text": "And when would you like me to come back?",
+     "startSec": 31.318,
+     "endSec": 32.558
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure,",
+     "startSec": 29.598,
+     "endSec": 29.818
+    },
+    {
+     "text": "it's",
+     "startSec": 30.098,
+     "endSec": 30.258
+    },
+    {
+     "text": "on",
+     "startSec": 30.258,
+     "endSec": 30.338
+    },
+    {
+     "text": "this",
+     "startSec": 30.338,
+     "endSec": 30.498
+    },
+    {
+     "text": "card.",
+     "startSec": 30.498,
+     "endSec": 30.818
+    },
+    {
+     "text": "And",
+     "startSec": 31.318,
+     "endSec": 31.418
+    },
+    {
+     "text": "when",
+     "startSec": 31.418,
+     "endSec": 31.578
+    },
+    {
+     "text": "would",
+     "startSec": 31.578,
+     "endSec": 31.718
+    },
+    {
+     "text": "you",
+     "startSec": 31.718,
+     "endSec": 31.818
+    },
+    {
+     "text": "like",
+     "startSec": 31.818,
+     "endSec": 31.958
+    },
+    {
+     "text": "me",
+     "startSec": 31.958,
+     "endSec": 32.098
+    },
+    {
+     "text": "to",
+     "startSec": 32.098,
+     "endSec": 32.218
+    },
+    {
+     "text": "come",
+     "startSec": 32.218,
+     "endSec": 32.378
+    },
+    {
+     "text": "back?",
+     "startSec": 32.378,
+     "endSec": 32.558
+    }
+   ],
+   "linking": [
+    {
+     "span": "would you",
+     "type": "palatalization",
+     "ipa": "/ˈwʊdʒu/",
+     "noteJa": "would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウッジュー」のように聞こえます。"
+    },
+    {
+     "span": "And when",
+     "type": "weak-form",
+     "ipa": "/ən wɛn/",
+     "noteJa": "And が弱形になって /ən/ になり、「アンド ウェン」ではなく「アン ウェン」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "startSec": 33.578,
+   "endSec": 37.002,
+   "text": "In about an hour. I'll send you a text when it's ready.",
+   "translationJa": "1 時間ほどです。できたらメッセージを送りますね。",
+   "chunks": [
+    {
+     "text": "In about an hour.",
+     "startSec": 33.578,
+     "endSec": 34.398
+    },
+    {
+     "text": "I'll send you a text when it's ready.",
+     "startSec": 34.758,
+     "endSec": 36.478
+    }
+   ],
+   "words": [
+    {
+     "text": "In",
+     "startSec": 33.578,
+     "endSec": 33.698
+    },
+    {
+     "text": "about",
+     "startSec": 33.698,
+     "endSec": 33.898
+    },
+    {
+     "text": "an",
+     "startSec": 33.898,
+     "endSec": 34.118
+    },
+    {
+     "text": "hour.",
+     "startSec": 34.118,
+     "endSec": 34.398
+    },
+    {
+     "text": "I'll",
+     "startSec": 34.758,
+     "endSec": 34.978
+    },
+    {
+     "text": "send",
+     "startSec": 34.978,
+     "endSec": 35.158
+    },
+    {
+     "text": "you",
+     "startSec": 35.158,
+     "endSec": 35.338
+    },
+    {
+     "text": "a",
+     "startSec": 35.338,
+     "endSec": 35.438
+    },
+    {
+     "text": "text",
+     "startSec": 35.438,
+     "endSec": 35.638
+    },
+    {
+     "text": "when",
+     "startSec": 35.638,
+     "endSec": 36.018
+    },
+    {
+     "text": "it's",
+     "startSec": 36.018,
+     "endSec": 36.238
+    },
+    {
+     "text": "ready.",
+     "startSec": 36.238,
+     "endSec": 36.478
+    }
+   ],
+   "linking": [
+    {
+     "span": "about an",
+     "type": "flapping",
+     "ipa": "/əˈbaʊɾən/",
+     "noteJa": "about の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「アバウト アン」ではなく「アバウラン」のように聞こえます。"
+    },
+    {
+     "span": "send you",
+     "type": "palatalization",
+     "ipa": "/ˈsɛndʒu/",
+     "noteJa": "send の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「センド ユー」ではなく「センジュー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "startSec": 37.502,
+   "endSec": 41.238,
+   "text": "Perfect. Can I get you a coffee from next door before I go?",
+   "translationJa": "よかった。行く前に、隣でコーヒーでも買ってきましょうか？",
+   "chunks": [
+    {
+     "text": "Perfect.",
+     "startSec": 37.502,
+     "endSec": 37.802
+    },
+    {
+     "text": "Can I get you a coffee from next door",
+     "startSec": 38.162,
+     "endSec": 39.802
+    },
+    {
+     "text": "before I go?",
+     "startSec": 39.802,
+     "endSec": 40.402
+    }
+   ],
+   "words": [
+    {
+     "text": "Perfect.",
+     "startSec": 37.502,
+     "endSec": 37.802
+    },
+    {
+     "text": "Can",
+     "startSec": 38.162,
+     "endSec": 38.322
+    },
+    {
+     "text": "I",
+     "startSec": 38.322,
+     "endSec": 38.402
+    },
+    {
+     "text": "get",
+     "startSec": 38.402,
+     "endSec": 38.542
+    },
+    {
+     "text": "you",
+     "startSec": 38.542,
+     "endSec": 38.662
+    },
+    {
+     "text": "a",
+     "startSec": 38.662,
+     "endSec": 38.762
+    },
+    {
+     "text": "coffee",
+     "startSec": 38.762,
+     "endSec": 38.962
+    },
+    {
+     "text": "from",
+     "startSec": 38.962,
+     "endSec": 39.322
+    },
+    {
+     "text": "next",
+     "startSec": 39.322,
+     "endSec": 39.502
+    },
+    {
+     "text": "door",
+     "startSec": 39.502,
+     "endSec": 39.802
+    },
+    {
+     "text": "before",
+     "startSec": 39.802,
+     "endSec": 40.022
+    },
+    {
+     "text": "I",
+     "startSec": 40.022,
+     "endSec": 40.202
+    },
+    {
+     "text": "go?",
+     "startSec": 40.202,
+     "endSec": 40.402
+    }
+   ],
+   "linking": [
+    {
+     "span": "get you",
+     "type": "palatalization",
+     "ipa": "/ˈɡɛtʃu/",
+     "noteJa": "get の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「ゲット ユー」ではなく「ゲッチュー」のように聞こえます。"
+    },
+    {
+     "span": "Can I",
+     "type": "weak-form",
+     "ipa": "/kən aɪ/",
+     "noteJa": "Can が弱形になって /kən/ になり、次の I とつながって、「キャン アイ」ではなく「クナイ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "startSec": 41.738,
+   "endSec": 45.326,
+   "text": "That's nice of you, but I'm fine. I just had one.",
+   "translationJa": "お気遣いありがとうございます。でも大丈夫です。さっき飲んだばかりなので。",
+   "chunks": [
+    {
+     "text": "That's nice of you,",
+     "startSec": 41.738,
+     "endSec": 42.598
+    },
+    {
+     "text": "but I'm fine.",
+     "startSec": 42.878,
+     "endSec": 43.498
+    },
+    {
+     "text": "I just had one.",
+     "startSec": 43.998,
+     "endSec": 44.938
+    }
+   ],
+   "words": [
+    {
+     "text": "That's",
+     "startSec": 41.738,
+     "endSec": 42.038
+    },
+    {
+     "text": "nice",
+     "startSec": 42.038,
+     "endSec": 42.178
+    },
+    {
+     "text": "of",
+     "startSec": 42.178,
+     "endSec": 42.398
+    },
+    {
+     "text": "you,",
+     "startSec": 42.398,
+     "endSec": 42.598
+    },
+    {
+     "text": "but",
+     "startSec": 42.878,
+     "endSec": 42.978
+    },
+    {
+     "text": "I'm",
+     "startSec": 42.978,
+     "endSec": 43.198
+    },
+    {
+     "text": "fine.",
+     "startSec": 43.198,
+     "endSec": 43.498
+    },
+    {
+     "text": "I",
+     "startSec": 43.998,
+     "endSec": 44.118
+    },
+    {
+     "text": "just",
+     "startSec": 44.118,
+     "endSec": 44.318
+    },
+    {
+     "text": "had",
+     "startSec": 44.318,
+     "endSec": 44.638
+    },
+    {
+     "text": "one.",
+     "startSec": 44.638,
+     "endSec": 44.938
+    }
+   ],
+   "linking": [
+    {
+     "span": "nice of",
+     "type": "linking",
+     "ipa": "/ˈnaɪsəv/",
+     "noteJa": "nice の語尾の /s/ が次の of の母音とつながり、「ナイス オブ」ではなく「ナイサブ」のように聞こえます。"
+    },
+    {
+     "span": "but I'm",
+     "type": "weak-form",
+     "ipa": "/bət aɪm/",
+     "noteJa": "but が弱形になって /bət/ になり、次の I'm とつながって、「バット アイム」ではなく「バッタイム」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "male",
+   "startSec": 45.826,
+   "endSec": 48.482,
+   "text": "Okay. I'll let you know if I'm going to be late.",
+   "translationJa": "わかりました。遅れそうなときは連絡しますね。",
+   "chunks": [
+    {
+     "text": "Okay.",
+     "startSec": 45.826,
+     "endSec": 46.086
+    },
+    {
+     "text": "I'll let you know if I'm going to be late.",
+     "startSec": 46.446,
+     "endSec": 47.986
+    }
+   ],
+   "words": [
+    {
+     "text": "Okay.",
+     "startSec": 45.826,
+     "endSec": 46.086
+    },
+    {
+     "text": "I'll",
+     "startSec": 46.446,
+     "endSec": 46.626
+    },
+    {
+     "text": "let",
+     "startSec": 46.626,
+     "endSec": 46.746
+    },
+    {
+     "text": "you",
+     "startSec": 46.746,
+     "endSec": 46.866
+    },
+    {
+     "text": "know",
+     "startSec": 46.866,
+     "endSec": 47.046
+    },
+    {
+     "text": "if",
+     "startSec": 47.046,
+     "endSec": 47.186
+    },
+    {
+     "text": "I'm",
+     "startSec": 47.186,
+     "endSec": 47.306
+    },
+    {
+     "text": "going",
+     "startSec": 47.306,
+     "endSec": 47.466
+    },
+    {
+     "text": "to",
+     "startSec": 47.466,
+     "endSec": 47.606
+    },
+    {
+     "text": "be",
+     "startSec": 47.606,
+     "endSec": 47.726
+    },
+    {
+     "text": "late.",
+     "startSec": 47.726,
+     "endSec": 47.986
+    }
+   ],
+   "linking": [
+    {
+     "span": "let you",
+     "type": "palatalization",
+     "ipa": "/ˈlɛtʃu/",
+     "noteJa": "let の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「レット ユー」ではなく「レッチュー」のように聞こえます。"
+    },
+    {
+     "span": "going to",
+     "type": "reduction",
+     "ipa": "/ˈɡʌnə/",
+     "noteJa": "going to が縮まって /ˈɡʌnə/ のように発音され、「ゴーイング トゥー」ではなく「ガナ」に近く聞こえます。"
+    }
+   ]
+  }
+ ]
+}

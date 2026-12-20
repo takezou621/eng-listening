@@ -1,0 +1,284 @@
+{
+  "id": "at-the-movie-theater",
+  "title": "At the Movie Theater",
+  "titleJa": "映画館でチケットを買う",
+  "type": "conversation",
+  "level": "beginner",
+  "category": "movie-theater",
+  "speakerNames": {
+    "female": "Lisa",
+    "male": "Clerk"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "male",
+      "text": "Hi there. What can I get for you tonight?",
+      "chunks": [
+        "Hi there.",
+        "What can I get for you tonight?"
+      ],
+      "translationJa": "こんばんは。今夜は何になさいますか？",
+      "linking": [
+        {
+          "span": "can I",
+          "type": "weak-form",
+          "ipa": "/kən aɪ/",
+          "noteJa": "can が弱形になって /kən/ になり、次の I とつながって、「キャン アイ」ではなく「クナイ」のように軽く聞こえます。"
+        },
+        {
+          "span": "for you",
+          "type": "weak-form",
+          "ipa": "/fər ju/",
+          "noteJa": "for が弱形になって /fər/ になり、「フォー ユー」ではなく「ファユ」のように軽く聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "female",
+      "text": "Two tickets for the seven o'clock show, please.",
+      "chunks": [
+        "Two tickets for the seven o'clock show,",
+        "please."
+      ],
+      "translationJa": "7 時の回のチケットを 2 枚お願いします。",
+      "linking": [
+        {
+          "span": "for the",
+          "type": "weak-form",
+          "ipa": "/fər ðə/",
+          "noteJa": "for が弱形になって /fər/ になり、the も /ðə/ になって、「フォー ザ」ではなく「ファ ザ」のように軽く聞こえます。"
+        },
+        {
+          "span": "seven o'clock",
+          "type": "linking",
+          "ipa": "/ˈsɛvənəˈklɑk/",
+          "noteJa": "seven の語尾の /n/ が次の o'clock の母音とつながり、「セブン オクロック」ではなく「セブノクロック」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "male",
+      "text": "Sure. Would you like seats at the back or in the middle?",
+      "chunks": [
+        "Sure.",
+        "Would you like seats at the back",
+        "or in the middle?"
+      ],
+      "translationJa": "かしこまりました。お席は後ろの方と真ん中のどちらがよろしいですか？",
+      "linking": [
+        {
+          "span": "Would you",
+          "type": "palatalization",
+          "ipa": "/ˈwʊdʒu/",
+          "noteJa": "Would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウッジュー」のように聞こえます。"
+        },
+        {
+          "span": "at the",
+          "type": "weak-form",
+          "ipa": "/ət ðə/",
+          "noteJa": "at が弱形になって /ət/ になり、the も /ðə/ になって、「アット ザ」ではなく「アッ ザ」のように軽く聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "female",
+      "text": "In the middle, please. My friend and I like to see the whole screen.",
+      "chunks": [
+        "In the middle, please.",
+        "My friend and I like to see the whole screen."
+      ],
+      "translationJa": "真ん中でお願いします。友達も私も、画面全体が見える席が好きなので。",
+      "linking": [
+        {
+          "span": "and I",
+          "type": "weak-form",
+          "ipa": "/ən aɪ/",
+          "noteJa": "and が弱形になって /ən/ になり、次の I とつながって、「アンドアイ」ではなく「アナイ」のように聞こえます。"
+        },
+        {
+          "span": "like to",
+          "type": "weak-form",
+          "ipa": "/laɪk tə/",
+          "noteJa": "to が弱形になって /tə/ になり、「ライク トゥー」ではなく「ライクタ」のように軽く聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "male",
+      "text": "That'll be twenty-four dollars for the two of you.",
+      "chunks": [
+        "That'll be twenty-four dollars",
+        "for the two of you."
+      ],
+      "translationJa": "お 2 人で 24 ドルになります。",
+      "linking": [
+        {
+          "span": "for the",
+          "type": "weak-form",
+          "ipa": "/fər ðə/",
+          "noteJa": "for が弱形になって /fər/ になり、the も /ðə/ になって、「フォー ザ」ではなく「ファ ザ」のように軽く聞こえます。"
+        },
+        {
+          "span": "twenty-four",
+          "type": "elision",
+          "ipa": "/ˈtwɛniˈfɔr/",
+          "noteJa": "twenty の /nt/ の /t/ が脱落し、「トゥエンティ フォー」ではなく「トゥエニフォー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "female",
+      "text": "Okay. Can I pay with my phone?",
+      "chunks": [
+        "Okay.",
+        "Can I pay with my phone?"
+      ],
+      "translationJa": "わかりました。スマホで払えますか？",
+      "linking": [
+        {
+          "span": "Can I",
+          "type": "weak-form",
+          "ipa": "/kən aɪ/",
+          "noteJa": "Can が弱形になって /kən/ になり、次の I とつながって、「キャン アイ」ではなく「クナイ」のように軽く聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "male",
+      "text": "Of course. Just hold it up to the reader.",
+      "chunks": [
+        "Of course.",
+        "Just hold it up to the reader."
+      ],
+      "translationJa": "もちろんです。読み取り機にかざしてください。",
+      "linking": [
+        {
+          "span": "Of course.",
+          "type": "weak-form",
+          "ipa": "/əv ˈkɔrs/",
+          "noteJa": "Of が弱形になって /əv/ になり、「オブ コース」ではなく「アヴ コース」のように軽く聞こえます。"
+        },
+        {
+          "span": "hold it",
+          "type": "linking",
+          "ipa": "/ˈhoʊldɪt/",
+          "noteJa": "hold の語尾の /d/ が次の it の母音とつながり、「ホールド イット」ではなく「ホールディット」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "female",
+      "text": "Great. And where can we get some popcorn?",
+      "chunks": [
+        "Great.",
+        "And where can we get some popcorn?"
+      ],
+      "translationJa": "よかった。それと、ポップコーンはどこで買えますか？",
+      "linking": [
+        {
+          "span": "And where",
+          "type": "weak-form",
+          "ipa": "/ən wɛr/",
+          "noteJa": "And が弱形になって /ən/ になり、「アンド ウェア」ではなく「アン ウェア」のように軽く聞こえます。"
+        },
+        {
+          "span": "some popcorn?",
+          "type": "weak-form",
+          "ipa": "/səm ˈpɑpkɔrn/",
+          "noteJa": "some が弱形になって /səm/ になり、「サム ポップコーン」ではなく「スム ポップコーン」のように軽く聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "male",
+      "text": "The snack bar is right next to the entrance of theater three.",
+      "chunks": [
+        "The snack bar is right next to the entrance",
+        "of theater three."
+      ],
+      "translationJa": "売店は 3 番シアターの入り口のすぐ隣です。",
+      "linking": [
+        {
+          "span": "next to",
+          "type": "elision",
+          "ipa": "/nɛks tə/",
+          "noteJa": "next の語尾の /t/ が、次の to の /t/ と重なるため落ちて、「ネクスト トゥ」ではなく「ネクス トゥ」のように聞こえます。"
+        },
+        {
+          "span": "of theater",
+          "type": "weak-form",
+          "ipa": "/əv ˈθiəɾər/",
+          "noteJa": "of が弱形になって /əv/ になり、「オブ シアター」ではなく「アブ シアター」のように軽く聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "female",
+      "text": "Thanks. Should we get there early?",
+      "chunks": [
+        "Thanks.",
+        "Should we get there early?"
+      ],
+      "translationJa": "ありがとう。早めに行った方がいいですか？",
+      "linking": [
+        {
+          "span": "Should we",
+          "type": "weak-form",
+          "ipa": "/ʃəd wi/",
+          "noteJa": "Should が弱形になって /ʃəd/ になり、「シュッド ウィー」ではなく「シャッ ウィ」のように軽く聞こえます。"
+        },
+        {
+          "span": "there early?",
+          "type": "linking",
+          "ipa": "/ðɛrˈɜrli/",
+          "noteJa": "there の語尾の /r/ が次の early の母音とつながり、「ゼア アーリー」ではなく「ゼアラーリー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "male",
+      "text": "The doors open at six forty-five, so you have plenty of time.",
+      "chunks": [
+        "The doors open at six forty-five,",
+        "so you have plenty of time."
+      ],
+      "translationJa": "開場は 6 時 45 分なので、時間はたっぷりありますよ。",
+      "linking": [
+        {
+          "span": "open at",
+          "type": "linking",
+          "ipa": "/ˈoʊpənət/",
+          "noteJa": "open の語尾の /n/ が次の at の母音とつながり、「オープン アット」ではなく「オープナット」のように聞こえます。"
+        },
+        {
+          "span": "plenty of",
+          "type": "weak-form",
+          "ipa": "/ˈplɛnti əv/",
+          "noteJa": "of が弱形になって /əv/ になり、「プレンティ オブ」ではなく「プレンティアブ」のように軽く聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "speaker": "female",
+      "text": "Perfect. Thank you so much.",
+      "chunks": [
+        "Perfect.",
+        "Thank you so much."
+      ],
+      "translationJa": "よかった。どうもありがとう。",
+      "linking": []
+    }
+  ]
+}
