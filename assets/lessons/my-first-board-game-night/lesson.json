@@ -1,0 +1,1300 @@
+{
+ "id": "my-first-board-game-night",
+ "title": "My First Board Game Night",
+ "titleJa": "初めてのボードゲーム会",
+ "type": "monologue",
+ "level": "intermediate",
+ "category": "board-games",
+ "audio": "audio.m4a",
+ "durationSec": 58.271,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-20T16:36:00Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 5.006,
+   "text": "Last Saturday, I went to a board game night at a small cafe near the station.",
+   "translationJa": "先週の土曜日、駅の近くの小さなカフェで開かれたボードゲーム会に行きました。",
+   "chunks": [
+    {
+     "text": "Last Saturday,",
+     "startSec": 0.0,
+     "endSec": 0.72
+    },
+    {
+     "text": "I went to a board game night",
+     "startSec": 1.08,
+     "endSec": 2.34
+    },
+    {
+     "text": "at a small cafe near the station.",
+     "startSec": 2.34,
+     "endSec": 4.06
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.2
+    },
+    {
+     "text": "Saturday,",
+     "startSec": 0.2,
+     "endSec": 0.72
+    },
+    {
+     "text": "I",
+     "startSec": 1.08,
+     "endSec": 1.18
+    },
+    {
+     "text": "went",
+     "startSec": 1.18,
+     "endSec": 1.36
+    },
+    {
+     "text": "to",
+     "startSec": 1.36,
+     "endSec": 1.52
+    },
+    {
+     "text": "a",
+     "startSec": 1.52,
+     "endSec": 1.62
+    },
+    {
+     "text": "board",
+     "startSec": 1.62,
+     "endSec": 1.8
+    },
+    {
+     "text": "game",
+     "startSec": 1.8,
+     "endSec": 2.08
+    },
+    {
+     "text": "night",
+     "startSec": 2.08,
+     "endSec": 2.34
+    },
+    {
+     "text": "at",
+     "startSec": 2.34,
+     "endSec": 2.52
+    },
+    {
+     "text": "a",
+     "startSec": 2.52,
+     "endSec": 2.6
+    },
+    {
+     "text": "small",
+     "startSec": 2.6,
+     "endSec": 2.86
+    },
+    {
+     "text": "cafe",
+     "startSec": 2.86,
+     "endSec": 3.24
+    },
+    {
+     "text": "near",
+     "startSec": 3.24,
+     "endSec": 3.6
+    },
+    {
+     "text": "the",
+     "startSec": 3.6,
+     "endSec": 3.76
+    },
+    {
+     "text": "station.",
+     "startSec": 3.76,
+     "endSec": 4.06
+    }
+   ],
+   "linking": [
+    {
+     "span": "to a",
+     "type": "weak-form",
+     "ipa": "/tʊ ə/",
+     "noteJa": "to が弱形になって /tʊ/ になり、次の a とつながって、「トゥー ア」ではなく「トゥア」のように軽く聞こえます。"
+    },
+    {
+     "span": "at a",
+     "type": "flapping",
+     "ipa": "/əɾə/",
+     "noteJa": "at の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「アット ア」ではなく「アラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 5.506,
+   "endSec": 8.714,
+   "text": "I was a little nervous because I didn't know anyone there.",
+   "translationJa": "知っている人が誰もいなかったので、少し緊張していました。",
+   "chunks": [
+    {
+     "text": "I was a little nervous",
+     "startSec": 5.506,
+     "endSec": 6.566
+    },
+    {
+     "text": "because I didn't know anyone there.",
+     "startSec": 6.566,
+     "endSec": 8.246
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 5.506,
+     "endSec": 5.606
+    },
+    {
+     "text": "was",
+     "startSec": 5.606,
+     "endSec": 5.746
+    },
+    {
+     "text": "a",
+     "startSec": 5.746,
+     "endSec": 5.906
+    },
+    {
+     "text": "little",
+     "startSec": 5.906,
+     "endSec": 6.106
+    },
+    {
+     "text": "nervous",
+     "startSec": 6.106,
+     "endSec": 6.566
+    },
+    {
+     "text": "because",
+     "startSec": 6.566,
+     "endSec": 6.946
+    },
+    {
+     "text": "I",
+     "startSec": 6.946,
+     "endSec": 7.146
+    },
+    {
+     "text": "didn't",
+     "startSec": 7.146,
+     "endSec": 7.446
+    },
+    {
+     "text": "know",
+     "startSec": 7.446,
+     "endSec": 7.606
+    },
+    {
+     "text": "anyone",
+     "startSec": 7.606,
+     "endSec": 7.986
+    },
+    {
+     "text": "there.",
+     "startSec": 7.986,
+     "endSec": 8.246
+    }
+   ],
+   "linking": [
+    {
+     "span": "was a",
+     "type": "weak-form",
+     "ipa": "/wəz ə/",
+     "noteJa": "was が弱形になって /wəz/ になり、次の a とつながって、「ワズ ア」ではなく「ウザ」のように軽く聞こえます。"
+    },
+    {
+     "span": "didn't know",
+     "type": "elision",
+     "ipa": "/ˈdɪdn noʊ/",
+     "noteJa": "didn't の語尾の /t/ が次の子音の前で脱落し、「ディドント ノウ」ではなく「ディドゥン ノウ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 9.214,
+   "endSec": 13.195,
+   "text": "The owner sat me at a table with three people from the neighborhood.",
+   "translationJa": "店主は、近所に住む 3 人と同じテーブルに案内してくれました。",
+   "chunks": [
+    {
+     "text": "The owner sat me at a table",
+     "startSec": 9.214,
+     "endSec": 10.674
+    },
+    {
+     "text": "with three people from the neighborhood.",
+     "startSec": 10.674,
+     "endSec": 12.274
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 9.214,
+     "endSec": 9.294
+    },
+    {
+     "text": "owner",
+     "startSec": 9.294,
+     "endSec": 9.534
+    },
+    {
+     "text": "sat",
+     "startSec": 9.534,
+     "endSec": 9.874
+    },
+    {
+     "text": "me",
+     "startSec": 9.874,
+     "endSec": 10.094
+    },
+    {
+     "text": "at",
+     "startSec": 10.094,
+     "endSec": 10.254
+    },
+    {
+     "text": "a",
+     "startSec": 10.254,
+     "endSec": 10.354
+    },
+    {
+     "text": "table",
+     "startSec": 10.354,
+     "endSec": 10.674
+    },
+    {
+     "text": "with",
+     "startSec": 10.674,
+     "endSec": 10.934
+    },
+    {
+     "text": "three",
+     "startSec": 10.934,
+     "endSec": 11.174
+    },
+    {
+     "text": "people",
+     "startSec": 11.174,
+     "endSec": 11.574
+    },
+    {
+     "text": "from",
+     "startSec": 11.574,
+     "endSec": 11.794
+    },
+    {
+     "text": "the",
+     "startSec": 11.794,
+     "endSec": 11.914
+    },
+    {
+     "text": "neighborhood.",
+     "startSec": 11.914,
+     "endSec": 12.274
+    }
+   ],
+   "linking": [
+    {
+     "span": "from the",
+     "type": "weak-form",
+     "ipa": "/frəm ðə/",
+     "noteJa": "from が弱形になって /frəm/ になり、the も /ðə/ になって、「フロム ザ」ではなく「フラム ザ」のように軽く聞こえます。"
+    },
+    {
+     "span": "at a",
+     "type": "flapping",
+     "ipa": "/əɾə/",
+     "noteJa": "at の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「アット ア」ではなく「アラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 13.695,
+   "endSec": 17.548,
+   "text": "One of them was a teacher, and the others were college students.",
+   "translationJa": "1 人は先生で、ほかの 2 人は大学生でした。",
+   "chunks": [
+    {
+     "text": "One of them was a teacher,",
+     "startSec": 13.695,
+     "endSec": 14.815
+    },
+    {
+     "text": "and the others were college students.",
+     "startSec": 15.115,
+     "endSec": 16.535
+    }
+   ],
+   "words": [
+    {
+     "text": "One",
+     "startSec": 13.695,
+     "endSec": 13.855
+    },
+    {
+     "text": "of",
+     "startSec": 13.855,
+     "endSec": 13.975
+    },
+    {
+     "text": "them",
+     "startSec": 13.975,
+     "endSec": 14.115
+    },
+    {
+     "text": "was",
+     "startSec": 14.115,
+     "endSec": 14.315
+    },
+    {
+     "text": "a",
+     "startSec": 14.315,
+     "endSec": 14.455
+    },
+    {
+     "text": "teacher,",
+     "startSec": 14.455,
+     "endSec": 14.815
+    },
+    {
+     "text": "and",
+     "startSec": 15.115,
+     "endSec": 15.195
+    },
+    {
+     "text": "the",
+     "startSec": 15.195,
+     "endSec": 15.295
+    },
+    {
+     "text": "others",
+     "startSec": 15.295,
+     "endSec": 15.515
+    },
+    {
+     "text": "were",
+     "startSec": 15.515,
+     "endSec": 15.815
+    },
+    {
+     "text": "college",
+     "startSec": 15.815,
+     "endSec": 16.115
+    },
+    {
+     "text": "students.",
+     "startSec": 16.115,
+     "endSec": 16.535
+    }
+   ],
+   "linking": [
+    {
+     "span": "of them",
+     "type": "weak-form",
+     "ipa": "/əv ðəm/",
+     "noteJa": "of が弱形になって /əv/ になり、them も /ðəm/ になって、「オブ ゼム」ではなく「アヴ ザム」のように軽く聞こえます。"
+    },
+    {
+     "span": "and the",
+     "type": "weak-form",
+     "ipa": "/ən ðə/",
+     "noteJa": "and が弱形になって /ən/ になり、the も /ðə/ になって、「アンド ザ」ではなく「アン ザ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 18.048,
+   "endSec": 22.82,
+   "text": "They explained the rules to me slowly, but I still made a lot of mistakes.",
+   "translationJa": "みんながゆっくりルールを説明してくれましたが、それでもたくさん間違えました。",
+   "chunks": [
+    {
+     "text": "They explained the rules to me slowly,",
+     "startSec": 18.048,
+     "endSec": 19.828
+    },
+    {
+     "text": "but I still made a lot of mistakes.",
+     "startSec": 20.248,
+     "endSec": 21.728
+    }
+   ],
+   "words": [
+    {
+     "text": "They",
+     "startSec": 18.048,
+     "endSec": 18.168
+    },
+    {
+     "text": "explained",
+     "startSec": 18.168,
+     "endSec": 18.528
+    },
+    {
+     "text": "the",
+     "startSec": 18.528,
+     "endSec": 18.828
+    },
+    {
+     "text": "rules",
+     "startSec": 18.828,
+     "endSec": 19.088
+    },
+    {
+     "text": "to",
+     "startSec": 19.088,
+     "endSec": 19.368
+    },
+    {
+     "text": "me",
+     "startSec": 19.368,
+     "endSec": 19.468
+    },
+    {
+     "text": "slowly,",
+     "startSec": 19.468,
+     "endSec": 19.828
+    },
+    {
+     "text": "but",
+     "startSec": 20.248,
+     "endSec": 20.348
+    },
+    {
+     "text": "I",
+     "startSec": 20.348,
+     "endSec": 20.468
+    },
+    {
+     "text": "still",
+     "startSec": 20.468,
+     "endSec": 20.688
+    },
+    {
+     "text": "made",
+     "startSec": 20.688,
+     "endSec": 20.968
+    },
+    {
+     "text": "a",
+     "startSec": 20.968,
+     "endSec": 21.108
+    },
+    {
+     "text": "lot",
+     "startSec": 21.108,
+     "endSec": 21.288
+    },
+    {
+     "text": "of",
+     "startSec": 21.288,
+     "endSec": 21.388
+    },
+    {
+     "text": "mistakes.",
+     "startSec": 21.388,
+     "endSec": 21.728
+    }
+   ],
+   "linking": [
+    {
+     "span": "to me",
+     "type": "weak-form",
+     "ipa": "/tə mi/",
+     "noteJa": "to が弱形になって /tə/ になり、「トゥー ミー」ではなく「タ ミ」のように軽く聞こえます。"
+    },
+    {
+     "span": "but I",
+     "type": "weak-form",
+     "ipa": "/bət aɪ/",
+     "noteJa": "but が弱形になって /bət/ になり、次の I とつながって、「バット アイ」ではなく「バッタイ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 23.32,
+   "endSec": 27.792,
+   "text": "In the first game, I traded all of my wood for sheep by accident.",
+   "translationJa": "1 戦目では、うっかり木材を全部羊と交換してしまいました。",
+   "chunks": [
+    {
+     "text": "In the first game,",
+     "startSec": 23.32,
+     "endSec": 24.2
+    },
+    {
+     "text": "I traded all of my wood for sheep by accident.",
+     "startSec": 24.52,
+     "endSec": 26.88
+    }
+   ],
+   "words": [
+    {
+     "text": "In",
+     "startSec": 23.32,
+     "endSec": 23.42
+    },
+    {
+     "text": "the",
+     "startSec": 23.42,
+     "endSec": 23.52
+    },
+    {
+     "text": "first",
+     "startSec": 23.52,
+     "endSec": 23.78
+    },
+    {
+     "text": "game,",
+     "startSec": 23.78,
+     "endSec": 24.2
+    },
+    {
+     "text": "I",
+     "startSec": 24.52,
+     "endSec": 24.6
+    },
+    {
+     "text": "traded",
+     "startSec": 24.6,
+     "endSec": 24.86
+    },
+    {
+     "text": "all",
+     "startSec": 24.86,
+     "endSec": 25.18
+    },
+    {
+     "text": "of",
+     "startSec": 25.18,
+     "endSec": 25.32
+    },
+    {
+     "text": "my",
+     "startSec": 25.32,
+     "endSec": 25.48
+    },
+    {
+     "text": "wood",
+     "startSec": 25.48,
+     "endSec": 25.74
+    },
+    {
+     "text": "for",
+     "startSec": 25.74,
+     "endSec": 25.96
+    },
+    {
+     "text": "sheep",
+     "startSec": 25.96,
+     "endSec": 26.2
+    },
+    {
+     "text": "by",
+     "startSec": 26.2,
+     "endSec": 26.5
+    },
+    {
+     "text": "accident.",
+     "startSec": 26.5,
+     "endSec": 26.88
+    }
+   ],
+   "linking": [
+    {
+     "span": "of my",
+     "type": "weak-form",
+     "ipa": "/əv maɪ/",
+     "noteJa": "of が弱形になって /əv/ になり、「オブ マイ」ではなく「アヴ マイ」のように軽く聞こえます。"
+    },
+    {
+     "span": "for sheep",
+     "type": "weak-form",
+     "ipa": "/fər ʃip/",
+     "noteJa": "for が弱形になって /fər/ になり、「フォー シープ」ではなく「ファ シープ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 28.292,
+   "endSec": 30.725,
+   "text": "Everyone laughed, and I laughed too.",
+   "translationJa": "みんなが笑って、私も笑いました。",
+   "chunks": [
+    {
+     "text": "Everyone laughed,",
+     "startSec": 28.292,
+     "endSec": 28.972
+    },
+    {
+     "text": "and I laughed too.",
+     "startSec": 28.972,
+     "endSec": 30.212
+    }
+   ],
+   "words": [
+    {
+     "text": "Everyone",
+     "startSec": 28.292,
+     "endSec": 28.652
+    },
+    {
+     "text": "laughed,",
+     "startSec": 28.652,
+     "endSec": 28.972
+    },
+    {
+     "text": "and",
+     "startSec": 28.972,
+     "endSec": 29.412
+    },
+    {
+     "text": "I",
+     "startSec": 29.412,
+     "endSec": 29.532
+    },
+    {
+     "text": "laughed",
+     "startSec": 29.532,
+     "endSec": 29.792
+    },
+    {
+     "text": "too.",
+     "startSec": 29.792,
+     "endSec": 30.212
+    }
+   ],
+   "linking": [
+    {
+     "span": "and I",
+     "type": "weak-form",
+     "ipa": "/ən aɪ/",
+     "noteJa": "and が弱形になって /ən/ になり、次の I とつながって、「アンドアイ」ではなく「アナイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 31.225,
+   "endSec": 35.01,
+   "text": "By the second game, I could see what the others were planning.",
+   "translationJa": "2 戦目になると、ほかの人が何を狙っているのかがわかるようになりました。",
+   "chunks": [
+    {
+     "text": "By the second game,",
+     "startSec": 31.225,
+     "endSec": 32.205
+    },
+    {
+     "text": "I could see what the others were planning.",
+     "startSec": 32.205,
+     "endSec": 34.065
+    }
+   ],
+   "words": [
+    {
+     "text": "By",
+     "startSec": 31.225,
+     "endSec": 31.345
+    },
+    {
+     "text": "the",
+     "startSec": 31.345,
+     "endSec": 31.485
+    },
+    {
+     "text": "second",
+     "startSec": 31.485,
+     "endSec": 31.825
+    },
+    {
+     "text": "game,",
+     "startSec": 31.825,
+     "endSec": 32.205
+    },
+    {
+     "text": "I",
+     "startSec": 32.205,
+     "endSec": 32.605
+    },
+    {
+     "text": "could",
+     "startSec": 32.605,
+     "endSec": 32.765
+    },
+    {
+     "text": "see",
+     "startSec": 32.765,
+     "endSec": 32.965
+    },
+    {
+     "text": "what",
+     "startSec": 32.965,
+     "endSec": 33.165
+    },
+    {
+     "text": "the",
+     "startSec": 33.165,
+     "endSec": 33.285
+    },
+    {
+     "text": "others",
+     "startSec": 33.285,
+     "endSec": 33.505
+    },
+    {
+     "text": "were",
+     "startSec": 33.505,
+     "endSec": 33.765
+    },
+    {
+     "text": "planning.",
+     "startSec": 33.765,
+     "endSec": 34.065
+    }
+   ],
+   "linking": [
+    {
+     "span": "could see",
+     "type": "weak-form",
+     "ipa": "/kəd si/",
+     "noteJa": "could が弱形になって /kəd/ になり、「クッド シー」ではなく「クッ シー」のように軽く聞こえます。"
+    },
+    {
+     "span": "were planning.",
+     "type": "weak-form",
+     "ipa": "/wər ˈplænɪŋ/",
+     "noteJa": "were が弱形になって /wər/ になり、「ワー プラニング」ではなく「ワ プラニング」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 35.51,
+   "endSec": 39.382,
+   "text": "I built three roads and a city, and I almost won.",
+   "translationJa": "道を 3 本と街を 1 つ作って、もう少しで勝つところでした。",
+   "chunks": [
+    {
+     "text": "I built three roads and a city,",
+     "startSec": 35.51,
+     "endSec": 37.23
+    },
+    {
+     "text": "and I almost won.",
+     "startSec": 37.23,
+     "endSec": 38.51
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 35.51,
+     "endSec": 35.61
+    },
+    {
+     "text": "built",
+     "startSec": 35.61,
+     "endSec": 35.85
+    },
+    {
+     "text": "three",
+     "startSec": 35.85,
+     "endSec": 36.23
+    },
+    {
+     "text": "roads",
+     "startSec": 36.23,
+     "endSec": 36.59
+    },
+    {
+     "text": "and",
+     "startSec": 36.59,
+     "endSec": 36.85
+    },
+    {
+     "text": "a",
+     "startSec": 36.85,
+     "endSec": 36.95
+    },
+    {
+     "text": "city,",
+     "startSec": 36.95,
+     "endSec": 37.23
+    },
+    {
+     "text": "and",
+     "startSec": 37.23,
+     "endSec": 37.63
+    },
+    {
+     "text": "I",
+     "startSec": 37.63,
+     "endSec": 37.77
+    },
+    {
+     "text": "almost",
+     "startSec": 37.77,
+     "endSec": 38.07
+    },
+    {
+     "text": "won.",
+     "startSec": 38.07,
+     "endSec": 38.51
+    }
+   ],
+   "linking": [
+    {
+     "span": "and a",
+     "type": "weak-form",
+     "ipa": "/ən ə/",
+     "noteJa": "and が弱形になって /ən/ になり、次の a とつながって、「アンド ア」ではなく「アナ」のように軽く聞こえます。"
+    },
+    {
+     "span": "built three",
+     "type": "elision",
+     "ipa": "/bɪl θri/",
+     "noteJa": "built の語尾の /t/ が次の子音の前で脱落し、「ビルト スリー」ではなく「ビル スリー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 39.882,
+   "endSec": 43.777,
+   "text": "The teacher won the game, but she said I was a fast learner.",
+   "translationJa": "勝ったのは先生でしたが、私のことを覚えが早いとほめてくれました。",
+   "chunks": [
+    {
+     "text": "The teacher won the game,",
+     "startSec": 39.882,
+     "endSec": 41.102
+    },
+    {
+     "text": "but she said I was a fast learner.",
+     "startSec": 41.102,
+     "endSec": 42.942
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 39.882,
+     "endSec": 39.982
+    },
+    {
+     "text": "teacher",
+     "startSec": 39.982,
+     "endSec": 40.262
+    },
+    {
+     "text": "won",
+     "startSec": 40.262,
+     "endSec": 40.582
+    },
+    {
+     "text": "the",
+     "startSec": 40.582,
+     "endSec": 40.762
+    },
+    {
+     "text": "game,",
+     "startSec": 40.762,
+     "endSec": 41.102
+    },
+    {
+     "text": "but",
+     "startSec": 41.102,
+     "endSec": 41.422
+    },
+    {
+     "text": "she",
+     "startSec": 41.422,
+     "endSec": 41.602
+    },
+    {
+     "text": "said",
+     "startSec": 41.602,
+     "endSec": 41.822
+    },
+    {
+     "text": "I",
+     "startSec": 41.822,
+     "endSec": 41.962
+    },
+    {
+     "text": "was",
+     "startSec": 41.962,
+     "endSec": 42.102
+    },
+    {
+     "text": "a",
+     "startSec": 42.102,
+     "endSec": 42.202
+    },
+    {
+     "text": "fast",
+     "startSec": 42.202,
+     "endSec": 42.442
+    },
+    {
+     "text": "learner.",
+     "startSec": 42.442,
+     "endSec": 42.942
+    }
+   ],
+   "linking": [
+    {
+     "span": "but she",
+     "type": "weak-form",
+     "ipa": "/bət ʃi/",
+     "noteJa": "but が弱形になって /bət/ になり、「バット シー」ではなく「バッ シー」のように軽く聞こえます。"
+    },
+    {
+     "span": "was a",
+     "type": "weak-form",
+     "ipa": "/wəz ə/",
+     "noteJa": "was が弱形になって /wəz/ になり、次の a とつながって、「ワズ ア」ではなく「ウザ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 44.277,
+   "endSec": 48.733,
+   "text": "We played for almost three hours, and the time went by so fast.",
+   "translationJa": "3 時間近く遊んで、あっという間に時間が過ぎました。",
+   "chunks": [
+    {
+     "text": "We played for almost three hours,",
+     "startSec": 44.277,
+     "endSec": 45.937
+    },
+    {
+     "text": "and the time went by so fast.",
+     "startSec": 46.257,
+     "endSec": 47.797
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 44.277,
+     "endSec": 44.377
+    },
+    {
+     "text": "played",
+     "startSec": 44.377,
+     "endSec": 44.617
+    },
+    {
+     "text": "for",
+     "startSec": 44.617,
+     "endSec": 44.877
+    },
+    {
+     "text": "almost",
+     "startSec": 44.877,
+     "endSec": 45.157
+    },
+    {
+     "text": "three",
+     "startSec": 45.157,
+     "endSec": 45.557
+    },
+    {
+     "text": "hours,",
+     "startSec": 45.557,
+     "endSec": 45.937
+    },
+    {
+     "text": "and",
+     "startSec": 46.257,
+     "endSec": 46.357
+    },
+    {
+     "text": "the",
+     "startSec": 46.357,
+     "endSec": 46.437
+    },
+    {
+     "text": "time",
+     "startSec": 46.437,
+     "endSec": 46.717
+    },
+    {
+     "text": "went",
+     "startSec": 46.717,
+     "endSec": 46.957
+    },
+    {
+     "text": "by",
+     "startSec": 46.957,
+     "endSec": 47.177
+    },
+    {
+     "text": "so",
+     "startSec": 47.177,
+     "endSec": 47.417
+    },
+    {
+     "text": "fast.",
+     "startSec": 47.417,
+     "endSec": 47.797
+    }
+   ],
+   "linking": [
+    {
+     "span": "for almost",
+     "type": "weak-form",
+     "ipa": "/fər ˈɔlmoʊst/",
+     "noteJa": "for が弱形になって /fər/ になり、次の almost とつながって、「フォー オールモスト」ではなく「ファロールモスト」のように軽く聞こえます。"
+    },
+    {
+     "span": "went by",
+     "type": "assimilation",
+     "ipa": "/wɛm baɪ/",
+     "noteJa": "went の語尾の /t/ が落ち、残った /n/ が次の両唇音 /b/ に合わせて /m/ に変わり、「ウェント バイ」ではなく「ウェム バイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 49.233,
+   "endSec": 53.765,
+   "text": "Before I left, the owner asked if I wanted to come again next month.",
+   "translationJa": "帰る前に、店主から来月もまた来ないかと聞かれました。",
+   "chunks": [
+    {
+     "text": "Before I left,",
+     "startSec": 49.233,
+     "endSec": 50.013
+    },
+    {
+     "text": "the owner asked if I wanted to come again next month.",
+     "startSec": 50.013,
+     "endSec": 52.893
+    }
+   ],
+   "words": [
+    {
+     "text": "Before",
+     "startSec": 49.233,
+     "endSec": 49.493
+    },
+    {
+     "text": "I",
+     "startSec": 49.493,
+     "endSec": 49.713
+    },
+    {
+     "text": "left,",
+     "startSec": 49.713,
+     "endSec": 50.013
+    },
+    {
+     "text": "the",
+     "startSec": 50.013,
+     "endSec": 50.413
+    },
+    {
+     "text": "owner",
+     "startSec": 50.413,
+     "endSec": 50.593
+    },
+    {
+     "text": "asked",
+     "startSec": 50.593,
+     "endSec": 51.073
+    },
+    {
+     "text": "if",
+     "startSec": 51.073,
+     "endSec": 51.293
+    },
+    {
+     "text": "I",
+     "startSec": 51.293,
+     "endSec": 51.433
+    },
+    {
+     "text": "wanted",
+     "startSec": 51.433,
+     "endSec": 51.653
+    },
+    {
+     "text": "to",
+     "startSec": 51.653,
+     "endSec": 51.813
+    },
+    {
+     "text": "come",
+     "startSec": 51.813,
+     "endSec": 51.973
+    },
+    {
+     "text": "again",
+     "startSec": 51.973,
+     "endSec": 52.273
+    },
+    {
+     "text": "next",
+     "startSec": 52.273,
+     "endSec": 52.593
+    },
+    {
+     "text": "month.",
+     "startSec": 52.593,
+     "endSec": 52.893
+    }
+   ],
+   "linking": [
+    {
+     "span": "asked if",
+     "type": "linking",
+     "ipa": "/ˈæsktɪf/",
+     "noteJa": "asked の語尾の /t/ が次の if の母音とつながり、「アスクト イフ」ではなく「アスクティフ」のように聞こえます。"
+    },
+    {
+     "span": "wanted to",
+     "type": "reduction",
+     "ipa": "/ˈwɑnəɾə/",
+     "noteJa": "wanted to が /ˈwɑntɪd tu/ から /ˈwɑnəɾə/ に縮まり、「ウォンテッド トゥ」ではなく「ワナラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "speaker": "narrator",
+   "startSec": 54.265,
+   "endSec": 58.271,
+   "text": "I said yes right away, and I'm already looking forward to it.",
+   "translationJa": "すぐに「はい」と答えました。今からもう楽しみです。",
+   "chunks": [
+    {
+     "text": "I said yes right away,",
+     "startSec": 54.265,
+     "endSec": 55.465
+    },
+    {
+     "text": "and I'm already looking forward to it.",
+     "startSec": 55.465,
+     "endSec": 57.545
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 54.265,
+     "endSec": 54.345
+    },
+    {
+     "text": "said",
+     "startSec": 54.345,
+     "endSec": 54.605
+    },
+    {
+     "text": "yes",
+     "startSec": 54.605,
+     "endSec": 54.845
+    },
+    {
+     "text": "right",
+     "startSec": 54.845,
+     "endSec": 55.165
+    },
+    {
+     "text": "away,",
+     "startSec": 55.165,
+     "endSec": 55.465
+    },
+    {
+     "text": "and",
+     "startSec": 55.465,
+     "endSec": 55.905
+    },
+    {
+     "text": "I'm",
+     "startSec": 55.905,
+     "endSec": 56.125
+    },
+    {
+     "text": "already",
+     "startSec": 56.125,
+     "endSec": 56.345
+    },
+    {
+     "text": "looking",
+     "startSec": 56.345,
+     "endSec": 56.705
+    },
+    {
+     "text": "forward",
+     "startSec": 56.705,
+     "endSec": 57.045
+    },
+    {
+     "text": "to",
+     "startSec": 57.045,
+     "endSec": 57.365
+    },
+    {
+     "text": "it.",
+     "startSec": 57.365,
+     "endSec": 57.545
+    }
+   ],
+   "linking": [
+    {
+     "span": "right away,",
+     "type": "flapping",
+     "ipa": "/raɪɾəˈweɪ/",
+     "noteJa": "right の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「ライト アウェイ」ではなく「ライラウェイ」のように聞こえます。"
+    },
+    {
+     "span": "to it.",
+     "type": "weak-form",
+     "ipa": "/tʊ ɪt/",
+     "noteJa": "to が弱形になって /tʊ/ になり、次の it とつながって、「トゥー イット」ではなく「トゥイット」のように軽く聞こえます。"
+    }
+   ]
+  }
+ ]
+}

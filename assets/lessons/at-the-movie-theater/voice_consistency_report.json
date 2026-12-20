@@ -1,0 +1,135 @@
+{
+ "lesson": "at-the-movie-theater",
+ "configHash": "1b1725b9a69efe25",
+ "thresholds": {
+  "f0DeviationMax": 0.15,
+  "rateDeviationMax": 0.25,
+  "rateUnit": "words/sec"
+ },
+ "digests": {
+  "L01_male.wav": "e06688385c7b923e",
+  "L02_female.wav": "22ed59e928ce8dda",
+  "L03_male.wav": "1e72e896a4dd006e",
+  "L04_female.wav": "a93eb52507ede66a",
+  "L05_male.wav": "7dd23c73da80d1c7",
+  "L06_female.wav": "410ab8ba2f3e9ea7",
+  "L07_male.wav": "d465701233e2b6a9",
+  "L08_female.wav": "e29dc364e7b1296d",
+  "L09_male.wav": "9c7f9828edd51573",
+  "L10_female.wav": "9db215e3b3414e49",
+  "L11_male.wav": "134f429579a6f656",
+  "L12_female.wav": "7856e9a3dd07eaeb"
+ },
+ "rows": [
+  {
+   "file": "L01_male.wav",
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "f0Hz": 127.7,
+   "rateWps": 3.95,
+   "durationSec": 2.28,
+   "flag": ""
+  },
+  {
+   "file": "L02_female.wav",
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "f0Hz": 222.2,
+   "rateWps": 2.7,
+   "durationSec": 2.96,
+   "flag": ""
+  },
+  {
+   "file": "L03_male.wav",
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "f0Hz": 129.7,
+   "rateWps": 4.09,
+   "durationSec": 2.94,
+   "flag": ""
+  },
+  {
+   "file": "L04_female.wav",
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "f0Hz": 216.2,
+   "rateWps": 3.23,
+   "durationSec": 4.34,
+   "flag": ""
+  },
+  {
+   "file": "L05_male.wav",
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "f0Hz": 140.0,
+   "rateWps": 3.45,
+   "durationSec": 2.61,
+   "flag": ""
+  },
+  {
+   "file": "L06_female.wav",
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "f0Hz": 230.8,
+   "rateWps": 2.95,
+   "durationSec": 2.37,
+   "flag": ""
+  },
+  {
+   "file": "L07_male.wav",
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "f0Hz": 136.4,
+   "rateWps": 3.4,
+   "durationSec": 2.65,
+   "flag": ""
+  },
+  {
+   "file": "L08_female.wav",
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "f0Hz": 228.6,
+   "rateWps": 2.77,
+   "durationSec": 2.89,
+   "flag": ""
+  },
+  {
+   "file": "L09_male.wav",
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "f0Hz": 123.4,
+   "rateWps": 3.23,
+   "durationSec": 3.71,
+   "flag": ""
+  },
+  {
+   "file": "L10_female.wav",
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "f0Hz": 244.9,
+   "rateWps": 2.54,
+   "durationSec": 2.37,
+   "flag": ""
+  },
+  {
+   "file": "L11_male.wav",
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "f0Hz": 135.2,
+   "rateWps": 3.03,
+   "durationSec": 3.95,
+   "flag": ""
+  },
+  {
+   "file": "L12_female.wav",
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "f0Hz": 230.8,
+   "rateWps": 2.22,
+   "durationSec": 2.25,
+   "flag": ""
+  }
+ ],
+ "flagged": [],
+ "missing": []
+}

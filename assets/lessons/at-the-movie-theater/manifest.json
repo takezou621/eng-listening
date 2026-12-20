@@ -1,0 +1,127 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "at-the-movie-theater",
+ "lines": {
+  "L01_male.wav": {
+   "index": 1,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Hi there. What can I get for you tonight?",
+   "chars": 41,
+   "durationSec": 2.276,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_female.wav": {
+   "index": 2,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Two tickets for the seven o'clock show, please.",
+   "chars": 47,
+   "durationSec": 2.963,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_male.wav": {
+   "index": 3,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Sure. Would you like seats at the back or in the middle?",
+   "chars": 56,
+   "durationSec": 2.937,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_female.wav": {
+   "index": 4,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "In the middle, please. My friend and I like to see the whole screen.",
+   "chars": 68,
+   "durationSec": 4.338,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_male.wav": {
+   "index": 5,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "That'll be twenty-four dollars for the two of you.",
+   "chars": 50,
+   "durationSec": 2.607,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_female.wav": {
+   "index": 6,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Okay. Can I pay with my phone?",
+   "chars": 30,
+   "durationSec": 2.37,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_male.wav": {
+   "index": 7,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Of course. Just hold it up to the reader.",
+   "chars": 41,
+   "durationSec": 2.649,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_female.wav": {
+   "index": 8,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Great. And where can we get some popcorn?",
+   "chars": 41,
+   "durationSec": 2.893,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_male.wav": {
+   "index": 9,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "The snack bar is right next to the entrance of theater three.",
+   "chars": 61,
+   "durationSec": 3.715,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_female.wav": {
+   "index": 10,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Thanks. Should we get there early?",
+   "chars": 34,
+   "durationSec": 2.367,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_male.wav": {
+   "index": 11,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "The doors open at six forty-five, so you have plenty of time.",
+   "chars": 61,
+   "durationSec": 3.955,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L12_female.wav": {
+   "index": 12,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Perfect. Thank you so much.",
+   "chars": 27,
+   "durationSec": 2.25,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 80,
+  "lessonRequests": 2,
+  "monthChars": 88149,
+  "monthRequests": 1205,
+  "monthlyStopChars": 900000
+ }
+}

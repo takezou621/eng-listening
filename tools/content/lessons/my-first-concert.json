@@ -1,0 +1,301 @@
+{
+  "id": "my-first-concert",
+  "title": "My First Concert",
+  "titleJa": "初めてのコンサート",
+  "type": "monologue",
+  "level": "beginner",
+  "category": "concert",
+  "speakerNames": {
+    "narrator": "Narrator"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "narrator",
+      "text": "Did you ever go to a concert?",
+      "chunks": [
+        "Did you ever go to a concert?"
+      ],
+      "translationJa": "コンサートに行ったことはありますか？",
+      "linking": [
+        {
+          "span": "Did you",
+          "type": "palatalization",
+          "ipa": "/ˈdɪdʒu/",
+          "noteJa": "Did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジュー」のように聞こえます。"
+        },
+        {
+          "span": "to a",
+          "type": "weak-form",
+          "ipa": "/tʊ ə/",
+          "noteJa": "to が弱形になって /tʊ/ になり、次の a とつながって、「トゥー ア」ではなく「トゥア」のように軽く聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "narrator",
+      "text": "I went to my first one last year, with my older sister.",
+      "chunks": [
+        "I went to my first one last year,",
+        "with my older sister."
+      ],
+      "translationJa": "私が初めて行ったのは去年で、姉と一緒でした。",
+      "linking": [
+        {
+          "span": "last year,",
+          "type": "palatalization",
+          "ipa": "/læʃ jɪr/",
+          "noteJa": "last の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ラスト イヤー」ではなく「ラッシュ イヤー」のように聞こえます。"
+        },
+        {
+          "span": "first one",
+          "type": "elision",
+          "ipa": "/fɜrs wʌn/",
+          "noteJa": "first の語尾の /t/ が次の子音の前で脱落し、「ファースト ワン」ではなく「ファース ワン」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "narrator",
+      "text": "She had the tickets and told me, \"I'll meet you at the gate.\"",
+      "chunks": [
+        "She had the tickets and told me,",
+        "\"I'll meet you at the gate.\""
+      ],
+      "translationJa": "チケットは姉が持っていて、「ゲートで待ち合わせね」と言われました。",
+      "linking": [
+        {
+          "span": "meet you",
+          "type": "palatalization",
+          "ipa": "/ˈmitʃu/",
+          "noteJa": "meet の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「ミート ユー」ではなく「ミーチュー」のように聞こえます。"
+        },
+        {
+          "span": "at the",
+          "type": "weak-form",
+          "ipa": "/ət ðə/",
+          "noteJa": "at が弱形になって /ət/ になり、the も /ðə/ になって、「アット ザ」ではなく「アッ ザ」のように軽く聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "narrator",
+      "text": "Before I left home, my mom said, \"Don't forget your earplugs!\"",
+      "chunks": [
+        "Before I left home,",
+        "my mom said,",
+        "\"Don't forget your earplugs!\""
+      ],
+      "translationJa": "家を出る前、母に「耳栓を忘れないでね！」と言われました。",
+      "linking": [
+        {
+          "span": "forget your",
+          "type": "palatalization",
+          "ipa": "/fərˈɡɛtʃər/",
+          "noteJa": "forget の語尾の /t/ が次の your の /j/ と混ざって /tʃ/ になり、「フォーゲット ユア」ではなく「ファゲッチャー」のように聞こえます。"
+        },
+        {
+          "span": "left home,",
+          "type": "elision",
+          "ipa": "/lɛf hoʊm/",
+          "noteJa": "left の語尾の /t/ が次の子音の前で脱落し、「レフト ホーム」ではなく「レフ ホーム」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "narrator",
+      "text": "The line was long, so I'd advise you to get there early.",
+      "chunks": [
+        "The line was long,",
+        "so I'd advise you to get there early."
+      ],
+      "translationJa": "列が長かったので、早めに行くことをおすすめします。",
+      "linking": [
+        {
+          "span": "advise you",
+          "type": "palatalization",
+          "ipa": "/ədˈvaɪʒu/",
+          "noteJa": "advise の語尾の /z/ が次の you の /j/ と混ざって /ʒ/ になり、「アドバイズ ユー」ではなく「アドバイジュー」のように聞こえます。"
+        },
+        {
+          "span": "there early.",
+          "type": "linking",
+          "ipa": "/ðɛrˈɜrli/",
+          "noteJa": "there の語尾の /r/ が次の early の母音とつながり、「ゼア アーリー」ではなく「ゼアラーリー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "narrator",
+      "text": "When the lights went down, the singer shouted, \"Put your hands up!\"",
+      "chunks": [
+        "When the lights went down,",
+        "the singer shouted,",
+        "\"Put your hands up!\""
+      ],
+      "translationJa": "照明が暗くなると、歌手が「手を上げて！」と叫びました。",
+      "linking": [
+        {
+          "span": "\"Put your",
+          "type": "palatalization",
+          "ipa": "/ˈpʊtʃər/",
+          "noteJa": "Put の語尾の /t/ が次の your の /j/ と混ざって /tʃ/ になり、「プット ユア」ではなく「プッチャー」のように聞こえます。"
+        },
+        {
+          "span": "went down,",
+          "type": "elision",
+          "ipa": "/wɛn daʊn/",
+          "noteJa": "went の語尾の /t/ が次の子音の前で脱落し、「ウェント ダウン」ではなく「ウェン ダウン」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "narrator",
+      "text": "The music was so loud, and I could feel it in my chest.",
+      "chunks": [
+        "The music was so loud,",
+        "and I could feel it in my chest."
+      ],
+      "translationJa": "音がとても大きくて、胸に響くのを感じました。",
+      "linking": [
+        {
+          "span": "and I",
+          "type": "weak-form",
+          "ipa": "/ən aɪ/",
+          "noteJa": "and が弱形になって /ən/ になり、次の I とつながって、「アンドアイ」ではなく「アナイ」のように聞こえます。"
+        },
+        {
+          "span": "feel it",
+          "type": "linking",
+          "ipa": "/ˈfilɪt/",
+          "noteJa": "feel の語尾の /l/ が次の it の母音とつながり、「フィール イット」ではなく「フィーリット」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "narrator",
+      "text": "Between songs, the singer said, \"We're so glad you came tonight!\"",
+      "chunks": [
+        "Between songs,",
+        "the singer said,",
+        "\"We're so glad you came tonight!\""
+      ],
+      "translationJa": "曲の合間に、歌手が「今夜は来てくれてありがとう！」と言いました。",
+      "linking": [
+        {
+          "span": "glad you",
+          "type": "palatalization",
+          "ipa": "/ˈɡlædʒu/",
+          "noteJa": "glad の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「グラッド ユー」ではなく「グラジュー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "narrator",
+      "text": "Then she asked, \"Would you sing with us?\" and everyone sang along.",
+      "chunks": [
+        "Then she asked,",
+        "\"Would you sing with us?\"",
+        "and everyone sang along."
+      ],
+      "translationJa": "それから「一緒に歌ってくれる？」と呼びかけ、会場のみんなが一緒に歌いました。",
+      "linking": [
+        {
+          "span": "\"Would you",
+          "type": "palatalization",
+          "ipa": "/ˈwʊdʒu/",
+          "noteJa": "Would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウッジュー」のように聞こえます。"
+        },
+        {
+          "span": "sang along.",
+          "type": "linking",
+          "ipa": "/sæŋəˈlɔŋ/",
+          "noteJa": "sang の語尾の /ŋ/ が次の along の母音とつながり、「サング アロング」ではなく「サンガロング」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "narrator",
+      "text": "At the end, I had lost my voice, but I didn't care.",
+      "chunks": [
+        "At the end,",
+        "I had lost my voice,",
+        "but I didn't care."
+      ],
+      "translationJa": "最後には声がかれていましたが、気になりませんでした。",
+      "linking": [
+        {
+          "span": "lost my",
+          "type": "elision",
+          "ipa": "/lɔs maɪ/",
+          "noteJa": "lost の語尾の /t/ が次の子音の前で脱落し、「ロスト マイ」ではなく「ロス マイ」のように聞こえます。"
+        },
+        {
+          "span": "but I",
+          "type": "weak-form",
+          "ipa": "/bət aɪ/",
+          "noteJa": "but が弱形になって /bət/ になり、次の I とつながって、「バット アイ」ではなく「バッタイ」のように軽く聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "narrator",
+      "text": "On the way home, my sister said, \"I bet you want to go again.\"",
+      "chunks": [
+        "On the way home,",
+        "my sister said,",
+        "\"I bet you want to go again.\""
+      ],
+      "translationJa": "帰り道、姉に「また行きたくなったでしょ」と言われました。",
+      "linking": [
+        {
+          "span": "bet you",
+          "type": "palatalization",
+          "ipa": "/ˈbɛtʃu/",
+          "noteJa": "bet の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「ベット ユー」ではなく「ベッチュー」のように聞こえます。"
+        },
+        {
+          "span": "want to",
+          "type": "reduction",
+          "ipa": "/ˈwɑnə/",
+          "noteJa": "want to が縮まって /ˈwɑnə/ のように発音され、「ウォント トゥー」ではなく「ワナ」に近く聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "speaker": "narrator",
+      "text": "She was right. This year, we already have tickets for two more shows.",
+      "chunks": [
+        "She was right.",
+        "This year,",
+        "we already have tickets for two more shows."
+      ],
+      "translationJa": "姉の言う通りでした。今年は、もう 2 公演分のチケットを持っています。",
+      "linking": [
+        {
+          "span": "This year,",
+          "type": "palatalization",
+          "ipa": "/ðɪʃ jɪr/",
+          "noteJa": "This の語尾の /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ディス イヤー」ではなく「ディッシュ イヤー」のように聞こえます。"
+        },
+        {
+          "span": "for two",
+          "type": "weak-form",
+          "ipa": "/fər tu/",
+          "noteJa": "for が弱形になって /fər/ になり、「フォー トゥー」ではなく「ファ トゥー」のように軽く聞こえます。"
+        }
+      ]
+    }
+  ]
+}
