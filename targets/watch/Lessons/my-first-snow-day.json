@@ -1,0 +1,1334 @@
+{
+ "id": "my-first-snow-day",
+ "title": "My First Snow Day",
+ "titleJa": "初めての雪の日",
+ "type": "monologue",
+ "level": "beginner",
+ "category": "snow",
+ "audio": "audio.m4a",
+ "durationSec": 62.152,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-21T06:44:49Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 4.738,
+   "text": "I grew up in a warm place, so I never saw snow until I was ten.",
+   "translationJa": "わたしは暖かい土地で育ったので、10 歳になるまで雪を見たことがありませんでした。",
+   "chunks": [
+    {
+     "text": "I grew up in a warm place,",
+     "startSec": 0.0,
+     "endSec": 1.46
+    },
+    {
+     "text": "so I never saw snow until I was ten.",
+     "startSec": 1.84,
+     "endSec": 3.9
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 0.0,
+     "endSec": 0.08
+    },
+    {
+     "text": "grew",
+     "startSec": 0.08,
+     "endSec": 0.3
+    },
+    {
+     "text": "up",
+     "startSec": 0.3,
+     "endSec": 0.54
+    },
+    {
+     "text": "in",
+     "startSec": 0.54,
+     "endSec": 0.72
+    },
+    {
+     "text": "a",
+     "startSec": 0.72,
+     "endSec": 0.82
+    },
+    {
+     "text": "warm",
+     "startSec": 0.82,
+     "endSec": 1.02
+    },
+    {
+     "text": "place,",
+     "startSec": 1.02,
+     "endSec": 1.46
+    },
+    {
+     "text": "so",
+     "startSec": 1.84,
+     "endSec": 1.98
+    },
+    {
+     "text": "I",
+     "startSec": 1.98,
+     "endSec": 2.12
+    },
+    {
+     "text": "never",
+     "startSec": 2.12,
+     "endSec": 2.3
+    },
+    {
+     "text": "saw",
+     "startSec": 2.3,
+     "endSec": 2.64
+    },
+    {
+     "text": "snow",
+     "startSec": 2.64,
+     "endSec": 2.9
+    },
+    {
+     "text": "until",
+     "startSec": 2.9,
+     "endSec": 3.3
+    },
+    {
+     "text": "I",
+     "startSec": 3.3,
+     "endSec": 3.48
+    },
+    {
+     "text": "was",
+     "startSec": 3.48,
+     "endSec": 3.62
+    },
+    {
+     "text": "ten.",
+     "startSec": 3.62,
+     "endSec": 3.9
+    }
+   ],
+   "linking": [
+    {
+     "span": "grew up",
+     "type": "intrusion",
+     "ipa": "/ɡru‿w‿ʌp/",
+     "noteJa": "grew の母音 /u/ の後ろに /w/ が挟まって up につながり、「グルー アップ」ではなく「グルーワップ」のように聞こえます。"
+    },
+    {
+     "span": "so I",
+     "type": "intrusion",
+     "ipa": "/soʊ‿w‿aɪ/",
+     "noteJa": "so の母音 /oʊ/ の後ろに /w/ が挟まって I につながり、「ソー アイ」ではなく「ソウワイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 5.238,
+   "endSec": 10.273,
+   "text": "Then my family moved to Hokkaido in the middle of winter. We got there late at night.",
+   "translationJa": "そのあと、家族で真冬の北海道に引っ越しました。着いたのは夜遅くでした。",
+   "chunks": [
+    {
+     "text": "Then my family moved to Hokkaido in the middle of winter.",
+     "startSec": 5.238,
+     "endSec": 7.958
+    },
+    {
+     "text": "We got there late at night.",
+     "startSec": 8.558,
+     "endSec": 9.738
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 5.238,
+     "endSec": 5.418
+    },
+    {
+     "text": "my",
+     "startSec": 5.418,
+     "endSec": 5.618
+    },
+    {
+     "text": "family",
+     "startSec": 5.618,
+     "endSec": 5.958
+    },
+    {
+     "text": "moved",
+     "startSec": 5.958,
+     "endSec": 6.298
+    },
+    {
+     "text": "to",
+     "startSec": 6.298,
+     "endSec": 6.498
+    },
+    {
+     "text": "Hokkaido",
+     "startSec": 6.498,
+     "endSec": 6.978
+    },
+    {
+     "text": "in",
+     "startSec": 6.978,
+     "endSec": 7.258
+    },
+    {
+     "text": "the",
+     "startSec": 7.258,
+     "endSec": 7.358
+    },
+    {
+     "text": "middle",
+     "startSec": 7.358,
+     "endSec": 7.538
+    },
+    {
+     "text": "of",
+     "startSec": 7.538,
+     "endSec": 7.758
+    },
+    {
+     "text": "winter.",
+     "startSec": 7.758,
+     "endSec": 7.958
+    },
+    {
+     "text": "We",
+     "startSec": 8.558,
+     "endSec": 8.678
+    },
+    {
+     "text": "got",
+     "startSec": 8.678,
+     "endSec": 8.878
+    },
+    {
+     "text": "there",
+     "startSec": 8.878,
+     "endSec": 9.098
+    },
+    {
+     "text": "late",
+     "startSec": 9.098,
+     "endSec": 9.338
+    },
+    {
+     "text": "at",
+     "startSec": 9.338,
+     "endSec": 9.538
+    },
+    {
+     "text": "night.",
+     "startSec": 9.538,
+     "endSec": 9.738
+    }
+   ],
+   "linking": [
+    {
+     "span": "Hokkaido in",
+     "type": "intrusion",
+     "ipa": "/hoʊˈkaɪdoʊ‿w‿ɪn/",
+     "noteJa": "Hokkaido の母音 /oʊ/ の後ろに /w/ が挟まって in につながり、「ホッカイドー イン」ではなく「ホッカイドウウィン」のように聞こえます。"
+    },
+    {
+     "span": "late at",
+     "type": "flapping",
+     "ipa": "/leɪɾ‿æt/",
+     "noteJa": "late の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「レイト アット」ではなく「レイラット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 10.773,
+   "endSec": 15.852,
+   "text": "The next morning, I woke up, looked out the window, and saw snow everywhere.",
+   "translationJa": "次の朝、目を覚まして窓の外を見ると、あたり一面が雪でした。",
+   "chunks": [
+    {
+     "text": "The next morning,",
+     "startSec": 10.773,
+     "endSec": 11.513
+    },
+    {
+     "text": "I woke up, looked out the window, and saw snow everywhere.",
+     "startSec": 11.773,
+     "endSec": 15.073
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 10.773,
+     "endSec": 10.853
+    },
+    {
+     "text": "next",
+     "startSec": 10.853,
+     "endSec": 11.013
+    },
+    {
+     "text": "morning,",
+     "startSec": 11.013,
+     "endSec": 11.513
+    },
+    {
+     "text": "I",
+     "startSec": 11.773,
+     "endSec": 11.873
+    },
+    {
+     "text": "woke",
+     "startSec": 11.873,
+     "endSec": 12.053
+    },
+    {
+     "text": "up,",
+     "startSec": 12.053,
+     "endSec": 12.373
+    },
+    {
+     "text": "looked",
+     "startSec": 12.673,
+     "endSec": 12.813
+    },
+    {
+     "text": "out",
+     "startSec": 12.813,
+     "endSec": 13.013
+    },
+    {
+     "text": "the",
+     "startSec": 13.013,
+     "endSec": 13.153
+    },
+    {
+     "text": "window,",
+     "startSec": 13.153,
+     "endSec": 13.453
+    },
+    {
+     "text": "and",
+     "startSec": 13.753,
+     "endSec": 13.853
+    },
+    {
+     "text": "saw",
+     "startSec": 13.853,
+     "endSec": 14.093
+    },
+    {
+     "text": "snow",
+     "startSec": 14.093,
+     "endSec": 14.353
+    },
+    {
+     "text": "everywhere.",
+     "startSec": 14.353,
+     "endSec": 15.073
+    }
+   ],
+   "linking": [
+    {
+     "span": "looked out",
+     "type": "linking",
+     "ipa": "/lʊkt‿aʊt/",
+     "noteJa": "looked の語尾の /t/ が次の out の母音につながって、「ルックト アウト」ではなく「ルックタウト」のように一息で聞こえます。"
+    },
+    {
+     "span": "woke up,",
+     "type": "linking",
+     "ipa": "/woʊk‿ʌp/",
+     "noteJa": "woke の語尾の /k/ が次の up の母音につながって、「ウォーク アップ」ではなく「ウォウカップ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 16.352,
+   "endSec": 20.37,
+   "text": "I didn't even eat my breakfast. I just wanted to go outside.",
+   "translationJa": "朝ごはんも食べませんでした。とにかく外に出たかったんです。",
+   "chunks": [
+    {
+     "text": "I didn't even eat my breakfast.",
+     "startSec": 16.352,
+     "endSec": 17.692
+    },
+    {
+     "text": "I just wanted to go outside.",
+     "startSec": 18.372,
+     "endSec": 19.652
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 16.352,
+     "endSec": 16.432
+    },
+    {
+     "text": "didn't",
+     "startSec": 16.432,
+     "endSec": 16.752
+    },
+    {
+     "text": "even",
+     "startSec": 16.752,
+     "endSec": 16.872
+    },
+    {
+     "text": "eat",
+     "startSec": 16.872,
+     "endSec": 17.132
+    },
+    {
+     "text": "my",
+     "startSec": 17.132,
+     "endSec": 17.332
+    },
+    {
+     "text": "breakfast.",
+     "startSec": 17.332,
+     "endSec": 17.692
+    },
+    {
+     "text": "I",
+     "startSec": 18.372,
+     "endSec": 18.492
+    },
+    {
+     "text": "just",
+     "startSec": 18.492,
+     "endSec": 18.692
+    },
+    {
+     "text": "wanted",
+     "startSec": 18.692,
+     "endSec": 18.992
+    },
+    {
+     "text": "to",
+     "startSec": 18.992,
+     "endSec": 19.212
+    },
+    {
+     "text": "go",
+     "startSec": 19.212,
+     "endSec": 19.372
+    },
+    {
+     "text": "outside.",
+     "startSec": 19.372,
+     "endSec": 19.652
+    }
+   ],
+   "linking": [
+    {
+     "span": "wanted to",
+     "type": "reduction",
+     "ipa": "/ˈwɑnəɾə/",
+     "noteJa": "wanted to が /ˈwɑntɪd tu/ から /ˈwɑnəɾə/ に縮まり、「ウォンテッド トゥ」ではなく「ワナラ」のように聞こえます。"
+    },
+    {
+     "span": "go outside.",
+     "type": "intrusion",
+     "ipa": "/ɡoʊ‿w‿aʊtˈsaɪd/",
+     "noteJa": "go の母音 /oʊ/ の後ろに /w/ が挟まって outside につながり、「ゴー アウトサイド」ではなく「ゴウワウトサイド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 20.87,
+   "endSec": 25.703,
+   "text": "My father helped me put on two old coats, a hat, and big gloves.",
+   "translationJa": "父が、古いコートを 2 枚と、帽子と大きな手袋を着せてくれました。",
+   "chunks": [
+    {
+     "text": "My father helped me put on two old coats,",
+     "startSec": 20.87,
+     "endSec": 23.05
+    },
+    {
+     "text": "a hat, and big gloves.",
+     "startSec": 23.05,
+     "endSec": 24.65
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 20.87,
+     "endSec": 20.99
+    },
+    {
+     "text": "father",
+     "startSec": 20.99,
+     "endSec": 21.35
+    },
+    {
+     "text": "helped",
+     "startSec": 21.35,
+     "endSec": 21.61
+    },
+    {
+     "text": "me",
+     "startSec": 21.61,
+     "endSec": 21.85
+    },
+    {
+     "text": "put",
+     "startSec": 21.85,
+     "endSec": 22.07
+    },
+    {
+     "text": "on",
+     "startSec": 22.07,
+     "endSec": 22.25
+    },
+    {
+     "text": "two",
+     "startSec": 22.25,
+     "endSec": 22.47
+    },
+    {
+     "text": "old",
+     "startSec": 22.47,
+     "endSec": 22.73
+    },
+    {
+     "text": "coats,",
+     "startSec": 22.73,
+     "endSec": 23.05
+    },
+    {
+     "text": "a",
+     "startSec": 23.05,
+     "endSec": 23.49
+    },
+    {
+     "text": "hat,",
+     "startSec": 23.49,
+     "endSec": 23.77
+    },
+    {
+     "text": "and",
+     "startSec": 23.77,
+     "endSec": 24.09
+    },
+    {
+     "text": "big",
+     "startSec": 24.09,
+     "endSec": 24.31
+    },
+    {
+     "text": "gloves.",
+     "startSec": 24.31,
+     "endSec": 24.65
+    }
+   ],
+   "linking": [
+    {
+     "span": "put on",
+     "type": "flapping",
+     "ipa": "/pʊɾ‿ɑn/",
+     "noteJa": "put の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「プット オン」ではなく「プロン」のように聞こえます。"
+    },
+    {
+     "span": "two old",
+     "type": "intrusion",
+     "ipa": "/tu‿w‿oʊld/",
+     "noteJa": "two の母音 /u/ の後ろに /w/ が挟まって old につながり、「トゥー オールド」ではなく「トゥーウォウルド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 26.203,
+   "endSec": 30.194,
+   "text": "The snow was so deep. It went all the way up to my knees.",
+   "translationJa": "雪はとても深くて、ひざのところまでありました。",
+   "chunks": [
+    {
+     "text": "The snow was so deep.",
+     "startSec": 26.203,
+     "endSec": 27.483
+    },
+    {
+     "text": "It went all the way up to my knees.",
+     "startSec": 27.483,
+     "endSec": 29.523
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 26.203,
+     "endSec": 26.283
+    },
+    {
+     "text": "snow",
+     "startSec": 26.283,
+     "endSec": 26.543
+    },
+    {
+     "text": "was",
+     "startSec": 26.543,
+     "endSec": 26.843
+    },
+    {
+     "text": "so",
+     "startSec": 26.843,
+     "endSec": 27.103
+    },
+    {
+     "text": "deep.",
+     "startSec": 27.103,
+     "endSec": 27.483
+    },
+    {
+     "text": "It",
+     "startSec": 27.483,
+     "endSec": 28.023
+    },
+    {
+     "text": "went",
+     "startSec": 28.023,
+     "endSec": 28.203
+    },
+    {
+     "text": "all",
+     "startSec": 28.203,
+     "endSec": 28.503
+    },
+    {
+     "text": "the",
+     "startSec": 28.503,
+     "endSec": 28.643
+    },
+    {
+     "text": "way",
+     "startSec": 28.643,
+     "endSec": 28.803
+    },
+    {
+     "text": "up",
+     "startSec": 28.803,
+     "endSec": 28.983
+    },
+    {
+     "text": "to",
+     "startSec": 28.983,
+     "endSec": 29.163
+    },
+    {
+     "text": "my",
+     "startSec": 29.163,
+     "endSec": 29.303
+    },
+    {
+     "text": "knees.",
+     "startSec": 29.303,
+     "endSec": 29.523
+    }
+   ],
+   "linking": [
+    {
+     "span": "went all",
+     "type": "linking",
+     "ipa": "/wɛnt‿ɔl/",
+     "noteJa": "went の語尾の /t/ が次の all の母音につながって、「ウェント オール」ではなく「ウェントール」のように一息で聞こえます。"
+    },
+    {
+     "span": "way up",
+     "type": "intrusion",
+     "ipa": "/weɪ‿j‿ʌp/",
+     "noteJa": "way の母音 /eɪ/ の後ろに /j/ が挟まって up につながり、「ウェイ アップ」ではなく「ウェイヤップ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 30.694,
+   "endSec": 34.495,
+   "text": "My little sister and I made a snowman next to the gate.",
+   "translationJa": "妹といっしょに、門の横に雪だるまを作りました。",
+   "chunks": [
+    {
+     "text": "My little sister and I made a snowman next to the gate.",
+     "startSec": 30.694,
+     "endSec": 33.594
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 30.694,
+     "endSec": 30.814
+    },
+    {
+     "text": "little",
+     "startSec": 30.814,
+     "endSec": 31.074
+    },
+    {
+     "text": "sister",
+     "startSec": 31.074,
+     "endSec": 31.394
+    },
+    {
+     "text": "and",
+     "startSec": 31.394,
+     "endSec": 31.774
+    },
+    {
+     "text": "I",
+     "startSec": 31.774,
+     "endSec": 31.914
+    },
+    {
+     "text": "made",
+     "startSec": 31.914,
+     "endSec": 32.134
+    },
+    {
+     "text": "a",
+     "startSec": 32.134,
+     "endSec": 32.234
+    },
+    {
+     "text": "snowman",
+     "startSec": 32.234,
+     "endSec": 32.734
+    },
+    {
+     "text": "next",
+     "startSec": 32.734,
+     "endSec": 33.054
+    },
+    {
+     "text": "to",
+     "startSec": 33.054,
+     "endSec": 33.314
+    },
+    {
+     "text": "the",
+     "startSec": 33.314,
+     "endSec": 33.394
+    },
+    {
+     "text": "gate.",
+     "startSec": 33.394,
+     "endSec": 33.594
+    }
+   ],
+   "linking": [
+    {
+     "span": "made a",
+     "type": "flapping",
+     "ipa": "/meɪɾ‿ə/",
+     "noteJa": "made の /d/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「メイド ア」ではなく「メイラ」のように聞こえます。"
+    },
+    {
+     "span": "next to",
+     "type": "elision",
+     "ipa": "/nɛks tə/",
+     "noteJa": "next の語尾の /t/ が、次の to の /t/ と重なるため落ちて、「ネクスト トゥ」ではなく「ネクス トゥ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 34.995,
+   "endSec": 39.07,
+   "text": "We used two oranges for its eyes and a carrot for its nose.",
+   "translationJa": "目にはオレンジを 2 つ、鼻にはにんじんを使いました。",
+   "chunks": [
+    {
+     "text": "We used two oranges for its eyes and a carrot for its nose.",
+     "startSec": 34.995,
+     "endSec": 38.115
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 34.995,
+     "endSec": 35.095
+    },
+    {
+     "text": "used",
+     "startSec": 35.095,
+     "endSec": 35.335
+    },
+    {
+     "text": "two",
+     "startSec": 35.335,
+     "endSec": 35.635
+    },
+    {
+     "text": "oranges",
+     "startSec": 35.635,
+     "endSec": 35.975
+    },
+    {
+     "text": "for",
+     "startSec": 35.975,
+     "endSec": 36.395
+    },
+    {
+     "text": "its",
+     "startSec": 36.395,
+     "endSec": 36.555
+    },
+    {
+     "text": "eyes",
+     "startSec": 36.555,
+     "endSec": 36.775
+    },
+    {
+     "text": "and",
+     "startSec": 36.775,
+     "endSec": 36.995
+    },
+    {
+     "text": "a",
+     "startSec": 36.995,
+     "endSec": 37.075
+    },
+    {
+     "text": "carrot",
+     "startSec": 37.075,
+     "endSec": 37.355
+    },
+    {
+     "text": "for",
+     "startSec": 37.355,
+     "endSec": 37.635
+    },
+    {
+     "text": "its",
+     "startSec": 37.635,
+     "endSec": 37.795
+    },
+    {
+     "text": "nose.",
+     "startSec": 37.795,
+     "endSec": 38.115
+    }
+   ],
+   "linking": [
+    {
+     "span": "two oranges",
+     "type": "intrusion",
+     "ipa": "/tu‿w‿ˈɔrɪndʒɪz/",
+     "noteJa": "two の母音 /u/ の後ろに /w/ が挟まって oranges につながり、「トゥー オレンジズ」ではなく「トゥーウォーレンジズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 39.57,
+   "endSec": 44.472,
+   "text": "It was very easy to make snowballs, and we played outside all afternoon.",
+   "translationJa": "雪玉を作るのはとても簡単で、午後はずっと外で遊びました。",
+   "chunks": [
+    {
+     "text": "It was very easy to make snowballs,",
+     "startSec": 39.57,
+     "endSec": 41.49
+    },
+    {
+     "text": "and we played outside all afternoon.",
+     "startSec": 41.81,
+     "endSec": 43.49
+    }
+   ],
+   "words": [
+    {
+     "text": "It",
+     "startSec": 39.57,
+     "endSec": 39.67
+    },
+    {
+     "text": "was",
+     "startSec": 39.67,
+     "endSec": 39.81
+    },
+    {
+     "text": "very",
+     "startSec": 39.81,
+     "endSec": 40.09
+    },
+    {
+     "text": "easy",
+     "startSec": 40.09,
+     "endSec": 40.49
+    },
+    {
+     "text": "to",
+     "startSec": 40.49,
+     "endSec": 40.69
+    },
+    {
+     "text": "make",
+     "startSec": 40.69,
+     "endSec": 40.85
+    },
+    {
+     "text": "snowballs,",
+     "startSec": 40.85,
+     "endSec": 41.49
+    },
+    {
+     "text": "and",
+     "startSec": 41.81,
+     "endSec": 41.95
+    },
+    {
+     "text": "we",
+     "startSec": 41.95,
+     "endSec": 42.07
+    },
+    {
+     "text": "played",
+     "startSec": 42.07,
+     "endSec": 42.29
+    },
+    {
+     "text": "outside",
+     "startSec": 42.29,
+     "endSec": 42.63
+    },
+    {
+     "text": "all",
+     "startSec": 42.63,
+     "endSec": 43.11
+    },
+    {
+     "text": "afternoon.",
+     "startSec": 43.11,
+     "endSec": 43.49
+    }
+   ],
+   "linking": [
+    {
+     "span": "very easy",
+     "type": "intrusion",
+     "ipa": "/ˈvɛri‿j‿ˈiːzi/",
+     "noteJa": "very の母音 /i/ の後ろに /j/ が挟まって easy につながり、「ベリー イージー」ではなく「ベリィイージー」のように聞こえます。"
+    },
+    {
+     "span": "played outside",
+     "type": "linking",
+     "ipa": "/pleɪd‿aʊtˈsaɪd/",
+     "noteJa": "played の語尾の /d/ が次の outside の母音につながって、「プレイド アウトサイド」ではなく「プレイダウトサイド」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 44.972,
+   "endSec": 49.504,
+   "text": "When we came back in, my hands were red, but I was so excited.",
+   "translationJa": "家に戻ったとき、手は真っ赤でしたが、わたしはすごくわくわくしていました。",
+   "chunks": [
+    {
+     "text": "When we came back in,",
+     "startSec": 44.972,
+     "endSec": 46.052
+    },
+    {
+     "text": "my hands were red, but I was so excited.",
+     "startSec": 46.312,
+     "endSec": 48.632
+    }
+   ],
+   "words": [
+    {
+     "text": "When",
+     "startSec": 44.972,
+     "endSec": 45.112
+    },
+    {
+     "text": "we",
+     "startSec": 45.112,
+     "endSec": 45.252
+    },
+    {
+     "text": "came",
+     "startSec": 45.252,
+     "endSec": 45.512
+    },
+    {
+     "text": "back",
+     "startSec": 45.512,
+     "endSec": 45.732
+    },
+    {
+     "text": "in,",
+     "startSec": 45.732,
+     "endSec": 46.052
+    },
+    {
+     "text": "my",
+     "startSec": 46.312,
+     "endSec": 46.432
+    },
+    {
+     "text": "hands",
+     "startSec": 46.432,
+     "endSec": 46.712
+    },
+    {
+     "text": "were",
+     "startSec": 46.712,
+     "endSec": 46.952
+    },
+    {
+     "text": "red,",
+     "startSec": 46.952,
+     "endSec": 47.312
+    },
+    {
+     "text": "but",
+     "startSec": 47.552,
+     "endSec": 47.652
+    },
+    {
+     "text": "I",
+     "startSec": 47.652,
+     "endSec": 47.792
+    },
+    {
+     "text": "was",
+     "startSec": 47.792,
+     "endSec": 47.952
+    },
+    {
+     "text": "so",
+     "startSec": 47.952,
+     "endSec": 48.172
+    },
+    {
+     "text": "excited.",
+     "startSec": 48.172,
+     "endSec": 48.632
+    }
+   ],
+   "linking": [
+    {
+     "span": "back in,",
+     "type": "linking",
+     "ipa": "/bæk‿ɪn/",
+     "noteJa": "back の語尾の /k/ が次の in の母音につながって、「バック イン」ではなく「バッキン」のように一息で聞こえます。"
+    },
+    {
+     "span": "so excited.",
+     "type": "intrusion",
+     "ipa": "/soʊ‿w‿ɪkˈsaɪtɪd/",
+     "noteJa": "so の母音 /oʊ/ の後ろに /w/ が挟まって excited につながり、「ソー エキサイティッド」ではなく「ソウウィクサイティッド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 50.004,
+   "endSec": 53.855,
+   "text": "My mother made us hot cocoa and we drank it by the window.",
+   "translationJa": "母が温かいココアを作ってくれて、窓のそばで飲みました。",
+   "chunks": [
+    {
+     "text": "My mother made us hot cocoa and we drank it by the window.",
+     "startSec": 50.004,
+     "endSec": 52.964
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 50.004,
+     "endSec": 50.124
+    },
+    {
+     "text": "mother",
+     "startSec": 50.124,
+     "endSec": 50.444
+    },
+    {
+     "text": "made",
+     "startSec": 50.444,
+     "endSec": 50.664
+    },
+    {
+     "text": "us",
+     "startSec": 50.664,
+     "endSec": 50.844
+    },
+    {
+     "text": "hot",
+     "startSec": 50.844,
+     "endSec": 51.024
+    },
+    {
+     "text": "cocoa",
+     "startSec": 51.024,
+     "endSec": 51.404
+    },
+    {
+     "text": "and",
+     "startSec": 51.404,
+     "endSec": 51.784
+    },
+    {
+     "text": "we",
+     "startSec": 51.784,
+     "endSec": 51.924
+    },
+    {
+     "text": "drank",
+     "startSec": 51.924,
+     "endSec": 52.144
+    },
+    {
+     "text": "it",
+     "startSec": 52.144,
+     "endSec": 52.404
+    },
+    {
+     "text": "by",
+     "startSec": 52.404,
+     "endSec": 52.564
+    },
+    {
+     "text": "the",
+     "startSec": 52.564,
+     "endSec": 52.684
+    },
+    {
+     "text": "window.",
+     "startSec": 52.684,
+     "endSec": 52.964
+    }
+   ],
+   "linking": [
+    {
+     "span": "cocoa and",
+     "type": "intrusion",
+     "ipa": "/ˈkoʊkoʊ‿w‿ənd/",
+     "noteJa": "cocoa の母音 /oʊ/ の後ろに /w/ が挟まって and につながり、「ココア アンド」ではなく「コウコウワンド」のように聞こえます。"
+    },
+    {
+     "span": "drank it",
+     "type": "linking",
+     "ipa": "/dræŋk‿ɪt/",
+     "noteJa": "drank の語尾の /k/ が次の it の母音につながって、「ドランク イット」ではなく「ドランキット」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 54.355,
+   "endSec": 58.771,
+   "text": "Now I live in Tokyo, but I still go every winter to see the snow.",
+   "translationJa": "今は東京に住んでいますが、今でも毎年冬になると雪を見に行きます。",
+   "chunks": [
+    {
+     "text": "Now I live in Tokyo,",
+     "startSec": 54.355,
+     "endSec": 55.515
+    },
+    {
+     "text": "but I still go every winter to see the snow.",
+     "startSec": 55.515,
+     "endSec": 57.875
+    }
+   ],
+   "words": [
+    {
+     "text": "Now",
+     "startSec": 54.355,
+     "endSec": 54.515
+    },
+    {
+     "text": "I",
+     "startSec": 54.515,
+     "endSec": 54.715
+    },
+    {
+     "text": "live",
+     "startSec": 54.715,
+     "endSec": 54.895
+    },
+    {
+     "text": "in",
+     "startSec": 54.895,
+     "endSec": 55.055
+    },
+    {
+     "text": "Tokyo,",
+     "startSec": 55.055,
+     "endSec": 55.515
+    },
+    {
+     "text": "but",
+     "startSec": 55.515,
+     "endSec": 55.915
+    },
+    {
+     "text": "I",
+     "startSec": 55.915,
+     "endSec": 56.015
+    },
+    {
+     "text": "still",
+     "startSec": 56.015,
+     "endSec": 56.255
+    },
+    {
+     "text": "go",
+     "startSec": 56.255,
+     "endSec": 56.535
+    },
+    {
+     "text": "every",
+     "startSec": 56.535,
+     "endSec": 56.815
+    },
+    {
+     "text": "winter",
+     "startSec": 56.815,
+     "endSec": 57.115
+    },
+    {
+     "text": "to",
+     "startSec": 57.115,
+     "endSec": 57.355
+    },
+    {
+     "text": "see",
+     "startSec": 57.355,
+     "endSec": 57.495
+    },
+    {
+     "text": "the",
+     "startSec": 57.495,
+     "endSec": 57.635
+    },
+    {
+     "text": "snow.",
+     "startSec": 57.635,
+     "endSec": 57.875
+    }
+   ],
+   "linking": [
+    {
+     "span": "live in",
+     "type": "linking",
+     "ipa": "/lɪv‿ɪn/",
+     "noteJa": "live の語尾の /v/ が次の in の母音につながって、「リブ イン」ではなく「リヴィン」のように一息で聞こえます。"
+    },
+    {
+     "span": "go every",
+     "type": "intrusion",
+     "ipa": "/ɡoʊ‿w‿ˈɛvri/",
+     "noteJa": "go の母音 /oʊ/ の後ろに /w/ が挟まって every につながり、「ゴー エブリ」ではなく「ゴウウェヴリ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "speaker": "narrator",
+   "startSec": 59.271,
+   "endSec": 62.152,
+   "text": "Snow is still my favorite thing about winter.",
+   "translationJa": "雪は今でも、冬のいちばん好きなところです。",
+   "chunks": [
+    {
+     "text": "Snow is still my favorite thing about winter.",
+     "startSec": 59.271,
+     "endSec": 61.511
+    }
+   ],
+   "words": [
+    {
+     "text": "Snow",
+     "startSec": 59.271,
+     "endSec": 59.551
+    },
+    {
+     "text": "is",
+     "startSec": 59.551,
+     "endSec": 59.791
+    },
+    {
+     "text": "still",
+     "startSec": 59.791,
+     "endSec": 60.031
+    },
+    {
+     "text": "my",
+     "startSec": 60.031,
+     "endSec": 60.271
+    },
+    {
+     "text": "favorite",
+     "startSec": 60.271,
+     "endSec": 60.611
+    },
+    {
+     "text": "thing",
+     "startSec": 60.611,
+     "endSec": 60.931
+    },
+    {
+     "text": "about",
+     "startSec": 60.931,
+     "endSec": 61.211
+    },
+    {
+     "text": "winter.",
+     "startSec": 61.211,
+     "endSec": 61.511
+    }
+   ],
+   "linking": [
+    {
+     "span": "Snow is",
+     "type": "intrusion",
+     "ipa": "/snoʊ‿w‿ɪz/",
+     "noteJa": "Snow の母音 /oʊ/ の後ろに /w/ が挟まって is につながり、「スノー イズ」ではなく「スノウウィズ」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

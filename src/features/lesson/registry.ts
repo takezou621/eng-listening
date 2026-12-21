@@ -91,12 +91,16 @@ import movieTheaterJson from '@/assets/lessons/at-the-movie-theater/lesson.json'
 import boardGameNightJson from '@/assets/lessons/my-first-board-game-night/lesson.json';
 import bikeShopJson from '@/assets/lessons/at-the-bike-shop/lesson.json';
 import firstConcertJson from '@/assets/lessons/my-first-concert/lesson.json';
+import birthdayCakeJson from '@/assets/lessons/ordering-a-birthday-cake/lesson.json';
+import snorkelingTripJson from '@/assets/lessons/my-first-snorkeling-trip/lesson.json';
+import shoeRepairShopJson from '@/assets/lessons/at-the-shoe-repair-shop/lesson.json';
+import firstSnowDayJson from '@/assets/lessons/my-first-snow-day/lesson.json';
 import { assertValidLesson, type LessonData } from '@/features/lesson/types';
 
 /**
- * パイプライン生成レッスンの登録表 (v1.0 12 本 + v1.2 希少音変化特化 3 本 + v1.22 第 2 波 3 本 + v1.23 第 3 波 3 本 + v1.26 第 4 波 4 本 + v1.27 第 5 波 4 本 + v1.28 第 6 波 4 本 + v1.29 第 7 波 4 本 + v1.30 第 8 波 4 本 + v1.31 第 9 波 4 本 + v1.32 第 10 波 4 本 + v1.33 第 11 波 4 本 + v1.36 第 12 波 4 本 + v1.37 第 13 波 4 本 + v1.38 第 14 波 4 本 + v1.39 第 15 波 4 本 + v1.40 第 16 波 4 本 + v1.41 第 17 波 4 本 + v1.42 第 18 波 4 本 + v1.43 第 19 波 4 本 + v1.44 第 20 波 4 本 + v1.45 第 21 波 4 本 = 93 本)。
+ * パイプライン生成レッスンの登録表 (v1.0 12 本 + v1.2 希少音変化特化 3 本 + v1.22 第 2 波 3 本 + v1.23 第 3 波 3 本 + v1.26 第 4 波 4 本 + v1.27 第 5 波 4 本 + v1.28 第 6 波 4 本 + v1.29 第 7 波 4 本 + v1.30 第 8 波 4 本 + v1.31 第 9 波 4 本 + v1.32 第 10 波 4 本 + v1.33 第 11 波 4 本 + v1.36 第 12 波 4 本 + v1.37 第 13 波 4 本 + v1.38 第 14 波 4 本 + v1.39 第 15 波 4 本 + v1.40 第 16 波 4 本 + v1.41 第 17 波 4 本 + v1.42 第 18 波 4 本 + v1.43 第 19 波 4 本 + v1.44 第 20 波 4 本 + v1.45 第 21 波 4 本 + v1.46 第 22 波 4 本 = 97 本)。
  *
- * - CATALOG が計画の全 93 本。BUNDLES は音声付きで同梱済みのもの。
+ * - CATALOG が計画の全 97 本。BUNDLES は音声付きで同梱済みのもの。
  * - BUNDLES に無いレッスンは「準備中」表示になり、クラッシュしない
  *   (音声の生成は tools/content/ のパイプラインで行う。docs/content-pipeline.md)。
  * - Metro がアセットを静的に解決するため、require のパスはリテラルで書く。
@@ -205,6 +209,10 @@ export const LESSON_CATALOG: CatalogEntry[] = [
   { id: 'my-first-board-game-night', title: 'My First Board Game Night', titleJa: '初めてのボードゲーム会', type: 'monologue', level: 'intermediate' },
   { id: 'at-the-bike-shop', title: 'At the Bike Shop', titleJa: '自転車店でブレーキを直してもらう', type: 'conversation', level: 'intermediate' },
   { id: 'my-first-concert', title: 'My First Concert', titleJa: '初めてのコンサート', type: 'monologue', level: 'beginner' },
+  { id: 'ordering-a-birthday-cake', title: 'Ordering a Birthday Cake', titleJa: '誕生日ケーキを注文する', type: 'conversation', level: 'beginner' },
+  { id: 'my-first-snorkeling-trip', title: 'My First Snorkeling Trip', titleJa: '初めてのシュノーケリング', type: 'monologue', level: 'intermediate' },
+  { id: 'at-the-shoe-repair-shop', title: 'At the Shoe Repair Shop', titleJa: '靴の修理店でブーツを直してもらう', type: 'conversation', level: 'intermediate' },
+  { id: 'my-first-snow-day', title: 'My First Snow Day', titleJa: '初めての雪の日', type: 'monologue', level: 'beginner' },
 ];
 
 function loadLesson(json: unknown, id: string): LessonData {
@@ -595,6 +603,22 @@ export const BUNDLES: Record<string, LessonBundle> = {
     data: loadLesson(firstConcertJson, 'my-first-concert'),
     audio: require('@/assets/lessons/my-first-concert/audio.m4a') as number,
   },
+  'ordering-a-birthday-cake': {
+    data: loadLesson(birthdayCakeJson, 'ordering-a-birthday-cake'),
+    audio: require('@/assets/lessons/ordering-a-birthday-cake/audio.m4a') as number,
+  },
+  'my-first-snorkeling-trip': {
+    data: loadLesson(snorkelingTripJson, 'my-first-snorkeling-trip'),
+    audio: require('@/assets/lessons/my-first-snorkeling-trip/audio.m4a') as number,
+  },
+  'at-the-shoe-repair-shop': {
+    data: loadLesson(shoeRepairShopJson, 'at-the-shoe-repair-shop'),
+    audio: require('@/assets/lessons/at-the-shoe-repair-shop/audio.m4a') as number,
+  },
+  'my-first-snow-day': {
+    data: loadLesson(firstSnowDayJson, 'my-first-snow-day'),
+    audio: require('@/assets/lessons/my-first-snow-day/audio.m4a') as number,
+  },
 };
 
 export const DEFAULT_LESSON_ID = 'cafe-ordering';
@@ -605,7 +629,7 @@ export interface LessonListItem {
   bundle: LessonBundle | null;
 }
 
-/** 計画 93 本の一覧。音声の有無を含めて返す */
+/** 計画 97 本の一覧。音声の有無を含めて返す */
 export function getLessonList(): LessonListItem[] {
   return LESSON_CATALOG.map((entry) => ({
     entry,

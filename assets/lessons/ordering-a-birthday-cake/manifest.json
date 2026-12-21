@@ -1,0 +1,118 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "ordering-a-birthday-cake",
+ "lines": {
+  "L01_male.wav": {
+   "index": 1,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Good morning. What do you need today? We have lots of fresh bread this morning.",
+   "chars": 79,
+   "durationSec": 4.381,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_female.wav": {
+   "index": 2,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "I want to order a birthday cake for my daughter. She's going to be six on Saturday.",
+   "chars": 83,
+   "durationSec": 4.895,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_male.wav": {
+   "index": 3,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Wonderful. Let me show you our cake catalog. What kind of cake does she like?",
+   "chars": 77,
+   "durationSec": 4.547,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_female.wav": {
+   "index": 4,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "She loves chocolate, but I don't know which size is best for ten children.",
+   "chars": 74,
+   "durationSec": 4.691,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_male.wav": {
+   "index": 5,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "For ten children, you'll have to get the medium one. It cuts into twelve pieces.",
+   "chars": 80,
+   "durationSec": 4.791,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_female.wav": {
+   "index": 6,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "That sounds good. Could you write her name on the top? Her name is Hana.",
+   "chars": 72,
+   "durationSec": 4.431,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_male.wav": {
+   "index": 7,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Sure, no problem. You've got to pick it up by five, because we close early on Saturdays.",
+   "chars": 88,
+   "durationSec": 5.665,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_female.wav": {
+   "index": 8,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "That works for me. I'm going to come at around four, after her swimming lesson.",
+   "chars": 79,
+   "durationSec": 5.071,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_male.wav": {
+   "index": 9,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "It's thirty-five dollars, and you can pay when you pick it up. Do you want to add candles?",
+   "chars": 90,
+   "durationSec": 5.061,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_female.wav": {
+   "index": 10,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Yes, please. Can you give me six candles and a lot of colorful sprinkles?",
+   "chars": 73,
+   "durationSec": 5.266,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_male.wav": {
+   "index": 11,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Of course. I hope Hana has a great birthday with all her friends.",
+   "chars": 65,
+   "durationSec": 3.973,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 860,
+  "lessonRequests": 11,
+  "monthChars": 89168,
+  "monthRequests": 1219,
+  "monthlyStopChars": 900000
+ }
+}

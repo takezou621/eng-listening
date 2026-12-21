@@ -1,0 +1,1283 @@
+{
+ "id": "ordering-a-birthday-cake",
+ "title": "Ordering a Birthday Cake",
+ "titleJa": "誕生日ケーキを注文する",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "cake-shop",
+ "audio": "audio.m4a",
+ "durationSec": 57.773,
+ "speakerNames": {
+  "female": "Mia",
+  "male": "Ken"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-21T06:44:38Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "male",
+   "startSec": 0.0,
+   "endSec": 4.381,
+   "text": "Good morning. What do you need today? We have lots of fresh bread this morning.",
+   "translationJa": "おはようございます。今日は何をお求めですか? 今朝は焼きたてのパンがたくさんありますよ。",
+   "chunks": [
+    {
+     "text": "Good morning.",
+     "startSec": 0.0,
+     "endSec": 0.46
+    },
+    {
+     "text": "What do you need today?",
+     "startSec": 0.8,
+     "endSec": 1.56
+    },
+    {
+     "text": "We have lots of fresh bread this morning.",
+     "startSec": 2.08,
+     "endSec": 3.86
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 0.0,
+     "endSec": 0.14
+    },
+    {
+     "text": "morning.",
+     "startSec": 0.14,
+     "endSec": 0.46
+    },
+    {
+     "text": "What",
+     "startSec": 0.8,
+     "endSec": 0.9
+    },
+    {
+     "text": "do",
+     "startSec": 0.9,
+     "endSec": 1.04
+    },
+    {
+     "text": "you",
+     "startSec": 1.04,
+     "endSec": 1.12
+    },
+    {
+     "text": "need",
+     "startSec": 1.12,
+     "endSec": 1.28
+    },
+    {
+     "text": "today?",
+     "startSec": 1.28,
+     "endSec": 1.56
+    },
+    {
+     "text": "We",
+     "startSec": 2.08,
+     "endSec": 2.18
+    },
+    {
+     "text": "have",
+     "startSec": 2.18,
+     "endSec": 2.3
+    },
+    {
+     "text": "lots",
+     "startSec": 2.3,
+     "endSec": 2.54
+    },
+    {
+     "text": "of",
+     "startSec": 2.54,
+     "endSec": 2.78
+    },
+    {
+     "text": "fresh",
+     "startSec": 2.78,
+     "endSec": 3.0
+    },
+    {
+     "text": "bread",
+     "startSec": 3.0,
+     "endSec": 3.3
+    },
+    {
+     "text": "this",
+     "startSec": 3.3,
+     "endSec": 3.54
+    },
+    {
+     "text": "morning.",
+     "startSec": 3.54,
+     "endSec": 3.86
+    }
+   ],
+   "linking": [
+    {
+     "span": "What do you",
+     "type": "reduction",
+     "ipa": "/ˈwʌɾəjə/",
+     "noteJa": "What do you が /wʌt du ju/ から /ˈwʌɾəjə/ に縮まり、「ワット ドゥ ユー」ではなく「ワッダヤ」のように聞こえます。"
+    },
+    {
+     "span": "lots of",
+     "type": "reduction",
+     "ipa": "/ˈlɑtsə/",
+     "noteJa": "lots of が /lɑts əv/ から /ˈlɑtsə/ に縮まり、「ロッツ オブ」ではなく「ラッツァ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "female",
+   "startSec": 4.881,
+   "endSec": 9.776,
+   "text": "I want to order a birthday cake for my daughter. She's going to be six on Saturday.",
+   "translationJa": "娘の誕生日ケーキを注文したいんです。土曜日で 6 歳になるんです。",
+   "chunks": [
+    {
+     "text": "I want to order a birthday cake for my daughter.",
+     "startSec": 4.881,
+     "endSec": 6.901
+    },
+    {
+     "text": "She's going to be six on Saturday.",
+     "startSec": 7.481,
+     "endSec": 9.041
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 4.881,
+     "endSec": 4.961
+    },
+    {
+     "text": "want",
+     "startSec": 4.961,
+     "endSec": 5.141
+    },
+    {
+     "text": "to",
+     "startSec": 5.141,
+     "endSec": 5.301
+    },
+    {
+     "text": "order",
+     "startSec": 5.301,
+     "endSec": 5.481
+    },
+    {
+     "text": "a",
+     "startSec": 5.481,
+     "endSec": 5.621
+    },
+    {
+     "text": "birthday",
+     "startSec": 5.621,
+     "endSec": 5.821
+    },
+    {
+     "text": "cake",
+     "startSec": 5.821,
+     "endSec": 6.221
+    },
+    {
+     "text": "for",
+     "startSec": 6.221,
+     "endSec": 6.461
+    },
+    {
+     "text": "my",
+     "startSec": 6.461,
+     "endSec": 6.601
+    },
+    {
+     "text": "daughter.",
+     "startSec": 6.601,
+     "endSec": 6.901
+    },
+    {
+     "text": "She's",
+     "startSec": 7.481,
+     "endSec": 7.741
+    },
+    {
+     "text": "going",
+     "startSec": 7.741,
+     "endSec": 7.901
+    },
+    {
+     "text": "to",
+     "startSec": 7.901,
+     "endSec": 8.061
+    },
+    {
+     "text": "be",
+     "startSec": 8.061,
+     "endSec": 8.181
+    },
+    {
+     "text": "six",
+     "startSec": 8.181,
+     "endSec": 8.421
+    },
+    {
+     "text": "on",
+     "startSec": 8.421,
+     "endSec": 8.721
+    },
+    {
+     "text": "Saturday.",
+     "startSec": 8.721,
+     "endSec": 9.041
+    }
+   ],
+   "linking": [
+    {
+     "span": "want to",
+     "type": "reduction",
+     "ipa": "/ˈwɑnə/",
+     "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
+    },
+    {
+     "span": "going to",
+     "type": "reduction",
+     "ipa": "/ˈɡənə/",
+     "noteJa": "going to が /ˈɡoʊɪŋ tu/ から /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "startSec": 10.276,
+   "endSec": 14.824,
+   "text": "Wonderful. Let me show you our cake catalog. What kind of cake does she like?",
+   "translationJa": "すてきですね。ケーキのカタログをお見せしますね。どんなケーキがお好きですか?",
+   "chunks": [
+    {
+     "text": "Wonderful.",
+     "startSec": 10.276,
+     "endSec": 10.736
+    },
+    {
+     "text": "Let me show you our cake catalog.",
+     "startSec": 11.036,
+     "endSec": 12.296
+    },
+    {
+     "text": "What kind of cake does she like?",
+     "startSec": 12.976,
+     "endSec": 14.336
+    }
+   ],
+   "words": [
+    {
+     "text": "Wonderful.",
+     "startSec": 10.276,
+     "endSec": 10.736
+    },
+    {
+     "text": "Let",
+     "startSec": 11.036,
+     "endSec": 11.176
+    },
+    {
+     "text": "me",
+     "startSec": 11.176,
+     "endSec": 11.296
+    },
+    {
+     "text": "show",
+     "startSec": 11.296,
+     "endSec": 11.496
+    },
+    {
+     "text": "you",
+     "startSec": 11.496,
+     "endSec": 11.636
+    },
+    {
+     "text": "our",
+     "startSec": 11.636,
+     "endSec": 11.776
+    },
+    {
+     "text": "cake",
+     "startSec": 11.776,
+     "endSec": 11.976
+    },
+    {
+     "text": "catalog.",
+     "startSec": 11.976,
+     "endSec": 12.296
+    },
+    {
+     "text": "What",
+     "startSec": 12.976,
+     "endSec": 13.156
+    },
+    {
+     "text": "kind",
+     "startSec": 13.156,
+     "endSec": 13.316
+    },
+    {
+     "text": "of",
+     "startSec": 13.316,
+     "endSec": 13.496
+    },
+    {
+     "text": "cake",
+     "startSec": 13.496,
+     "endSec": 13.676
+    },
+    {
+     "text": "does",
+     "startSec": 13.676,
+     "endSec": 13.916
+    },
+    {
+     "text": "she",
+     "startSec": 13.916,
+     "endSec": 14.076
+    },
+    {
+     "text": "like?",
+     "startSec": 14.076,
+     "endSec": 14.336
+    }
+   ],
+   "linking": [
+    {
+     "span": "Let me",
+     "type": "reduction",
+     "ipa": "/ˈlɛmi/",
+     "noteJa": "Let me が /lɛt mi/ から /ˈlɛmi/ に縮まり、「レット ミー」ではなく「レミ」のように聞こえます。"
+    },
+    {
+     "span": "kind of",
+     "type": "reduction",
+     "ipa": "/ˈkaɪndə/",
+     "noteJa": "kind of が /kaɪnd əv/ から /ˈkaɪndə/ に縮まり、「カインド オブ」ではなく「カインダ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "startSec": 15.324,
+   "endSec": 20.015,
+   "text": "She loves chocolate, but I don't know which size is best for ten children.",
+   "translationJa": "チョコレートが大好きなんですが、子ども 10 人だとどの大きさがいいのか分からなくて。",
+   "chunks": [
+    {
+     "text": "She loves chocolate,",
+     "startSec": 15.324,
+     "endSec": 16.044
+    },
+    {
+     "text": "but I don't know which size is best for ten children.",
+     "startSec": 16.644,
+     "endSec": 19.164
+    }
+   ],
+   "words": [
+    {
+     "text": "She",
+     "startSec": 15.324,
+     "endSec": 15.484
+    },
+    {
+     "text": "loves",
+     "startSec": 15.484,
+     "endSec": 15.724
+    },
+    {
+     "text": "chocolate,",
+     "startSec": 15.724,
+     "endSec": 16.044
+    },
+    {
+     "text": "but",
+     "startSec": 16.644,
+     "endSec": 16.744
+    },
+    {
+     "text": "I",
+     "startSec": 16.744,
+     "endSec": 16.864
+    },
+    {
+     "text": "don't",
+     "startSec": 16.864,
+     "endSec": 17.124
+    },
+    {
+     "text": "know",
+     "startSec": 17.124,
+     "endSec": 17.264
+    },
+    {
+     "text": "which",
+     "startSec": 17.264,
+     "endSec": 17.464
+    },
+    {
+     "text": "size",
+     "startSec": 17.464,
+     "endSec": 17.744
+    },
+    {
+     "text": "is",
+     "startSec": 17.744,
+     "endSec": 18.004
+    },
+    {
+     "text": "best",
+     "startSec": 18.004,
+     "endSec": 18.184
+    },
+    {
+     "text": "for",
+     "startSec": 18.184,
+     "endSec": 18.484
+    },
+    {
+     "text": "ten",
+     "startSec": 18.484,
+     "endSec": 18.704
+    },
+    {
+     "text": "children.",
+     "startSec": 18.704,
+     "endSec": 19.164
+    }
+   ],
+   "linking": [
+    {
+     "span": "don't know",
+     "type": "reduction",
+     "ipa": "/dəˈnoʊ/",
+     "noteJa": "don't know が /doʊnt noʊ/ から /dəˈnoʊ/ に縮まり、「ドント ノウ」ではなく「ダノウ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "startSec": 20.515,
+   "endSec": 25.306,
+   "text": "For ten children, you'll have to get the medium one. It cuts into twelve pieces.",
+   "translationJa": "10 人なら、中サイズにしていただく必要がありますね。12 切れに切り分けられます。",
+   "chunks": [
+    {
+     "text": "For ten children,",
+     "startSec": 20.515,
+     "endSec": 21.295
+    },
+    {
+     "text": "you'll have to get the medium one.",
+     "startSec": 21.595,
+     "endSec": 22.815
+    },
+    {
+     "text": "It cuts into twelve pieces.",
+     "startSec": 23.255,
+     "endSec": 24.595
+    }
+   ],
+   "words": [
+    {
+     "text": "For",
+     "startSec": 20.515,
+     "endSec": 20.635
+    },
+    {
+     "text": "ten",
+     "startSec": 20.635,
+     "endSec": 20.855
+    },
+    {
+     "text": "children,",
+     "startSec": 20.855,
+     "endSec": 21.295
+    },
+    {
+     "text": "you'll",
+     "startSec": 21.595,
+     "endSec": 21.735
+    },
+    {
+     "text": "have",
+     "startSec": 21.735,
+     "endSec": 21.855
+    },
+    {
+     "text": "to",
+     "startSec": 21.855,
+     "endSec": 21.975
+    },
+    {
+     "text": "get",
+     "startSec": 21.975,
+     "endSec": 22.095
+    },
+    {
+     "text": "the",
+     "startSec": 22.095,
+     "endSec": 22.215
+    },
+    {
+     "text": "medium",
+     "startSec": 22.215,
+     "endSec": 22.475
+    },
+    {
+     "text": "one.",
+     "startSec": 22.475,
+     "endSec": 22.815
+    },
+    {
+     "text": "It",
+     "startSec": 23.255,
+     "endSec": 23.395
+    },
+    {
+     "text": "cuts",
+     "startSec": 23.395,
+     "endSec": 23.595
+    },
+    {
+     "text": "into",
+     "startSec": 23.595,
+     "endSec": 23.815
+    },
+    {
+     "text": "twelve",
+     "startSec": 23.815,
+     "endSec": 24.215
+    },
+    {
+     "text": "pieces.",
+     "startSec": 24.215,
+     "endSec": 24.595
+    }
+   ],
+   "linking": [
+    {
+     "span": "have to",
+     "type": "reduction",
+     "ipa": "/ˈhæftə/",
+     "noteJa": "have to が /hæv tu/ から /ˈhæftə/ に縮まり、「ハヴ トゥ」ではなく「ハフタ」のように聞こえます。"
+    },
+    {
+     "span": "cuts into",
+     "type": "linking",
+     "ipa": "/kʌts‿ˈɪntu/",
+     "noteJa": "cuts の語尾の /s/ が次の into の母音につながって、「カッツ イントゥ」ではなく「カッツィントゥ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "startSec": 25.806,
+   "endSec": 30.238,
+   "text": "That sounds good. Could you write her name on the top? Her name is Hana.",
+   "translationJa": "いいですね。上に娘の名前を書いていただけますか? ハナといいます。",
+   "chunks": [
+    {
+     "text": "That sounds good.",
+     "startSec": 25.806,
+     "endSec": 26.706
+    },
+    {
+     "text": "Could you write her name on the top?",
+     "startSec": 27.086,
+     "endSec": 28.406
+    },
+    {
+     "text": "Her name is Hana.",
+     "startSec": 28.986,
+     "endSec": 29.786
+    }
+   ],
+   "words": [
+    {
+     "text": "That",
+     "startSec": 25.806,
+     "endSec": 25.966
+    },
+    {
+     "text": "sounds",
+     "startSec": 25.966,
+     "endSec": 26.326
+    },
+    {
+     "text": "good.",
+     "startSec": 26.326,
+     "endSec": 26.706
+    },
+    {
+     "text": "Could",
+     "startSec": 27.086,
+     "endSec": 27.206
+    },
+    {
+     "text": "you",
+     "startSec": 27.206,
+     "endSec": 27.346
+    },
+    {
+     "text": "write",
+     "startSec": 27.346,
+     "endSec": 27.526
+    },
+    {
+     "text": "her",
+     "startSec": 27.526,
+     "endSec": 27.686
+    },
+    {
+     "text": "name",
+     "startSec": 27.686,
+     "endSec": 27.866
+    },
+    {
+     "text": "on",
+     "startSec": 27.866,
+     "endSec": 28.046
+    },
+    {
+     "text": "the",
+     "startSec": 28.046,
+     "endSec": 28.166
+    },
+    {
+     "text": "top?",
+     "startSec": 28.166,
+     "endSec": 28.406
+    },
+    {
+     "text": "Her",
+     "startSec": 28.986,
+     "endSec": 29.106
+    },
+    {
+     "text": "name",
+     "startSec": 29.106,
+     "endSec": 29.306
+    },
+    {
+     "text": "is",
+     "startSec": 29.306,
+     "endSec": 29.506
+    },
+    {
+     "text": "Hana.",
+     "startSec": 29.506,
+     "endSec": 29.786
+    }
+   ],
+   "linking": [
+    {
+     "span": "Could you",
+     "type": "palatalization",
+     "ipa": "/ˈkʊdʒə/",
+     "noteJa": "Could の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「クッド ユー」ではなく「クッジャ」のように聞こえます。"
+    },
+    {
+     "span": "name is",
+     "type": "linking",
+     "ipa": "/neɪm‿ɪz/",
+     "noteJa": "name の語尾の /m/ が次の is の母音につながって、「ネイム イズ」ではなく「ネイミズ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "startSec": 30.738,
+   "endSec": 36.402,
+   "text": "Sure, no problem. You've got to pick it up by five, because we close early on Saturdays.",
+   "translationJa": "もちろんです。土曜日は早く閉まるので、5 時までに受け取りに来ていただく必要があります。",
+   "chunks": [
+    {
+     "text": "Sure, no problem.",
+     "startSec": 30.738,
+     "endSec": 31.738
+    },
+    {
+     "text": "You've got to pick it up by five,",
+     "startSec": 32.078,
+     "endSec": 33.518
+    },
+    {
+     "text": "because we close early on Saturdays.",
+     "startSec": 33.758,
+     "endSec": 35.318
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure,",
+     "startSec": 30.738,
+     "endSec": 30.958
+    },
+    {
+     "text": "no",
+     "startSec": 31.218,
+     "endSec": 31.358
+    },
+    {
+     "text": "problem.",
+     "startSec": 31.358,
+     "endSec": 31.738
+    },
+    {
+     "text": "You've",
+     "startSec": 32.078,
+     "endSec": 32.278
+    },
+    {
+     "text": "got",
+     "startSec": 32.278,
+     "endSec": 32.378
+    },
+    {
+     "text": "to",
+     "startSec": 32.378,
+     "endSec": 32.518
+    },
+    {
+     "text": "pick",
+     "startSec": 32.518,
+     "endSec": 32.698
+    },
+    {
+     "text": "it",
+     "startSec": 32.698,
+     "endSec": 32.838
+    },
+    {
+     "text": "up",
+     "startSec": 32.838,
+     "endSec": 32.938
+    },
+    {
+     "text": "by",
+     "startSec": 32.938,
+     "endSec": 33.158
+    },
+    {
+     "text": "five,",
+     "startSec": 33.158,
+     "endSec": 33.518
+    },
+    {
+     "text": "because",
+     "startSec": 33.758,
+     "endSec": 33.958
+    },
+    {
+     "text": "we",
+     "startSec": 33.958,
+     "endSec": 34.098
+    },
+    {
+     "text": "close",
+     "startSec": 34.098,
+     "endSec": 34.338
+    },
+    {
+     "text": "early",
+     "startSec": 34.338,
+     "endSec": 34.678
+    },
+    {
+     "text": "on",
+     "startSec": 34.678,
+     "endSec": 34.918
+    },
+    {
+     "text": "Saturdays.",
+     "startSec": 34.918,
+     "endSec": 35.318
+    }
+   ],
+   "linking": [
+    {
+     "span": "got to",
+     "type": "reduction",
+     "ipa": "/ˈɡɑɾə/",
+     "noteJa": "got to が /ɡɑt tu/ から /ˈɡɑɾə/ に縮まり、「ガット トゥ」ではなく「ガラ」のように聞こえます。"
+    },
+    {
+     "span": "pick it",
+     "type": "linking",
+     "ipa": "/pɪk‿ɪt/",
+     "noteJa": "pick の語尾の /k/ が次の it の母音につながって、「ピック イット」ではなく「ピキット」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "startSec": 36.902,
+   "endSec": 41.973,
+   "text": "That works for me. I'm going to come at around four, after her swimming lesson.",
+   "translationJa": "それで大丈夫です。娘の水泳教室のあと、4 時ごろに来ますね。",
+   "chunks": [
+    {
+     "text": "That works for me.",
+     "startSec": 36.902,
+     "endSec": 37.782
+    },
+    {
+     "text": "I'm going to come at around four,",
+     "startSec": 38.062,
+     "endSec": 39.522
+    },
+    {
+     "text": "after her swimming lesson.",
+     "startSec": 39.882,
+     "endSec": 41.022
+    }
+   ],
+   "words": [
+    {
+     "text": "That",
+     "startSec": 36.902,
+     "endSec": 37.082
+    },
+    {
+     "text": "works",
+     "startSec": 37.082,
+     "endSec": 37.302
+    },
+    {
+     "text": "for",
+     "startSec": 37.302,
+     "endSec": 37.582
+    },
+    {
+     "text": "me.",
+     "startSec": 37.582,
+     "endSec": 37.782
+    },
+    {
+     "text": "I'm",
+     "startSec": 38.062,
+     "endSec": 38.302
+    },
+    {
+     "text": "going",
+     "startSec": 38.302,
+     "endSec": 38.462
+    },
+    {
+     "text": "to",
+     "startSec": 38.462,
+     "endSec": 38.622
+    },
+    {
+     "text": "come",
+     "startSec": 38.622,
+     "endSec": 38.802
+    },
+    {
+     "text": "at",
+     "startSec": 38.802,
+     "endSec": 38.942
+    },
+    {
+     "text": "around",
+     "startSec": 38.942,
+     "endSec": 39.162
+    },
+    {
+     "text": "four,",
+     "startSec": 39.162,
+     "endSec": 39.522
+    },
+    {
+     "text": "after",
+     "startSec": 39.882,
+     "endSec": 40.162
+    },
+    {
+     "text": "her",
+     "startSec": 40.162,
+     "endSec": 40.342
+    },
+    {
+     "text": "swimming",
+     "startSec": 40.342,
+     "endSec": 40.582
+    },
+    {
+     "text": "lesson.",
+     "startSec": 40.582,
+     "endSec": 41.022
+    }
+   ],
+   "linking": [
+    {
+     "span": "going to",
+     "type": "reduction",
+     "ipa": "/ˈɡənə/",
+     "noteJa": "going to が /ˈɡoʊɪŋ tu/ から /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+    },
+    {
+     "span": "at around",
+     "type": "flapping",
+     "ipa": "/æɾ‿əˈraʊnd/",
+     "noteJa": "at の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「アット アラウンド」ではなく「アララウンド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "startSec": 42.473,
+   "endSec": 47.534,
+   "text": "It's thirty-five dollars, and you can pay when you pick it up. Do you want to add candles?",
+   "translationJa": "35 ドルで、お支払いは受け取りの時で大丈夫です。ろうそくもお付けしますか?",
+   "chunks": [
+    {
+     "text": "It's thirty-five dollars,",
+     "startSec": 42.473,
+     "endSec": 43.193
+    },
+    {
+     "text": "and you can pay when you pick it up.",
+     "startSec": 43.193,
+     "endSec": 45.213
+    },
+    {
+     "text": "Do you want to add candles?",
+     "startSec": 45.953,
+     "endSec": 46.853
+    }
+   ],
+   "words": [
+    {
+     "text": "It's",
+     "startSec": 42.473,
+     "endSec": 42.653
+    },
+    {
+     "text": "thirty-five",
+     "startSec": 42.653,
+     "endSec": 42.966
+    },
+    {
+     "text": "dollars,",
+     "startSec": 42.966,
+     "endSec": 43.193
+    },
+    {
+     "text": "and",
+     "startSec": 43.193,
+     "endSec": 43.913
+    },
+    {
+     "text": "you",
+     "startSec": 43.913,
+     "endSec": 44.053
+    },
+    {
+     "text": "can",
+     "startSec": 44.053,
+     "endSec": 44.173
+    },
+    {
+     "text": "pay",
+     "startSec": 44.173,
+     "endSec": 44.393
+    },
+    {
+     "text": "when",
+     "startSec": 44.393,
+     "endSec": 44.613
+    },
+    {
+     "text": "you",
+     "startSec": 44.613,
+     "endSec": 44.713
+    },
+    {
+     "text": "pick",
+     "startSec": 44.713,
+     "endSec": 44.853
+    },
+    {
+     "text": "it",
+     "startSec": 44.853,
+     "endSec": 44.993
+    },
+    {
+     "text": "up.",
+     "startSec": 44.993,
+     "endSec": 45.213
+    },
+    {
+     "text": "Do",
+     "startSec": 45.953,
+     "endSec": 46.093
+    },
+    {
+     "text": "you",
+     "startSec": 46.093,
+     "endSec": 46.173
+    },
+    {
+     "text": "want",
+     "startSec": 46.173,
+     "endSec": 46.293
+    },
+    {
+     "text": "to",
+     "startSec": 46.293,
+     "endSec": 46.433
+    },
+    {
+     "text": "add",
+     "startSec": 46.433,
+     "endSec": 46.533
+    },
+    {
+     "text": "candles?",
+     "startSec": 46.533,
+     "endSec": 46.853
+    }
+   ],
+   "linking": [
+    {
+     "span": "want to",
+     "type": "reduction",
+     "ipa": "/ˈwɑnə/",
+     "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "startSec": 48.034,
+   "endSec": 53.301,
+   "text": "Yes, please. Can you give me six candles and a lot of colorful sprinkles?",
+   "translationJa": "はい、お願いします。ろうそくを 6 本と、カラフルなトッピングもたくさん付けてもらえますか?",
+   "chunks": [
+    {
+     "text": "Yes, please.",
+     "startSec": 48.034,
+     "endSec": 48.954
+    },
+    {
+     "text": "Can you give me six candles and a lot of colorful sprinkles?",
+     "startSec": 49.494,
+     "endSec": 52.414
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 48.034,
+     "endSec": 48.274
+    },
+    {
+     "text": "please.",
+     "startSec": 48.654,
+     "endSec": 48.954
+    },
+    {
+     "text": "Can",
+     "startSec": 49.494,
+     "endSec": 49.614
+    },
+    {
+     "text": "you",
+     "startSec": 49.614,
+     "endSec": 49.734
+    },
+    {
+     "text": "give",
+     "startSec": 49.734,
+     "endSec": 49.914
+    },
+    {
+     "text": "me",
+     "startSec": 49.914,
+     "endSec": 50.034
+    },
+    {
+     "text": "six",
+     "startSec": 50.034,
+     "endSec": 50.314
+    },
+    {
+     "text": "candles",
+     "startSec": 50.314,
+     "endSec": 50.734
+    },
+    {
+     "text": "and",
+     "startSec": 50.734,
+     "endSec": 50.954
+    },
+    {
+     "text": "a",
+     "startSec": 50.954,
+     "endSec": 51.034
+    },
+    {
+     "text": "lot",
+     "startSec": 51.034,
+     "endSec": 51.214
+    },
+    {
+     "text": "of",
+     "startSec": 51.214,
+     "endSec": 51.354
+    },
+    {
+     "text": "colorful",
+     "startSec": 51.354,
+     "endSec": 51.614
+    },
+    {
+     "text": "sprinkles?",
+     "startSec": 51.614,
+     "endSec": 52.414
+    }
+   ],
+   "linking": [
+    {
+     "span": "give me",
+     "type": "reduction",
+     "ipa": "/ˈɡɪmi/",
+     "noteJa": "give me が /ɡɪv mi/ から /ˈɡɪmi/ に縮まり、「ギヴ ミー」ではなく「ギミ」のように聞こえます。"
+    },
+    {
+     "span": "a lot of",
+     "type": "reduction",
+     "ipa": "/əˈlɑɾə/",
+     "noteJa": "a lot of が /ə lɑt əv/ から /əˈlɑɾə/ に縮まり、「ア ロット オブ」ではなく「アララ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "male",
+   "startSec": 53.801,
+   "endSec": 57.773,
+   "text": "Of course. I hope Hana has a great birthday with all her friends.",
+   "translationJa": "かしこまりました。ハナちゃんがお友達とすてきな誕生日を過ごせますように。",
+   "chunks": [
+    {
+     "text": "Of course.",
+     "startSec": 53.801,
+     "endSec": 54.121
+    },
+    {
+     "text": "I hope Hana has a great birthday with all her friends.",
+     "startSec": 54.621,
+     "endSec": 57.181
+    }
+   ],
+   "words": [
+    {
+     "text": "Of",
+     "startSec": 53.801,
+     "endSec": 53.921
+    },
+    {
+     "text": "course.",
+     "startSec": 53.921,
+     "endSec": 54.121
+    },
+    {
+     "text": "I",
+     "startSec": 54.621,
+     "endSec": 54.761
+    },
+    {
+     "text": "hope",
+     "startSec": 54.761,
+     "endSec": 54.921
+    },
+    {
+     "text": "Hana",
+     "startSec": 54.921,
+     "endSec": 55.201
+    },
+    {
+     "text": "has",
+     "startSec": 55.201,
+     "endSec": 55.521
+    },
+    {
+     "text": "a",
+     "startSec": 55.521,
+     "endSec": 55.641
+    },
+    {
+     "text": "great",
+     "startSec": 55.641,
+     "endSec": 55.861
+    },
+    {
+     "text": "birthday",
+     "startSec": 55.861,
+     "endSec": 56.161
+    },
+    {
+     "text": "with",
+     "startSec": 56.161,
+     "endSec": 56.561
+    },
+    {
+     "text": "all",
+     "startSec": 56.561,
+     "endSec": 56.741
+    },
+    {
+     "text": "her",
+     "startSec": 56.741,
+     "endSec": 56.861
+    },
+    {
+     "text": "friends.",
+     "startSec": 56.861,
+     "endSec": 57.181
+    }
+   ],
+   "linking": [
+    {
+     "span": "has a",
+     "type": "linking",
+     "ipa": "/hæz‿ə/",
+     "noteJa": "has の語尾の /z/ が次の a の母音につながって、「ハズ ア」ではなく「ハザ」のように一息で聞こえます。"
+    },
+    {
+     "span": "great birthday",
+     "type": "elision",
+     "ipa": "/ɡreɪ ˈbɜrθdeɪ/",
+     "noteJa": "great の語尾の /t/ が次の子音の前で脱落し、「グレイト バースデイ」ではなく「グレイバースデイ」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}
