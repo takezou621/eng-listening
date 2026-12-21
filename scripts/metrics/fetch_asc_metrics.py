@@ -53,6 +53,7 @@ import subprocess
 import tempfile
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 import zlib
 from pathlib import Path
@@ -359,13 +360,17 @@ def cmd_analytics(args: argparse.Namespace) -> None:
             req_id = json.load(resp)["data"]["id"]
         print(f"analytics: ONGOING リクエストを作成 ({req_id}) — レポート一覧は翌日以降に生成される")
         return
+    wanted = [n.strip() for n in args.reports.split(",") if n.strip()]
+    # レポート一覧は **名前で絞って** 取る。絞らずに limit=200 で全レポート (数十件) を
+    # 取ると応答が 120 秒を超えてタイムアウトする (2026-12-21 の日次実行と kilde の
+    # ローカル調査で実測)。filter[name] で絞ると 1 秒以内に返る
     reports: dict[str, str] = {}
-    url = f"{ANALYTICS_URL}/{req_id}/reports?limit=200"
+    names = ",".join(urllib.parse.quote(n) for n in wanted)
+    url = f"{ANALYTICS_URL}/{req_id}/reports?filter[name]={names}&limit=50"
     while url:
         data, url = _get(url, token)
         for d in data.get("data", []):
             reports[d["attributes"]["name"]] = d["id"]
-    wanted = [n.strip() for n in args.reports.split(",") if n.strip()]
     missing = [n for n in wanted if n not in reports]
     if missing:
         # レポート一覧は Apple 側の生成が終わるまで現れない名前がある — 0 件で続行
