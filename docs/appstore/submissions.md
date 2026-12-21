@@ -17,7 +17,7 @@
     - `elision` (脱落): **58 → 61 レッスン** / **183 → 223 注釈** (+40)。焦点特化レッスンは **8 → 10 本**。
     - 参考: linking 390 → 400 件、flapping 190 → 199 件、palatalization 187 → 189 件、reduction 203 → 206 件、intrusion 204 → 205 件、weak-form 201 件 (変化なし)。会話 57 → 59 本 / モノローグ 40 → 42 本、初級 50 → 52 本 / 中級 47 → 49 本。本版後の最薄は palatalization 189 / flapping 199。
   - TTS 使用量 (`tools/content/usage/monthly-2026-12.json`): 2026-12 累計 **91,704 → 94,975 文字 / 1,255 → 1,305 リクエスト** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 10.55%)。内訳は新規 4 本の初回生成 3,271 文字だけで、一貫性ゲートは 4 本とも初回で GATE PASS した (再生成なし)。
-  - 検証: `check_voice_consistency.py` 4 本とも GATE PASS、`audit_word_timings.py` は新規 4 本 0 件 (TOTAL 10 件は main に以前からある分と同じ)、Watch 同期 202 ファイル (= 101 × 2)、`npm run typecheck` / `npm run lint` / `npm run test` (91 件) PASS。
+  - 検証: `check_voice_consistency.py` 4 本とも GATE PASS、`audit_word_timings.py` は新規 4 本 0 件 (TOTAL 10 件は main に以前からある分と同じ)、Watch 同期 202 ファイル (= 101 × 2)、`npm run typecheck` / `npm run lint` / `npm run test` (91 件) PASS。PR #240 の差分の独立レビュー (Claude サブエージェント) は Critical / Major 0 件で、数値・registry・Watch・ストア文言の整合を再集計で確認した (Minor 3 件は既存の表記慣例どおりのため見送り)。CodeRabbit の Minor 1 件 (お直し店 L2 `Let's take` の noteJa が /t/ を「/s/ と take の /t/ に挟まれて」と説明していた。実際の並びは /t s t/ で、落ちる /t/ は /s/ の前) を反映した。noteJa だけの変更のため TTS は再生成せず、アライメントと Watch 同期のみ再実行した (音声ファイルは不変)。
   - アプリバージョンを `src/config/appConfig.json` で `1.46 → 1.47` に更新。説明文・プロモーションテキスト・レビューノートの収録数を 101 本 / 1,832 か所 (会話 59・モノローグ 42・初級 52・中級 49) に更新した (効果の断言・競合への言及は追加していない。レビューノートは 1.36〜1.46 の記述を統合)。What's New (ja) を追加。価格・課金・法務申告・アプリ本体コードの変更は無し。advanced レベルは導入していない。
 
 ### 前版 v1.46 (build 58) の承認・公開 (2026-12-22 07:16 JST 公開 / 07:29 JST 監督側公開確認・07:34 JST v1.47 セッション記録)
