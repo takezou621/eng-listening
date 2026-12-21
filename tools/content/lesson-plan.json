@@ -1550,6 +1550,72 @@
         "type": "intrusion",
         "minCount": 8
       }
+    },
+    {
+      "id": "at-the-print-shop",
+      "title": "At the Print Shop",
+      "titleJa": "印刷店でポスターを印刷してもらう",
+      "type": "conversation",
+      "level": "beginner",
+      "category": "print-shop",
+      "situation": "学校のイベント用ポスターを 10 枚印刷しに来た客と店員の会話。枚数・サイズ・紙の色・名前の位置・受け取り時刻・料金・支払いを扱う。音変化注釈は同化 (assimilation) を中心に配置する: 語尾の子音が次の語頭の子音に合わせて調音位置が変わるもの (d→b: Good morning / would be。t→k: What can / That comes。n→m: ten posters / can make / one big / in black / can pay / in plenty。t→p: might be / white paper / put my / that be。n→ŋ: When can / can come / can get)。同化が起きない語の組には assimilation を付けない。レッスン全体で assimilation を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "female",
+        "male"
+      ],
+      "focus": {
+        "type": "assimilation",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "my-first-climbing-gym",
+      "title": "My First Climbing Gym",
+      "titleJa": "初めてのクライミングジム",
+      "type": "monologue",
+      "level": "intermediate",
+      "category": "climbing",
+      "situation": "職場の友人に誘われて初めてクライミングジムへ行った人が、その日を振り返るモノローグ。緊張・受付と靴のレンタル・色分けされたルート・最初の成功と失敗・友人のアドバイス・難しいルートで初めて頂上に届いた瞬間・今は毎週通っていることを描く。音変化注釈は同化 (assimilation) を中心に配置する: 語尾の子音が次の語頭の子音に合わせて調音位置が変わるもの (d→b: showed me。t→p: put my / but my / put both / That made。t→k: felt great。n→m: in bright / one minute / On my / When my。n→ŋ: can climb。t→p: get past)。同化が起きない語の組には assimilation を付けない。レッスン全体で assimilation を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "narrator"
+      ],
+      "focus": {
+        "type": "assimilation",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "at-the-tailor",
+      "title": "At the Tailor",
+      "titleJa": "洋服のお直し店でズボンの丈を詰める",
+      "type": "conversation",
+      "level": "intermediate",
+      "category": "tailor",
+      "situation": "買ったばかりのズボンの丈直しと古いジャケットの袖の修理を頼みに来た客と店員の会話。試着・ピンで丈の印・仕上がりの期限・料金と支払い・ジャケットの手縫い・連絡の日を扱う。音変化注釈は脱落 (elision) を中心に配置する: 子音連鎖の中で /t/ /d/ が発音されなくなるもの (just bought / Let's take / around the / need to / stand still / next Friday / Most people / don't want / spend too / front desk / old jacket / left sleeve / might take / Just keep / next Wednesday の t・d、mostly の語内の t)。text は正規の綴りで書き、ipa に脱落後の音を書く。レッスン全体で elision を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "female",
+        "male"
+      ],
+      "focus": {
+        "type": "elision",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "my-first-cherry-blossom-picnic",
+      "title": "My First Cherry Blossom Picnic",
+      "titleJa": "初めてのお花見",
+      "type": "monologue",
+      "level": "beginner",
+      "category": "picnic",
+      "situation": "親友に誘われて初めてお花見に行った人が、その日を振り返るモノローグ。朝早い場所取り・背の高い木の隣・持ち寄ったお弁当・舞い落ちる花びら・夕方の冷え込みと温かいお茶・夜桜のライトアップ・来年の計画を描く。音変化注釈は脱落 (elision) を中心に配置する: 子音連鎖の中で /t/ /d/ が発音されなくなるもの (Last spring / best friend / went to / left home / almost full / next to / sat down / kept falling / talked for / hot tea / Just before / looked different / soft light / went home / Next spring の t・d、sandwiches の語内の d、families の語内の母音脱落)。text は正規の綴りで書き、ipa に脱落後の音を書く。レッスン全体で elision を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "narrator"
+      ],
+      "focus": {
+        "type": "elision",
+        "minCount": 8
+      }
     }
   ]
 }

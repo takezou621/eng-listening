@@ -1,0 +1,287 @@
+{
+  "id": "at-the-print-shop",
+  "title": "At the Print Shop",
+  "titleJa": "印刷店でポスターを印刷してもらう",
+  "type": "conversation",
+  "level": "beginner",
+  "category": "print-shop",
+  "speakerNames": {
+    "female": "Aya",
+    "male": "Tom"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "male",
+      "text": "Good morning. What can I print for you today?",
+      "chunks": [
+        "Good morning.",
+        "What can I print for you today?"
+      ],
+      "translationJa": "おはようございます。今日は何を印刷しましょうか?",
+      "linking": [
+        {
+          "span": "Good morning.",
+          "type": "assimilation",
+          "ipa": "/ɡʊb ˈmɔrnɪŋ/",
+          "noteJa": "Good の語尾の /d/ が次の両唇音 /m/ の影響で /b/ に近づき、破裂せずに次へ移るため、「グッド モーニング」ではなく「グッモーニング」のように聞こえます。"
+        },
+        {
+          "span": "What can",
+          "type": "assimilation",
+          "ipa": "/wʌk kən/",
+          "noteJa": "What の語尾の /t/ が次の軟口蓋音 /k/ の影響で /k/ に近づき、破裂せずに次へ移るため、「ワット キャン」ではなく「ワッカン」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "female",
+      "text": "Hi. I need ten posters for a school event, in color.",
+      "chunks": [
+        "Hi.",
+        "I need ten posters for a school event,",
+        "in color."
+      ],
+      "translationJa": "こんにちは。学校のイベント用のポスターを、カラーで 10 枚お願いしたいんです。",
+      "linking": [
+        {
+          "span": "ten posters",
+          "type": "assimilation",
+          "ipa": "/tɛm ˈpoʊstərz/",
+          "noteJa": "ten の語尾の /n/ が次の両唇音 /p/ に合わせて /m/ に変わり、「テン ポスターズ」ではなく「テムポウスターズ」のように唇を閉じて聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "male",
+      "text": "No problem, we can make those. What size would be best for you?",
+      "chunks": [
+        "No problem, we can make those.",
+        "What size would be best for you?"
+      ],
+      "translationJa": "大丈夫ですよ、お作りできます。サイズはどれがよろしいですか?",
+      "linking": [
+        {
+          "span": "can make",
+          "type": "assimilation",
+          "ipa": "/kəm meɪk/",
+          "noteJa": "弱化した can (/kən/) の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「キャン メイク」ではなく「カムメイク」のように唇を閉じて聞こえます。"
+        },
+        {
+          "span": "would be",
+          "type": "assimilation",
+          "ipa": "/wʊb bi/",
+          "noteJa": "would の語尾の /d/ が次の /b/ (両唇音) の影響で /b/ になり、「ウッドビー」ではなく「ウッビー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "female",
+      "text": "I'm not sure. I think one big sheet would look great on the wall.",
+      "chunks": [
+        "I'm not sure.",
+        "I think one big sheet would look great on the wall."
+      ],
+      "translationJa": "よくわからなくて。壁に貼るので、大きいサイズがいいと思います。",
+      "linking": [
+        {
+          "span": "one big",
+          "type": "assimilation",
+          "ipa": "/wʌm bɪɡ/",
+          "noteJa": "one の語尾の /n/ が次の両唇音 /b/ に合わせて /m/ に変わり、「ワン ビッグ」ではなく「ワムビッグ」のように唇を閉じて聞こえます。"
+        },
+        {
+          "span": "great on",
+          "type": "flapping",
+          "ipa": "/ɡreɪɾ‿ɑn/",
+          "noteJa": "great の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「グレイト オン」ではなく「グレイロン」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "male",
+      "text": "Then this one might be good. It comes in white paper or gray paper.",
+      "chunks": [
+        "Then this one might be good.",
+        "It comes in white paper or gray paper."
+      ],
+      "translationJa": "それなら、こちらがいいと思います。紙は白とグレーがあります。",
+      "linking": [
+        {
+          "span": "might be",
+          "type": "assimilation",
+          "ipa": "/maɪp bi/",
+          "noteJa": "might の語尾の /t/ が次の両唇音 /b/ の影響で /p/ に近づき、破裂せずに次へ移るため、「マイト ビー」ではなく「マイッビー」のように聞こえます。"
+        },
+        {
+          "span": "white paper",
+          "type": "assimilation",
+          "ipa": "/waɪp ˈpeɪpər/",
+          "noteJa": "white の語尾の /t/ が次の両唇音 /p/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ホワイト ペーパー」ではなく「ワイッペイパー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "female",
+      "text": "White is fine. Can you put my name in the bottom corner, too?",
+      "chunks": [
+        "White is fine.",
+        "Can you put my name in the bottom corner, too?"
+      ],
+      "translationJa": "白でお願いします。下の隅にわたしの名前も入れてもらえますか?",
+      "linking": [
+        {
+          "span": "put my",
+          "type": "assimilation",
+          "ipa": "/pʊp maɪ/",
+          "noteJa": "put の語尾の /t/ が次の /m/ (両唇音) に合わせて /p/ に変わり、「プットマイ」ではなく「プップマイ」のように聞こえます。"
+        },
+        {
+          "span": "name in",
+          "type": "linking",
+          "ipa": "/neɪm‿ɪn/",
+          "noteJa": "name の語尾の /m/ が次の in の母音につながって、「ネーム イン」ではなく「ネイミン」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "male",
+      "text": "Of course. I can put it there in black. When can you come back?",
+      "chunks": [
+        "Of course.",
+        "I can put it there in black.",
+        "When can you come back?"
+      ],
+      "translationJa": "もちろんです。黒で入れておきますね。いつ取りに来られますか?",
+      "linking": [
+        {
+          "span": "in black.",
+          "type": "assimilation",
+          "ipa": "/ɪm blæk/",
+          "noteJa": "in の語尾の /n/ が次の両唇音 /b/ に合わせて /m/ に変わり、「イン ブラック」ではなく「イムブラック」のように唇を閉じて聞こえます。"
+        },
+        {
+          "span": "When can",
+          "type": "assimilation",
+          "ipa": "/wɛŋ kən/",
+          "noteJa": "When の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「ウェン キャン」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "female",
+      "text": "I can come back at four this afternoon. Would that be okay?",
+      "chunks": [
+        "I can come back at four this afternoon.",
+        "Would that be okay?"
+      ],
+      "translationJa": "今日の午後 4 時に取りに来られます。それで大丈夫ですか?",
+      "linking": [
+        {
+          "span": "can come",
+          "type": "assimilation",
+          "ipa": "/kəŋ kʌm/",
+          "noteJa": "can の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「キャンカム」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+        },
+        {
+          "span": "that be",
+          "type": "assimilation",
+          "ipa": "/ðæp bi/",
+          "noteJa": "that の語尾の /t/ が次の両唇音 /b/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ザット ビー」ではなく「ザッビー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "male",
+      "text": "Four is fine. That comes to thirty dollars for all ten.",
+      "chunks": [
+        "Four is fine.",
+        "That comes to thirty dollars for all ten."
+      ],
+      "translationJa": "4 時で大丈夫です。10 枚全部で 30 ドルになります。",
+      "linking": [
+        {
+          "span": "That comes",
+          "type": "assimilation",
+          "ipa": "/ðæk kʌmz/",
+          "noteJa": "That の語尾の /t/ が次の軟口蓋音 /k/ の影響で /k/ に近づき、破裂せずに次へ移るため、「ザット カムズ」ではなく「ザッカムズ」のように聞こえます。"
+        },
+        {
+          "span": "thirty",
+          "type": "flapping",
+          "ipa": "/ˈθɝɾi/",
+          "noteJa": "thirty の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「サーティー」ではなく「サーリー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "female",
+      "text": "Great. I can pay by card right now, if that's all right.",
+      "chunks": [
+        "Great.",
+        "I can pay by card right now,",
+        "if that's all right."
+      ],
+      "translationJa": "よかった。よければ、今カードで払います。",
+      "linking": [
+        {
+          "span": "can pay",
+          "type": "assimilation",
+          "ipa": "/kəm peɪ/",
+          "noteJa": "弱化した can (/kən/) の語尾の /n/ が次の /p/ (両唇音) に合わせて /m/ に変わり、「キャン ペイ」ではなく「カムペイ」のように唇を閉じて聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "male",
+      "text": "Thank you. Your posters will be ready in plenty of time.",
+      "chunks": [
+        "Thank you.",
+        "Your posters will be ready in plenty of time."
+      ],
+      "translationJa": "ありがとうございます。ポスターは余裕をもって仕上がりますよ。",
+      "linking": [
+        {
+          "span": "in plenty",
+          "type": "assimilation",
+          "ipa": "/ɪm ˈplɛnti/",
+          "noteJa": "in の語尾の /n/ が次の両唇音 /p/ に合わせて /m/ に変わり、「イン プレンティ」ではなく「イムプレンティ」のように唇を閉じて聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "speaker": "female",
+      "text": "Thanks a lot. I'm glad I can get them done so quickly.",
+      "chunks": [
+        "Thanks a lot.",
+        "I'm glad I can get them done so quickly."
+      ],
+      "translationJa": "ありがとうございます。こんなに早く仕上げてもらえて助かります。",
+      "linking": [
+        {
+          "span": "Thanks a",
+          "type": "linking",
+          "ipa": "/θæŋks‿ə/",
+          "noteJa": "Thanks の語尾の /s/ が次の a の母音につながって、「サンクス ア」ではなく「サンクサ」のように一息で聞こえます。"
+        },
+        {
+          "span": "can get",
+          "type": "assimilation",
+          "ipa": "/kəŋ ɡɛt/",
+          "noteJa": "can の語尾の /n/ が次の軟口蓋音 /ɡ/ に合わせて /ŋ/ に変わり、「カンゲット」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+        }
+      ]
+    }
+  ]
+}

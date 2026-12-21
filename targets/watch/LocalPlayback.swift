@@ -63,6 +63,8 @@ enum LessonLibrary {
         "at-the-bike-shop", "my-first-concert",
         "ordering-a-birthday-cake", "my-first-snorkeling-trip",
         "at-the-shoe-repair-shop", "my-first-snow-day",
+        "at-the-print-shop", "my-first-climbing-gym",
+        "at-the-tailor", "my-first-cherry-blossom-picnic",
     ]
 
     static let all: [WatchLesson] = orderedIds.compactMap(load)

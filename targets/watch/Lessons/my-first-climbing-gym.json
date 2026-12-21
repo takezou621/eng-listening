@@ -1,0 +1,1450 @@
+{
+ "id": "my-first-climbing-gym",
+ "title": "My First Climbing Gym",
+ "titleJa": "初めてのクライミングジム",
+ "type": "monologue",
+ "level": "intermediate",
+ "category": "climbing",
+ "audio": "audio.m4a",
+ "durationSec": 66.293,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-21T22:44:39Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 4.659,
+   "text": "Last month, a friend from work took me to a climbing gym near the station.",
+   "translationJa": "先月、職場の友人が駅の近くのクライミングジムに連れて行ってくれました。",
+   "chunks": [
+    {
+     "text": "Last month,",
+     "startSec": 0.0,
+     "endSec": 0.58
+    },
+    {
+     "text": "a friend from work took me to a climbing gym near the station.",
+     "startSec": 0.84,
+     "endSec": 3.72
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.18
+    },
+    {
+     "text": "month,",
+     "startSec": 0.18,
+     "endSec": 0.58
+    },
+    {
+     "text": "a",
+     "startSec": 0.84,
+     "endSec": 0.92
+    },
+    {
+     "text": "friend",
+     "startSec": 0.92,
+     "endSec": 1.18
+    },
+    {
+     "text": "from",
+     "startSec": 1.18,
+     "endSec": 1.38
+    },
+    {
+     "text": "work",
+     "startSec": 1.38,
+     "endSec": 1.64
+    },
+    {
+     "text": "took",
+     "startSec": 1.64,
+     "endSec": 1.92
+    },
+    {
+     "text": "me",
+     "startSec": 1.92,
+     "endSec": 2.14
+    },
+    {
+     "text": "to",
+     "startSec": 2.14,
+     "endSec": 2.28
+    },
+    {
+     "text": "a",
+     "startSec": 2.28,
+     "endSec": 2.38
+    },
+    {
+     "text": "climbing",
+     "startSec": 2.38,
+     "endSec": 2.64
+    },
+    {
+     "text": "gym",
+     "startSec": 2.64,
+     "endSec": 3.0
+    },
+    {
+     "text": "near",
+     "startSec": 3.0,
+     "endSec": 3.26
+    },
+    {
+     "text": "the",
+     "startSec": 3.26,
+     "endSec": 3.4
+    },
+    {
+     "text": "station.",
+     "startSec": 3.4,
+     "endSec": 3.72
+    }
+   ],
+   "linking": [
+    {
+     "span": "Last month,",
+     "type": "elision",
+     "ipa": "/læs mʌnθ/",
+     "noteJa": "Last の語尾の /t/ が /s/ と次の month の /m/ に挟まれて脱落し、「ラスト マンス」ではなく「ラス マンス」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 5.159,
+   "endSec": 9.513,
+   "text": "I had never climbed before, so I was a little nervous on the train.",
+   "translationJa": "それまで登ったことがなかったので、電車の中では少し緊張していました。",
+   "chunks": [
+    {
+     "text": "I had never climbed before,",
+     "startSec": 5.159,
+     "endSec": 6.599
+    },
+    {
+     "text": "so I was a little nervous on the train.",
+     "startSec": 6.959,
+     "endSec": 8.579
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 5.159,
+     "endSec": 5.239
+    },
+    {
+     "text": "had",
+     "startSec": 5.239,
+     "endSec": 5.419
+    },
+    {
+     "text": "never",
+     "startSec": 5.419,
+     "endSec": 5.699
+    },
+    {
+     "text": "climbed",
+     "startSec": 5.699,
+     "endSec": 6.039
+    },
+    {
+     "text": "before,",
+     "startSec": 6.039,
+     "endSec": 6.599
+    },
+    {
+     "text": "so",
+     "startSec": 6.959,
+     "endSec": 7.079
+    },
+    {
+     "text": "I",
+     "startSec": 7.079,
+     "endSec": 7.219
+    },
+    {
+     "text": "was",
+     "startSec": 7.219,
+     "endSec": 7.359
+    },
+    {
+     "text": "a",
+     "startSec": 7.359,
+     "endSec": 7.479
+    },
+    {
+     "text": "little",
+     "startSec": 7.479,
+     "endSec": 7.659
+    },
+    {
+     "text": "nervous",
+     "startSec": 7.659,
+     "endSec": 7.999
+    },
+    {
+     "text": "on",
+     "startSec": 7.999,
+     "endSec": 8.259
+    },
+    {
+     "text": "the",
+     "startSec": 8.259,
+     "endSec": 8.359
+    },
+    {
+     "text": "train.",
+     "startSec": 8.359,
+     "endSec": 8.579
+    }
+   ],
+   "linking": [
+    {
+     "span": "climbed before,",
+     "type": "elision",
+     "ipa": "/klaɪm bɪˈfɔr/",
+     "noteJa": "climbed の語尾の /d/ が /m/ と次の before の /b/ に挟まれて脱落し、「クライムド ビフォー」ではなく「クライム ビフォー」のように聞こえます。"
+    },
+    {
+     "span": "little",
+     "type": "flapping",
+     "ipa": "/ˈlɪɾəl/",
+     "noteJa": "little の /t/ が母音に挟まれて日本語の「ラ」に近い弾音になり、「リトル」ではなく「リルル」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 10.013,
+   "endSec": 14.803,
+   "text": "At the front desk, I put my name on a form and rented a pair of shoes.",
+   "translationJa": "受付で用紙に名前を書いて、靴を 1 足借りました。",
+   "chunks": [
+    {
+     "text": "At the front desk,",
+     "startSec": 10.013,
+     "endSec": 10.813
+    },
+    {
+     "text": "I put my name on a form and rented a pair of shoes.",
+     "startSec": 10.813,
+     "endSec": 13.793
+    }
+   ],
+   "words": [
+    {
+     "text": "At",
+     "startSec": 10.013,
+     "endSec": 10.113
+    },
+    {
+     "text": "the",
+     "startSec": 10.113,
+     "endSec": 10.213
+    },
+    {
+     "text": "front",
+     "startSec": 10.213,
+     "endSec": 10.493
+    },
+    {
+     "text": "desk,",
+     "startSec": 10.493,
+     "endSec": 10.813
+    },
+    {
+     "text": "I",
+     "startSec": 10.813,
+     "endSec": 11.233
+    },
+    {
+     "text": "put",
+     "startSec": 11.233,
+     "endSec": 11.413
+    },
+    {
+     "text": "my",
+     "startSec": 11.413,
+     "endSec": 11.573
+    },
+    {
+     "text": "name",
+     "startSec": 11.573,
+     "endSec": 11.793
+    },
+    {
+     "text": "on",
+     "startSec": 11.793,
+     "endSec": 12.013
+    },
+    {
+     "text": "a",
+     "startSec": 12.013,
+     "endSec": 12.113
+    },
+    {
+     "text": "form",
+     "startSec": 12.113,
+     "endSec": 12.433
+    },
+    {
+     "text": "and",
+     "startSec": 12.433,
+     "endSec": 12.713
+    },
+    {
+     "text": "rented",
+     "startSec": 12.713,
+     "endSec": 12.953
+    },
+    {
+     "text": "a",
+     "startSec": 12.953,
+     "endSec": 13.153
+    },
+    {
+     "text": "pair",
+     "startSec": 13.153,
+     "endSec": 13.373
+    },
+    {
+     "text": "of",
+     "startSec": 13.373,
+     "endSec": 13.553
+    },
+    {
+     "text": "shoes.",
+     "startSec": 13.553,
+     "endSec": 13.793
+    }
+   ],
+   "linking": [
+    {
+     "span": "front desk,",
+     "type": "elision",
+     "ipa": "/frʌn dɛsk/",
+     "noteJa": "front の語尾の /t/ が /n/ と次の desk の /d/ に挟まれて脱落し、「フロント デスク」ではなく「フロン デスク」のように聞こえます。"
+    },
+    {
+     "span": "put my",
+     "type": "assimilation",
+     "ipa": "/pʊp maɪ/",
+     "noteJa": "put の語尾の /t/ が次の /m/ (両唇音) に合わせて /p/ に変わり、「プットマイ」ではなく「プップマイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 15.303,
+   "endSec": 19.486,
+   "text": "The shoes felt very tight, but my friend said that was normal.",
+   "translationJa": "靴はとてもきつく感じましたが、友人はそれが普通だと言いました。",
+   "chunks": [
+    {
+     "text": "The shoes felt very tight,",
+     "startSec": 15.303,
+     "endSec": 16.743
+    },
+    {
+     "text": "but my friend said that was normal.",
+     "startSec": 17.023,
+     "endSec": 18.623
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 15.303,
+     "endSec": 15.383
+    },
+    {
+     "text": "shoes",
+     "startSec": 15.383,
+     "endSec": 15.623
+    },
+    {
+     "text": "felt",
+     "startSec": 15.623,
+     "endSec": 15.983
+    },
+    {
+     "text": "very",
+     "startSec": 15.983,
+     "endSec": 16.263
+    },
+    {
+     "text": "tight,",
+     "startSec": 16.263,
+     "endSec": 16.743
+    },
+    {
+     "text": "but",
+     "startSec": 17.023,
+     "endSec": 17.103
+    },
+    {
+     "text": "my",
+     "startSec": 17.103,
+     "endSec": 17.243
+    },
+    {
+     "text": "friend",
+     "startSec": 17.243,
+     "endSec": 17.543
+    },
+    {
+     "text": "said",
+     "startSec": 17.543,
+     "endSec": 17.883
+    },
+    {
+     "text": "that",
+     "startSec": 17.883,
+     "endSec": 18.103
+    },
+    {
+     "text": "was",
+     "startSec": 18.103,
+     "endSec": 18.263
+    },
+    {
+     "text": "normal.",
+     "startSec": 18.263,
+     "endSec": 18.623
+    }
+   ],
+   "linking": [
+    {
+     "span": "but my",
+     "type": "assimilation",
+     "ipa": "/bʌp maɪ/",
+     "noteJa": "but の語尾の /t/ が次の両唇音 /m/ の影響で /p/ に近づき、破裂せずに次へ移るため、「バット マイ」ではなく「バッマイ」のように聞こえます。"
+    },
+    {
+     "span": "friend said",
+     "type": "elision",
+     "ipa": "/frɛn sɛd/",
+     "noteJa": "friend の語尾の /d/ が /n/ と次の said の /s/ に挟まれて脱落し、「フレンド セッド」ではなく「フレン セッド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 19.986,
+   "endSec": 24.769,
+   "text": "The walls were covered in bright colors, and each color showed a different route.",
+   "translationJa": "壁はいろいろな明るい色で覆われていて、色ごとに違うルートを示していました。",
+   "chunks": [
+    {
+     "text": "The walls were covered in bright colors,",
+     "startSec": 19.986,
+     "endSec": 21.826
+    },
+    {
+     "text": "and each color showed a different route.",
+     "startSec": 22.206,
+     "endSec": 23.906
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 19.986,
+     "endSec": 20.066
+    },
+    {
+     "text": "walls",
+     "startSec": 20.066,
+     "endSec": 20.346
+    },
+    {
+     "text": "were",
+     "startSec": 20.346,
+     "endSec": 20.626
+    },
+    {
+     "text": "covered",
+     "startSec": 20.626,
+     "endSec": 20.926
+    },
+    {
+     "text": "in",
+     "startSec": 20.926,
+     "endSec": 21.166
+    },
+    {
+     "text": "bright",
+     "startSec": 21.166,
+     "endSec": 21.386
+    },
+    {
+     "text": "colors,",
+     "startSec": 21.386,
+     "endSec": 21.826
+    },
+    {
+     "text": "and",
+     "startSec": 22.206,
+     "endSec": 22.326
+    },
+    {
+     "text": "each",
+     "startSec": 22.326,
+     "endSec": 22.466
+    },
+    {
+     "text": "color",
+     "startSec": 22.466,
+     "endSec": 22.786
+    },
+    {
+     "text": "showed",
+     "startSec": 22.786,
+     "endSec": 23.126
+    },
+    {
+     "text": "a",
+     "startSec": 23.126,
+     "endSec": 23.286
+    },
+    {
+     "text": "different",
+     "startSec": 23.286,
+     "endSec": 23.566
+    },
+    {
+     "text": "route.",
+     "startSec": 23.566,
+     "endSec": 23.906
+    }
+   ],
+   "linking": [
+    {
+     "span": "in bright",
+     "type": "assimilation",
+     "ipa": "/ɪm braɪt/",
+     "noteJa": "in の語尾の /n/ が次の両唇音 /b/ に合わせて /m/ に変わり、「イン ブライト」ではなく「イムブライト」のように唇を閉じて聞こえます。"
+    },
+    {
+     "span": "showed a",
+     "type": "linking",
+     "ipa": "/ʃoʊd‿ə/",
+     "noteJa": "showed の語尾の /d/ が次の a の母音につながって、「ショウド ア」ではなく「ショウダ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 25.269,
+   "endSec": 29.254,
+   "text": "I started with an easy route and made it to the top in one minute.",
+   "translationJa": "まずやさしいルートから始めて、1 分でてっぺんまで登れました。",
+   "chunks": [
+    {
+     "text": "I started with an easy route",
+     "startSec": 25.269,
+     "endSec": 26.669
+    },
+    {
+     "text": "and made it to the top in one minute.",
+     "startSec": 26.669,
+     "endSec": 28.429
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 25.269,
+     "endSec": 25.349
+    },
+    {
+     "text": "started",
+     "startSec": 25.349,
+     "endSec": 25.669
+    },
+    {
+     "text": "with",
+     "startSec": 25.669,
+     "endSec": 25.929
+    },
+    {
+     "text": "an",
+     "startSec": 25.929,
+     "endSec": 26.089
+    },
+    {
+     "text": "easy",
+     "startSec": 26.089,
+     "endSec": 26.269
+    },
+    {
+     "text": "route",
+     "startSec": 26.269,
+     "endSec": 26.669
+    },
+    {
+     "text": "and",
+     "startSec": 26.669,
+     "endSec": 26.869
+    },
+    {
+     "text": "made",
+     "startSec": 26.869,
+     "endSec": 27.069
+    },
+    {
+     "text": "it",
+     "startSec": 27.069,
+     "endSec": 27.229
+    },
+    {
+     "text": "to",
+     "startSec": 27.229,
+     "endSec": 27.349
+    },
+    {
+     "text": "the",
+     "startSec": 27.349,
+     "endSec": 27.449
+    },
+    {
+     "text": "top",
+     "startSec": 27.449,
+     "endSec": 27.709
+    },
+    {
+     "text": "in",
+     "startSec": 27.709,
+     "endSec": 27.949
+    },
+    {
+     "text": "one",
+     "startSec": 27.949,
+     "endSec": 28.129
+    },
+    {
+     "text": "minute.",
+     "startSec": 28.129,
+     "endSec": 28.429
+    }
+   ],
+   "linking": [
+    {
+     "span": "made it",
+     "type": "flapping",
+     "ipa": "/meɪɾ‿ɪt/",
+     "noteJa": "made の /d/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「メイド イット」ではなく「メイリット」のように聞こえます。"
+    },
+    {
+     "span": "one minute.",
+     "type": "assimilation",
+     "ipa": "/wʌm ˈmɪnɪt/",
+     "noteJa": "one の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「ワン ミニット」ではなく「ワムミニット」のように唇を閉じて聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 29.754,
+   "endSec": 33.745,
+   "text": "The next one was much harder, and I couldn't get past the middle.",
+   "translationJa": "次のルートはずっと難しくて、真ん中より上に進めませんでした。",
+   "chunks": [
+    {
+     "text": "The next one was much harder,",
+     "startSec": 29.754,
+     "endSec": 31.194
+    },
+    {
+     "text": "and I couldn't get past the middle.",
+     "startSec": 31.194,
+     "endSec": 32.894
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 29.754,
+     "endSec": 29.834
+    },
+    {
+     "text": "next",
+     "startSec": 29.834,
+     "endSec": 30.054
+    },
+    {
+     "text": "one",
+     "startSec": 30.054,
+     "endSec": 30.374
+    },
+    {
+     "text": "was",
+     "startSec": 30.374,
+     "endSec": 30.574
+    },
+    {
+     "text": "much",
+     "startSec": 30.574,
+     "endSec": 30.854
+    },
+    {
+     "text": "harder,",
+     "startSec": 30.854,
+     "endSec": 31.194
+    },
+    {
+     "text": "and",
+     "startSec": 31.194,
+     "endSec": 31.654
+    },
+    {
+     "text": "I",
+     "startSec": 31.654,
+     "endSec": 31.774
+    },
+    {
+     "text": "couldn't",
+     "startSec": 31.774,
+     "endSec": 32.054
+    },
+    {
+     "text": "get",
+     "startSec": 32.054,
+     "endSec": 32.194
+    },
+    {
+     "text": "past",
+     "startSec": 32.194,
+     "endSec": 32.474
+    },
+    {
+     "text": "the",
+     "startSec": 32.474,
+     "endSec": 32.694
+    },
+    {
+     "text": "middle.",
+     "startSec": 32.694,
+     "endSec": 32.894
+    }
+   ],
+   "linking": [
+    {
+     "span": "next one",
+     "type": "elision",
+     "ipa": "/nɛks wʌn/",
+     "noteJa": "next の語尾の /t/ が、次の one の /w/ の前で落ちて、「ネクスト ワン」ではなく「ネクス ワン」のように聞こえます。"
+    },
+    {
+     "span": "get past",
+     "type": "assimilation",
+     "ipa": "/ɡɛp pæst/",
+     "noteJa": "get の語尾の /t/ が次の両唇音 /p/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ゲット パスト」ではなく「ゲッパスト」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 34.245,
+   "endSec": 39.113,
+   "text": "My friend showed me how to put both feet on the wall, and push with my legs.",
+   "translationJa": "友人は、両足を壁に置いて脚で押し上げるやり方を見せてくれました。",
+   "chunks": [
+    {
+     "text": "My friend showed me how to put both feet on the wall,",
+     "startSec": 34.245,
+     "endSec": 36.765
+    },
+    {
+     "text": "and push with my legs.",
+     "startSec": 37.045,
+     "endSec": 38.125
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 34.245,
+     "endSec": 34.365
+    },
+    {
+     "text": "friend",
+     "startSec": 34.365,
+     "endSec": 34.665
+    },
+    {
+     "text": "showed",
+     "startSec": 34.665,
+     "endSec": 34.985
+    },
+    {
+     "text": "me",
+     "startSec": 34.985,
+     "endSec": 35.185
+    },
+    {
+     "text": "how",
+     "startSec": 35.185,
+     "endSec": 35.365
+    },
+    {
+     "text": "to",
+     "startSec": 35.365,
+     "endSec": 35.465
+    },
+    {
+     "text": "put",
+     "startSec": 35.465,
+     "endSec": 35.645
+    },
+    {
+     "text": "both",
+     "startSec": 35.645,
+     "endSec": 35.925
+    },
+    {
+     "text": "feet",
+     "startSec": 35.925,
+     "endSec": 36.205
+    },
+    {
+     "text": "on",
+     "startSec": 36.205,
+     "endSec": 36.385
+    },
+    {
+     "text": "the",
+     "startSec": 36.385,
+     "endSec": 36.485
+    },
+    {
+     "text": "wall,",
+     "startSec": 36.485,
+     "endSec": 36.765
+    },
+    {
+     "text": "and",
+     "startSec": 37.045,
+     "endSec": 37.185
+    },
+    {
+     "text": "push",
+     "startSec": 37.185,
+     "endSec": 37.445
+    },
+    {
+     "text": "with",
+     "startSec": 37.445,
+     "endSec": 37.645
+    },
+    {
+     "text": "my",
+     "startSec": 37.645,
+     "endSec": 37.825
+    },
+    {
+     "text": "legs.",
+     "startSec": 37.825,
+     "endSec": 38.125
+    }
+   ],
+   "linking": [
+    {
+     "span": "showed me",
+     "type": "assimilation",
+     "ipa": "/ʃoʊb mi/",
+     "noteJa": "showed の語尾の /d/ が次の両唇音 /m/ の影響で /b/ に近づき、破裂せずに次へ移るため、「ショウド ミー」ではなく「ショウッミー」のように聞こえます。"
+    },
+    {
+     "span": "put both",
+     "type": "assimilation",
+     "ipa": "/pʊp boʊθ/",
+     "noteJa": "put の語尾の /t/ が次の両唇音の影響で唇を閉じる /p/ に近づき、破裂せずに次へ移るため、「プット ボース」ではなく「プッボウス」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 39.613,
+   "endSec": 45.598,
+   "text": "That made a big difference. On my third try, I finally reached the top of that one.",
+   "translationJa": "それで大きく変わりました。3 回目で、ついにそのルートのてっぺんに届きました。",
+   "chunks": [
+    {
+     "text": "That made a big difference.",
+     "startSec": 39.613,
+     "endSec": 40.913
+    },
+    {
+     "text": "On my third try,",
+     "startSec": 41.513,
+     "endSec": 42.513
+    },
+    {
+     "text": "I finally reached the top of that one.",
+     "startSec": 42.873,
+     "endSec": 44.773
+    }
+   ],
+   "words": [
+    {
+     "text": "That",
+     "startSec": 39.613,
+     "endSec": 39.793
+    },
+    {
+     "text": "made",
+     "startSec": 39.793,
+     "endSec": 39.993
+    },
+    {
+     "text": "a",
+     "startSec": 39.993,
+     "endSec": 40.173
+    },
+    {
+     "text": "big",
+     "startSec": 40.173,
+     "endSec": 40.413
+    },
+    {
+     "text": "difference.",
+     "startSec": 40.413,
+     "endSec": 40.913
+    },
+    {
+     "text": "On",
+     "startSec": 41.513,
+     "endSec": 41.633
+    },
+    {
+     "text": "my",
+     "startSec": 41.633,
+     "endSec": 41.793
+    },
+    {
+     "text": "third",
+     "startSec": 41.793,
+     "endSec": 42.093
+    },
+    {
+     "text": "try,",
+     "startSec": 42.093,
+     "endSec": 42.513
+    },
+    {
+     "text": "I",
+     "startSec": 42.873,
+     "endSec": 42.993
+    },
+    {
+     "text": "finally",
+     "startSec": 42.993,
+     "endSec": 43.333
+    },
+    {
+     "text": "reached",
+     "startSec": 43.333,
+     "endSec": 43.713
+    },
+    {
+     "text": "the",
+     "startSec": 43.713,
+     "endSec": 43.993
+    },
+    {
+     "text": "top",
+     "startSec": 43.993,
+     "endSec": 44.193
+    },
+    {
+     "text": "of",
+     "startSec": 44.193,
+     "endSec": 44.353
+    },
+    {
+     "text": "that",
+     "startSec": 44.353,
+     "endSec": 44.493
+    },
+    {
+     "text": "one.",
+     "startSec": 44.493,
+     "endSec": 44.773
+    }
+   ],
+   "linking": [
+    {
+     "span": "That made",
+     "type": "assimilation",
+     "ipa": "/ðæp meɪd/",
+     "noteJa": "That の語尾の /t/ が次の両唇音 /m/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ザット メイド」ではなく「ザッメイド」のように聞こえます。"
+    },
+    {
+     "span": "On my",
+     "type": "assimilation",
+     "ipa": "/ɑm maɪ/",
+     "noteJa": "On の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「オン マイ」ではなく「オム マイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 46.098,
+   "endSec": 50.526,
+   "text": "When my hand touched the last hold, a few people below me clapped.",
+   "translationJa": "最後のホールドに手が触れたとき、下にいた何人かが拍手してくれました。",
+   "chunks": [
+    {
+     "text": "When my hand touched the last hold,",
+     "startSec": 46.098,
+     "endSec": 47.818
+    },
+    {
+     "text": "a few people below me clapped.",
+     "startSec": 47.818,
+     "endSec": 49.698
+    }
+   ],
+   "words": [
+    {
+     "text": "When",
+     "startSec": 46.098,
+     "endSec": 46.238
+    },
+    {
+     "text": "my",
+     "startSec": 46.238,
+     "endSec": 46.398
+    },
+    {
+     "text": "hand",
+     "startSec": 46.398,
+     "endSec": 46.718
+    },
+    {
+     "text": "touched",
+     "startSec": 46.718,
+     "endSec": 46.998
+    },
+    {
+     "text": "the",
+     "startSec": 46.998,
+     "endSec": 47.278
+    },
+    {
+     "text": "last",
+     "startSec": 47.278,
+     "endSec": 47.478
+    },
+    {
+     "text": "hold,",
+     "startSec": 47.478,
+     "endSec": 47.818
+    },
+    {
+     "text": "a",
+     "startSec": 47.818,
+     "endSec": 48.238
+    },
+    {
+     "text": "few",
+     "startSec": 48.238,
+     "endSec": 48.418
+    },
+    {
+     "text": "people",
+     "startSec": 48.418,
+     "endSec": 48.798
+    },
+    {
+     "text": "below",
+     "startSec": 48.798,
+     "endSec": 49.098
+    },
+    {
+     "text": "me",
+     "startSec": 49.098,
+     "endSec": 49.278
+    },
+    {
+     "text": "clapped.",
+     "startSec": 49.278,
+     "endSec": 49.698
+    }
+   ],
+   "linking": [
+    {
+     "span": "When my",
+     "type": "assimilation",
+     "ipa": "/wɛm maɪ/",
+     "noteJa": "When の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「ウェン マイ」ではなく「ウェム マイ」のように聞こえます。"
+    },
+    {
+     "span": "last hold,",
+     "type": "elision",
+     "ipa": "/læs hoʊld/",
+     "noteJa": "last の語尾の /t/ が /s/ と次の hold の /h/ に挟まれて脱落し、「ラスト ホールド」ではなく「ラス ホウルド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 51.026,
+   "endSec": 55.706,
+   "text": "My arms were shaking, but I felt great, and I wanted to climb again.",
+   "translationJa": "腕は震えていましたが、気分は最高で、また登りたいと思いました。",
+   "chunks": [
+    {
+     "text": "My arms were shaking,",
+     "startSec": 51.026,
+     "endSec": 52.106
+    },
+    {
+     "text": "but I felt great,",
+     "startSec": 52.106,
+     "endSec": 53.246
+    },
+    {
+     "text": "and I wanted to climb again.",
+     "startSec": 53.526,
+     "endSec": 54.806
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 51.026,
+     "endSec": 51.146
+    },
+    {
+     "text": "arms",
+     "startSec": 51.146,
+     "endSec": 51.426
+    },
+    {
+     "text": "were",
+     "startSec": 51.426,
+     "endSec": 51.686
+    },
+    {
+     "text": "shaking,",
+     "startSec": 51.686,
+     "endSec": 52.106
+    },
+    {
+     "text": "but",
+     "startSec": 52.106,
+     "endSec": 52.466
+    },
+    {
+     "text": "I",
+     "startSec": 52.466,
+     "endSec": 52.606
+    },
+    {
+     "text": "felt",
+     "startSec": 52.606,
+     "endSec": 52.826
+    },
+    {
+     "text": "great,",
+     "startSec": 52.826,
+     "endSec": 53.246
+    },
+    {
+     "text": "and",
+     "startSec": 53.526,
+     "endSec": 53.646
+    },
+    {
+     "text": "I",
+     "startSec": 53.646,
+     "endSec": 53.766
+    },
+    {
+     "text": "wanted",
+     "startSec": 53.766,
+     "endSec": 54.006
+    },
+    {
+     "text": "to",
+     "startSec": 54.006,
+     "endSec": 54.206
+    },
+    {
+     "text": "climb",
+     "startSec": 54.206,
+     "endSec": 54.426
+    },
+    {
+     "text": "again.",
+     "startSec": 54.426,
+     "endSec": 54.806
+    }
+   ],
+   "linking": [
+    {
+     "span": "but I",
+     "type": "flapping",
+     "ipa": "/bʌɾ‿aɪ/",
+     "noteJa": "but の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「バット アイ」ではなく「バライ」のように聞こえます。"
+    },
+    {
+     "span": "felt great,",
+     "type": "assimilation",
+     "ipa": "/fɛlk ɡreɪt/",
+     "noteJa": "felt の語尾の /t/ が次の軟口蓋音 /ɡ/ の影響で /k/ に近づき、破裂せずに次へ移るため、「フェルト グレイト」ではなく「フェルッグレイト」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 56.206,
+   "endSec": 61.108,
+   "text": "Now I go every Sunday morning, and I can climb much harder routes than before.",
+   "translationJa": "今は毎週日曜の朝に通っていて、前よりずっと難しいルートを登れます。",
+   "chunks": [
+    {
+     "text": "Now I go every Sunday morning,",
+     "startSec": 56.206,
+     "endSec": 57.706
+    },
+    {
+     "text": "and I can climb much harder routes than before.",
+     "startSec": 58.026,
+     "endSec": 60.206
+    }
+   ],
+   "words": [
+    {
+     "text": "Now",
+     "startSec": 56.206,
+     "endSec": 56.386
+    },
+    {
+     "text": "I",
+     "startSec": 56.386,
+     "endSec": 56.566
+    },
+    {
+     "text": "go",
+     "startSec": 56.566,
+     "endSec": 56.726
+    },
+    {
+     "text": "every",
+     "startSec": 56.726,
+     "endSec": 57.006
+    },
+    {
+     "text": "Sunday",
+     "startSec": 57.006,
+     "endSec": 57.266
+    },
+    {
+     "text": "morning,",
+     "startSec": 57.266,
+     "endSec": 57.706
+    },
+    {
+     "text": "and",
+     "startSec": 58.026,
+     "endSec": 58.126
+    },
+    {
+     "text": "I",
+     "startSec": 58.126,
+     "endSec": 58.226
+    },
+    {
+     "text": "can",
+     "startSec": 58.226,
+     "endSec": 58.386
+    },
+    {
+     "text": "climb",
+     "startSec": 58.386,
+     "endSec": 58.666
+    },
+    {
+     "text": "much",
+     "startSec": 58.666,
+     "endSec": 58.986
+    },
+    {
+     "text": "harder",
+     "startSec": 58.986,
+     "endSec": 59.306
+    },
+    {
+     "text": "routes",
+     "startSec": 59.306,
+     "endSec": 59.606
+    },
+    {
+     "text": "than",
+     "startSec": 59.606,
+     "endSec": 59.866
+    },
+    {
+     "text": "before.",
+     "startSec": 59.866,
+     "endSec": 60.206
+    }
+   ],
+   "linking": [
+    {
+     "span": "go every",
+     "type": "intrusion",
+     "ipa": "/ɡoʊ‿w‿ˈɛvri/",
+     "noteJa": "go の母音 /oʊ/ の後ろに /w/ が挟まって every につながり、「ゴー エブリ」ではなく「ゴウウェヴリ」のように聞こえます。"
+    },
+    {
+     "span": "can climb",
+     "type": "assimilation",
+     "ipa": "/kəŋ klaɪm/",
+     "noteJa": "can の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「キャン クライム」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "speaker": "narrator",
+   "startSec": 61.608,
+   "endSec": 66.293,
+   "text": "Next month, I want to try climbing on a real rock outside with my friend.",
+   "translationJa": "来月は、友人と一緒に屋外の本物の岩に挑戦してみたいです。",
+   "chunks": [
+    {
+     "text": "Next month,",
+     "startSec": 61.608,
+     "endSec": 62.168
+    },
+    {
+     "text": "I want to try climbing on a real rock outside with my friend.",
+     "startSec": 62.168,
+     "endSec": 65.448
+    }
+   ],
+   "words": [
+    {
+     "text": "Next",
+     "startSec": 61.608,
+     "endSec": 61.828
+    },
+    {
+     "text": "month,",
+     "startSec": 61.828,
+     "endSec": 62.168
+    },
+    {
+     "text": "I",
+     "startSec": 62.168,
+     "endSec": 62.548
+    },
+    {
+     "text": "want",
+     "startSec": 62.548,
+     "endSec": 62.728
+    },
+    {
+     "text": "to",
+     "startSec": 62.728,
+     "endSec": 62.848
+    },
+    {
+     "text": "try",
+     "startSec": 62.848,
+     "endSec": 63.068
+    },
+    {
+     "text": "climbing",
+     "startSec": 63.068,
+     "endSec": 63.308
+    },
+    {
+     "text": "on",
+     "startSec": 63.308,
+     "endSec": 63.708
+    },
+    {
+     "text": "a",
+     "startSec": 63.708,
+     "endSec": 63.808
+    },
+    {
+     "text": "real",
+     "startSec": 63.808,
+     "endSec": 63.968
+    },
+    {
+     "text": "rock",
+     "startSec": 63.968,
+     "endSec": 64.288
+    },
+    {
+     "text": "outside",
+     "startSec": 64.288,
+     "endSec": 64.588
+    },
+    {
+     "text": "with",
+     "startSec": 64.588,
+     "endSec": 64.968
+    },
+    {
+     "text": "my",
+     "startSec": 64.968,
+     "endSec": 65.128
+    },
+    {
+     "text": "friend.",
+     "startSec": 65.128,
+     "endSec": 65.448
+    }
+   ],
+   "linking": [
+    {
+     "span": "Next month,",
+     "type": "elision",
+     "ipa": "/nɛks mʌnθ/",
+     "noteJa": "Next の語尾の /t/ が、次の month の /m/ の前で落ちて、「ネクスト マンス」ではなく「ネクス マンス」のように聞こえます。"
+    },
+    {
+     "span": "want to",
+     "type": "reduction",
+     "ipa": "/ˈwɑnə/",
+     "noteJa": "want to が縮まって /ˈwɑnə/ になり、「ウォント トゥー」ではなく「ワナ」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

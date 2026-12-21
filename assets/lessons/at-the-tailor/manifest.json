@@ -1,0 +1,127 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "at-the-tailor",
+ "lines": {
+  "L01_female.wav": {
+   "index": 1,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Hi. I just bought these pants, but they're a little too long for me.",
+   "chars": 68,
+   "durationSec": 4.446,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_male.wav": {
+   "index": 2,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Let's take a look. Could you try them on in the fitting room first?",
+   "chars": 67,
+   "durationSec": 3.294,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_female.wav": {
+   "index": 3,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "They fit well around the waist, but the legs need to be shorter.",
+   "chars": 64,
+   "durationSec": 4.01,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_male.wav": {
+   "index": 4,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "I see. I'll mark the length with a pin, so please stand still.",
+   "chars": 62,
+   "durationSec": 4.227,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_female.wav": {
+   "index": 5,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "I need them for a job interview next Friday. Could they be ready by then?",
+   "chars": 73,
+   "durationSec": 4.351,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_male.wav": {
+   "index": 6,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "That should be no problem. Most people get them back in three or four days.",
+   "chars": 75,
+   "durationSec": 4.48,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_female.wav": {
+   "index": 7,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Great. How much will it cost? I don't want to spend too much.",
+   "chars": 61,
+   "durationSec": 4.431,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_male.wav": {
+   "index": 8,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "It's fifteen dollars, and you can pay at the front desk when you pick them up.",
+   "chars": 78,
+   "durationSec": 4.293,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_female.wav": {
+   "index": 9,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Sounds good. Could you also fix this old jacket? The left sleeve is torn.",
+   "chars": 73,
+   "durationSec": 5.116,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_male.wav": {
+   "index": 10,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Let me see. I can sew it by hand, but it might take a few extra days.",
+   "chars": 69,
+   "durationSec": 4.792,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_female.wav": {
+   "index": 11,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "That's fine. I can wait for it. I mostly wear it on weekends anyway.",
+   "chars": 68,
+   "durationSec": 4.948,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L12_male.wav": {
+   "index": 12,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "All right. Just keep this receipt, and we'll call you next Wednesday.",
+   "chars": 69,
+   "durationSec": 3.931,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 827,
+  "lessonRequests": 12,
+  "monthChars": 94156,
+  "monthRequests": 1292,
+  "monthlyStopChars": 900000
+ }
+}

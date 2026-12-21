@@ -1,0 +1,303 @@
+{
+  "id": "at-the-tailor",
+  "title": "At the Tailor",
+  "titleJa": "洋服のお直し店でズボンの丈を詰める",
+  "type": "conversation",
+  "level": "intermediate",
+  "category": "tailor",
+  "speakerNames": {
+    "female": "Yui",
+    "male": "Sam"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "female",
+      "text": "Hi. I just bought these pants, but they're a little too long for me.",
+      "chunks": [
+        "Hi.",
+        "I just bought these pants,",
+        "but they're a little too long for me."
+      ],
+      "translationJa": "こんにちは。このズボンを買ったばかりなんですが、わたしには少し長すぎるんです。",
+      "linking": [
+        {
+          "span": "just bought",
+          "type": "elision",
+          "ipa": "/dʒʌs bɔt/",
+          "noteJa": "just の語尾の /t/ が、次の bought の /b/ の前で落ちて、「ジャスト ボート」ではなく「ジャス ボート」のように聞こえます。"
+        },
+        {
+          "span": "little",
+          "type": "flapping",
+          "ipa": "/ˈlɪɾəl/",
+          "noteJa": "little の /t/ が母音に挟まれて日本語の「ラ」に近い弾音になり、「リトル」ではなく「リルル」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "male",
+      "text": "Let's take a look. Could you try them on in the fitting room first?",
+      "chunks": [
+        "Let's take a look.",
+        "Could you try them on in the fitting room first?"
+      ],
+      "translationJa": "見てみましょう。まず試着室ではいてみてもらえますか?",
+      "linking": [
+        {
+          "span": "Let's take",
+          "type": "elision",
+          "ipa": "/lɛs teɪk/",
+          "noteJa": "Let's の /t/ が、後ろの /s/ と次の take の /t/ と続く子音の連なりの中で落ちて、「レッツ テイク」ではなく「レス テイク」のように聞こえます。"
+        },
+        {
+          "span": "Could you",
+          "type": "palatalization",
+          "ipa": "/kʊdʒu/",
+          "noteJa": "could の d と you の y が同化して「クッジュ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "female",
+      "text": "They fit well around the waist, but the legs need to be shorter.",
+      "chunks": [
+        "They fit well around the waist,",
+        "but the legs need to be shorter."
+      ],
+      "translationJa": "ウエストはぴったりなんですが、すそを短くしてほしいんです。",
+      "linking": [
+        {
+          "span": "around the",
+          "type": "elision",
+          "ipa": "/əˈraʊn ðə/",
+          "noteJa": "around の語尾の /d/ が、次の the の /ð/ の前で落ちて、「アラウンド ザ」ではなく「アラウン ザ」のように聞こえます。"
+        },
+        {
+          "span": "need to",
+          "type": "elision",
+          "ipa": "/niː tə/",
+          "noteJa": "need の語尾の /d/ が次の to の /t/ と重なって落ち、「ニード トゥー」ではなく「ニートゥ」のように短く聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "male",
+      "text": "I see. I'll mark the length with a pin, so please stand still.",
+      "chunks": [
+        "I see.",
+        "I'll mark the length with a pin,",
+        "so please stand still."
+      ],
+      "translationJa": "わかりました。ピンで丈に印をつけますので、じっと立っていてくださいね。",
+      "linking": [
+        {
+          "span": "with a",
+          "type": "linking",
+          "ipa": "/wɪð‿ə/",
+          "noteJa": "with の語尾の /ð/ が a の母音につながって、「ウィズ ア」が「ウィザ」のように一息で聞こえます。"
+        },
+        {
+          "span": "stand still.",
+          "type": "elision",
+          "ipa": "/stæn stɪl/",
+          "noteJa": "stand の語尾の /d/ が /n/ と次の still の /s/ に挟まれて脱落し、「スタンド スティル」ではなく「スタン スティル」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "female",
+      "text": "I need them for a job interview next Friday. Could they be ready by then?",
+      "chunks": [
+        "I need them for a job interview next Friday.",
+        "Could they be ready by then?"
+      ],
+      "translationJa": "来週の金曜日に面接があって、それまでに必要なんです。その日までに仕上がりますか?",
+      "linking": [
+        {
+          "span": "next Friday.",
+          "type": "elision",
+          "ipa": "/nɛks ˈfraɪdeɪ/",
+          "noteJa": "next の語尾の /t/ が、次の Friday の /f/ の前で落ちて、「ネクスト フライデー」ではなく「ネクス フライデイ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "male",
+      "text": "That should be no problem. Most people get them back in three or four days.",
+      "chunks": [
+        "That should be no problem.",
+        "Most people get them back in three or four days."
+      ],
+      "translationJa": "それなら問題ありません。たいていの方は 3、4 日でお受け取りになります。",
+      "linking": [
+        {
+          "span": "should be",
+          "type": "assimilation",
+          "ipa": "/ʃʊb bi/",
+          "noteJa": "should の語尾の /d/ が次の /b/ (両唇音) の影響で /b/ になり、「シュッドビー」ではなく「シュッビー」のように聞こえます。"
+        },
+        {
+          "span": "Most people",
+          "type": "elision",
+          "ipa": "/moʊs ˈpiːpəl/",
+          "noteJa": "Most の語尾の /t/ が、次の people の /p/ の前で落ちて、「モースト ピープル」ではなく「モウス ピープル」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "female",
+      "text": "Great. How much will it cost? I don't want to spend too much.",
+      "chunks": [
+        "Great.",
+        "How much will it cost?",
+        "I don't want to spend too much."
+      ],
+      "translationJa": "よかった。おいくらですか? あまりお金をかけたくなくて。",
+      "linking": [
+        {
+          "span": "don't want",
+          "type": "elision",
+          "ipa": "/doʊn wɑnt/",
+          "noteJa": "don't の語尾の /t/ が次の /w/ の前でほとんど聞こえなくなり、「ドント ウォント」ではなく「ドウン ワント」のように聞こえます。"
+        },
+        {
+          "span": "spend too",
+          "type": "elision",
+          "ipa": "/spɛn tu/",
+          "noteJa": "spend の語尾の /d/ が /n/ と次の too の /t/ に挟まれて脱落し、「スペンド トゥー」ではなく「スペン トゥー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "male",
+      "text": "It's fifteen dollars, and you can pay at the front desk when you pick them up.",
+      "chunks": [
+        "It's fifteen dollars,",
+        "and you can pay at the front desk when you pick them up."
+      ],
+      "translationJa": "15 ドルです。お支払いは、受け取りのときに受付でお願いします。",
+      "linking": [
+        {
+          "span": "and you",
+          "type": "palatalization",
+          "ipa": "/əndʒu/",
+          "noteJa": "and の /d/ と you の /j/ が混ざって /dʒ/ になり、「アンド ユー」ではなく「アンジュー」のように聞こえます。"
+        },
+        {
+          "span": "front desk",
+          "type": "elision",
+          "ipa": "/frʌn dɛsk/",
+          "noteJa": "front の語尾の /t/ が /n/ と次の desk の /d/ に挟まれて脱落し、「フロント デスク」ではなく「フロン デスク」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "female",
+      "text": "Sounds good. Could you also fix this old jacket? The left sleeve is torn.",
+      "chunks": [
+        "Sounds good.",
+        "Could you also fix this old jacket?",
+        "The left sleeve is torn."
+      ],
+      "translationJa": "いいですね。この古いジャケットも直してもらえますか? 左の袖が破れているんです。",
+      "linking": [
+        {
+          "span": "old jacket?",
+          "type": "elision",
+          "ipa": "/oʊl ˈdʒækɪt/",
+          "noteJa": "old の語尾の /d/ が、次の jacket の /dʒ/ の前で落ちて、「オールド ジャケット」ではなく「オウル ジャケット」のように聞こえます。"
+        },
+        {
+          "span": "left sleeve",
+          "type": "elision",
+          "ipa": "/lɛf sliːv/",
+          "noteJa": "left の語尾の /t/ が /f/ と次の sleeve の /s/ に挟まれて脱落し、「レフト スリーブ」ではなく「レフ スリーヴ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "male",
+      "text": "Let me see. I can sew it by hand, but it might take a few extra days.",
+      "chunks": [
+        "Let me see.",
+        "I can sew it by hand,",
+        "but it might take a few extra days."
+      ],
+      "translationJa": "見せてください。手縫いで直せますが、数日余分にかかるかもしれません。",
+      "linking": [
+        {
+          "span": "Let me",
+          "type": "reduction",
+          "ipa": "/ˈlɛmi/",
+          "noteJa": "let me の /t/ が落ちて /ˈlɛmi/ に縮まり、「レット ミー」ではなく「レミー」のように聞こえます。"
+        },
+        {
+          "span": "might take",
+          "type": "elision",
+          "ipa": "/maɪ teɪk/",
+          "noteJa": "might の語尾の /t/ が次の take の /t/ と重なって落ち、「マイト テイク」ではなく「マイテイク」のように短く聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "female",
+      "text": "That's fine. I can wait for it. I mostly wear it on weekends anyway.",
+      "chunks": [
+        "That's fine.",
+        "I can wait for it.",
+        "I mostly wear it on weekends anyway."
+      ],
+      "translationJa": "大丈夫です。待てますから。どうせ着るのはほとんど週末なので。",
+      "linking": [
+        {
+          "span": "mostly",
+          "type": "elision",
+          "ipa": "/ˈmoʊsli/",
+          "noteJa": "mostly の途中の /t/ が /s/ と /l/ に挟まれて発音されず、「モーストリー」ではなく「モウスリー」のように聞こえます。"
+        },
+        {
+          "span": "wear it",
+          "type": "linking",
+          "ipa": "/wɛr‿ɪt/",
+          "noteJa": "wear の語尾の /r/ が次の it の母音につながって、「ウェア イット」ではなく「ウェリット」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "speaker": "male",
+      "text": "All right. Just keep this receipt, and we'll call you next Wednesday.",
+      "chunks": [
+        "All right.",
+        "Just keep this receipt,",
+        "and we'll call you next Wednesday."
+      ],
+      "translationJa": "承知しました。この控えをお持ちください。来週の水曜日にご連絡します。",
+      "linking": [
+        {
+          "span": "Just keep",
+          "type": "elision",
+          "ipa": "/dʒʌs kiːp/",
+          "noteJa": "Just の語尾の /t/ が、次の keep の /k/ の前で落ちて、「ジャスト キープ」ではなく「ジャス キープ」のように聞こえます。"
+        },
+        {
+          "span": "next Wednesday.",
+          "type": "elision",
+          "ipa": "/nɛks ˈwɛnzdeɪ/",
+          "noteJa": "next の語尾の /t/ が、次の Wednesday の /w/ の前で落ちて、「ネクスト ウェンズデー」ではなく「ネクス ウェンズデイ」のように聞こえます。"
+        }
+      ]
+    }
+  ]
+}
