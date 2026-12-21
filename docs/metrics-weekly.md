@@ -20,21 +20,23 @@ App Store (ASC) と GA4 の週次の確定値を記録する台帳です。イ�
 | 指標 | 出典 | 取得方法 |
 |---|---|---|
 | 初回 DL (代理) | Sales Report (日次 SUMMARY、ベンダー 85006198) の SKU `mimitore-ios`・Product Type `1` / `1F` の Units | `.github/workflows/metrics.yml` が毎日 `metrics-data` ブランチの `data/metrics/sales-daily.csv` に追記 |
-| サブスク販売数・売上 | 同 Sales Report の SKU `com.takezou.englistening.premium.monthly` / `.annual` (Product Type `IAY` など) | 同上。売上は `proceeds` を `proceeds_currency` ごとに読む (換算しない) |
-| 表示 (ユニーク)・ページ閲覧 (ユニーク)・初回 DL (正本) | App Analytics API の ONGOING リクエスト `147c8782…` の «App Store Discovery and Engagement Standard» / «App Downloads Standard» | 同 workflow が `metrics-data` の `app_store_discovery_and_engagement_standard.csv` / `app_downloads_standard.csv` に追記 |
+| サブスク販売数・売上 | 同 Sales Report の SKU `com.takezou.englistening.premium.monthly` / `.annual` (Product Type `IAY` など) | 同上。`proceeds` は 1 unit あたりの金額なので、行の売上は `units × proceeds` を `proceeds_currency` ごとに合算する (換算しない) |
+| 表示・ページ閲覧 (日次ユニークの合計)・初回 DL (正本) | App Analytics API の ONGOING リクエスト `147c8782…` の «App Store Discovery and Engagement Standard» / «App Downloads Standard» | 同 workflow が `metrics-data` の `app_store_discovery_and_engagement_standard.csv` / `app_downloads_standard.csv` に追記 |
 | 過去分の表示・ページ閲覧・初回 DL (正本) | App Analytics API の ONE_TIME_SNAPSHOT リクエスト `62f311bc…` | 手動で取得して台帳に転記 (下の «未取得項目») |
 | レッスン開始・完了などのアプリ内イベント | GA4 プロパティ 565384874 (33eigo) | **未接続** (下の «未取得項目») |
 
 `metrics-data` ブランチは main にマージしないデータ専用ブランチです。読むときは
 `git fetch origin metrics-data && git show FETCH_HEAD:data/metrics/sales-daily.csv` のようにします。
 
-ユニーク数は内訳行 (ソース × ページ種別 × 端末 × 地域 × 日) の `Unique Counts` を合計した値です。
-同じ端末が複数の行に現れると重複して数えるため、ASC 分析の画面の週次ユニーク値より大きくなり得ます。
-週どうしの比較は同じ数え方の値どうしで行います。
+表示とページ閲覧の列は **週次ユニーク数ではありません**。API のレポートには週単位で重複を除いた値が無いため、
+内訳行 (ソース × ページ種別 × 端末 × 地域 × 日) の `Unique Counts` を週の 7 日分合計した値
+(«日次ユニークの合計») を記録します。同じ端末が複数の日・行に現れると重複して数えるので、
+ASC 分析の画面の週次ユニーク値より大きくなり得ます。週どうしの比較はこの数え方の値どうしで行い、
+画面の週次ユニーク値とは混ぜません。
 
 ## 3. 週次表 (App Store)
 
-| 週 (PT) | 表示 (ユニーク) | ページ閲覧 (ユニーク) | 初回 DL (正本) | 初回 DL (代理) | アップデート | サブスク販売 | 備考 |
+| 週 (PT) | 表示 (日次ユニークの合計) | ページ閲覧 (日次ユニークの合計) | 初回 DL (正本) | 初回 DL (代理) | アップデート | サブスク販売 | 備考 |
 |---|---|---|---|---|---|---|---|
 | 2026-11-30〜12-06 | 未取得 | 未取得 | 未取得 | 5 | 10 | 0 | 参考 (前々週)。Sales Report は 7 日分とも配信済み |
 | 2026-12-07〜12-13 | 未取得 | 未取得 | 未取得 | 6 | 19 | 0 | 7 日分とも配信済み。日別の初回 DL (代理): 12-08: 3 / 12-09: 1 / 12-11: 1 / 12-13: 1、他の日は 0 |
@@ -53,7 +55,12 @@ App Store (ASC) と GA4 の週次の確定値を記録する台帳です。イ�
 | 2026-12-07〜12-13 | 未取得 | 未取得 | 未取得 | 未取得 | GA4 の読み取り権限が無い (下の «未取得項目» 1) |
 | 2026-12-14〜12-20 | 未取得 | 未取得 | 未取得 | 未取得 | 同上 |
 
-GA4 の日付はプロパティのタイムゾーン基準です (PT とは限らない)。値を入れるときはタイムゾーンを確認して備考に書きます。
+GA4 の日付はプロパティのタイムゾーン基準で、Data API の日付範囲もそのタイムゾーンで切られます。
+**この表の週は «プロパティのタイムゾーンでの月〜日»** で、PT の週とは境界がずれます
+(プロパティが JST なら 17 時間ずれる)。そのため App Store の表と同じ行の値を割り算して率を出しません
+(例: 初回 DL に対するレッスン開始率)。率を出すときは GA4 の中の値どうし
+(`first_open` に対する `lesson_started` など) で出します。値を入れるときはプロパティのタイムゾーンを
+確認して表の上に書きます。
 
 ## 5. 未取得項目と、取得できるようになる条件
 

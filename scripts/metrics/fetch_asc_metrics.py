@@ -831,7 +831,9 @@ def main() -> None:
         # よう key_b64 を空にして key_file へ差し替える — CodeRabbit レビュー指摘
         # 2026-11-19: 2 回生成すると片方が tmp に残る)。--key-file が明示された
         # 場合は呼び出し主の所有物なので消さない
-        if args.key_b64 and not args.key_file:
+        # 移植時の修正: --key-b64 と --key-file が両方ある場合も、_key_file は base64 を優先して
+        # 一時鍵を作る。ここで作らないと finally がそのパスを知らず、秘密鍵が tmp に残る
+        if args.key_b64:
             tmp_key = _key_file(args)
             args.key_file = tmp_key
             args.key_b64 = ""
