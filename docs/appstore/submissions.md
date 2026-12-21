@@ -2,6 +2,37 @@
 
 ミミトレ (App ID 6837503600) の審査提出記録。run ID・時刻・ゲート結果を残す。
 
+## v1.46 (build 58) — 2026-12-21 (希少音変化レッスン拡充・第 22 波 #104 reduction 補強 + intrusion 補強 + v1.45 承認記録)
+
+- セッション開始: 2026-12-21 15:34 JST。v1.45 (build 57) の公開検知 (iTunes Lookup jp = 1.45 @ `2026-12-21T06:19:40Z` = `2026-12-21 15:19:40 JST`、監督側 15:29 JST 定期チェック) により自動開始 (オーナー決定 2026-12-07 / 2026-12-14)。提出期限 18:34 JST。release-prep #236。提出経路・時刻・ゲート結果は申請記録 PR で追記する。開始時の Mac mini 負荷は load averages 2.86 / 3.23 / 3.65 (上位は Virtualization VM 145.3%・Xcode 同梱 Python 98.7% / 97.0% で、他作業によるものと判断して止めていない)。アライメント 2 本並列の直後に load average が 68 まで上がった (Spotlight の mds と他作業の Python が重なった) ため、以降の重い処理は直列にした。
+- 内容テーマ: **希少音変化レッスン拡充・第 22 波 (#104) — 第 12〜21 波棚卸し後の最薄タイプ reduction (縮約) と intrusion (侵入) の補強** および **v1.45 (build 57) の承認記録転記**。
+  - 根拠 (本版前の全 93 レッスン / 1,076 文 / 注釈 1,653 件の実物棚卸し・15:40 JST、`origin/main` = `69c1ef2`): linking 369 (87 本) / weak-form 201 (51 本) / palatalization 186 (37 本) / flapping 185 (67 本) / elision 179 (55 本) / assimilation 179 (24 本) / **intrusion 178 (30 本・焦点特化 13 本)** / **reduction 176 (41 本・焦点特化 14 本)**。最薄は reduction、次点は intrusion で、v1.45 台帳の見込み (「本版後の最薄は reduction 176 / intrusion 178」) と一致した。
+  - 新規レッスン 4 本を既存パイプライン (Google Cloud TTS Neural2 / `configHash = 1b1725b9a69efe25` 不変) で生成し、iPhone 登録表 (`src/features/lesson/registry.ts`) と Apple Watch 同梱資産 (`targets/watch/Lessons/` 194 ファイル、`targets/watch/LocalPlayback.swift` の `orderedIds`) を全 97 本へ更新した。台本はセッション内で執筆した。omp は既定モデルの資格情報がなく (`ZAI_API_KEY` 未設定。15:35 JST に `omp -p` で確認し、`models.yml` かプロバイダのキーを求めるエラーで停止)、指示の例外規定に従い DSH 本体で実施した。検証には `generate_scripts.py` の `validate_script` (focus `{type, minCount}` を含む) と、注釈 span が句読点・引用符込みの空白区切りトークン列に一意に一致し、同じ行の span どうしが重ならないかの確認を使った。生成物でも新規 4 本の 84 注釈すべてが単語列と完全一致する (アプリの `wordLinkMap` で表示される) ことを確認した。TTS 前に独立レビュー (Claude サブエージェント) を実施し、要修正 3 件 (靴店 L4 `to a` は自然な発話では to が弱形 /tə/ になり /w/ が挟まらないため intrusion 注釈を削除、雪 L11 `cocoa, and` はカンマとチャンク境界で間が入り /w/ が聞こえないためカンマを外す、雪 L10 `so excited` の IPA を弾音からカナに合わせた /t/ に) と推奨 7 件 (ケーキ L3 `cake book` → `cake catalog`、ケーキ L10 の注文を `Can you give me …?` に、シュノーケル L11 を慣用句と紛れない `By the end of the day` に、靴店の長音記号を /du/ /si/ に統一、雪 L2・L3 の「真冬に引っ越したのに翌日初めて雪を見た」矛盾を `We got there late at night.` と窓の外を見る描写で解消、雪 L9 の因果を `make snowballs` に、雪 L8 の訳「みかん」→「オレンジ」) を反映した。靴店 L6 `How about the price?` と L8→L9 の応答 (Yes を明言しない) は許容範囲として据え置いた。
+    - `ordering-a-birthday-cake` (会話・初級・誕生日ケーキを注文する): 縮約 13 件 (注釈計 20)
+    - `my-first-snorkeling-trip` (モノローグ・中級・初めてのシュノーケリング): 縮約 13 件 (注釈計 22)
+    - `at-the-shoe-repair-shop` (会話・中級・靴の修理店でブーツを直してもらう): 侵入 13 件 (注釈計 18)
+    - `my-first-snow-day` (モノローグ・初級・初めての雪の日): 侵入 12 件 (注釈計 24)
+  - 音変化タイプ別の母数 (前後・全レッスン 93 → 97 本 / 1,076 → 1,123 文 / 注釈 1,653 → 1,737 件):
+    - `reduction` (縮約): **41 → 44 レッスン** / **176 → 203 注釈** (+27)。焦点特化レッスンは **14 → 16 本**。
+    - `intrusion` (侵入): **30 → 33 レッスン** / **178 → 204 注釈** (+26)。焦点特化レッスンは **13 → 15 本**。
+    - 参考: linking 369 → 390 件、flapping 185 → 190 件、elision 179 → 183 件、palatalization 186 → 187 件、assimilation 179 件・weak-form 201 件 (変化なし)。会話 55 → 57 本 / モノローグ 38 → 40 本、初級 48 → 50 本 / 中級 45 → 47 本。本版後の最薄は assimilation 179 / elision 183。
+  - TTS 使用量 (`tools/content/usage/monthly-2026-12.json`): 2026-12 累計 **88,308 → 91,704 文字 / 1,208 → 1,255 リクエスト** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 10.19%)。内訳は新規 4 本の初回生成 3,396 文字だけで、一貫性ゲートは 4 本とも初回で GATE PASS した (再生成なし)。
+  - 検証: `check_voice_consistency.py` 4 本とも GATE PASS、`audit_word_timings.py` は新規 4 本 0 件 (TOTAL 10 件は main に以前からある分と同じ)、Watch 同期 194 ファイル (= 97 × 2)、`npm run typecheck` / `npm run lint` / `npm run test` (91 件) PASS。
+  - アプリバージョンを `src/config/appConfig.json` で `1.45 → 1.46` に更新。説明文・プロモーションテキスト・レビューノートの収録数を 97 本 / 1,737 か所 (会話 57・モノローグ 40・初級 50・中級 47) に更新した (効果の断言・競合への言及は追加していない。レビューノートは 1.36〜1.45 の記述を統合し 3,832 文字)。What's New (ja) を追加。価格・課金・法務申告・アプリ本体コードの変更は無し。advanced レベルは導入していない。
+
+### 前版 v1.45 (build 57) の承認・公開 (2026-12-21 15:19 JST 公開 / 15:29 JST 監督側公開確認・15:37 JST v1.46 セッション記録)
+
+v1.45 の申請記録 PR #233 が open のまま v1.45 節を変更しているため、衝突を避けて本節に置いた。
+
+| 項目 | 値 | 取得元・時刻 |
+|---|---|---|
+| 公開日時 | **2026-12-21T06:19:40Z (= 2026-12-21 15:19:40 JST)** / version 1.45 | iTunes Lookup (`id=6837503600&country=jp`、キャッシュバスター付き、`currentVersionReleaseDate`)。監督側の 15:29 JST 定期チェックで実物確認、v1.46 セッションが 15:37 JST に再確認 (jp = 1.45) |
+| reviewSubmission | `3f7bf431-38c9-4779-a9a0-7232b5cc2292` (IOS)、submittedDate `2026-12-20T17:01:48.52Z` (= `2026-12-21 02:01:48 JST`)、state = **COMPLETE**、item 1 件 = **APPROVED** | ASC API (`apps/6837503600/reviewSubmissions` + `/reviewSubmissions/{id}/items`) / 2026-12-21 15:37 JST |
+| ASC 版状態 | **v1.45 = READY_FOR_SALE** (version `b411080f-5eee-451a-9efa-044f3fce73f3`、createdDate `2026-12-20T09:01:15-08:00` = `2026-12-21 02:01:15 JST`、`releaseType = AFTER_APPROVAL`) / `appStoreState = READY_FOR_SALE` / `appVersionState = READY_FOR_DISTRIBUTION` | ASC API (`apps/6837503600/appStoreVersions?include=build`) / 2026-12-21 15:37 JST |
+| build | **57** (id `7faa2fdf-5510-4d6f-b1c6-b8b976dd6b6a`、`processingState = VALID`、`usesNonExemptEncryption = false`、uploadedDate `2026-12-20T08:58:20-08:00` = `2026-12-21 01:58:20 JST`)。版に割当たる build を `include=build` で確認。ASC の最大 build = 57 → 次は **build 58** | ASC API (`builds?filter[app]=6837503600&sort=-uploadedDate`・`appStoreVersions?…&include=build`) / 2026-12-21 15:37 JST |
+| 申請記録 PR | **PR #233 は open のまま未マージ** (`docs(appstore): v1.45 (build 57) 申請記録を追記`)。v1.45 の提出経路・提出前ゲートの記録は #233 側にある。v1.46 の実施指示でマージ対象として明示されていないため、本セッションでは #233 をマージしていない | `gh pr list --state open` / 2026-12-21 15:37 JST |
+| 所要 | 提出 `2026-12-21 02:01:48 JST` (`submittedDate`) → 公開 `2026-12-21 15:19:40 JST` = **約 13 時間 18 分** (前版 v1.44 は約 18 時間 44 分) | `submittedDate` (ASC API) と公開日時 (Lookup) から算出 |
+
 ## v1.45 (build 57) — 2026-12-21 (希少音変化レッスン拡充・第 21 波 #104 weak-form 補強 + palatalization 補強 + v1.44 承認記録)
 
 - セッション開始: 2026-12-21 01:15 JST。v1.44 (build 56) の公開検知 (iTunes Lookup jp = 1.44 @ `2026-12-20T15:55:12Z` = `2026-12-21 00:55:12 JST`、監督側 01:09 JST 定期チェック) により自動開始 (オーナー決定 2026-12-07 / 2026-12-14)。提出期限 04:15 JST。release-prep #231。提出経路・時刻・ゲート結果は申請記録 PR で追記する。開始時の Mac mini 負荷は load averages 4.90 / 5.37 / 5.29 (上位は Xcode 同梱 Python 97.2%・シミュレータの facetimemessagestored 41.7% / managedappdistributiond 41.3%・mlhostd 41.2%・WindowServer 37.9% で、他作業によるものと判断して止めていない)。

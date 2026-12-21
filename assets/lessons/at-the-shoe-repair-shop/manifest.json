@@ -1,0 +1,118 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "at-the-shoe-repair-shop",
+ "lines": {
+  "L01_male.wav": {
+   "index": 1,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Hello. Are these the boots you told me about on the phone yesterday?",
+   "chars": 68,
+   "durationSec": 3.829,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_female.wav": {
+   "index": 2,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Yes. The heel on the left one is broken, so I can't walk in them anymore.",
+   "chars": 73,
+   "durationSec": 5.269,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_male.wav": {
+   "index": 3,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Let me see it. The inside is still fine, but the heel is coming off.",
+   "chars": 68,
+   "durationSec": 4.395,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_female.wav": {
+   "index": 4,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Can you fix it soon? I want to wear them to a party on Friday evening.",
+   "chars": 70,
+   "durationSec": 4.459,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_male.wav": {
+   "index": 5,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "I can do it by Thursday. I'll also polish the other boot, so they look the same.",
+   "chars": 80,
+   "durationSec": 5.097,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_female.wav": {
+   "index": 6,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "That's perfect. How about the price? Do I pay you now or later?",
+   "chars": 63,
+   "durationSec": 4.309,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_male.wav": {
+   "index": 7,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "It's twenty dollars for both, and you can pay me when you pick them up.",
+   "chars": 71,
+   "durationSec": 3.78,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_female.wav": {
+   "index": 8,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Great. My office is close, so I can come by after work. Are you open until seven?",
+   "chars": 81,
+   "durationSec": 6.268,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_male.wav": {
+   "index": 9,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "We stay open late on Thursdays. Just show me this ticket when you come in.",
+   "chars": 74,
+   "durationSec": 4.386,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_female.wav": {
+   "index": 10,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Thank you so much. I'll be able to wear them again on Friday night.",
+   "chars": 67,
+   "durationSec": 4.144,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_male.wav": {
+   "index": 11,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "You're welcome. I'll see you on Thursday, and I hope you enjoy the party.",
+   "chars": 73,
+   "durationSec": 4.281,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 788,
+  "lessonRequests": 11,
+  "monthChars": 90883,
+  "monthRequests": 1242,
+  "monthlyStopChars": 900000
+ }
+}

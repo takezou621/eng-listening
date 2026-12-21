@@ -1,0 +1,1251 @@
+{
+ "id": "at-the-shoe-repair-shop",
+ "title": "At the Shoe Repair Shop",
+ "titleJa": "靴の修理店でブーツを直してもらう",
+ "type": "conversation",
+ "level": "intermediate",
+ "category": "shoe-repair",
+ "audio": "audio.m4a",
+ "durationSec": 55.215,
+ "speakerNames": {
+  "female": "Rina",
+  "male": "Dan"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-21T06:44:49Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "male",
+   "startSec": 0.0,
+   "endSec": 3.829,
+   "text": "Hello. Are these the boots you told me about on the phone yesterday?",
+   "translationJa": "こんにちは。こちらが昨日お電話でおっしゃっていたブーツですか?",
+   "chunks": [
+    {
+     "text": "Hello.",
+     "startSec": 0.0,
+     "endSec": 0.28
+    },
+    {
+     "text": "Are these the boots you told me about on the phone yesterday?",
+     "startSec": 0.66,
+     "endSec": 2.92
+    }
+   ],
+   "words": [
+    {
+     "text": "Hello.",
+     "startSec": 0.0,
+     "endSec": 0.28
+    },
+    {
+     "text": "Are",
+     "startSec": 0.66,
+     "endSec": 0.78
+    },
+    {
+     "text": "these",
+     "startSec": 0.78,
+     "endSec": 0.94
+    },
+    {
+     "text": "the",
+     "startSec": 0.94,
+     "endSec": 1.1
+    },
+    {
+     "text": "boots",
+     "startSec": 1.1,
+     "endSec": 1.28
+    },
+    {
+     "text": "you",
+     "startSec": 1.28,
+     "endSec": 1.5
+    },
+    {
+     "text": "told",
+     "startSec": 1.5,
+     "endSec": 1.64
+    },
+    {
+     "text": "me",
+     "startSec": 1.64,
+     "endSec": 1.86
+    },
+    {
+     "text": "about",
+     "startSec": 1.86,
+     "endSec": 2.06
+    },
+    {
+     "text": "on",
+     "startSec": 2.06,
+     "endSec": 2.2
+    },
+    {
+     "text": "the",
+     "startSec": 2.2,
+     "endSec": 2.3
+    },
+    {
+     "text": "phone",
+     "startSec": 2.3,
+     "endSec": 2.46
+    },
+    {
+     "text": "yesterday?",
+     "startSec": 2.46,
+     "endSec": 2.92
+    }
+   ],
+   "linking": [
+    {
+     "span": "me about",
+     "type": "intrusion",
+     "ipa": "/mi‿j‿əˈbaʊt/",
+     "noteJa": "me の母音 /i/ の後ろに /j/ が挟まって about につながり、「ミー アバウト」ではなく「ミーヤバウト」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "female",
+   "startSec": 4.329,
+   "endSec": 9.598,
+   "text": "Yes. The heel on the left one is broken, so I can't walk in them anymore.",
+   "translationJa": "はい。左のかかとが壊れていて、もう履いて歩けないんです。",
+   "chunks": [
+    {
+     "text": "Yes.",
+     "startSec": 4.329,
+     "endSec": 4.609
+    },
+    {
+     "text": "The heel on the left one is broken,",
+     "startSec": 5.069,
+     "endSec": 6.689
+    },
+    {
+     "text": "so I can't walk in them anymore.",
+     "startSec": 7.089,
+     "endSec": 8.629
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes.",
+     "startSec": 4.329,
+     "endSec": 4.609
+    },
+    {
+     "text": "The",
+     "startSec": 5.069,
+     "endSec": 5.209
+    },
+    {
+     "text": "heel",
+     "startSec": 5.209,
+     "endSec": 5.429
+    },
+    {
+     "text": "on",
+     "startSec": 5.429,
+     "endSec": 5.649
+    },
+    {
+     "text": "the",
+     "startSec": 5.649,
+     "endSec": 5.749
+    },
+    {
+     "text": "left",
+     "startSec": 5.749,
+     "endSec": 5.929
+    },
+    {
+     "text": "one",
+     "startSec": 5.929,
+     "endSec": 6.209
+    },
+    {
+     "text": "is",
+     "startSec": 6.209,
+     "endSec": 6.369
+    },
+    {
+     "text": "broken,",
+     "startSec": 6.369,
+     "endSec": 6.689
+    },
+    {
+     "text": "so",
+     "startSec": 7.089,
+     "endSec": 7.309
+    },
+    {
+     "text": "I",
+     "startSec": 7.309,
+     "endSec": 7.429
+    },
+    {
+     "text": "can't",
+     "startSec": 7.429,
+     "endSec": 7.769
+    },
+    {
+     "text": "walk",
+     "startSec": 7.769,
+     "endSec": 7.909
+    },
+    {
+     "text": "in",
+     "startSec": 7.909,
+     "endSec": 8.169
+    },
+    {
+     "text": "them",
+     "startSec": 8.169,
+     "endSec": 8.309
+    },
+    {
+     "text": "anymore.",
+     "startSec": 8.309,
+     "endSec": 8.629
+    }
+   ],
+   "linking": [
+    {
+     "span": "so I",
+     "type": "intrusion",
+     "ipa": "/soʊ‿w‿aɪ/",
+     "noteJa": "so の母音 /oʊ/ の後ろに /w/ が挟まって I につながり、「ソー アイ」ではなく「ソウワイ」のように聞こえます。"
+    },
+    {
+     "span": "walk in",
+     "type": "linking",
+     "ipa": "/wɔk‿ɪn/",
+     "noteJa": "walk の語尾の /k/ が次の in の母音につながって、「ウォーク イン」ではなく「ウォーキン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "startSec": 10.098,
+   "endSec": 14.492,
+   "text": "Let me see it. The inside is still fine, but the heel is coming off.",
+   "translationJa": "拝見しますね。中はまだ大丈夫ですが、かかとが取れかけています。",
+   "chunks": [
+    {
+     "text": "Let me see it.",
+     "startSec": 10.098,
+     "endSec": 10.738
+    },
+    {
+     "text": "The inside is still fine,",
+     "startSec": 10.738,
+     "endSec": 12.298
+    },
+    {
+     "text": "but the heel is coming off.",
+     "startSec": 12.518,
+     "endSec": 13.618
+    }
+   ],
+   "words": [
+    {
+     "text": "Let",
+     "startSec": 10.098,
+     "endSec": 10.198
+    },
+    {
+     "text": "me",
+     "startSec": 10.198,
+     "endSec": 10.318
+    },
+    {
+     "text": "see",
+     "startSec": 10.318,
+     "endSec": 10.538
+    },
+    {
+     "text": "it.",
+     "startSec": 10.538,
+     "endSec": 10.738
+    },
+    {
+     "text": "The",
+     "startSec": 10.738,
+     "endSec": 11.058
+    },
+    {
+     "text": "inside",
+     "startSec": 11.058,
+     "endSec": 11.318
+    },
+    {
+     "text": "is",
+     "startSec": 11.318,
+     "endSec": 11.618
+    },
+    {
+     "text": "still",
+     "startSec": 11.618,
+     "endSec": 11.858
+    },
+    {
+     "text": "fine,",
+     "startSec": 11.858,
+     "endSec": 12.298
+    },
+    {
+     "text": "but",
+     "startSec": 12.518,
+     "endSec": 12.618
+    },
+    {
+     "text": "the",
+     "startSec": 12.618,
+     "endSec": 12.718
+    },
+    {
+     "text": "heel",
+     "startSec": 12.718,
+     "endSec": 12.918
+    },
+    {
+     "text": "is",
+     "startSec": 12.918,
+     "endSec": 13.098
+    },
+    {
+     "text": "coming",
+     "startSec": 13.098,
+     "endSec": 13.298
+    },
+    {
+     "text": "off.",
+     "startSec": 13.298,
+     "endSec": 13.618
+    }
+   ],
+   "linking": [
+    {
+     "span": "see it.",
+     "type": "intrusion",
+     "ipa": "/si‿j‿ɪt/",
+     "noteJa": "see の母音 /i/ の後ろに /j/ が挟まって it につながり、「シー イット」ではなく「シーィット」のように聞こえます。"
+    },
+    {
+     "span": "The inside",
+     "type": "intrusion",
+     "ipa": "/ði‿j‿ɪnˈsaɪd/",
+     "noteJa": "母音の前の the は /ði/ になり、その後ろに /j/ が挟まって inside につながるため、「ザ インサイド」ではなく「ディインサイド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "startSec": 14.992,
+   "endSec": 19.451,
+   "text": "Can you fix it soon? I want to wear them to a party on Friday evening.",
+   "translationJa": "すぐに直せますか? 金曜の夜のパーティーに履いていきたいんです。",
+   "chunks": [
+    {
+     "text": "Can you fix it soon?",
+     "startSec": 14.992,
+     "endSec": 16.012
+    },
+    {
+     "text": "I want to wear them to a party on Friday evening.",
+     "startSec": 16.532,
+     "endSec": 18.832
+    }
+   ],
+   "words": [
+    {
+     "text": "Can",
+     "startSec": 14.992,
+     "endSec": 15.152
+    },
+    {
+     "text": "you",
+     "startSec": 15.152,
+     "endSec": 15.272
+    },
+    {
+     "text": "fix",
+     "startSec": 15.272,
+     "endSec": 15.512
+    },
+    {
+     "text": "it",
+     "startSec": 15.512,
+     "endSec": 15.712
+    },
+    {
+     "text": "soon?",
+     "startSec": 15.712,
+     "endSec": 16.012
+    },
+    {
+     "text": "I",
+     "startSec": 16.532,
+     "endSec": 16.652
+    },
+    {
+     "text": "want",
+     "startSec": 16.652,
+     "endSec": 16.812
+    },
+    {
+     "text": "to",
+     "startSec": 16.812,
+     "endSec": 16.992
+    },
+    {
+     "text": "wear",
+     "startSec": 16.992,
+     "endSec": 17.132
+    },
+    {
+     "text": "them",
+     "startSec": 17.132,
+     "endSec": 17.332
+    },
+    {
+     "text": "to",
+     "startSec": 17.332,
+     "endSec": 17.472
+    },
+    {
+     "text": "a",
+     "startSec": 17.472,
+     "endSec": 17.572
+    },
+    {
+     "text": "party",
+     "startSec": 17.572,
+     "endSec": 17.812
+    },
+    {
+     "text": "on",
+     "startSec": 17.812,
+     "endSec": 18.072
+    },
+    {
+     "text": "Friday",
+     "startSec": 18.072,
+     "endSec": 18.352
+    },
+    {
+     "text": "evening.",
+     "startSec": 18.352,
+     "endSec": 18.832
+    }
+   ],
+   "linking": [
+    {
+     "span": "Friday evening.",
+     "type": "intrusion",
+     "ipa": "/ˈfraɪdeɪ‿j‿ˈiːvnɪŋ/",
+     "noteJa": "Friday の母音 /eɪ/ の後ろに /j/ が挟まって evening につながり、「フライデー イブニング」ではなく「フライデイイーヴニング」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "startSec": 19.951,
+   "endSec": 25.048,
+   "text": "I can do it by Thursday. I'll also polish the other boot, so they look the same.",
+   "translationJa": "木曜日までにできますよ。見た目がそろうように、もう片方も磨いておきます。",
+   "chunks": [
+    {
+     "text": "I can do it by Thursday.",
+     "startSec": 19.951,
+     "endSec": 20.931
+    },
+    {
+     "text": "I'll also polish the other boot,",
+     "startSec": 21.691,
+     "endSec": 23.151
+    },
+    {
+     "text": "so they look the same.",
+     "startSec": 23.151,
+     "endSec": 24.171
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 19.951,
+     "endSec": 20.011
+    },
+    {
+     "text": "can",
+     "startSec": 20.011,
+     "endSec": 20.151
+    },
+    {
+     "text": "do",
+     "startSec": 20.151,
+     "endSec": 20.311
+    },
+    {
+     "text": "it",
+     "startSec": 20.311,
+     "endSec": 20.451
+    },
+    {
+     "text": "by",
+     "startSec": 20.451,
+     "endSec": 20.591
+    },
+    {
+     "text": "Thursday.",
+     "startSec": 20.591,
+     "endSec": 20.931
+    },
+    {
+     "text": "I'll",
+     "startSec": 21.691,
+     "endSec": 21.851
+    },
+    {
+     "text": "also",
+     "startSec": 21.851,
+     "endSec": 22.111
+    },
+    {
+     "text": "polish",
+     "startSec": 22.111,
+     "endSec": 22.491
+    },
+    {
+     "text": "the",
+     "startSec": 22.491,
+     "endSec": 22.711
+    },
+    {
+     "text": "other",
+     "startSec": 22.711,
+     "endSec": 22.871
+    },
+    {
+     "text": "boot,",
+     "startSec": 22.871,
+     "endSec": 23.151
+    },
+    {
+     "text": "so",
+     "startSec": 23.151,
+     "endSec": 23.491
+    },
+    {
+     "text": "they",
+     "startSec": 23.491,
+     "endSec": 23.611
+    },
+    {
+     "text": "look",
+     "startSec": 23.611,
+     "endSec": 23.731
+    },
+    {
+     "text": "the",
+     "startSec": 23.731,
+     "endSec": 23.891
+    },
+    {
+     "text": "same.",
+     "startSec": 23.891,
+     "endSec": 24.171
+    }
+   ],
+   "linking": [
+    {
+     "span": "do it",
+     "type": "intrusion",
+     "ipa": "/du‿w‿ɪt/",
+     "noteJa": "do の母音 /u/ の後ろに /w/ が挟まって it につながり、「ドゥー イット」ではなく「ドゥーウィット」のように聞こえます。"
+    },
+    {
+     "span": "the other",
+     "type": "intrusion",
+     "ipa": "/ði‿j‿ˈʌðər/",
+     "noteJa": "母音の前の the は /ði/ になり、その後ろに /j/ が挟まって other につながるため、「ザ アザー」ではなく「ディアザー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "startSec": 25.548,
+   "endSec": 29.856,
+   "text": "That's perfect. How about the price? Do I pay you now or later?",
+   "translationJa": "完璧です。お値段はどうなりますか? 今お支払いしますか、それともあとで?",
+   "chunks": [
+    {
+     "text": "That's perfect.",
+     "startSec": 25.548,
+     "endSec": 26.188
+    },
+    {
+     "text": "How about the price?",
+     "startSec": 26.188,
+     "endSec": 27.528
+    },
+    {
+     "text": "Do I pay you now or later?",
+     "startSec": 27.528,
+     "endSec": 29.288
+    }
+   ],
+   "words": [
+    {
+     "text": "That's",
+     "startSec": 25.548,
+     "endSec": 25.868
+    },
+    {
+     "text": "perfect.",
+     "startSec": 25.868,
+     "endSec": 26.188
+    },
+    {
+     "text": "How",
+     "startSec": 26.188,
+     "endSec": 26.908
+    },
+    {
+     "text": "about",
+     "startSec": 26.908,
+     "endSec": 27.108
+    },
+    {
+     "text": "the",
+     "startSec": 27.108,
+     "endSec": 27.308
+    },
+    {
+     "text": "price?",
+     "startSec": 27.308,
+     "endSec": 27.528
+    },
+    {
+     "text": "Do",
+     "startSec": 27.528,
+     "endSec": 28.208
+    },
+    {
+     "text": "I",
+     "startSec": 28.208,
+     "endSec": 28.328
+    },
+    {
+     "text": "pay",
+     "startSec": 28.328,
+     "endSec": 28.508
+    },
+    {
+     "text": "you",
+     "startSec": 28.508,
+     "endSec": 28.688
+    },
+    {
+     "text": "now",
+     "startSec": 28.688,
+     "endSec": 28.868
+    },
+    {
+     "text": "or",
+     "startSec": 28.868,
+     "endSec": 28.988
+    },
+    {
+     "text": "later?",
+     "startSec": 28.988,
+     "endSec": 29.288
+    }
+   ],
+   "linking": [
+    {
+     "span": "How about",
+     "type": "intrusion",
+     "ipa": "/haʊ‿w‿əˈbaʊt/",
+     "noteJa": "How の母音 /aʊ/ の後ろに /w/ が挟まって about につながり、「ハウ アバウト」ではなく「ハウワバウト」のように聞こえます。"
+    },
+    {
+     "span": "Do I",
+     "type": "intrusion",
+     "ipa": "/du‿w‿aɪ/",
+     "noteJa": "Do の母音 /u/ の後ろに /w/ が挟まって I につながり、「ドゥー アイ」ではなく「ドゥーワイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "startSec": 30.356,
+   "endSec": 34.136,
+   "text": "It's twenty dollars for both, and you can pay me when you pick them up.",
+   "translationJa": "両方で 20 ドルです。お支払いは受け取りのときで大丈夫ですよ。",
+   "chunks": [
+    {
+     "text": "It's twenty dollars for both,",
+     "startSec": 30.356,
+     "endSec": 31.636
+    },
+    {
+     "text": "and you can pay me when you pick them up.",
+     "startSec": 31.896,
+     "endSec": 33.336
+    }
+   ],
+   "words": [
+    {
+     "text": "It's",
+     "startSec": 30.356,
+     "endSec": 30.536
+    },
+    {
+     "text": "twenty",
+     "startSec": 30.536,
+     "endSec": 30.684
+    },
+    {
+     "text": "dollars",
+     "startSec": 30.684,
+     "endSec": 30.856
+    },
+    {
+     "text": "for",
+     "startSec": 30.856,
+     "endSec": 31.356
+    },
+    {
+     "text": "both,",
+     "startSec": 31.356,
+     "endSec": 31.636
+    },
+    {
+     "text": "and",
+     "startSec": 31.896,
+     "endSec": 31.996
+    },
+    {
+     "text": "you",
+     "startSec": 31.996,
+     "endSec": 32.096
+    },
+    {
+     "text": "can",
+     "startSec": 32.096,
+     "endSec": 32.196
+    },
+    {
+     "text": "pay",
+     "startSec": 32.196,
+     "endSec": 32.416
+    },
+    {
+     "text": "me",
+     "startSec": 32.416,
+     "endSec": 32.536
+    },
+    {
+     "text": "when",
+     "startSec": 32.536,
+     "endSec": 32.676
+    },
+    {
+     "text": "you",
+     "startSec": 32.676,
+     "endSec": 32.776
+    },
+    {
+     "text": "pick",
+     "startSec": 32.776,
+     "endSec": 32.916
+    },
+    {
+     "text": "them",
+     "startSec": 32.916,
+     "endSec": 33.096
+    },
+    {
+     "text": "up.",
+     "startSec": 33.096,
+     "endSec": 33.336
+    }
+   ],
+   "linking": [
+    {
+     "span": "them up.",
+     "type": "linking",
+     "ipa": "/ðəm‿ʌp/",
+     "noteJa": "them の語尾の /m/ が次の up の母音につながって、「ゼム アップ」ではなく「ゼマップ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "startSec": 34.636,
+   "endSec": 40.904,
+   "text": "Great. My office is close, so I can come by after work. Are you open until seven?",
+   "translationJa": "よかった。職場が近いので、仕事のあとに寄れます。7 時まで開いていますか?",
+   "chunks": [
+    {
+     "text": "Great.",
+     "startSec": 34.636,
+     "endSec": 34.896
+    },
+    {
+     "text": "My office is close, so I can come by after work.",
+     "startSec": 35.296,
+     "endSec": 38.256
+    },
+    {
+     "text": "Are you open until seven?",
+     "startSec": 39.056,
+     "endSec": 40.376
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 34.636,
+     "endSec": 34.896
+    },
+    {
+     "text": "My",
+     "startSec": 35.296,
+     "endSec": 35.536
+    },
+    {
+     "text": "office",
+     "startSec": 35.536,
+     "endSec": 35.836
+    },
+    {
+     "text": "is",
+     "startSec": 35.836,
+     "endSec": 36.056
+    },
+    {
+     "text": "close,",
+     "startSec": 36.056,
+     "endSec": 36.396
+    },
+    {
+     "text": "so",
+     "startSec": 36.776,
+     "endSec": 36.996
+    },
+    {
+     "text": "I",
+     "startSec": 36.996,
+     "endSec": 37.116
+    },
+    {
+     "text": "can",
+     "startSec": 37.116,
+     "endSec": 37.256
+    },
+    {
+     "text": "come",
+     "startSec": 37.256,
+     "endSec": 37.456
+    },
+    {
+     "text": "by",
+     "startSec": 37.456,
+     "endSec": 37.656
+    },
+    {
+     "text": "after",
+     "startSec": 37.656,
+     "endSec": 37.976
+    },
+    {
+     "text": "work.",
+     "startSec": 37.976,
+     "endSec": 38.256
+    },
+    {
+     "text": "Are",
+     "startSec": 39.056,
+     "endSec": 39.216
+    },
+    {
+     "text": "you",
+     "startSec": 39.216,
+     "endSec": 39.376
+    },
+    {
+     "text": "open",
+     "startSec": 39.376,
+     "endSec": 39.676
+    },
+    {
+     "text": "until",
+     "startSec": 39.676,
+     "endSec": 39.956
+    },
+    {
+     "text": "seven?",
+     "startSec": 39.956,
+     "endSec": 40.376
+    }
+   ],
+   "linking": [
+    {
+     "span": "My office",
+     "type": "intrusion",
+     "ipa": "/maɪ‿j‿ˈɔfɪs/",
+     "noteJa": "My の母音 /aɪ/ の後ろに /j/ が挟まって office につながり、「マイ オフィス」ではなく「マイヨフィス」のように聞こえます。"
+    },
+    {
+     "span": "open until",
+     "type": "linking",
+     "ipa": "/ˈoʊpən‿ənˈtɪl/",
+     "noteJa": "open の語尾の /n/ が次の until の母音につながって、「オープン アンティル」ではなく「オウプナンティル」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "startSec": 41.404,
+   "endSec": 45.79,
+   "text": "We stay open late on Thursdays. Just show me this ticket when you come in.",
+   "translationJa": "木曜日は遅くまで開いています。来店されたら、この引換券を見せてください。",
+   "chunks": [
+    {
+     "text": "We stay open late on Thursdays.",
+     "startSec": 41.404,
+     "endSec": 42.924
+    },
+    {
+     "text": "Just show me this ticket when you come in.",
+     "startSec": 43.584,
+     "endSec": 45.284
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 41.404,
+     "endSec": 41.504
+    },
+    {
+     "text": "stay",
+     "startSec": 41.504,
+     "endSec": 41.684
+    },
+    {
+     "text": "open",
+     "startSec": 41.684,
+     "endSec": 41.964
+    },
+    {
+     "text": "late",
+     "startSec": 41.964,
+     "endSec": 42.224
+    },
+    {
+     "text": "on",
+     "startSec": 42.224,
+     "endSec": 42.404
+    },
+    {
+     "text": "Thursdays.",
+     "startSec": 42.404,
+     "endSec": 42.924
+    },
+    {
+     "text": "Just",
+     "startSec": 43.584,
+     "endSec": 43.744
+    },
+    {
+     "text": "show",
+     "startSec": 43.744,
+     "endSec": 43.984
+    },
+    {
+     "text": "me",
+     "startSec": 43.984,
+     "endSec": 44.124
+    },
+    {
+     "text": "this",
+     "startSec": 44.124,
+     "endSec": 44.284
+    },
+    {
+     "text": "ticket",
+     "startSec": 44.284,
+     "endSec": 44.524
+    },
+    {
+     "text": "when",
+     "startSec": 44.524,
+     "endSec": 44.804
+    },
+    {
+     "text": "you",
+     "startSec": 44.804,
+     "endSec": 44.904
+    },
+    {
+     "text": "come",
+     "startSec": 44.904,
+     "endSec": 45.064
+    },
+    {
+     "text": "in.",
+     "startSec": 45.064,
+     "endSec": 45.284
+    }
+   ],
+   "linking": [
+    {
+     "span": "stay open",
+     "type": "intrusion",
+     "ipa": "/steɪ‿j‿ˈoʊpən/",
+     "noteJa": "stay の母音 /eɪ/ の後ろに /j/ が挟まって open につながり、「ステイ オープン」ではなく「ステイヨウプン」のように聞こえます。"
+    },
+    {
+     "span": "come in.",
+     "type": "linking",
+     "ipa": "/kʌm‿ɪn/",
+     "noteJa": "come の語尾の /m/ が次の in の母音につながって、「カム イン」ではなく「カミン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "startSec": 46.29,
+   "endSec": 50.434,
+   "text": "Thank you so much. I'll be able to wear them again on Friday night.",
+   "translationJa": "本当にありがとうございます。金曜の夜にまた履けますね。",
+   "chunks": [
+    {
+     "text": "Thank you so much.",
+     "startSec": 46.29,
+     "endSec": 47.31
+    },
+    {
+     "text": "I'll be able to wear them again on Friday night.",
+     "startSec": 47.61,
+     "endSec": 49.87
+    }
+   ],
+   "words": [
+    {
+     "text": "Thank",
+     "startSec": 46.29,
+     "endSec": 46.47
+    },
+    {
+     "text": "you",
+     "startSec": 46.47,
+     "endSec": 46.69
+    },
+    {
+     "text": "so",
+     "startSec": 46.69,
+     "endSec": 46.91
+    },
+    {
+     "text": "much.",
+     "startSec": 46.91,
+     "endSec": 47.31
+    },
+    {
+     "text": "I'll",
+     "startSec": 47.61,
+     "endSec": 47.85
+    },
+    {
+     "text": "be",
+     "startSec": 47.85,
+     "endSec": 47.97
+    },
+    {
+     "text": "able",
+     "startSec": 47.97,
+     "endSec": 48.17
+    },
+    {
+     "text": "to",
+     "startSec": 48.17,
+     "endSec": 48.35
+    },
+    {
+     "text": "wear",
+     "startSec": 48.35,
+     "endSec": 48.51
+    },
+    {
+     "text": "them",
+     "startSec": 48.51,
+     "endSec": 48.69
+    },
+    {
+     "text": "again",
+     "startSec": 48.69,
+     "endSec": 48.95
+    },
+    {
+     "text": "on",
+     "startSec": 48.95,
+     "endSec": 49.21
+    },
+    {
+     "text": "Friday",
+     "startSec": 49.21,
+     "endSec": 49.47
+    },
+    {
+     "text": "night.",
+     "startSec": 49.47,
+     "endSec": 49.87
+    }
+   ],
+   "linking": [
+    {
+     "span": "be able",
+     "type": "intrusion",
+     "ipa": "/bi‿j‿ˈeɪbəl/",
+     "noteJa": "be の母音 /i/ の後ろに /j/ が挟まって able につながり、「ビー エイブル」ではなく「ビーイェイブル」のように聞こえます。"
+    },
+    {
+     "span": "them again",
+     "type": "linking",
+     "ipa": "/ðəm‿əˈɡɛn/",
+     "noteJa": "them の語尾の /m/ が次の again の母音につながって、「ゼム アゲイン」ではなく「ゼマゲン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "male",
+   "startSec": 50.934,
+   "endSec": 55.215,
+   "text": "You're welcome. I'll see you on Thursday, and I hope you enjoy the party.",
+   "translationJa": "どういたしまして。では木曜日に。パーティーを楽しんでくださいね。",
+   "chunks": [
+    {
+     "text": "You're welcome.",
+     "startSec": 50.934,
+     "endSec": 51.394
+    },
+    {
+     "text": "I'll see you on Thursday,",
+     "startSec": 51.714,
+     "endSec": 52.694
+    },
+    {
+     "text": "and I hope you enjoy the party.",
+     "startSec": 52.694,
+     "endSec": 54.274
+    }
+   ],
+   "words": [
+    {
+     "text": "You're",
+     "startSec": 50.934,
+     "endSec": 51.074
+    },
+    {
+     "text": "welcome.",
+     "startSec": 51.074,
+     "endSec": 51.394
+    },
+    {
+     "text": "I'll",
+     "startSec": 51.714,
+     "endSec": 51.854
+    },
+    {
+     "text": "see",
+     "startSec": 51.854,
+     "endSec": 52.034
+    },
+    {
+     "text": "you",
+     "startSec": 52.034,
+     "endSec": 52.174
+    },
+    {
+     "text": "on",
+     "startSec": 52.174,
+     "endSec": 52.294
+    },
+    {
+     "text": "Thursday,",
+     "startSec": 52.294,
+     "endSec": 52.694
+    },
+    {
+     "text": "and",
+     "startSec": 52.694,
+     "endSec": 53.214
+    },
+    {
+     "text": "I",
+     "startSec": 53.214,
+     "endSec": 53.294
+    },
+    {
+     "text": "hope",
+     "startSec": 53.294,
+     "endSec": 53.454
+    },
+    {
+     "text": "you",
+     "startSec": 53.454,
+     "endSec": 53.594
+    },
+    {
+     "text": "enjoy",
+     "startSec": 53.594,
+     "endSec": 53.794
+    },
+    {
+     "text": "the",
+     "startSec": 53.794,
+     "endSec": 54.014
+    },
+    {
+     "text": "party.",
+     "startSec": 54.014,
+     "endSec": 54.274
+    }
+   ],
+   "linking": [
+    {
+     "span": "you on",
+     "type": "intrusion",
+     "ipa": "/ju‿w‿ɑn/",
+     "noteJa": "you の母音 /u/ の後ろに /w/ が挟まって on につながり、「ユー オン」ではなく「ユーウォン」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}
