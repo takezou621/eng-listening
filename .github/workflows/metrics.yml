@@ -1,0 +1,165 @@
+name: ASC metrics ledger
+
+# ASC の計測データ (Sales Report と App Analytics API) を日次で取得して
+# data/metrics/ 以下の CSV に追記する。週次台帳 (docs/metrics-weekly.md) の一次データ。
+#
+# - kilde (kilde-team/kilde の .github/workflows/metrics.yml) を雛形にした移植版。
+#   スクリプト (scripts/metrics/fetch_asc_metrics.py) はアプリ固有値を持たず、
+#   下の env だけがミミトレの設定
+# - 日次 Sales Report は取得しないと取り逃す (Apple の API で取れる期間に限りがある) ため、
+#   一次データの取得は毎日この workflow が行う
+# - **データの保存先は専用ブランチ `metrics-data`**。main は直接 push できない
+#   (1 論点 = 1 ブランチ = 1 PR の運用) ため、データだけを main 以外のブランチに積む。
+#   main にはマージしない。読むときは
+#   `git fetch origin metrics-data && git show FETCH_HEAD:data/metrics/sales-daily.csv`
+# - App Analytics は **Standard レポート** を読む。kilde では Detailed のインスタンスが
+#   ほとんど生成されず CSV が空のままになった (kilde-team/kilde issue #725)。
+#   ONGOING リクエストは 2026-12-21 に作成済み (147c8782…)。Apple が最初の
+#   インスタンスを生成するまで (最大 1〜2 日) は «インスタンス未生成 (0 件)» で正常終了する
+# - 実行ランナーは appstore.yml と同じ self-hosted 専用 (ホステッドランナーでの実行は禁止)
+# - secrets は appstore.yml と同じ ASC_CI_* を再利用する (新規 secrets なし)
+
+on:
+  schedule:
+    # JST 5:00。Sales Report の日次分は地域ごとに「翌日 5am PT (米州)」「翌日
+    # 5am JST (日本・豪州・NZ)」までに配信されるため、日本側の配信完了後の時刻にする
+    - cron: "0 20 * * *"
+  workflow_dispatch:
+    inputs:
+      from-date:
+        description: "Sales Report の取得開始日 (YYYY-MM-DD。空なら PT の 3 日前)"
+        required: false
+        default: ""
+      to-date:
+        description: "Sales Report の取得終了日 (YYYY-MM-DD。空なら PT の前日)"
+        required: false
+        default: ""
+      analytics-instances:
+        description: "App Analytics で読む日次インスタンスの数 (空なら 5。遡って埋めるときは大きくする)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write # metrics-data ブランチへの push のみ
+
+concurrency:
+  group: asc-metrics-ledger
+  cancel-in-progress: false
+
+env:
+  # ★ アプリ固有の設定はここだけ。SALES_SKUS にはアプリ本体とサブスクの両方を列挙する
+  #   (本体だけだとサブスクの行がフィルタで落ちる)。本体 SKU mimitore-ios は
+  #   2026-12-21 に Sales Report 実物で確認。サブスクの SKU は
+  #   src/features/billing/config.ts の PRODUCT_IDS (ASC 側の商品 ID) と同じ値
+  APP_ID: "6837503600"
+  VENDOR_NUMBER: "85006198"
+  SALES_SKUS: "mimitore-ios,com.takezou.englistening.premium.monthly,com.takezou.englistening.premium.annual"
+  ANALYTICS_REPORTS: "App Store Discovery and Engagement Standard,App Downloads Standard"
+  DATA_DIR: "data/metrics"
+
+jobs:
+  fetch:
+    runs-on: [self-hosted, macOS, ARM64]
+    timeout-minutes: 45
+    steps:
+      - name: Refuse GitHub-hosted runners (self-hosted 専用)
+        # appstore.yml と同じ安全網: self-hosted 以外 (github-hosted・不明) なら本処理の前に落とす
+        shell: bash
+        env:
+          RUNNER_ENV: ${{ runner.environment }}
+        run: |
+          echo "runner: ${RUNNER_NAME} (runner.environment=${RUNNER_ENV:-unknown})"
+          if [ -z "$RUNNER_ENV" ]; then
+            echo "::error::runner.environment を取得できません (self-hosted ランナーのソフトが古い可能性 — ランナーを更新してください)。ホステッド実行を排除できないため停止します"
+            exit 1
+          elif [ "$RUNNER_ENV" != "self-hosted" ]; then
+            echo "::error::このワークフローは self-hosted 専用です。GitHub ホステッドランナー (${RUNNER_ENV}) での実行は禁止。runs-on を [self-hosted, macOS, ARM64] に戻してください"
+            exit 1
+          fi
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: Switch to the metrics-data branch
+        run: |
+          # ls-remote --exit-code は «ブランチが無い» で 2、認証・通信の失敗で 128 を返す。
+          # 2 のときだけ新規作成に進む (失敗を «無い» と誤認して別系統のブランチを作らない)
+          RC=0
+          git ls-remote --exit-code --heads origin metrics-data > /dev/null || RC=$?
+          if [ "$RC" -eq 0 ]; then
+            git fetch origin metrics-data
+            git switch metrics-data
+          elif [ "$RC" -eq 2 ]; then
+            # 初回は履歴の無いブランチを作る (main のファイルをデータブランチに持ち込まない)
+            git switch --orphan metrics-data
+            echo "metrics-data ブランチを新規作成しました"
+          else
+            echo "metrics-data ブランチの確認に失敗しました (git ls-remote exit $RC)"
+            exit "$RC"
+          fi
+          # ブランチを切り替えると scripts/ がデータブランチ側 (または空) になるため、実行に使った
+          # revision から復元する。--worktree のみ (index に入れてデータブランチへ持ち込まない)
+          git restore --source="$GITHUB_SHA" --worktree -- scripts/metrics/
+
+      - name: Fetch the daily sales report
+        env:
+          ASC_KEY_B64: ${{ secrets.ASC_CI_KEY_B64 }}
+          ASC_KEY_ID: ${{ secrets.ASC_CI_KEY_ID }}
+          ASC_ISSUER: ${{ secrets.ASC_CI_ISSUER }}
+          FROM_DATE: ${{ inputs.from-date }}
+          TO_DATE: ${{ inputs.to-date }}
+        run: |
+          # 既定は «PT の 3 日前〜前日» (3 日分)。実行時刻 (UTC 20:00) の PT はまだ当日の
+          # 昼なので、PT の前日分がちょうど配信済みになるところ。1 回の失敗や配信の遅れで
+          # 日が抜けないよう 3 日分を重ねて取る — 未配信日は 404 でスキップされ、重複排除が
+          # あるので取りすぎは安全。runner は UTC で動くため TZ を明示する
+          FROM="${FROM_DATE:-$(TZ=America/Los_Angeles date -v-3d +%F)}"
+          TO="${TO_DATE:-$(TZ=America/Los_Angeles date -v-1d +%F)}"
+          echo "FROM=$FROM" >> "$GITHUB_ENV"
+          echo "TO=$TO" >> "$GITHUB_ENV"
+          python3 scripts/metrics/fetch_asc_metrics.py \
+            --key-id "$ASC_KEY_ID" --issuer-id "$ASC_ISSUER" \
+            --key-b64 "$ASC_KEY_B64" \
+            sales --vendor-number "$VENDOR_NUMBER" --skus "$SALES_SKUS" \
+            --from-date "$FROM" --to-date "$TO" \
+            --csv "$DATA_DIR/sales-daily.csv"
+
+      - name: Fetch the App Analytics daily instances
+        id: analytics
+        # このステップが落ちても直前の sales の行はコミットしたいので失敗はいったん許容し、
+        # コミットのあとで失敗を復元する (最後のステップ)
+        continue-on-error: true
+        timeout-minutes: 20
+        env:
+          ASC_KEY_B64: ${{ secrets.ASC_CI_KEY_B64 }}
+          ASC_KEY_ID: ${{ secrets.ASC_CI_KEY_ID }}
+          ASC_ISSUER: ${{ secrets.ASC_CI_ISSUER }}
+          INSTANCES: ${{ inputs.analytics-instances }}
+        run: |
+          python3 scripts/metrics/fetch_asc_metrics.py \
+            --key-id "$ASC_KEY_ID" --issuer-id "$ASC_ISSUER" \
+            --key-b64 "$ASC_KEY_B64" \
+            analytics --app-id "$APP_ID" --reports "$ANALYTICS_REPORTS" \
+            --csv-dir "$DATA_DIR" --instances "${INSTANCES:-5}"
+
+      - name: Commit the fetched data
+        run: |
+          # 強制終了で残った一時ファイル (*.csv.tmp) はコミットに含めない
+          rm -f "$DATA_DIR"/*.tmp
+          if [ -z "$(git status --porcelain "$DATA_DIR")" ]; then
+            echo "新しい行は無し — コミットしない"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add "$DATA_DIR"
+          git commit -m "metrics: record the ASC reports for $FROM..$TO"
+          # 初回作成の metrics-data には upstream が無いため宛先を明示する
+          git push origin metrics-data
+
+      - name: Fail the run if the App Analytics step failed
+        if: ${{ steps.analytics.outcome == 'failure' }}
+        run: |
+          echo "App Analytics の取得ステップが失敗しました (sales のコミットは済み)。ログを確認してください"
+          exit 1
