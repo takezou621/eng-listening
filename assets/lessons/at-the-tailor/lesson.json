@@ -1,0 +1,1335 @@
+{
+ "id": "at-the-tailor",
+ "title": "At the Tailor",
+ "titleJa": "洋服のお直し店でズボンの丈を詰める",
+ "type": "conversation",
+ "level": "intermediate",
+ "category": "tailor",
+ "audio": "audio.m4a",
+ "durationSec": 57.818,
+ "speakerNames": {
+  "female": "Yui",
+  "male": "Sam"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-21T22:44:44Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "female",
+   "startSec": 0.0,
+   "endSec": 4.446,
+   "text": "Hi. I just bought these pants, but they're a little too long for me.",
+   "translationJa": "こんにちは。このズボンを買ったばかりなんですが、わたしには少し長すぎるんです。",
+   "chunks": [
+    {
+     "text": "Hi.",
+     "startSec": 0.0,
+     "endSec": 0.24
+    },
+    {
+     "text": "I just bought these pants,",
+     "startSec": 0.56,
+     "endSec": 1.72
+    },
+    {
+     "text": "but they're a little too long for me.",
+     "startSec": 2.14,
+     "endSec": 3.64
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi.",
+     "startSec": 0.0,
+     "endSec": 0.24
+    },
+    {
+     "text": "I",
+     "startSec": 0.56,
+     "endSec": 0.7
+    },
+    {
+     "text": "just",
+     "startSec": 0.7,
+     "endSec": 0.9
+    },
+    {
+     "text": "bought",
+     "startSec": 0.9,
+     "endSec": 1.16
+    },
+    {
+     "text": "these",
+     "startSec": 1.16,
+     "endSec": 1.38
+    },
+    {
+     "text": "pants,",
+     "startSec": 1.38,
+     "endSec": 1.72
+    },
+    {
+     "text": "but",
+     "startSec": 2.14,
+     "endSec": 2.26
+    },
+    {
+     "text": "they're",
+     "startSec": 2.26,
+     "endSec": 2.46
+    },
+    {
+     "text": "a",
+     "startSec": 2.46,
+     "endSec": 2.56
+    },
+    {
+     "text": "little",
+     "startSec": 2.56,
+     "endSec": 2.76
+    },
+    {
+     "text": "too",
+     "startSec": 2.76,
+     "endSec": 3.0
+    },
+    {
+     "text": "long",
+     "startSec": 3.0,
+     "endSec": 3.24
+    },
+    {
+     "text": "for",
+     "startSec": 3.24,
+     "endSec": 3.46
+    },
+    {
+     "text": "me.",
+     "startSec": 3.46,
+     "endSec": 3.64
+    }
+   ],
+   "linking": [
+    {
+     "span": "just bought",
+     "type": "elision",
+     "ipa": "/dʒʌs bɔt/",
+     "noteJa": "just の語尾の /t/ が、次の bought の /b/ の前で落ちて、「ジャスト ボート」ではなく「ジャス ボート」のように聞こえます。"
+    },
+    {
+     "span": "little",
+     "type": "flapping",
+     "ipa": "/ˈlɪɾəl/",
+     "noteJa": "little の /t/ が母音に挟まれて日本語の「ラ」に近い弾音になり、「リトル」ではなく「リルル」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "male",
+   "startSec": 4.946,
+   "endSec": 8.24,
+   "text": "Let's take a look. Could you try them on in the fitting room first?",
+   "translationJa": "見てみましょう。まず試着室ではいてみてもらえますか?",
+   "chunks": [
+    {
+     "text": "Let's take a look.",
+     "startSec": 4.946,
+     "endSec": 5.646
+    },
+    {
+     "text": "Could you try them on in the fitting room first?",
+     "startSec": 6.006,
+     "endSec": 7.666
+    }
+   ],
+   "words": [
+    {
+     "text": "Let's",
+     "startSec": 4.946,
+     "endSec": 5.146
+    },
+    {
+     "text": "take",
+     "startSec": 5.146,
+     "endSec": 5.266
+    },
+    {
+     "text": "a",
+     "startSec": 5.266,
+     "endSec": 5.406
+    },
+    {
+     "text": "look.",
+     "startSec": 5.406,
+     "endSec": 5.646
+    },
+    {
+     "text": "Could",
+     "startSec": 6.006,
+     "endSec": 6.106
+    },
+    {
+     "text": "you",
+     "startSec": 6.106,
+     "endSec": 6.206
+    },
+    {
+     "text": "try",
+     "startSec": 6.206,
+     "endSec": 6.406
+    },
+    {
+     "text": "them",
+     "startSec": 6.406,
+     "endSec": 6.566
+    },
+    {
+     "text": "on",
+     "startSec": 6.566,
+     "endSec": 6.726
+    },
+    {
+     "text": "in",
+     "startSec": 6.726,
+     "endSec": 6.846
+    },
+    {
+     "text": "the",
+     "startSec": 6.846,
+     "endSec": 6.946
+    },
+    {
+     "text": "fitting",
+     "startSec": 6.946,
+     "endSec": 7.146
+    },
+    {
+     "text": "room",
+     "startSec": 7.146,
+     "endSec": 7.406
+    },
+    {
+     "text": "first?",
+     "startSec": 7.406,
+     "endSec": 7.666
+    }
+   ],
+   "linking": [
+    {
+     "span": "Let's take",
+     "type": "elision",
+     "ipa": "/lɛs teɪk/",
+     "noteJa": "Let's の /t/ が /s/ と次の take の /t/ に挟まれて落ち、「レッツ テイク」ではなく「レス テイク」のように聞こえます。"
+    },
+    {
+     "span": "Could you",
+     "type": "palatalization",
+     "ipa": "/kʊdʒu/",
+     "noteJa": "could の d と you の y が同化して「クッジュ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "startSec": 8.74,
+   "endSec": 12.75,
+   "text": "They fit well around the waist, but the legs need to be shorter.",
+   "translationJa": "ウエストはぴったりなんですが、すそを短くしてほしいんです。",
+   "chunks": [
+    {
+     "text": "They fit well around the waist,",
+     "startSec": 8.74,
+     "endSec": 10.1
+    },
+    {
+     "text": "but the legs need to be shorter.",
+     "startSec": 10.44,
+     "endSec": 11.76
+    }
+   ],
+   "words": [
+    {
+     "text": "They",
+     "startSec": 8.74,
+     "endSec": 8.86
+    },
+    {
+     "text": "fit",
+     "startSec": 8.86,
+     "endSec": 9.04
+    },
+    {
+     "text": "well",
+     "startSec": 9.04,
+     "endSec": 9.26
+    },
+    {
+     "text": "around",
+     "startSec": 9.26,
+     "endSec": 9.56
+    },
+    {
+     "text": "the",
+     "startSec": 9.56,
+     "endSec": 9.72
+    },
+    {
+     "text": "waist,",
+     "startSec": 9.72,
+     "endSec": 10.1
+    },
+    {
+     "text": "but",
+     "startSec": 10.44,
+     "endSec": 10.56
+    },
+    {
+     "text": "the",
+     "startSec": 10.56,
+     "endSec": 10.68
+    },
+    {
+     "text": "legs",
+     "startSec": 10.68,
+     "endSec": 10.88
+    },
+    {
+     "text": "need",
+     "startSec": 10.88,
+     "endSec": 11.2
+    },
+    {
+     "text": "to",
+     "startSec": 11.2,
+     "endSec": 11.36
+    },
+    {
+     "text": "be",
+     "startSec": 11.36,
+     "endSec": 11.48
+    },
+    {
+     "text": "shorter.",
+     "startSec": 11.48,
+     "endSec": 11.76
+    }
+   ],
+   "linking": [
+    {
+     "span": "around the",
+     "type": "elision",
+     "ipa": "/əˈraʊn ðə/",
+     "noteJa": "around の語尾の /d/ が、次の the の /ð/ の前で落ちて、「アラウンド ザ」ではなく「アラウン ザ」のように聞こえます。"
+    },
+    {
+     "span": "need to",
+     "type": "elision",
+     "ipa": "/niː tə/",
+     "noteJa": "need の語尾の /d/ が次の to の /t/ と重なって落ち、「ニード トゥー」ではなく「ニートゥ」のように短く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "startSec": 13.25,
+   "endSec": 17.477,
+   "text": "I see. I'll mark the length with a pin, so please stand still.",
+   "translationJa": "わかりました。ピンで丈に印をつけますので、じっと立っていてくださいね。",
+   "chunks": [
+    {
+     "text": "I see.",
+     "startSec": 13.25,
+     "endSec": 13.57
+    },
+    {
+     "text": "I'll mark the length with a pin,",
+     "startSec": 14.01,
+     "endSec": 15.23
+    },
+    {
+     "text": "so please stand still.",
+     "startSec": 15.51,
+     "endSec": 16.59
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 13.25,
+     "endSec": 13.33
+    },
+    {
+     "text": "see.",
+     "startSec": 13.33,
+     "endSec": 13.57
+    },
+    {
+     "text": "I'll",
+     "startSec": 14.01,
+     "endSec": 14.09
+    },
+    {
+     "text": "mark",
+     "startSec": 14.09,
+     "endSec": 14.27
+    },
+    {
+     "text": "the",
+     "startSec": 14.27,
+     "endSec": 14.45
+    },
+    {
+     "text": "length",
+     "startSec": 14.45,
+     "endSec": 14.65
+    },
+    {
+     "text": "with",
+     "startSec": 14.65,
+     "endSec": 14.83
+    },
+    {
+     "text": "a",
+     "startSec": 14.83,
+     "endSec": 14.93
+    },
+    {
+     "text": "pin,",
+     "startSec": 14.93,
+     "endSec": 15.23
+    },
+    {
+     "text": "so",
+     "startSec": 15.51,
+     "endSec": 15.63
+    },
+    {
+     "text": "please",
+     "startSec": 15.63,
+     "endSec": 15.87
+    },
+    {
+     "text": "stand",
+     "startSec": 15.87,
+     "endSec": 16.19
+    },
+    {
+     "text": "still.",
+     "startSec": 16.19,
+     "endSec": 16.59
+    }
+   ],
+   "linking": [
+    {
+     "span": "with a",
+     "type": "linking",
+     "ipa": "/wɪð‿ə/",
+     "noteJa": "with の語尾の /ð/ が a の母音につながって、「ウィズ ア」が「ウィザ」のように一息で聞こえます。"
+    },
+    {
+     "span": "stand still.",
+     "type": "elision",
+     "ipa": "/stæn stɪl/",
+     "noteJa": "stand の語尾の /d/ が /n/ と次の still の /s/ に挟まれて脱落し、「スタンド スティル」ではなく「スタン スティル」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "startSec": 17.977,
+   "endSec": 22.327,
+   "text": "I need them for a job interview next Friday. Could they be ready by then?",
+   "translationJa": "来週の金曜日に面接があって、それまでに必要なんです。その日までに仕上がりますか?",
+   "chunks": [
+    {
+     "text": "I need them for a job interview next Friday.",
+     "startSec": 17.977,
+     "endSec": 20.197
+    },
+    {
+     "text": "Could they be ready by then?",
+     "startSec": 20.737,
+     "endSec": 21.817
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 17.977,
+     "endSec": 18.057
+    },
+    {
+     "text": "need",
+     "startSec": 18.057,
+     "endSec": 18.237
+    },
+    {
+     "text": "them",
+     "startSec": 18.237,
+     "endSec": 18.437
+    },
+    {
+     "text": "for",
+     "startSec": 18.437,
+     "endSec": 18.597
+    },
+    {
+     "text": "a",
+     "startSec": 18.597,
+     "endSec": 18.697
+    },
+    {
+     "text": "job",
+     "startSec": 18.697,
+     "endSec": 18.877
+    },
+    {
+     "text": "interview",
+     "startSec": 18.877,
+     "endSec": 19.257
+    },
+    {
+     "text": "next",
+     "startSec": 19.257,
+     "endSec": 19.637
+    },
+    {
+     "text": "Friday.",
+     "startSec": 19.637,
+     "endSec": 20.197
+    },
+    {
+     "text": "Could",
+     "startSec": 20.737,
+     "endSec": 20.837
+    },
+    {
+     "text": "they",
+     "startSec": 20.837,
+     "endSec": 20.977
+    },
+    {
+     "text": "be",
+     "startSec": 20.977,
+     "endSec": 21.097
+    },
+    {
+     "text": "ready",
+     "startSec": 21.097,
+     "endSec": 21.297
+    },
+    {
+     "text": "by",
+     "startSec": 21.297,
+     "endSec": 21.557
+    },
+    {
+     "text": "then?",
+     "startSec": 21.557,
+     "endSec": 21.817
+    }
+   ],
+   "linking": [
+    {
+     "span": "next Friday.",
+     "type": "elision",
+     "ipa": "/nɛks ˈfraɪdeɪ/",
+     "noteJa": "next の語尾の /t/ が、次の Friday の /f/ の前で落ちて、「ネクスト フライデー」ではなく「ネクス フライデイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "startSec": 22.827,
+   "endSec": 27.307,
+   "text": "That should be no problem. Most people get them back in three or four days.",
+   "translationJa": "それなら問題ありません。たいていの方は 3、4 日でお受け取りになります。",
+   "chunks": [
+    {
+     "text": "That should be no problem.",
+     "startSec": 22.827,
+     "endSec": 23.947
+    },
+    {
+     "text": "Most people get them back in three or four days.",
+     "startSec": 24.367,
+     "endSec": 26.687
+    }
+   ],
+   "words": [
+    {
+     "text": "That",
+     "startSec": 22.827,
+     "endSec": 22.967
+    },
+    {
+     "text": "should",
+     "startSec": 22.967,
+     "endSec": 23.147
+    },
+    {
+     "text": "be",
+     "startSec": 23.147,
+     "endSec": 23.307
+    },
+    {
+     "text": "no",
+     "startSec": 23.307,
+     "endSec": 23.487
+    },
+    {
+     "text": "problem.",
+     "startSec": 23.487,
+     "endSec": 23.947
+    },
+    {
+     "text": "Most",
+     "startSec": 24.367,
+     "endSec": 24.567
+    },
+    {
+     "text": "people",
+     "startSec": 24.567,
+     "endSec": 24.947
+    },
+    {
+     "text": "get",
+     "startSec": 24.947,
+     "endSec": 25.187
+    },
+    {
+     "text": "them",
+     "startSec": 25.187,
+     "endSec": 25.347
+    },
+    {
+     "text": "back",
+     "startSec": 25.347,
+     "endSec": 25.547
+    },
+    {
+     "text": "in",
+     "startSec": 25.547,
+     "endSec": 25.747
+    },
+    {
+     "text": "three",
+     "startSec": 25.747,
+     "endSec": 26.007
+    },
+    {
+     "text": "or",
+     "startSec": 26.007,
+     "endSec": 26.167
+    },
+    {
+     "text": "four",
+     "startSec": 26.167,
+     "endSec": 26.367
+    },
+    {
+     "text": "days.",
+     "startSec": 26.367,
+     "endSec": 26.687
+    }
+   ],
+   "linking": [
+    {
+     "span": "should be",
+     "type": "assimilation",
+     "ipa": "/ʃʊb bi/",
+     "noteJa": "should の語尾の /d/ が次の /b/ (両唇音) の影響で /b/ になり、「シュッドビー」ではなく「シュッビー」のように聞こえます。"
+    },
+    {
+     "span": "Most people",
+     "type": "elision",
+     "ipa": "/moʊs ˈpiːpəl/",
+     "noteJa": "Most の語尾の /t/ が、次の people の /p/ の前で落ちて、「モースト ピープル」ではなく「モウス ピープル」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "startSec": 27.807,
+   "endSec": 32.238,
+   "text": "Great. How much will it cost? I don't want to spend too much.",
+   "translationJa": "よかった。おいくらですか? あまりお金をかけたくなくて。",
+   "chunks": [
+    {
+     "text": "Great.",
+     "startSec": 27.807,
+     "endSec": 28.107
+    },
+    {
+     "text": "How much will it cost?",
+     "startSec": 28.567,
+     "endSec": 29.487
+    },
+    {
+     "text": "I don't want to spend too much.",
+     "startSec": 30.167,
+     "endSec": 31.607
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 27.807,
+     "endSec": 28.107
+    },
+    {
+     "text": "How",
+     "startSec": 28.567,
+     "endSec": 28.707
+    },
+    {
+     "text": "much",
+     "startSec": 28.707,
+     "endSec": 28.887
+    },
+    {
+     "text": "will",
+     "startSec": 28.887,
+     "endSec": 29.127
+    },
+    {
+     "text": "it",
+     "startSec": 29.127,
+     "endSec": 29.247
+    },
+    {
+     "text": "cost?",
+     "startSec": 29.247,
+     "endSec": 29.487
+    },
+    {
+     "text": "I",
+     "startSec": 30.167,
+     "endSec": 30.307
+    },
+    {
+     "text": "don't",
+     "startSec": 30.307,
+     "endSec": 30.587
+    },
+    {
+     "text": "want",
+     "startSec": 30.587,
+     "endSec": 30.707
+    },
+    {
+     "text": "to",
+     "startSec": 30.707,
+     "endSec": 30.867
+    },
+    {
+     "text": "spend",
+     "startSec": 30.867,
+     "endSec": 31.067
+    },
+    {
+     "text": "too",
+     "startSec": 31.067,
+     "endSec": 31.347
+    },
+    {
+     "text": "much.",
+     "startSec": 31.347,
+     "endSec": 31.607
+    }
+   ],
+   "linking": [
+    {
+     "span": "don't want",
+     "type": "elision",
+     "ipa": "/doʊn wɑnt/",
+     "noteJa": "don't の語尾の /t/ が次の /w/ の前でほとんど聞こえなくなり、「ドント ウォント」ではなく「ドウン ワント」のように聞こえます。"
+    },
+    {
+     "span": "spend too",
+     "type": "elision",
+     "ipa": "/spɛn tu/",
+     "noteJa": "spend の語尾の /d/ が /n/ と次の too の /t/ に挟まれて脱落し、「スペンド トゥー」ではなく「スペン トゥー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "startSec": 32.738,
+   "endSec": 37.031,
+   "text": "It's fifteen dollars, and you can pay at the front desk when you pick them up.",
+   "translationJa": "15 ドルです。お支払いは、受け取りのときに受付でお願いします。",
+   "chunks": [
+    {
+     "text": "It's fifteen dollars,",
+     "startSec": 32.738,
+     "endSec": 33.358
+    },
+    {
+     "text": "and you can pay at the front desk when you pick them up.",
+     "startSec": 33.358,
+     "endSec": 36.258
+    }
+   ],
+   "words": [
+    {
+     "text": "It's",
+     "startSec": 32.738,
+     "endSec": 32.918
+    },
+    {
+     "text": "fifteen",
+     "startSec": 32.918,
+     "endSec": 33.123
+    },
+    {
+     "text": "dollars,",
+     "startSec": 33.123,
+     "endSec": 33.358
+    },
+    {
+     "text": "and",
+     "startSec": 33.358,
+     "endSec": 34.118
+    },
+    {
+     "text": "you",
+     "startSec": 34.118,
+     "endSec": 34.258
+    },
+    {
+     "text": "can",
+     "startSec": 34.258,
+     "endSec": 34.378
+    },
+    {
+     "text": "pay",
+     "startSec": 34.378,
+     "endSec": 34.618
+    },
+    {
+     "text": "at",
+     "startSec": 34.618,
+     "endSec": 34.718
+    },
+    {
+     "text": "the",
+     "startSec": 34.718,
+     "endSec": 34.838
+    },
+    {
+     "text": "front",
+     "startSec": 34.838,
+     "endSec": 35.038
+    },
+    {
+     "text": "desk",
+     "startSec": 35.038,
+     "endSec": 35.318
+    },
+    {
+     "text": "when",
+     "startSec": 35.318,
+     "endSec": 35.598
+    },
+    {
+     "text": "you",
+     "startSec": 35.598,
+     "endSec": 35.698
+    },
+    {
+     "text": "pick",
+     "startSec": 35.698,
+     "endSec": 35.838
+    },
+    {
+     "text": "them",
+     "startSec": 35.838,
+     "endSec": 35.998
+    },
+    {
+     "text": "up.",
+     "startSec": 35.998,
+     "endSec": 36.258
+    }
+   ],
+   "linking": [
+    {
+     "span": "and you",
+     "type": "palatalization",
+     "ipa": "/əndʒu/",
+     "noteJa": "and の /d/ と you の /j/ が混ざって /dʒ/ になり、「アンド ユー」ではなく「アンジュー」のように聞こえます。"
+    },
+    {
+     "span": "front desk",
+     "type": "elision",
+     "ipa": "/frʌn dɛsk/",
+     "noteJa": "front の語尾の /t/ が /n/ と次の desk の /d/ に挟まれて脱落し、「フロント デスク」ではなく「フロン デスク」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "startSec": 37.531,
+   "endSec": 42.647,
+   "text": "Sounds good. Could you also fix this old jacket? The left sleeve is torn.",
+   "translationJa": "いいですね。この古いジャケットも直してもらえますか? 左の袖が破れているんです。",
+   "chunks": [
+    {
+     "text": "Sounds good.",
+     "startSec": 37.531,
+     "endSec": 38.251
+    },
+    {
+     "text": "Could you also fix this old jacket?",
+     "startSec": 38.611,
+     "endSec": 40.211
+    },
+    {
+     "text": "The left sleeve is torn.",
+     "startSec": 40.871,
+     "endSec": 42.071
+    }
+   ],
+   "words": [
+    {
+     "text": "Sounds",
+     "startSec": 37.531,
+     "endSec": 37.831
+    },
+    {
+     "text": "good.",
+     "startSec": 37.831,
+     "endSec": 38.251
+    },
+    {
+     "text": "Could",
+     "startSec": 38.611,
+     "endSec": 38.771
+    },
+    {
+     "text": "you",
+     "startSec": 38.771,
+     "endSec": 38.891
+    },
+    {
+     "text": "also",
+     "startSec": 38.891,
+     "endSec": 39.091
+    },
+    {
+     "text": "fix",
+     "startSec": 39.091,
+     "endSec": 39.471
+    },
+    {
+     "text": "this",
+     "startSec": 39.471,
+     "endSec": 39.691
+    },
+    {
+     "text": "old",
+     "startSec": 39.691,
+     "endSec": 39.911
+    },
+    {
+     "text": "jacket?",
+     "startSec": 39.911,
+     "endSec": 40.211
+    },
+    {
+     "text": "The",
+     "startSec": 40.871,
+     "endSec": 40.971
+    },
+    {
+     "text": "left",
+     "startSec": 40.971,
+     "endSec": 41.191
+    },
+    {
+     "text": "sleeve",
+     "startSec": 41.191,
+     "endSec": 41.491
+    },
+    {
+     "text": "is",
+     "startSec": 41.491,
+     "endSec": 41.751
+    },
+    {
+     "text": "torn.",
+     "startSec": 41.751,
+     "endSec": 42.071
+    }
+   ],
+   "linking": [
+    {
+     "span": "old jacket?",
+     "type": "elision",
+     "ipa": "/oʊl ˈdʒækɪt/",
+     "noteJa": "old の語尾の /d/ が、次の jacket の /dʒ/ の前で落ちて、「オールド ジャケット」ではなく「オウル ジャケット」のように聞こえます。"
+    },
+    {
+     "span": "left sleeve",
+     "type": "elision",
+     "ipa": "/lɛf sliːv/",
+     "noteJa": "left の語尾の /t/ が /f/ と次の sleeve の /s/ に挟まれて脱落し、「レフト スリーブ」ではなく「レフ スリーヴ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "startSec": 43.147,
+   "endSec": 47.939,
+   "text": "Let me see. I can sew it by hand, but it might take a few extra days.",
+   "translationJa": "見せてください。手縫いで直せますが、数日余分にかかるかもしれません。",
+   "chunks": [
+    {
+     "text": "Let me see.",
+     "startSec": 43.147,
+     "endSec": 43.627
+    },
+    {
+     "text": "I can sew it by hand,",
+     "startSec": 43.987,
+     "endSec": 45.187
+    },
+    {
+     "text": "but it might take a few extra days.",
+     "startSec": 45.427,
+     "endSec": 46.947
+    }
+   ],
+   "words": [
+    {
+     "text": "Let",
+     "startSec": 43.147,
+     "endSec": 43.267
+    },
+    {
+     "text": "me",
+     "startSec": 43.267,
+     "endSec": 43.367
+    },
+    {
+     "text": "see.",
+     "startSec": 43.367,
+     "endSec": 43.627
+    },
+    {
+     "text": "I",
+     "startSec": 43.987,
+     "endSec": 44.107
+    },
+    {
+     "text": "can",
+     "startSec": 44.107,
+     "endSec": 44.247
+    },
+    {
+     "text": "sew",
+     "startSec": 44.247,
+     "endSec": 44.507
+    },
+    {
+     "text": "it",
+     "startSec": 44.507,
+     "endSec": 44.707
+    },
+    {
+     "text": "by",
+     "startSec": 44.707,
+     "endSec": 44.847
+    },
+    {
+     "text": "hand,",
+     "startSec": 44.847,
+     "endSec": 45.187
+    },
+    {
+     "text": "but",
+     "startSec": 45.427,
+     "endSec": 45.527
+    },
+    {
+     "text": "it",
+     "startSec": 45.527,
+     "endSec": 45.607
+    },
+    {
+     "text": "might",
+     "startSec": 45.607,
+     "endSec": 45.787
+    },
+    {
+     "text": "take",
+     "startSec": 45.787,
+     "endSec": 46.027
+    },
+    {
+     "text": "a",
+     "startSec": 46.027,
+     "endSec": 46.147
+    },
+    {
+     "text": "few",
+     "startSec": 46.147,
+     "endSec": 46.307
+    },
+    {
+     "text": "extra",
+     "startSec": 46.307,
+     "endSec": 46.527
+    },
+    {
+     "text": "days.",
+     "startSec": 46.527,
+     "endSec": 46.947
+    }
+   ],
+   "linking": [
+    {
+     "span": "Let me",
+     "type": "reduction",
+     "ipa": "/ˈlɛmi/",
+     "noteJa": "let me の /t/ が落ちて /ˈlɛmi/ に縮まり、「レット ミー」ではなく「レミー」のように聞こえます。"
+    },
+    {
+     "span": "might take",
+     "type": "elision",
+     "ipa": "/maɪ teɪk/",
+     "noteJa": "might の語尾の /t/ が次の take の /t/ と重なって落ち、「マイト テイク」ではなく「マイテイク」のように短く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "startSec": 48.439,
+   "endSec": 53.387,
+   "text": "That's fine. I can wait for it. I mostly wear it on weekends anyway.",
+   "translationJa": "大丈夫です。待てますから。どうせ着るのはほとんど週末なので。",
+   "chunks": [
+    {
+     "text": "That's fine.",
+     "startSec": 48.439,
+     "endSec": 49.039
+    },
+    {
+     "text": "I can wait for it.",
+     "startSec": 49.379,
+     "endSec": 50.459
+    },
+    {
+     "text": "I mostly wear it on weekends anyway.",
+     "startSec": 50.839,
+     "endSec": 52.759
+    }
+   ],
+   "words": [
+    {
+     "text": "That's",
+     "startSec": 48.439,
+     "endSec": 48.759
+    },
+    {
+     "text": "fine.",
+     "startSec": 48.759,
+     "endSec": 49.039
+    },
+    {
+     "text": "I",
+     "startSec": 49.379,
+     "endSec": 49.559
+    },
+    {
+     "text": "can",
+     "startSec": 49.559,
+     "endSec": 49.739
+    },
+    {
+     "text": "wait",
+     "startSec": 49.739,
+     "endSec": 49.939
+    },
+    {
+     "text": "for",
+     "startSec": 49.939,
+     "endSec": 50.239
+    },
+    {
+     "text": "it.",
+     "startSec": 50.239,
+     "endSec": 50.459
+    },
+    {
+     "text": "I",
+     "startSec": 50.839,
+     "endSec": 50.999
+    },
+    {
+     "text": "mostly",
+     "startSec": 50.999,
+     "endSec": 51.219
+    },
+    {
+     "text": "wear",
+     "startSec": 51.219,
+     "endSec": 51.639
+    },
+    {
+     "text": "it",
+     "startSec": 51.639,
+     "endSec": 51.799
+    },
+    {
+     "text": "on",
+     "startSec": 51.799,
+     "endSec": 51.899
+    },
+    {
+     "text": "weekends",
+     "startSec": 51.899,
+     "endSec": 52.179
+    },
+    {
+     "text": "anyway.",
+     "startSec": 52.179,
+     "endSec": 52.759
+    }
+   ],
+   "linking": [
+    {
+     "span": "mostly",
+     "type": "elision",
+     "ipa": "/ˈmoʊsli/",
+     "noteJa": "mostly の途中の /t/ が /s/ と /l/ に挟まれて発音されず、「モーストリー」ではなく「モウスリー」のように聞こえます。"
+    },
+    {
+     "span": "wear it",
+     "type": "linking",
+     "ipa": "/wɛr‿ɪt/",
+     "noteJa": "wear の語尾の /r/ が次の it の母音につながって、「ウェア イット」ではなく「ウェリット」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "male",
+   "startSec": 53.887,
+   "endSec": 57.818,
+   "text": "All right. Just keep this receipt, and we'll call you next Wednesday.",
+   "translationJa": "承知しました。この控えをお持ちください。来週の水曜日にご連絡します。",
+   "chunks": [
+    {
+     "text": "All right.",
+     "startSec": 53.887,
+     "endSec": 54.247
+    },
+    {
+     "text": "Just keep this receipt,",
+     "startSec": 54.647,
+     "endSec": 55.707
+    },
+    {
+     "text": "and we'll call you next Wednesday.",
+     "startSec": 55.707,
+     "endSec": 57.027
+    }
+   ],
+   "words": [
+    {
+     "text": "All",
+     "startSec": 53.887,
+     "endSec": 54.007
+    },
+    {
+     "text": "right.",
+     "startSec": 54.007,
+     "endSec": 54.247
+    },
+    {
+     "text": "Just",
+     "startSec": 54.647,
+     "endSec": 54.887
+    },
+    {
+     "text": "keep",
+     "startSec": 54.887,
+     "endSec": 55.107
+    },
+    {
+     "text": "this",
+     "startSec": 55.107,
+     "endSec": 55.287
+    },
+    {
+     "text": "receipt,",
+     "startSec": 55.287,
+     "endSec": 55.707
+    },
+    {
+     "text": "and",
+     "startSec": 55.707,
+     "endSec": 56.067
+    },
+    {
+     "text": "we'll",
+     "startSec": 56.067,
+     "endSec": 56.267
+    },
+    {
+     "text": "call",
+     "startSec": 56.267,
+     "endSec": 56.427
+    },
+    {
+     "text": "you",
+     "startSec": 56.427,
+     "endSec": 56.567
+    },
+    {
+     "text": "next",
+     "startSec": 56.567,
+     "endSec": 56.727
+    },
+    {
+     "text": "Wednesday.",
+     "startSec": 56.727,
+     "endSec": 57.027
+    }
+   ],
+   "linking": [
+    {
+     "span": "Just keep",
+     "type": "elision",
+     "ipa": "/dʒʌs kiːp/",
+     "noteJa": "Just の語尾の /t/ が、次の keep の /k/ の前で落ちて、「ジャスト キープ」ではなく「ジャス キープ」のように聞こえます。"
+    },
+    {
+     "span": "next Wednesday.",
+     "type": "elision",
+     "ipa": "/nɛks ˈwɛnzdeɪ/",
+     "noteJa": "next の語尾の /t/ が、次の Wednesday の /w/ の前で落ちて、「ネクスト ウェンズデー」ではなく「ネクス ウェンズデイ」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

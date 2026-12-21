@@ -1,0 +1,1326 @@
+{
+ "id": "my-first-cherry-blossom-picnic",
+ "title": "My First Cherry Blossom Picnic",
+ "titleJa": "初めてのお花見",
+ "type": "monologue",
+ "level": "beginner",
+ "category": "picnic",
+ "audio": "audio.m4a",
+ "durationSec": 60.69,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-21T22:44:50Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 4.749,
+   "text": "Last spring, my best friend took me to my first cherry blossom picnic.",
+   "translationJa": "去年の春、親友が初めてのお花見に連れて行ってくれました。",
+   "chunks": [
+    {
+     "text": "Last spring,",
+     "startSec": 0.0,
+     "endSec": 0.64
+    },
+    {
+     "text": "my best friend took me to my first cherry blossom picnic.",
+     "startSec": 0.98,
+     "endSec": 3.78
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.22
+    },
+    {
+     "text": "spring,",
+     "startSec": 0.22,
+     "endSec": 0.64
+    },
+    {
+     "text": "my",
+     "startSec": 0.98,
+     "endSec": 1.1
+    },
+    {
+     "text": "best",
+     "startSec": 1.1,
+     "endSec": 1.3
+    },
+    {
+     "text": "friend",
+     "startSec": 1.3,
+     "endSec": 1.64
+    },
+    {
+     "text": "took",
+     "startSec": 1.64,
+     "endSec": 1.9
+    },
+    {
+     "text": "me",
+     "startSec": 1.9,
+     "endSec": 2.1
+    },
+    {
+     "text": "to",
+     "startSec": 2.1,
+     "endSec": 2.24
+    },
+    {
+     "text": "my",
+     "startSec": 2.24,
+     "endSec": 2.38
+    },
+    {
+     "text": "first",
+     "startSec": 2.38,
+     "endSec": 2.66
+    },
+    {
+     "text": "cherry",
+     "startSec": 2.66,
+     "endSec": 2.98
+    },
+    {
+     "text": "blossom",
+     "startSec": 2.98,
+     "endSec": 3.48
+    },
+    {
+     "text": "picnic.",
+     "startSec": 3.48,
+     "endSec": 3.78
+    }
+   ],
+   "linking": [
+    {
+     "span": "Last spring,",
+     "type": "elision",
+     "ipa": "/læs sprɪŋ/",
+     "noteJa": "Last の語尾の /t/ が /s/ と次の spring の /s/ に挟まれて脱落し、「ラスト スプリング」ではなく「ラス スプリング」のように聞こえます。"
+    },
+    {
+     "span": "best friend",
+     "type": "elision",
+     "ipa": "/bɛs frɛnd/",
+     "noteJa": "best の語尾の /t/ が、次の friend の /f/ の前で落ちて、「ベスト フレンド」ではなく「ベス フレンド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 5.249,
+   "endSec": 9.203,
+   "text": "We went to a big park near the river on a sunny Saturday.",
+   "translationJa": "晴れた土曜日に、川の近くの大きな公園へ行きました。",
+   "chunks": [
+    {
+     "text": "We went to a big park near the river",
+     "startSec": 5.249,
+     "endSec": 7.169
+    },
+    {
+     "text": "on a sunny Saturday.",
+     "startSec": 7.169,
+     "endSec": 8.249
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 5.249,
+     "endSec": 5.349
+    },
+    {
+     "text": "went",
+     "startSec": 5.349,
+     "endSec": 5.569
+    },
+    {
+     "text": "to",
+     "startSec": 5.569,
+     "endSec": 5.729
+    },
+    {
+     "text": "a",
+     "startSec": 5.729,
+     "endSec": 5.849
+    },
+    {
+     "text": "big",
+     "startSec": 5.849,
+     "endSec": 6.069
+    },
+    {
+     "text": "park",
+     "startSec": 6.069,
+     "endSec": 6.409
+    },
+    {
+     "text": "near",
+     "startSec": 6.409,
+     "endSec": 6.749
+    },
+    {
+     "text": "the",
+     "startSec": 6.749,
+     "endSec": 6.909
+    },
+    {
+     "text": "river",
+     "startSec": 6.909,
+     "endSec": 7.169
+    },
+    {
+     "text": "on",
+     "startSec": 7.169,
+     "endSec": 7.449
+    },
+    {
+     "text": "a",
+     "startSec": 7.449,
+     "endSec": 7.549
+    },
+    {
+     "text": "sunny",
+     "startSec": 7.549,
+     "endSec": 7.729
+    },
+    {
+     "text": "Saturday.",
+     "startSec": 7.729,
+     "endSec": 8.249
+    }
+   ],
+   "linking": [
+    {
+     "span": "went to",
+     "type": "elision",
+     "ipa": "/wɛn tə/",
+     "noteJa": "went の語尾の /t/ が次の to の /t/ と重なって落ち、「ウェント トゥー」ではなく「ウェントゥ」のように短く聞こえます。"
+    },
+    {
+     "span": "Saturday.",
+     "type": "flapping",
+     "ipa": "/ˈsæɾərdeɪ/",
+     "noteJa": "Saturday の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「サタデー」ではなく「サラデイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 9.703,
+   "endSec": 13.45,
+   "text": "We left home at seven in the morning to find a good place.",
+   "translationJa": "いい場所を取るために、朝 7 時に家を出ました。",
+   "chunks": [
+    {
+     "text": "We left home at seven in the morning",
+     "startSec": 9.703,
+     "endSec": 11.323
+    },
+    {
+     "text": "to find a good place.",
+     "startSec": 11.323,
+     "endSec": 12.463
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 9.703,
+     "endSec": 9.803
+    },
+    {
+     "text": "left",
+     "startSec": 9.803,
+     "endSec": 10.003
+    },
+    {
+     "text": "home",
+     "startSec": 10.003,
+     "endSec": 10.323
+    },
+    {
+     "text": "at",
+     "startSec": 10.323,
+     "endSec": 10.563
+    },
+    {
+     "text": "seven",
+     "startSec": 10.563,
+     "endSec": 10.843
+    },
+    {
+     "text": "in",
+     "startSec": 10.843,
+     "endSec": 11.003
+    },
+    {
+     "text": "the",
+     "startSec": 11.003,
+     "endSec": 11.083
+    },
+    {
+     "text": "morning",
+     "startSec": 11.083,
+     "endSec": 11.323
+    },
+    {
+     "text": "to",
+     "startSec": 11.323,
+     "endSec": 11.623
+    },
+    {
+     "text": "find",
+     "startSec": 11.623,
+     "endSec": 11.803
+    },
+    {
+     "text": "a",
+     "startSec": 11.803,
+     "endSec": 11.983
+    },
+    {
+     "text": "good",
+     "startSec": 11.983,
+     "endSec": 12.143
+    },
+    {
+     "text": "place.",
+     "startSec": 12.143,
+     "endSec": 12.463
+    }
+   ],
+   "linking": [
+    {
+     "span": "left home",
+     "type": "elision",
+     "ipa": "/lɛf hoʊm/",
+     "noteJa": "left の語尾の /t/ が /f/ と次の home の /h/ に挟まれて脱落し、「レフト ホーム」ではなく「レフ ホーム」のように聞こえます。"
+    },
+    {
+     "span": "find a",
+     "type": "linking",
+     "ipa": "/faɪnd‿ə/",
+     "noteJa": "find の語尾の /d/ が次の a の母音につながって、「ファインド ア」ではなく「ファインダ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 13.95,
+   "endSec": 18.97,
+   "text": "The park was almost full, but we found a nice spot next to a tall tree.",
+   "translationJa": "公園はもうほとんどいっぱいでしたが、背の高い木の隣にいい場所を見つけました。",
+   "chunks": [
+    {
+     "text": "The park was almost full,",
+     "startSec": 13.95,
+     "endSec": 15.33
+    },
+    {
+     "text": "but we found a nice spot next to a tall tree.",
+     "startSec": 15.69,
+     "endSec": 18.11
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 13.95,
+     "endSec": 14.03
+    },
+    {
+     "text": "park",
+     "startSec": 14.03,
+     "endSec": 14.27
+    },
+    {
+     "text": "was",
+     "startSec": 14.27,
+     "endSec": 14.53
+    },
+    {
+     "text": "almost",
+     "startSec": 14.53,
+     "endSec": 14.89
+    },
+    {
+     "text": "full,",
+     "startSec": 14.89,
+     "endSec": 15.33
+    },
+    {
+     "text": "but",
+     "startSec": 15.69,
+     "endSec": 15.81
+    },
+    {
+     "text": "we",
+     "startSec": 15.81,
+     "endSec": 15.93
+    },
+    {
+     "text": "found",
+     "startSec": 15.93,
+     "endSec": 16.17
+    },
+    {
+     "text": "a",
+     "startSec": 16.17,
+     "endSec": 16.33
+    },
+    {
+     "text": "nice",
+     "startSec": 16.33,
+     "endSec": 16.55
+    },
+    {
+     "text": "spot",
+     "startSec": 16.55,
+     "endSec": 16.89
+    },
+    {
+     "text": "next",
+     "startSec": 16.89,
+     "endSec": 17.23
+    },
+    {
+     "text": "to",
+     "startSec": 17.23,
+     "endSec": 17.49
+    },
+    {
+     "text": "a",
+     "startSec": 17.49,
+     "endSec": 17.57
+    },
+    {
+     "text": "tall",
+     "startSec": 17.57,
+     "endSec": 17.77
+    },
+    {
+     "text": "tree.",
+     "startSec": 17.77,
+     "endSec": 18.11
+    }
+   ],
+   "linking": [
+    {
+     "span": "almost full,",
+     "type": "elision",
+     "ipa": "/ˈɔlmoʊs fʊl/",
+     "noteJa": "almost の語尾の /t/ が、次の full の /f/ の前で落ちて、「オールモスト フル」ではなく「オールモウス フル」のように聞こえます。"
+    },
+    {
+     "span": "next to",
+     "type": "elision",
+     "ipa": "/nɛks tə/",
+     "noteJa": "next の語尾の /t/ が、次の to の /t/ と重なるため落ちて、「ネクスト トゥ」ではなく「ネクス トゥ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 19.47,
+   "endSec": 23.376,
+   "text": "My friend brought a big blue sheet, and we sat down on it.",
+   "translationJa": "友達が大きな青いシートを持ってきてくれて、その上に座りました。",
+   "chunks": [
+    {
+     "text": "My friend brought a big blue sheet,",
+     "startSec": 19.47,
+     "endSec": 21.23
+    },
+    {
+     "text": "and we sat down on it.",
+     "startSec": 21.23,
+     "endSec": 22.63
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 19.47,
+     "endSec": 19.59
+    },
+    {
+     "text": "friend",
+     "startSec": 19.59,
+     "endSec": 19.93
+    },
+    {
+     "text": "brought",
+     "startSec": 19.93,
+     "endSec": 20.21
+    },
+    {
+     "text": "a",
+     "startSec": 20.21,
+     "endSec": 20.41
+    },
+    {
+     "text": "big",
+     "startSec": 20.41,
+     "endSec": 20.63
+    },
+    {
+     "text": "blue",
+     "startSec": 20.63,
+     "endSec": 20.85
+    },
+    {
+     "text": "sheet,",
+     "startSec": 20.85,
+     "endSec": 21.23
+    },
+    {
+     "text": "and",
+     "startSec": 21.23,
+     "endSec": 21.63
+    },
+    {
+     "text": "we",
+     "startSec": 21.63,
+     "endSec": 21.77
+    },
+    {
+     "text": "sat",
+     "startSec": 21.77,
+     "endSec": 21.99
+    },
+    {
+     "text": "down",
+     "startSec": 21.99,
+     "endSec": 22.25
+    },
+    {
+     "text": "on",
+     "startSec": 22.25,
+     "endSec": 22.45
+    },
+    {
+     "text": "it.",
+     "startSec": 22.45,
+     "endSec": 22.63
+    }
+   ],
+   "linking": [
+    {
+     "span": "brought a",
+     "type": "flapping",
+     "ipa": "/ˈbrɔɾə/",
+     "noteJa": "brought の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「ブロート ア」ではなく「ブローラ」のように聞こえます。"
+    },
+    {
+     "span": "sat down",
+     "type": "elision",
+     "ipa": "/sæ daʊn/",
+     "noteJa": "sat の語尾の /t/ が、次の down の /d/ の前で落ちて、「サット ダウン」ではなく「サッダウン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 23.876,
+   "endSec": 28.021,
+   "text": "I brought rice balls, and she made sandwiches with eggs and ham.",
+   "translationJa": "わたしはおにぎりを持っていき、友達は卵とハムのサンドイッチを作ってきました。",
+   "chunks": [
+    {
+     "text": "I brought rice balls,",
+     "startSec": 23.876,
+     "endSec": 24.856
+    },
+    {
+     "text": "and she made sandwiches with eggs and ham.",
+     "startSec": 24.856,
+     "endSec": 27.156
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 23.876,
+     "endSec": 23.956
+    },
+    {
+     "text": "brought",
+     "startSec": 23.956,
+     "endSec": 24.176
+    },
+    {
+     "text": "rice",
+     "startSec": 24.176,
+     "endSec": 24.476
+    },
+    {
+     "text": "balls,",
+     "startSec": 24.476,
+     "endSec": 24.856
+    },
+    {
+     "text": "and",
+     "startSec": 24.856,
+     "endSec": 25.276
+    },
+    {
+     "text": "she",
+     "startSec": 25.276,
+     "endSec": 25.456
+    },
+    {
+     "text": "made",
+     "startSec": 25.456,
+     "endSec": 25.636
+    },
+    {
+     "text": "sandwiches",
+     "startSec": 25.636,
+     "endSec": 26.156
+    },
+    {
+     "text": "with",
+     "startSec": 26.156,
+     "endSec": 26.536
+    },
+    {
+     "text": "eggs",
+     "startSec": 26.536,
+     "endSec": 26.716
+    },
+    {
+     "text": "and",
+     "startSec": 26.716,
+     "endSec": 26.916
+    },
+    {
+     "text": "ham.",
+     "startSec": 26.916,
+     "endSec": 27.156
+    }
+   ],
+   "linking": [
+    {
+     "span": "sandwiches",
+     "type": "elision",
+     "ipa": "/ˈsænwɪtʃɪz/",
+     "noteJa": "sandwiches の途中の /d/ が /n/ と /w/ に挟まれて発音されず、「サンドウィッチズ」ではなく「サンウィッチズ」のように聞こえます。"
+    },
+    {
+     "span": "eggs and",
+     "type": "linking",
+     "ipa": "/ɛɡz‿ən/",
+     "noteJa": "eggs の語尾の /z/ が次の and の母音につながって、「エッグズ アンド」ではなく「エッグザン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 28.521,
+   "endSec": 33.287,
+   "text": "The pink flowers moved in the wind, and petals kept falling on our food.",
+   "translationJa": "ピンクの花が風に揺れて、花びらがお弁当の上にずっと落ちてきました。",
+   "chunks": [
+    {
+     "text": "The pink flowers moved in the wind,",
+     "startSec": 28.521,
+     "endSec": 30.261
+    },
+    {
+     "text": "and petals kept falling on our food.",
+     "startSec": 30.581,
+     "endSec": 32.441
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 28.521,
+     "endSec": 28.601
+    },
+    {
+     "text": "pink",
+     "startSec": 28.601,
+     "endSec": 28.821
+    },
+    {
+     "text": "flowers",
+     "startSec": 28.821,
+     "endSec": 29.201
+    },
+    {
+     "text": "moved",
+     "startSec": 29.201,
+     "endSec": 29.701
+    },
+    {
+     "text": "in",
+     "startSec": 29.701,
+     "endSec": 29.921
+    },
+    {
+     "text": "the",
+     "startSec": 29.921,
+     "endSec": 30.021
+    },
+    {
+     "text": "wind,",
+     "startSec": 30.021,
+     "endSec": 30.261
+    },
+    {
+     "text": "and",
+     "startSec": 30.581,
+     "endSec": 30.741
+    },
+    {
+     "text": "petals",
+     "startSec": 30.741,
+     "endSec": 31.141
+    },
+    {
+     "text": "kept",
+     "startSec": 31.141,
+     "endSec": 31.361
+    },
+    {
+     "text": "falling",
+     "startSec": 31.361,
+     "endSec": 31.721
+    },
+    {
+     "text": "on",
+     "startSec": 31.721,
+     "endSec": 31.981
+    },
+    {
+     "text": "our",
+     "startSec": 31.981,
+     "endSec": 32.141
+    },
+    {
+     "text": "food.",
+     "startSec": 32.141,
+     "endSec": 32.441
+    }
+   ],
+   "linking": [
+    {
+     "span": "moved in",
+     "type": "linking",
+     "ipa": "/muvd‿ɪn/",
+     "noteJa": "moved の語尾の /d/ が次の in の母音につながって、「ムーブド イン」ではなく「ムーヴディン」のように一息で聞こえます。"
+    },
+    {
+     "span": "kept falling",
+     "type": "elision",
+     "ipa": "/kɛp ˈfɔlɪŋ/",
+     "noteJa": "kept の語尾の /t/ が /p/ と次の falling の /f/ に挟まれて脱落し、「ケプト フォーリング」ではなく「ケップ フォーリング」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 33.787,
+   "endSec": 38.025,
+   "text": "We ate slowly and talked for hours about school and our families.",
+   "translationJa": "ゆっくり食べながら、学校のことやお互いの家族のことを何時間も話しました。",
+   "chunks": [
+    {
+     "text": "We ate slowly",
+     "startSec": 33.787,
+     "endSec": 34.447
+    },
+    {
+     "text": "and talked for hours about school and our families.",
+     "startSec": 34.447,
+     "endSec": 37.007
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 33.787,
+     "endSec": 33.887
+    },
+    {
+     "text": "ate",
+     "startSec": 33.887,
+     "endSec": 34.087
+    },
+    {
+     "text": "slowly",
+     "startSec": 34.087,
+     "endSec": 34.447
+    },
+    {
+     "text": "and",
+     "startSec": 34.447,
+     "endSec": 34.787
+    },
+    {
+     "text": "talked",
+     "startSec": 34.787,
+     "endSec": 34.987
+    },
+    {
+     "text": "for",
+     "startSec": 34.987,
+     "endSec": 35.307
+    },
+    {
+     "text": "hours",
+     "startSec": 35.307,
+     "endSec": 35.567
+    },
+    {
+     "text": "about",
+     "startSec": 35.567,
+     "endSec": 35.887
+    },
+    {
+     "text": "school",
+     "startSec": 35.887,
+     "endSec": 36.187
+    },
+    {
+     "text": "and",
+     "startSec": 36.187,
+     "endSec": 36.487
+    },
+    {
+     "text": "our",
+     "startSec": 36.487,
+     "endSec": 36.647
+    },
+    {
+     "text": "families.",
+     "startSec": 36.647,
+     "endSec": 37.007
+    }
+   ],
+   "linking": [
+    {
+     "span": "talked for",
+     "type": "elision",
+     "ipa": "/tɔk fɔr/",
+     "noteJa": "talked の語尾の /t/ が /k/ と次の for の /f/ に挟まれて脱落し、「トークト フォー」ではなく「トーク フォー」のように聞こえます。"
+    },
+    {
+     "span": "families.",
+     "type": "elision",
+     "ipa": "/ˈfæmliz/",
+     "noteJa": "families の真ん中の母音が抜けて、「ファミリーズ」ではなく「ファムリーズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 38.525,
+   "endSec": 42.794,
+   "text": "In the afternoon, it got a little cold, so we drank hot tea.",
+   "translationJa": "午後になると少し寒くなったので、温かいお茶を飲みました。",
+   "chunks": [
+    {
+     "text": "In the afternoon,",
+     "startSec": 38.525,
+     "endSec": 39.205
+    },
+    {
+     "text": "it got a little cold,",
+     "startSec": 39.205,
+     "endSec": 40.485
+    },
+    {
+     "text": "so we drank hot tea.",
+     "startSec": 40.845,
+     "endSec": 41.925
+    }
+   ],
+   "words": [
+    {
+     "text": "In",
+     "startSec": 38.525,
+     "endSec": 38.625
+    },
+    {
+     "text": "the",
+     "startSec": 38.625,
+     "endSec": 38.745
+    },
+    {
+     "text": "afternoon,",
+     "startSec": 38.745,
+     "endSec": 39.205
+    },
+    {
+     "text": "it",
+     "startSec": 39.205,
+     "endSec": 39.645
+    },
+    {
+     "text": "got",
+     "startSec": 39.645,
+     "endSec": 39.805
+    },
+    {
+     "text": "a",
+     "startSec": 39.805,
+     "endSec": 39.945
+    },
+    {
+     "text": "little",
+     "startSec": 39.945,
+     "endSec": 40.125
+    },
+    {
+     "text": "cold,",
+     "startSec": 40.125,
+     "endSec": 40.485
+    },
+    {
+     "text": "so",
+     "startSec": 40.845,
+     "endSec": 40.965
+    },
+    {
+     "text": "we",
+     "startSec": 40.965,
+     "endSec": 41.105
+    },
+    {
+     "text": "drank",
+     "startSec": 41.105,
+     "endSec": 41.325
+    },
+    {
+     "text": "hot",
+     "startSec": 41.325,
+     "endSec": 41.645
+    },
+    {
+     "text": "tea.",
+     "startSec": 41.645,
+     "endSec": 41.925
+    }
+   ],
+   "linking": [
+    {
+     "span": "got a",
+     "type": "flapping",
+     "ipa": "/ˈɡɑɾə/",
+     "noteJa": "got の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「ガット ア」ではなく「ガラ」のように聞こえます。"
+    },
+    {
+     "span": "hot tea.",
+     "type": "elision",
+     "ipa": "/hɑ ti/",
+     "noteJa": "hot の語尾の /t/ が次の tea の /t/ と重なって 1 回分になり、「ホット ティー」ではなく「ハッティー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 43.294,
+   "endSec": 46.703,
+   "text": "Just before sunset, the lights in the trees came on.",
+   "translationJa": "日が沈む少し前に、木々のライトがつきました。",
+   "chunks": [
+    {
+     "text": "Just before sunset,",
+     "startSec": 43.294,
+     "endSec": 44.374
+    },
+    {
+     "text": "the lights in the trees came on.",
+     "startSec": 44.374,
+     "endSec": 46.194
+    }
+   ],
+   "words": [
+    {
+     "text": "Just",
+     "startSec": 43.294,
+     "endSec": 43.474
+    },
+    {
+     "text": "before",
+     "startSec": 43.474,
+     "endSec": 43.854
+    },
+    {
+     "text": "sunset,",
+     "startSec": 43.854,
+     "endSec": 44.374
+    },
+    {
+     "text": "the",
+     "startSec": 44.374,
+     "endSec": 44.774
+    },
+    {
+     "text": "lights",
+     "startSec": 44.774,
+     "endSec": 45.014
+    },
+    {
+     "text": "in",
+     "startSec": 45.014,
+     "endSec": 45.234
+    },
+    {
+     "text": "the",
+     "startSec": 45.234,
+     "endSec": 45.334
+    },
+    {
+     "text": "trees",
+     "startSec": 45.334,
+     "endSec": 45.554
+    },
+    {
+     "text": "came",
+     "startSec": 45.554,
+     "endSec": 45.894
+    },
+    {
+     "text": "on.",
+     "startSec": 45.894,
+     "endSec": 46.194
+    }
+   ],
+   "linking": [
+    {
+     "span": "Just before",
+     "type": "elision",
+     "ipa": "/dʒʌs bɪˈfɔr/",
+     "noteJa": "Just の語尾の /t/ が、次の before の /b/ の前で落ちて、「ジャスト ビフォー」ではなく「ジャス ビフォー」のように聞こえます。"
+    },
+    {
+     "span": "lights in",
+     "type": "linking",
+     "ipa": "/laɪts‿ɪn/",
+     "noteJa": "lights の語尾の /s/ が次の in の母音につながって、「ライツ イン」ではなく「ライツィン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 47.203,
+   "endSec": 51.381,
+   "text": "The flowers looked different in the soft light. They were so beautiful.",
+   "translationJa": "やわらかな光の中で、花は昼間とは違って見えました。本当にきれいでした。",
+   "chunks": [
+    {
+     "text": "The flowers looked different in the soft light.",
+     "startSec": 47.203,
+     "endSec": 49.343
+    },
+    {
+     "text": "They were so beautiful.",
+     "startSec": 49.903,
+     "endSec": 50.863
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 47.203,
+     "endSec": 47.283
+    },
+    {
+     "text": "flowers",
+     "startSec": 47.283,
+     "endSec": 47.563
+    },
+    {
+     "text": "looked",
+     "startSec": 47.563,
+     "endSec": 48.023
+    },
+    {
+     "text": "different",
+     "startSec": 48.023,
+     "endSec": 48.363
+    },
+    {
+     "text": "in",
+     "startSec": 48.363,
+     "endSec": 48.683
+    },
+    {
+     "text": "the",
+     "startSec": 48.683,
+     "endSec": 48.803
+    },
+    {
+     "text": "soft",
+     "startSec": 48.803,
+     "endSec": 49.043
+    },
+    {
+     "text": "light.",
+     "startSec": 49.043,
+     "endSec": 49.343
+    },
+    {
+     "text": "They",
+     "startSec": 49.903,
+     "endSec": 50.043
+    },
+    {
+     "text": "were",
+     "startSec": 50.043,
+     "endSec": 50.223
+    },
+    {
+     "text": "so",
+     "startSec": 50.223,
+     "endSec": 50.503
+    },
+    {
+     "text": "beautiful.",
+     "startSec": 50.503,
+     "endSec": 50.863
+    }
+   ],
+   "linking": [
+    {
+     "span": "looked different",
+     "type": "elision",
+     "ipa": "/lʊk ˈdɪfrənt/",
+     "noteJa": "looked の語尾の /t/ が /k/ と次の different の /d/ に挟まれて脱落し、「ルックト ディファレント」ではなく「ルック ディフレント」のように聞こえます。"
+    },
+    {
+     "span": "soft light.",
+     "type": "elision",
+     "ipa": "/sɑf laɪt/",
+     "noteJa": "soft の語尾の /t/ が /f/ と次の light の /l/ に挟まれて脱落し、「ソフト ライト」ではなく「ソフ ライト」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 51.881,
+   "endSec": 56.374,
+   "text": "We packed up and went home at about eight, a little tired but happy.",
+   "translationJa": "夜 8 時ごろに片づけて家に帰りました。少し疲れたけれど、幸せな気分でした。",
+   "chunks": [
+    {
+     "text": "We packed up and went home at about eight,",
+     "startSec": 51.881,
+     "endSec": 53.881
+    },
+    {
+     "text": "a little tired but happy.",
+     "startSec": 53.881,
+     "endSec": 55.481
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 51.881,
+     "endSec": 51.981
+    },
+    {
+     "text": "packed",
+     "startSec": 51.981,
+     "endSec": 52.201
+    },
+    {
+     "text": "up",
+     "startSec": 52.201,
+     "endSec": 52.521
+    },
+    {
+     "text": "and",
+     "startSec": 52.521,
+     "endSec": 52.721
+    },
+    {
+     "text": "went",
+     "startSec": 52.721,
+     "endSec": 52.901
+    },
+    {
+     "text": "home",
+     "startSec": 52.901,
+     "endSec": 53.201
+    },
+    {
+     "text": "at",
+     "startSec": 53.201,
+     "endSec": 53.401
+    },
+    {
+     "text": "about",
+     "startSec": 53.401,
+     "endSec": 53.581
+    },
+    {
+     "text": "eight,",
+     "startSec": 53.581,
+     "endSec": 53.881
+    },
+    {
+     "text": "a",
+     "startSec": 53.881,
+     "endSec": 54.281
+    },
+    {
+     "text": "little",
+     "startSec": 54.281,
+     "endSec": 54.541
+    },
+    {
+     "text": "tired",
+     "startSec": 54.541,
+     "endSec": 54.921
+    },
+    {
+     "text": "but",
+     "startSec": 54.921,
+     "endSec": 55.201
+    },
+    {
+     "text": "happy.",
+     "startSec": 55.201,
+     "endSec": 55.481
+    }
+   ],
+   "linking": [
+    {
+     "span": "packed up",
+     "type": "linking",
+     "ipa": "/pækt‿ʌp/",
+     "noteJa": "packed の語尾の /t/ が次の up の母音につながって、「パックト アップ」ではなく「パクタップ」のように一息で聞こえます。"
+    },
+    {
+     "span": "went home",
+     "type": "elision",
+     "ipa": "/wɛn hoʊm/",
+     "noteJa": "went の語尾の /t/ が /n/ と次の home の /h/ に挟まれて脱落し、「ウェント ホーム」ではなく「ウェン ホウム」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "speaker": "narrator",
+   "startSec": 56.874,
+   "endSec": 60.69,
+   "text": "Next spring, I want to go again with my whole family.",
+   "translationJa": "来年の春は、家族みんなでまた行きたいです。",
+   "chunks": [
+    {
+     "text": "Next spring,",
+     "startSec": 56.874,
+     "endSec": 57.534
+    },
+    {
+     "text": "I want to go again with my whole family.",
+     "startSec": 57.534,
+     "endSec": 59.814
+    }
+   ],
+   "words": [
+    {
+     "text": "Next",
+     "startSec": 56.874,
+     "endSec": 57.134
+    },
+    {
+     "text": "spring,",
+     "startSec": 57.134,
+     "endSec": 57.534
+    },
+    {
+     "text": "I",
+     "startSec": 57.534,
+     "endSec": 57.974
+    },
+    {
+     "text": "want",
+     "startSec": 57.974,
+     "endSec": 58.134
+    },
+    {
+     "text": "to",
+     "startSec": 58.134,
+     "endSec": 58.274
+    },
+    {
+     "text": "go",
+     "startSec": 58.274,
+     "endSec": 58.414
+    },
+    {
+     "text": "again",
+     "startSec": 58.414,
+     "endSec": 58.774
+    },
+    {
+     "text": "with",
+     "startSec": 58.774,
+     "endSec": 59.014
+    },
+    {
+     "text": "my",
+     "startSec": 59.014,
+     "endSec": 59.174
+    },
+    {
+     "text": "whole",
+     "startSec": 59.174,
+     "endSec": 59.394
+    },
+    {
+     "text": "family.",
+     "startSec": 59.394,
+     "endSec": 59.814
+    }
+   ],
+   "linking": [
+    {
+     "span": "Next spring,",
+     "type": "elision",
+     "ipa": "/nɛks sprɪŋ/",
+     "noteJa": "Next の語尾の /t/ が /s/ と次の spring の /s/ に挟まれて脱落し、「ネクスト スプリング」ではなく「ネクス スプリング」のように聞こえます。"
+    },
+    {
+     "span": "want to",
+     "type": "reduction",
+     "ipa": "/ˈwɑnə/",
+     "noteJa": "want to が縮まって /ˈwɑnə/ になり、「ウォント トゥー」ではなく「ワナ」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

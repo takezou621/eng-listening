@@ -1,0 +1,127 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "at-the-print-shop",
+ "lines": {
+  "L01_male.wav": {
+   "index": 1,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Good morning. What can I print for you today?",
+   "chars": 45,
+   "durationSec": 2.5,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_female.wav": {
+   "index": 2,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Hi. I need ten posters for a school event, in color.",
+   "chars": 52,
+   "durationSec": 3.857,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_male.wav": {
+   "index": 3,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "No problem, we can make those. What size would be best for you?",
+   "chars": 63,
+   "durationSec": 3.899,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_female.wav": {
+   "index": 4,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "I'm not sure. I think one big sheet would look great on the wall.",
+   "chars": 65,
+   "durationSec": 3.914,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_male.wav": {
+   "index": 5,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Then this one might be good. It comes in white paper or gray paper.",
+   "chars": 67,
+   "durationSec": 4.173,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_female.wav": {
+   "index": 6,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "White is fine. Can you put my name in the bottom corner, too?",
+   "chars": 61,
+   "durationSec": 3.898,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_male.wav": {
+   "index": 7,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Of course. I can put it there in black. When can you come back?",
+   "chars": 63,
+   "durationSec": 3.931,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_female.wav": {
+   "index": 8,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "I can come back at four this afternoon. Would that be okay?",
+   "chars": 59,
+   "durationSec": 3.671,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_male.wav": {
+   "index": 9,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Four is fine. That comes to thirty dollars for all ten.",
+   "chars": 55,
+   "durationSec": 3.52,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_female.wav": {
+   "index": 10,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Great. I can pay by card right now, if that's all right.",
+   "chars": 56,
+   "durationSec": 4.203,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_male.wav": {
+   "index": 11,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Thank you. Your posters will be ready in plenty of time.",
+   "chars": 56,
+   "durationSec": 3.232,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L12_female.wav": {
+   "index": 12,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Thanks a lot. I'm glad I can get them done so quickly.",
+   "chars": 54,
+   "durationSec": 3.485,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 696,
+  "lessonRequests": 12,
+  "monthChars": 92400,
+  "monthRequests": 1267,
+  "monthlyStopChars": 900000
+ }
+}

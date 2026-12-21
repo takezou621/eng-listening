@@ -1,0 +1,1183 @@
+{
+ "id": "at-the-print-shop",
+ "title": "At the Print Shop",
+ "titleJa": "印刷店でポスターを印刷してもらう",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "print-shop",
+ "audio": "audio.m4a",
+ "durationSec": 49.782,
+ "speakerNames": {
+  "female": "Aya",
+  "male": "Tom"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-21T22:44:32Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "male",
+   "startSec": 0.0,
+   "endSec": 2.5,
+   "text": "Good morning. What can I print for you today?",
+   "translationJa": "おはようございます。今日は何を印刷しましょうか?",
+   "chunks": [
+    {
+     "text": "Good morning.",
+     "startSec": 0.0,
+     "endSec": 0.46
+    },
+    {
+     "text": "What can I print for you today?",
+     "startSec": 0.82,
+     "endSec": 1.98
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 0.0,
+     "endSec": 0.14
+    },
+    {
+     "text": "morning.",
+     "startSec": 0.14,
+     "endSec": 0.46
+    },
+    {
+     "text": "What",
+     "startSec": 0.82,
+     "endSec": 0.92
+    },
+    {
+     "text": "can",
+     "startSec": 0.92,
+     "endSec": 1.06
+    },
+    {
+     "text": "I",
+     "startSec": 1.06,
+     "endSec": 1.16
+    },
+    {
+     "text": "print",
+     "startSec": 1.16,
+     "endSec": 1.36
+    },
+    {
+     "text": "for",
+     "startSec": 1.36,
+     "endSec": 1.6
+    },
+    {
+     "text": "you",
+     "startSec": 1.6,
+     "endSec": 1.72
+    },
+    {
+     "text": "today?",
+     "startSec": 1.72,
+     "endSec": 1.98
+    }
+   ],
+   "linking": [
+    {
+     "span": "Good morning.",
+     "type": "assimilation",
+     "ipa": "/ɡʊb ˈmɔrnɪŋ/",
+     "noteJa": "Good の語尾の /d/ が次の両唇音 /m/ の影響で /b/ に近づき、破裂せずに次へ移るため、「グッド モーニング」ではなく「グッモーニング」のように聞こえます。"
+    },
+    {
+     "span": "What can",
+     "type": "assimilation",
+     "ipa": "/wʌk kən/",
+     "noteJa": "What の語尾の /t/ が次の軟口蓋音 /k/ の影響で /k/ に近づき、破裂せずに次へ移るため、「ワット キャン」ではなく「ワッカン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "female",
+   "startSec": 3.0,
+   "endSec": 6.858,
+   "text": "Hi. I need ten posters for a school event, in color.",
+   "translationJa": "こんにちは。学校のイベント用のポスターを、カラーで 10 枚お願いしたいんです。",
+   "chunks": [
+    {
+     "text": "Hi.",
+     "startSec": 3.0,
+     "endSec": 3.32
+    },
+    {
+     "text": "I need ten posters for a school event,",
+     "startSec": 3.58,
+     "endSec": 5.5
+    },
+    {
+     "text": "in color.",
+     "startSec": 5.5,
+     "endSec": 6.3
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi.",
+     "startSec": 3.0,
+     "endSec": 3.32
+    },
+    {
+     "text": "I",
+     "startSec": 3.58,
+     "endSec": 3.72
+    },
+    {
+     "text": "need",
+     "startSec": 3.72,
+     "endSec": 3.88
+    },
+    {
+     "text": "ten",
+     "startSec": 3.88,
+     "endSec": 4.16
+    },
+    {
+     "text": "posters",
+     "startSec": 4.16,
+     "endSec": 4.58
+    },
+    {
+     "text": "for",
+     "startSec": 4.58,
+     "endSec": 4.9
+    },
+    {
+     "text": "a",
+     "startSec": 4.9,
+     "endSec": 4.98
+    },
+    {
+     "text": "school",
+     "startSec": 4.98,
+     "endSec": 5.2
+    },
+    {
+     "text": "event,",
+     "startSec": 5.2,
+     "endSec": 5.5
+    },
+    {
+     "text": "in",
+     "startSec": 5.5,
+     "endSec": 5.96
+    },
+    {
+     "text": "color.",
+     "startSec": 5.96,
+     "endSec": 6.3
+    }
+   ],
+   "linking": [
+    {
+     "span": "ten posters",
+     "type": "assimilation",
+     "ipa": "/tɛm ˈpoʊstərz/",
+     "noteJa": "ten の語尾の /n/ が次の両唇音 /p/ に合わせて /m/ に変わり、「テン ポスターズ」ではなく「テムポウスターズ」のように唇を閉じて聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "startSec": 7.358,
+   "endSec": 11.256,
+   "text": "No problem, we can make those. What size would be best for you?",
+   "translationJa": "大丈夫ですよ、お作りできます。サイズはどれがよろしいですか?",
+   "chunks": [
+    {
+     "text": "No problem, we can make those.",
+     "startSec": 7.358,
+     "endSec": 8.838
+    },
+    {
+     "text": "What size would be best for you?",
+     "startSec": 9.358,
+     "endSec": 10.798
+    }
+   ],
+   "words": [
+    {
+     "text": "No",
+     "startSec": 7.358,
+     "endSec": 7.498
+    },
+    {
+     "text": "problem,",
+     "startSec": 7.498,
+     "endSec": 7.878
+    },
+    {
+     "text": "we",
+     "startSec": 8.138,
+     "endSec": 8.218
+    },
+    {
+     "text": "can",
+     "startSec": 8.218,
+     "endSec": 8.338
+    },
+    {
+     "text": "make",
+     "startSec": 8.338,
+     "endSec": 8.498
+    },
+    {
+     "text": "those.",
+     "startSec": 8.498,
+     "endSec": 8.838
+    },
+    {
+     "text": "What",
+     "startSec": 9.358,
+     "endSec": 9.478
+    },
+    {
+     "text": "size",
+     "startSec": 9.478,
+     "endSec": 9.698
+    },
+    {
+     "text": "would",
+     "startSec": 9.698,
+     "endSec": 9.978
+    },
+    {
+     "text": "be",
+     "startSec": 9.978,
+     "endSec": 10.118
+    },
+    {
+     "text": "best",
+     "startSec": 10.118,
+     "endSec": 10.318
+    },
+    {
+     "text": "for",
+     "startSec": 10.318,
+     "endSec": 10.598
+    },
+    {
+     "text": "you?",
+     "startSec": 10.598,
+     "endSec": 10.798
+    }
+   ],
+   "linking": [
+    {
+     "span": "can make",
+     "type": "assimilation",
+     "ipa": "/kəm meɪk/",
+     "noteJa": "弱化した can (/kən/) の語尾の /n/ が次の両唇音 /m/ に合わせて /m/ に変わり、「キャン メイク」ではなく「カムメイク」のように唇を閉じて聞こえます。"
+    },
+    {
+     "span": "would be",
+     "type": "assimilation",
+     "ipa": "/wʊb bi/",
+     "noteJa": "would の語尾の /d/ が次の /b/ (両唇音) の影響で /b/ になり、「ウッドビー」ではなく「ウッビー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "startSec": 11.756,
+   "endSec": 15.67,
+   "text": "I'm not sure. I think one big sheet would look great on the wall.",
+   "translationJa": "よくわからなくて。壁に貼るので、大きいサイズがいいと思います。",
+   "chunks": [
+    {
+     "text": "I'm not sure.",
+     "startSec": 11.756,
+     "endSec": 12.436
+    },
+    {
+     "text": "I think one big sheet would look great on the wall.",
+     "startSec": 12.756,
+     "endSec": 15.116
+    }
+   ],
+   "words": [
+    {
+     "text": "I'm",
+     "startSec": 11.756,
+     "endSec": 11.916
+    },
+    {
+     "text": "not",
+     "startSec": 11.916,
+     "endSec": 12.076
+    },
+    {
+     "text": "sure.",
+     "startSec": 12.076,
+     "endSec": 12.436
+    },
+    {
+     "text": "I",
+     "startSec": 12.756,
+     "endSec": 12.936
+    },
+    {
+     "text": "think",
+     "startSec": 12.936,
+     "endSec": 13.136
+    },
+    {
+     "text": "one",
+     "startSec": 13.136,
+     "endSec": 13.376
+    },
+    {
+     "text": "big",
+     "startSec": 13.376,
+     "endSec": 13.596
+    },
+    {
+     "text": "sheet",
+     "startSec": 13.596,
+     "endSec": 13.876
+    },
+    {
+     "text": "would",
+     "startSec": 13.876,
+     "endSec": 14.136
+    },
+    {
+     "text": "look",
+     "startSec": 14.136,
+     "endSec": 14.316
+    },
+    {
+     "text": "great",
+     "startSec": 14.316,
+     "endSec": 14.616
+    },
+    {
+     "text": "on",
+     "startSec": 14.616,
+     "endSec": 14.816
+    },
+    {
+     "text": "the",
+     "startSec": 14.816,
+     "endSec": 14.916
+    },
+    {
+     "text": "wall.",
+     "startSec": 14.916,
+     "endSec": 15.116
+    }
+   ],
+   "linking": [
+    {
+     "span": "one big",
+     "type": "assimilation",
+     "ipa": "/wʌm bɪɡ/",
+     "noteJa": "one の語尾の /n/ が次の両唇音 /b/ に合わせて /m/ に変わり、「ワン ビッグ」ではなく「ワムビッグ」のように唇を閉じて聞こえます。"
+    },
+    {
+     "span": "great on",
+     "type": "flapping",
+     "ipa": "/ɡreɪɾ‿ɑn/",
+     "noteJa": "great の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「グレイト オン」ではなく「グレイロン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "startSec": 16.17,
+   "endSec": 20.343,
+   "text": "Then this one might be good. It comes in white paper or gray paper.",
+   "translationJa": "それなら、こちらがいいと思います。紙は白とグレーがあります。",
+   "chunks": [
+    {
+     "text": "Then this one might be good.",
+     "startSec": 16.17,
+     "endSec": 17.33
+    },
+    {
+     "text": "It comes in white paper or gray paper.",
+     "startSec": 17.33,
+     "endSec": 19.77
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 16.17,
+     "endSec": 16.31
+    },
+    {
+     "text": "this",
+     "startSec": 16.31,
+     "endSec": 16.45
+    },
+    {
+     "text": "one",
+     "startSec": 16.45,
+     "endSec": 16.67
+    },
+    {
+     "text": "might",
+     "startSec": 16.67,
+     "endSec": 16.87
+    },
+    {
+     "text": "be",
+     "startSec": 16.87,
+     "endSec": 17.07
+    },
+    {
+     "text": "good.",
+     "startSec": 17.07,
+     "endSec": 17.33
+    },
+    {
+     "text": "It",
+     "startSec": 17.33,
+     "endSec": 17.93
+    },
+    {
+     "text": "comes",
+     "startSec": 17.93,
+     "endSec": 18.13
+    },
+    {
+     "text": "in",
+     "startSec": 18.13,
+     "endSec": 18.33
+    },
+    {
+     "text": "white",
+     "startSec": 18.33,
+     "endSec": 18.57
+    },
+    {
+     "text": "paper",
+     "startSec": 18.57,
+     "endSec": 19.01
+    },
+    {
+     "text": "or",
+     "startSec": 19.01,
+     "endSec": 19.19
+    },
+    {
+     "text": "gray",
+     "startSec": 19.19,
+     "endSec": 19.37
+    },
+    {
+     "text": "paper.",
+     "startSec": 19.37,
+     "endSec": 19.77
+    }
+   ],
+   "linking": [
+    {
+     "span": "might be",
+     "type": "assimilation",
+     "ipa": "/maɪp bi/",
+     "noteJa": "might の語尾の /t/ が次の両唇音 /b/ の影響で /p/ に近づき、破裂せずに次へ移るため、「マイト ビー」ではなく「マイッビー」のように聞こえます。"
+    },
+    {
+     "span": "white paper",
+     "type": "assimilation",
+     "ipa": "/waɪp ˈpeɪpər/",
+     "noteJa": "white の語尾の /t/ が次の両唇音 /p/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ホワイト ペーパー」ではなく「ワイッペイパー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "startSec": 20.843,
+   "endSec": 24.741,
+   "text": "White is fine. Can you put my name in the bottom corner, too?",
+   "translationJa": "白でお願いします。下の隅にわたしの名前も入れてもらえますか?",
+   "chunks": [
+    {
+     "text": "White is fine.",
+     "startSec": 20.843,
+     "endSec": 21.583
+    },
+    {
+     "text": "Can you put my name in the bottom corner, too?",
+     "startSec": 22.043,
+     "endSec": 24.183
+    }
+   ],
+   "words": [
+    {
+     "text": "White",
+     "startSec": 20.843,
+     "endSec": 21.043
+    },
+    {
+     "text": "is",
+     "startSec": 21.043,
+     "endSec": 21.243
+    },
+    {
+     "text": "fine.",
+     "startSec": 21.243,
+     "endSec": 21.583
+    },
+    {
+     "text": "Can",
+     "startSec": 22.043,
+     "endSec": 22.163
+    },
+    {
+     "text": "you",
+     "startSec": 22.163,
+     "endSec": 22.283
+    },
+    {
+     "text": "put",
+     "startSec": 22.283,
+     "endSec": 22.463
+    },
+    {
+     "text": "my",
+     "startSec": 22.463,
+     "endSec": 22.623
+    },
+    {
+     "text": "name",
+     "startSec": 22.623,
+     "endSec": 22.823
+    },
+    {
+     "text": "in",
+     "startSec": 22.823,
+     "endSec": 23.003
+    },
+    {
+     "text": "the",
+     "startSec": 23.003,
+     "endSec": 23.103
+    },
+    {
+     "text": "bottom",
+     "startSec": 23.103,
+     "endSec": 23.343
+    },
+    {
+     "text": "corner,",
+     "startSec": 23.343,
+     "endSec": 23.623
+    },
+    {
+     "text": "too?",
+     "startSec": 23.983,
+     "endSec": 24.183
+    }
+   ],
+   "linking": [
+    {
+     "span": "put my",
+     "type": "assimilation",
+     "ipa": "/pʊp maɪ/",
+     "noteJa": "put の語尾の /t/ が次の /m/ (両唇音) に合わせて /p/ に変わり、「プットマイ」ではなく「プップマイ」のように聞こえます。"
+    },
+    {
+     "span": "name in",
+     "type": "linking",
+     "ipa": "/neɪm‿ɪn/",
+     "noteJa": "name の語尾の /m/ が次の in の母音につながって、「ネーム イン」ではなく「ネイミン」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "startSec": 25.241,
+   "endSec": 29.172,
+   "text": "Of course. I can put it there in black. When can you come back?",
+   "translationJa": "もちろんです。黒で入れておきますね。いつ取りに来られますか?",
+   "chunks": [
+    {
+     "text": "Of course.",
+     "startSec": 25.241,
+     "endSec": 25.561
+    },
+    {
+     "text": "I can put it there in black.",
+     "startSec": 26.061,
+     "endSec": 27.241
+    },
+    {
+     "text": "When can you come back?",
+     "startSec": 27.821,
+     "endSec": 28.621
+    }
+   ],
+   "words": [
+    {
+     "text": "Of",
+     "startSec": 25.241,
+     "endSec": 25.341
+    },
+    {
+     "text": "course.",
+     "startSec": 25.341,
+     "endSec": 25.561
+    },
+    {
+     "text": "I",
+     "startSec": 26.061,
+     "endSec": 26.181
+    },
+    {
+     "text": "can",
+     "startSec": 26.181,
+     "endSec": 26.321
+    },
+    {
+     "text": "put",
+     "startSec": 26.321,
+     "endSec": 26.521
+    },
+    {
+     "text": "it",
+     "startSec": 26.521,
+     "endSec": 26.621
+    },
+    {
+     "text": "there",
+     "startSec": 26.621,
+     "endSec": 26.801
+    },
+    {
+     "text": "in",
+     "startSec": 26.801,
+     "endSec": 26.981
+    },
+    {
+     "text": "black.",
+     "startSec": 26.981,
+     "endSec": 27.241
+    },
+    {
+     "text": "When",
+     "startSec": 27.821,
+     "endSec": 27.941
+    },
+    {
+     "text": "can",
+     "startSec": 27.941,
+     "endSec": 28.101
+    },
+    {
+     "text": "you",
+     "startSec": 28.101,
+     "endSec": 28.241
+    },
+    {
+     "text": "come",
+     "startSec": 28.241,
+     "endSec": 28.381
+    },
+    {
+     "text": "back?",
+     "startSec": 28.381,
+     "endSec": 28.621
+    }
+   ],
+   "linking": [
+    {
+     "span": "in black.",
+     "type": "assimilation",
+     "ipa": "/ɪm blæk/",
+     "noteJa": "in の語尾の /n/ が次の両唇音 /b/ に合わせて /m/ に変わり、「イン ブラック」ではなく「イムブラック」のように唇を閉じて聞こえます。"
+    },
+    {
+     "span": "When can",
+     "type": "assimilation",
+     "ipa": "/wɛŋ kən/",
+     "noteJa": "When の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「ウェン キャン」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "startSec": 29.672,
+   "endSec": 33.343,
+   "text": "I can come back at four this afternoon. Would that be okay?",
+   "translationJa": "今日の午後 4 時に取りに来られます。それで大丈夫ですか?",
+   "chunks": [
+    {
+     "text": "I can come back at four this afternoon.",
+     "startSec": 29.672,
+     "endSec": 31.552
+    },
+    {
+     "text": "Would that be okay?",
+     "startSec": 31.552,
+     "endSec": 32.892
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 29.672,
+     "endSec": 29.752
+    },
+    {
+     "text": "can",
+     "startSec": 29.752,
+     "endSec": 29.912
+    },
+    {
+     "text": "come",
+     "startSec": 29.912,
+     "endSec": 30.092
+    },
+    {
+     "text": "back",
+     "startSec": 30.092,
+     "endSec": 30.332
+    },
+    {
+     "text": "at",
+     "startSec": 30.332,
+     "endSec": 30.512
+    },
+    {
+     "text": "four",
+     "startSec": 30.512,
+     "endSec": 30.732
+    },
+    {
+     "text": "this",
+     "startSec": 30.732,
+     "endSec": 30.972
+    },
+    {
+     "text": "afternoon.",
+     "startSec": 30.972,
+     "endSec": 31.552
+    },
+    {
+     "text": "Would",
+     "startSec": 31.552,
+     "endSec": 32.172
+    },
+    {
+     "text": "that",
+     "startSec": 32.172,
+     "endSec": 32.352
+    },
+    {
+     "text": "be",
+     "startSec": 32.352,
+     "endSec": 32.552
+    },
+    {
+     "text": "okay?",
+     "startSec": 32.552,
+     "endSec": 32.892
+    }
+   ],
+   "linking": [
+    {
+     "span": "can come",
+     "type": "assimilation",
+     "ipa": "/kəŋ kʌm/",
+     "noteJa": "can の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「キャンカム」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+    },
+    {
+     "span": "that be",
+     "type": "assimilation",
+     "ipa": "/ðæp bi/",
+     "noteJa": "that の語尾の /t/ が次の両唇音 /b/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ザット ビー」ではなく「ザッビー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "startSec": 33.843,
+   "endSec": 37.363,
+   "text": "Four is fine. That comes to thirty dollars for all ten.",
+   "translationJa": "4 時で大丈夫です。10 枚全部で 30 ドルになります。",
+   "chunks": [
+    {
+     "text": "Four is fine.",
+     "startSec": 33.843,
+     "endSec": 34.603
+    },
+    {
+     "text": "That comes to thirty dollars for all ten.",
+     "startSec": 34.923,
+     "endSec": 36.823
+    }
+   ],
+   "words": [
+    {
+     "text": "Four",
+     "startSec": 33.843,
+     "endSec": 34.043
+    },
+    {
+     "text": "is",
+     "startSec": 34.043,
+     "endSec": 34.283
+    },
+    {
+     "text": "fine.",
+     "startSec": 34.283,
+     "endSec": 34.603
+    },
+    {
+     "text": "That",
+     "startSec": 34.923,
+     "endSec": 35.103
+    },
+    {
+     "text": "comes",
+     "startSec": 35.103,
+     "endSec": 35.303
+    },
+    {
+     "text": "to",
+     "startSec": 35.303,
+     "endSec": 35.543
+    },
+    {
+     "text": "thirty",
+     "startSec": 35.543,
+     "endSec": 35.691
+    },
+    {
+     "text": "dollars",
+     "startSec": 35.691,
+     "endSec": 35.863
+    },
+    {
+     "text": "for",
+     "startSec": 35.863,
+     "endSec": 36.403
+    },
+    {
+     "text": "all",
+     "startSec": 36.403,
+     "endSec": 36.563
+    },
+    {
+     "text": "ten.",
+     "startSec": 36.563,
+     "endSec": 36.823
+    }
+   ],
+   "linking": [
+    {
+     "span": "That comes",
+     "type": "assimilation",
+     "ipa": "/ðæk kʌmz/",
+     "noteJa": "That の語尾の /t/ が次の軟口蓋音 /k/ の影響で /k/ に近づき、破裂せずに次へ移るため、「ザット カムズ」ではなく「ザッカムズ」のように聞こえます。"
+    },
+    {
+     "span": "thirty",
+     "type": "flapping",
+     "ipa": "/ˈθɝɾi/",
+     "noteJa": "thirty の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「サーティー」ではなく「サーリー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "startSec": 37.863,
+   "endSec": 42.066,
+   "text": "Great. I can pay by card right now, if that's all right.",
+   "translationJa": "よかった。よければ、今カードで払います。",
+   "chunks": [
+    {
+     "text": "Great.",
+     "startSec": 37.863,
+     "endSec": 38.123
+    },
+    {
+     "text": "I can pay by card right now,",
+     "startSec": 38.543,
+     "endSec": 40.023
+    },
+    {
+     "text": "if that's all right.",
+     "startSec": 40.303,
+     "endSec": 41.163
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 37.863,
+     "endSec": 38.123
+    },
+    {
+     "text": "I",
+     "startSec": 38.543,
+     "endSec": 38.683
+    },
+    {
+     "text": "can",
+     "startSec": 38.683,
+     "endSec": 38.863
+    },
+    {
+     "text": "pay",
+     "startSec": 38.863,
+     "endSec": 39.043
+    },
+    {
+     "text": "by",
+     "startSec": 39.043,
+     "endSec": 39.243
+    },
+    {
+     "text": "card",
+     "startSec": 39.243,
+     "endSec": 39.523
+    },
+    {
+     "text": "right",
+     "startSec": 39.523,
+     "endSec": 39.763
+    },
+    {
+     "text": "now,",
+     "startSec": 39.763,
+     "endSec": 40.023
+    },
+    {
+     "text": "if",
+     "startSec": 40.303,
+     "endSec": 40.423
+    },
+    {
+     "text": "that's",
+     "startSec": 40.423,
+     "endSec": 40.743
+    },
+    {
+     "text": "all",
+     "startSec": 40.743,
+     "endSec": 40.883
+    },
+    {
+     "text": "right.",
+     "startSec": 40.883,
+     "endSec": 41.163
+    }
+   ],
+   "linking": [
+    {
+     "span": "can pay",
+     "type": "assimilation",
+     "ipa": "/kəm peɪ/",
+     "noteJa": "弱化した can (/kən/) の語尾の /n/ が次の /p/ (両唇音) に合わせて /m/ に変わり、「キャン ペイ」ではなく「カムペイ」のように唇を閉じて聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "male",
+   "startSec": 42.566,
+   "endSec": 45.798,
+   "text": "Thank you. Your posters will be ready in plenty of time.",
+   "translationJa": "ありがとうございます。ポスターは余裕をもって仕上がりますよ。",
+   "chunks": [
+    {
+     "text": "Thank you.",
+     "startSec": 42.566,
+     "endSec": 42.946
+    },
+    {
+     "text": "Your posters will be ready in plenty of time.",
+     "startSec": 43.226,
+     "endSec": 45.266
+    }
+   ],
+   "words": [
+    {
+     "text": "Thank",
+     "startSec": 42.566,
+     "endSec": 42.706
+    },
+    {
+     "text": "you.",
+     "startSec": 42.706,
+     "endSec": 42.946
+    },
+    {
+     "text": "Your",
+     "startSec": 43.226,
+     "endSec": 43.366
+    },
+    {
+     "text": "posters",
+     "startSec": 43.366,
+     "endSec": 43.706
+    },
+    {
+     "text": "will",
+     "startSec": 43.706,
+     "endSec": 44.046
+    },
+    {
+     "text": "be",
+     "startSec": 44.046,
+     "endSec": 44.146
+    },
+    {
+     "text": "ready",
+     "startSec": 44.146,
+     "endSec": 44.346
+    },
+    {
+     "text": "in",
+     "startSec": 44.346,
+     "endSec": 44.546
+    },
+    {
+     "text": "plenty",
+     "startSec": 44.546,
+     "endSec": 44.766
+    },
+    {
+     "text": "of",
+     "startSec": 44.766,
+     "endSec": 45.006
+    },
+    {
+     "text": "time.",
+     "startSec": 45.006,
+     "endSec": 45.266
+    }
+   ],
+   "linking": [
+    {
+     "span": "in plenty",
+     "type": "assimilation",
+     "ipa": "/ɪm ˈplɛnti/",
+     "noteJa": "in の語尾の /n/ が次の両唇音 /p/ に合わせて /m/ に変わり、「イン プレンティ」ではなく「イムプレンティ」のように唇を閉じて聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "female",
+   "startSec": 46.298,
+   "endSec": 49.782,
+   "text": "Thanks a lot. I'm glad I can get them done so quickly.",
+   "translationJa": "ありがとうございます。こんなに早く仕上げてもらえて助かります。",
+   "chunks": [
+    {
+     "text": "Thanks a lot.",
+     "startSec": 46.298,
+     "endSec": 46.918
+    },
+    {
+     "text": "I'm glad I can get them done so quickly.",
+     "startSec": 47.258,
+     "endSec": 49.158
+    }
+   ],
+   "words": [
+    {
+     "text": "Thanks",
+     "startSec": 46.298,
+     "endSec": 46.498
+    },
+    {
+     "text": "a",
+     "startSec": 46.498,
+     "endSec": 46.718
+    },
+    {
+     "text": "lot.",
+     "startSec": 46.718,
+     "endSec": 46.918
+    },
+    {
+     "text": "I'm",
+     "startSec": 47.258,
+     "endSec": 47.538
+    },
+    {
+     "text": "glad",
+     "startSec": 47.538,
+     "endSec": 47.718
+    },
+    {
+     "text": "I",
+     "startSec": 47.718,
+     "endSec": 47.918
+    },
+    {
+     "text": "can",
+     "startSec": 47.918,
+     "endSec": 48.058
+    },
+    {
+     "text": "get",
+     "startSec": 48.058,
+     "endSec": 48.218
+    },
+    {
+     "text": "them",
+     "startSec": 48.218,
+     "endSec": 48.398
+    },
+    {
+     "text": "done",
+     "startSec": 48.398,
+     "endSec": 48.578
+    },
+    {
+     "text": "so",
+     "startSec": 48.578,
+     "endSec": 48.818
+    },
+    {
+     "text": "quickly.",
+     "startSec": 48.818,
+     "endSec": 49.158
+    }
+   ],
+   "linking": [
+    {
+     "span": "Thanks a",
+     "type": "linking",
+     "ipa": "/θæŋks‿ə/",
+     "noteJa": "Thanks の語尾の /s/ が次の a の母音につながって、「サンクス ア」ではなく「サンクサ」のように一息で聞こえます。"
+    },
+    {
+     "span": "can get",
+     "type": "assimilation",
+     "ipa": "/kəŋ ɡɛt/",
+     "noteJa": "can の語尾の /n/ が次の軟口蓋音 /ɡ/ に合わせて /ŋ/ に変わり、「カンゲット」の「ン」が、舌の奥を上あごにつけた鼻音に変わって聞こえます。"
+    }
+   ]
+  }
+ ]
+}
