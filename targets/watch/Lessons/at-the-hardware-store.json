@@ -1,0 +1,1265 @@
+{
+ "id": "at-the-hardware-store",
+ "title": "At the Hardware Store",
+ "titleJa": "金物店で壁に棚を付ける道具を揃える",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "hardware-store",
+ "audio": "audio.m4a",
+ "durationSec": 52.701,
+ "speakerNames": {
+  "female": "Mina",
+  "male": "Dan"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-22T08:36:30Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "male",
+   "startSec": 0.0,
+   "endSec": 2.59,
+   "text": "Good morning. Did you find everything okay?",
+   "translationJa": "おはようございます。お探しのものは見つかりましたか?",
+   "chunks": [
+    {
+     "text": "Good morning.",
+     "startSec": 0.0,
+     "endSec": 0.46
+    },
+    {
+     "text": "Did you find everything okay?",
+     "startSec": 0.82,
+     "endSec": 2.0
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 0.0,
+     "endSec": 0.14
+    },
+    {
+     "text": "morning.",
+     "startSec": 0.14,
+     "endSec": 0.46
+    },
+    {
+     "text": "Did",
+     "startSec": 0.82,
+     "endSec": 0.9
+    },
+    {
+     "text": "you",
+     "startSec": 0.9,
+     "endSec": 1.02
+    },
+    {
+     "text": "find",
+     "startSec": 1.02,
+     "endSec": 1.22
+    },
+    {
+     "text": "everything",
+     "startSec": 1.22,
+     "endSec": 1.56
+    },
+    {
+     "text": "okay?",
+     "startSec": 1.56,
+     "endSec": 2.0
+    }
+   ],
+   "linking": [
+    {
+     "span": "Did you",
+     "type": "palatalization",
+     "ipa": "/ˈdɪdʒu/",
+     "noteJa": "Did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジュー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "female",
+   "startSec": 3.09,
+   "endSec": 6.008,
+   "text": "Not yet. Could you show me where the screws are?",
+   "translationJa": "まだです。ネジがどこにあるか教えていただけますか?",
+   "chunks": [
+    {
+     "text": "Not yet.",
+     "startSec": 3.09,
+     "endSec": 3.59
+    },
+    {
+     "text": "Could you show me where the screws are?",
+     "startSec": 4.07,
+     "endSec": 5.55
+    }
+   ],
+   "words": [
+    {
+     "text": "Not",
+     "startSec": 3.09,
+     "endSec": 3.31
+    },
+    {
+     "text": "yet.",
+     "startSec": 3.31,
+     "endSec": 3.59
+    },
+    {
+     "text": "Could",
+     "startSec": 4.07,
+     "endSec": 4.15
+    },
+    {
+     "text": "you",
+     "startSec": 4.15,
+     "endSec": 4.27
+    },
+    {
+     "text": "show",
+     "startSec": 4.27,
+     "endSec": 4.49
+    },
+    {
+     "text": "me",
+     "startSec": 4.49,
+     "endSec": 4.63
+    },
+    {
+     "text": "where",
+     "startSec": 4.63,
+     "endSec": 4.83
+    },
+    {
+     "text": "the",
+     "startSec": 4.83,
+     "endSec": 4.93
+    },
+    {
+     "text": "screws",
+     "startSec": 4.93,
+     "endSec": 5.17
+    },
+    {
+     "text": "are?",
+     "startSec": 5.17,
+     "endSec": 5.55
+    }
+   ],
+   "linking": [
+    {
+     "span": "Could you",
+     "type": "palatalization",
+     "ipa": "/ˈkʊdʒu/",
+     "noteJa": "Could の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「クッド ユー」ではなく「クジュー」のように聞こえます。"
+    },
+    {
+     "span": "where the",
+     "type": "weak-form",
+     "ipa": "/wɛr ðə/",
+     "noteJa": "the が弱形になって /ðə/ になり、「ホエア ジー」ではなく「ウェア ザ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "startSec": 6.508,
+   "endSec": 9.536,
+   "text": "Sure. They're on aisle three. What's your project?",
+   "translationJa": "もちろんです。3 番の通路にありますよ。どんな工事をするんですか?",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 6.508,
+     "endSec": 6.768
+    },
+    {
+     "text": "They're on aisle three.",
+     "startSec": 7.088,
+     "endSec": 7.948
+    },
+    {
+     "text": "What's your project?",
+     "startSec": 8.348,
+     "endSec": 9.008
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 6.508,
+     "endSec": 6.768
+    },
+    {
+     "text": "They're",
+     "startSec": 7.088,
+     "endSec": 7.268
+    },
+    {
+     "text": "on",
+     "startSec": 7.268,
+     "endSec": 7.388
+    },
+    {
+     "text": "aisle",
+     "startSec": 7.388,
+     "endSec": 7.588
+    },
+    {
+     "text": "three.",
+     "startSec": 7.588,
+     "endSec": 7.948
+    },
+    {
+     "text": "What's",
+     "startSec": 8.348,
+     "endSec": 8.588
+    },
+    {
+     "text": "your",
+     "startSec": 8.588,
+     "endSec": 8.668
+    },
+    {
+     "text": "project?",
+     "startSec": 8.668,
+     "endSec": 9.008
+    }
+   ],
+   "linking": [
+    {
+     "span": "They're on",
+     "type": "linking",
+     "ipa": "/ðɛr‿ɑn/",
+     "noteJa": "They're の語尾の /r/ が次の on の母音とつながって、「ゼイアー オン」ではなく「ゼイロン」のように聞こえます。"
+    },
+    {
+     "span": "What's your",
+     "type": "palatalization",
+     "ipa": "/wʌtʃər/",
+     "noteJa": "What's の語尾の /t/ と /s/ が次の your の /j/ と混ざって /tʃ/ になり、「ワッツ ヨア」ではなく「ワッチャ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "startSec": 10.036,
+   "endSec": 14.041,
+   "text": "I want to put a shelf up in my room. Here's a photo of the wall.",
+   "translationJa": "部屋に棚を取り付けたいんです。これが壁の写真です。",
+   "chunks": [
+    {
+     "text": "I want to put a shelf up in my room.",
+     "startSec": 10.036,
+     "endSec": 11.816
+    },
+    {
+     "text": "Here's a photo of the wall.",
+     "startSec": 12.336,
+     "endSec": 13.476
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 10.036,
+     "endSec": 10.116
+    },
+    {
+     "text": "want",
+     "startSec": 10.116,
+     "endSec": 10.296
+    },
+    {
+     "text": "to",
+     "startSec": 10.296,
+     "endSec": 10.456
+    },
+    {
+     "text": "put",
+     "startSec": 10.456,
+     "endSec": 10.616
+    },
+    {
+     "text": "a",
+     "startSec": 10.616,
+     "endSec": 10.716
+    },
+    {
+     "text": "shelf",
+     "startSec": 10.716,
+     "endSec": 10.956
+    },
+    {
+     "text": "up",
+     "startSec": 10.956,
+     "endSec": 11.216
+    },
+    {
+     "text": "in",
+     "startSec": 11.216,
+     "endSec": 11.416
+    },
+    {
+     "text": "my",
+     "startSec": 11.416,
+     "endSec": 11.536
+    },
+    {
+     "text": "room.",
+     "startSec": 11.536,
+     "endSec": 11.816
+    },
+    {
+     "text": "Here's",
+     "startSec": 12.336,
+     "endSec": 12.596
+    },
+    {
+     "text": "a",
+     "startSec": 12.596,
+     "endSec": 12.676
+    },
+    {
+     "text": "photo",
+     "startSec": 12.676,
+     "endSec": 12.916
+    },
+    {
+     "text": "of",
+     "startSec": 12.916,
+     "endSec": 13.156
+    },
+    {
+     "text": "the",
+     "startSec": 13.156,
+     "endSec": 13.276
+    },
+    {
+     "text": "wall.",
+     "startSec": 13.276,
+     "endSec": 13.476
+    }
+   ],
+   "linking": [
+    {
+     "span": "want to",
+     "type": "reduction",
+     "ipa": "/ˈwɑnə/",
+     "noteJa": "want to が弱って /t/ が落ち、「ウォント トゥー」ではなく「ワナ」のように聞こえます。"
+    },
+    {
+     "span": "Here's a",
+     "type": "linking",
+     "ipa": "/hɪrz‿ə/",
+     "noteJa": "Here's の語尾の /z/ が次の a の母音とつながって、「ヒアーズ ア」ではなく「ヒアーザ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "startSec": 14.541,
+   "endSec": 18.792,
+   "text": "Nice. Would you like me to check the photo? I can get you the right screws.",
+   "translationJa": "いいですね。写真を見てみましょうか。合うネジをご用意しますよ。",
+   "chunks": [
+    {
+     "text": "Nice.",
+     "startSec": 14.541,
+     "endSec": 14.801
+    },
+    {
+     "text": "Would you like me to check the photo?",
+     "startSec": 15.221,
+     "endSec": 16.361
+    },
+    {
+     "text": "I can get you the right screws.",
+     "startSec": 16.921,
+     "endSec": 18.121
+    }
+   ],
+   "words": [
+    {
+     "text": "Nice.",
+     "startSec": 14.541,
+     "endSec": 14.801
+    },
+    {
+     "text": "Would",
+     "startSec": 15.221,
+     "endSec": 15.341
+    },
+    {
+     "text": "you",
+     "startSec": 15.341,
+     "endSec": 15.441
+    },
+    {
+     "text": "like",
+     "startSec": 15.441,
+     "endSec": 15.581
+    },
+    {
+     "text": "me",
+     "startSec": 15.581,
+     "endSec": 15.701
+    },
+    {
+     "text": "to",
+     "startSec": 15.701,
+     "endSec": 15.821
+    },
+    {
+     "text": "check",
+     "startSec": 15.821,
+     "endSec": 15.981
+    },
+    {
+     "text": "the",
+     "startSec": 15.981,
+     "endSec": 16.141
+    },
+    {
+     "text": "photo?",
+     "startSec": 16.141,
+     "endSec": 16.361
+    },
+    {
+     "text": "I",
+     "startSec": 16.921,
+     "endSec": 17.001
+    },
+    {
+     "text": "can",
+     "startSec": 17.001,
+     "endSec": 17.141
+    },
+    {
+     "text": "get",
+     "startSec": 17.141,
+     "endSec": 17.301
+    },
+    {
+     "text": "you",
+     "startSec": 17.301,
+     "endSec": 17.421
+    },
+    {
+     "text": "the",
+     "startSec": 17.421,
+     "endSec": 17.541
+    },
+    {
+     "text": "right",
+     "startSec": 17.541,
+     "endSec": 17.701
+    },
+    {
+     "text": "screws.",
+     "startSec": 17.701,
+     "endSec": 18.121
+    }
+   ],
+   "linking": [
+    {
+     "span": "Would you",
+     "type": "palatalization",
+     "ipa": "/ˈwʊdʒu/",
+     "noteJa": "Would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウジュー」のように聞こえます。"
+    },
+    {
+     "span": "get you",
+     "type": "palatalization",
+     "ipa": "/ˈɡɛtʃu/",
+     "noteJa": "get の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「ゲット ユー」ではなく「ゲッチュー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "startSec": 19.292,
+   "endSec": 23.198,
+   "text": "Yes, please. I'd like it a little higher than in the picture.",
+   "translationJa": "はい、お願いします。写真より少し高めに付けたいんです。",
+   "chunks": [
+    {
+     "text": "Yes, please.",
+     "startSec": 19.292,
+     "endSec": 20.192
+    },
+    {
+     "text": "I'd like it a little higher than in the picture.",
+     "startSec": 20.652,
+     "endSec": 22.592
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 19.292,
+     "endSec": 19.532
+    },
+    {
+     "text": "please.",
+     "startSec": 19.912,
+     "endSec": 20.192
+    },
+    {
+     "text": "I'd",
+     "startSec": 20.652,
+     "endSec": 20.912
+    },
+    {
+     "text": "like",
+     "startSec": 20.912,
+     "endSec": 21.032
+    },
+    {
+     "text": "it",
+     "startSec": 21.032,
+     "endSec": 21.212
+    },
+    {
+     "text": "a",
+     "startSec": 21.212,
+     "endSec": 21.312
+    },
+    {
+     "text": "little",
+     "startSec": 21.312,
+     "endSec": 21.492
+    },
+    {
+     "text": "higher",
+     "startSec": 21.492,
+     "endSec": 21.792
+    },
+    {
+     "text": "than",
+     "startSec": 21.792,
+     "endSec": 22.072
+    },
+    {
+     "text": "in",
+     "startSec": 22.072,
+     "endSec": 22.192
+    },
+    {
+     "text": "the",
+     "startSec": 22.192,
+     "endSec": 22.292
+    },
+    {
+     "text": "picture.",
+     "startSec": 22.292,
+     "endSec": 22.592
+    }
+   ],
+   "linking": [
+    {
+     "span": "I'd like",
+     "type": "reduction",
+     "ipa": "/aɪd laɪk/",
+     "noteJa": "I would が I'd に縮まって、「アイ ウッド ライク」ではなく「アイドゥ ライク」のように聞こえます。"
+    },
+    {
+     "span": "a little",
+     "type": "flapping",
+     "ipa": "/ə ˈlɪɾəl/",
+     "noteJa": "a little の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ア リトル」ではなく「ア リル」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "startSec": 23.698,
+   "endSec": 27.561,
+   "text": "This should work. These screws are strong enough for a heavy shelf.",
+   "translationJa": "これでいけそうです。このネジは重い棚にも耐えられる強さです。",
+   "chunks": [
+    {
+     "text": "This should work.",
+     "startSec": 23.698,
+     "endSec": 24.358
+    },
+    {
+     "text": "These screws are strong enough for a heavy shelf.",
+     "startSec": 24.718,
+     "endSec": 26.938
+    }
+   ],
+   "words": [
+    {
+     "text": "This",
+     "startSec": 23.698,
+     "endSec": 23.858
+    },
+    {
+     "text": "should",
+     "startSec": 23.858,
+     "endSec": 24.038
+    },
+    {
+     "text": "work.",
+     "startSec": 24.038,
+     "endSec": 24.358
+    },
+    {
+     "text": "These",
+     "startSec": 24.718,
+     "endSec": 24.838
+    },
+    {
+     "text": "screws",
+     "startSec": 24.838,
+     "endSec": 25.178
+    },
+    {
+     "text": "are",
+     "startSec": 25.178,
+     "endSec": 25.438
+    },
+    {
+     "text": "strong",
+     "startSec": 25.438,
+     "endSec": 25.758
+    },
+    {
+     "text": "enough",
+     "startSec": 25.758,
+     "endSec": 26.058
+    },
+    {
+     "text": "for",
+     "startSec": 26.058,
+     "endSec": 26.298
+    },
+    {
+     "text": "a",
+     "startSec": 26.298,
+     "endSec": 26.378
+    },
+    {
+     "text": "heavy",
+     "startSec": 26.378,
+     "endSec": 26.598
+    },
+    {
+     "text": "shelf.",
+     "startSec": 26.598,
+     "endSec": 26.938
+    }
+   ],
+   "linking": [
+    {
+     "span": "should work.",
+     "type": "elision",
+     "ipa": "/ʃʊ wɝk/",
+     "noteJa": "should の語尾の /d/ が次の /w/ の前で脱落し、「シュッド ワーク」ではなく「シュ ワーク」のように聞こえます。"
+    },
+    {
+     "span": "enough for",
+     "type": "linking",
+     "ipa": "/ɪˈnʌf‿fər/",
+     "noteJa": "enough の語尾の /f/ が次の for に吸い込まれて一つになり、「イナフ フォー」ではなく「イナッフォー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "startSec": 28.061,
+   "endSec": 32.43,
+   "text": "Great. I need your advice on the drill too. Can I rent one here?",
+   "translationJa": "助かります。ドリルについても相談したいんです。ここで借りられますか?",
+   "chunks": [
+    {
+     "text": "Great.",
+     "startSec": 28.061,
+     "endSec": 28.361
+    },
+    {
+     "text": "I need your advice on the drill too.",
+     "startSec": 28.761,
+     "endSec": 30.421
+    },
+    {
+     "text": "Can I rent one here?",
+     "startSec": 30.921,
+     "endSec": 31.941
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 28.061,
+     "endSec": 28.361
+    },
+    {
+     "text": "I",
+     "startSec": 28.761,
+     "endSec": 28.901
+    },
+    {
+     "text": "need",
+     "startSec": 28.901,
+     "endSec": 29.061
+    },
+    {
+     "text": "your",
+     "startSec": 29.061,
+     "endSec": 29.221
+    },
+    {
+     "text": "advice",
+     "startSec": 29.221,
+     "endSec": 29.441
+    },
+    {
+     "text": "on",
+     "startSec": 29.441,
+     "endSec": 29.781
+    },
+    {
+     "text": "the",
+     "startSec": 29.781,
+     "endSec": 29.881
+    },
+    {
+     "text": "drill",
+     "startSec": 29.881,
+     "endSec": 30.081
+    },
+    {
+     "text": "too.",
+     "startSec": 30.081,
+     "endSec": 30.421
+    },
+    {
+     "text": "Can",
+     "startSec": 30.921,
+     "endSec": 31.121
+    },
+    {
+     "text": "I",
+     "startSec": 31.121,
+     "endSec": 31.241
+    },
+    {
+     "text": "rent",
+     "startSec": 31.241,
+     "endSec": 31.441
+    },
+    {
+     "text": "one",
+     "startSec": 31.441,
+     "endSec": 31.701
+    },
+    {
+     "text": "here?",
+     "startSec": 31.701,
+     "endSec": 31.941
+    }
+   ],
+   "linking": [
+    {
+     "span": "need your",
+     "type": "palatalization",
+     "ipa": "/ˈniːdʒər/",
+     "noteJa": "need の語尾の /d/ が次の your の /j/ と混ざって /dʒ/ になり、「ニード ヨア」ではなく「ニージャー」のように聞こえます。"
+    },
+    {
+     "span": "Can I",
+     "type": "linking",
+     "ipa": "/kən‿aɪ/",
+     "noteJa": "弱った can の語尾の /n/ が次の I の母音とつながって、「キャン アイ」ではなく「カナイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "startSec": 32.93,
+   "endSec": 38.365,
+   "text": "We let you borrow one for free if you buy the screws. Just leave your ID at the desk.",
+   "translationJa": "ネジを買っていただければ、無料でお貸ししています。カウンターに身分証を預けてください。",
+   "chunks": [
+    {
+     "text": "We let you borrow one for free",
+     "startSec": 32.93,
+     "endSec": 34.43
+    },
+    {
+     "text": "if you buy the screws.",
+     "startSec": 34.43,
+     "endSec": 35.37
+    },
+    {
+     "text": "Just leave your ID at the desk.",
+     "startSec": 36.35,
+     "endSec": 37.75
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 32.93,
+     "endSec": 33.01
+    },
+    {
+     "text": "let",
+     "startSec": 33.01,
+     "endSec": 33.17
+    },
+    {
+     "text": "you",
+     "startSec": 33.17,
+     "endSec": 33.31
+    },
+    {
+     "text": "borrow",
+     "startSec": 33.31,
+     "endSec": 33.57
+    },
+    {
+     "text": "one",
+     "startSec": 33.57,
+     "endSec": 33.91
+    },
+    {
+     "text": "for",
+     "startSec": 33.91,
+     "endSec": 34.09
+    },
+    {
+     "text": "free",
+     "startSec": 34.09,
+     "endSec": 34.43
+    },
+    {
+     "text": "if",
+     "startSec": 34.43,
+     "endSec": 34.67
+    },
+    {
+     "text": "you",
+     "startSec": 34.67,
+     "endSec": 34.73
+    },
+    {
+     "text": "buy",
+     "startSec": 34.73,
+     "endSec": 34.89
+    },
+    {
+     "text": "the",
+     "startSec": 34.89,
+     "endSec": 35.03
+    },
+    {
+     "text": "screws.",
+     "startSec": 35.03,
+     "endSec": 35.37
+    },
+    {
+     "text": "Just",
+     "startSec": 36.35,
+     "endSec": 36.55
+    },
+    {
+     "text": "leave",
+     "startSec": 36.55,
+     "endSec": 36.75
+    },
+    {
+     "text": "your",
+     "startSec": 36.75,
+     "endSec": 36.93
+    },
+    {
+     "text": "ID",
+     "startSec": 36.93,
+     "endSec": 37.21
+    },
+    {
+     "text": "at",
+     "startSec": 37.21,
+     "endSec": 37.41
+    },
+    {
+     "text": "the",
+     "startSec": 37.41,
+     "endSec": 37.51
+    },
+    {
+     "text": "desk.",
+     "startSec": 37.51,
+     "endSec": 37.75
+    }
+   ],
+   "linking": [
+    {
+     "span": "let you",
+     "type": "palatalization",
+     "ipa": "/ˈlɛtʃu/",
+     "noteJa": "let の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「レット ユー」ではなく「レチュー」のように聞こえます。"
+    },
+    {
+     "span": "Just leave",
+     "type": "elision",
+     "ipa": "/dʒʌs liːv/",
+     "noteJa": "Just の語尾の /t/ が次の /l/ の前で脱落し、「ジャスト リーブ」ではなく「ジャス リーブ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "startSec": 38.865,
+   "endSec": 43.34,
+   "text": "Perfect. I bought a small drill last year, but it broke on me.",
+   "translationJa": "それなら助かります。去年小さいドリルを買ったんですが、壊れてしまったんです。",
+   "chunks": [
+    {
+     "text": "Perfect.",
+     "startSec": 38.865,
+     "endSec": 39.185
+    },
+    {
+     "text": "I bought a small drill last year,",
+     "startSec": 39.585,
+     "endSec": 41.285
+    },
+    {
+     "text": "but it broke on me.",
+     "startSec": 41.565,
+     "endSec": 42.505
+    }
+   ],
+   "words": [
+    {
+     "text": "Perfect.",
+     "startSec": 38.865,
+     "endSec": 39.185
+    },
+    {
+     "text": "I",
+     "startSec": 39.585,
+     "endSec": 39.805
+    },
+    {
+     "text": "bought",
+     "startSec": 39.805,
+     "endSec": 39.985
+    },
+    {
+     "text": "a",
+     "startSec": 39.985,
+     "endSec": 40.145
+    },
+    {
+     "text": "small",
+     "startSec": 40.145,
+     "endSec": 40.385
+    },
+    {
+     "text": "drill",
+     "startSec": 40.385,
+     "endSec": 40.665
+    },
+    {
+     "text": "last",
+     "startSec": 40.665,
+     "endSec": 40.985
+    },
+    {
+     "text": "year,",
+     "startSec": 40.985,
+     "endSec": 41.285
+    },
+    {
+     "text": "but",
+     "startSec": 41.565,
+     "endSec": 41.685
+    },
+    {
+     "text": "it",
+     "startSec": 41.685,
+     "endSec": 41.805
+    },
+    {
+     "text": "broke",
+     "startSec": 41.805,
+     "endSec": 42.025
+    },
+    {
+     "text": "on",
+     "startSec": 42.025,
+     "endSec": 42.325
+    },
+    {
+     "text": "me.",
+     "startSec": 42.325,
+     "endSec": 42.505
+    }
+   ],
+   "linking": [
+    {
+     "span": "last year,",
+     "type": "palatalization",
+     "ipa": "/læʃ jɪr/",
+     "noteJa": "last の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ラスト イヤー」ではなく「ラッシュ イヤー」のように聞こえます。"
+    },
+    {
+     "span": "but it",
+     "type": "flapping",
+     "ipa": "/bʌɾɪt/",
+     "noteJa": "but it の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「バット イット」ではなく「バリット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "male",
+   "startSec": 43.84,
+   "endSec": 48.523,
+   "text": "Then this one should serve you well. Here's your receipt. I'm glad you came in today.",
+   "translationJa": "それならこれで十分です。こちらがレシートです。ご来店ありがとうございました。",
+   "chunks": [
+    {
+     "text": "Then this one should serve you well.",
+     "startSec": 43.84,
+     "endSec": 45.24
+    },
+    {
+     "text": "Here's your receipt.",
+     "startSec": 45.82,
+     "endSec": 46.44
+    },
+    {
+     "text": "I'm glad you came in today.",
+     "startSec": 46.44,
+     "endSec": 48.0
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 43.84,
+     "endSec": 44.0
+    },
+    {
+     "text": "this",
+     "startSec": 44.0,
+     "endSec": 44.16
+    },
+    {
+     "text": "one",
+     "startSec": 44.16,
+     "endSec": 44.38
+    },
+    {
+     "text": "should",
+     "startSec": 44.38,
+     "endSec": 44.6
+    },
+    {
+     "text": "serve",
+     "startSec": 44.6,
+     "endSec": 44.88
+    },
+    {
+     "text": "you",
+     "startSec": 44.88,
+     "endSec": 45.02
+    },
+    {
+     "text": "well.",
+     "startSec": 45.02,
+     "endSec": 45.24
+    },
+    {
+     "text": "Here's",
+     "startSec": 45.82,
+     "endSec": 46.0
+    },
+    {
+     "text": "your",
+     "startSec": 46.0,
+     "endSec": 46.1
+    },
+    {
+     "text": "receipt.",
+     "startSec": 46.1,
+     "endSec": 46.44
+    },
+    {
+     "text": "I'm",
+     "startSec": 46.44,
+     "endSec": 46.98
+    },
+    {
+     "text": "glad",
+     "startSec": 46.98,
+     "endSec": 47.18
+    },
+    {
+     "text": "you",
+     "startSec": 47.18,
+     "endSec": 47.4
+    },
+    {
+     "text": "came",
+     "startSec": 47.4,
+     "endSec": 47.56
+    },
+    {
+     "text": "in",
+     "startSec": 47.56,
+     "endSec": 47.72
+    },
+    {
+     "text": "today.",
+     "startSec": 47.72,
+     "endSec": 48.0
+    }
+   ],
+   "linking": [
+    {
+     "span": "Here's your",
+     "type": "palatalization",
+     "ipa": "/hɪrʒər/",
+     "noteJa": "Here's の語尾の /z/ が次の your の /j/ と混ざって /ʒ/ になり、「ヒアーズ ヨア」ではなく「ヒアージャー」のように聞こえます。"
+    },
+    {
+     "span": "glad you",
+     "type": "palatalization",
+     "ipa": "/ˈɡlædʒu/",
+     "noteJa": "glad の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「グラッド ユー」ではなく「グラジュー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "female",
+   "startSec": 49.023,
+   "endSec": 52.701,
+   "text": "Thank you! I'll put it up this weekend and send you a photo.",
+   "translationJa": "ありがとうございます!今週末に取り付けて、写真をお送りしますね。",
+   "chunks": [
+    {
+     "text": "Thank you!",
+     "startSec": 49.023,
+     "endSec": 49.483
+    },
+    {
+     "text": "I'll put it up this weekend",
+     "startSec": 49.743,
+     "endSec": 50.943
+    },
+    {
+     "text": "and send you a photo.",
+     "startSec": 50.943,
+     "endSec": 52.083
+    }
+   ],
+   "words": [
+    {
+     "text": "Thank",
+     "startSec": 49.023,
+     "endSec": 49.223
+    },
+    {
+     "text": "you!",
+     "startSec": 49.223,
+     "endSec": 49.483
+    },
+    {
+     "text": "I'll",
+     "startSec": 49.743,
+     "endSec": 50.003
+    },
+    {
+     "text": "put",
+     "startSec": 50.003,
+     "endSec": 50.183
+    },
+    {
+     "text": "it",
+     "startSec": 50.183,
+     "endSec": 50.303
+    },
+    {
+     "text": "up",
+     "startSec": 50.303,
+     "endSec": 50.443
+    },
+    {
+     "text": "this",
+     "startSec": 50.443,
+     "endSec": 50.643
+    },
+    {
+     "text": "weekend",
+     "startSec": 50.643,
+     "endSec": 50.943
+    },
+    {
+     "text": "and",
+     "startSec": 50.943,
+     "endSec": 51.323
+    },
+    {
+     "text": "send",
+     "startSec": 51.323,
+     "endSec": 51.523
+    },
+    {
+     "text": "you",
+     "startSec": 51.523,
+     "endSec": 51.743
+    },
+    {
+     "text": "a",
+     "startSec": 51.743,
+     "endSec": 51.843
+    },
+    {
+     "text": "photo.",
+     "startSec": 51.843,
+     "endSec": 52.083
+    }
+   ],
+   "linking": [
+    {
+     "span": "send you",
+     "type": "palatalization",
+     "ipa": "/ˈsɛndʒu/",
+     "noteJa": "send の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「センド ユー」ではなく「センジュー」のように聞こえます。"
+    },
+    {
+     "span": "put it",
+     "type": "flapping",
+     "ipa": "/ˈpʊɾɪt/",
+     "noteJa": "put it の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「プット イット」ではなく「プリット」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

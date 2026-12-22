@@ -1,0 +1,312 @@
+{
+  "id": "my-first-surfing-lesson",
+  "title": "My First Surfing Lesson",
+  "titleJa": "初めてのサーフィンレッスン",
+  "type": "monologue",
+  "level": "intermediate",
+  "category": "surfing",
+  "speakerNames": {
+    "narrator": "Narrator"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "narrator",
+      "text": "Have you ever stood up on a surfboard? I tried it for the first time this year.",
+      "chunks": [
+        "Have you ever stood up on a surfboard?",
+        "I tried it for the first time this year."
+      ],
+      "translationJa": "サーフボードの上に立ったことがありますか? 私は今年初めて挑戦しました。",
+      "linking": [
+        {
+          "span": "stood up",
+          "type": "linking",
+          "ipa": "/stʊd‿ʌp/",
+          "noteJa": "stood の語尾の /d/ が次の up の母音とつながって、「ストゥッド アップ」ではなく「ストゥダップ」のように聞こえます。"
+        },
+        {
+          "span": "this year.",
+          "type": "palatalization",
+          "ipa": "/ðɪʃ jɪr/",
+          "noteJa": "this の語尾の /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ディス イヤー」ではなく「ディッシュイヤー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "narrator",
+      "text": "My friend Kai invited me. He said, \"Did you sign up yet? The lesson starts at eight.\"",
+      "chunks": [
+        "My friend Kai invited me.",
+        "He said, \"Did you sign up yet?",
+        "The lesson starts at eight.\""
+      ],
+      "translationJa": "友人のカイに誘われました。「もう申し込んだ? レッスンは 8 時からだよ」と彼は言いました。",
+      "linking": [
+        {
+          "span": "\"Did you",
+          "type": "palatalization",
+          "ipa": "/ˈdɪdʒu/",
+          "noteJa": "\"Did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジュー」のように聞こえます。"
+        },
+        {
+          "span": "sign up",
+          "type": "linking",
+          "ipa": "/saɪn‿ʌp/",
+          "noteJa": "sign の語尾の /n/ が次の up の母音とつながって、「サイン アップ」ではなく「サイナップ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "narrator",
+      "text": "I wasn't sure, but he told me, \"Don't worry. The instructor will put your board in the right spot.\"",
+      "chunks": [
+        "I wasn't sure,",
+        "but he told me, \"Don't worry.",
+        "The instructor will put your board",
+        "in the right spot.\""
+      ],
+      "translationJa": "迷いましたが、「心配するな。インストラクターがボードをいい位置に置いてくれる」と彼は言いました。",
+      "linking": [
+        {
+          "span": "told me,",
+          "type": "elision",
+          "ipa": "/toʊl mi/",
+          "noteJa": "told の語尾の /d/ が次の /m/ の前で脱落し、「トールド ミー」ではなく「トール ミー」のように聞こえます。"
+        },
+        {
+          "span": "put your",
+          "type": "palatalization",
+          "ipa": "/ˈpʊtʃər/",
+          "noteJa": "put の語尾の /t/ が次の your の /j/ と混ざって /tʃ/ になり、「プット ヨア」ではなく「プッチャー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "narrator",
+      "text": "The beach was beautiful that morning. Actually, the water was calmer than I expected.",
+      "chunks": [
+        "The beach was beautiful that morning.",
+        "Actually, the water was calmer than I expected."
+      ],
+      "translationJa": "その朝の海はとてもきれいでした。実は、思っていたより波は穏やかでした。",
+      "linking": [
+        {
+          "span": "Actually,",
+          "type": "palatalization",
+          "ipa": "/ˈæktʃuəli/",
+          "noteJa": "Actually の /t/ が次の /j/ と混ざって /tʃ/ になり、「アクトゥアリー」ではなく「アクチュアリー」のように聞こえます。"
+        },
+        {
+          "span": "that morning.",
+          "type": "assimilation",
+          "ipa": "/ðæp ˈmɔrnɪŋ/",
+          "noteJa": "that の語尾の /t/ が次の両唇音 /m/ の影響で /p/ に近づき、「ザット モーニング」ではなく「ザップモーニング」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "narrator",
+      "text": "Our instructor, Rina, smiled and asked, \"Can you swim? Would you like a long board first?\"",
+      "chunks": [
+        "Our instructor, Rina, smiled and asked,",
+        "\"Can you swim?",
+        "Would you like a long board first?\""
+      ],
+      "translationJa": "インストラクターのリナは笑って尋ねました。「泳げますか? まずはロングボードがいいですか?」",
+      "linking": [
+        {
+          "span": "and asked,",
+          "type": "elision",
+          "ipa": "/ən æskt/",
+          "noteJa": "and の語尾の /d/ が次の母音の前で脱落し、「アンド アスクト」ではなく「アン アスクト」のように聞こえます。"
+        },
+        {
+          "span": "Would you",
+          "type": "palatalization",
+          "ipa": "/ˈwʊdʒu/",
+          "noteJa": "Would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウジュー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "narrator",
+      "text": "The wetsuit was tight, and I couldn't get my feet in. She just laughed and said, \"Bend your knees.\"",
+      "chunks": [
+        "The wetsuit was tight,",
+        "and I couldn't get my feet in.",
+        "She just laughed and said, \"Bend your knees.\""
+      ],
+      "translationJa": "ウェットスーツはきつくて、足が入りませんでした。彼女は笑って「膝を曲げて」と言いました。",
+      "linking": [
+        {
+          "span": "just laughed",
+          "type": "elision",
+          "ipa": "/dʒʌs læft/",
+          "noteJa": "just の語尾の /t/ が次の /l/ の前で脱落し、「ジャスト ラフド」ではなく「ジャス ラフド」のように聞こえます。"
+        },
+        {
+          "span": "\"Bend your",
+          "type": "palatalization",
+          "ipa": "/ˈbɛndʒər/",
+          "noteJa": "Bend の語尾の /d/ が次の your の /j/ と混ざって /dʒ/ になり、「ベンド ヨア」ではなく「ベンジャー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "narrator",
+      "text": "On the sand, we practiced popping up. Rina told me, \"Put your hands here and push.\"",
+      "chunks": [
+        "On the sand, we practiced popping up.",
+        "Rina told me, \"Put your hands here and push.\""
+      ],
+      "translationJa": "砂の上で立ち上がる練習をしました。リナは「手をここに置いて、押して」と言いました。",
+      "linking": [
+        {
+          "span": "On the",
+          "type": "weak-form",
+          "ipa": "/ɑn ðə/",
+          "noteJa": "the が弱形になって /ðə/ になり、「オン ジー」ではなく「オン ザ」のように軽く聞こえます。"
+        },
+        {
+          "span": "\"Put your",
+          "type": "palatalization",
+          "ipa": "/ˈpʊtʃər/",
+          "noteJa": "\"Put の語尾の /t/ が次の your の /j/ と混ざって /tʃ/ になり、「プット ヨア」ではなく「プッチャー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "narrator",
+      "text": "When I finally paddled out, a wave came, and I fell right away. I drank a lot of water.",
+      "chunks": [
+        "When I finally paddled out, a wave came,",
+        "and I fell right away.",
+        "I drank a lot of water."
+      ],
+      "translationJa": "やっと沖まで漕ぎ出すと波が来て、すぐに転んでしまいました。海水をたくさん飲みました。",
+      "linking": [
+        {
+          "span": "came, and",
+          "type": "linking",
+          "ipa": "/keɪm‿ənd/",
+          "noteJa": "came の語尾の /m/ が次の and の母音とつながって、「ケイム アンド」ではなく「ケイマンド」のように聞こえます。"
+        },
+        {
+          "span": "lot of",
+          "type": "flapping",
+          "ipa": "/ˈlɑɾəv/",
+          "noteJa": "lot of の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ロット オブ」ではなく「ラロヴ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "narrator",
+      "text": "Rina paddled over and said, \"You're doing fine. Would you like to try again? Grab your board.\"",
+      "chunks": [
+        "Rina paddled over and said,",
+        "\"You're doing fine.",
+        "Would you like to try again?",
+        "Grab your board.\""
+      ],
+      "translationJa": "リナが漕いできて言いました。「ちゃんとできてるよ。もう一度試してみる? ボードをつかんで」",
+      "linking": [
+        {
+          "span": "Would you",
+          "type": "palatalization",
+          "ipa": "/ˈwʊdʒu/",
+          "noteJa": "Would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウジュー」のように聞こえます。"
+        },
+        {
+          "span": "try again?",
+          "type": "linking",
+          "ipa": "/traɪ‿əˈɡɛn/",
+          "noteJa": "try の語尾の母音が次の again の頭の母音とつながって、「トライ アゲイン」ではなく「トライアゲイン」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "narrator",
+      "text": "This time she taught me to wait. \"Don't stand up until you feel the board push you.\"",
+      "chunks": [
+        "This time she taught me to wait.",
+        "\"Don't stand up until you feel the board push you.\""
+      ],
+      "translationJa": "今度は彼女が待つことを教えてくれました。「ボードが押してくるのを感じるまで立たないで」",
+      "linking": [
+        {
+          "span": "taught me",
+          "type": "elision",
+          "ipa": "/tɔ mi/",
+          "noteJa": "taught の語尾の /t/ が次の /m/ の前で脱落し、「トート ミー」ではなく「トー ミー」のように聞こえます。"
+        },
+        {
+          "span": "stand up",
+          "type": "linking",
+          "ipa": "/stæn‿ʌp/",
+          "noteJa": "stand の語尾の /d/ が次の up の母音の前で脱落し、残った /n/ が up につながって、「スタンド アップ」ではなく「スタナップ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "narrator",
+      "text": "Then it happened. I got up, and the board carried me all the way to the sand. What a feeling!",
+      "chunks": [
+        "Then it happened.",
+        "I got up, and the board carried me",
+        "all the way to the sand.",
+        "What a feeling!"
+      ],
+      "translationJa": "その時が来ました。立ち上がると、ボードは私を乗せたまま砂のところまで運んでくれたのです。最高の気分でした!",
+      "linking": [
+        {
+          "span": "Then it",
+          "type": "linking",
+          "ipa": "/ðɛn‿ɪt/",
+          "noteJa": "Then の語尾の /n/ が次の it の母音とつながって、「ゼン イット」ではなく「ゼニット」のように聞こえます。"
+        },
+        {
+          "span": "What a",
+          "type": "flapping",
+          "ipa": "/wʌɾə/",
+          "noteJa": "What a の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ホワット ア」ではなく「ワラ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "speaker": "narrator",
+      "text": "My arms were sore for days, but I signed up for next month. Next year, I want to buy my own board.",
+      "chunks": [
+        "My arms were sore for days,",
+        "but I signed up for next month.",
+        "Next year, I want to buy my own board."
+      ],
+      "translationJa": "腕は何日も痛かったですが、来月の申し込みをしました。来年は自分のボードを買いたいです。",
+      "linking": [
+        {
+          "span": "Next year,",
+          "type": "palatalization",
+          "ipa": "/nɛkʃ jɪr/",
+          "noteJa": "Next の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ネクスト イヤー」ではなく「ネクシュイヤー」のように聞こえます。"
+        },
+        {
+          "span": "want to",
+          "type": "reduction",
+          "ipa": "/ˈwɑnə/",
+          "noteJa": "want to が弱って /t/ が落ち、「ウォント トゥー」ではなく「ワナ」のように聞こえます。"
+        }
+      ]
+    }
+  ]
+}

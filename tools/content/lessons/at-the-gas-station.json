@@ -1,0 +1,316 @@
+{
+  "id": "at-the-gas-station",
+  "title": "At the Gas Station",
+  "titleJa": "ガソリンスタンドで給油と空気入れを頼む",
+  "type": "conversation",
+  "level": "intermediate",
+  "category": "gas-station",
+  "speakerNames": {
+    "female": "Sara",
+    "male": "Joe"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "male",
+      "text": "Good afternoon! Regular or premium? I'll check your tires while I'm at it.",
+      "chunks": [
+        "Good afternoon!",
+        "Regular or premium?",
+        "I'll check your tires while I'm at it."
+      ],
+      "translationJa": "こんにちは! レギュラーですか、ハイオクですか? ついでにタイヤも見ておきますね。",
+      "linking": [
+        {
+          "span": "Regular or",
+          "type": "linking",
+          "ipa": "/ˈrɛɡjələr‿ər/",
+          "noteJa": "Regular の語尾の /r/ が次の or の母音とつながって、「レギュラー オア」ではなく「レギュラロア」のように聞こえます。"
+        },
+        {
+          "span": "at it.",
+          "type": "flapping",
+          "ipa": "/ˈæɾɪt/",
+          "noteJa": "at it. の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「アット イット」ではなく「アリット」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "female",
+      "text": "Regular, please. I'm not sure about the tires. The car is a rental, and it's a little old.",
+      "chunks": [
+        "Regular, please.",
+        "I'm not sure about the tires.",
+        "The car is a rental, and it's a little old."
+      ],
+      "translationJa": "レギュラーでお願いします。タイヤはよく分からないんです。レンタカーで、少し古いので。",
+      "linking": [
+        {
+          "span": "car is",
+          "type": "linking",
+          "ipa": "/kɑr‿ɪz/",
+          "noteJa": "car の語尾の /r/ が次の is の母音とつながって、「カー イズ」ではなく「カリズ」のように聞こえます。"
+        },
+        {
+          "span": "a little",
+          "type": "flapping",
+          "ipa": "/ə ˈlɪɾəl/",
+          "noteJa": "a little の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ア リトル」ではなく「ア リル」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "male",
+      "text": "No problem. Got it. I'll fill it up and take a look. Do you want a receipt?",
+      "chunks": [
+        "No problem.",
+        "Got it.",
+        "I'll fill it up and take a look.",
+        "Do you want a receipt?"
+      ],
+      "translationJa": "大丈夫ですよ。分かりました。給油して見ておきますね。レシートはいりますか?",
+      "linking": [
+        {
+          "span": "Got it.",
+          "type": "flapping",
+          "ipa": "/ˈɡɑɾɪt/",
+          "noteJa": "Got it. の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ガット イット」ではなく「ガリット」のように聞こえます。"
+        },
+        {
+          "span": "Do you",
+          "type": "palatalization",
+          "ipa": "/dʒu/",
+          "noteJa": "do の母音が弱って短くなり、語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ドゥー ユー」ではなく「ジュ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "female",
+      "text": "Yes, please. Could you also add a little air? The front tire looks a bit flat.",
+      "chunks": [
+        "Yes, please.",
+        "Could you also add a little air?",
+        "The front tire looks a bit flat."
+      ],
+      "translationJa": "はい、お願いします。空気も少し入れてもらえますか? 前のタイヤが少し減って見えるんです。",
+      "linking": [
+        {
+          "span": "Could you",
+          "type": "palatalization",
+          "ipa": "/ˈkʊdʒu/",
+          "noteJa": "Could の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「クッド ユー」ではなく「クジュー」のように聞こえます。"
+        },
+        {
+          "span": "add a",
+          "type": "flapping",
+          "ipa": "/ˈæɾə/",
+          "noteJa": "add a の /d/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「アド ア」ではなく「アラ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "male",
+      "text": "Sure. I'll check the pressure and put some air in. Better to be safe on a long drive.",
+      "chunks": [
+        "Sure.",
+        "I'll check the pressure and put some air in.",
+        "Better to be safe on a long drive."
+      ],
+      "translationJa": "もちろん。空気圧を見て入れますね。長距離運転は安全に越したことはありません。",
+      "linking": [
+        {
+          "span": "pressure and",
+          "type": "linking",
+          "ipa": "/ˈprɛʃər‿ənd/",
+          "noteJa": "pressure の語尾の /r/ が次の and の母音とつながって、「プレッシャー アンド」ではなく「プレッシャランド」のように聞こえます。"
+        },
+        {
+          "span": "Better",
+          "type": "flapping",
+          "ipa": "/ˈbɛɾər/",
+          "noteJa": "Better の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ベター」ではなく「ベラー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "female",
+      "text": "Thanks. How far is it to the next town? I need to get there before dark.",
+      "chunks": [
+        "Thanks.",
+        "How far is it to the next town?",
+        "I need to get there before dark."
+      ],
+      "translationJa": "ありがとう。次の町まではどのくらいですか? 暗くなる前に着きたいんです。",
+      "linking": [
+        {
+          "span": "it to",
+          "type": "flapping",
+          "ipa": "/ɪɾə/",
+          "noteJa": "to が弱形になって /tə/ になり、it の /t/ が母音に挟まれて弾音 /ɾ/ に変わるため、「イット トゥー」ではなく「イラ」のように聞こえます。"
+        },
+        {
+          "span": "need to",
+          "type": "elision",
+          "ipa": "/niː tə/",
+          "noteJa": "need の語尾の /d/ が次の /t/ の前で脱落し、「ニード トゥー」ではなく「ニー トゥ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "male",
+      "text": "It's about forty minutes. Not at all far. Later, the road gets pretty empty, so watch your speed.",
+      "chunks": [
+        "It's about forty minutes.",
+        "Not at all far.",
+        "Later, the road gets pretty empty,",
+        "so watch your speed."
+      ],
+      "translationJa": "40 分くらいですよ。全然大した距離じゃありません。あとで道はかなり空くので、スピードに気をつけてください。",
+      "linking": [
+        {
+          "span": "forty",
+          "type": "flapping",
+          "ipa": "/ˈfɔrɾi/",
+          "noteJa": "forty の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「フォーティ」ではなく「フォーリ」のように聞こえます。"
+        },
+        {
+          "span": "at all",
+          "type": "flapping",
+          "ipa": "/əˈɾɔl/",
+          "noteJa": "at all の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「アット オール」ではなく「アロール」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "female",
+      "text": "Good to know. Is there a restroom I can use? I had a lot of coffee this morning.",
+      "chunks": [
+        "Good to know.",
+        "Is there a restroom I can use?",
+        "I had a lot of coffee this morning."
+      ],
+      "translationJa": "助かります。トイレを使えますか? 今朝コーヒーをたくさん飲んだので。",
+      "linking": [
+        {
+          "span": "had a",
+          "type": "flapping",
+          "ipa": "/ˈhæɾə/",
+          "noteJa": "had a の /d/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ハド ア」ではなく「ハラ」のように聞こえます。"
+        },
+        {
+          "span": "lot of",
+          "type": "flapping",
+          "ipa": "/ˈlɑɾəv/",
+          "noteJa": "lot of の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ロット オブ」ではなく「ラロヴ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "male",
+      "text": "Of course. It's around the back, by the air pump and the water. I'll be right here.",
+      "chunks": [
+        "Of course.",
+        "It's around the back, by the air pump and the water.",
+        "I'll be right here."
+      ],
+      "translationJa": "もちろんです。裏手にあって、エアポンプと給水機のそばです。私はここにいます。",
+      "linking": [
+        {
+          "span": "around the",
+          "type": "elision",
+          "ipa": "/əˈraʊn ðə/",
+          "noteJa": "around の語尾の /d/ が次の /ð/ の前で脱落し、「アラウンド ザ」ではなく「アラウン ザ」のように聞こえます。"
+        },
+        {
+          "span": "the air",
+          "type": "linking",
+          "ipa": "/ði‿ɛr/",
+          "noteJa": "the が air の前で /ði/ になり、母音どうしがつながって、「ザ エア」ではなく「ディエア」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "female",
+      "text": "Great. What about the windshield? Could I get a little cleaner for it?",
+      "chunks": [
+        "Great.",
+        "What about the windshield?",
+        "Could I get a little cleaner for it?"
+      ],
+      "translationJa": "よかった。フロントガラスは? 洗浄液を少しもらえますか?",
+      "linking": [
+        {
+          "span": "What about",
+          "type": "flapping",
+          "ipa": "/wʌɾ‿əˈbaʊt/",
+          "noteJa": "What about の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ホワット アバウト」ではなく「ワラバウト」のように聞こえます。"
+        },
+        {
+          "span": "get a",
+          "type": "flapping",
+          "ipa": "/ˈɡɛɾə/",
+          "noteJa": "get a の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ゲット ア」ではなく「ゲラ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "male",
+      "text": "Sure, I'll do that for you. It'll look a lot better in a second. There you go.",
+      "chunks": [
+        "Sure, I'll do that for you.",
+        "It'll look a lot better in a second.",
+        "There you go."
+      ],
+      "translationJa": "ええ、やりましょう。すぐにもっときれいになりますよ。はい、できました。",
+      "linking": [
+        {
+          "span": "look a",
+          "type": "linking",
+          "ipa": "/ˈlʊk‿ə/",
+          "noteJa": "look の語尾の /k/ が次の a の母音とつながって、「ルック ア」ではなく「ルッカ」のように聞こえます。"
+        },
+        {
+          "span": "better",
+          "type": "flapping",
+          "ipa": "/ˈbɛɾər/",
+          "noteJa": "better の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ベター」ではなく「ベラー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "speaker": "female",
+      "text": "Perfect, that looks great. How much is it altogether? Here's my card.",
+      "chunks": [
+        "Perfect, that looks great.",
+        "How much is it altogether?",
+        "Here's my card."
+      ],
+      "translationJa": "完璧です、きれいになりました。全部でいくらですか? これがカードです。",
+      "linking": [
+        {
+          "span": "is it",
+          "type": "linking",
+          "ipa": "/ɪz‿ɪt/",
+          "noteJa": "is の語尾の /z/ が次の it の母音とつながって、「イズ イット」ではなく「イジット」のように聞こえます。"
+        },
+        {
+          "span": "Here's my",
+          "type": "linking",
+          "ipa": "/hɪrz‿maɪ/",
+          "noteJa": "Here's の語尾の /z/ が次の my に吸い付いて離れず、「ヒアーズ マイ」ではなく「ヒアーズマイ」のように一息で聞こえます。"
+        }
+      ]
+    }
+  ]
+}

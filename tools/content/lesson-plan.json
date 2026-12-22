@@ -1616,6 +1616,72 @@
         "type": "elision",
         "minCount": 8
       }
+    },
+    {
+      "id": "at-the-hardware-store",
+      "title": "At the Hardware Store",
+      "titleJa": "金物店で壁に棚を付ける道具を揃える",
+      "type": "conversation",
+      "level": "beginner",
+      "category": "hardware-store",
+      "situation": "アパートの壁に本棚を付けたい人が、金物店の店員と話す。欲しい道具・ネジの種類と長さ・電動ドリルの借り方・説明書・支払いを具体的に確認する。音変化注釈は口蓋化 (palatalization) を中心に配置する: 語尾の /t/ /d/ /s/ /z/ が次の you / your / year の /j/ と混ざって /tʃ/ /dʒ/ /ʃ/ /ʒ/ になるもの (Did you / Could you / Would you / What's your / get you / need your / let you / last year / Here's your / glad you)。口蓋化が起きない語の組には palatalization を付けない。レッスン全体で palatalization を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "female",
+        "male"
+      ],
+      "focus": {
+        "type": "palatalization",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "my-first-surfing-lesson",
+      "title": "My First Surfing Lesson",
+      "titleJa": "初めてのサーフィンレッスン",
+      "type": "monologue",
+      "level": "intermediate",
+      "category": "surfing",
+      "situation": "海辺の町で初めてサーフィン教室に参加した人が、その日のことを振り返るモノローグ。集合時間・ウェットスーツの着にくさ・砂の上での練習・最初に立てなかったこと・インストラクターの助言・初めて波に乗れた瞬間・翌日の筋肉痛を描く。会話の引用は直接話法で入れる。音変化注釈は口蓋化 (palatalization) を中心に配置する: 語尾の /t/ /d/ /s/ /z/ が次の you / your / year の /j/ と混ざって /tʃ/ /dʒ/ /ʃ/ /ʒ/ になるもの (Did you / Would you / Can you / let you / Put your / bend your / grab your / taught you / this year / Actually)。口蓋化が起きない語の組には palatalization を付けない。レッスン全体で palatalization を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "narrator"
+      ],
+      "focus": {
+        "type": "palatalization",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "at-the-gas-station",
+      "title": "At the Gas Station",
+      "titleJa": "ガソリンスタンドで給油と空気入れを頼む",
+      "type": "conversation",
+      "level": "intermediate",
+      "category": "gas-station",
+      "situation": "初めてレンタカーで長距離を走る人が、ガソリンスタンドの店員と話す。給油の種類と量・支払い方法・タイヤの空気圧・窓の汚れ・トイレの場所・次の町までの距離を具体的に確認する。音変化注釈は弾音化 (flapping) を中心に配置する: 母音に挟まれた /t/ /d/ が弾音 /ɾ/ になる語や語組 (a little / better / got it / put it / at all / not at all / water / later / What about / kind of / totally / either)。強勢のある母音の前の /t/ (return など) や子音の前の /t/、語末の /t/ には flapping を付けない。縮約 (want to → wanna) や弱形、連結とは混同しない。text は正規の綴りで書き、ipa と noteJa に弾音化後の音を書く。レッスン全体で flapping を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "female",
+        "male"
+      ],
+      "focus": {
+        "type": "flapping",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "baking-my-first-cake",
+      "title": "Baking My First Cake",
+      "titleJa": "初めてケーキを焼く",
+      "type": "monologue",
+      "level": "beginner",
+      "category": "baking",
+      "situation": "母の誕生日に初めて一人でケーキを焼いた人が、その日を振り返るモノローグ。レシピを読む・バターと砂糖を混ぜる・卵を割る・粉を入れすぎた失敗・オーブンで待つ時間・生クリームを塗る・家族の反応を平易な語彙で話す。音変化注釈は弾音化 (flapping) を中心に配置する: 母音に挟まれた /t/ /d/ が弾音 /ɾ/ になる語や語組 (a little / better / butter / water / got it / put it / at all / later / pretty / together / Getting / What a)。強勢のある母音の前の /t/ (today など) や子音の前の /t/、語末の /t/ には flapping を付けない。縮約 (want to → wanna) や弱形、連結とは混同しない。text は正規の綴りで書き、ipa と noteJa に弾音化後の音を書く。レッスン全体で flapping を最低 8 箇所含める。焦点以外は自然に実際起きる音変化を交え、注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "narrator"
+      ],
+      "focus": {
+        "type": "flapping",
+        "minCount": 8
+      }
     }
   ]
 }

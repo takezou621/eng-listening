@@ -1,0 +1,303 @@
+{
+  "id": "at-the-hardware-store",
+  "title": "At the Hardware Store",
+  "titleJa": "金物店で壁に棚を付ける道具を揃える",
+  "type": "conversation",
+  "level": "beginner",
+  "category": "hardware-store",
+  "speakerNames": {
+    "female": "Mina",
+    "male": "Dan"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "male",
+      "text": "Good morning. Did you find everything okay?",
+      "chunks": [
+        "Good morning.",
+        "Did you find everything okay?"
+      ],
+      "translationJa": "おはようございます。お探しのものは見つかりましたか?",
+      "linking": [
+        {
+          "span": "Did you",
+          "type": "palatalization",
+          "ipa": "/ˈdɪdʒu/",
+          "noteJa": "Did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジュー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "female",
+      "text": "Not yet. Could you show me where the screws are?",
+      "chunks": [
+        "Not yet.",
+        "Could you show me where the screws are?"
+      ],
+      "translationJa": "まだです。ネジがどこにあるか教えていただけますか?",
+      "linking": [
+        {
+          "span": "Could you",
+          "type": "palatalization",
+          "ipa": "/ˈkʊdʒu/",
+          "noteJa": "Could の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「クッド ユー」ではなく「クジュー」のように聞こえます。"
+        },
+        {
+          "span": "where the",
+          "type": "weak-form",
+          "ipa": "/wɛr ðə/",
+          "noteJa": "the が弱形になって /ðə/ になり、「ホエア ジー」ではなく「ウェア ザ」のように軽く聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "male",
+      "text": "Sure. They're on aisle three. What's your project?",
+      "chunks": [
+        "Sure.",
+        "They're on aisle three.",
+        "What's your project?"
+      ],
+      "translationJa": "もちろんです。3 番の通路にありますよ。どんな工事をするんですか?",
+      "linking": [
+        {
+          "span": "They're on",
+          "type": "linking",
+          "ipa": "/ðɛr‿ɑn/",
+          "noteJa": "They're の語尾の /r/ が次の on の母音とつながって、「ゼイアー オン」ではなく「ゼイロン」のように聞こえます。"
+        },
+        {
+          "span": "What's your",
+          "type": "palatalization",
+          "ipa": "/wʌtʃər/",
+          "noteJa": "What's の語尾の /t/ と /s/ が次の your の /j/ と混ざって /tʃ/ になり、「ワッツ ヨア」ではなく「ワッチャ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "female",
+      "text": "I want to put a shelf up in my room. Here's a photo of the wall.",
+      "chunks": [
+        "I want to put a shelf up in my room.",
+        "Here's a photo of the wall."
+      ],
+      "translationJa": "部屋に棚を取り付けたいんです。これが壁の写真です。",
+      "linking": [
+        {
+          "span": "want to",
+          "type": "reduction",
+          "ipa": "/ˈwɑnə/",
+          "noteJa": "want to が弱って /t/ が落ち、「ウォント トゥー」ではなく「ワナ」のように聞こえます。"
+        },
+        {
+          "span": "Here's a",
+          "type": "linking",
+          "ipa": "/hɪrz‿ə/",
+          "noteJa": "Here's の語尾の /z/ が次の a の母音とつながって、「ヒアーズ ア」ではなく「ヒアーザ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "male",
+      "text": "Nice. Would you like me to check the photo? I can get you the right screws.",
+      "chunks": [
+        "Nice.",
+        "Would you like me to check the photo?",
+        "I can get you the right screws."
+      ],
+      "translationJa": "いいですね。写真を見てみましょうか。合うネジをご用意しますよ。",
+      "linking": [
+        {
+          "span": "Would you",
+          "type": "palatalization",
+          "ipa": "/ˈwʊdʒu/",
+          "noteJa": "Would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウジュー」のように聞こえます。"
+        },
+        {
+          "span": "get you",
+          "type": "palatalization",
+          "ipa": "/ˈɡɛtʃu/",
+          "noteJa": "get の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「ゲット ユー」ではなく「ゲッチュー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "female",
+      "text": "Yes, please. I'd like it a little higher than in the picture.",
+      "chunks": [
+        "Yes, please.",
+        "I'd like it a little higher than in the picture."
+      ],
+      "translationJa": "はい、お願いします。写真より少し高めに付けたいんです。",
+      "linking": [
+        {
+          "span": "I'd like",
+          "type": "reduction",
+          "ipa": "/aɪd laɪk/",
+          "noteJa": "I would が I'd に縮まって、「アイ ウッド ライク」ではなく「アイドゥ ライク」のように聞こえます。"
+        },
+        {
+          "span": "a little",
+          "type": "flapping",
+          "ipa": "/ə ˈlɪɾəl/",
+          "noteJa": "a little の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ア リトル」ではなく「ア リル」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "male",
+      "text": "This should work. These screws are strong enough for a heavy shelf.",
+      "chunks": [
+        "This should work.",
+        "These screws are strong enough for a heavy shelf."
+      ],
+      "translationJa": "これでいけそうです。このネジは重い棚にも耐えられる強さです。",
+      "linking": [
+        {
+          "span": "should work.",
+          "type": "elision",
+          "ipa": "/ʃʊ wɝk/",
+          "noteJa": "should の語尾の /d/ が次の /w/ の前で脱落し、「シュッド ワーク」ではなく「シュ ワーク」のように聞こえます。"
+        },
+        {
+          "span": "enough for",
+          "type": "linking",
+          "ipa": "/ɪˈnʌf‿fər/",
+          "noteJa": "enough の語尾の /f/ が次の for に吸い込まれて一つになり、「イナフ フォー」ではなく「イナッフォー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "female",
+      "text": "Great. I need your advice on the drill too. Can I rent one here?",
+      "chunks": [
+        "Great.",
+        "I need your advice on the drill too.",
+        "Can I rent one here?"
+      ],
+      "translationJa": "助かります。ドリルについても相談したいんです。ここで借りられますか?",
+      "linking": [
+        {
+          "span": "need your",
+          "type": "palatalization",
+          "ipa": "/ˈniːdʒər/",
+          "noteJa": "need の語尾の /d/ が次の your の /j/ と混ざって /dʒ/ になり、「ニード ヨア」ではなく「ニージャー」のように聞こえます。"
+        },
+        {
+          "span": "Can I",
+          "type": "linking",
+          "ipa": "/kən‿aɪ/",
+          "noteJa": "弱った can の語尾の /n/ が次の I の母音とつながって、「キャン アイ」ではなく「カナイ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "male",
+      "text": "We let you borrow one for free if you buy the screws. Just leave your ID at the desk.",
+      "chunks": [
+        "We let you borrow one for free",
+        "if you buy the screws.",
+        "Just leave your ID at the desk."
+      ],
+      "translationJa": "ネジを買っていただければ、無料でお貸ししています。カウンターに身分証を預けてください。",
+      "linking": [
+        {
+          "span": "let you",
+          "type": "palatalization",
+          "ipa": "/ˈlɛtʃu/",
+          "noteJa": "let の語尾の /t/ が次の you の /j/ と混ざって /tʃ/ になり、「レット ユー」ではなく「レチュー」のように聞こえます。"
+        },
+        {
+          "span": "Just leave",
+          "type": "elision",
+          "ipa": "/dʒʌs liːv/",
+          "noteJa": "Just の語尾の /t/ が次の /l/ の前で脱落し、「ジャスト リーブ」ではなく「ジャス リーブ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "female",
+      "text": "Perfect. I bought a small drill last year, but it broke on me.",
+      "chunks": [
+        "Perfect.",
+        "I bought a small drill last year,",
+        "but it broke on me."
+      ],
+      "translationJa": "それなら助かります。去年小さいドリルを買ったんですが、壊れてしまったんです。",
+      "linking": [
+        {
+          "span": "last year,",
+          "type": "palatalization",
+          "ipa": "/læʃ jɪr/",
+          "noteJa": "last の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ラスト イヤー」ではなく「ラッシュ イヤー」のように聞こえます。"
+        },
+        {
+          "span": "but it",
+          "type": "flapping",
+          "ipa": "/bʌɾɪt/",
+          "noteJa": "but it の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「バット イット」ではなく「バリット」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "male",
+      "text": "Then this one should serve you well. Here's your receipt. I'm glad you came in today.",
+      "chunks": [
+        "Then this one should serve you well.",
+        "Here's your receipt.",
+        "I'm glad you came in today."
+      ],
+      "translationJa": "それならこれで十分です。こちらがレシートです。ご来店ありがとうございました。",
+      "linking": [
+        {
+          "span": "Here's your",
+          "type": "palatalization",
+          "ipa": "/hɪrʒər/",
+          "noteJa": "Here's の語尾の /z/ が次の your の /j/ と混ざって /ʒ/ になり、「ヒアーズ ヨア」ではなく「ヒアージャー」のように聞こえます。"
+        },
+        {
+          "span": "glad you",
+          "type": "palatalization",
+          "ipa": "/ˈɡlædʒu/",
+          "noteJa": "glad の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「グラッド ユー」ではなく「グラジュー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "speaker": "female",
+      "text": "Thank you! I'll put it up this weekend and send you a photo.",
+      "chunks": [
+        "Thank you!",
+        "I'll put it up this weekend",
+        "and send you a photo."
+      ],
+      "translationJa": "ありがとうございます!今週末に取り付けて、写真をお送りしますね。",
+      "linking": [
+        {
+          "span": "send you",
+          "type": "palatalization",
+          "ipa": "/ˈsɛndʒu/",
+          "noteJa": "send の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「センド ユー」ではなく「センジュー」のように聞こえます。"
+        },
+        {
+          "span": "put it",
+          "type": "flapping",
+          "ipa": "/ˈpʊɾɪt/",
+          "noteJa": "put it の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「プット イット」ではなく「プリット」のように聞こえます。"
+        }
+      ]
+    }
+  ]
+}
