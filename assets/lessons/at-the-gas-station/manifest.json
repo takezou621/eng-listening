@@ -1,0 +1,127 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "at-the-gas-station",
+ "lines": {
+  "L01_male.wav": {
+   "index": 1,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Good afternoon! Regular or premium? I'll check your tires while I'm at it.",
+   "chars": 74,
+   "durationSec": 4.326,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_female.wav": {
+   "index": 2,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Regular, please. I'm not sure about the tires. The car is a rental, and it's a little old.",
+   "chars": 90,
+   "durationSec": 6.319,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_male.wav": {
+   "index": 3,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "No problem. Got it. I'll fill it up and take a look. Do you want a receipt?",
+   "chars": 75,
+   "durationSec": 4.657,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_female.wav": {
+   "index": 4,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Yes, please. Could you also add a little air? The front tire looks a bit flat.",
+   "chars": 78,
+   "durationSec": 5.53,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_male.wav": {
+   "index": 5,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Sure. I'll check the pressure and put some air in. Better to be safe on a long drive.",
+   "chars": 85,
+   "durationSec": 5.06,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_female.wav": {
+   "index": 6,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Thanks. How far is it to the next town? I need to get there before dark.",
+   "chars": 72,
+   "durationSec": 4.972,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_male.wav": {
+   "index": 7,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "It's about forty minutes. Not at all far. Later, the road gets pretty empty, so watch your speed.",
+   "chars": 97,
+   "durationSec": 6.429,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_female.wav": {
+   "index": 8,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Good to know. Is there a restroom I can use? I had a lot of coffee this morning.",
+   "chars": 80,
+   "durationSec": 5.046,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_male.wav": {
+   "index": 9,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Of course. It's around the back, by the air pump and the water. I'll be right here.",
+   "chars": 83,
+   "durationSec": 4.952,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_female.wav": {
+   "index": 10,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Great. What about the windshield? Could I get a little cleaner for it?",
+   "chars": 70,
+   "durationSec": 4.142,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_male.wav": {
+   "index": 11,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Sure, I'll do that for you. It'll look a lot better in a second. There you go.",
+   "chars": 78,
+   "durationSec": 4.553,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L12_female.wav": {
+   "index": 12,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Perfect, that looks great. How much is it altogether? Here's my card.",
+   "chars": 69,
+   "durationSec": 5.077,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 951,
+  "lessonRequests": 12,
+  "monthChars": 97766,
+  "monthRequests": 1341,
+  "monthlyStopChars": 900000
+ }
+}

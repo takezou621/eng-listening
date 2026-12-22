@@ -1,0 +1,1491 @@
+{
+ "id": "at-the-gas-station",
+ "title": "At the Gas Station",
+ "titleJa": "ガソリンスタンドで給油と空気入れを頼む",
+ "type": "conversation",
+ "level": "intermediate",
+ "category": "gas-station",
+ "audio": "audio.m4a",
+ "durationSec": 66.563,
+ "speakerNames": {
+  "female": "Sara",
+  "male": "Joe"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-22T07:56:34Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "male",
+   "startSec": 0.0,
+   "endSec": 4.326,
+   "text": "Good afternoon! Regular or premium? I'll check your tires while I'm at it.",
+   "translationJa": "こんにちは! レギュラーですか、ハイオクですか? ついでにタイヤも見ておきますね。",
+   "chunks": [
+    {
+     "text": "Good afternoon!",
+     "startSec": 0.0,
+     "endSec": 0.52
+    },
+    {
+     "text": "Regular or premium?",
+     "startSec": 0.94,
+     "endSec": 1.94
+    },
+    {
+     "text": "I'll check your tires while I'm at it.",
+     "startSec": 2.38,
+     "endSec": 3.96
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 0.0,
+     "endSec": 0.14
+    },
+    {
+     "text": "afternoon!",
+     "startSec": 0.14,
+     "endSec": 0.52
+    },
+    {
+     "text": "Regular",
+     "startSec": 0.94,
+     "endSec": 1.32
+    },
+    {
+     "text": "or",
+     "startSec": 1.32,
+     "endSec": 1.62
+    },
+    {
+     "text": "premium?",
+     "startSec": 1.62,
+     "endSec": 1.94
+    },
+    {
+     "text": "I'll",
+     "startSec": 2.38,
+     "endSec": 2.46
+    },
+    {
+     "text": "check",
+     "startSec": 2.46,
+     "endSec": 2.64
+    },
+    {
+     "text": "your",
+     "startSec": 2.64,
+     "endSec": 2.82
+    },
+    {
+     "text": "tires",
+     "startSec": 2.82,
+     "endSec": 3.02
+    },
+    {
+     "text": "while",
+     "startSec": 3.02,
+     "endSec": 3.42
+    },
+    {
+     "text": "I'm",
+     "startSec": 3.42,
+     "endSec": 3.6
+    },
+    {
+     "text": "at",
+     "startSec": 3.6,
+     "endSec": 3.74
+    },
+    {
+     "text": "it.",
+     "startSec": 3.74,
+     "endSec": 3.96
+    }
+   ],
+   "linking": [
+    {
+     "span": "Regular or",
+     "type": "linking",
+     "ipa": "/ˈrɛɡjələr‿ər/",
+     "noteJa": "Regular の語尾の /r/ が次の or の母音とつながって、「レギュラー オア」ではなく「レギュラロア」のように聞こえます。"
+    },
+    {
+     "span": "at it",
+     "type": "flapping",
+     "ipa": "/ˈæɾɪt/",
+     "noteJa": "at it の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「アット イット」ではなく「アリット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "female",
+   "startSec": 4.826,
+   "endSec": 11.145,
+   "text": "Regular, please. I'm not sure about the tires. The car is a rental, and it's a little old.",
+   "translationJa": "レギュラーでお願いします。タイヤはよく分からないんです。レンタカーで、少し古いので。",
+   "chunks": [
+    {
+     "text": "Regular, please.",
+     "startSec": 4.826,
+     "endSec": 5.846
+    },
+    {
+     "text": "I'm not sure about the tires.",
+     "startSec": 6.366,
+     "endSec": 7.766
+    },
+    {
+     "text": "The car is a rental, and it's a little old.",
+     "startSec": 7.766,
+     "endSec": 10.606
+    }
+   ],
+   "words": [
+    {
+     "text": "Regular,",
+     "startSec": 4.826,
+     "endSec": 5.086
+    },
+    {
+     "text": "please.",
+     "startSec": 5.586,
+     "endSec": 5.846
+    },
+    {
+     "text": "I'm",
+     "startSec": 6.366,
+     "endSec": 6.566
+    },
+    {
+     "text": "not",
+     "startSec": 6.566,
+     "endSec": 6.706
+    },
+    {
+     "text": "sure",
+     "startSec": 6.706,
+     "endSec": 6.966
+    },
+    {
+     "text": "about",
+     "startSec": 6.966,
+     "endSec": 7.246
+    },
+    {
+     "text": "the",
+     "startSec": 7.246,
+     "endSec": 7.406
+    },
+    {
+     "text": "tires.",
+     "startSec": 7.406,
+     "endSec": 7.766
+    },
+    {
+     "text": "The",
+     "startSec": 7.766,
+     "endSec": 8.506
+    },
+    {
+     "text": "car",
+     "startSec": 8.506,
+     "endSec": 8.706
+    },
+    {
+     "text": "is",
+     "startSec": 8.706,
+     "endSec": 8.946
+    },
+    {
+     "text": "a",
+     "startSec": 8.946,
+     "endSec": 9.006
+    },
+    {
+     "text": "rental,",
+     "startSec": 9.006,
+     "endSec": 9.246
+    },
+    {
+     "text": "and",
+     "startSec": 9.246,
+     "endSec": 9.766
+    },
+    {
+     "text": "it's",
+     "startSec": 9.766,
+     "endSec": 10.006
+    },
+    {
+     "text": "a",
+     "startSec": 10.006,
+     "endSec": 10.086
+    },
+    {
+     "text": "little",
+     "startSec": 10.086,
+     "endSec": 10.246
+    },
+    {
+     "text": "old.",
+     "startSec": 10.246,
+     "endSec": 10.606
+    }
+   ],
+   "linking": [
+    {
+     "span": "about the",
+     "type": "flapping",
+     "ipa": "/əˈbaʊɾə/",
+     "noteJa": "about the の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「アバウト ザ」ではなく「アバウラ」のように聞こえます。"
+    },
+    {
+     "span": "a little",
+     "type": "flapping",
+     "ipa": "/ə ˈlɪɾəl/",
+     "noteJa": "a little の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ア リトル」ではなく「ア リル」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "startSec": 11.645,
+   "endSec": 16.302,
+   "text": "No problem. Got it. I'll fill it up and take a look. Do you want a receipt?",
+   "translationJa": "大丈夫ですよ。分かりました。給油して見ておきますね。レシートはいりますか?",
+   "chunks": [
+    {
+     "text": "No problem.",
+     "startSec": 11.645,
+     "endSec": 12.225
+    },
+    {
+     "text": "Got it.",
+     "startSec": 12.565,
+     "endSec": 12.945
+    },
+    {
+     "text": "I'll fill it up and take a look.",
+     "startSec": 13.205,
+     "endSec": 14.585
+    },
+    {
+     "text": "Do you want a receipt?",
+     "startSec": 15.005,
+     "endSec": 15.745
+    }
+   ],
+   "words": [
+    {
+     "text": "No",
+     "startSec": 11.645,
+     "endSec": 11.785
+    },
+    {
+     "text": "problem.",
+     "startSec": 11.785,
+     "endSec": 12.225
+    },
+    {
+     "text": "Got",
+     "startSec": 12.565,
+     "endSec": 12.765
+    },
+    {
+     "text": "it.",
+     "startSec": 12.765,
+     "endSec": 12.945
+    },
+    {
+     "text": "I'll",
+     "startSec": 13.205,
+     "endSec": 13.365
+    },
+    {
+     "text": "fill",
+     "startSec": 13.365,
+     "endSec": 13.545
+    },
+    {
+     "text": "it",
+     "startSec": 13.545,
+     "endSec": 13.705
+    },
+    {
+     "text": "up",
+     "startSec": 13.705,
+     "endSec": 13.845
+    },
+    {
+     "text": "and",
+     "startSec": 13.845,
+     "endSec": 14.045
+    },
+    {
+     "text": "take",
+     "startSec": 14.045,
+     "endSec": 14.205
+    },
+    {
+     "text": "a",
+     "startSec": 14.205,
+     "endSec": 14.345
+    },
+    {
+     "text": "look.",
+     "startSec": 14.345,
+     "endSec": 14.585
+    },
+    {
+     "text": "Do",
+     "startSec": 15.005,
+     "endSec": 15.165
+    },
+    {
+     "text": "you",
+     "startSec": 15.165,
+     "endSec": 15.245
+    },
+    {
+     "text": "want",
+     "startSec": 15.245,
+     "endSec": 15.385
+    },
+    {
+     "text": "a",
+     "startSec": 15.385,
+     "endSec": 15.485
+    },
+    {
+     "text": "receipt?",
+     "startSec": 15.485,
+     "endSec": 15.745
+    }
+   ],
+   "linking": [
+    {
+     "span": "Got it.",
+     "type": "flapping",
+     "ipa": "/ˈɡɑɾɪt/",
+     "noteJa": "Got it. の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ガット イット」ではなく「ガリット」のように聞こえます。"
+    },
+    {
+     "span": "Do you",
+     "type": "palatalization",
+     "ipa": "/dʒu/",
+     "noteJa": "Do の語尾の /u/ が次の you の /j/ と混ざって /dʒu/ になり、「ドゥー ユー」ではなく「ジュ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "startSec": 16.802,
+   "endSec": 22.332,
+   "text": "Yes, please. Could you also add a little air? The front tire looks a bit flat.",
+   "translationJa": "はい、お願いします。空気も少し入れてもらえますか? 前のタイヤが少し減って見えるんです。",
+   "chunks": [
+    {
+     "text": "Yes, please.",
+     "startSec": 16.802,
+     "endSec": 17.722
+    },
+    {
+     "text": "Could you also add a little air?",
+     "startSec": 17.722,
+     "endSec": 19.562
+    },
+    {
+     "text": "The front tire looks a bit flat.",
+     "startSec": 19.562,
+     "endSec": 21.682
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 16.802,
+     "endSec": 17.042
+    },
+    {
+     "text": "please.",
+     "startSec": 17.382,
+     "endSec": 17.722
+    },
+    {
+     "text": "Could",
+     "startSec": 17.722,
+     "endSec": 18.362
+    },
+    {
+     "text": "you",
+     "startSec": 18.362,
+     "endSec": 18.482
+    },
+    {
+     "text": "also",
+     "startSec": 18.482,
+     "endSec": 18.762
+    },
+    {
+     "text": "add",
+     "startSec": 18.762,
+     "endSec": 19.022
+    },
+    {
+     "text": "a",
+     "startSec": 19.022,
+     "endSec": 19.122
+    },
+    {
+     "text": "little",
+     "startSec": 19.122,
+     "endSec": 19.302
+    },
+    {
+     "text": "air?",
+     "startSec": 19.302,
+     "endSec": 19.562
+    },
+    {
+     "text": "The",
+     "startSec": 19.562,
+     "endSec": 20.162
+    },
+    {
+     "text": "front",
+     "startSec": 20.162,
+     "endSec": 20.382
+    },
+    {
+     "text": "tire",
+     "startSec": 20.382,
+     "endSec": 20.762
+    },
+    {
+     "text": "looks",
+     "startSec": 20.762,
+     "endSec": 21.042
+    },
+    {
+     "text": "a",
+     "startSec": 21.042,
+     "endSec": 21.242
+    },
+    {
+     "text": "bit",
+     "startSec": 21.242,
+     "endSec": 21.402
+    },
+    {
+     "text": "flat.",
+     "startSec": 21.402,
+     "endSec": 21.682
+    }
+   ],
+   "linking": [
+    {
+     "span": "Could you",
+     "type": "palatalization",
+     "ipa": "/ˈkʊdʒu/",
+     "noteJa": "Could の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「クッド ユー」ではなく「クジュー」のように聞こえます。"
+    },
+    {
+     "span": "add a",
+     "type": "flapping",
+     "ipa": "/ˈæɾə/",
+     "noteJa": "add a の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「アド ア」ではなく「アラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "startSec": 22.832,
+   "endSec": 27.892,
+   "text": "Sure. I'll check the pressure and put some air in. Better to be safe on a long drive.",
+   "translationJa": "もちろん。空気圧を見て入れますね。長距離運転は安全に越したことはありません。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 22.832,
+     "endSec": 23.092
+    },
+    {
+     "text": "I'll check the pressure and put some air in.",
+     "startSec": 23.412,
+     "endSec": 25.212
+    },
+    {
+     "text": "Better to be safe on a long drive.",
+     "startSec": 25.632,
+     "endSec": 27.332
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 22.832,
+     "endSec": 23.092
+    },
+    {
+     "text": "I'll",
+     "startSec": 23.412,
+     "endSec": 23.532
+    },
+    {
+     "text": "check",
+     "startSec": 23.532,
+     "endSec": 23.712
+    },
+    {
+     "text": "the",
+     "startSec": 23.712,
+     "endSec": 23.872
+    },
+    {
+     "text": "pressure",
+     "startSec": 23.872,
+     "endSec": 24.132
+    },
+    {
+     "text": "and",
+     "startSec": 24.132,
+     "endSec": 24.472
+    },
+    {
+     "text": "put",
+     "startSec": 24.472,
+     "endSec": 24.612
+    },
+    {
+     "text": "some",
+     "startSec": 24.612,
+     "endSec": 24.792
+    },
+    {
+     "text": "air",
+     "startSec": 24.792,
+     "endSec": 24.992
+    },
+    {
+     "text": "in.",
+     "startSec": 24.992,
+     "endSec": 25.212
+    },
+    {
+     "text": "Better",
+     "startSec": 25.632,
+     "endSec": 25.892
+    },
+    {
+     "text": "to",
+     "startSec": 25.892,
+     "endSec": 26.092
+    },
+    {
+     "text": "be",
+     "startSec": 26.092,
+     "endSec": 26.192
+    },
+    {
+     "text": "safe",
+     "startSec": 26.192,
+     "endSec": 26.452
+    },
+    {
+     "text": "on",
+     "startSec": 26.452,
+     "endSec": 26.652
+    },
+    {
+     "text": "a",
+     "startSec": 26.652,
+     "endSec": 26.712
+    },
+    {
+     "text": "long",
+     "startSec": 26.712,
+     "endSec": 26.972
+    },
+    {
+     "text": "drive.",
+     "startSec": 26.972,
+     "endSec": 27.332
+    }
+   ],
+   "linking": [
+    {
+     "span": "pressure and",
+     "type": "linking",
+     "ipa": "/ˈprɛʃər‿ənd/",
+     "noteJa": "pressure の語尾の /r/ が次の and の母音とつながって、「プレッシャー アンド」ではなく「プレッシャランド」のように聞こえます。"
+    },
+    {
+     "span": "Better",
+     "type": "flapping",
+     "ipa": "/ˈbɛɾər/",
+     "noteJa": "Better の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ベター」ではなく「ベラー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "startSec": 28.392,
+   "endSec": 33.364,
+   "text": "Thanks. How far is it to the next town? I need to get there before dark.",
+   "translationJa": "ありがとう。次の町まではどのくらいですか? 暗くなる前に着きたいんです。",
+   "chunks": [
+    {
+     "text": "Thanks.",
+     "startSec": 28.392,
+     "endSec": 28.672
+    },
+    {
+     "text": "How far is it to the next town?",
+     "startSec": 29.192,
+     "endSec": 30.772
+    },
+    {
+     "text": "I need to get there before dark.",
+     "startSec": 31.312,
+     "endSec": 32.732
+    }
+   ],
+   "words": [
+    {
+     "text": "Thanks.",
+     "startSec": 28.392,
+     "endSec": 28.672
+    },
+    {
+     "text": "How",
+     "startSec": 29.192,
+     "endSec": 29.412
+    },
+    {
+     "text": "far",
+     "startSec": 29.412,
+     "endSec": 29.632
+    },
+    {
+     "text": "is",
+     "startSec": 29.632,
+     "endSec": 29.852
+    },
+    {
+     "text": "it",
+     "startSec": 29.852,
+     "endSec": 29.972
+    },
+    {
+     "text": "to",
+     "startSec": 29.972,
+     "endSec": 30.112
+    },
+    {
+     "text": "the",
+     "startSec": 30.112,
+     "endSec": 30.212
+    },
+    {
+     "text": "next",
+     "startSec": 30.212,
+     "endSec": 30.412
+    },
+    {
+     "text": "town?",
+     "startSec": 30.412,
+     "endSec": 30.772
+    },
+    {
+     "text": "I",
+     "startSec": 31.312,
+     "endSec": 31.412
+    },
+    {
+     "text": "need",
+     "startSec": 31.412,
+     "endSec": 31.572
+    },
+    {
+     "text": "to",
+     "startSec": 31.572,
+     "endSec": 31.732
+    },
+    {
+     "text": "get",
+     "startSec": 31.732,
+     "endSec": 31.892
+    },
+    {
+     "text": "there",
+     "startSec": 31.892,
+     "endSec": 32.112
+    },
+    {
+     "text": "before",
+     "startSec": 32.112,
+     "endSec": 32.412
+    },
+    {
+     "text": "dark.",
+     "startSec": 32.412,
+     "endSec": 32.732
+    }
+   ],
+   "linking": [
+    {
+     "span": "it to",
+     "type": "reduction",
+     "ipa": "/ɪɾə/",
+     "noteJa": "it to が弱って /t/ が弾音になり、「イット トゥー」ではなく「イラ」のように聞こえます。"
+    },
+    {
+     "span": "need to",
+     "type": "elision",
+     "ipa": "/niː tə/",
+     "noteJa": "need の語尾の /d/ が次の /t/ の前で脱落し、「ニード トゥー」ではなく「ニー トゥ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "startSec": 33.864,
+   "endSec": 40.293,
+   "text": "It's about forty minutes. Not at all far. Later, the road gets pretty empty, so watch your speed.",
+   "translationJa": "40 分くらいですよ。全然大した距離じゃありません。あとで道はかなり空くので、スピードに気をつけてください。",
+   "chunks": [
+    {
+     "text": "It's about forty minutes.",
+     "startSec": 33.864,
+     "endSec": 34.844
+    },
+    {
+     "text": "Not at all far.",
+     "startSec": 35.244,
+     "endSec": 36.084
+    },
+    {
+     "text": "Later, the road gets pretty empty,",
+     "startSec": 36.084,
+     "endSec": 38.244
+    },
+    {
+     "text": "so watch your speed.",
+     "startSec": 38.584,
+     "endSec": 39.344
+    }
+   ],
+   "words": [
+    {
+     "text": "It's",
+     "startSec": 33.864,
+     "endSec": 34.004
+    },
+    {
+     "text": "about",
+     "startSec": 34.004,
+     "endSec": 34.184
+    },
+    {
+     "text": "forty",
+     "startSec": 34.184,
+     "endSec": 34.504
+    },
+    {
+     "text": "minutes.",
+     "startSec": 34.504,
+     "endSec": 34.844
+    },
+    {
+     "text": "Not",
+     "startSec": 35.244,
+     "endSec": 35.524
+    },
+    {
+     "text": "at",
+     "startSec": 35.524,
+     "endSec": 35.644
+    },
+    {
+     "text": "all",
+     "startSec": 35.644,
+     "endSec": 35.844
+    },
+    {
+     "text": "far.",
+     "startSec": 35.844,
+     "endSec": 36.084
+    },
+    {
+     "text": "Later,",
+     "startSec": 36.084,
+     "endSec": 36.784
+    },
+    {
+     "text": "the",
+     "startSec": 36.784,
+     "endSec": 37.164
+    },
+    {
+     "text": "road",
+     "startSec": 37.164,
+     "endSec": 37.344
+    },
+    {
+     "text": "gets",
+     "startSec": 37.344,
+     "endSec": 37.604
+    },
+    {
+     "text": "pretty",
+     "startSec": 37.604,
+     "endSec": 37.864
+    },
+    {
+     "text": "empty,",
+     "startSec": 37.864,
+     "endSec": 38.244
+    },
+    {
+     "text": "so",
+     "startSec": 38.584,
+     "endSec": 38.704
+    },
+    {
+     "text": "watch",
+     "startSec": 38.704,
+     "endSec": 38.904
+    },
+    {
+     "text": "your",
+     "startSec": 38.904,
+     "endSec": 39.104
+    },
+    {
+     "text": "speed.",
+     "startSec": 39.104,
+     "endSec": 39.344
+    }
+   ],
+   "linking": [
+    {
+     "span": "forty",
+     "type": "flapping",
+     "ipa": "/ˈfɔrɾi/",
+     "noteJa": "forty の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「フォーティ」ではなく「フォーリ」のように聞こえます。"
+    },
+    {
+     "span": "at all",
+     "type": "flapping",
+     "ipa": "/əˈɾɔl/",
+     "noteJa": "at all の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「アット オール」ではなく「アロール」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "startSec": 40.793,
+   "endSec": 45.838,
+   "text": "Good to know. Is there a restroom I can use? I had a lot of coffee this morning.",
+   "translationJa": "助かります。トイレを使えますか? 今朝コーヒーをたくさん飲んだので。",
+   "chunks": [
+    {
+     "text": "Good to know.",
+     "startSec": 40.793,
+     "endSec": 41.353
+    },
+    {
+     "text": "Is there a restroom I can use?",
+     "startSec": 41.713,
+     "endSec": 43.073
+    },
+    {
+     "text": "I had a lot of coffee this morning.",
+     "startSec": 43.653,
+     "endSec": 45.273
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 40.793,
+     "endSec": 40.953
+    },
+    {
+     "text": "to",
+     "startSec": 40.953,
+     "endSec": 41.133
+    },
+    {
+     "text": "know.",
+     "startSec": 41.133,
+     "endSec": 41.353
+    },
+    {
+     "text": "Is",
+     "startSec": 41.713,
+     "endSec": 41.853
+    },
+    {
+     "text": "there",
+     "startSec": 41.853,
+     "endSec": 41.993
+    },
+    {
+     "text": "a",
+     "startSec": 41.993,
+     "endSec": 42.113
+    },
+    {
+     "text": "restroom",
+     "startSec": 42.113,
+     "endSec": 42.493
+    },
+    {
+     "text": "I",
+     "startSec": 42.493,
+     "endSec": 42.693
+    },
+    {
+     "text": "can",
+     "startSec": 42.693,
+     "endSec": 42.853
+    },
+    {
+     "text": "use?",
+     "startSec": 42.853,
+     "endSec": 43.073
+    },
+    {
+     "text": "I",
+     "startSec": 43.653,
+     "endSec": 43.753
+    },
+    {
+     "text": "had",
+     "startSec": 43.753,
+     "endSec": 43.933
+    },
+    {
+     "text": "a",
+     "startSec": 43.933,
+     "endSec": 44.053
+    },
+    {
+     "text": "lot",
+     "startSec": 44.053,
+     "endSec": 44.233
+    },
+    {
+     "text": "of",
+     "startSec": 44.233,
+     "endSec": 44.353
+    },
+    {
+     "text": "coffee",
+     "startSec": 44.353,
+     "endSec": 44.553
+    },
+    {
+     "text": "this",
+     "startSec": 44.553,
+     "endSec": 44.913
+    },
+    {
+     "text": "morning.",
+     "startSec": 44.913,
+     "endSec": 45.273
+    }
+   ],
+   "linking": [
+    {
+     "span": "had a",
+     "type": "flapping",
+     "ipa": "/ˈhæɾə/",
+     "noteJa": "had a の /d/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ハド ア」ではなく「ハラ」のように聞こえます。"
+    },
+    {
+     "span": "lot of",
+     "type": "flapping",
+     "ipa": "/ˈlɑɾə/",
+     "noteJa": "lot of の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ロット オブ」ではなく「ラロブ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "startSec": 46.338,
+   "endSec": 51.291,
+   "text": "Of course. It's around the back, by the air pump and the water. I'll be right here.",
+   "translationJa": "もちろんです。裏手にあって、エアポンプと給水機のそばです。私はここにいます。",
+   "chunks": [
+    {
+     "text": "Of course.",
+     "startSec": 46.338,
+     "endSec": 46.658
+    },
+    {
+     "text": "It's around the back, by the air pump and the water.",
+     "startSec": 47.178,
+     "endSec": 49.418
+    },
+    {
+     "text": "I'll be right here.",
+     "startSec": 50.258,
+     "endSec": 50.978
+    }
+   ],
+   "words": [
+    {
+     "text": "Of",
+     "startSec": 46.338,
+     "endSec": 46.458
+    },
+    {
+     "text": "course.",
+     "startSec": 46.458,
+     "endSec": 46.658
+    },
+    {
+     "text": "It's",
+     "startSec": 47.178,
+     "endSec": 47.378
+    },
+    {
+     "text": "around",
+     "startSec": 47.378,
+     "endSec": 47.558
+    },
+    {
+     "text": "the",
+     "startSec": 47.558,
+     "endSec": 47.718
+    },
+    {
+     "text": "back,",
+     "startSec": 47.718,
+     "endSec": 48.038
+    },
+    {
+     "text": "by",
+     "startSec": 48.038,
+     "endSec": 48.298
+    },
+    {
+     "text": "the",
+     "startSec": 48.298,
+     "endSec": 48.418
+    },
+    {
+     "text": "air",
+     "startSec": 48.418,
+     "endSec": 48.598
+    },
+    {
+     "text": "pump",
+     "startSec": 48.598,
+     "endSec": 48.838
+    },
+    {
+     "text": "and",
+     "startSec": 48.838,
+     "endSec": 49.018
+    },
+    {
+     "text": "the",
+     "startSec": 49.018,
+     "endSec": 49.118
+    },
+    {
+     "text": "water.",
+     "startSec": 49.118,
+     "endSec": 49.418
+    },
+    {
+     "text": "I'll",
+     "startSec": 50.258,
+     "endSec": 50.418
+    },
+    {
+     "text": "be",
+     "startSec": 50.418,
+     "endSec": 50.518
+    },
+    {
+     "text": "right",
+     "startSec": 50.518,
+     "endSec": 50.698
+    },
+    {
+     "text": "here.",
+     "startSec": 50.698,
+     "endSec": 50.978
+    }
+   ],
+   "linking": [
+    {
+     "span": "around the",
+     "type": "elision",
+     "ipa": "/əˈraʊn ðə/",
+     "noteJa": "around の語尾の /d/ が次の /ð/ の前で脱落し、「アラウンド ザ」ではなく「アラウン ザ」のように聞こえます。"
+    },
+    {
+     "span": "the air",
+     "type": "linking",
+     "ipa": "/ði‿ɛr/",
+     "noteJa": "the が air の前で /ði/ になり、母音どうしがつながって、「ザ エア」ではなく「ディエア」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "startSec": 51.791,
+   "endSec": 55.932,
+   "text": "Great. What about the windshield? Could I get a little cleaner for it?",
+   "translationJa": "よかった。フロントガラスは? 洗浄液を少しもらえますか?",
+   "chunks": [
+    {
+     "text": "Great.",
+     "startSec": 51.791,
+     "endSec": 52.071
+    },
+    {
+     "text": "What about the windshield?",
+     "startSec": 52.551,
+     "endSec": 53.451
+    },
+    {
+     "text": "Could I get a little cleaner for it?",
+     "startSec": 54.071,
+     "endSec": 55.471
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 51.791,
+     "endSec": 52.071
+    },
+    {
+     "text": "What",
+     "startSec": 52.551,
+     "endSec": 52.691
+    },
+    {
+     "text": "about",
+     "startSec": 52.691,
+     "endSec": 52.911
+    },
+    {
+     "text": "the",
+     "startSec": 52.911,
+     "endSec": 53.131
+    },
+    {
+     "text": "windshield?",
+     "startSec": 53.131,
+     "endSec": 53.451
+    },
+    {
+     "text": "Could",
+     "startSec": 54.071,
+     "endSec": 54.151
+    },
+    {
+     "text": "I",
+     "startSec": 54.151,
+     "endSec": 54.271
+    },
+    {
+     "text": "get",
+     "startSec": 54.271,
+     "endSec": 54.431
+    },
+    {
+     "text": "a",
+     "startSec": 54.431,
+     "endSec": 54.511
+    },
+    {
+     "text": "little",
+     "startSec": 54.511,
+     "endSec": 54.691
+    },
+    {
+     "text": "cleaner",
+     "startSec": 54.691,
+     "endSec": 54.991
+    },
+    {
+     "text": "for",
+     "startSec": 54.991,
+     "endSec": 55.291
+    },
+    {
+     "text": "it?",
+     "startSec": 55.291,
+     "endSec": 55.471
+    }
+   ],
+   "linking": [
+    {
+     "span": "What about",
+     "type": "flapping",
+     "ipa": "/wʌɾ‿əˈbaʊt/",
+     "noteJa": "What about の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ホワット アバウト」ではなく「ワラバウト」のように聞こえます。"
+    },
+    {
+     "span": "get a",
+     "type": "flapping",
+     "ipa": "/ˈɡɛɾə/",
+     "noteJa": "get a の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ゲット ア」ではなく「ゲラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "male",
+   "startSec": 56.432,
+   "endSec": 60.986,
+   "text": "Sure, I'll do that for you. It'll look a lot better in a second. There you go.",
+   "translationJa": "ええ、やりましょう。すぐにもっときれいになりますよ。はい、できました。",
+   "chunks": [
+    {
+     "text": "Sure, I'll do that for you.",
+     "startSec": 56.432,
+     "endSec": 57.672
+    },
+    {
+     "text": "It'll look a lot better in a second.",
+     "startSec": 58.112,
+     "endSec": 59.632
+    },
+    {
+     "text": "There you go.",
+     "startSec": 60.052,
+     "endSec": 60.592
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure,",
+     "startSec": 56.432,
+     "endSec": 56.652
+    },
+    {
+     "text": "I'll",
+     "startSec": 56.932,
+     "endSec": 57.032
+    },
+    {
+     "text": "do",
+     "startSec": 57.032,
+     "endSec": 57.172
+    },
+    {
+     "text": "that",
+     "startSec": 57.172,
+     "endSec": 57.292
+    },
+    {
+     "text": "for",
+     "startSec": 57.292,
+     "endSec": 57.472
+    },
+    {
+     "text": "you.",
+     "startSec": 57.472,
+     "endSec": 57.672
+    },
+    {
+     "text": "It'll",
+     "startSec": 58.112,
+     "endSec": 58.312
+    },
+    {
+     "text": "look",
+     "startSec": 58.312,
+     "endSec": 58.452
+    },
+    {
+     "text": "a",
+     "startSec": 58.452,
+     "endSec": 58.572
+    },
+    {
+     "text": "lot",
+     "startSec": 58.572,
+     "endSec": 58.732
+    },
+    {
+     "text": "better",
+     "startSec": 58.732,
+     "endSec": 59.012
+    },
+    {
+     "text": "in",
+     "startSec": 59.012,
+     "endSec": 59.232
+    },
+    {
+     "text": "a",
+     "startSec": 59.232,
+     "endSec": 59.312
+    },
+    {
+     "text": "second.",
+     "startSec": 59.312,
+     "endSec": 59.632
+    },
+    {
+     "text": "There",
+     "startSec": 60.052,
+     "endSec": 60.232
+    },
+    {
+     "text": "you",
+     "startSec": 60.232,
+     "endSec": 60.372
+    },
+    {
+     "text": "go.",
+     "startSec": 60.372,
+     "endSec": 60.592
+    }
+   ],
+   "linking": [
+    {
+     "span": "look a",
+     "type": "linking",
+     "ipa": "/ˈlʊk‿ə/",
+     "noteJa": "look の語尾の /k/ が次の a の母音とつながって、「ルック ア」ではなく「ルッカ」のように聞こえます。"
+    },
+    {
+     "span": "better",
+     "type": "flapping",
+     "ipa": "/ˈbɛɾər/",
+     "noteJa": "better の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ベター」ではなく「ベラー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "female",
+   "startSec": 61.486,
+   "endSec": 66.563,
+   "text": "Perfect, that looks great. How much is it altogether? Here's my card.",
+   "translationJa": "完璧です、きれいになりました。全部でいくらですか? これがカードです。",
+   "chunks": [
+    {
+     "text": "Perfect, that looks great.",
+     "startSec": 61.486,
+     "endSec": 63.026
+    },
+    {
+     "text": "How much is it altogether?",
+     "startSec": 63.646,
+     "endSec": 64.706
+    },
+    {
+     "text": "Here's my card.",
+     "startSec": 65.426,
+     "endSec": 66.186
+    }
+   ],
+   "words": [
+    {
+     "text": "Perfect,",
+     "startSec": 61.486,
+     "endSec": 61.826
+    },
+    {
+     "text": "that",
+     "startSec": 62.206,
+     "endSec": 62.406
+    },
+    {
+     "text": "looks",
+     "startSec": 62.406,
+     "endSec": 62.626
+    },
+    {
+     "text": "great.",
+     "startSec": 62.626,
+     "endSec": 63.026
+    },
+    {
+     "text": "How",
+     "startSec": 63.646,
+     "endSec": 63.786
+    },
+    {
+     "text": "much",
+     "startSec": 63.786,
+     "endSec": 63.966
+    },
+    {
+     "text": "is",
+     "startSec": 63.966,
+     "endSec": 64.186
+    },
+    {
+     "text": "it",
+     "startSec": 64.186,
+     "endSec": 64.346
+    },
+    {
+     "text": "altogether?",
+     "startSec": 64.346,
+     "endSec": 64.706
+    },
+    {
+     "text": "Here's",
+     "startSec": 65.426,
+     "endSec": 65.726
+    },
+    {
+     "text": "my",
+     "startSec": 65.726,
+     "endSec": 65.846
+    },
+    {
+     "text": "card.",
+     "startSec": 65.846,
+     "endSec": 66.186
+    }
+   ],
+   "linking": [
+    {
+     "span": "altogether",
+     "type": "flapping",
+     "ipa": "/ˌɔltəˈɡɛɾər/",
+     "noteJa": "altogether の /ð/ が母音に挟まれて弾音 /ɾ/ に近づき、「オールトゥゲザー」ではなく「オールトゥゲラー」のように聞こえます。"
+    },
+    {
+     "span": "Here's my",
+     "type": "linking",
+     "ipa": "/hɪrz‿maɪ/",
+     "noteJa": "Here's の語尾の /z/ が次の my の母音とつながって、「ヒアーズ マイ」ではなく「ヒアーズマイ」のように一息で聞こえます。"
+    }
+   ]
+  }
+ ]
+}

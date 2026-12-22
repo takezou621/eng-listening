@@ -2,6 +2,38 @@
 
 ミミトレ (App ID 6837503600) の審査提出記録。run ID・時刻・ゲート結果を残す。
 
+## v1.48 (build 60) — 2026-12-22 (希少音変化レッスン拡充・第 24 波 #104 palatalization 補強 + flapping 補強 + v1.47 承認記録)
+
+- セッション開始: 2026-12-22 16:15 JST。v1.47 (build 59) の公開検知 (iTunes Lookup jp = 1.47 @ `currentVersionReleaseDate = 2026-12-22T06:59:32Z` = `2026-12-22 15:59:32 JST`、監督側 16:09 JST 定期チェックで 2 回確認) により自動開始 (オーナー決定 2026-12-07 / 2026-12-14)。提出期限 19:15 JST。release-prep #242。最初のセッションは release-prep issue 作成・棚卸し (16:15 JST) までで実行基盤の週次上限により停止し、16:45 JST から引き継いだ (作業ツリーは clean で未コミット、済んだ工程の重複なし)。開始時の Mac mini 負荷は load averages 2.14 / 4.15 / 7.42 (上位は searchpartyd 53.7%・Virtualization VM 17.1%・searchpartyuseragent 8.0%。16:45 JST の再確認時は 2.63 / 2.62 / 4.29)。システム・他作業によるもので、止めていない。TTS・アライメントは直列で実行した。
+- 内容テーマ: **希少音変化レッスン拡充・第 24 波 (#104) — 第 12〜23 波棚卸し後の最薄タイプ palatalization (口蓋化) と flapping (弾音化) の補強** および **v1.47 (build 59) の承認記録転記**。
+  - 根拠 (本版前の全 101 レッスン / 1,173 文 / 注釈 1,832 件の実物棚卸し・16:15 JST、`origin/main` = `1e2bdd9`。17:00 JST に main の worktree で再集計して一致を確認): linking 400 (95 本) / elision 223 (61 本) / assimilation 209 (27 本) / reduction 206 (47 本) / intrusion 205 (34 本) / weak-form 201 (51 本) / flapping 199 (74 本・焦点 4) / **palatalization 189 (39 本・焦点 16)**。最薄は palatalization、次点は flapping で、v1.47 台帳の見込みと一致した。
+  - 新規レッスン 4 本を既存パイプライン (Google Cloud TTS Neural2 / `configHash = 1b1725b9a69efe25` 不変) で生成し、iPhone 登録表 (`src/features/lesson/registry.ts`) と Apple Watch 同梱資産 (`targets/watch/Lessons/` 210 ファイル、`targets/watch/LocalPlayback.swift` の `orderedIds`) を全 105 本へ更新した。台本はセッション内で執筆した。omp は 16:16 JST に資格情報なしで停止したことを確認済み (issue #242)。`generate_scripts.py` の Gemini API キーは 2026-12-01 の gemini-billing-guard (従量課金防止) で意図的に無効化されているため復元せず、DSH 本体で執筆した台本を `validate_script` (focus `{type, minCount}` を含む) で検証した。生成物でも新規 4 本の 95 注釈すべてが文と完全一致する (span 不一致 0 件) ことを確認した。
+    - `at-the-hardware-store` (会話・初級・金物店で壁に棚を付ける道具を揃える): 口蓋化 11 件 (注釈計 23)
+    - `my-first-surfing-lesson` (モノローグ・中級・初めてのサーフィンレッスン): 口蓋化 9 件 (注釈計 24)
+    - `at-the-gas-station` (会話・中級・ガソリンスタンドで給油と空気入れを頼む): 弾音化 14 件 (注釈計 24)
+    - `baking-my-first-cake` (モノローグ・初級・初めてケーキを焼く): 弾音化 15 件 (注釈計 24)
+  - 音変化タイプ別の母数 (前後・全レッスン 101 → 105 本 / 1,173 → 1,221 文 / 注釈 1,832 → 1,927 件):
+    - `palatalization` (口蓋化): **39 → 43 レッスン** / **189 → 212 注釈** (+23)。焦点特化レッスンは **16 → 18 本**。
+    - `flapping` (弾音化): **74 → 78 レッスン** / **199 → 233 注釈** (+34)。焦点特化レッスンは **4 → 6 本**。
+    - 参考: linking 400 → 416 件、elision 223 → 237 件、assimilation 209 → 210 件、reduction 206 → 210 件、intrusion 205 件 (変化なし)、weak-form 201 → 204 件。会話 59 → 61 本 / モノローグ 42 → 44 本、初級 52 → 54 本 / 中級 49 → 51 本。本版後の最薄は weak-form 204 / intrusion 205。
+  - TTS 使用量 (`tools/content/usage/monthly-2026-12.json`): 2026-12 累計 **94,975 → 98,968 文字 / 1,305 → 1,353 リクエスト** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 10.99%)。内訳は新規 4 本の初回生成 3,993 文字だけで、一貫性ゲートは 4 本とも初回で GATE PASS した (再生成なし)。
+  - 検証: `check_voice_consistency.py` 4 本とも GATE PASS、`audit_word_timings.py` は新規 4 本 0 件 (TOTAL 10 件は main に以前からある分と同じ)、Watch 同期 210 ファイル (= 105 × 2)、`npm run typecheck` / `npm run lint` / `npm run test` (91 件) PASS。提出経路・時刻・ゲート結果は申請記録 PR で追記する。
+  - アプリバージョンを `src/config/appConfig.json` で `1.47 → 1.48` に更新。build は ASC の実物 (最大 59・VALID、16:16 JST 確認、17:00 JST の status で再確認) から **60**。説明文・プロモーションテキスト・レビューノートの収録数を 105 本 / 1,927 か所 (会話 61・モノローグ 44・初級 54・中級 51) に更新した (効果の断言・競合への言及は追加していない。レビューノートは 1.36〜1.47 の記述を統合)。What's New (ja) を追加。価格・課金・法務申告・アプリ本体コードの変更は無し。advanced レベルは導入していない。
+
+### 前版 v1.47 (build 59) の承認・公開 (2026-12-22 15:59 JST 公開 / 16:09 JST 監督側公開確認・16:16 JST v1.48 セッション記録)
+
+v1.47 の申請記録 PR #241 が open のまま v1.47 節を変更しているため、衝突を避けて本節に置いた。
+
+| 項目 | 値 | 取得元・時刻 |
+|---|---|---|
+| 公開日時 | **2026-12-22T06:59:32Z (= 2026-12-22 15:59:32 JST)** / version 1.47 | iTunes Lookup (`id=6837503600&country=jp`、キャッシュバスター付き、`currentVersionReleaseDate`)。監督側の 16:09 JST 定期チェックで 2 回実物確認、v1.48 セッションが 16:16 JST に再確認 (jp = 1.47) |
+| reviewSubmission | `a92a68b2-…` (IOS)、state = **COMPLETE**、item 1 件 = **APPROVED** | ASC API (`apps/6837503600/reviewSubmissions` + `/reviewSubmissions/{id}/items`) / 2026-12-22 16:16 JST |
+| ASC 版状態 | **v1.47 = READY_FOR_SALE** (version `0e247547-1fea-46af-997c-3d983ea19269`、`releaseType = AFTER_APPROVAL`) / `appVersionState = READY_FOR_DISTRIBUTION` | ASC API (`apps/6837503600/appStoreVersions?include=build`) / 2026-12-22 16:16 JST。17:00 JST の workflow `status` (run 51005424827) でも READY_FOR_SALE / AFTER_APPROVAL を再確認 |
+| build | **59** (`processingState = VALID`、`usesNonExemptEncryption = false`)。ASC の最大 build = 59 → 次は **build 60** | ASC API (`builds?filter[app]=6837503600&sort=-uploadedDate`) / 2026-12-22 16:16 JST。17:00 JST の workflow `status` でも build 59 (VALID) を再確認 |
+| 提出 | `submittedDate = 2026-12-21T23:11:26.625Z` (= `2026-12-22 08:11:26 JST`)、upload は GitHub Actions `appstore.yml` (self-hosted `m1-eng-listening`) run 50919579592 | PR #241 (v1.47 申請記録) の記録 |
+| 申請記録 PR | **PR #241 は open のまま未マージ** (`docs(appstore): v1.47 (build 59) 申請記録を追記`)。本セッションでは #241 をマージしていない | `gh pr view 241` / 2026-12-22 16:50 JST |
+| 所要 | 提出 `2026-12-22 08:11:26 JST` (`submittedDate`) → 公開 `2026-12-22 15:59:32 JST` = **約 7 時間 48 分** (前版 v1.46 は約 15 時間 6 分) | `submittedDate` と公開日時 (Lookup) から算出 |
+
 ## v1.47 (build 59) — 2026-12-22 (希少音変化レッスン拡充・第 23 波 #104 assimilation 補強 + elision 補強 + v1.46 承認記録)
 
 - セッション開始: 2026-12-22 07:33 JST。v1.46 (build 58) の公開検知 (iTunes Lookup jp = 1.46 @ `2026-12-21T22:16:59Z` = `2026-12-22 07:16:59 JST`、監督側 07:29〜07:30 JST 定期チェック) により自動開始 (オーナー決定 2026-12-07 / 2026-12-14)。提出期限 10:33 JST。release-prep #239。提出経路・時刻・ゲート結果は申請記録 PR で追記する。開始時の Mac mini 負荷は load averages 3.17 / 3.01 / 4.50 (上位は bfs 75.9%・mdsync 30.0%・Virtualization VM 6.7% で、他作業・システムによるものと判断して止めていない)。TTS・アライメントは v1.46 の教訓どおり直列で実行した (アライメント 4 本の直後で load averages 3.38 / 4.82 / 5.74)。

@@ -1,0 +1,1575 @@
+{
+ "id": "my-first-surfing-lesson",
+ "title": "My First Surfing Lesson",
+ "titleJa": "初めてのサーフィンレッスン",
+ "type": "monologue",
+ "level": "intermediate",
+ "category": "surfing",
+ "audio": "audio.m4a",
+ "durationSec": 75.827,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-22T07:56:25Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 4.704,
+   "text": "Have you ever stood up on a surfboard? I tried it for the first time this year.",
+   "translationJa": "サーフボードの上に立ったことがありますか? 私は今年初めて挑戦しました。",
+   "chunks": [
+    {
+     "text": "Have you ever stood up on a surfboard?",
+     "startSec": 0.0,
+     "endSec": 1.82
+    },
+    {
+     "text": "I tried it for the first time this year.",
+     "startSec": 2.32,
+     "endSec": 4.22
+    }
+   ],
+   "words": [
+    {
+     "text": "Have",
+     "startSec": 0.0,
+     "endSec": 0.16
+    },
+    {
+     "text": "you",
+     "startSec": 0.16,
+     "endSec": 0.3
+    },
+    {
+     "text": "ever",
+     "startSec": 0.3,
+     "endSec": 0.52
+    },
+    {
+     "text": "stood",
+     "startSec": 0.52,
+     "endSec": 0.82
+    },
+    {
+     "text": "up",
+     "startSec": 0.82,
+     "endSec": 1.04
+    },
+    {
+     "text": "on",
+     "startSec": 1.04,
+     "endSec": 1.22
+    },
+    {
+     "text": "a",
+     "startSec": 1.22,
+     "endSec": 1.32
+    },
+    {
+     "text": "surfboard?",
+     "startSec": 1.32,
+     "endSec": 1.82
+    },
+    {
+     "text": "I",
+     "startSec": 2.32,
+     "endSec": 2.42
+    },
+    {
+     "text": "tried",
+     "startSec": 2.42,
+     "endSec": 2.68
+    },
+    {
+     "text": "it",
+     "startSec": 2.68,
+     "endSec": 2.9
+    },
+    {
+     "text": "for",
+     "startSec": 2.9,
+     "endSec": 3.06
+    },
+    {
+     "text": "the",
+     "startSec": 3.06,
+     "endSec": 3.18
+    },
+    {
+     "text": "first",
+     "startSec": 3.18,
+     "endSec": 3.42
+    },
+    {
+     "text": "time",
+     "startSec": 3.42,
+     "endSec": 3.72
+    },
+    {
+     "text": "this",
+     "startSec": 3.72,
+     "endSec": 3.92
+    },
+    {
+     "text": "year.",
+     "startSec": 3.92,
+     "endSec": 4.22
+    }
+   ],
+   "linking": [
+    {
+     "span": "stood up",
+     "type": "linking",
+     "ipa": "/stʊd‿ʌp/",
+     "noteJa": "stood の語尾の /d/ が次の up の母音とつながって、「ストゥッド アップ」ではなく「ストゥダップ」のように聞こえます。"
+    },
+    {
+     "span": "this year",
+     "type": "palatalization",
+     "ipa": "/ðɪʃ jɪr/",
+     "noteJa": "this の語尾の /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ディス イヤー」ではなく「ディッシュイヤー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 5.204,
+   "endSec": 11.125,
+   "text": "My friend Kai invited me. He said, \"Did you sign up yet? The lesson starts at eight.\"",
+   "translationJa": "友人のカイに誘われました。「もう申し込んだ? レッスンは 8 時からだよ」と彼は言いました。",
+   "chunks": [
+    {
+     "text": "My friend Kai invited me.",
+     "startSec": 5.204,
+     "endSec": 6.804
+    },
+    {
+     "text": "He said, \"Did you sign up yet?",
+     "startSec": 7.264,
+     "endSec": 8.824
+    },
+    {
+     "text": "The lesson starts at eight.\"",
+     "startSec": 9.304,
+     "endSec": 10.584
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 5.204,
+     "endSec": 5.324
+    },
+    {
+     "text": "friend",
+     "startSec": 5.324,
+     "endSec": 5.644
+    },
+    {
+     "text": "Kai",
+     "startSec": 5.644,
+     "endSec": 5.964
+    },
+    {
+     "text": "invited",
+     "startSec": 5.964,
+     "endSec": 6.364
+    },
+    {
+     "text": "me.",
+     "startSec": 6.364,
+     "endSec": 6.804
+    },
+    {
+     "text": "He",
+     "startSec": 7.264,
+     "endSec": 7.364
+    },
+    {
+     "text": "said,",
+     "startSec": 7.364,
+     "endSec": 7.684
+    },
+    {
+     "text": "\"Did",
+     "startSec": 7.904,
+     "endSec": 8.024
+    },
+    {
+     "text": "you",
+     "startSec": 8.024,
+     "endSec": 8.164
+    },
+    {
+     "text": "sign",
+     "startSec": 8.164,
+     "endSec": 8.404
+    },
+    {
+     "text": "up",
+     "startSec": 8.404,
+     "endSec": 8.624
+    },
+    {
+     "text": "yet?",
+     "startSec": 8.624,
+     "endSec": 8.824
+    },
+    {
+     "text": "The",
+     "startSec": 9.304,
+     "endSec": 9.404
+    },
+    {
+     "text": "lesson",
+     "startSec": 9.404,
+     "endSec": 9.684
+    },
+    {
+     "text": "starts",
+     "startSec": 9.684,
+     "endSec": 10.084
+    },
+    {
+     "text": "at",
+     "startSec": 10.084,
+     "endSec": 10.384
+    },
+    {
+     "text": "eight.\"",
+     "startSec": 10.384,
+     "endSec": 10.584
+    }
+   ],
+   "linking": [
+    {
+     "span": "Did you",
+     "type": "palatalization",
+     "ipa": "/ˈdɪdʒu/",
+     "noteJa": "Did の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ディッド ユー」ではなく「ディジュー」のように聞こえます。"
+    },
+    {
+     "span": "sign up",
+     "type": "linking",
+     "ipa": "/saɪn‿ʌp/",
+     "noteJa": "sign の語尾の /n/ が次の up の母音とつながって、「サイン アップ」ではなく「サイナップ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 11.625,
+   "endSec": 17.588,
+   "text": "I wasn't sure, but he told me, \"Don't worry. The instructor will put your board in the right spot.\"",
+   "translationJa": "迷いましたが、「心配するな。インストラクターがボードをいい位置に置いてくれる」と彼は言いました。",
+   "chunks": [
+    {
+     "text": "I wasn't sure,",
+     "startSec": 11.625,
+     "endSec": 12.365
+    },
+    {
+     "text": "but he told me, \"Don't worry.",
+     "startSec": 12.685,
+     "endSec": 14.085
+    },
+    {
+     "text": "The instructor will put your board",
+     "startSec": 14.585,
+     "endSec": 16.085
+    },
+    {
+     "text": "in the right spot.\"",
+     "startSec": 16.085,
+     "endSec": 16.985
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 11.625,
+     "endSec": 11.705
+    },
+    {
+     "text": "wasn't",
+     "startSec": 11.705,
+     "endSec": 12.065
+    },
+    {
+     "text": "sure,",
+     "startSec": 12.065,
+     "endSec": 12.365
+    },
+    {
+     "text": "but",
+     "startSec": 12.685,
+     "endSec": 12.785
+    },
+    {
+     "text": "he",
+     "startSec": 12.785,
+     "endSec": 12.885
+    },
+    {
+     "text": "told",
+     "startSec": 12.885,
+     "endSec": 13.065
+    },
+    {
+     "text": "me,",
+     "startSec": 13.065,
+     "endSec": 13.345
+    },
+    {
+     "text": "\"Don't",
+     "startSec": 13.545,
+     "endSec": 13.785
+    },
+    {
+     "text": "worry.",
+     "startSec": 13.785,
+     "endSec": 14.085
+    },
+    {
+     "text": "The",
+     "startSec": 14.585,
+     "endSec": 14.685
+    },
+    {
+     "text": "instructor",
+     "startSec": 14.685,
+     "endSec": 15.105
+    },
+    {
+     "text": "will",
+     "startSec": 15.105,
+     "endSec": 15.505
+    },
+    {
+     "text": "put",
+     "startSec": 15.505,
+     "endSec": 15.705
+    },
+    {
+     "text": "your",
+     "startSec": 15.705,
+     "endSec": 15.845
+    },
+    {
+     "text": "board",
+     "startSec": 15.845,
+     "endSec": 16.085
+    },
+    {
+     "text": "in",
+     "startSec": 16.085,
+     "endSec": 16.405
+    },
+    {
+     "text": "the",
+     "startSec": 16.405,
+     "endSec": 16.505
+    },
+    {
+     "text": "right",
+     "startSec": 16.505,
+     "endSec": 16.685
+    },
+    {
+     "text": "spot.\"",
+     "startSec": 16.685,
+     "endSec": 16.985
+    }
+   ],
+   "linking": [
+    {
+     "span": "told me",
+     "type": "elision",
+     "ipa": "/toʊl mi/",
+     "noteJa": "told の語尾の /d/ が次の /m/ の前で脱落し、「トールド ミー」ではなく「トール ミー」のように聞こえます。"
+    },
+    {
+     "span": "put your",
+     "type": "palatalization",
+     "ipa": "/ˈpʊtʃər/",
+     "noteJa": "put の語尾の /t/ が次の your の /j/ と混ざって /tʃ/ になり、「プット ヨア」ではなく「プッチャー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 18.088,
+   "endSec": 23.305,
+   "text": "The beach was beautiful that morning. Actually, the water was calmer than I expected.",
+   "translationJa": "その朝の海はとてもきれいでした。実は、思っていたより波は穏やかでした。",
+   "chunks": [
+    {
+     "text": "The beach was beautiful that morning.",
+     "startSec": 18.088,
+     "endSec": 19.708
+    },
+    {
+     "text": "Actually, the water was calmer than I expected.",
+     "startSec": 20.228,
+     "endSec": 22.688
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 18.088,
+     "endSec": 18.168
+    },
+    {
+     "text": "beach",
+     "startSec": 18.168,
+     "endSec": 18.408
+    },
+    {
+     "text": "was",
+     "startSec": 18.408,
+     "endSec": 18.668
+    },
+    {
+     "text": "beautiful",
+     "startSec": 18.668,
+     "endSec": 19.088
+    },
+    {
+     "text": "that",
+     "startSec": 19.088,
+     "endSec": 19.388
+    },
+    {
+     "text": "morning.",
+     "startSec": 19.388,
+     "endSec": 19.708
+    },
+    {
+     "text": "Actually,",
+     "startSec": 20.228,
+     "endSec": 20.608
+    },
+    {
+     "text": "the",
+     "startSec": 20.608,
+     "endSec": 20.988
+    },
+    {
+     "text": "water",
+     "startSec": 20.988,
+     "endSec": 21.248
+    },
+    {
+     "text": "was",
+     "startSec": 21.248,
+     "endSec": 21.508
+    },
+    {
+     "text": "calmer",
+     "startSec": 21.508,
+     "endSec": 21.988
+    },
+    {
+     "text": "than",
+     "startSec": 21.988,
+     "endSec": 22.148
+    },
+    {
+     "text": "I",
+     "startSec": 22.148,
+     "endSec": 22.288
+    },
+    {
+     "text": "expected.",
+     "startSec": 22.288,
+     "endSec": 22.688
+    }
+   ],
+   "linking": [
+    {
+     "span": "Actually,",
+     "type": "palatalization",
+     "ipa": "/ˈækʃuəli/",
+     "noteJa": "Actually の /t/ が /j/ と混ざって /tʃ/ になり、「アクトゥアリー」ではなく「アクシュアリー」のように聞こえます。"
+    },
+    {
+     "span": "that morning",
+     "type": "assimilation",
+     "ipa": "/ðæp ˈmɔrnɪŋ/",
+     "noteJa": "that の語尾の /t/ が次の両唇音 /m/ の影響で /p/ に近づき、「ザット モーニング」ではなく「ザップモーニング」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 23.805,
+   "endSec": 30.272,
+   "text": "Our instructor, Rina, smiled and asked, \"Can you swim? Would you like a long board first?\"",
+   "translationJa": "インストラクターのリナは笑って尋ねました。「泳げますか? まずはロングボードがいいですか?」",
+   "chunks": [
+    {
+     "text": "Our instructor, Rina, smiled and asked,",
+     "startSec": 23.805,
+     "endSec": 26.225
+    },
+    {
+     "text": "\"Can you swim?",
+     "startSec": 26.665,
+     "endSec": 27.165
+    },
+    {
+     "text": "Would you like a long board first?\"",
+     "startSec": 28.005,
+     "endSec": 29.625
+    }
+   ],
+   "words": [
+    {
+     "text": "Our",
+     "startSec": 23.805,
+     "endSec": 23.905
+    },
+    {
+     "text": "instructor,",
+     "startSec": 23.905,
+     "endSec": 24.345
+    },
+    {
+     "text": "Rina,",
+     "startSec": 24.825,
+     "endSec": 25.105
+    },
+    {
+     "text": "smiled",
+     "startSec": 25.365,
+     "endSec": 25.685
+    },
+    {
+     "text": "and",
+     "startSec": 25.685,
+     "endSec": 25.945
+    },
+    {
+     "text": "asked,",
+     "startSec": 25.945,
+     "endSec": 26.225
+    },
+    {
+     "text": "\"Can",
+     "startSec": 26.665,
+     "endSec": 26.765
+    },
+    {
+     "text": "you",
+     "startSec": 26.765,
+     "endSec": 26.885
+    },
+    {
+     "text": "swim?",
+     "startSec": 26.885,
+     "endSec": 27.165
+    },
+    {
+     "text": "Would",
+     "startSec": 28.005,
+     "endSec": 28.145
+    },
+    {
+     "text": "you",
+     "startSec": 28.145,
+     "endSec": 28.305
+    },
+    {
+     "text": "like",
+     "startSec": 28.305,
+     "endSec": 28.545
+    },
+    {
+     "text": "a",
+     "startSec": 28.545,
+     "endSec": 28.685
+    },
+    {
+     "text": "long",
+     "startSec": 28.685,
+     "endSec": 28.945
+    },
+    {
+     "text": "board",
+     "startSec": 28.945,
+     "endSec": 29.265
+    },
+    {
+     "text": "first?\"",
+     "startSec": 29.265,
+     "endSec": 29.625
+    }
+   ],
+   "linking": [
+    {
+     "span": "and asked",
+     "type": "elision",
+     "ipa": "/ən æskt/",
+     "noteJa": "and の語尾の /d/ が次の母音の前で脱落し、「アンド アスクト」ではなく「アン アスクト」のように聞こえます。"
+    },
+    {
+     "span": "Would you",
+     "type": "palatalization",
+     "ipa": "/ˈwʊdʒu/",
+     "noteJa": "Would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウジュー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 30.772,
+   "endSec": 37.234,
+   "text": "The wetsuit was tight, and I couldn't get my feet in. She just laughed and said, \"Bend your knees.\"",
+   "translationJa": "ウェットスーツはきつくて、足が入りませんでした。彼女は笑って「膝を曲げて」と言いました。",
+   "chunks": [
+    {
+     "text": "The wetsuit was tight,",
+     "startSec": 30.772,
+     "endSec": 31.872
+    },
+    {
+     "text": "and I couldn't get my feet in.",
+     "startSec": 32.112,
+     "endSec": 33.472
+    },
+    {
+     "text": "She just laughed and said, \"Bend your knees.\"",
+     "startSec": 34.192,
+     "endSec": 36.552
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 30.772,
+     "endSec": 30.872
+    },
+    {
+     "text": "wetsuit",
+     "startSec": 30.872,
+     "endSec": 31.312
+    },
+    {
+     "text": "was",
+     "startSec": 31.312,
+     "endSec": 31.512
+    },
+    {
+     "text": "tight,",
+     "startSec": 31.512,
+     "endSec": 31.872
+    },
+    {
+     "text": "and",
+     "startSec": 32.112,
+     "endSec": 32.212
+    },
+    {
+     "text": "I",
+     "startSec": 32.212,
+     "endSec": 32.332
+    },
+    {
+     "text": "couldn't",
+     "startSec": 32.332,
+     "endSec": 32.612
+    },
+    {
+     "text": "get",
+     "startSec": 32.612,
+     "endSec": 32.772
+    },
+    {
+     "text": "my",
+     "startSec": 32.772,
+     "endSec": 32.932
+    },
+    {
+     "text": "feet",
+     "startSec": 32.932,
+     "endSec": 33.172
+    },
+    {
+     "text": "in.",
+     "startSec": 33.172,
+     "endSec": 33.472
+    },
+    {
+     "text": "She",
+     "startSec": 34.192,
+     "endSec": 34.452
+    },
+    {
+     "text": "just",
+     "startSec": 34.452,
+     "endSec": 34.672
+    },
+    {
+     "text": "laughed",
+     "startSec": 34.672,
+     "endSec": 35.032
+    },
+    {
+     "text": "and",
+     "startSec": 35.032,
+     "endSec": 35.352
+    },
+    {
+     "text": "said,",
+     "startSec": 35.352,
+     "endSec": 35.612
+    },
+    {
+     "text": "\"Bend",
+     "startSec": 35.892,
+     "endSec": 36.092
+    },
+    {
+     "text": "your",
+     "startSec": 36.092,
+     "endSec": 36.292
+    },
+    {
+     "text": "knees.\"",
+     "startSec": 36.292,
+     "endSec": 36.552
+    }
+   ],
+   "linking": [
+    {
+     "span": "just laughed",
+     "type": "elision",
+     "ipa": "/dʒʌs læft/",
+     "noteJa": "just の語尾の /t/ が次の /l/ の前で脱落し、「ジャスト ラフド」ではなく「ジャス ラフド」のように聞こえます。"
+    },
+    {
+     "span": "Bend your",
+     "type": "palatalization",
+     "ipa": "/ˈbɛndʒər/",
+     "noteJa": "Bend の語尾の /d/ が次の your の /j/ と混ざって /dʒ/ になり、「ベンド ヨア」ではなく「ベンジャー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 37.734,
+   "endSec": 43.205,
+   "text": "On the sand, we practiced popping up. Rina told me, \"Put your hands here and push.\"",
+   "translationJa": "砂の上で立ち上がる練習をしました。リナは「手をここに置いて、押して」と言いました。",
+   "chunks": [
+    {
+     "text": "On the sand, we practiced popping up.",
+     "startSec": 37.734,
+     "endSec": 39.894
+    },
+    {
+     "text": "Rina told me, \"Put your hands here and push.\"",
+     "startSec": 40.434,
+     "endSec": 42.594
+    }
+   ],
+   "words": [
+    {
+     "text": "On",
+     "startSec": 37.734,
+     "endSec": 37.854
+    },
+    {
+     "text": "the",
+     "startSec": 37.854,
+     "endSec": 37.974
+    },
+    {
+     "text": "sand,",
+     "startSec": 37.974,
+     "endSec": 38.314
+    },
+    {
+     "text": "we",
+     "startSec": 38.614,
+     "endSec": 38.714
+    },
+    {
+     "text": "practiced",
+     "startSec": 38.714,
+     "endSec": 39.094
+    },
+    {
+     "text": "popping",
+     "startSec": 39.094,
+     "endSec": 39.434
+    },
+    {
+     "text": "up.",
+     "startSec": 39.434,
+     "endSec": 39.894
+    },
+    {
+     "text": "Rina",
+     "startSec": 40.434,
+     "endSec": 40.554
+    },
+    {
+     "text": "told",
+     "startSec": 40.554,
+     "endSec": 40.914
+    },
+    {
+     "text": "me,",
+     "startSec": 40.914,
+     "endSec": 41.174
+    },
+    {
+     "text": "\"Put",
+     "startSec": 41.374,
+     "endSec": 41.514
+    },
+    {
+     "text": "your",
+     "startSec": 41.514,
+     "endSec": 41.674
+    },
+    {
+     "text": "hands",
+     "startSec": 41.674,
+     "endSec": 41.914
+    },
+    {
+     "text": "here",
+     "startSec": 41.914,
+     "endSec": 42.154
+    },
+    {
+     "text": "and",
+     "startSec": 42.154,
+     "endSec": 42.334
+    },
+    {
+     "text": "push.\"",
+     "startSec": 42.334,
+     "endSec": 42.594
+    }
+   ],
+   "linking": [
+    {
+     "span": "On the",
+     "type": "weak-form",
+     "ipa": "/ɑn ðə/",
+     "noteJa": "the が弱形になって /ðə/ になり、「オン ジー」ではなく「オン ザ」のように軽く聞こえます。"
+    },
+    {
+     "span": "Put your",
+     "type": "palatalization",
+     "ipa": "/ˈpʊtʃər/",
+     "noteJa": "Put の語尾の /t/ が次の your の /j/ と混ざって /tʃ/ になり、「プット ヨア」ではなく「プッチャー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 43.705,
+   "endSec": 50.1,
+   "text": "When I finally paddled out, a wave came, and I fell right away. I drank a lot of water.",
+   "translationJa": "やっと沖まで漕ぎ出すと波が来て、すぐに転んでしまいました。海水をたくさん飲みました。",
+   "chunks": [
+    {
+     "text": "When I finally paddled out, a wave came,",
+     "startSec": 43.705,
+     "endSec": 46.125
+    },
+    {
+     "text": "and I fell right away.",
+     "startSec": 46.425,
+     "endSec": 47.445
+    },
+    {
+     "text": "I drank a lot of water.",
+     "startSec": 48.125,
+     "endSec": 49.545
+    }
+   ],
+   "words": [
+    {
+     "text": "When",
+     "startSec": 43.705,
+     "endSec": 43.825
+    },
+    {
+     "text": "I",
+     "startSec": 43.825,
+     "endSec": 43.945
+    },
+    {
+     "text": "finally",
+     "startSec": 43.945,
+     "endSec": 44.365
+    },
+    {
+     "text": "paddled",
+     "startSec": 44.365,
+     "endSec": 44.865
+    },
+    {
+     "text": "out,",
+     "startSec": 44.865,
+     "endSec": 45.105
+    },
+    {
+     "text": "a",
+     "startSec": 45.105,
+     "endSec": 45.465
+    },
+    {
+     "text": "wave",
+     "startSec": 45.465,
+     "endSec": 45.685
+    },
+    {
+     "text": "came,",
+     "startSec": 45.685,
+     "endSec": 46.125
+    },
+    {
+     "text": "and",
+     "startSec": 46.425,
+     "endSec": 46.525
+    },
+    {
+     "text": "I",
+     "startSec": 46.525,
+     "endSec": 46.665
+    },
+    {
+     "text": "fell",
+     "startSec": 46.665,
+     "endSec": 46.865
+    },
+    {
+     "text": "right",
+     "startSec": 46.865,
+     "endSec": 47.165
+    },
+    {
+     "text": "away.",
+     "startSec": 47.165,
+     "endSec": 47.445
+    },
+    {
+     "text": "I",
+     "startSec": 48.125,
+     "endSec": 48.425
+    },
+    {
+     "text": "drank",
+     "startSec": 48.425,
+     "endSec": 48.645
+    },
+    {
+     "text": "a",
+     "startSec": 48.645,
+     "endSec": 48.945
+    },
+    {
+     "text": "lot",
+     "startSec": 48.945,
+     "endSec": 49.105
+    },
+    {
+     "text": "of",
+     "startSec": 49.105,
+     "endSec": 49.245
+    },
+    {
+     "text": "water.",
+     "startSec": 49.245,
+     "endSec": 49.545
+    }
+   ],
+   "linking": [
+    {
+     "span": "came, and",
+     "type": "linking",
+     "ipa": "/keɪm‿ənd/",
+     "noteJa": "came の語尾の /m/ が次の and の母音とつながって、「ケイム アンド」ではなく「ケイマンド」のように聞こえます。"
+    },
+    {
+     "span": "lot of",
+     "type": "flapping",
+     "ipa": "/ˈlɑɾə/",
+     "noteJa": "lot of の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ロット オブ」ではなく「ラロブ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 50.6,
+   "endSec": 56.826,
+   "text": "Rina paddled over and said, \"You're doing fine. Would you like to try again? Grab your board.\"",
+   "translationJa": "リナが漕いできて言いました。「ちゃんとできてるよ。もう一度試してみる? ボードをつかんで」",
+   "chunks": [
+    {
+     "text": "Rina paddled over and said,",
+     "startSec": 50.6,
+     "endSec": 52.22
+    },
+    {
+     "text": "\"You're doing fine.",
+     "startSec": 52.54,
+     "endSec": 53.3
+    },
+    {
+     "text": "Would you like to try again?",
+     "startSec": 53.3,
+     "endSec": 55.02
+    },
+    {
+     "text": "Grab your board.\"",
+     "startSec": 55.6,
+     "endSec": 56.34
+    }
+   ],
+   "words": [
+    {
+     "text": "Rina",
+     "startSec": 50.6,
+     "endSec": 50.88
+    },
+    {
+     "text": "paddled",
+     "startSec": 50.88,
+     "endSec": 51.34
+    },
+    {
+     "text": "over",
+     "startSec": 51.34,
+     "endSec": 51.7
+    },
+    {
+     "text": "and",
+     "startSec": 51.7,
+     "endSec": 51.94
+    },
+    {
+     "text": "said,",
+     "startSec": 51.94,
+     "endSec": 52.22
+    },
+    {
+     "text": "\"You're",
+     "startSec": 52.54,
+     "endSec": 52.66
+    },
+    {
+     "text": "doing",
+     "startSec": 52.66,
+     "endSec": 52.84
+    },
+    {
+     "text": "fine.",
+     "startSec": 52.84,
+     "endSec": 53.3
+    },
+    {
+     "text": "Would",
+     "startSec": 53.3,
+     "endSec": 53.9
+    },
+    {
+     "text": "you",
+     "startSec": 53.9,
+     "endSec": 54.08
+    },
+    {
+     "text": "like",
+     "startSec": 54.08,
+     "endSec": 54.28
+    },
+    {
+     "text": "to",
+     "startSec": 54.28,
+     "endSec": 54.44
+    },
+    {
+     "text": "try",
+     "startSec": 54.44,
+     "endSec": 54.64
+    },
+    {
+     "text": "again?",
+     "startSec": 54.64,
+     "endSec": 55.02
+    },
+    {
+     "text": "Grab",
+     "startSec": 55.6,
+     "endSec": 55.72
+    },
+    {
+     "text": "your",
+     "startSec": 55.72,
+     "endSec": 56.08
+    },
+    {
+     "text": "board.\"",
+     "startSec": 56.08,
+     "endSec": 56.34
+    }
+   ],
+   "linking": [
+    {
+     "span": "Would you",
+     "type": "palatalization",
+     "ipa": "/ˈwʊdʒu/",
+     "noteJa": "Would の語尾の /d/ が次の you の /j/ と混ざって /dʒ/ になり、「ウッド ユー」ではなく「ウジュー」のように聞こえます。"
+    },
+    {
+     "span": "try again",
+     "type": "linking",
+     "ipa": "/traɪ‿əˈɡɛn/",
+     "noteJa": "try の語尾の母音が次の again の頭の母音とつながって、「トライ アゲイン」ではなく「トライアゲイン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 57.326,
+   "endSec": 62.231,
+   "text": "This time she taught me to wait. \"Don't stand up until you feel the board push you.\"",
+   "translationJa": "今度は彼女が待つことを教えてくれました。「ボードが押してくるのを感じるまで立たないで」",
+   "chunks": [
+    {
+     "text": "This time she taught me to wait.",
+     "startSec": 57.326,
+     "endSec": 58.806
+    },
+    {
+     "text": "\"Don't stand up until you feel the board push you.\"",
+     "startSec": 59.306,
+     "endSec": 61.786
+    }
+   ],
+   "words": [
+    {
+     "text": "This",
+     "startSec": 57.326,
+     "endSec": 57.486
+    },
+    {
+     "text": "time",
+     "startSec": 57.486,
+     "endSec": 57.786
+    },
+    {
+     "text": "she",
+     "startSec": 57.786,
+     "endSec": 58.026
+    },
+    {
+     "text": "taught",
+     "startSec": 58.026,
+     "endSec": 58.206
+    },
+    {
+     "text": "me",
+     "startSec": 58.206,
+     "endSec": 58.446
+    },
+    {
+     "text": "to",
+     "startSec": 58.446,
+     "endSec": 58.566
+    },
+    {
+     "text": "wait.",
+     "startSec": 58.566,
+     "endSec": 58.806
+    },
+    {
+     "text": "\"Don't",
+     "startSec": 59.306,
+     "endSec": 59.606
+    },
+    {
+     "text": "stand",
+     "startSec": 59.606,
+     "endSec": 59.826
+    },
+    {
+     "text": "up",
+     "startSec": 59.826,
+     "endSec": 60.126
+    },
+    {
+     "text": "until",
+     "startSec": 60.126,
+     "endSec": 60.346
+    },
+    {
+     "text": "you",
+     "startSec": 60.346,
+     "endSec": 60.626
+    },
+    {
+     "text": "feel",
+     "startSec": 60.626,
+     "endSec": 60.806
+    },
+    {
+     "text": "the",
+     "startSec": 60.806,
+     "endSec": 61.026
+    },
+    {
+     "text": "board",
+     "startSec": 61.026,
+     "endSec": 61.226
+    },
+    {
+     "text": "push",
+     "startSec": 61.226,
+     "endSec": 61.506
+    },
+    {
+     "text": "you.\"",
+     "startSec": 61.506,
+     "endSec": 61.786
+    }
+   ],
+   "linking": [
+    {
+     "span": "taught me",
+     "type": "elision",
+     "ipa": "/tɔt mi/",
+     "noteJa": "taught の語尾の /t/ が次の /m/ の前で脱落し、「トート ミー」ではなく「トー ミー」のように聞こえます。"
+    },
+    {
+     "span": "stand up",
+     "type": "elision",
+     "ipa": "/stæn‿ʌp/",
+     "noteJa": "stand の語尾の /d/ が次の母音の前で脱落し、「スタンド アップ」ではなく「スタナップ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 62.731,
+   "endSec": 68.691,
+   "text": "Then it happened. I got up, and the board carried me all the way to the sand. What a feeling!",
+   "translationJa": "その時が来ました。立ち上がると、ボードは私を乗せたまま砂のところまで運んでくれたのです。最高の気分でした!",
+   "chunks": [
+    {
+     "text": "Then it happened.",
+     "startSec": 62.731,
+     "endSec": 63.491
+    },
+    {
+     "text": "I got up, and the board carried me",
+     "startSec": 63.811,
+     "endSec": 65.651
+    },
+    {
+     "text": "all the way to the sand.",
+     "startSec": 65.651,
+     "endSec": 66.711
+    },
+    {
+     "text": "What a feeling!",
+     "startSec": 67.291,
+     "endSec": 68.171
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 62.731,
+     "endSec": 62.951
+    },
+    {
+     "text": "it",
+     "startSec": 62.951,
+     "endSec": 63.111
+    },
+    {
+     "text": "happened.",
+     "startSec": 63.111,
+     "endSec": 63.491
+    },
+    {
+     "text": "I",
+     "startSec": 63.811,
+     "endSec": 63.951
+    },
+    {
+     "text": "got",
+     "startSec": 63.951,
+     "endSec": 64.151
+    },
+    {
+     "text": "up,",
+     "startSec": 64.151,
+     "endSec": 64.431
+    },
+    {
+     "text": "and",
+     "startSec": 64.431,
+     "endSec": 64.711
+    },
+    {
+     "text": "the",
+     "startSec": 64.711,
+     "endSec": 64.831
+    },
+    {
+     "text": "board",
+     "startSec": 64.831,
+     "endSec": 65.091
+    },
+    {
+     "text": "carried",
+     "startSec": 65.091,
+     "endSec": 65.391
+    },
+    {
+     "text": "me",
+     "startSec": 65.391,
+     "endSec": 65.651
+    },
+    {
+     "text": "all",
+     "startSec": 65.651,
+     "endSec": 65.871
+    },
+    {
+     "text": "the",
+     "startSec": 65.871,
+     "endSec": 66.011
+    },
+    {
+     "text": "way",
+     "startSec": 66.011,
+     "endSec": 66.171
+    },
+    {
+     "text": "to",
+     "startSec": 66.171,
+     "endSec": 66.331
+    },
+    {
+     "text": "the",
+     "startSec": 66.331,
+     "endSec": 66.431
+    },
+    {
+     "text": "sand.",
+     "startSec": 66.431,
+     "endSec": 66.711
+    },
+    {
+     "text": "What",
+     "startSec": 67.291,
+     "endSec": 67.731
+    },
+    {
+     "text": "a",
+     "startSec": 67.731,
+     "endSec": 67.851
+    },
+    {
+     "text": "feeling!",
+     "startSec": 67.851,
+     "endSec": 68.171
+    }
+   ],
+   "linking": [
+    {
+     "span": "Then it",
+     "type": "linking",
+     "ipa": "/ðɛn‿ɪt/",
+     "noteJa": "Then の語尾の /n/ が次の it の母音とつながって、「ゼン イット」ではなく「ゼニット」のように聞こえます。"
+    },
+    {
+     "span": "What a",
+     "type": "flapping",
+     "ipa": "/wʌɾə/",
+     "noteJa": "What a の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ホワット ア」ではなく「ワラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 69.191,
+   "endSec": 75.827,
+   "text": "My arms were sore for days, but I signed up for next month. Next year, I want to buy my own board.",
+   "translationJa": "腕は何日も痛かったですが、来月の申し込みをしました。来年は自分のボードを買いたいです。",
+   "chunks": [
+    {
+     "text": "My arms were sore for days,",
+     "startSec": 69.191,
+     "endSec": 70.691
+    },
+    {
+     "text": "but I signed up for next month.",
+     "startSec": 71.011,
+     "endSec": 72.431
+    },
+    {
+     "text": "Next year, I want to buy my own board.",
+     "startSec": 73.191,
+     "endSec": 75.271
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 69.191,
+     "endSec": 69.311
+    },
+    {
+     "text": "arms",
+     "startSec": 69.311,
+     "endSec": 69.611
+    },
+    {
+     "text": "were",
+     "startSec": 69.611,
+     "endSec": 69.851
+    },
+    {
+     "text": "sore",
+     "startSec": 69.851,
+     "endSec": 70.111
+    },
+    {
+     "text": "for",
+     "startSec": 70.111,
+     "endSec": 70.371
+    },
+    {
+     "text": "days,",
+     "startSec": 70.371,
+     "endSec": 70.691
+    },
+    {
+     "text": "but",
+     "startSec": 71.011,
+     "endSec": 71.111
+    },
+    {
+     "text": "I",
+     "startSec": 71.111,
+     "endSec": 71.231
+    },
+    {
+     "text": "signed",
+     "startSec": 71.231,
+     "endSec": 71.451
+    },
+    {
+     "text": "up",
+     "startSec": 71.451,
+     "endSec": 71.711
+    },
+    {
+     "text": "for",
+     "startSec": 71.711,
+     "endSec": 71.891
+    },
+    {
+     "text": "next",
+     "startSec": 71.891,
+     "endSec": 72.051
+    },
+    {
+     "text": "month.",
+     "startSec": 72.051,
+     "endSec": 72.431
+    },
+    {
+     "text": "Next",
+     "startSec": 73.191,
+     "endSec": 73.451
+    },
+    {
+     "text": "year,",
+     "startSec": 73.451,
+     "endSec": 73.831
+    },
+    {
+     "text": "I",
+     "startSec": 74.111,
+     "endSec": 74.211
+    },
+    {
+     "text": "want",
+     "startSec": 74.211,
+     "endSec": 74.351
+    },
+    {
+     "text": "to",
+     "startSec": 74.351,
+     "endSec": 74.491
+    },
+    {
+     "text": "buy",
+     "startSec": 74.491,
+     "endSec": 74.631
+    },
+    {
+     "text": "my",
+     "startSec": 74.631,
+     "endSec": 74.831
+    },
+    {
+     "text": "own",
+     "startSec": 74.831,
+     "endSec": 75.031
+    },
+    {
+     "text": "board.",
+     "startSec": 75.031,
+     "endSec": 75.271
+    }
+   ],
+   "linking": [
+    {
+     "span": "Next year,",
+     "type": "palatalization",
+     "ipa": "/nɛkʃ jɪr/",
+     "noteJa": "Next の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ネクスト イヤー」ではなく「ネクシュイヤー」のように聞こえます。"
+    },
+    {
+     "span": "want to",
+     "type": "reduction",
+     "ipa": "/ˈwɑnə/",
+     "noteJa": "want to が弱って /t/ が落ち、「ウォント トゥー」ではなく「ワナ」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}
