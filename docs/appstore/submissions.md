@@ -20,6 +20,22 @@
   - 検証: `check_voice_consistency.py` 4 本とも GATE PASS、`audit_word_timings.py` は新規 4 本 0 件 (TOTAL 10 件は main に以前からある分と同じ)、Watch 同期 210 ファイル (= 105 × 2)、`npm run typecheck` / `npm run lint` / `npm run test` (91 件) PASS。提出経路・時刻・ゲート結果は申請記録 PR で追記する。
   - アプリバージョンを `src/config/appConfig.json` で `1.47 → 1.48` に更新。build は ASC の実物 (最大 59・VALID、16:16 JST 確認、17:00 JST の status で再確認) から **60**。説明文・プロモーションテキスト・レビューノートの収録数を 105 本 / 1,927 か所 (会話 61・モノローグ 44・初級 54・中級 51) に更新した (効果の断言・競合への言及は追加していない。レビューノートは 1.36〜1.47 の記述を統合)。What's New (ja) を追加。価格・課金・法務申告・アプリ本体コードの変更は無し。advanced レベルは導入していない。
 
+### 経路の記録
+
+| 工程 | 経路 | 時刻 (JST) | 結果 |
+|---|---|---|---|
+| 版上げ PR | PR #243 (`feat/v1.48-wave24`) → squash merge `c992db2` (17:37:51)。CodeRabbit の指摘 7 件 ( Minor ) はすべて `532f1f9` 以降のコミットで反映し、スレッドは解決済み。cubic は skipping (対象外)、GitGuardian は pass | 17:04 作成 → 17:37 マージ | **MERGED** |
+| upload | GitHub Actions `appstore.yml` `mode=upload` (version 1.48 / build 60)、**self-hosted ランナー `m1-eng-listening`**、ref `main` = `c992db2` | 17:38:02–17:47:15 (run 51012680550、約 9 分) | **success** (1 回目)。`UPLOAD SUCCEEDED with no errors` / `No errors uploading archive`。アーカイブ検証 OK: version=1.48 build=60 |
+| 用途文字列ゲート | `[4/7]` 生成直後の `ios/app/Info.plist` と `[6/7]` アーカイブ済み `.app` の両方 | 17:38:23 / 17:44:04 | `NS*UsageDescription` は 2 件: `NSMicrophoneUsageDescription` = 確定文 (シャドーイング練習で…外部に送信されることはありません)、`NSLocalNetworkUsageDescription` = Expo Dev Launcher の既知の例外 (v1.1 以降同じ)。**制約**: `.ipa` はランナーの work dir にあり、run 終了後のクリーンアップで消えるため m4 からは取得できない (.ipa の直接監査はできず、同じアーカイブの `.app` で監査) |
+| build 60 | ASC API: id `561df175-068b-40e2-9198-994be05351d5`、uploadedDate `2026-12-22T00:48:46-08:00` (= 17:48:46 JST) | 17:50:02 PROCESSING → 17:51:41 attached (VALID) | **VALID** |
+| apply | `mode=apply` (run 51014841145): version 1.48 作成 (`2244f36e-f6c6-46bd-84c4-2b4fdca999cf`)、phased release、build 60 割当、localizations・review notes 更新 | 17:49:52–17:51:48 | **success** |
+| 暗号申告 | ASC API PATCH (`builds/561df175-…`、`usesNonExemptEncryption = false`)。1 回目の submit (run 51015458832) は 5 回とも「You must provide a value for the attribute 'usesNonExemptEncryption'」で拒否されたため、`docs/operations.md` §1 の手順どおり PATCH してから再提出した | 18:02:09 | build 60 は未設定 (null) → `false` を応答で確認 |
+| submit | `mode=submit` (run 51017237466) | **18:03:17** (`submittedDate = 2026-12-22T09:03:15.345Z`) | **version 1.48 = WAITING_FOR_REVIEW** (18:03:55 確認) / `appVersionState = WAITING_FOR_REVIEW` / `releaseType = AFTER_APPROVAL` / build = 60 (VALID・`usesNonExemptEncryption = false`) / reviewSubmission `66373a0c-375e-43ed-930f-ec959d41453f` state = `WAITING_FOR_REVIEW`、item = `READY_FOR_REVIEW` |
+| プロモーションテキスト | ASC API PATCH (version 1.48 の ja `appStoreVersionLocalizations` の `promotionalText`、117 文字。`listing-ja-final.md` から取得) | 18:03:55 | 前版から引き継がれた 101 本 / 1,832 か所の文面を 105 本 / 1,927 か所へ更新。PATCH 後の GET で本文一致 |
+
+- 所要: セッション開始 16:15 JST → 提出 18:03:17 JST = **約 1 時間 48 分** (最初のセッションが 16:15–16:2x に issue 作成・棚卸しまで、16:45–18:04 の引き継ぎセッションが実装から提出まで)。
+- 独立レビュー: agy (Gemini 4 Neon) は認証タイムアウトで実行できず、ocr は LLM の HTTP 429 で全ファイル失敗。代わりに DSH サブエージェントによる差分の独立レビュー (数値・registry・Watch・秘匿情報・言語学の指摘) を実施し、指摘 7 件 (Actually の IPA、stand up の分類、I'd like / lot of のカナと IPA、it to の分類ほか) をマージ前に反映した。
+
 ### 前版 v1.47 (build 59) の承認・公開 (2026-12-22 15:59 JST 公開 / 16:09 JST 監督側公開確認・16:16 JST v1.48 セッション記録)
 
 v1.47 の申請記録 PR #241 が open のまま v1.47 節を変更しているため、衝突を避けて本節に置いた。
