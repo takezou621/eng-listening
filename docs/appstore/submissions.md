@@ -10,12 +10,12 @@
   - 新規レッスン 4 本を既存パイプライン (Google Cloud TTS Neural2 / `configHash = 1b1725b9a69efe25` 不変) で生成し、iPhone 登録表 (`src/features/lesson/registry.ts`) と Apple Watch 同梱資産 (`targets/watch/Lessons/` 210 ファイル、`targets/watch/LocalPlayback.swift` の `orderedIds`) を全 105 本へ更新した。台本はセッション内で執筆した。omp は 16:16 JST に資格情報なしで停止したことを確認済み (issue #242)。`generate_scripts.py` の Gemini API キーは 2026-12-01 の gemini-billing-guard (従量課金防止) で意図的に無効化されているため復元せず、DSH 本体で執筆した台本を `validate_script` (focus `{type, minCount}` を含む) で検証した。生成物でも新規 4 本の 95 注釈すべてが、アプリの `wordLinkMap` と同じ「空白区切りの全トークン一致」で本文に対応することを確認した (PR レビューで指摘された句読点・引用符を含まない 16 span を修正済み。既存 v1.0 レッスンにある 12 件の不一致は本版の対象外)。
     - `at-the-hardware-store` (会話・初級・金物店で壁に棚を付ける道具を揃える): 口蓋化 11 件 (注釈計 23)
     - `my-first-surfing-lesson` (モノローグ・中級・初めてのサーフィンレッスン): 口蓋化 9 件 (注釈計 24)
-    - `at-the-gas-station` (会話・中級・ガソリンスタンドで給油と空気入れを頼む): 弾音化 12 件 (注釈計 24)
+    - `at-the-gas-station` (会話・中級・ガソリンスタンドで給油と空気入れを頼む): 弾音化 13 件 (注釈計 24)
     - `baking-my-first-cake` (モノローグ・初級・初めてケーキを焼く): 弾音化 16 件 (注釈計 24)
   - 音変化タイプ別の母数 (前後・全レッスン 101 → 105 本 / 1,173 → 1,221 文 / 注釈 1,832 → 1,927 件):
     - `palatalization` (口蓋化): **39 → 43 レッスン** / **189 → 212 注釈** (+23)。焦点特化レッスンは **16 → 18 本**。
-    - `flapping` (弾音化): **74 → 78 レッスン** / **199 → 232 注釈** (+33)。焦点特化レッスンは **4 → 6 本**。
-    - 参考: linking 400 → 417 件、elision 223 → 237 件、assimilation 209 → 210 件、reduction 206 → 210 件、intrusion 205 件 (変化なし)、weak-form 201 → 204 件。会話 59 → 61 本 / モノローグ 42 → 44 本、初級 52 → 54 本 / 中級 49 → 51 本。本版後の最薄は weak-form 204 / intrusion 205。
+    - `flapping` (弾音化): **74 → 78 レッスン** / **199 → 233 注釈** (+34)。焦点特化レッスンは **4 → 6 本**。
+    - 参考: linking 400 → 418 件、elision 223 → 236 件、assimilation 209 → 210 件、reduction 206 → 209 件、intrusion 205 件 (変化なし)、weak-form 201 → 204 件。会話 59 → 61 本 / モノローグ 42 → 44 本、初級 52 → 54 本 / 中級 49 → 51 本。本版後の最薄は weak-form 204 / intrusion 205。
   - TTS 使用量 (`tools/content/usage/monthly-2026-12.json`): 2026-12 累計 **94,975 → 98,968 文字 / 1,305 → 1,353 リクエスト** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 10.99%)。内訳は新規 4 本の初回生成 3,993 文字だけで、一貫性ゲートは 4 本とも初回で GATE PASS した (再生成なし)。
   - 検証: `check_voice_consistency.py` 4 本とも GATE PASS、`audit_word_timings.py` は新規 4 本 0 件 (TOTAL 10 件は main に以前からある分と同じ)、Watch 同期 210 ファイル (= 105 × 2)、`npm run typecheck` / `npm run lint` / `npm run test` (91 件) PASS。提出経路・時刻・ゲート結果は申請記録 PR で追記する。
   - アプリバージョンを `src/config/appConfig.json` で `1.47 → 1.48` に更新。build は ASC の実物 (最大 59・VALID、16:16 JST 確認、17:00 JST の status で再確認) から **60**。説明文・プロモーションテキスト・レビューノートの収録数を 105 本 / 1,927 か所 (会話 61・モノローグ 44・初級 54・中級 51) に更新した (効果の断言・競合への言及は追加していない。レビューノートは 1.36〜1.47 の記述を統合)。What's New (ja) を追加。価格・課金・法務申告・アプリ本体コードの変更は無し。advanced レベルは導入していない。
