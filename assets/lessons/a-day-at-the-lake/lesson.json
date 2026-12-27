@@ -6,7 +6,7 @@
  "level": "beginner",
  "category": "lake",
  "audio": "audio.m4a",
- "durationSec": 82.779,
+ "durationSec": 81.309,
  "speakerNames": {
   "narrator": "Narrator"
  },
@@ -17,7 +17,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-27T23:54:53Z",
+ "generatedAtUtc": "2026-12-27T23:58:15Z",
  "sentences": [
   {
    "index": 0,
@@ -25,7 +25,7 @@
    "startSec": 0.0,
    "endSec": 6.797,
    "text": "Last Sunday, my friends and I went to a lake near my town. We got up early and took a bus for an hour.",
-   "translationJa": "先週の日曜日、友達と近くの町の湖へ行きました。早く起きて、1 時間バスに乗りました。",
+   "translationJa": "先週の日曜日、友達と私の町の近くの湖へ行きました。早く起きて、1 時間バスに乗りました。",
    "chunks": [
     {
      "text": "Last Sunday, my friends and I",
@@ -469,10 +469,10 @@
    ],
    "linking": [
     {
-     "span": "put our",
+     "span": "tree and",
      "type": "intrusion",
-     "ipa": "/pʊt‿w‿aʊər/",
-     "noteJa": "put の母音 /ʊ/ の後ろに /w/ が挟まって our につながり、「プット アワー」ではなく「プッワワー」のように聞こえます。"
+     "ipa": "/triː‿j‿ən/",
+     "noteJa": "tree の母音 /iː/ の後ろに /j/ が挟まって弱った and (/ən/) につながり、「ツリー アンド」ではなく「ツリーヤン」のように聞こえます。"
     },
     {
      "span": "water up",
@@ -875,20 +875,7 @@
      "endSec": 39.231
     }
    ],
-   "linking": [
-    {
-     "span": "we ate",
-     "type": "weak-form",
-     "ipa": "/wɪ‿eɪt/",
-     "noteJa": "we は /wiː/ ではなく /wɪ/ に弱り、「ウィー エイト」ではなく「ウィエイト」のように聞こえます。"
-    },
-    {
-     "span": "noon, we",
-     "type": "intrusion",
-     "ipa": "/nuːn‿w‿wɪ/",
-     "noteJa": "noon の母音 /uː/ の後ろに /w/ が挟まって弱った we (/wɪ/) につながり、「ヌーン ウィー」ではなく「ヌーンウィ」のように聞こえます。"
-    }
-   ]
+   "linking": []
   },
   {
    "index": 6,
@@ -1035,8 +1022,8 @@
     {
      "span": "\"The idea of a swim",
      "type": "intrusion",
-     "ipa": "/ði‿aɪˈdiːər‿əv‿ə‿swɪm/",
-     "noteJa": "The の母音 /i/ の後ろに /j/、idea の /ə/ の後ろに /r/ が挟まって of までつながり、「ジ アイディア オブ ア スイム」ではなく「ジィアイディアラヴァスイム」のように聞こえます。"
+     "ipa": "/ði‿j‿aɪˈdiːə‿əv‿ə‿swɪm/",
+     "noteJa": "The の母音 /i/ の後ろに /j/ が挟まって idea につながり、「ジ アイディア」ではなく「ジィアイディア」のように聞こえます。"
     }
    ]
   },
@@ -1044,29 +1031,24 @@
    "index": 7,
    "speaker": "narrator",
    "startSec": 48.359,
-   "endSec": 54.823,
-   "text": "The water was cold at first, but my body got used to it in a few minutes. It felt really good.",
-   "translationJa": "水は最初は冷たかったですが、数分で体が慣れました。とても気持ちよかったです。",
+   "endSec": 53.194,
+   "text": "The water was cold at first, but after a few minutes it felt really good.",
+   "translationJa": "水は最初は冷たかったですが、数分で本当に気持ちよくなりました。",
    "chunks": [
     {
      "text": "The water was cold at first,",
      "startSec": 48.359,
-     "endSec": 49.819
+     "endSec": 49.799
     },
     {
-     "text": "but my body got used to it",
-     "startSec": 50.239,
-     "endSec": 51.599
+     "text": "but after a few minutes",
+     "startSec": 50.199,
+     "endSec": 51.199
     },
     {
-     "text": "in a few minutes.",
-     "startSec": 51.599,
-     "endSec": 52.379
-    },
-    {
-     "text": "It felt really good.",
-     "startSec": 53.259,
-     "endSec": 54.459
+     "text": "it felt really good.",
+     "startSec": 51.199,
+     "endSec": 52.359
     }
    ],
    "words": [
@@ -1078,235 +1060,212 @@
     {
      "text": "water",
      "startSec": 48.439,
-     "endSec": 48.699
+     "endSec": 48.679
     },
     {
      "text": "was",
-     "startSec": 48.699,
-     "endSec": 48.999
+     "startSec": 48.679,
+     "endSec": 48.979
     },
     {
      "text": "cold",
-     "startSec": 48.999,
+     "startSec": 48.979,
      "endSec": 49.259
     },
     {
      "text": "at",
      "startSec": 49.259,
-     "endSec": 49.519
+     "endSec": 49.499
     },
     {
      "text": "first,",
-     "startSec": 49.519,
-     "endSec": 49.819
+     "startSec": 49.499,
+     "endSec": 49.799
     },
     {
      "text": "but",
-     "startSec": 50.239,
-     "endSec": 50.339
+     "startSec": 50.199,
+     "endSec": 50.299
     },
     {
-     "text": "my",
-     "startSec": 50.339,
-     "endSec": 50.479
-    },
-    {
-     "text": "body",
-     "startSec": 50.479,
-     "endSec": 50.859
-    },
-    {
-     "text": "got",
-     "startSec": 50.859,
-     "endSec": 51.059
-    },
-    {
-     "text": "used",
-     "startSec": 51.059,
-     "endSec": 51.379
-    },
-    {
-     "text": "to",
-     "startSec": 51.379,
-     "endSec": 51.379
-    },
-    {
-     "text": "it",
-     "startSec": 51.379,
-     "endSec": 51.599
-    },
-    {
-     "text": "in",
-     "startSec": 51.599,
-     "endSec": 51.779
+     "text": "after",
+     "startSec": 50.299,
+     "endSec": 50.519
     },
     {
      "text": "a",
-     "startSec": 51.779,
-     "endSec": 51.879
+     "startSec": 50.519,
+     "endSec": 50.739
     },
     {
      "text": "few",
-     "startSec": 51.879,
-     "endSec": 52.039
+     "startSec": 50.739,
+     "endSec": 50.919
     },
     {
-     "text": "minutes.",
-     "startSec": 52.039,
-     "endSec": 52.379
+     "text": "minutes",
+     "startSec": 50.919,
+     "endSec": 51.199
     },
     {
-     "text": "It",
-     "startSec": 53.259,
-     "endSec": 53.439
+     "text": "it",
+     "startSec": 51.199,
+     "endSec": 51.439
     },
     {
      "text": "felt",
-     "startSec": 53.439,
-     "endSec": 53.659
+     "startSec": 51.439,
+     "endSec": 51.639
     },
     {
      "text": "really",
-     "startSec": 53.659,
-     "endSec": 54.059
+     "startSec": 51.639,
+     "endSec": 51.999
     },
     {
      "text": "good.",
-     "startSec": 54.059,
-     "endSec": 54.459
+     "startSec": 51.999,
+     "endSec": 52.359
     }
    ],
-   "linking": []
+   "linking": [
+    {
+     "span": "but after a few",
+     "type": "flapping",
+     "ipa": "/bət‿ˈæfɾər‿ə‿fjuː/",
+     "noteJa": "after の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、a は /ə/ に弱るため、「アフター ア フュー」ではなく「アフラフュー」のように聞こえます。"
+    }
+   ]
   },
   {
    "index": 8,
    "speaker": "narrator",
-   "startSec": 55.323,
-   "endSec": 60.858,
+   "startSec": 53.694,
+   "endSec": 59.229,
    "text": "On the way back, we saw a family of ducks. They went out of the water and stood in the sun.",
    "translationJa": "帰り道、アヒルの家族を見ました。アヒルたちは水から出て、日向に立っていました。",
    "chunks": [
     {
      "text": "On the way back, we saw a family of ducks.",
-     "startSec": 55.323,
-     "endSec": 57.583
+     "startSec": 53.694,
+     "endSec": 55.954
     },
     {
      "text": "They went out of the water",
-     "startSec": 58.223,
-     "endSec": 59.243
+     "startSec": 56.594,
+     "endSec": 57.614
     },
     {
      "text": "and stood in the sun.",
-     "startSec": 59.243,
-     "endSec": 60.323
+     "startSec": 57.614,
+     "endSec": 58.694
     }
    ],
    "words": [
     {
      "text": "On",
-     "startSec": 55.323,
-     "endSec": 55.443
+     "startSec": 53.694,
+     "endSec": 53.814
     },
     {
      "text": "the",
-     "startSec": 55.443,
-     "endSec": 55.563
+     "startSec": 53.814,
+     "endSec": 53.934
     },
     {
      "text": "way",
-     "startSec": 55.563,
-     "endSec": 55.743
+     "startSec": 53.934,
+     "endSec": 54.114
     },
     {
      "text": "back,",
-     "startSec": 55.743,
-     "endSec": 56.123
+     "startSec": 54.114,
+     "endSec": 54.494
     },
     {
      "text": "we",
-     "startSec": 56.323,
-     "endSec": 56.443
+     "startSec": 54.694,
+     "endSec": 54.814
     },
     {
      "text": "saw",
-     "startSec": 56.443,
-     "endSec": 56.663
+     "startSec": 54.814,
+     "endSec": 55.034
     },
     {
      "text": "a",
-     "startSec": 56.663,
-     "endSec": 56.803
+     "startSec": 55.034,
+     "endSec": 55.174
     },
     {
      "text": "family",
-     "startSec": 56.803,
-     "endSec": 57.123
+     "startSec": 55.174,
+     "endSec": 55.494
     },
     {
      "text": "of",
-     "startSec": 57.123,
-     "endSec": 57.343
+     "startSec": 55.494,
+     "endSec": 55.714
     },
     {
      "text": "ducks.",
-     "startSec": 57.343,
-     "endSec": 57.583
+     "startSec": 55.714,
+     "endSec": 55.954
     },
     {
      "text": "They",
-     "startSec": 58.223,
-     "endSec": 58.363
+     "startSec": 56.594,
+     "endSec": 56.734
     },
     {
      "text": "went",
-     "startSec": 58.363,
-     "endSec": 58.543
+     "startSec": 56.734,
+     "endSec": 56.914
     },
     {
      "text": "out",
-     "startSec": 58.543,
-     "endSec": 58.763
+     "startSec": 56.914,
+     "endSec": 57.134
     },
     {
      "text": "of",
-     "startSec": 58.763,
-     "endSec": 58.883
+     "startSec": 57.134,
+     "endSec": 57.254
     },
     {
      "text": "the",
-     "startSec": 58.883,
-     "endSec": 58.983
+     "startSec": 57.254,
+     "endSec": 57.354
     },
     {
      "text": "water",
-     "startSec": 58.983,
-     "endSec": 59.243
+     "startSec": 57.354,
+     "endSec": 57.614
     },
     {
      "text": "and",
-     "startSec": 59.243,
-     "endSec": 59.543
+     "startSec": 57.614,
+     "endSec": 57.914
     },
     {
      "text": "stood",
-     "startSec": 59.543,
-     "endSec": 59.783
+     "startSec": 57.914,
+     "endSec": 58.154
     },
     {
      "text": "in",
-     "startSec": 59.783,
-     "endSec": 59.983
+     "startSec": 58.154,
+     "endSec": 58.354
     },
     {
      "text": "the",
-     "startSec": 59.983,
-     "endSec": 60.083
+     "startSec": 58.354,
+     "endSec": 58.454
     },
     {
      "text": "sun.",
-     "startSec": 60.083,
-     "endSec": 60.323
+     "startSec": 58.454,
+     "endSec": 58.694
     }
    ],
    "linking": []
@@ -1314,122 +1273,122 @@
   {
    "index": 9,
    "speaker": "narrator",
-   "startSec": 61.358,
-   "endSec": 67.831,
+   "startSec": 59.729,
+   "endSec": 66.203,
    "text": "The baby ducks followed their mother in a line. We said, \"How cute!\" and took many photos of them.",
    "translationJa": "子アヒルたちは一列になって母アヒルの後をついていきました。私たちは「かわいい!」と言って、たくさん写真を撮りました。",
    "chunks": [
     {
      "text": "The baby ducks followed their mother in a line.",
-     "startSec": 61.358,
-     "endSec": 63.658
+     "startSec": 59.729,
+     "endSec": 62.029
     },
     {
      "text": "We said, \"How cute!\"",
-     "startSec": 64.138,
-     "endSec": 65.338
+     "startSec": 62.509,
+     "endSec": 63.709
     },
     {
      "text": "and took many photos of them.",
-     "startSec": 65.338,
-     "endSec": 67.018
+     "startSec": 63.709,
+     "endSec": 65.389
     }
    ],
    "words": [
     {
      "text": "The",
-     "startSec": 61.358,
-     "endSec": 61.438
+     "startSec": 59.729,
+     "endSec": 59.809
     },
     {
      "text": "baby",
-     "startSec": 61.438,
-     "endSec": 61.738
+     "startSec": 59.809,
+     "endSec": 60.109
     },
     {
      "text": "ducks",
-     "startSec": 61.738,
-     "endSec": 62.058
+     "startSec": 60.109,
+     "endSec": 60.429
     },
     {
      "text": "followed",
-     "startSec": 62.058,
-     "endSec": 62.478
+     "startSec": 60.429,
+     "endSec": 60.849
     },
     {
      "text": "their",
-     "startSec": 62.478,
-     "endSec": 62.798
+     "startSec": 60.849,
+     "endSec": 61.169
     },
     {
      "text": "mother",
-     "startSec": 62.798,
-     "endSec": 63.058
+     "startSec": 61.169,
+     "endSec": 61.429
     },
     {
      "text": "in",
-     "startSec": 63.058,
-     "endSec": 63.298
+     "startSec": 61.429,
+     "endSec": 61.669
     },
     {
      "text": "a",
-     "startSec": 63.298,
-     "endSec": 63.398
+     "startSec": 61.669,
+     "endSec": 61.769
     },
     {
      "text": "line.",
-     "startSec": 63.398,
-     "endSec": 63.658
+     "startSec": 61.769,
+     "endSec": 62.029
     },
     {
      "text": "We",
-     "startSec": 64.138,
-     "endSec": 64.238
+     "startSec": 62.509,
+     "endSec": 62.609
     },
     {
      "text": "said,",
-     "startSec": 64.238,
-     "endSec": 64.558
+     "startSec": 62.609,
+     "endSec": 62.929
     },
     {
      "text": "\"How",
-     "startSec": 64.558,
-     "endSec": 64.918
+     "startSec": 62.929,
+     "endSec": 63.289
     },
     {
      "text": "cute!\"",
-     "startSec": 64.918,
-     "endSec": 65.338
+     "startSec": 63.289,
+     "endSec": 63.709
     },
     {
      "text": "and",
-     "startSec": 65.338,
-     "endSec": 65.758
+     "startSec": 63.709,
+     "endSec": 64.129
     },
     {
      "text": "took",
-     "startSec": 65.758,
-     "endSec": 65.938
+     "startSec": 64.129,
+     "endSec": 64.309
     },
     {
      "text": "many",
-     "startSec": 65.938,
-     "endSec": 66.218
+     "startSec": 64.309,
+     "endSec": 64.589
     },
     {
      "text": "photos",
-     "startSec": 66.218,
-     "endSec": 66.578
+     "startSec": 64.589,
+     "endSec": 64.949
     },
     {
      "text": "of",
-     "startSec": 66.578,
-     "endSec": 66.838
+     "startSec": 64.949,
+     "endSec": 65.209
     },
     {
      "text": "them.",
-     "startSec": 66.838,
-     "endSec": 67.018
+     "startSec": 65.209,
+     "endSec": 65.389
     }
    ],
    "linking": [
@@ -1450,142 +1409,142 @@
   {
    "index": 10,
    "speaker": "narrator",
-   "startSec": 68.331,
-   "endSec": 75.657,
+   "startSec": 66.703,
+   "endSec": 74.029,
    "text": "The sky turned orange around six, so we packed up and went to the bus stop. I was tired, but very happy.",
    "translationJa": "6 時ごろに空がオレンジ色になったので、荷物をまとめてバス停へ行きました。疲れていましたが、とても幸せでした。",
    "chunks": [
     {
      "text": "The sky turned orange around six,",
-     "startSec": 68.331,
-     "endSec": 70.131
+     "startSec": 66.703,
+     "endSec": 68.503
     },
     {
      "text": "so we packed up",
-     "startSec": 70.531,
-     "endSec": 71.311
+     "startSec": 68.903,
+     "endSec": 69.683
     },
     {
      "text": "and went to the bus stop.",
-     "startSec": 71.311,
-     "endSec": 72.511
+     "startSec": 69.683,
+     "endSec": 70.883
     },
     {
      "text": "I was tired, but very happy.",
-     "startSec": 73.191,
-     "endSec": 75.111
+     "startSec": 71.563,
+     "endSec": 73.483
     }
    ],
    "words": [
     {
      "text": "The",
-     "startSec": 68.331,
-     "endSec": 68.411
+     "startSec": 66.703,
+     "endSec": 66.783
     },
     {
      "text": "sky",
-     "startSec": 68.411,
-     "endSec": 68.671
+     "startSec": 66.783,
+     "endSec": 67.043
     },
     {
      "text": "turned",
-     "startSec": 68.671,
-     "endSec": 68.951
+     "startSec": 67.043,
+     "endSec": 67.323
     },
     {
      "text": "orange",
-     "startSec": 68.951,
-     "endSec": 69.311
+     "startSec": 67.323,
+     "endSec": 67.683
     },
     {
      "text": "around",
-     "startSec": 69.311,
-     "endSec": 69.631
+     "startSec": 67.683,
+     "endSec": 68.003
     },
     {
      "text": "six,",
-     "startSec": 69.631,
-     "endSec": 70.131
+     "startSec": 68.003,
+     "endSec": 68.503
     },
     {
      "text": "so",
-     "startSec": 70.531,
-     "endSec": 70.691
+     "startSec": 68.903,
+     "endSec": 69.063
     },
     {
      "text": "we",
-     "startSec": 70.691,
-     "endSec": 70.831
+     "startSec": 69.063,
+     "endSec": 69.203
     },
     {
      "text": "packed",
-     "startSec": 70.831,
-     "endSec": 70.991
+     "startSec": 69.203,
+     "endSec": 69.363
     },
     {
      "text": "up",
-     "startSec": 70.991,
-     "endSec": 71.311
+     "startSec": 69.363,
+     "endSec": 69.683
     },
     {
      "text": "and",
-     "startSec": 71.311,
-     "endSec": 71.571
+     "startSec": 69.683,
+     "endSec": 69.943
     },
     {
      "text": "went",
-     "startSec": 71.571,
-     "endSec": 71.751
+     "startSec": 69.943,
+     "endSec": 70.123
     },
     {
      "text": "to",
-     "startSec": 71.751,
-     "endSec": 71.911
+     "startSec": 70.123,
+     "endSec": 70.283
     },
     {
      "text": "the",
-     "startSec": 71.911,
-     "endSec": 71.991
+     "startSec": 70.283,
+     "endSec": 70.363
     },
     {
      "text": "bus",
-     "startSec": 71.991,
-     "endSec": 72.151
+     "startSec": 70.363,
+     "endSec": 70.523
     },
     {
      "text": "stop.",
-     "startSec": 72.151,
-     "endSec": 72.511
+     "startSec": 70.523,
+     "endSec": 70.883
     },
     {
      "text": "I",
-     "startSec": 73.191,
-     "endSec": 73.471
+     "startSec": 71.563,
+     "endSec": 71.843
     },
     {
      "text": "was",
-     "startSec": 73.471,
-     "endSec": 73.631
+     "startSec": 71.843,
+     "endSec": 72.003
     },
     {
      "text": "tired,",
-     "startSec": 73.631,
-     "endSec": 73.991
+     "startSec": 72.003,
+     "endSec": 72.363
     },
     {
      "text": "but",
-     "startSec": 73.991,
-     "endSec": 74.451
+     "startSec": 72.363,
+     "endSec": 72.823
     },
     {
      "text": "very",
-     "startSec": 74.451,
-     "endSec": 74.651
+     "startSec": 72.823,
+     "endSec": 73.023
     },
     {
      "text": "happy.",
-     "startSec": 74.651,
-     "endSec": 75.111
+     "startSec": 73.023,
+     "endSec": 73.483
     }
    ],
    "linking": [
@@ -1606,142 +1565,147 @@
   {
    "index": 11,
    "speaker": "narrator",
-   "startSec": 76.157,
-   "endSec": 82.779,
-   "text": "On the bus, we all said the same thing: \"We have to do it again.\" I hope we can go back next month.",
-   "translationJa": "バスの中で、みんな同じことを言いました。「またやろう」。来月また行けるといいなと思います。",
+   "startSec": 74.529,
+   "endSec": 81.309,
+   "text": "On the bus, we all said the same thing: \"We have to do it again.\" I hope we can go out there next month.",
+   "translationJa": "バスの中で、みんな同じことを言いました。「またやろう」。来月またあそこへ行けるといいなと思います。",
    "chunks": [
     {
      "text": "On the bus, we all said the same thing:",
-     "startSec": 76.157,
-     "endSec": 78.217
+     "startSec": 74.529,
+     "endSec": 76.609
     },
     {
      "text": "\"We have to do it again.\"",
-     "startSec": 78.697,
-     "endSec": 79.677
+     "startSec": 77.049,
+     "endSec": 78.049
     },
     {
-     "text": "I hope we can go back next month.",
-     "startSec": 80.517,
-     "endSec": 82.297
+     "text": "I hope we can go out there next month.",
+     "startSec": 78.909,
+     "endSec": 80.809
     }
    ],
    "words": [
     {
      "text": "On",
-     "startSec": 76.157,
-     "endSec": 76.277
+     "startSec": 74.529,
+     "endSec": 74.649
     },
     {
      "text": "the",
-     "startSec": 76.277,
-     "endSec": 76.397
+     "startSec": 74.649,
+     "endSec": 74.769
     },
     {
      "text": "bus,",
-     "startSec": 76.397,
-     "endSec": 76.677
+     "startSec": 74.769,
+     "endSec": 75.049
     },
     {
      "text": "we",
-     "startSec": 76.677,
-     "endSec": 77.077
+     "startSec": 75.049,
+     "endSec": 75.449
     },
     {
      "text": "all",
-     "startSec": 77.077,
-     "endSec": 77.257
+     "startSec": 75.449,
+     "endSec": 75.629
     },
     {
      "text": "said",
-     "startSec": 77.257,
-     "endSec": 77.517
+     "startSec": 75.629,
+     "endSec": 75.889
     },
     {
      "text": "the",
-     "startSec": 77.517,
-     "endSec": 77.677
+     "startSec": 75.889,
+     "endSec": 76.049
     },
     {
      "text": "same",
-     "startSec": 77.677,
-     "endSec": 77.917
+     "startSec": 76.049,
+     "endSec": 76.289
     },
     {
      "text": "thing:",
-     "startSec": 77.917,
-     "endSec": 78.217
+     "startSec": 76.289,
+     "endSec": 76.609
     },
     {
      "text": "\"We",
-     "startSec": 78.697,
-     "endSec": 78.837
+     "startSec": 77.049,
+     "endSec": 77.209
     },
     {
      "text": "have",
-     "startSec": 78.837,
-     "endSec": 79.017
+     "startSec": 77.209,
+     "endSec": 77.389
     },
     {
      "text": "to",
-     "startSec": 79.017,
-     "endSec": 79.157
+     "startSec": 77.389,
+     "endSec": 77.529
     },
     {
      "text": "do",
-     "startSec": 79.157,
-     "endSec": 79.297
+     "startSec": 77.529,
+     "endSec": 77.669
     },
     {
      "text": "it",
-     "startSec": 79.297,
-     "endSec": 79.417
+     "startSec": 77.669,
+     "endSec": 77.789
     },
     {
      "text": "again.\"",
-     "startSec": 79.417,
-     "endSec": 79.677
+     "startSec": 77.789,
+     "endSec": 78.049
     },
     {
      "text": "I",
-     "startSec": 80.517,
-     "endSec": 80.677
+     "startSec": 78.909,
+     "endSec": 79.049
     },
     {
      "text": "hope",
-     "startSec": 80.677,
-     "endSec": 80.877
+     "startSec": 79.049,
+     "endSec": 79.229
     },
     {
      "text": "we",
-     "startSec": 80.877,
-     "endSec": 81.097
+     "startSec": 79.229,
+     "endSec": 79.469
     },
     {
      "text": "can",
-     "startSec": 81.097,
-     "endSec": 81.277
+     "startSec": 79.469,
+     "endSec": 79.649
     },
     {
      "text": "go",
-     "startSec": 81.277,
-     "endSec": 81.437
+     "startSec": 79.649,
+     "endSec": 79.829
     },
     {
-     "text": "back",
-     "startSec": 81.437,
-     "endSec": 81.657
+     "text": "out",
+     "startSec": 79.829,
+     "endSec": 79.989
+    },
+    {
+     "text": "there",
+     "startSec": 79.989,
+     "endSec": 80.189
     },
     {
      "text": "next",
-     "startSec": 81.657,
-     "endSec": 81.957
+     "startSec": 80.189,
+     "endSec": 80.449
     },
     {
      "text": "month.",
-     "startSec": 81.957,
-     "endSec": 82.297
+     "startSec": 80.449,
+     "endSec": 80.809
     }
    ],
    "linking": [
@@ -1752,10 +1716,10 @@
      "noteJa": "do の母音 /uː/ の後ろに /w/ が挟まって it につながり、「ドゥー イット」ではなく「ドゥーウィット」のように聞こえます。"
     },
     {
-     "span": "we can go",
-     "type": "weak-form",
-     "ipa": "/wi‿kən‿ɡoʊ/",
-     "noteJa": "can は /kæn/ ではなく /kən/ に弱り、「ウィー キャン ゴー」ではなく「ウィカンゴー」のように聞こえます。"
+     "span": "go out",
+     "type": "intrusion",
+     "ipa": "/ɡoʊ‿w‿aʊt/",
+     "noteJa": "go の母音 /oʊ/ の後ろに /w/ が挟まって out につながり、「ゴー アウト」ではなく「ゴウワウト」のように聞こえます。"
     }
    ]
   }

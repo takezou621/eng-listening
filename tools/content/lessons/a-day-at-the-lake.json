@@ -19,7 +19,7 @@
         "We got up early",
         "and took a bus for an hour."
       ],
-      "translationJa": "先週の日曜日、友達と近くの町の湖へ行きました。早く起きて、1 時間バスに乗りました。",
+      "translationJa": "先週の日曜日、友達と私の町の近くの湖へ行きました。早く起きて、1 時間バスに乗りました。",
       "linking": [
         {
           "span": "friends and I",
@@ -72,10 +72,10 @@
       "translationJa": "木の下に大きな毛布を広げて、かばんを置きました。それから水を間近に見に行きました。",
       "linking": [
         {
-          "span": "put our",
+          "span": "tree and",
           "type": "intrusion",
-          "ipa": "/pʊt‿w‿aʊər/",
-          "noteJa": "put の母音 /ʊ/ の後ろに /w/ が挟まって our につながり、「プット アワー」ではなく「プッワワー」のように聞こえます。"
+          "ipa": "/triː‿j‿ən/",
+          "noteJa": "tree の母音 /iː/ の後ろに /j/ が挟まって弱った and (/ən/) につながり、「ツリー アンド」ではなく「ツリーヤン」のように聞こえます。"
         },
         {
           "span": "water up",
@@ -146,20 +146,7 @@
         "They had egg and tomato in them."
       ],
       "translationJa": "正午に、ユキが作ったサンドイッチを食べました。卵とトマトが入っていました。",
-      "linking": [
-        {
-          "span": "we ate",
-          "type": "weak-form",
-          "ipa": "/wɪ‿eɪt/",
-          "noteJa": "we は /wiː/ ではなく /wɪ/ に弱り、「ウィー エイト」ではなく「ウィエイト」のように聞こえます。"
-        },
-        {
-          "span": "noon, we",
-          "type": "intrusion",
-          "ipa": "/nuːn‿w‿wɪ/",
-          "noteJa": "noon の母音 /uː/ の後ろに /w/ が挟まって弱った we (/wɪ/) につながり、「ヌーン ウィー」ではなく「ヌーンウィ」のように聞こえます。"
-        }
-      ]
+      "linking": []
     },
     {
       "index": 7,
@@ -176,23 +163,29 @@
         {
           "span": "\"The idea of a swim",
           "type": "intrusion",
-          "ipa": "/ði‿aɪˈdiːər‿əv‿ə‿swɪm/",
-          "noteJa": "The の母音 /i/ の後ろに /j/、idea の /ə/ の後ろに /r/ が挟まって of までつながり、「ジ アイディア オブ ア スイム」ではなく「ジィアイディアラヴァスイム」のように聞こえます。"
+          "ipa": "/ði‿j‿aɪˈdiːə‿əv‿ə‿swɪm/",
+          "noteJa": "The の母音 /i/ の後ろに /j/ が挟まって idea につながり、「ジ アイディア」ではなく「ジィアイディア」のように聞こえます。"
         }
       ]
     },
     {
       "index": 8,
       "speaker": "narrator",
-      "text": "The water was cold at first, but my body got used to it in a few minutes. It felt really good.",
+      "text": "The water was cold at first, but after a few minutes it felt really good.",
       "chunks": [
         "The water was cold at first,",
-        "but my body got used to it",
-        "in a few minutes.",
-        "It felt really good."
+        "but after a few minutes",
+        "it felt really good."
       ],
-      "translationJa": "水は最初は冷たかったですが、数分で体が慣れました。とても気持ちよかったです。",
-      "linking": []
+      "translationJa": "水は最初は冷たかったですが、数分で本当に気持ちよくなりました。",
+      "linking": [
+        {
+          "span": "but after a few",
+          "type": "flapping",
+          "ipa": "/bət‿ˈæfɾər‿ə‿fjuː/",
+          "noteJa": "after の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、a は /ə/ に弱るため、「アフター ア フュー」ではなく「アフラフュー」のように聞こえます。"
+        }
+      ]
     },
     {
       "index": 9,
@@ -260,13 +253,13 @@
     {
       "index": 12,
       "speaker": "narrator",
-      "text": "On the bus, we all said the same thing: \"We have to do it again.\" I hope we can go back next month.",
+      "text": "On the bus, we all said the same thing: \"We have to do it again.\" I hope we can go out there next month.",
       "chunks": [
         "On the bus, we all said the same thing:",
         "\"We have to do it again.\"",
-        "I hope we can go back next month."
+        "I hope we can go out there next month."
       ],
-      "translationJa": "バスの中で、みんな同じことを言いました。「またやろう」。来月また行けるといいなと思います。",
+      "translationJa": "バスの中で、みんな同じことを言いました。「またやろう」。来月またあそこへ行けるといいなと思います。",
       "linking": [
         {
           "span": "do it",
@@ -275,10 +268,10 @@
           "noteJa": "do の母音 /uː/ の後ろに /w/ が挟まって it につながり、「ドゥー イット」ではなく「ドゥーウィット」のように聞こえます。"
         },
         {
-          "span": "we can go",
-          "type": "weak-form",
-          "ipa": "/wi‿kən‿ɡoʊ/",
-          "noteJa": "can は /kæn/ ではなく /kən/ に弱り、「ウィー キャン ゴー」ではなく「ウィカンゴー」のように聞こえます。"
+          "span": "go out",
+          "type": "intrusion",
+          "ipa": "/ɡoʊ‿w‿aʊt/",
+          "noteJa": "go の母音 /oʊ/ の後ろに /w/ が挟まって out につながり、「ゴー アウト」ではなく「ゴウワウト」のように聞こえます。"
         }
       ]
     }

@@ -7,19 +7,19 @@
 - セッション開始: **2026-12-28 08:23 JST** (提出期限 11:23 JST)。v1.48 (build 60) の公開検知 (iTunes Lookup jp = 1.48 @ `currentVersionReleaseDate = 2026-12-22T21:58:41Z` = `2026-12-23 06:58:41 JST`、監督側 2026-12-23 07:09 JST 定期チェック。本セッションが 2026-12-28 08:24 JST に再確認) により自動開始 (オーナー決定 2026-12-07 / 2026-12-14)。release-prep #245。開始時の Mac mini 負荷は load averages 1.17 / 1.15 / 1.10 (上位は node 22.9%。TTS・アライメント中は load averages 105.75 / 70.43 / 40.91、上位は Spotlight の mds_stores 203.9% と iOS シミュレータのシステムプロセスで、他作業・システムによるものと判断して止めていない)。TTS・アライメントは直列で実行した。
 - 内容テーマ: **希少音変化レッスン拡充・第 25 波 (#104) — 第 12〜24 波棚卸し後の最薄タイプ weak-form (弱形) と intrusion (侵入) の補強** および **v1.48 (build 60) の承認記録転記**。
   - 根拠 (本版前の全 105 レッスン / 1,221 文 / 注釈 1,927 件の実物棚卸し・08:25 JST、`origin/main` = `c992db2`): linking 418 (99 本) / elision 236 (65 本) / flapping 233 (78 本・焦点 6) / palatalization 212 (43 本・焦点 18) / assimilation 210 (28 本・焦点 19) / reduction 209 (49 本・焦点 16) / **intrusion 205 (34 本・焦点 15)** / **weak-form 204 (54 本・焦点 6)**。最薄は weak-form、次点は intrusion で、v1.48 台帳の見込みと一致した。
-  - omp は 08:24 JST に API キー未設定 (`ZAI_API_KEY` なし) で停止したことを確認し、DSH 本体で実施した (issue #245 に記録)。`generate_scripts.py` の Gemini API キーは gemini-billing-guard で意図的に無効化されたままなので復元せず、DSH 本体で執筆した台本を `validate_script` (focus `{type, minCount}` を含む) で検証した。新規 4 本の 81 注釈すべてが、アプリの `wordLinkMap` と同じ「空白区切りの全トークン一致」で本文に対応することを確認した (a-day-at-the-lake の 3 span はトークン一致するよう修正し、うち 1 行は TTS 再生成した)。
+  - omp は 08:24 JST に API キー未設定 (`ZAI_API_KEY` なし) で停止したことを確認し、DSH 本体で実施した (issue #245 に記録)。`generate_scripts.py` の Gemini API キーは gemini-billing-guard で意図的に無効化されたままなので復元せず、DSH 本体で執筆した台本を `validate_script` (focus `{type, minCount}` を含む) で検証した。新規 4 本の 80 注釈すべてが、アプリの `wordLinkMap` と同じ「空白区切りの全トークン一致」で本文に対応することを確認した (a-day-at-the-lake の 3 span はトークン一致するよう修正し、うち 1 行は TTS 再生成した)。
     - `at-the-fruit-stand` (会話・初級・八百屋の屋台で果物を選んで買う): 弱形 15 件 (注釈計 19)
     - `fixing-a-flat-tire` (モノローグ・中級・初めて自転車のパンクを直す): 弱形 20 件 (注釈計 24)
-    - `renting-a-kayak` (会話・中級・湖でカヤックを借りる): 侵入 9 件 (注釈計 19)
-    - `a-day-at-the-lake` (モノローグ・初級・湖で過ごした一日): 侵入 8 件 (注釈計 19)
-  - 音変化タイプ別の母数 (前後・全レッスン 105 → 109 本 / 1,221 → 1,266 文 / 注釈 1,927 → 2,008 件):
-    - `weak-form` (弱形): **54 → 57 レッスン** / **204 → 244 注釈** (+40)。焦点特化レッスンは **6 → 8 本**。
-    - `intrusion` (侵入): **34 → 38 レッスン** / **205 → 224 注釈** (+19)。焦点特化レッスンは **15 → 17 本**。
-    - 参考: linking 418 → 432 件、flapping 233 → 239 件、elision 236 → 238 件、palatalization 212 件 (変化なし)、assimilation 210 件 (変化なし)、reduction 209 件 (変化なし)。会話 61 → 63 本 / モノローグ 44 → 46 本、初級 54 → 56 本 / 中級 51 → 53 本。本版後の最薄は reduction 209 / assimilation 210。
-  - TTS 使用量 (`tools/content/usage/monthly-2026-12.json`): 2026-12 累計 **98,968 → 103,082 文字 / 1,353 → 1,399 リクエスト** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 11.45%)。内訳は新規 4 本の初回生成 4,020 文字と a-day-at-the-lake 1 行の再生成 94 文字。一貫性ゲートは 4 本とも初回で GATE PASS した。
+    - `renting-a-kayak` (会話・中級・湖でカヤックを借りる): 侵入 8 件 (注釈計 19)
+    - `a-day-at-the-lake` (モノローグ・初級・湖で過ごした一日): 侵入 8 件 (注釈計 18)
+  - 音変化タイプ別の母数 (前後・全レッスン 105 → 109 本 / 1,221 → 1,266 文 / 注釈 1,927 → 2,007 件):
+    - `weak-form` (弱形): **54 → 57 レッスン** / **204 → 242 注釈** (+38)。焦点特化レッスンは **6 → 8 本**。
+    - `intrusion` (侵入): **34 → 38 レッスン** / **205 → 223 注釈** (+18)。焦点特化レッスンは **15 → 17 本**。
+    - 参考: linking 418 → 432 件、flapping 233 → 241 件、elision 236 → 238 件、palatalization 212 件 (変化なし)、assimilation 210 件 (変化なし)、reduction 209 件 (変化なし)。会話 61 → 63 本 / モノローグ 44 → 46 本、初級 54 → 56 本 / 中級 51 → 53 本。本版後の最薄は reduction 209 / assimilation 210。
+  - TTS 使用量 (`tools/content/usage/monthly-2026-12.json`): 2026-12 累計 **98,968 → 103,546 文字 / 1,353 → 1,404 リクエスト** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 11.51%)。内訳は新規 4 本の初回生成 4,020 文字と a-day-at-the-lake の行再生成 558 文字 (8 行目・12 行目の書き直し。うち修正スクリプトの失敗で破棄した分 287 文字を含む)。一貫性ゲートは 4 本とも初回で GATE PASS した。
   - 検証: `check_voice_consistency.py` 4 本とも GATE PASS、`audit_word_timings.py` は新規 4 本 0 件 (TOTAL 10 件は main に以前からある分と同じ)、Watch 同期 218 ファイル (= 109 × 2)。提出経路・時刻・ゲート結果は申請記録 PR で追記する。
-  - 独立レビュー (DSH サブエージェント。Gemini Neon は agy の認証タイムアウトで未実施) の指摘を反映: r-linking (water is / shore if / here if / mother in / water up) を intrusion から linking に、AmE で起きない saw a / used to it の侵入を削除、vest the / take cards を elision に修正し、a-day-at-the-lake に noon, we の侵入を追加した (焦点 8 件を維持)。TTS 再生成はなし。
-  - アプリバージョンを `src/config/appConfig.json` で `1.48 → 1.49` に更新。build は ASC の実物 (v1.48 に割当てられた build 60・VALID、08:31 JST 確認) の次の **61**。説明文・プロモーションテキスト・レビューノートの収録数を 109 本 / 2,008 か所 (会話 63・モノローグ 46・初級 56・中級 53) に更新した (効果の断言・競合への言及は追加していない)。What's New (ja) を追加。価格・課金・法務申告・アプリ本体コードの変更は無し。advanced レベルは導入していない。
+  - 独立レビュー (DSH サブエージェント。Gemini Neon は agy の認証タイムアウトで未実施) の指摘を反映: r-linking (water is / shore if / here if / mother in / water up) を intrusion から linking に、AmE で起きない saw a / used to it の侵入を削除、vest the / take cards を elision に修正し、a-day-at-the-lake に noon, we の侵入を追加した。その後の再レビューと CodeRabbit の指摘 (noon, we / put our / too. Now / why you / go slow at / out around / The idea の侵入 r・zero-length の to) を反映し、最終的に weak-form 242・intrusion 223・linking 432・flapping 241・elision 238・注釈計 2,007 となった (kayak・lake とも焦点 8 件)。lake の 8 行目・12 行目は書き直して TTS 再生成した。
+  - アプリバージョンを `src/config/appConfig.json` で `1.48 → 1.49` に更新。build は ASC の実物 (v1.48 に割当てられた build 60・VALID、08:31 JST 確認) の次の **61**。説明文・プロモーションテキスト・レビューノートの収録数を 109 本 / 2,007 か所 (会話 63・モノローグ 46・初級 56・中級 53) に更新した (効果の断言・競合への言及は追加していない)。What's New (ja) を追加。価格・課金・法務申告・アプリ本体コードの変更は無し。advanced レベルは導入していない。
 
 ### 前版 v1.48 (build 60) の承認・公開 (2026-12-23 06:58 JST 公開 / 07:09 JST 監督側公開確認・2026-12-28 08:31 JST v1.49 セッション記録)
 
