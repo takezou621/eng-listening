@@ -79,9 +79,9 @@
         },
         {
           "span": "water up",
-          "type": "intrusion",
-          "ipa": "/ˈwɔːtər‿w‿ʌp/",
-          "noteJa": "water の /ə/ の後ろに /r/、さらに up の前に /w/ が聞こえてつながるため、「ウォーター アップ」ではなく「ウォータワップ」のように聞こえます。"
+          "type": "linking",
+          "ipa": "/ˈwɔːɾər‿ʌp/",
+          "noteJa": "water の語尾の /r/ が次の up の母音とつながって、「ウォーター アップ」ではなく「ウォータラップ」のように聞こえます。"
         }
       ]
     },
@@ -152,6 +152,12 @@
           "type": "weak-form",
           "ipa": "/wɪ‿eɪt/",
           "noteJa": "we は /wiː/ ではなく /wɪ/ に弱り、「ウィー エイト」ではなく「ウィエイト」のように聞こえます。"
+        },
+        {
+          "span": "noon, we",
+          "type": "intrusion",
+          "ipa": "/nuːn‿w‿wɪ/",
+          "noteJa": "noon の母音 /uː/ の後ろに /w/ が挟まって弱った we (/wɪ/) につながり、「ヌーン ウィー」ではなく「ヌーンウィ」のように聞こえます。"
         }
       ]
     },
@@ -186,14 +192,7 @@
         "It felt really good."
       ],
       "translationJa": "水は最初は冷たかったですが、数分で体が慣れました。とても気持ちよかったです。",
-      "linking": [
-        {
-          "span": "got used to it",
-          "type": "intrusion",
-          "ipa": "/ɡɑːt‿juːzd‿tə‿w‿ɪt/",
-          "noteJa": "to の母音 /uː/ の後ろに /w/ が挟まって it につながり、「トゥー イット」ではなく「トゥーウィット」のように聞こえます。"
-        }
-      ]
+      "linking": []
     },
     {
       "index": 9,
@@ -205,14 +204,7 @@
         "and stood in the sun."
       ],
       "translationJa": "帰り道、アヒルの家族を見ました。アヒルたちは水から出て、日向に立っていました。",
-      "linking": [
-        {
-          "span": "we saw a family",
-          "type": "intrusion",
-          "ipa": "/wi‿sɔː‿r‿ə‿ˈfæməli/",
-          "noteJa": "saw の母音の後ろに /r/ が挟まって a につながり、「ソー ア ファミリー」ではなく「ソーラファミリー」のように聞こえます。"
-        }
-      ]
+      "linking": []
     },
     {
       "index": 10,
@@ -226,9 +218,9 @@
       "translationJa": "子アヒルたちは一列になって母アヒルの後をついていきました。私たちは「かわいい!」と言って、たくさん写真を撮りました。",
       "linking": [
         {
-          "span": "their mother in a line.",
-          "type": "intrusion",
-          "ipa": "/ðɛr‿ˈmʌðər‿ɪn‿ə‿laɪn/",
+          "span": "mother in",
+          "type": "linking",
+          "ipa": "/ˈmʌðər‿ɪn/",
           "noteJa": "mother の語尾の /r/ が次の in の母音とつながって、「マザー イン」ではなく「マザリン」のように聞こえます。"
         },
         {

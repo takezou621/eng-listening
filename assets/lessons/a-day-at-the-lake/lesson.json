@@ -17,7 +17,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-27T23:40:10Z",
+ "generatedAtUtc": "2026-12-27T23:54:53Z",
  "sentences": [
   {
    "index": 0,
@@ -476,9 +476,9 @@
     },
     {
      "span": "water up",
-     "type": "intrusion",
-     "ipa": "/ˈwɔːtər‿w‿ʌp/",
-     "noteJa": "water の /ə/ の後ろに /r/、さらに up の前に /w/ が聞こえてつながるため、「ウォーター アップ」ではなく「ウォータワップ」のように聞こえます。"
+     "type": "linking",
+     "ipa": "/ˈwɔːɾər‿ʌp/",
+     "noteJa": "water の語尾の /r/ が次の up の母音とつながって、「ウォーター アップ」ではなく「ウォータラップ」のように聞こえます。"
     }
    ]
   },
@@ -881,6 +881,12 @@
      "type": "weak-form",
      "ipa": "/wɪ‿eɪt/",
      "noteJa": "we は /wiː/ ではなく /wɪ/ に弱り、「ウィー エイト」ではなく「ウィエイト」のように聞こえます。"
+    },
+    {
+     "span": "noon, we",
+     "type": "intrusion",
+     "ipa": "/nuːn‿w‿wɪ/",
+     "noteJa": "noon の母音 /uː/ の後ろに /w/ が挟まって弱った we (/wɪ/) につながり、「ヌーン ウィー」ではなく「ヌーンウィ」のように聞こえます。"
     }
    ]
   },
@@ -1170,14 +1176,7 @@
      "endSec": 54.459
     }
    ],
-   "linking": [
-    {
-     "span": "got used to it",
-     "type": "intrusion",
-     "ipa": "/ɡɑːt‿juːzd‿tə‿w‿ɪt/",
-     "noteJa": "to の母音 /uː/ の後ろに /w/ が挟まって it につながり、「トゥー イット」ではなく「トゥーウィット」のように聞こえます。"
-    }
-   ]
+   "linking": []
   },
   {
    "index": 8,
@@ -1310,14 +1309,7 @@
      "endSec": 60.323
     }
    ],
-   "linking": [
-    {
-     "span": "we saw a family",
-     "type": "intrusion",
-     "ipa": "/wi‿sɔː‿r‿ə‿ˈfæməli/",
-     "noteJa": "saw の母音の後ろに /r/ が挟まって a につながり、「ソー ア ファミリー」ではなく「ソーラファミリー」のように聞こえます。"
-    }
-   ]
+   "linking": []
   },
   {
    "index": 9,
@@ -1442,9 +1434,9 @@
    ],
    "linking": [
     {
-     "span": "their mother in a line.",
-     "type": "intrusion",
-     "ipa": "/ðɛr‿ˈmʌðər‿ɪn‿ə‿laɪn/",
+     "span": "mother in",
+     "type": "linking",
+     "ipa": "/ˈmʌðər‿ɪn/",
      "noteJa": "mother の語尾の /r/ が次の in の母音とつながって、「マザー イン」ではなく「マザリン」のように聞こえます。"
     },
     {

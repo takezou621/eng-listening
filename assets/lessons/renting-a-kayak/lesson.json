@@ -18,7 +18,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-27T23:37:42Z",
+ "generatedAtUtc": "2026-12-27T23:54:27Z",
  "sentences": [
   {
    "index": 0,
@@ -157,7 +157,7 @@
      "span": "need to make",
      "type": "flapping",
      "ipa": "/niː‿ɾə‿meɪk/",
-     "noteJa": "need to の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、「ニード トゥ メイク」ではなく「ニーダメイク」のように聞こえます。"
+     "noteJa": "need の語尾の /d/ が次の to の弱い母音に挟まれて弾音 /ɾ/ に変わり、to の /t/ は抜けるため、「ニード トゥ メイク」ではなく「ニーダメイク」のように聞こえます。"
     }
    ]
   },
@@ -281,7 +281,7 @@
     },
     {
      "span": "water is calm.",
-     "type": "intrusion",
+     "type": "linking",
      "ipa": "/ˈwɔːtər‿ɪz‿kɑːm/",
      "noteJa": "water の語尾の /r/ が次の is の母音とつながって、「ウォーター イズ」ではなく「ウォータリズ」のように聞こえます。"
     }
@@ -546,8 +546,8 @@
    ],
    "linking": [
     {
-     "span": "near the shore if you want.",
-     "type": "intrusion",
+     "span": "shore if",
+     "type": "linking",
      "ipa": "/nɪr‿ðə‿ʃɔːr‿ɪf/",
      "noteJa": "shore の語尾の /r/ が次の if の母音とつながって、「ショー イフ」ではなく「ショーリフ」のように聞こえます。"
     }
@@ -823,7 +823,7 @@
    "linking": [
     {
      "span": "here if",
-     "type": "intrusion",
+     "type": "linking",
      "ipa": "/hɪr‿ɪf‿aɪ‿wɜːr/",
      "noteJa": "here の語尾の /r/ が if につながり、「ヒア イフ」ではなく「ヒアリフ」のように聞こえます。"
     },
@@ -1381,9 +1381,9 @@
     },
     {
      "span": "vest the",
-     "type": "assimilation",
-     "ipa": "/vɛs‿ðə/",
-     "noteJa": "vest の語尾の /t/ が次の the の /ð/ に引きずられて /s/ に近づき、「ベスト ザ」ではなく「ベッスザ」のように聞こえます。"
+     "type": "elision",
+     "ipa": "/ves‿ðə/",
+     "noteJa": "vest の語尾の /t/ が次の the の /ð/ の前で抜けて、「ベスト ザ」ではなく「ベスザ」のように聞こえます。"
     }
    ]
   },
@@ -1516,9 +1516,9 @@
      "noteJa": "hour の語尾の /r/ が弱った and (/ən/) につながり、「アワー アンド」ではなく「アワランド」のように聞こえます。"
     },
     {
-     "span": "see how it goes.",
+     "span": "see how it",
      "type": "intrusion",
-     "ipa": "/siː‿haʊ‿ɪt/",
+     "ipa": "/siː‿haʊ‿w‿ɪt/",
      "noteJa": "how の語尾の /aʊ/ に /w/ が挟まって it につながり、「ハウ イット」ではなく「ハウウィット」のように聞こえます。"
     }
    ]

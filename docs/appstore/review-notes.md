@@ -54,6 +54,6 @@ New in versions 1.36-1.48: 52 additional pre-generated AI lessons (total 105) ex
 
 New in version 1.48: four additional pre-generated AI lessons (total 105) expand practice for palatalization and flapping on iPhone and Apple Watch. The Japanese description and promotional text were updated to match (105 lessons, 1,927 annotations). No changes to permissions, billing, or analytics.
 
-New in version 1.49: four additional pre-generated AI lessons (total 109) expand practice for weak forms and intrusion on iPhone and Apple Watch. The Japanese description and promotional text were updated to match (109 lessons, 2,009 annotations). No changes to permissions, billing, or analytics.
+New in version 1.49: four additional pre-generated AI lessons (total 109) expand practice for weak forms and intrusion on iPhone and Apple Watch. The Japanese description and promotional text were updated to match (109 lessons, 2,008 annotations). No changes to permissions, billing, or analytics.
 
 ---
