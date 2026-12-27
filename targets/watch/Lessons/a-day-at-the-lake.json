@@ -1,0 +1,1771 @@
+{
+ "id": "a-day-at-the-lake",
+ "title": "A Day at the Lake",
+ "titleJa": "湖で過ごした一日",
+ "type": "monologue",
+ "level": "beginner",
+ "category": "lake",
+ "audio": "audio.m4a",
+ "durationSec": 82.779,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-27T23:40:10Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 6.797,
+   "text": "Last Sunday, my friends and I went to a lake near my town. We got up early and took a bus for an hour.",
+   "translationJa": "先週の日曜日、友達と近くの町の湖へ行きました。早く起きて、1 時間バスに乗りました。",
+   "chunks": [
+    {
+     "text": "Last Sunday, my friends and I",
+     "startSec": 0.0,
+     "endSec": 1.78
+    },
+    {
+     "text": "went to a lake near my town.",
+     "startSec": 1.78,
+     "endSec": 3.3
+    },
+    {
+     "text": "We got up early",
+     "startSec": 4.1,
+     "endSec": 4.86
+    },
+    {
+     "text": "and took a bus for an hour.",
+     "startSec": 4.86,
+     "endSec": 6.26
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.18
+    },
+    {
+     "text": "Sunday,",
+     "startSec": 0.18,
+     "endSec": 0.62
+    },
+    {
+     "text": "my",
+     "startSec": 0.92,
+     "endSec": 1.06
+    },
+    {
+     "text": "friends",
+     "startSec": 1.06,
+     "endSec": 1.38
+    },
+    {
+     "text": "and",
+     "startSec": 1.38,
+     "endSec": 1.6
+    },
+    {
+     "text": "I",
+     "startSec": 1.6,
+     "endSec": 1.78
+    },
+    {
+     "text": "went",
+     "startSec": 1.78,
+     "endSec": 2.0
+    },
+    {
+     "text": "to",
+     "startSec": 2.0,
+     "endSec": 2.18
+    },
+    {
+     "text": "a",
+     "startSec": 2.18,
+     "endSec": 2.28
+    },
+    {
+     "text": "lake",
+     "startSec": 2.28,
+     "endSec": 2.48
+    },
+    {
+     "text": "near",
+     "startSec": 2.48,
+     "endSec": 2.78
+    },
+    {
+     "text": "my",
+     "startSec": 2.78,
+     "endSec": 2.94
+    },
+    {
+     "text": "town.",
+     "startSec": 2.94,
+     "endSec": 3.3
+    },
+    {
+     "text": "We",
+     "startSec": 4.1,
+     "endSec": 4.2
+    },
+    {
+     "text": "got",
+     "startSec": 4.2,
+     "endSec": 4.42
+    },
+    {
+     "text": "up",
+     "startSec": 4.42,
+     "endSec": 4.6
+    },
+    {
+     "text": "early",
+     "startSec": 4.6,
+     "endSec": 4.86
+    },
+    {
+     "text": "and",
+     "startSec": 4.86,
+     "endSec": 5.16
+    },
+    {
+     "text": "took",
+     "startSec": 5.16,
+     "endSec": 5.32
+    },
+    {
+     "text": "a",
+     "startSec": 5.32,
+     "endSec": 5.46
+    },
+    {
+     "text": "bus",
+     "startSec": 5.46,
+     "endSec": 5.66
+    },
+    {
+     "text": "for",
+     "startSec": 5.66,
+     "endSec": 5.92
+    },
+    {
+     "text": "an",
+     "startSec": 5.92,
+     "endSec": 6.02
+    },
+    {
+     "text": "hour.",
+     "startSec": 6.02,
+     "endSec": 6.26
+    }
+   ],
+   "linking": [
+    {
+     "span": "friends and I",
+     "type": "weak-form",
+     "ipa": "/frɛndz‿ən‿aɪ/",
+     "noteJa": "and は /ænd/ ではなく /ən/ に弱り、「フレンズ アンド アイ」ではなく「フレンズァナイ」のように聞こえます。"
+    },
+    {
+     "span": "got up early",
+     "type": "flapping",
+     "ipa": "/ɡɑː‿ɾ‿ʌp‿ˈɜːrli/",
+     "noteJa": "got up の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、「ガット アップ」ではなく「ガラップ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 7.297,
+   "endSec": 13.421,
+   "text": "The lake was blue and still. We could see the other side of the water and a small boat far away.",
+   "translationJa": "湖は青くて静かでした。水の向こう側と、遠くの小さなボートが見えました。",
+   "chunks": [
+    {
+     "text": "The lake was blue and still.",
+     "startSec": 7.297,
+     "endSec": 8.777
+    },
+    {
+     "text": "We could see the other side of the water",
+     "startSec": 9.237,
+     "endSec": 10.977
+    },
+    {
+     "text": "and a small boat far away.",
+     "startSec": 10.977,
+     "endSec": 12.557
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 7.297,
+     "endSec": 7.397
+    },
+    {
+     "text": "lake",
+     "startSec": 7.397,
+     "endSec": 7.597
+    },
+    {
+     "text": "was",
+     "startSec": 7.597,
+     "endSec": 7.857
+    },
+    {
+     "text": "blue",
+     "startSec": 7.857,
+     "endSec": 8.197
+    },
+    {
+     "text": "and",
+     "startSec": 8.197,
+     "endSec": 8.437
+    },
+    {
+     "text": "still.",
+     "startSec": 8.437,
+     "endSec": 8.777
+    },
+    {
+     "text": "We",
+     "startSec": 9.237,
+     "endSec": 9.377
+    },
+    {
+     "text": "could",
+     "startSec": 9.377,
+     "endSec": 9.577
+    },
+    {
+     "text": "see",
+     "startSec": 9.577,
+     "endSec": 9.777
+    },
+    {
+     "text": "the",
+     "startSec": 9.777,
+     "endSec": 9.957
+    },
+    {
+     "text": "other",
+     "startSec": 9.957,
+     "endSec": 10.137
+    },
+    {
+     "text": "side",
+     "startSec": 10.137,
+     "endSec": 10.457
+    },
+    {
+     "text": "of",
+     "startSec": 10.457,
+     "endSec": 10.577
+    },
+    {
+     "text": "the",
+     "startSec": 10.577,
+     "endSec": 10.657
+    },
+    {
+     "text": "water",
+     "startSec": 10.657,
+     "endSec": 10.977
+    },
+    {
+     "text": "and",
+     "startSec": 10.977,
+     "endSec": 11.257
+    },
+    {
+     "text": "a",
+     "startSec": 11.257,
+     "endSec": 11.377
+    },
+    {
+     "text": "small",
+     "startSec": 11.377,
+     "endSec": 11.637
+    },
+    {
+     "text": "boat",
+     "startSec": 11.637,
+     "endSec": 11.897
+    },
+    {
+     "text": "far",
+     "startSec": 11.897,
+     "endSec": 12.257
+    },
+    {
+     "text": "away.",
+     "startSec": 12.257,
+     "endSec": 12.557
+    }
+   ],
+   "linking": [
+    {
+     "span": "blue and still.",
+     "type": "intrusion",
+     "ipa": "/bluː‿w‿ən‿stɪl/",
+     "noteJa": "blue の母音 /uː/ の後ろに /w/ が挟まって and につながり、「ブルー アンド スティル」ではなく「ブルーワンドスティル」のように聞こえます。"
+    },
+    {
+     "span": "far away.",
+     "type": "linking",
+     "ipa": "/fɑːr‿əˈweɪ/",
+     "noteJa": "far の語尾の /r/ が次の away の母音とつながって、「ファー アウェイ」ではなく「ファーラウェイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 13.921,
+   "endSec": 20.622,
+   "text": "We spread a big blanket under a tree and put our bags down. Then we went to see the water up close.",
+   "translationJa": "木の下に大きな毛布を広げて、かばんを置きました。それから水を間近に見に行きました。",
+   "chunks": [
+    {
+     "text": "We spread a big blanket under a tree",
+     "startSec": 13.921,
+     "endSec": 15.921
+    },
+    {
+     "text": "and put our bags down.",
+     "startSec": 15.921,
+     "endSec": 17.281
+    },
+    {
+     "text": "Then we went to see the water up close.",
+     "startSec": 18.141,
+     "endSec": 19.981
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 13.921,
+     "endSec": 14.021
+    },
+    {
+     "text": "spread",
+     "startSec": 14.021,
+     "endSec": 14.301
+    },
+    {
+     "text": "a",
+     "startSec": 14.301,
+     "endSec": 14.501
+    },
+    {
+     "text": "big",
+     "startSec": 14.501,
+     "endSec": 14.721
+    },
+    {
+     "text": "blanket",
+     "startSec": 14.721,
+     "endSec": 15.081
+    },
+    {
+     "text": "under",
+     "startSec": 15.081,
+     "endSec": 15.461
+    },
+    {
+     "text": "a",
+     "startSec": 15.461,
+     "endSec": 15.661
+    },
+    {
+     "text": "tree",
+     "startSec": 15.661,
+     "endSec": 15.921
+    },
+    {
+     "text": "and",
+     "startSec": 15.921,
+     "endSec": 16.221
+    },
+    {
+     "text": "put",
+     "startSec": 16.221,
+     "endSec": 16.421
+    },
+    {
+     "text": "our",
+     "startSec": 16.421,
+     "endSec": 16.581
+    },
+    {
+     "text": "bags",
+     "startSec": 16.581,
+     "endSec": 16.761
+    },
+    {
+     "text": "down.",
+     "startSec": 16.761,
+     "endSec": 17.281
+    },
+    {
+     "text": "Then",
+     "startSec": 18.141,
+     "endSec": 18.321
+    },
+    {
+     "text": "we",
+     "startSec": 18.321,
+     "endSec": 18.501
+    },
+    {
+     "text": "went",
+     "startSec": 18.501,
+     "endSec": 18.681
+    },
+    {
+     "text": "to",
+     "startSec": 18.681,
+     "endSec": 18.821
+    },
+    {
+     "text": "see",
+     "startSec": 18.821,
+     "endSec": 19.001
+    },
+    {
+     "text": "the",
+     "startSec": 19.001,
+     "endSec": 19.161
+    },
+    {
+     "text": "water",
+     "startSec": 19.161,
+     "endSec": 19.421
+    },
+    {
+     "text": "up",
+     "startSec": 19.421,
+     "endSec": 19.641
+    },
+    {
+     "text": "close.",
+     "startSec": 19.641,
+     "endSec": 19.981
+    }
+   ],
+   "linking": [
+    {
+     "span": "put our",
+     "type": "intrusion",
+     "ipa": "/pʊt‿w‿aʊər/",
+     "noteJa": "put の母音 /ʊ/ の後ろに /w/ が挟まって our につながり、「プット アワー」ではなく「プッワワー」のように聞こえます。"
+    },
+    {
+     "span": "water up",
+     "type": "intrusion",
+     "ipa": "/ˈwɔːtər‿w‿ʌp/",
+     "noteJa": "water の /ə/ の後ろに /r/、さらに up の前に /w/ が聞こえてつながるため、「ウォーター アップ」ではなく「ウォータワップ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 21.122,
+   "endSec": 27.248,
+   "text": "My friend Yuki threw a stone into the lake. It went far, so we all tried to do it too.",
+   "translationJa": "友達のユキが湖に石を投げました。遠くまで飛んだので、みんなでも真似をしました。",
+   "chunks": [
+    {
+     "text": "My friend Yuki threw a stone into the lake.",
+     "startSec": 21.122,
+     "endSec": 23.402
+    },
+    {
+     "text": "It went far,",
+     "startSec": 23.862,
+     "endSec": 24.562
+    },
+    {
+     "text": "so we all tried to do it too.",
+     "startSec": 24.922,
+     "endSec": 26.382
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 21.122,
+     "endSec": 21.242
+    },
+    {
+     "text": "friend",
+     "startSec": 21.242,
+     "endSec": 21.562
+    },
+    {
+     "text": "Yuki",
+     "startSec": 21.562,
+     "endSec": 21.962
+    },
+    {
+     "text": "threw",
+     "startSec": 21.962,
+     "endSec": 22.302
+    },
+    {
+     "text": "a",
+     "startSec": 22.302,
+     "endSec": 22.442
+    },
+    {
+     "text": "stone",
+     "startSec": 22.442,
+     "endSec": 22.702
+    },
+    {
+     "text": "into",
+     "startSec": 22.702,
+     "endSec": 22.982
+    },
+    {
+     "text": "the",
+     "startSec": 22.982,
+     "endSec": 23.182
+    },
+    {
+     "text": "lake.",
+     "startSec": 23.182,
+     "endSec": 23.402
+    },
+    {
+     "text": "It",
+     "startSec": 23.862,
+     "endSec": 24.022
+    },
+    {
+     "text": "went",
+     "startSec": 24.022,
+     "endSec": 24.182
+    },
+    {
+     "text": "far,",
+     "startSec": 24.182,
+     "endSec": 24.562
+    },
+    {
+     "text": "so",
+     "startSec": 24.922,
+     "endSec": 25.062
+    },
+    {
+     "text": "we",
+     "startSec": 25.062,
+     "endSec": 25.182
+    },
+    {
+     "text": "all",
+     "startSec": 25.182,
+     "endSec": 25.342
+    },
+    {
+     "text": "tried",
+     "startSec": 25.342,
+     "endSec": 25.702
+    },
+    {
+     "text": "to",
+     "startSec": 25.702,
+     "endSec": 25.862
+    },
+    {
+     "text": "do",
+     "startSec": 25.862,
+     "endSec": 26.002
+    },
+    {
+     "text": "it",
+     "startSec": 26.002,
+     "endSec": 26.142
+    },
+    {
+     "text": "too.",
+     "startSec": 26.142,
+     "endSec": 26.382
+    }
+   ],
+   "linking": [
+    {
+     "span": "threw a",
+     "type": "intrusion",
+     "ipa": "/θruː‿w‿ə/",
+     "noteJa": "threw の母音 /uː/ の後ろに /w/ が挟まって a につながり、「スルー ア」ではなく「スールワ」のように聞こえます。"
+    },
+    {
+     "span": "to do it too.",
+     "type": "intrusion",
+     "ipa": "/duː‿w‿ɪt/",
+     "noteJa": "do の母音 /uː/ の後ろに /w/ が挟まって it につながり、「ドゥー イット」ではなく「ドゥーウィット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 27.748,
+   "endSec": 34.051,
+   "text": "My stone only went a few meters, and everyone laughed. It was so easy for them, but not for me.",
+   "translationJa": "私の石は数メートルしか飛ばず、みんなが笑いました。彼らには簡単そうでしたが、私にはそうでもありませんでした。",
+   "chunks": [
+    {
+     "text": "My stone only went a few meters,",
+     "startSec": 27.748,
+     "endSec": 29.528
+    },
+    {
+     "text": "and everyone laughed.",
+     "startSec": 29.528,
+     "endSec": 30.728
+    },
+    {
+     "text": "It was so easy for them,",
+     "startSec": 31.308,
+     "endSec": 32.568
+    },
+    {
+     "text": "but not for me.",
+     "startSec": 32.808,
+     "endSec": 33.548
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 27.748,
+     "endSec": 27.888
+    },
+    {
+     "text": "stone",
+     "startSec": 27.888,
+     "endSec": 28.188
+    },
+    {
+     "text": "only",
+     "startSec": 28.188,
+     "endSec": 28.508
+    },
+    {
+     "text": "went",
+     "startSec": 28.508,
+     "endSec": 28.848
+    },
+    {
+     "text": "a",
+     "startSec": 28.848,
+     "endSec": 28.968
+    },
+    {
+     "text": "few",
+     "startSec": 28.968,
+     "endSec": 29.148
+    },
+    {
+     "text": "meters,",
+     "startSec": 29.148,
+     "endSec": 29.528
+    },
+    {
+     "text": "and",
+     "startSec": 29.528,
+     "endSec": 29.928
+    },
+    {
+     "text": "everyone",
+     "startSec": 29.928,
+     "endSec": 30.268
+    },
+    {
+     "text": "laughed.",
+     "startSec": 30.268,
+     "endSec": 30.728
+    },
+    {
+     "text": "It",
+     "startSec": 31.308,
+     "endSec": 31.408
+    },
+    {
+     "text": "was",
+     "startSec": 31.408,
+     "endSec": 31.548
+    },
+    {
+     "text": "so",
+     "startSec": 31.548,
+     "endSec": 31.808
+    },
+    {
+     "text": "easy",
+     "startSec": 31.808,
+     "endSec": 32.108
+    },
+    {
+     "text": "for",
+     "startSec": 32.108,
+     "endSec": 32.348
+    },
+    {
+     "text": "them,",
+     "startSec": 32.348,
+     "endSec": 32.568
+    },
+    {
+     "text": "but",
+     "startSec": 32.808,
+     "endSec": 32.928
+    },
+    {
+     "text": "not",
+     "startSec": 32.928,
+     "endSec": 33.108
+    },
+    {
+     "text": "for",
+     "startSec": 33.108,
+     "endSec": 33.348
+    },
+    {
+     "text": "me.",
+     "startSec": 33.348,
+     "endSec": 33.548
+    }
+   ],
+   "linking": [
+    {
+     "span": "went a few",
+     "type": "flapping",
+     "ipa": "/wɛn‿ɾə‿fjuː/",
+     "noteJa": "went の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、「ウェント ア フュー」ではなく「ウェンラフュー」のように聞こえます。"
+    },
+    {
+     "span": "so easy",
+     "type": "intrusion",
+     "ipa": "/soʊ‿w‿ˈiːzi/",
+     "noteJa": "so の母音 /oʊ/ の後ろに /w/ が挟まって easy につながり、「ソー イージー」ではなく「ソウワィージー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 34.551,
+   "endSec": 39.705,
+   "text": "At noon, we ate the sandwiches that Yuki made. They had egg and tomato in them.",
+   "translationJa": "正午に、ユキが作ったサンドイッチを食べました。卵とトマトが入っていました。",
+   "chunks": [
+    {
+     "text": "At noon, we ate the sandwiches",
+     "startSec": 34.551,
+     "endSec": 36.091
+    },
+    {
+     "text": "that Yuki made.",
+     "startSec": 36.091,
+     "endSec": 37.131
+    },
+    {
+     "text": "They had egg and tomato in them.",
+     "startSec": 37.591,
+     "endSec": 39.231
+    }
+   ],
+   "words": [
+    {
+     "text": "At",
+     "startSec": 34.551,
+     "endSec": 34.671
+    },
+    {
+     "text": "noon,",
+     "startSec": 34.671,
+     "endSec": 34.931
+    },
+    {
+     "text": "we",
+     "startSec": 35.251,
+     "endSec": 35.351
+    },
+    {
+     "text": "ate",
+     "startSec": 35.351,
+     "endSec": 35.551
+    },
+    {
+     "text": "the",
+     "startSec": 35.551,
+     "endSec": 35.691
+    },
+    {
+     "text": "sandwiches",
+     "startSec": 35.691,
+     "endSec": 36.091
+    },
+    {
+     "text": "that",
+     "startSec": 36.091,
+     "endSec": 36.471
+    },
+    {
+     "text": "Yuki",
+     "startSec": 36.471,
+     "endSec": 36.751
+    },
+    {
+     "text": "made.",
+     "startSec": 36.751,
+     "endSec": 37.131
+    },
+    {
+     "text": "They",
+     "startSec": 37.591,
+     "endSec": 37.731
+    },
+    {
+     "text": "had",
+     "startSec": 37.731,
+     "endSec": 37.911
+    },
+    {
+     "text": "egg",
+     "startSec": 37.911,
+     "endSec": 38.191
+    },
+    {
+     "text": "and",
+     "startSec": 38.191,
+     "endSec": 38.351
+    },
+    {
+     "text": "tomato",
+     "startSec": 38.351,
+     "endSec": 38.531
+    },
+    {
+     "text": "in",
+     "startSec": 38.531,
+     "endSec": 39.031
+    },
+    {
+     "text": "them.",
+     "startSec": 39.031,
+     "endSec": 39.231
+    }
+   ],
+   "linking": [
+    {
+     "span": "we ate",
+     "type": "weak-form",
+     "ipa": "/wɪ‿eɪt/",
+     "noteJa": "we は /wiː/ ではなく /wɪ/ に弱り、「ウィー エイト」ではなく「ウィエイト」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 40.205,
+   "endSec": 47.859,
+   "text": "After lunch, Yuki said, \"The idea of a swim sounds great.\" None of us had a towel, but we went in anyway.",
+   "translationJa": "昼食のあと、ユキは「泳ぐのはいい考えだね」と言いました。タオルは誰も持っていませんでしたが、とにかく入りました。",
+   "chunks": [
+    {
+     "text": "After lunch, Yuki said,",
+     "startSec": 40.205,
+     "endSec": 41.605
+    },
+    {
+     "text": "\"The idea of a swim sounds great.\"",
+     "startSec": 41.885,
+     "endSec": 43.765
+    },
+    {
+     "text": "None of us had a towel,",
+     "startSec": 44.485,
+     "endSec": 45.645
+    },
+    {
+     "text": "but we went in anyway.",
+     "startSec": 46.005,
+     "endSec": 46.905
+    }
+   ],
+   "words": [
+    {
+     "text": "After",
+     "startSec": 40.205,
+     "endSec": 40.445
+    },
+    {
+     "text": "lunch,",
+     "startSec": 40.445,
+     "endSec": 40.785
+    },
+    {
+     "text": "Yuki",
+     "startSec": 41.065,
+     "endSec": 41.185
+    },
+    {
+     "text": "said,",
+     "startSec": 41.185,
+     "endSec": 41.605
+    },
+    {
+     "text": "\"The",
+     "startSec": 41.885,
+     "endSec": 41.965
+    },
+    {
+     "text": "idea",
+     "startSec": 41.965,
+     "endSec": 42.185
+    },
+    {
+     "text": "of",
+     "startSec": 42.185,
+     "endSec": 42.525
+    },
+    {
+     "text": "a",
+     "startSec": 42.525,
+     "endSec": 42.605
+    },
+    {
+     "text": "swim",
+     "startSec": 42.605,
+     "endSec": 42.865
+    },
+    {
+     "text": "sounds",
+     "startSec": 42.865,
+     "endSec": 43.325
+    },
+    {
+     "text": "great.\"",
+     "startSec": 43.325,
+     "endSec": 43.765
+    },
+    {
+     "text": "None",
+     "startSec": 44.485,
+     "endSec": 44.745
+    },
+    {
+     "text": "of",
+     "startSec": 44.745,
+     "endSec": 44.945
+    },
+    {
+     "text": "us",
+     "startSec": 44.945,
+     "endSec": 45.105
+    },
+    {
+     "text": "had",
+     "startSec": 45.105,
+     "endSec": 45.245
+    },
+    {
+     "text": "a",
+     "startSec": 45.245,
+     "endSec": 45.385
+    },
+    {
+     "text": "towel,",
+     "startSec": 45.385,
+     "endSec": 45.645
+    },
+    {
+     "text": "but",
+     "startSec": 46.005,
+     "endSec": 46.105
+    },
+    {
+     "text": "we",
+     "startSec": 46.105,
+     "endSec": 46.225
+    },
+    {
+     "text": "went",
+     "startSec": 46.225,
+     "endSec": 46.445
+    },
+    {
+     "text": "in",
+     "startSec": 46.445,
+     "endSec": 46.585
+    },
+    {
+     "text": "anyway.",
+     "startSec": 46.585,
+     "endSec": 46.905
+    }
+   ],
+   "linking": [
+    {
+     "span": "\"The idea of a swim",
+     "type": "intrusion",
+     "ipa": "/ði‿aɪˈdiːər‿əv‿ə‿swɪm/",
+     "noteJa": "The の母音 /i/ の後ろに /j/、idea の /ə/ の後ろに /r/ が挟まって of までつながり、「ジ アイディア オブ ア スイム」ではなく「ジィアイディアラヴァスイム」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 48.359,
+   "endSec": 54.823,
+   "text": "The water was cold at first, but my body got used to it in a few minutes. It felt really good.",
+   "translationJa": "水は最初は冷たかったですが、数分で体が慣れました。とても気持ちよかったです。",
+   "chunks": [
+    {
+     "text": "The water was cold at first,",
+     "startSec": 48.359,
+     "endSec": 49.819
+    },
+    {
+     "text": "but my body got used to it",
+     "startSec": 50.239,
+     "endSec": 51.599
+    },
+    {
+     "text": "in a few minutes.",
+     "startSec": 51.599,
+     "endSec": 52.379
+    },
+    {
+     "text": "It felt really good.",
+     "startSec": 53.259,
+     "endSec": 54.459
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 48.359,
+     "endSec": 48.439
+    },
+    {
+     "text": "water",
+     "startSec": 48.439,
+     "endSec": 48.699
+    },
+    {
+     "text": "was",
+     "startSec": 48.699,
+     "endSec": 48.999
+    },
+    {
+     "text": "cold",
+     "startSec": 48.999,
+     "endSec": 49.259
+    },
+    {
+     "text": "at",
+     "startSec": 49.259,
+     "endSec": 49.519
+    },
+    {
+     "text": "first,",
+     "startSec": 49.519,
+     "endSec": 49.819
+    },
+    {
+     "text": "but",
+     "startSec": 50.239,
+     "endSec": 50.339
+    },
+    {
+     "text": "my",
+     "startSec": 50.339,
+     "endSec": 50.479
+    },
+    {
+     "text": "body",
+     "startSec": 50.479,
+     "endSec": 50.859
+    },
+    {
+     "text": "got",
+     "startSec": 50.859,
+     "endSec": 51.059
+    },
+    {
+     "text": "used",
+     "startSec": 51.059,
+     "endSec": 51.379
+    },
+    {
+     "text": "to",
+     "startSec": 51.379,
+     "endSec": 51.379
+    },
+    {
+     "text": "it",
+     "startSec": 51.379,
+     "endSec": 51.599
+    },
+    {
+     "text": "in",
+     "startSec": 51.599,
+     "endSec": 51.779
+    },
+    {
+     "text": "a",
+     "startSec": 51.779,
+     "endSec": 51.879
+    },
+    {
+     "text": "few",
+     "startSec": 51.879,
+     "endSec": 52.039
+    },
+    {
+     "text": "minutes.",
+     "startSec": 52.039,
+     "endSec": 52.379
+    },
+    {
+     "text": "It",
+     "startSec": 53.259,
+     "endSec": 53.439
+    },
+    {
+     "text": "felt",
+     "startSec": 53.439,
+     "endSec": 53.659
+    },
+    {
+     "text": "really",
+     "startSec": 53.659,
+     "endSec": 54.059
+    },
+    {
+     "text": "good.",
+     "startSec": 54.059,
+     "endSec": 54.459
+    }
+   ],
+   "linking": [
+    {
+     "span": "got used to it",
+     "type": "intrusion",
+     "ipa": "/ɡɑːt‿juːzd‿tə‿w‿ɪt/",
+     "noteJa": "to の母音 /uː/ の後ろに /w/ が挟まって it につながり、「トゥー イット」ではなく「トゥーウィット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 55.323,
+   "endSec": 60.858,
+   "text": "On the way back, we saw a family of ducks. They went out of the water and stood in the sun.",
+   "translationJa": "帰り道、アヒルの家族を見ました。アヒルたちは水から出て、日向に立っていました。",
+   "chunks": [
+    {
+     "text": "On the way back, we saw a family of ducks.",
+     "startSec": 55.323,
+     "endSec": 57.583
+    },
+    {
+     "text": "They went out of the water",
+     "startSec": 58.223,
+     "endSec": 59.243
+    },
+    {
+     "text": "and stood in the sun.",
+     "startSec": 59.243,
+     "endSec": 60.323
+    }
+   ],
+   "words": [
+    {
+     "text": "On",
+     "startSec": 55.323,
+     "endSec": 55.443
+    },
+    {
+     "text": "the",
+     "startSec": 55.443,
+     "endSec": 55.563
+    },
+    {
+     "text": "way",
+     "startSec": 55.563,
+     "endSec": 55.743
+    },
+    {
+     "text": "back,",
+     "startSec": 55.743,
+     "endSec": 56.123
+    },
+    {
+     "text": "we",
+     "startSec": 56.323,
+     "endSec": 56.443
+    },
+    {
+     "text": "saw",
+     "startSec": 56.443,
+     "endSec": 56.663
+    },
+    {
+     "text": "a",
+     "startSec": 56.663,
+     "endSec": 56.803
+    },
+    {
+     "text": "family",
+     "startSec": 56.803,
+     "endSec": 57.123
+    },
+    {
+     "text": "of",
+     "startSec": 57.123,
+     "endSec": 57.343
+    },
+    {
+     "text": "ducks.",
+     "startSec": 57.343,
+     "endSec": 57.583
+    },
+    {
+     "text": "They",
+     "startSec": 58.223,
+     "endSec": 58.363
+    },
+    {
+     "text": "went",
+     "startSec": 58.363,
+     "endSec": 58.543
+    },
+    {
+     "text": "out",
+     "startSec": 58.543,
+     "endSec": 58.763
+    },
+    {
+     "text": "of",
+     "startSec": 58.763,
+     "endSec": 58.883
+    },
+    {
+     "text": "the",
+     "startSec": 58.883,
+     "endSec": 58.983
+    },
+    {
+     "text": "water",
+     "startSec": 58.983,
+     "endSec": 59.243
+    },
+    {
+     "text": "and",
+     "startSec": 59.243,
+     "endSec": 59.543
+    },
+    {
+     "text": "stood",
+     "startSec": 59.543,
+     "endSec": 59.783
+    },
+    {
+     "text": "in",
+     "startSec": 59.783,
+     "endSec": 59.983
+    },
+    {
+     "text": "the",
+     "startSec": 59.983,
+     "endSec": 60.083
+    },
+    {
+     "text": "sun.",
+     "startSec": 60.083,
+     "endSec": 60.323
+    }
+   ],
+   "linking": [
+    {
+     "span": "we saw a family",
+     "type": "intrusion",
+     "ipa": "/wi‿sɔː‿r‿ə‿ˈfæməli/",
+     "noteJa": "saw の母音の後ろに /r/ が挟まって a につながり、「ソー ア ファミリー」ではなく「ソーラファミリー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 61.358,
+   "endSec": 67.831,
+   "text": "The baby ducks followed their mother in a line. We said, \"How cute!\" and took many photos of them.",
+   "translationJa": "子アヒルたちは一列になって母アヒルの後をついていきました。私たちは「かわいい!」と言って、たくさん写真を撮りました。",
+   "chunks": [
+    {
+     "text": "The baby ducks followed their mother in a line.",
+     "startSec": 61.358,
+     "endSec": 63.658
+    },
+    {
+     "text": "We said, \"How cute!\"",
+     "startSec": 64.138,
+     "endSec": 65.338
+    },
+    {
+     "text": "and took many photos of them.",
+     "startSec": 65.338,
+     "endSec": 67.018
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 61.358,
+     "endSec": 61.438
+    },
+    {
+     "text": "baby",
+     "startSec": 61.438,
+     "endSec": 61.738
+    },
+    {
+     "text": "ducks",
+     "startSec": 61.738,
+     "endSec": 62.058
+    },
+    {
+     "text": "followed",
+     "startSec": 62.058,
+     "endSec": 62.478
+    },
+    {
+     "text": "their",
+     "startSec": 62.478,
+     "endSec": 62.798
+    },
+    {
+     "text": "mother",
+     "startSec": 62.798,
+     "endSec": 63.058
+    },
+    {
+     "text": "in",
+     "startSec": 63.058,
+     "endSec": 63.298
+    },
+    {
+     "text": "a",
+     "startSec": 63.298,
+     "endSec": 63.398
+    },
+    {
+     "text": "line.",
+     "startSec": 63.398,
+     "endSec": 63.658
+    },
+    {
+     "text": "We",
+     "startSec": 64.138,
+     "endSec": 64.238
+    },
+    {
+     "text": "said,",
+     "startSec": 64.238,
+     "endSec": 64.558
+    },
+    {
+     "text": "\"How",
+     "startSec": 64.558,
+     "endSec": 64.918
+    },
+    {
+     "text": "cute!\"",
+     "startSec": 64.918,
+     "endSec": 65.338
+    },
+    {
+     "text": "and",
+     "startSec": 65.338,
+     "endSec": 65.758
+    },
+    {
+     "text": "took",
+     "startSec": 65.758,
+     "endSec": 65.938
+    },
+    {
+     "text": "many",
+     "startSec": 65.938,
+     "endSec": 66.218
+    },
+    {
+     "text": "photos",
+     "startSec": 66.218,
+     "endSec": 66.578
+    },
+    {
+     "text": "of",
+     "startSec": 66.578,
+     "endSec": 66.838
+    },
+    {
+     "text": "them.",
+     "startSec": 66.838,
+     "endSec": 67.018
+    }
+   ],
+   "linking": [
+    {
+     "span": "their mother in a line.",
+     "type": "intrusion",
+     "ipa": "/ðɛr‿ˈmʌðər‿ɪn‿ə‿laɪn/",
+     "noteJa": "mother の語尾の /r/ が次の in の母音とつながって、「マザー イン」ではなく「マザリン」のように聞こえます。"
+    },
+    {
+     "span": "photos of them.",
+     "type": "weak-form",
+     "ipa": "/ˈfoʊtoʊz‿əv‿ðəm/",
+     "noteJa": "of は /ɑːv/ ではなく /əv/ に弱り、「フォトーズ オブ ザム」ではなく「フォトウズァヴザム」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 68.331,
+   "endSec": 75.657,
+   "text": "The sky turned orange around six, so we packed up and went to the bus stop. I was tired, but very happy.",
+   "translationJa": "6 時ごろに空がオレンジ色になったので、荷物をまとめてバス停へ行きました。疲れていましたが、とても幸せでした。",
+   "chunks": [
+    {
+     "text": "The sky turned orange around six,",
+     "startSec": 68.331,
+     "endSec": 70.131
+    },
+    {
+     "text": "so we packed up",
+     "startSec": 70.531,
+     "endSec": 71.311
+    },
+    {
+     "text": "and went to the bus stop.",
+     "startSec": 71.311,
+     "endSec": 72.511
+    },
+    {
+     "text": "I was tired, but very happy.",
+     "startSec": 73.191,
+     "endSec": 75.111
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 68.331,
+     "endSec": 68.411
+    },
+    {
+     "text": "sky",
+     "startSec": 68.411,
+     "endSec": 68.671
+    },
+    {
+     "text": "turned",
+     "startSec": 68.671,
+     "endSec": 68.951
+    },
+    {
+     "text": "orange",
+     "startSec": 68.951,
+     "endSec": 69.311
+    },
+    {
+     "text": "around",
+     "startSec": 69.311,
+     "endSec": 69.631
+    },
+    {
+     "text": "six,",
+     "startSec": 69.631,
+     "endSec": 70.131
+    },
+    {
+     "text": "so",
+     "startSec": 70.531,
+     "endSec": 70.691
+    },
+    {
+     "text": "we",
+     "startSec": 70.691,
+     "endSec": 70.831
+    },
+    {
+     "text": "packed",
+     "startSec": 70.831,
+     "endSec": 70.991
+    },
+    {
+     "text": "up",
+     "startSec": 70.991,
+     "endSec": 71.311
+    },
+    {
+     "text": "and",
+     "startSec": 71.311,
+     "endSec": 71.571
+    },
+    {
+     "text": "went",
+     "startSec": 71.571,
+     "endSec": 71.751
+    },
+    {
+     "text": "to",
+     "startSec": 71.751,
+     "endSec": 71.911
+    },
+    {
+     "text": "the",
+     "startSec": 71.911,
+     "endSec": 71.991
+    },
+    {
+     "text": "bus",
+     "startSec": 71.991,
+     "endSec": 72.151
+    },
+    {
+     "text": "stop.",
+     "startSec": 72.151,
+     "endSec": 72.511
+    },
+    {
+     "text": "I",
+     "startSec": 73.191,
+     "endSec": 73.471
+    },
+    {
+     "text": "was",
+     "startSec": 73.471,
+     "endSec": 73.631
+    },
+    {
+     "text": "tired,",
+     "startSec": 73.631,
+     "endSec": 73.991
+    },
+    {
+     "text": "but",
+     "startSec": 73.991,
+     "endSec": 74.451
+    },
+    {
+     "text": "very",
+     "startSec": 74.451,
+     "endSec": 74.651
+    },
+    {
+     "text": "happy.",
+     "startSec": 74.651,
+     "endSec": 75.111
+    }
+   ],
+   "linking": [
+    {
+     "span": "orange around",
+     "type": "linking",
+     "ipa": "/ˈɔːrɪndʒ‿əˈraʊnd/",
+     "noteJa": "orange の /dʒ/ が次の around の /ə/ につながって、「オレンジ アラウンド」ではなく「オレンジァラウンド」のように一息で聞こえます。"
+    },
+    {
+     "span": "packed up and",
+     "type": "weak-form",
+     "ipa": "/pæk‿t‿ʌp‿ən/",
+     "noteJa": "and は /ən/ に弱り、「パックト アップ アンド」ではなく「パックタッパン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 76.157,
+   "endSec": 82.779,
+   "text": "On the bus, we all said the same thing: \"We have to do it again.\" I hope we can go back next month.",
+   "translationJa": "バスの中で、みんな同じことを言いました。「またやろう」。来月また行けるといいなと思います。",
+   "chunks": [
+    {
+     "text": "On the bus, we all said the same thing:",
+     "startSec": 76.157,
+     "endSec": 78.217
+    },
+    {
+     "text": "\"We have to do it again.\"",
+     "startSec": 78.697,
+     "endSec": 79.677
+    },
+    {
+     "text": "I hope we can go back next month.",
+     "startSec": 80.517,
+     "endSec": 82.297
+    }
+   ],
+   "words": [
+    {
+     "text": "On",
+     "startSec": 76.157,
+     "endSec": 76.277
+    },
+    {
+     "text": "the",
+     "startSec": 76.277,
+     "endSec": 76.397
+    },
+    {
+     "text": "bus,",
+     "startSec": 76.397,
+     "endSec": 76.677
+    },
+    {
+     "text": "we",
+     "startSec": 76.677,
+     "endSec": 77.077
+    },
+    {
+     "text": "all",
+     "startSec": 77.077,
+     "endSec": 77.257
+    },
+    {
+     "text": "said",
+     "startSec": 77.257,
+     "endSec": 77.517
+    },
+    {
+     "text": "the",
+     "startSec": 77.517,
+     "endSec": 77.677
+    },
+    {
+     "text": "same",
+     "startSec": 77.677,
+     "endSec": 77.917
+    },
+    {
+     "text": "thing:",
+     "startSec": 77.917,
+     "endSec": 78.217
+    },
+    {
+     "text": "\"We",
+     "startSec": 78.697,
+     "endSec": 78.837
+    },
+    {
+     "text": "have",
+     "startSec": 78.837,
+     "endSec": 79.017
+    },
+    {
+     "text": "to",
+     "startSec": 79.017,
+     "endSec": 79.157
+    },
+    {
+     "text": "do",
+     "startSec": 79.157,
+     "endSec": 79.297
+    },
+    {
+     "text": "it",
+     "startSec": 79.297,
+     "endSec": 79.417
+    },
+    {
+     "text": "again.\"",
+     "startSec": 79.417,
+     "endSec": 79.677
+    },
+    {
+     "text": "I",
+     "startSec": 80.517,
+     "endSec": 80.677
+    },
+    {
+     "text": "hope",
+     "startSec": 80.677,
+     "endSec": 80.877
+    },
+    {
+     "text": "we",
+     "startSec": 80.877,
+     "endSec": 81.097
+    },
+    {
+     "text": "can",
+     "startSec": 81.097,
+     "endSec": 81.277
+    },
+    {
+     "text": "go",
+     "startSec": 81.277,
+     "endSec": 81.437
+    },
+    {
+     "text": "back",
+     "startSec": 81.437,
+     "endSec": 81.657
+    },
+    {
+     "text": "next",
+     "startSec": 81.657,
+     "endSec": 81.957
+    },
+    {
+     "text": "month.",
+     "startSec": 81.957,
+     "endSec": 82.297
+    }
+   ],
+   "linking": [
+    {
+     "span": "do it",
+     "type": "intrusion",
+     "ipa": "/duː‿w‿ɪt/",
+     "noteJa": "do の母音 /uː/ の後ろに /w/ が挟まって it につながり、「ドゥー イット」ではなく「ドゥーウィット」のように聞こえます。"
+    },
+    {
+     "span": "we can go",
+     "type": "weak-form",
+     "ipa": "/wi‿kən‿ɡoʊ/",
+     "noteJa": "can は /kæn/ ではなく /kən/ に弱り、「ウィー キャン ゴー」ではなく「ウィカンゴー」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,258 @@
+{
+  "id": "at-the-fruit-stand",
+  "title": "At the Fruit Stand",
+  "titleJa": "八百屋の屋台で果物を選んで買う",
+  "type": "conversation",
+  "level": "beginner",
+  "category": "fruit-stand",
+  "speakerNames": {
+    "female": "Mia",
+    "male": "Ken"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "female",
+      "text": "Good morning! These apples came in this morning. Can I get you anything else?",
+      "chunks": [
+        "Good morning!",
+        "These apples came in this morning.",
+        "Can I get you anything else?"
+      ],
+      "translationJa": "おはようございます! このリンゴは今朝入荷したばかりです。他に何かいりますか?",
+      "linking": [
+        {
+          "span": "came in",
+          "type": "linking",
+          "ipa": "/keɪm‿ɪn/",
+          "noteJa": "came の語尾の /m/ が次の in の母音につながって、「ケイム イン」ではなく「ケイミン」のように一息で聞こえます。"
+        },
+        {
+          "span": "Can I",
+          "type": "weak-form",
+          "ipa": "/kən‿aɪ/",
+          "noteJa": "Can は疑問文の中で /kæn/ ではなく /kən/ に弱り、「キャン アイ」ではなく「カナイ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "male",
+      "text": "Yes, please. I need some fruit for a party. How much are the strawberries?",
+      "chunks": [
+        "Yes, please.",
+        "I need some fruit for a party.",
+        "How much are the strawberries?"
+      ],
+      "translationJa": "はい、お願いします。パーティー用に果物がいるんです。イチゴはいくらですか?",
+      "linking": [
+        {
+          "span": "fruit for a party.",
+          "type": "weak-form",
+          "ipa": "/fruːt‿fər‿ə‿ˈpɑːrti/",
+          "noteJa": "for は /fɔːr/ ではなく /fər/ に弱り、a も /ə/ にしか聞こえないため、「フォー ア パーティー」ではなく「ファラパーティー」のように聞こえます。"
+        },
+        {
+          "span": "much are",
+          "type": "linking",
+          "ipa": "/mʌtʃ‿ɑːr/",
+          "noteJa": "much の語尾の /ʃ/ が次の are の母音につながって、「マチ アー」ではなく「マチャー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "female",
+      "text": "They're three dollars a box, and the grapes are on sale today. Do you want to try one?",
+      "chunks": [
+        "They're three dollars a box,",
+        "and the grapes are on sale today.",
+        "Do you want to try one?"
+      ],
+      "translationJa": "1 箱 3 ドルで、ブドウは今日セール中ですよ。試食してみますか?",
+      "linking": [
+        {
+          "span": "and the grapes",
+          "type": "weak-form",
+          "ipa": "/ən‿ðə‿ɡreɪps/",
+          "noteJa": "and は /ænd/ ではなく /ən/ に弱り、「アンド ザ グレイプス」ではなく「アンザグレイプス」のように聞こえます。"
+        },
+        {
+          "span": "want to try",
+          "type": "weak-form",
+          "ipa": "/wɑːn‿tə‿traɪ/",
+          "noteJa": "want の /t/ が抜けて /wɑːn/ になり、to は /tuː/ ではなく /tə/ に弱るため、「ウォント トゥ トライ」ではなく「ウォンタトライ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "male",
+      "text": "Sure. Mmm, they're sweet. I'll take two boxes of grapes and a bag of oranges.",
+      "chunks": [
+        "Sure.",
+        "Mmm, they're sweet.",
+        "I'll take two boxes of grapes and a bag of oranges."
+      ],
+      "translationJa": "ぜひ。うーん、甘いですね。ブドウを 2 箱と、オレンジを 1 袋もらいます。",
+      "linking": [
+        {
+          "span": "boxes of grapes and a bag",
+          "type": "weak-form",
+          "ipa": "/ˈbɑːksɪz‿əv‿ɡreɪps‿ən‿ə‿bæɡ/",
+          "noteJa": "of は /ɑːv/ ではなく /əv/、and は /ən/、a は /ə/ に弱って、「ボクシズ オブ グレイプス アンド ア バッグ」ではなく「ボクシザヴグレイプサナバッグ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "female",
+      "text": "Good choice. The oranges are from Florida. Would you like a banana for free?",
+      "chunks": [
+        "Good choice.",
+        "The oranges are from Florida.",
+        "Would you like a banana for free?"
+      ],
+      "translationJa": "いい選びですね。オレンジはフロリダ産です。バナナを 1 本無料でいかがですか?",
+      "linking": [
+        {
+          "span": "are from Florida.",
+          "type": "weak-form",
+          "ipa": "/ər‿frəm‿ˈflɔːrɪdə/",
+          "noteJa": "are は /ɑːr/ ではなく /ər/、from は /frɑːm/ ではなく /frəm/ に弱り、「アー フロム フロリダ」ではなく「アフラムフロリダ」のように聞こえます。"
+        },
+        {
+          "span": "like a banana",
+          "type": "weak-form",
+          "ipa": "/laɪk‿ə‿bəˈnænə/",
+          "noteJa": "a は /eɪ/ ではなく /ə/ に弱り、banana の最初の音節も /bə/ に弱るため、「ライク ア バナナ」ではなく「ライカバナナ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "male",
+      "text": "Yes, thanks. My kids love them. And can I pay with a card, or is it cash only?",
+      "chunks": [
+        "Yes, thanks.",
+        "My kids love them.",
+        "And can I pay with a card, or is it cash only?"
+      ],
+      "translationJa": "はい、ありがとう。子どもが大好きなんです。カードで払えますか? それとも現金だけですか?",
+      "linking": [
+        {
+          "span": "And can I pay",
+          "type": "weak-form",
+          "ipa": "/ən‿kən‿aɪ‿peɪ/",
+          "noteJa": "And は /ən/、can は /kən/ に弱り、「アンド キャン アイ ペイ」ではなく「アンカナイペイ」のように聞こえます。"
+        },
+        {
+          "span": "with a card,",
+          "type": "weak-form",
+          "ipa": "/wɪð‿ə‿kɑːrd/",
+          "noteJa": "a は /eɪ/ ではなく /ə/ に弱り、「ウィズ ア カード」ではなく「ウィザカード」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "female",
+      "text": "We take cards, but the machine is a little slow today. You can pay over there.",
+      "chunks": [
+        "We take cards,",
+        "but the machine is a little slow today.",
+        "You can pay over there."
+      ],
+      "translationJa": "カードは使えますが、今日は機械が少し遅いんです。あちらで払えますよ。",
+      "linking": [
+        {
+          "span": "take cards,",
+          "type": "linking",
+          "ipa": "/teɪk‿kɑːrdz/",
+          "noteJa": "take の語尾の /k/ が次の cards の /k/ と重なって、「テイク カーズ」ではなく「テイッカーズ」のように聞こえます。"
+        },
+        {
+          "span": "You can pay",
+          "type": "weak-form",
+          "ipa": "/ju‿kən‿peɪ/",
+          "noteJa": "can は /kæn/ ではなく /kən/ に弱り、「ユー キャン ペイ」ではなく「ユーカンペイ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "male",
+      "text": "No problem. It was pretty busy when I walked over, so I'm not in a hurry.",
+      "chunks": [
+        "No problem.",
+        "It was pretty busy when I walked over,",
+        "so I'm not in a hurry."
+      ],
+      "translationJa": "大丈夫です。こちらに来たときはだいぶ混んでいたので、急いでいませんから。",
+      "linking": [
+        {
+          "span": "It was pretty",
+          "type": "weak-form",
+          "ipa": "/ɪt‿wəz‿ˈprɪti/",
+          "noteJa": "was は /wɑːz/ ではなく /wəz/ に弱り、「イット ワズ プリティ」ではなく「イットワズプリティ」のように聞こえます。"
+        },
+        {
+          "span": "so I'm",
+          "type": "intrusion",
+          "ipa": "/soʊ‿w‿aɪm/",
+          "noteJa": "so の母音 /oʊ/ の後ろに /w/ が挟まって I'm につながり、「ソー アイム」ではなく「ソウワイム」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "female",
+      "text": "Thanks for waiting. Here's your receipt. Do you want a bag, or did you bring one?",
+      "chunks": [
+        "Thanks for waiting.",
+        "Here's your receipt.",
+        "Do you want a bag, or did you bring one?"
+      ],
+      "translationJa": "お待たせしました。レシートです。袋はいりますか? それともお持ちですか?",
+      "linking": [
+        {
+          "span": "Thanks for waiting.",
+          "type": "weak-form",
+          "ipa": "/θæŋks‿fər‿ˈweɪtɪŋ/",
+          "noteJa": "for は /fɔːr/ ではなく /fər/ に弱り、「サンクス フォー ウェイティング」ではなく「サンクスファウェイティング」のように聞こえます。"
+        },
+        {
+          "span": "want a bag,",
+          "type": "weak-form",
+          "ipa": "/wɑːn‿ə‿bæɡ/",
+          "noteJa": "want の /t/ が抜け、a は /ə/ に弱るため、「ウォント ア バッグ」ではなく「ウォナバッグ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "male",
+      "text": "I have a big one in the car, but this is fine for now. Have a nice day!",
+      "chunks": [
+        "I have a big one in the car,",
+        "but this is fine for now.",
+        "Have a nice day!"
+      ],
+      "translationJa": "車に大きな袋があるんですが、今はこれで大丈夫です。良い一日を!",
+      "linking": [
+        {
+          "span": "fine for now.",
+          "type": "weak-form",
+          "ipa": "/faɪn‿fər‿naʊ/",
+          "noteJa": "for は /fɔːr/ ではなく /fər/ に弱り、「ファイン フォー ナウ」ではなく「ファインファナウ」のように聞こえます。"
+        },
+        {
+          "span": "Have a",
+          "type": "weak-form",
+          "ipa": "/hæv‿ə/",
+          "noteJa": "a は /eɪ/ ではなく /ə/ に弱り、「ハヴ ア」ではなく「ハヴァ」のように聞こえます。"
+        }
+      ]
+    }
+  ]
+}

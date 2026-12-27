@@ -1,0 +1,118 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "renting-a-kayak",
+ "lines": {
+  "L01_male.wav": {
+   "index": 1,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Hi. I'd like to rent a kayak for a couple of hours. Do I need to make a reservation?",
+   "chars": 84,
+   "durationSec": 4.956,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_female.wav": {
+   "index": 2,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "No, you can just go out. There are plenty of boats today, and the water is calm.",
+   "chars": 80,
+   "durationSec": 5.719,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_male.wav": {
+   "index": 3,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Great. How far out can we go? This is my first time, so I'm a little nervous about it.",
+   "chars": 86,
+   "durationSec": 5.641,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_female.wav": {
+   "index": 4,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "You can stay near the shore if you want. There's a no-go zone past the orange buoys.",
+   "chars": 84,
+   "durationSec": 5.116,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_male.wav": {
+   "index": 5,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Got it. What should I do if the boat tips over? Should I bring my phone?",
+   "chars": 72,
+   "durationSec": 4.142,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_female.wav": {
+   "index": 6,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "I'd leave it here if I were you. We have free lockers. You can dry off with a towel from the shop.",
+   "chars": 98,
+   "durationSec": 5.86,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_male.wav": {
+   "index": 7,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "That's a relief. How much is it for two hours, and do you take credit cards?",
+   "chars": 76,
+   "durationSec": 4.596,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_female.wav": {
+   "index": 8,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "It's twenty dollars for two hours, and yes, we take cards. You can also rent a dry bag for five.",
+   "chars": 96,
+   "durationSec": 6.966,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_male.wav": {
+   "index": 9,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "I'll take the dry bag too. Now I know why you said it stays dry, even if you fall in.",
+   "chars": 85,
+   "durationSec": 5.506,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_female.wav": {
+   "index": 10,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "You'll be fine. Just go slow at first and wear the vest the whole time. The lake is shallow near the dock.",
+   "chars": 106,
+   "durationSec": 6.891,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_male.wav": {
+   "index": 11,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Sounds good. I'll go out for an hour and see how it goes. Thanks for the tips.",
+   "chars": 78,
+   "durationSec": 4.715,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 945,
+  "lessonRequests": 11,
+  "monthChars": 101840,
+  "monthRequests": 1386,
+  "monthlyStopChars": 900000
+ }
+}
