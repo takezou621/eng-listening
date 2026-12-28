@@ -1,0 +1,1618 @@
+{
+ "id": "at-the-camera-shop",
+ "title": "At the Camera Shop",
+ "titleJa": "カメラ店で写真のプリントを頼む",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "camera-shop",
+ "audio": "audio.m4a",
+ "durationSec": 73.059,
+ "speakerNames": {
+  "female": "Customer",
+  "male": "Clerk"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-28T19:33:46Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "female",
+   "startSec": 0.0,
+   "endSec": 5.075,
+   "text": "Hello. I have photos of my trip on this card. Could you print three of them for me?",
+   "translationJa": "こんにちは。このカードに旅行の写真が入っています。3 枚プリントしていただけますか。",
+   "chunks": [
+    {
+     "text": "Hello.",
+     "startSec": 0.0,
+     "endSec": 0.32
+    },
+    {
+     "text": "I have photos of my trip on this card.",
+     "startSec": 0.7,
+     "endSec": 2.68
+    },
+    {
+     "text": "Could you print three of them for me?",
+     "startSec": 3.24,
+     "endSec": 4.58
+    }
+   ],
+   "words": [
+    {
+     "text": "Hello.",
+     "startSec": 0.0,
+     "endSec": 0.32
+    },
+    {
+     "text": "I",
+     "startSec": 0.7,
+     "endSec": 0.86
+    },
+    {
+     "text": "have",
+     "startSec": 0.86,
+     "endSec": 1.06
+    },
+    {
+     "text": "photos",
+     "startSec": 1.06,
+     "endSec": 1.32
+    },
+    {
+     "text": "of",
+     "startSec": 1.32,
+     "endSec": 1.6
+    },
+    {
+     "text": "my",
+     "startSec": 1.6,
+     "endSec": 1.72
+    },
+    {
+     "text": "trip",
+     "startSec": 1.72,
+     "endSec": 1.98
+    },
+    {
+     "text": "on",
+     "startSec": 1.98,
+     "endSec": 2.2
+    },
+    {
+     "text": "this",
+     "startSec": 2.2,
+     "endSec": 2.36
+    },
+    {
+     "text": "card.",
+     "startSec": 2.36,
+     "endSec": 2.68
+    },
+    {
+     "text": "Could",
+     "startSec": 3.24,
+     "endSec": 3.34
+    },
+    {
+     "text": "you",
+     "startSec": 3.34,
+     "endSec": 3.46
+    },
+    {
+     "text": "print",
+     "startSec": 3.46,
+     "endSec": 3.68
+    },
+    {
+     "text": "three",
+     "startSec": 3.68,
+     "endSec": 3.98
+    },
+    {
+     "text": "of",
+     "startSec": 3.98,
+     "endSec": 4.12
+    },
+    {
+     "text": "them",
+     "startSec": 4.12,
+     "endSec": 4.24
+    },
+    {
+     "text": "for",
+     "startSec": 4.24,
+     "endSec": 4.42
+    },
+    {
+     "text": "me?",
+     "startSec": 4.42,
+     "endSec": 4.58
+    }
+   ],
+   "linking": [
+    {
+     "span": "Could you",
+     "type": "palatalization",
+     "ipa": "/kʊdʒə/",
+     "noteJa": "Could の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「クドゥ ユー」ではなく「クジャ」と聞こえます。"
+    },
+    {
+     "span": "three of",
+     "type": "intrusion",
+     "ipa": "/θri‿j‿əv/",
+     "noteJa": "three の母音 /i/ の後ろに /j/ が挟まって of につながり、「スリー オブ」ではなく「スリーヤブ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "male",
+   "startSec": 5.575,
+   "endSec": 10.718,
+   "text": "Sure. Here, put it in that machine and touch the screen. We can print them while you wait.",
+   "translationJa": "もちろんです。では、あの機械に入れて画面に触れてください。お待ちの間にプリントできますよ。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 5.575,
+     "endSec": 5.815
+    },
+    {
+     "text": "Here, put it in that machine and touch the screen.",
+     "startSec": 6.155,
+     "endSec": 8.475
+    },
+    {
+     "text": "We can print them while you wait.",
+     "startSec": 8.975,
+     "endSec": 10.195
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 5.575,
+     "endSec": 5.815
+    },
+    {
+     "text": "Here,",
+     "startSec": 6.155,
+     "endSec": 6.395
+    },
+    {
+     "text": "put",
+     "startSec": 6.695,
+     "endSec": 6.815
+    },
+    {
+     "text": "it",
+     "startSec": 6.815,
+     "endSec": 6.915
+    },
+    {
+     "text": "in",
+     "startSec": 6.915,
+     "endSec": 7.015
+    },
+    {
+     "text": "that",
+     "startSec": 7.015,
+     "endSec": 7.195
+    },
+    {
+     "text": "machine",
+     "startSec": 7.195,
+     "endSec": 7.555
+    },
+    {
+     "text": "and",
+     "startSec": 7.555,
+     "endSec": 7.755
+    },
+    {
+     "text": "touch",
+     "startSec": 7.755,
+     "endSec": 7.935
+    },
+    {
+     "text": "the",
+     "startSec": 7.935,
+     "endSec": 8.155
+    },
+    {
+     "text": "screen.",
+     "startSec": 8.155,
+     "endSec": 8.475
+    },
+    {
+     "text": "We",
+     "startSec": 8.975,
+     "endSec": 9.075
+    },
+    {
+     "text": "can",
+     "startSec": 9.075,
+     "endSec": 9.195
+    },
+    {
+     "text": "print",
+     "startSec": 9.195,
+     "endSec": 9.435
+    },
+    {
+     "text": "them",
+     "startSec": 9.435,
+     "endSec": 9.655
+    },
+    {
+     "text": "while",
+     "startSec": 9.655,
+     "endSec": 9.835
+    },
+    {
+     "text": "you",
+     "startSec": 9.835,
+     "endSec": 9.955
+    },
+    {
+     "text": "wait.",
+     "startSec": 9.955,
+     "endSec": 10.195
+    }
+   ],
+   "linking": [
+    {
+     "span": "put it",
+     "type": "flapping",
+     "ipa": "/pʊɾ‿ɪt/",
+     "noteJa": "put の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「プット イット」ではなく「プリット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "startSec": 11.218,
+   "endSec": 18.2,
+   "text": "Okay. I see the photos on the screen now. They are all a little dark, but I just want to pick the best three.",
+   "translationJa": "わかりました。今、画面に写真が見えています。どれも少し暗いのですが、一番良い 3 枚を選びたいだけです。",
+   "chunks": [
+    {
+     "text": "Okay.",
+     "startSec": 11.218,
+     "endSec": 11.518
+    },
+    {
+     "text": "I see the photos on the screen now.",
+     "startSec": 11.858,
+     "endSec": 13.658
+    },
+    {
+     "text": "They are all a little dark,",
+     "startSec": 14.178,
+     "endSec": 15.258
+    },
+    {
+     "text": "but I just want to pick the best three.",
+     "startSec": 15.638,
+     "endSec": 17.338
+    }
+   ],
+   "words": [
+    {
+     "text": "Okay.",
+     "startSec": 11.218,
+     "endSec": 11.518
+    },
+    {
+     "text": "I",
+     "startSec": 11.858,
+     "endSec": 12.058
+    },
+    {
+     "text": "see",
+     "startSec": 12.058,
+     "endSec": 12.278
+    },
+    {
+     "text": "the",
+     "startSec": 12.278,
+     "endSec": 12.418
+    },
+    {
+     "text": "photos",
+     "startSec": 12.418,
+     "endSec": 12.658
+    },
+    {
+     "text": "on",
+     "startSec": 12.658,
+     "endSec": 12.978
+    },
+    {
+     "text": "the",
+     "startSec": 12.978,
+     "endSec": 13.078
+    },
+    {
+     "text": "screen",
+     "startSec": 13.078,
+     "endSec": 13.318
+    },
+    {
+     "text": "now.",
+     "startSec": 13.318,
+     "endSec": 13.658
+    },
+    {
+     "text": "They",
+     "startSec": 14.178,
+     "endSec": 14.298
+    },
+    {
+     "text": "are",
+     "startSec": 14.298,
+     "endSec": 14.418
+    },
+    {
+     "text": "all",
+     "startSec": 14.418,
+     "endSec": 14.638
+    },
+    {
+     "text": "a",
+     "startSec": 14.638,
+     "endSec": 14.758
+    },
+    {
+     "text": "little",
+     "startSec": 14.758,
+     "endSec": 14.958
+    },
+    {
+     "text": "dark,",
+     "startSec": 14.958,
+     "endSec": 15.258
+    },
+    {
+     "text": "but",
+     "startSec": 15.638,
+     "endSec": 15.758
+    },
+    {
+     "text": "I",
+     "startSec": 15.758,
+     "endSec": 15.878
+    },
+    {
+     "text": "just",
+     "startSec": 15.878,
+     "endSec": 16.078
+    },
+    {
+     "text": "want",
+     "startSec": 16.078,
+     "endSec": 16.318
+    },
+    {
+     "text": "to",
+     "startSec": 16.318,
+     "endSec": 16.458
+    },
+    {
+     "text": "pick",
+     "startSec": 16.458,
+     "endSec": 16.598
+    },
+    {
+     "text": "the",
+     "startSec": 16.598,
+     "endSec": 16.798
+    },
+    {
+     "text": "best",
+     "startSec": 16.798,
+     "endSec": 16.978
+    },
+    {
+     "text": "three.",
+     "startSec": 16.978,
+     "endSec": 17.338
+    }
+   ],
+   "linking": [
+    {
+     "span": "They are",
+     "type": "intrusion",
+     "ipa": "/ðeɪ‿j‿ɑr/",
+     "noteJa": "They の母音 /eɪ/ の後ろに /j/ が挟まって are につながり、「ゼイ アー」ではなく「ゼイヤー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "startSec": 18.7,
+   "endSec": 25.104,
+   "text": "The machine can fix the brightness for you. See the button on the right? Press it, and the photo gets a little brighter.",
+   "translationJa": "機械が明るさを調整してくれますよ。右側のボタンが見えますか。押すと、写真が少し明るくなります。",
+   "chunks": [
+    {
+     "text": "The machine can fix the brightness for you.",
+     "startSec": 18.7,
+     "endSec": 20.56
+    },
+    {
+     "text": "See the button on the right?",
+     "startSec": 21.02,
+     "endSec": 21.98
+    },
+    {
+     "text": "Press it,",
+     "startSec": 22.48,
+     "endSec": 22.9
+    },
+    {
+     "text": "and the photo gets a little brighter.",
+     "startSec": 22.9,
+     "endSec": 24.44
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 18.7,
+     "endSec": 18.78
+    },
+    {
+     "text": "machine",
+     "startSec": 18.78,
+     "endSec": 19.04
+    },
+    {
+     "text": "can",
+     "startSec": 19.04,
+     "endSec": 19.28
+    },
+    {
+     "text": "fix",
+     "startSec": 19.28,
+     "endSec": 19.54
+    },
+    {
+     "text": "the",
+     "startSec": 19.54,
+     "endSec": 19.7
+    },
+    {
+     "text": "brightness",
+     "startSec": 19.7,
+     "endSec": 19.94
+    },
+    {
+     "text": "for",
+     "startSec": 19.94,
+     "endSec": 20.3
+    },
+    {
+     "text": "you.",
+     "startSec": 20.3,
+     "endSec": 20.56
+    },
+    {
+     "text": "See",
+     "startSec": 21.02,
+     "endSec": 21.16
+    },
+    {
+     "text": "the",
+     "startSec": 21.16,
+     "endSec": 21.28
+    },
+    {
+     "text": "button",
+     "startSec": 21.28,
+     "endSec": 21.48
+    },
+    {
+     "text": "on",
+     "startSec": 21.48,
+     "endSec": 21.68
+    },
+    {
+     "text": "the",
+     "startSec": 21.68,
+     "endSec": 21.78
+    },
+    {
+     "text": "right?",
+     "startSec": 21.78,
+     "endSec": 21.98
+    },
+    {
+     "text": "Press",
+     "startSec": 22.48,
+     "endSec": 22.66
+    },
+    {
+     "text": "it,",
+     "startSec": 22.66,
+     "endSec": 22.9
+    },
+    {
+     "text": "and",
+     "startSec": 22.9,
+     "endSec": 23.16
+    },
+    {
+     "text": "the",
+     "startSec": 23.16,
+     "endSec": 23.24
+    },
+    {
+     "text": "photo",
+     "startSec": 23.24,
+     "endSec": 23.48
+    },
+    {
+     "text": "gets",
+     "startSec": 23.48,
+     "endSec": 23.78
+    },
+    {
+     "text": "a",
+     "startSec": 23.78,
+     "endSec": 23.96
+    },
+    {
+     "text": "little",
+     "startSec": 23.96,
+     "endSec": 24.12
+    },
+    {
+     "text": "brighter.",
+     "startSec": 24.12,
+     "endSec": 24.44
+    }
+   ],
+   "linking": [
+    {
+     "span": "for you.",
+     "type": "weak-form",
+     "ipa": "/fər‿ju/",
+     "noteJa": "for が弱形になって /fər/ のようになり、「フォー ユー」ではなく「ファユー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "startSec": 25.604,
+   "endSec": 34.131,
+   "text": "Oh, I see it. That looks much better. How much is a print? I want two of each, so I can send one to my parents.",
+   "translationJa": "あ、見えました。ずっと良く見えます。1 枚いくらですか。両親に 1 セット送れるように、それぞれ 2 枚欲しいです。",
+   "chunks": [
+    {
+     "text": "Oh, I see it.",
+     "startSec": 25.604,
+     "endSec": 26.744
+    },
+    {
+     "text": "That looks much better.",
+     "startSec": 27.264,
+     "endSec": 28.224
+    },
+    {
+     "text": "How much is a print?",
+     "startSec": 28.224,
+     "endSec": 29.524
+    },
+    {
+     "text": "I want two of each,",
+     "startSec": 30.184,
+     "endSec": 31.084
+    },
+    {
+     "text": "so I can send one to my parents.",
+     "startSec": 31.444,
+     "endSec": 33.084
+    }
+   ],
+   "words": [
+    {
+     "text": "Oh,",
+     "startSec": 25.604,
+     "endSec": 25.784
+    },
+    {
+     "text": "I",
+     "startSec": 26.084,
+     "endSec": 26.264
+    },
+    {
+     "text": "see",
+     "startSec": 26.264,
+     "endSec": 26.504
+    },
+    {
+     "text": "it.",
+     "startSec": 26.504,
+     "endSec": 26.744
+    },
+    {
+     "text": "That",
+     "startSec": 27.264,
+     "endSec": 27.384
+    },
+    {
+     "text": "looks",
+     "startSec": 27.384,
+     "endSec": 27.604
+    },
+    {
+     "text": "much",
+     "startSec": 27.604,
+     "endSec": 27.864
+    },
+    {
+     "text": "better.",
+     "startSec": 27.864,
+     "endSec": 28.224
+    },
+    {
+     "text": "How",
+     "startSec": 28.224,
+     "endSec": 28.844
+    },
+    {
+     "text": "much",
+     "startSec": 28.844,
+     "endSec": 29.024
+    },
+    {
+     "text": "is",
+     "startSec": 29.024,
+     "endSec": 29.244
+    },
+    {
+     "text": "a",
+     "startSec": 29.244,
+     "endSec": 29.324
+    },
+    {
+     "text": "print?",
+     "startSec": 29.324,
+     "endSec": 29.524
+    },
+    {
+     "text": "I",
+     "startSec": 30.184,
+     "endSec": 30.284
+    },
+    {
+     "text": "want",
+     "startSec": 30.284,
+     "endSec": 30.464
+    },
+    {
+     "text": "two",
+     "startSec": 30.464,
+     "endSec": 30.744
+    },
+    {
+     "text": "of",
+     "startSec": 30.744,
+     "endSec": 30.904
+    },
+    {
+     "text": "each,",
+     "startSec": 30.904,
+     "endSec": 31.084
+    },
+    {
+     "text": "so",
+     "startSec": 31.444,
+     "endSec": 31.664
+    },
+    {
+     "text": "I",
+     "startSec": 31.664,
+     "endSec": 31.784
+    },
+    {
+     "text": "can",
+     "startSec": 31.784,
+     "endSec": 31.924
+    },
+    {
+     "text": "send",
+     "startSec": 31.924,
+     "endSec": 32.164
+    },
+    {
+     "text": "one",
+     "startSec": 32.164,
+     "endSec": 32.404
+    },
+    {
+     "text": "to",
+     "startSec": 32.404,
+     "endSec": 32.584
+    },
+    {
+     "text": "my",
+     "startSec": 32.584,
+     "endSec": 32.724
+    },
+    {
+     "text": "parents.",
+     "startSec": 32.724,
+     "endSec": 33.084
+    }
+   ],
+   "linking": [
+    {
+     "span": "see it.",
+     "type": "intrusion",
+     "ipa": "/si‿j‿ɪt/",
+     "noteJa": "see の母音 /i/ の後ろに /j/ が挟まって it につながり、「シー イット」ではなく「スィーイット」のように聞こえます。"
+    },
+    {
+     "span": "two of",
+     "type": "intrusion",
+     "ipa": "/tu‿w‿əv/",
+     "noteJa": "two の母音 /u/ の後ろに /w/ が挟まって of につながり、「トゥー オブ」ではなく「トゥーワヴ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "startSec": 34.631,
+   "endSec": 42.794,
+   "text": "It's fifty yen a print. So three photos, two of each, is six prints. Do you want a small album, too? We have a sale today.",
+   "translationJa": "1 枚 50 円です。写真 3 枚をそれぞれ 2 枚ずつで、6 枚になりますね。小さなアルバムもいりますか。今日はセール中ですよ。",
+   "chunks": [
+    {
+     "text": "It's fifty yen a print.",
+     "startSec": 34.631,
+     "endSec": 35.711
+    },
+    {
+     "text": "So three photos, two of each, is six prints.",
+     "startSec": 36.151,
+     "endSec": 38.891
+    },
+    {
+     "text": "Do you want a small album, too?",
+     "startSec": 38.891,
+     "endSec": 40.891
+    },
+    {
+     "text": "We have a sale today.",
+     "startSec": 41.351,
+     "endSec": 42.211
+    }
+   ],
+   "words": [
+    {
+     "text": "It's",
+     "startSec": 34.631,
+     "endSec": 34.811
+    },
+    {
+     "text": "fifty",
+     "startSec": 34.811,
+     "endSec": 35.011
+    },
+    {
+     "text": "yen",
+     "startSec": 35.011,
+     "endSec": 35.311
+    },
+    {
+     "text": "a",
+     "startSec": 35.311,
+     "endSec": 35.431
+    },
+    {
+     "text": "print.",
+     "startSec": 35.431,
+     "endSec": 35.711
+    },
+    {
+     "text": "So",
+     "startSec": 36.151,
+     "endSec": 36.371
+    },
+    {
+     "text": "three",
+     "startSec": 36.371,
+     "endSec": 36.611
+    },
+    {
+     "text": "photos,",
+     "startSec": 36.611,
+     "endSec": 37.031
+    },
+    {
+     "text": "two",
+     "startSec": 37.031,
+     "endSec": 37.591
+    },
+    {
+     "text": "of",
+     "startSec": 37.591,
+     "endSec": 37.751
+    },
+    {
+     "text": "each,",
+     "startSec": 37.751,
+     "endSec": 37.951
+    },
+    {
+     "text": "is",
+     "startSec": 37.951,
+     "endSec": 38.271
+    },
+    {
+     "text": "six",
+     "startSec": 38.271,
+     "endSec": 38.511
+    },
+    {
+     "text": "prints.",
+     "startSec": 38.511,
+     "endSec": 38.891
+    },
+    {
+     "text": "Do",
+     "startSec": 38.891,
+     "endSec": 39.571
+    },
+    {
+     "text": "you",
+     "startSec": 39.571,
+     "endSec": 39.671
+    },
+    {
+     "text": "want",
+     "startSec": 39.671,
+     "endSec": 39.791
+    },
+    {
+     "text": "a",
+     "startSec": 39.791,
+     "endSec": 39.911
+    },
+    {
+     "text": "small",
+     "startSec": 39.911,
+     "endSec": 40.151
+    },
+    {
+     "text": "album,",
+     "startSec": 40.151,
+     "endSec": 40.511
+    },
+    {
+     "text": "too?",
+     "startSec": 40.771,
+     "endSec": 40.891
+    },
+    {
+     "text": "We",
+     "startSec": 41.351,
+     "endSec": 41.491
+    },
+    {
+     "text": "have",
+     "startSec": 41.491,
+     "endSec": 41.631
+    },
+    {
+     "text": "a",
+     "startSec": 41.631,
+     "endSec": 41.711
+    },
+    {
+     "text": "sale",
+     "startSec": 41.711,
+     "endSec": 41.911
+    },
+    {
+     "text": "today.",
+     "startSec": 41.911,
+     "endSec": 42.211
+    }
+   ],
+   "linking": [
+    {
+     "span": "Do you",
+     "type": "reduction",
+     "ipa": "/dʒə/",
+     "noteJa": "Do の母音が落ちて、/d/ が you の /j/ と混ざって /dʒ/ になり、「ドゥー ユー」ではなく「ジャ」のように一語で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "startSec": 43.294,
+   "endSec": 51.741,
+   "text": "Yes, please. I also have a video on the card. Is there a way to put it on a DVD, or are DVDs too old-fashioned now?",
+   "translationJa": "はい、お願いします。カードに動画もあるのです。DVD に保存する方法はありますか。それとも今は DVD は古すぎますか。",
+   "chunks": [
+    {
+     "text": "Yes, please.",
+     "startSec": 43.294,
+     "endSec": 44.174
+    },
+    {
+     "text": "I also have a video on the card.",
+     "startSec": 44.634,
+     "endSec": 46.334
+    },
+    {
+     "text": "Is there a way to put it on a DVD,",
+     "startSec": 46.334,
+     "endSec": 48.234
+    },
+    {
+     "text": "or are DVDs too old-fashioned now?",
+     "startSec": 48.894,
+     "endSec": 50.874
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 43.294,
+     "endSec": 43.554
+    },
+    {
+     "text": "please.",
+     "startSec": 43.894,
+     "endSec": 44.174
+    },
+    {
+     "text": "I",
+     "startSec": 44.634,
+     "endSec": 44.814
+    },
+    {
+     "text": "also",
+     "startSec": 44.814,
+     "endSec": 45.054
+    },
+    {
+     "text": "have",
+     "startSec": 45.054,
+     "endSec": 45.334
+    },
+    {
+     "text": "a",
+     "startSec": 45.334,
+     "endSec": 45.434
+    },
+    {
+     "text": "video",
+     "startSec": 45.434,
+     "endSec": 45.694
+    },
+    {
+     "text": "on",
+     "startSec": 45.694,
+     "endSec": 45.954
+    },
+    {
+     "text": "the",
+     "startSec": 45.954,
+     "endSec": 46.054
+    },
+    {
+     "text": "card.",
+     "startSec": 46.054,
+     "endSec": 46.334
+    },
+    {
+     "text": "Is",
+     "startSec": 46.334,
+     "endSec": 46.974
+    },
+    {
+     "text": "there",
+     "startSec": 46.974,
+     "endSec": 47.114
+    },
+    {
+     "text": "a",
+     "startSec": 47.114,
+     "endSec": 47.214
+    },
+    {
+     "text": "way",
+     "startSec": 47.214,
+     "endSec": 47.374
+    },
+    {
+     "text": "to",
+     "startSec": 47.374,
+     "endSec": 47.514
+    },
+    {
+     "text": "put",
+     "startSec": 47.514,
+     "endSec": 47.694
+    },
+    {
+     "text": "it",
+     "startSec": 47.694,
+     "endSec": 47.814
+    },
+    {
+     "text": "on",
+     "startSec": 47.814,
+     "endSec": 47.954
+    },
+    {
+     "text": "a",
+     "startSec": 47.954,
+     "endSec": 48.054
+    },
+    {
+     "text": "DVD,",
+     "startSec": 48.054,
+     "endSec": 48.234
+    },
+    {
+     "text": "or",
+     "startSec": 48.894,
+     "endSec": 49.074
+    },
+    {
+     "text": "are",
+     "startSec": 49.074,
+     "endSec": 49.27
+    },
+    {
+     "text": "DVDs",
+     "startSec": 49.27,
+     "endSec": 49.531
+    },
+    {
+     "text": "too",
+     "startSec": 49.531,
+     "endSec": 49.726
+    },
+    {
+     "text": "old-fashioned",
+     "startSec": 49.726,
+     "endSec": 50.574
+    },
+    {
+     "text": "now?",
+     "startSec": 50.574,
+     "endSec": 50.874
+    }
+   ],
+   "linking": [
+    {
+     "span": "too old-",
+     "type": "intrusion",
+     "ipa": "/tu‿w‿oʊld/",
+     "noteJa": "too の母音 /u/ の後ろに /w/ が挟まって old- につながり、「トゥー オールド」ではなく「トゥーウォウルド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "startSec": 52.241,
+   "endSec": 59.589,
+   "text": "Yes, we can still do that. It takes a little longer, so you would have to come back in an hour. You are welcome to leave the card here.",
+   "translationJa": "はい、それもできますよ。少しだけ時間がかかるので、1 時間後に取りに来ていただくことになります。カードをここに置いていってもかまいません。",
+   "chunks": [
+    {
+     "text": "Yes, we can still do that.",
+     "startSec": 52.241,
+     "endSec": 53.661
+    },
+    {
+     "text": "It takes a little longer,",
+     "startSec": 53.661,
+     "endSec": 55.161
+    },
+    {
+     "text": "so you would have to come back in an hour.",
+     "startSec": 55.161,
+     "endSec": 56.781
+    },
+    {
+     "text": "You are welcome to leave the card here.",
+     "startSec": 57.561,
+     "endSec": 59.141
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 52.241,
+     "endSec": 52.461
+    },
+    {
+     "text": "we",
+     "startSec": 52.681,
+     "endSec": 52.801
+    },
+    {
+     "text": "can",
+     "startSec": 52.801,
+     "endSec": 52.941
+    },
+    {
+     "text": "still",
+     "startSec": 52.941,
+     "endSec": 53.221
+    },
+    {
+     "text": "do",
+     "startSec": 53.221,
+     "endSec": 53.421
+    },
+    {
+     "text": "that.",
+     "startSec": 53.421,
+     "endSec": 53.661
+    },
+    {
+     "text": "It",
+     "startSec": 53.661,
+     "endSec": 54.181
+    },
+    {
+     "text": "takes",
+     "startSec": 54.181,
+     "endSec": 54.361
+    },
+    {
+     "text": "a",
+     "startSec": 54.361,
+     "endSec": 54.541
+    },
+    {
+     "text": "little",
+     "startSec": 54.541,
+     "endSec": 54.701
+    },
+    {
+     "text": "longer,",
+     "startSec": 54.701,
+     "endSec": 55.161
+    },
+    {
+     "text": "so",
+     "startSec": 55.161,
+     "endSec": 55.501
+    },
+    {
+     "text": "you",
+     "startSec": 55.501,
+     "endSec": 55.581
+    },
+    {
+     "text": "would",
+     "startSec": 55.581,
+     "endSec": 55.701
+    },
+    {
+     "text": "have",
+     "startSec": 55.701,
+     "endSec": 55.821
+    },
+    {
+     "text": "to",
+     "startSec": 55.821,
+     "endSec": 55.941
+    },
+    {
+     "text": "come",
+     "startSec": 55.941,
+     "endSec": 56.101
+    },
+    {
+     "text": "back",
+     "startSec": 56.101,
+     "endSec": 56.281
+    },
+    {
+     "text": "in",
+     "startSec": 56.281,
+     "endSec": 56.441
+    },
+    {
+     "text": "an",
+     "startSec": 56.441,
+     "endSec": 56.501
+    },
+    {
+     "text": "hour.",
+     "startSec": 56.501,
+     "endSec": 56.781
+    },
+    {
+     "text": "You",
+     "startSec": 57.561,
+     "endSec": 57.741
+    },
+    {
+     "text": "are",
+     "startSec": 57.741,
+     "endSec": 57.841
+    },
+    {
+     "text": "welcome",
+     "startSec": 57.841,
+     "endSec": 58.121
+    },
+    {
+     "text": "to",
+     "startSec": 58.121,
+     "endSec": 58.321
+    },
+    {
+     "text": "leave",
+     "startSec": 58.321,
+     "endSec": 58.481
+    },
+    {
+     "text": "the",
+     "startSec": 58.481,
+     "endSec": 58.621
+    },
+    {
+     "text": "card",
+     "startSec": 58.621,
+     "endSec": 58.801
+    },
+    {
+     "text": "here.",
+     "startSec": 58.801,
+     "endSec": 59.141
+    }
+   ],
+   "linking": [
+    {
+     "span": "You are",
+     "type": "intrusion",
+     "ipa": "/ju‿w‿ər/",
+     "noteJa": "You の母音 /u/ の後ろに /w/ が挟まって are につながり、「ユー アー」ではなく「ユーワー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "startSec": 60.089,
+   "endSec": 67.08,
+   "text": "Great. I'll go out for a coffee and come back. How about the prints? Should I pay now, or when I return?",
+   "translationJa": "よかった。コーヒーを飲みに行ってから戻ってきます。プリントはどうしますか。今支払いますか、戻ったときですか。",
+   "chunks": [
+    {
+     "text": "Great.",
+     "startSec": 60.089,
+     "endSec": 60.349
+    },
+    {
+     "text": "I'll go out for a coffee and come back.",
+     "startSec": 60.789,
+     "endSec": 62.669
+    },
+    {
+     "text": "How about the prints?",
+     "startSec": 63.309,
+     "endSec": 64.049
+    },
+    {
+     "text": "Should I pay now,",
+     "startSec": 64.049,
+     "endSec": 65.369
+    },
+    {
+     "text": "or when I return?",
+     "startSec": 65.689,
+     "endSec": 66.429
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 60.089,
+     "endSec": 60.349
+    },
+    {
+     "text": "I'll",
+     "startSec": 60.789,
+     "endSec": 61.029
+    },
+    {
+     "text": "go",
+     "startSec": 61.029,
+     "endSec": 61.169
+    },
+    {
+     "text": "out",
+     "startSec": 61.169,
+     "endSec": 61.309
+    },
+    {
+     "text": "for",
+     "startSec": 61.309,
+     "endSec": 61.509
+    },
+    {
+     "text": "a",
+     "startSec": 61.509,
+     "endSec": 61.609
+    },
+    {
+     "text": "coffee",
+     "startSec": 61.609,
+     "endSec": 61.889
+    },
+    {
+     "text": "and",
+     "startSec": 61.889,
+     "endSec": 62.189
+    },
+    {
+     "text": "come",
+     "startSec": 62.189,
+     "endSec": 62.369
+    },
+    {
+     "text": "back.",
+     "startSec": 62.369,
+     "endSec": 62.669
+    },
+    {
+     "text": "How",
+     "startSec": 63.309,
+     "endSec": 63.389
+    },
+    {
+     "text": "about",
+     "startSec": 63.389,
+     "endSec": 63.609
+    },
+    {
+     "text": "the",
+     "startSec": 63.609,
+     "endSec": 63.809
+    },
+    {
+     "text": "prints?",
+     "startSec": 63.809,
+     "endSec": 64.049
+    },
+    {
+     "text": "Should",
+     "startSec": 64.049,
+     "endSec": 64.789
+    },
+    {
+     "text": "I",
+     "startSec": 64.789,
+     "endSec": 64.929
+    },
+    {
+     "text": "pay",
+     "startSec": 64.929,
+     "endSec": 65.089
+    },
+    {
+     "text": "now,",
+     "startSec": 65.089,
+     "endSec": 65.369
+    },
+    {
+     "text": "or",
+     "startSec": 65.689,
+     "endSec": 65.829
+    },
+    {
+     "text": "when",
+     "startSec": 65.829,
+     "endSec": 66.009
+    },
+    {
+     "text": "I",
+     "startSec": 66.009,
+     "endSec": 66.149
+    },
+    {
+     "text": "return?",
+     "startSec": 66.149,
+     "endSec": 66.429
+    }
+   ],
+   "linking": [
+    {
+     "span": "go out",
+     "type": "intrusion",
+     "ipa": "/ɡoʊ‿w‿aʊt/",
+     "noteJa": "go の母音 /oʊ/ の後ろに /w/ が挟まって out につながり、「ゴー アウト」ではなく「ゴウワウト」のように聞こえます。"
+    },
+    {
+     "span": "How about",
+     "type": "intrusion",
+     "ipa": "/haʊ‿w‿əˈbaʊt/",
+     "noteJa": "How の母音 /aʊ/ の後ろに /w/ が挟まって about につながり、「ハウ アバウト」ではなく「ハウワバウト」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "startSec": 67.58,
+   "endSec": 73.059,
+   "text": "You can pay all at once when you return. I'll put your name on the bag, and I'll see you in an hour.",
+   "translationJa": "戻られたときに全部まとめてお支払いいただけます。袋にお名前を書いておきますね。1 時間後にお会いしましょう。",
+   "chunks": [
+    {
+     "text": "You can pay all at once when you return.",
+     "startSec": 67.58,
+     "endSec": 69.14
+    },
+    {
+     "text": "I'll put your name on the bag,",
+     "startSec": 69.76,
+     "endSec": 70.94
+    },
+    {
+     "text": "and I'll see you in an hour.",
+     "startSec": 70.94,
+     "endSec": 72.2
+    }
+   ],
+   "words": [
+    {
+     "text": "You",
+     "startSec": 67.58,
+     "endSec": 67.68
+    },
+    {
+     "text": "can",
+     "startSec": 67.68,
+     "endSec": 67.8
+    },
+    {
+     "text": "pay",
+     "startSec": 67.8,
+     "endSec": 68.0
+    },
+    {
+     "text": "all",
+     "startSec": 68.0,
+     "endSec": 68.2
+    },
+    {
+     "text": "at",
+     "startSec": 68.2,
+     "endSec": 68.34
+    },
+    {
+     "text": "once",
+     "startSec": 68.34,
+     "endSec": 68.54
+    },
+    {
+     "text": "when",
+     "startSec": 68.54,
+     "endSec": 68.78
+    },
+    {
+     "text": "you",
+     "startSec": 68.78,
+     "endSec": 68.88
+    },
+    {
+     "text": "return.",
+     "startSec": 68.88,
+     "endSec": 69.14
+    },
+    {
+     "text": "I'll",
+     "startSec": 69.76,
+     "endSec": 69.88
+    },
+    {
+     "text": "put",
+     "startSec": 69.88,
+     "endSec": 70.02
+    },
+    {
+     "text": "your",
+     "startSec": 70.02,
+     "endSec": 70.18
+    },
+    {
+     "text": "name",
+     "startSec": 70.18,
+     "endSec": 70.34
+    },
+    {
+     "text": "on",
+     "startSec": 70.34,
+     "endSec": 70.52
+    },
+    {
+     "text": "the",
+     "startSec": 70.52,
+     "endSec": 70.66
+    },
+    {
+     "text": "bag,",
+     "startSec": 70.66,
+     "endSec": 70.94
+    },
+    {
+     "text": "and",
+     "startSec": 70.94,
+     "endSec": 71.28
+    },
+    {
+     "text": "I'll",
+     "startSec": 71.28,
+     "endSec": 71.4
+    },
+    {
+     "text": "see",
+     "startSec": 71.4,
+     "endSec": 71.58
+    },
+    {
+     "text": "you",
+     "startSec": 71.58,
+     "endSec": 71.74
+    },
+    {
+     "text": "in",
+     "startSec": 71.74,
+     "endSec": 71.84
+    },
+    {
+     "text": "an",
+     "startSec": 71.84,
+     "endSec": 71.92
+    },
+    {
+     "text": "hour.",
+     "startSec": 71.92,
+     "endSec": 72.2
+    }
+   ],
+   "linking": [
+    {
+     "span": "put your",
+     "type": "palatalization",
+     "ipa": "/pʊtʃər/",
+     "noteJa": "put の語尾の /t/ が your の /j/ と融合して /tʃ/ になり、「プット ヨア」ではなく「プチャー」と聞こえます。"
+    },
+    {
+     "span": "see you",
+     "type": "weak-form",
+     "ipa": "/si‿jə/",
+     "noteJa": "you が /jə/ に弱り、see の母音 /i/ とつながって、「シー ユー」ではなく「シーヤ」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

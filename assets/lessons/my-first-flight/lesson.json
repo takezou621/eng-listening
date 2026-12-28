@@ -1,0 +1,1776 @@
+{
+ "id": "my-first-flight",
+ "title": "My First Flight",
+ "titleJa": "初めての飛行機に乗る",
+ "type": "monologue",
+ "level": "intermediate",
+ "category": "first-flight",
+ "audio": "audio.m4a",
+ "durationSec": 87.134,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-28T19:33:38Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 8.748,
+   "text": "Last year, I took a plane for the first time in my life. I was nervous, but my sister promised to meet me at the airport when I landed.",
+   "translationJa": "昨年、人生で初めて飛行機に乗りました。緊張していましたが、姉は着いたら空港で会うと約束してくれました。",
+   "chunks": [
+    {
+     "text": "Last year, I took a plane for the first time in my life.",
+     "startSec": 0.0,
+     "endSec": 3.02
+    },
+    {
+     "text": "I was nervous,",
+     "startSec": 3.9,
+     "endSec": 4.6
+    },
+    {
+     "text": "but my sister promised to meet me at the airport when I landed.",
+     "startSec": 4.6,
+     "endSec": 7.94
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.18
+    },
+    {
+     "text": "year,",
+     "startSec": 0.18,
+     "endSec": 0.62
+    },
+    {
+     "text": "I",
+     "startSec": 0.84,
+     "endSec": 0.94
+    },
+    {
+     "text": "took",
+     "startSec": 0.94,
+     "endSec": 1.12
+    },
+    {
+     "text": "a",
+     "startSec": 1.12,
+     "endSec": 1.24
+    },
+    {
+     "text": "plane",
+     "startSec": 1.24,
+     "endSec": 1.48
+    },
+    {
+     "text": "for",
+     "startSec": 1.48,
+     "endSec": 1.72
+    },
+    {
+     "text": "the",
+     "startSec": 1.72,
+     "endSec": 1.84
+    },
+    {
+     "text": "first",
+     "startSec": 1.84,
+     "endSec": 2.06
+    },
+    {
+     "text": "time",
+     "startSec": 2.06,
+     "endSec": 2.42
+    },
+    {
+     "text": "in",
+     "startSec": 2.42,
+     "endSec": 2.58
+    },
+    {
+     "text": "my",
+     "startSec": 2.58,
+     "endSec": 2.7
+    },
+    {
+     "text": "life.",
+     "startSec": 2.7,
+     "endSec": 3.02
+    },
+    {
+     "text": "I",
+     "startSec": 3.9,
+     "endSec": 4.04
+    },
+    {
+     "text": "was",
+     "startSec": 4.04,
+     "endSec": 4.2
+    },
+    {
+     "text": "nervous,",
+     "startSec": 4.2,
+     "endSec": 4.6
+    },
+    {
+     "text": "but",
+     "startSec": 4.6,
+     "endSec": 5.06
+    },
+    {
+     "text": "my",
+     "startSec": 5.06,
+     "endSec": 5.22
+    },
+    {
+     "text": "sister",
+     "startSec": 5.22,
+     "endSec": 5.6
+    },
+    {
+     "text": "promised",
+     "startSec": 5.6,
+     "endSec": 5.94
+    },
+    {
+     "text": "to",
+     "startSec": 5.94,
+     "endSec": 6.26
+    },
+    {
+     "text": "meet",
+     "startSec": 6.26,
+     "endSec": 6.42
+    },
+    {
+     "text": "me",
+     "startSec": 6.42,
+     "endSec": 6.58
+    },
+    {
+     "text": "at",
+     "startSec": 6.58,
+     "endSec": 6.72
+    },
+    {
+     "text": "the",
+     "startSec": 6.72,
+     "endSec": 6.82
+    },
+    {
+     "text": "airport",
+     "startSec": 6.82,
+     "endSec": 7.04
+    },
+    {
+     "text": "when",
+     "startSec": 7.04,
+     "endSec": 7.46
+    },
+    {
+     "text": "I",
+     "startSec": 7.46,
+     "endSec": 7.58
+    },
+    {
+     "text": "landed.",
+     "startSec": 7.58,
+     "endSec": 7.94
+    }
+   ],
+   "linking": [
+    {
+     "span": "Last year,",
+     "type": "palatalization",
+     "ipa": "/læʃ‿jɪr/",
+     "noteJa": "last の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ラスト イヤー」ではなく「ラシャー」のように聞こえます。"
+    },
+    {
+     "span": "meet me",
+     "type": "elision",
+     "ipa": "/miː(t)‿mi/",
+     "noteJa": "meet の語尾の /t/ は次の /m/ の前でほとんど破裂せず、「ミート ミー」ではなく「ミーッミー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 9.248,
+   "endSec": 16.504,
+   "text": "When I got to the airport, I couldn't find the right counter, so I asked an airline worker, \"Excuse me, could you help me?\"",
+   "translationJa": "空港に着くと、正しいカウンターが見つからなかったので、航空会社の職員に「すみません、手伝っていただけますか」と尋ねました。",
+   "chunks": [
+    {
+     "text": "When I got to the airport,",
+     "startSec": 9.248,
+     "endSec": 10.308
+    },
+    {
+     "text": "I couldn't find the right counter,",
+     "startSec": 10.708,
+     "endSec": 12.088
+    },
+    {
+     "text": "so I asked an airline worker,",
+     "startSec": 12.448,
+     "endSec": 13.888
+    },
+    {
+     "text": "\"Excuse me, could you help me?\"",
+     "startSec": 14.228,
+     "endSec": 15.708
+    }
+   ],
+   "words": [
+    {
+     "text": "When",
+     "startSec": 9.248,
+     "endSec": 9.348
+    },
+    {
+     "text": "I",
+     "startSec": 9.348,
+     "endSec": 9.488
+    },
+    {
+     "text": "got",
+     "startSec": 9.488,
+     "endSec": 9.688
+    },
+    {
+     "text": "to",
+     "startSec": 9.688,
+     "endSec": 9.868
+    },
+    {
+     "text": "the",
+     "startSec": 9.868,
+     "endSec": 9.988
+    },
+    {
+     "text": "airport,",
+     "startSec": 9.988,
+     "endSec": 10.308
+    },
+    {
+     "text": "I",
+     "startSec": 10.708,
+     "endSec": 10.788
+    },
+    {
+     "text": "couldn't",
+     "startSec": 10.788,
+     "endSec": 11.088
+    },
+    {
+     "text": "find",
+     "startSec": 11.088,
+     "endSec": 11.288
+    },
+    {
+     "text": "the",
+     "startSec": 11.288,
+     "endSec": 11.468
+    },
+    {
+     "text": "right",
+     "startSec": 11.468,
+     "endSec": 11.628
+    },
+    {
+     "text": "counter,",
+     "startSec": 11.628,
+     "endSec": 12.088
+    },
+    {
+     "text": "so",
+     "startSec": 12.448,
+     "endSec": 12.628
+    },
+    {
+     "text": "I",
+     "startSec": 12.628,
+     "endSec": 12.768
+    },
+    {
+     "text": "asked",
+     "startSec": 12.768,
+     "endSec": 13.048
+    },
+    {
+     "text": "an",
+     "startSec": 13.048,
+     "endSec": 13.248
+    },
+    {
+     "text": "airline",
+     "startSec": 13.248,
+     "endSec": 13.388
+    },
+    {
+     "text": "worker,",
+     "startSec": 13.388,
+     "endSec": 13.888
+    },
+    {
+     "text": "\"Excuse",
+     "startSec": 14.228,
+     "endSec": 14.508
+    },
+    {
+     "text": "me,",
+     "startSec": 14.508,
+     "endSec": 14.848
+    },
+    {
+     "text": "could",
+     "startSec": 15.088,
+     "endSec": 15.188
+    },
+    {
+     "text": "you",
+     "startSec": 15.188,
+     "endSec": 15.308
+    },
+    {
+     "text": "help",
+     "startSec": 15.308,
+     "endSec": 15.488
+    },
+    {
+     "text": "me?\"",
+     "startSec": 15.488,
+     "endSec": 15.708
+    }
+   ],
+   "linking": [
+    {
+     "span": "could you",
+     "type": "palatalization",
+     "ipa": "/kʊdʒə/",
+     "noteJa": "could の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「クドゥ ユー」ではなく「クジャ」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 17.004,
+   "endSec": 23.228,
+   "text": "She smiled and said, \"Of course. Did you check in online, or do you need your boarding pass here?\"",
+   "translationJa": "彼女は笑って「もちろんです。オンラインでチェックインしましたか。それともここで搭乗券が要りますか」と言いました。",
+   "chunks": [
+    {
+     "text": "She smiled and said,",
+     "startSec": 17.004,
+     "endSec": 18.144
+    },
+    {
+     "text": "\"Of course.",
+     "startSec": 18.384,
+     "endSec": 18.704
+    },
+    {
+     "text": "Did you check in online,",
+     "startSec": 18.704,
+     "endSec": 20.424
+    },
+    {
+     "text": "or do you need your boarding pass here?\"",
+     "startSec": 20.924,
+     "endSec": 22.424
+    }
+   ],
+   "words": [
+    {
+     "text": "She",
+     "startSec": 17.004,
+     "endSec": 17.164
+    },
+    {
+     "text": "smiled",
+     "startSec": 17.164,
+     "endSec": 17.444
+    },
+    {
+     "text": "and",
+     "startSec": 17.444,
+     "endSec": 17.844
+    },
+    {
+     "text": "said,",
+     "startSec": 17.844,
+     "endSec": 18.144
+    },
+    {
+     "text": "\"Of",
+     "startSec": 18.384,
+     "endSec": 18.484
+    },
+    {
+     "text": "course.",
+     "startSec": 18.484,
+     "endSec": 18.704
+    },
+    {
+     "text": "Did",
+     "startSec": 18.704,
+     "endSec": 19.564
+    },
+    {
+     "text": "you",
+     "startSec": 19.564,
+     "endSec": 19.724
+    },
+    {
+     "text": "check",
+     "startSec": 19.724,
+     "endSec": 20.004
+    },
+    {
+     "text": "in",
+     "startSec": 20.004,
+     "endSec": 20.164
+    },
+    {
+     "text": "online,",
+     "startSec": 20.164,
+     "endSec": 20.424
+    },
+    {
+     "text": "or",
+     "startSec": 20.924,
+     "endSec": 21.024
+    },
+    {
+     "text": "do",
+     "startSec": 21.024,
+     "endSec": 21.164
+    },
+    {
+     "text": "you",
+     "startSec": 21.164,
+     "endSec": 21.284
+    },
+    {
+     "text": "need",
+     "startSec": 21.284,
+     "endSec": 21.444
+    },
+    {
+     "text": "your",
+     "startSec": 21.444,
+     "endSec": 21.604
+    },
+    {
+     "text": "boarding",
+     "startSec": 21.604,
+     "endSec": 21.804
+    },
+    {
+     "text": "pass",
+     "startSec": 21.804,
+     "endSec": 22.144
+    },
+    {
+     "text": "here?\"",
+     "startSec": 22.144,
+     "endSec": 22.424
+    }
+   ],
+   "linking": [
+    {
+     "span": "Did you",
+     "type": "palatalization",
+     "ipa": "/dɪdʒə/",
+     "noteJa": "Did の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「ディドゥ ユー」ではなく「ディジャ」と聞こえます。"
+    },
+    {
+     "span": "need your",
+     "type": "palatalization",
+     "ipa": "/niːdʒər/",
+     "noteJa": "need の語尾の /d/ が your の /j/ と融合して /dʒ/ になり、「ニード ヨア」ではなく「ニージャー」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 23.728,
+   "endSec": 29.694,
+   "text": "I printed mine at home, so she just pointed to the security line and told me to have my ID ready.",
+   "translationJa": "自宅で印刷したので、彼女はセキュリティの列を指差し、身分証明書を用意しておくように言いました。",
+   "chunks": [
+    {
+     "text": "I printed mine at home,",
+     "startSec": 23.728,
+     "endSec": 24.968
+    },
+    {
+     "text": "so she just pointed to the security line",
+     "startSec": 25.268,
+     "endSec": 27.168
+    },
+    {
+     "text": "and told me to have my ID ready.",
+     "startSec": 27.168,
+     "endSec": 28.808
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 23.728,
+     "endSec": 23.808
+    },
+    {
+     "text": "printed",
+     "startSec": 23.808,
+     "endSec": 24.108
+    },
+    {
+     "text": "mine",
+     "startSec": 24.108,
+     "endSec": 24.408
+    },
+    {
+     "text": "at",
+     "startSec": 24.408,
+     "endSec": 24.688
+    },
+    {
+     "text": "home,",
+     "startSec": 24.688,
+     "endSec": 24.968
+    },
+    {
+     "text": "so",
+     "startSec": 25.268,
+     "endSec": 25.388
+    },
+    {
+     "text": "she",
+     "startSec": 25.388,
+     "endSec": 25.548
+    },
+    {
+     "text": "just",
+     "startSec": 25.548,
+     "endSec": 25.768
+    },
+    {
+     "text": "pointed",
+     "startSec": 25.768,
+     "endSec": 26.068
+    },
+    {
+     "text": "to",
+     "startSec": 26.068,
+     "endSec": 26.328
+    },
+    {
+     "text": "the",
+     "startSec": 26.328,
+     "endSec": 26.428
+    },
+    {
+     "text": "security",
+     "startSec": 26.428,
+     "endSec": 26.728
+    },
+    {
+     "text": "line",
+     "startSec": 26.728,
+     "endSec": 27.168
+    },
+    {
+     "text": "and",
+     "startSec": 27.168,
+     "endSec": 27.348
+    },
+    {
+     "text": "told",
+     "startSec": 27.348,
+     "endSec": 27.568
+    },
+    {
+     "text": "me",
+     "startSec": 27.568,
+     "endSec": 27.768
+    },
+    {
+     "text": "to",
+     "startSec": 27.768,
+     "endSec": 27.908
+    },
+    {
+     "text": "have",
+     "startSec": 27.908,
+     "endSec": 28.068
+    },
+    {
+     "text": "my",
+     "startSec": 28.068,
+     "endSec": 28.228
+    },
+    {
+     "text": "ID",
+     "startSec": 28.228,
+     "endSec": 28.488
+    },
+    {
+     "text": "ready.",
+     "startSec": 28.488,
+     "endSec": 28.808
+    }
+   ],
+   "linking": [
+    {
+     "span": "have my",
+     "type": "linking",
+     "ipa": "/hæv‿maɪ/",
+     "noteJa": "have の語尾の /v/ が my の /m/ につながり、「ハヴ マイ」ではなく「ハヴマイ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 30.194,
+   "endSec": 36.668,
+   "text": "At security, a man asked, \"Could you put your laptop in this tray?\" My hands were shaking a little.",
+   "translationJa": "セキュリティで、男性が「ノートパソコンをこのトレイに入れていただけますか」と尋ねました。手が少し震えていました。",
+   "chunks": [
+    {
+     "text": "At security, a man asked,",
+     "startSec": 30.194,
+     "endSec": 31.854
+    },
+    {
+     "text": "\"Could you put your laptop in this tray?\"",
+     "startSec": 32.154,
+     "endSec": 33.794
+    },
+    {
+     "text": "My hands were shaking a little.",
+     "startSec": 34.594,
+     "endSec": 36.174
+    }
+   ],
+   "words": [
+    {
+     "text": "At",
+     "startSec": 30.194,
+     "endSec": 30.274
+    },
+    {
+     "text": "security,",
+     "startSec": 30.274,
+     "endSec": 30.734
+    },
+    {
+     "text": "a",
+     "startSec": 30.734,
+     "endSec": 31.214
+    },
+    {
+     "text": "man",
+     "startSec": 31.214,
+     "endSec": 31.374
+    },
+    {
+     "text": "asked,",
+     "startSec": 31.374,
+     "endSec": 31.854
+    },
+    {
+     "text": "\"Could",
+     "startSec": 32.154,
+     "endSec": 32.294
+    },
+    {
+     "text": "you",
+     "startSec": 32.294,
+     "endSec": 32.414
+    },
+    {
+     "text": "put",
+     "startSec": 32.414,
+     "endSec": 32.594
+    },
+    {
+     "text": "your",
+     "startSec": 32.594,
+     "endSec": 32.734
+    },
+    {
+     "text": "laptop",
+     "startSec": 32.734,
+     "endSec": 32.974
+    },
+    {
+     "text": "in",
+     "startSec": 32.974,
+     "endSec": 33.414
+    },
+    {
+     "text": "this",
+     "startSec": 33.414,
+     "endSec": 33.554
+    },
+    {
+     "text": "tray?\"",
+     "startSec": 33.554,
+     "endSec": 33.794
+    },
+    {
+     "text": "My",
+     "startSec": 34.594,
+     "endSec": 34.754
+    },
+    {
+     "text": "hands",
+     "startSec": 34.754,
+     "endSec": 35.094
+    },
+    {
+     "text": "were",
+     "startSec": 35.094,
+     "endSec": 35.354
+    },
+    {
+     "text": "shaking",
+     "startSec": 35.354,
+     "endSec": 35.654
+    },
+    {
+     "text": "a",
+     "startSec": 35.654,
+     "endSec": 35.954
+    },
+    {
+     "text": "little.",
+     "startSec": 35.954,
+     "endSec": 36.174
+    }
+   ],
+   "linking": [
+    {
+     "span": "\"Could you",
+     "type": "palatalization",
+     "ipa": "/kʊdʒə/",
+     "noteJa": "Could の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「クドゥ ユー」ではなく「クジャ」と聞こえます。"
+    },
+    {
+     "span": "put your",
+     "type": "palatalization",
+     "ipa": "/pʊtʃər/",
+     "noteJa": "put の語尾の /t/ が your の /j/ と融合して /tʃ/ になり、「プット ヨア」ではなく「プチャー」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 37.168,
+   "endSec": 46.962,
+   "text": "After that, I found my gate and sat down. There was a new coffee shop near the gate, so I bought a hot tea. The man at the counter said, \"Here's your tea.\"",
+   "translationJa": "その後、搭乗口を見つけて座りました。搭乗口の近くに新しいコーヒーショップがあったので、温かいお茶を買いました。店員は「こちらお茶です」と言いました。",
+   "chunks": [
+    {
+     "text": "After that, I found my gate and sat down.",
+     "startSec": 37.168,
+     "endSec": 39.548
+    },
+    {
+     "text": "There was a new coffee shop near the gate,",
+     "startSec": 40.028,
+     "endSec": 42.008
+    },
+    {
+     "text": "so I bought a hot tea.",
+     "startSec": 42.328,
+     "endSec": 43.468
+    },
+    {
+     "text": "The man at the counter said, \"Here's your tea.\"",
+     "startSec": 44.268,
+     "endSec": 46.428
+    }
+   ],
+   "words": [
+    {
+     "text": "After",
+     "startSec": 37.168,
+     "endSec": 37.368
+    },
+    {
+     "text": "that,",
+     "startSec": 37.368,
+     "endSec": 37.728
+    },
+    {
+     "text": "I",
+     "startSec": 37.948,
+     "endSec": 38.048
+    },
+    {
+     "text": "found",
+     "startSec": 38.048,
+     "endSec": 38.268
+    },
+    {
+     "text": "my",
+     "startSec": 38.268,
+     "endSec": 38.468
+    },
+    {
+     "text": "gate",
+     "startSec": 38.468,
+     "endSec": 38.708
+    },
+    {
+     "text": "and",
+     "startSec": 38.708,
+     "endSec": 38.948
+    },
+    {
+     "text": "sat",
+     "startSec": 38.948,
+     "endSec": 39.128
+    },
+    {
+     "text": "down.",
+     "startSec": 39.128,
+     "endSec": 39.548
+    },
+    {
+     "text": "There",
+     "startSec": 40.028,
+     "endSec": 40.148
+    },
+    {
+     "text": "was",
+     "startSec": 40.148,
+     "endSec": 40.308
+    },
+    {
+     "text": "a",
+     "startSec": 40.308,
+     "endSec": 40.468
+    },
+    {
+     "text": "new",
+     "startSec": 40.468,
+     "endSec": 40.628
+    },
+    {
+     "text": "coffee",
+     "startSec": 40.628,
+     "endSec": 40.908
+    },
+    {
+     "text": "shop",
+     "startSec": 40.908,
+     "endSec": 41.388
+    },
+    {
+     "text": "near",
+     "startSec": 41.388,
+     "endSec": 41.628
+    },
+    {
+     "text": "the",
+     "startSec": 41.628,
+     "endSec": 41.768
+    },
+    {
+     "text": "gate,",
+     "startSec": 41.768,
+     "endSec": 42.008
+    },
+    {
+     "text": "so",
+     "startSec": 42.328,
+     "endSec": 42.468
+    },
+    {
+     "text": "I",
+     "startSec": 42.468,
+     "endSec": 42.628
+    },
+    {
+     "text": "bought",
+     "startSec": 42.628,
+     "endSec": 42.788
+    },
+    {
+     "text": "a",
+     "startSec": 42.788,
+     "endSec": 43.008
+    },
+    {
+     "text": "hot",
+     "startSec": 43.008,
+     "endSec": 43.168
+    },
+    {
+     "text": "tea.",
+     "startSec": 43.168,
+     "endSec": 43.468
+    },
+    {
+     "text": "The",
+     "startSec": 44.268,
+     "endSec": 44.388
+    },
+    {
+     "text": "man",
+     "startSec": 44.388,
+     "endSec": 44.588
+    },
+    {
+     "text": "at",
+     "startSec": 44.588,
+     "endSec": 44.788
+    },
+    {
+     "text": "the",
+     "startSec": 44.788,
+     "endSec": 44.888
+    },
+    {
+     "text": "counter",
+     "startSec": 44.888,
+     "endSec": 45.128
+    },
+    {
+     "text": "said,",
+     "startSec": 45.128,
+     "endSec": 45.548
+    },
+    {
+     "text": "\"Here's",
+     "startSec": 45.848,
+     "endSec": 46.088
+    },
+    {
+     "text": "your",
+     "startSec": 46.088,
+     "endSec": 46.188
+    },
+    {
+     "text": "tea.\"",
+     "startSec": 46.188,
+     "endSec": 46.428
+    }
+   ],
+   "linking": [
+    {
+     "span": "\"Here's your",
+     "type": "palatalization",
+     "ipa": "/hɪrʒər/",
+     "noteJa": "Here's の語尾の /z/ が your の /j/ と融合して /ʒ/ になり、「ヒアズ ヨア」ではなく「ヒアジャー」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 47.462,
+   "endSec": 55.624,
+   "text": "A woman next to me asked, \"Is this your first flight?\" I said yes, and she told me that landing feels a little strange.",
+   "translationJa": "隣の女性が「これが初めてのフライトですか」と尋ねました。はいと答えると、着陸は少し変な感覚だと教えてくれました。",
+   "chunks": [
+    {
+     "text": "A woman next to me asked,",
+     "startSec": 47.462,
+     "endSec": 48.882
+    },
+    {
+     "text": "\"Is this your first flight?\"",
+     "startSec": 49.182,
+     "endSec": 50.322
+    },
+    {
+     "text": "I said yes,",
+     "startSec": 51.122,
+     "endSec": 51.882
+    },
+    {
+     "text": "and she told me that landing feels a little strange.",
+     "startSec": 52.222,
+     "endSec": 54.622
+    }
+   ],
+   "words": [
+    {
+     "text": "A",
+     "startSec": 47.462,
+     "endSec": 47.542
+    },
+    {
+     "text": "woman",
+     "startSec": 47.542,
+     "endSec": 47.822
+    },
+    {
+     "text": "next",
+     "startSec": 47.822,
+     "endSec": 48.102
+    },
+    {
+     "text": "to",
+     "startSec": 48.102,
+     "endSec": 48.362
+    },
+    {
+     "text": "me",
+     "startSec": 48.362,
+     "endSec": 48.462
+    },
+    {
+     "text": "asked,",
+     "startSec": 48.462,
+     "endSec": 48.882
+    },
+    {
+     "text": "\"Is",
+     "startSec": 49.182,
+     "endSec": 49.322
+    },
+    {
+     "text": "this",
+     "startSec": 49.322,
+     "endSec": 49.502
+    },
+    {
+     "text": "your",
+     "startSec": 49.502,
+     "endSec": 49.682
+    },
+    {
+     "text": "first",
+     "startSec": 49.682,
+     "endSec": 49.962
+    },
+    {
+     "text": "flight?\"",
+     "startSec": 49.962,
+     "endSec": 50.322
+    },
+    {
+     "text": "I",
+     "startSec": 51.122,
+     "endSec": 51.282
+    },
+    {
+     "text": "said",
+     "startSec": 51.282,
+     "endSec": 51.522
+    },
+    {
+     "text": "yes,",
+     "startSec": 51.522,
+     "endSec": 51.882
+    },
+    {
+     "text": "and",
+     "startSec": 52.222,
+     "endSec": 52.322
+    },
+    {
+     "text": "she",
+     "startSec": 52.322,
+     "endSec": 52.482
+    },
+    {
+     "text": "told",
+     "startSec": 52.482,
+     "endSec": 52.682
+    },
+    {
+     "text": "me",
+     "startSec": 52.682,
+     "endSec": 52.942
+    },
+    {
+     "text": "that",
+     "startSec": 52.942,
+     "endSec": 53.122
+    },
+    {
+     "text": "landing",
+     "startSec": 53.122,
+     "endSec": 53.402
+    },
+    {
+     "text": "feels",
+     "startSec": 53.402,
+     "endSec": 53.802
+    },
+    {
+     "text": "a",
+     "startSec": 53.802,
+     "endSec": 54.042
+    },
+    {
+     "text": "little",
+     "startSec": 54.042,
+     "endSec": 54.222
+    },
+    {
+     "text": "strange.",
+     "startSec": 54.222,
+     "endSec": 54.622
+    }
+   ],
+   "linking": [
+    {
+     "span": "this your",
+     "type": "palatalization",
+     "ipa": "/ðɪʃər/",
+     "noteJa": "this の語尾の /s/ が your の /j/ と融合して /ʃ/ になり、「ディス ヨア」ではなく「ディシャー」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 56.124,
+   "endSec": 62.166,
+   "text": "While we waited, she asked, \"Would you like a window seat? I can ask them to change it if you want.\"",
+   "translationJa": "待っている間、彼女は「窓側の席がいいですか。希望なら変えてもらえるように聞いてみますよ」と言いました。",
+   "chunks": [
+    {
+     "text": "While we waited,",
+     "startSec": 56.124,
+     "endSec": 56.824
+    },
+    {
+     "text": "she asked,",
+     "startSec": 57.064,
+     "endSec": 57.504
+    },
+    {
+     "text": "\"Would you like a window seat?",
+     "startSec": 57.864,
+     "endSec": 58.984
+    },
+    {
+     "text": "I can ask them to change it if you want.\"",
+     "startSec": 59.744,
+     "endSec": 61.644
+    }
+   ],
+   "words": [
+    {
+     "text": "While",
+     "startSec": 56.124,
+     "endSec": 56.284
+    },
+    {
+     "text": "we",
+     "startSec": 56.284,
+     "endSec": 56.444
+    },
+    {
+     "text": "waited,",
+     "startSec": 56.444,
+     "endSec": 56.824
+    },
+    {
+     "text": "she",
+     "startSec": 57.064,
+     "endSec": 57.184
+    },
+    {
+     "text": "asked,",
+     "startSec": 57.184,
+     "endSec": 57.504
+    },
+    {
+     "text": "\"Would",
+     "startSec": 57.864,
+     "endSec": 57.984
+    },
+    {
+     "text": "you",
+     "startSec": 57.984,
+     "endSec": 58.124
+    },
+    {
+     "text": "like",
+     "startSec": 58.124,
+     "endSec": 58.304
+    },
+    {
+     "text": "a",
+     "startSec": 58.304,
+     "endSec": 58.424
+    },
+    {
+     "text": "window",
+     "startSec": 58.424,
+     "endSec": 58.604
+    },
+    {
+     "text": "seat?",
+     "startSec": 58.604,
+     "endSec": 58.984
+    },
+    {
+     "text": "I",
+     "startSec": 59.744,
+     "endSec": 59.904
+    },
+    {
+     "text": "can",
+     "startSec": 59.904,
+     "endSec": 60.064
+    },
+    {
+     "text": "ask",
+     "startSec": 60.064,
+     "endSec": 60.304
+    },
+    {
+     "text": "them",
+     "startSec": 60.304,
+     "endSec": 60.564
+    },
+    {
+     "text": "to",
+     "startSec": 60.564,
+     "endSec": 60.684
+    },
+    {
+     "text": "change",
+     "startSec": 60.684,
+     "endSec": 60.944
+    },
+    {
+     "text": "it",
+     "startSec": 60.944,
+     "endSec": 61.164
+    },
+    {
+     "text": "if",
+     "startSec": 61.164,
+     "endSec": 61.304
+    },
+    {
+     "text": "you",
+     "startSec": 61.304,
+     "endSec": 61.424
+    },
+    {
+     "text": "want.\"",
+     "startSec": 61.424,
+     "endSec": 61.644
+    }
+   ],
+   "linking": [
+    {
+     "span": "\"Would you",
+     "type": "palatalization",
+     "ipa": "/wʊdʒə/",
+     "noteJa": "Would の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「ウドゥ ユー」ではなく「ウジャ」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 62.666,
+   "endSec": 71.472,
+   "text": "I said no, but I was happy she asked. When we got on the plane, a flight attendant said, \"Welcome! Can you show me your boarding pass?\"",
+   "translationJa": "私は断りましたが、聞いてくれてうれしかったです。飛行機に乗ると、客室乗務員が「ようこそ！搭乗券を見せていただけますか」と言いました。",
+   "chunks": [
+    {
+     "text": "I said no, but I was happy she asked.",
+     "startSec": 62.666,
+     "endSec": 64.766
+    },
+    {
+     "text": "When we got on the plane,",
+     "startSec": 64.766,
+     "endSec": 66.506
+    },
+    {
+     "text": "a flight attendant said,",
+     "startSec": 66.506,
+     "endSec": 67.866
+    },
+    {
+     "text": "\"Welcome!",
+     "startSec": 68.166,
+     "endSec": 68.506
+    },
+    {
+     "text": "Can you show me your boarding pass?\"",
+     "startSec": 68.506,
+     "endSec": 70.826
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 62.666,
+     "endSec": 62.746
+    },
+    {
+     "text": "said",
+     "startSec": 62.746,
+     "endSec": 63.006
+    },
+    {
+     "text": "no,",
+     "startSec": 63.006,
+     "endSec": 63.346
+    },
+    {
+     "text": "but",
+     "startSec": 63.606,
+     "endSec": 63.706
+    },
+    {
+     "text": "I",
+     "startSec": 63.706,
+     "endSec": 63.806
+    },
+    {
+     "text": "was",
+     "startSec": 63.806,
+     "endSec": 63.946
+    },
+    {
+     "text": "happy",
+     "startSec": 63.946,
+     "endSec": 64.206
+    },
+    {
+     "text": "she",
+     "startSec": 64.206,
+     "endSec": 64.466
+    },
+    {
+     "text": "asked.",
+     "startSec": 64.466,
+     "endSec": 64.766
+    },
+    {
+     "text": "When",
+     "startSec": 64.766,
+     "endSec": 65.486
+    },
+    {
+     "text": "we",
+     "startSec": 65.486,
+     "endSec": 65.666
+    },
+    {
+     "text": "got",
+     "startSec": 65.666,
+     "endSec": 65.866
+    },
+    {
+     "text": "on",
+     "startSec": 65.866,
+     "endSec": 66.046
+    },
+    {
+     "text": "the",
+     "startSec": 66.046,
+     "endSec": 66.166
+    },
+    {
+     "text": "plane,",
+     "startSec": 66.166,
+     "endSec": 66.506
+    },
+    {
+     "text": "a",
+     "startSec": 66.506,
+     "endSec": 66.866
+    },
+    {
+     "text": "flight",
+     "startSec": 66.866,
+     "endSec": 67.106
+    },
+    {
+     "text": "attendant",
+     "startSec": 67.106,
+     "endSec": 67.406
+    },
+    {
+     "text": "said,",
+     "startSec": 67.406,
+     "endSec": 67.866
+    },
+    {
+     "text": "\"Welcome!",
+     "startSec": 68.166,
+     "endSec": 68.506
+    },
+    {
+     "text": "Can",
+     "startSec": 68.506,
+     "endSec": 69.486
+    },
+    {
+     "text": "you",
+     "startSec": 69.486,
+     "endSec": 69.646
+    },
+    {
+     "text": "show",
+     "startSec": 69.646,
+     "endSec": 69.906
+    },
+    {
+     "text": "me",
+     "startSec": 69.906,
+     "endSec": 70.086
+    },
+    {
+     "text": "your",
+     "startSec": 70.086,
+     "endSec": 70.226
+    },
+    {
+     "text": "boarding",
+     "startSec": 70.226,
+     "endSec": 70.426
+    },
+    {
+     "text": "pass?\"",
+     "startSec": 70.426,
+     "endSec": 70.826
+    }
+   ],
+   "linking": [
+    {
+     "span": "Can you",
+     "type": "linking",
+     "ipa": "/kæn‿ju/",
+     "noteJa": "Can の語尾の /n/ が you の /j/ につながり、「キャン ユー」ではなく「キャニュー」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 71.972,
+   "endSec": 79.746,
+   "text": "I showed it to her and found my seat. A kind man helped me put my bag in the overhead bin, and I thanked him twice.",
+   "translationJa": "彼女に見せて席を見つけました。親切な男性が荷物を頭上の棚に上げるのを手伝ってくれて、二回お礼を言いました。",
+   "chunks": [
+    {
+     "text": "I showed it to her and found my seat.",
+     "startSec": 71.972,
+     "endSec": 73.852
+    },
+    {
+     "text": "A kind man helped me put my bag in the overhead bin,",
+     "startSec": 73.852,
+     "endSec": 77.252
+    },
+    {
+     "text": "and I thanked him twice.",
+     "startSec": 77.652,
+     "endSec": 78.652
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 71.972,
+     "endSec": 72.052
+    },
+    {
+     "text": "showed",
+     "startSec": 72.052,
+     "endSec": 72.332
+    },
+    {
+     "text": "it",
+     "startSec": 72.332,
+     "endSec": 72.492
+    },
+    {
+     "text": "to",
+     "startSec": 72.492,
+     "endSec": 72.632
+    },
+    {
+     "text": "her",
+     "startSec": 72.632,
+     "endSec": 72.792
+    },
+    {
+     "text": "and",
+     "startSec": 72.792,
+     "endSec": 73.052
+    },
+    {
+     "text": "found",
+     "startSec": 73.052,
+     "endSec": 73.272
+    },
+    {
+     "text": "my",
+     "startSec": 73.272,
+     "endSec": 73.552
+    },
+    {
+     "text": "seat.",
+     "startSec": 73.552,
+     "endSec": 73.852
+    },
+    {
+     "text": "A",
+     "startSec": 73.852,
+     "endSec": 74.452
+    },
+    {
+     "text": "kind",
+     "startSec": 74.452,
+     "endSec": 74.652
+    },
+    {
+     "text": "man",
+     "startSec": 74.652,
+     "endSec": 75.012
+    },
+    {
+     "text": "helped",
+     "startSec": 75.012,
+     "endSec": 75.332
+    },
+    {
+     "text": "me",
+     "startSec": 75.332,
+     "endSec": 75.592
+    },
+    {
+     "text": "put",
+     "startSec": 75.592,
+     "endSec": 75.772
+    },
+    {
+     "text": "my",
+     "startSec": 75.772,
+     "endSec": 75.932
+    },
+    {
+     "text": "bag",
+     "startSec": 75.932,
+     "endSec": 76.192
+    },
+    {
+     "text": "in",
+     "startSec": 76.192,
+     "endSec": 76.452
+    },
+    {
+     "text": "the",
+     "startSec": 76.452,
+     "endSec": 76.572
+    },
+    {
+     "text": "overhead",
+     "startSec": 76.572,
+     "endSec": 76.812
+    },
+    {
+     "text": "bin,",
+     "startSec": 76.812,
+     "endSec": 77.252
+    },
+    {
+     "text": "and",
+     "startSec": 77.652,
+     "endSec": 77.772
+    },
+    {
+     "text": "I",
+     "startSec": 77.772,
+     "endSec": 77.892
+    },
+    {
+     "text": "thanked",
+     "startSec": 77.892,
+     "endSec": 78.132
+    },
+    {
+     "text": "him",
+     "startSec": 78.132,
+     "endSec": 78.392
+    },
+    {
+     "text": "twice.",
+     "startSec": 78.392,
+     "endSec": 78.652
+    }
+   ],
+   "linking": [
+    {
+     "span": "put my",
+     "type": "elision",
+     "ipa": "/pʊ(t)‿maɪ/",
+     "noteJa": "put の語尾の /t/ は次の /m/ の前でほとんど破裂せず、「プット マイ」ではなく「プッマイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 80.246,
+   "endSec": 87.134,
+   "text": "The takeoff was smoother than I expected. Next year, I want to fly again and visit my aunt in Hokkaido.",
+   "translationJa": "離陸は思ったより滑らかでした。来年はまた飛んで、北海道の叔母を訪ねたいです。",
+   "chunks": [
+    {
+     "text": "The takeoff was smoother than I expected.",
+     "startSec": 80.246,
+     "endSec": 82.206
+    },
+    {
+     "text": "Next year, I want to fly again",
+     "startSec": 82.766,
+     "endSec": 84.606
+    },
+    {
+     "text": "and visit my aunt in Hokkaido.",
+     "startSec": 84.606,
+     "endSec": 86.246
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 80.246,
+     "endSec": 80.326
+    },
+    {
+     "text": "takeoff",
+     "startSec": 80.326,
+     "endSec": 80.606
+    },
+    {
+     "text": "was",
+     "startSec": 80.606,
+     "endSec": 81.026
+    },
+    {
+     "text": "smoother",
+     "startSec": 81.026,
+     "endSec": 81.326
+    },
+    {
+     "text": "than",
+     "startSec": 81.326,
+     "endSec": 81.666
+    },
+    {
+     "text": "I",
+     "startSec": 81.666,
+     "endSec": 81.786
+    },
+    {
+     "text": "expected.",
+     "startSec": 81.786,
+     "endSec": 82.206
+    },
+    {
+     "text": "Next",
+     "startSec": 82.766,
+     "endSec": 82.946
+    },
+    {
+     "text": "year,",
+     "startSec": 82.946,
+     "endSec": 83.366
+    },
+    {
+     "text": "I",
+     "startSec": 83.366,
+     "endSec": 83.746
+    },
+    {
+     "text": "want",
+     "startSec": 83.746,
+     "endSec": 83.906
+    },
+    {
+     "text": "to",
+     "startSec": 83.906,
+     "endSec": 84.046
+    },
+    {
+     "text": "fly",
+     "startSec": 84.046,
+     "endSec": 84.206
+    },
+    {
+     "text": "again",
+     "startSec": 84.206,
+     "endSec": 84.606
+    },
+    {
+     "text": "and",
+     "startSec": 84.606,
+     "endSec": 84.866
+    },
+    {
+     "text": "visit",
+     "startSec": 84.866,
+     "endSec": 85.126
+    },
+    {
+     "text": "my",
+     "startSec": 85.126,
+     "endSec": 85.366
+    },
+    {
+     "text": "aunt",
+     "startSec": 85.366,
+     "endSec": 85.606
+    },
+    {
+     "text": "in",
+     "startSec": 85.606,
+     "endSec": 85.786
+    },
+    {
+     "text": "Hokkaido.",
+     "startSec": 85.786,
+     "endSec": 86.246
+    }
+   ],
+   "linking": [
+    {
+     "span": "Next year,",
+     "type": "palatalization",
+     "ipa": "/nɛkʃ‿jɪr/",
+     "noteJa": "next の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ネクスト イヤー」ではなく「ネクシャー」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

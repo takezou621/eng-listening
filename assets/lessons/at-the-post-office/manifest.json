@@ -1,0 +1,109 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "at-the-post-office",
+ "lines": {
+  "L01_female.wav": {
+   "index": 1,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Good morning. Could you check this package for me? I want to send it to my aunt in Osaka.",
+   "chars": 89,
+   "durationSec": 5.433,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_male.wav": {
+   "index": 2,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Of course. Did you fill out the form? You need your name and the address on the front.",
+   "chars": 86,
+   "durationSec": 4.617,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_female.wav": {
+   "index": 3,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Not yet. Would you hand me the form? I'll write my name and my aunt's address on the front.",
+   "chars": 91,
+   "durationSec": 5.387,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_male.wav": {
+   "index": 4,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Here you go. And could you write your phone number too, in case we can't read the address?",
+   "chars": 90,
+   "durationSec": 4.973,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_female.wav": {
+   "index": 5,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Sure. I'll write my number and my aunt's number on the back. Is this box okay? It's full of books, so it's a little heavy.",
+   "chars": 122,
+   "durationSec": 7.775,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_male.wav": {
+   "index": 6,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Yes, it's fine. But I need to check the weight first, so could you put it on the scale for me?",
+   "chars": 94,
+   "durationSec": 5.195,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_female.wav": {
+   "index": 7,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Okay. It says two kilos. How long does it take to get to Osaka? Will she get it this week?",
+   "chars": 90,
+   "durationSec": 6.351,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_male.wav": {
+   "index": 8,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "It usually takes two days. Can you close the box with this tape? Then I'll put the stamps on top.",
+   "chars": 97,
+   "durationSec": 5.937,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_female.wav": {
+   "index": 9,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Sure, no problem. Should I press the sides down too, or just the top? I want to make sure it stays closed.",
+   "chars": 106,
+   "durationSec": 7.664,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_male.wav": {
+   "index": 10,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Just the top is fine. Here's your receipt. Thank you, and have a nice day!",
+   "chars": 74,
+   "durationSec": 4.652,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 122,
+  "lessonRequests": 1,
+  "monthChars": 118426,
+  "monthRequests": 1558,
+  "monthlyStopChars": 900000
+ }
+}

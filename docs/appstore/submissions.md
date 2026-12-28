@@ -2,6 +2,38 @@
 
 ミミトレ (App ID 6837503600) の審査提出記録。run ID・時刻・ゲート結果を残す。
 
+## v1.51 (build 63) — 2026-12-29 (希少音変化レッスン拡充・第 27 波 #104 palatalization 補強 + intrusion 補強 + v1.50 承認記録)
+
+- セッション開始: **2026-12-29 04:02:54 JST** (提出期限 07:02:54 JST)。v1.50 (build 62) の公開検知 (iTunes Lookup jp = 1.50 @ `currentVersionReleaseDate = 2026-12-28T18:44:05Z` = `2026-12-29 03:44:05 JST`、監督側 03:56 JST 定期チェック。本セッションが 04:15 JST に再確認) により自動開始 (オーナー決定 2026-12-07 / 2026-12-14)。release-prep #251。開始時の Mac mini 負荷は load averages 1.61 / 1.33 / 1.40 (上位は MenuBar Stats 17.9%、WindowServer 6.9%、node 2 本。他作業・システムによるものと判断して止めていない)。TTS・アライメントは直列で実行した。
+- 内容テーマ: **希少音変化レッスン拡充・第 27 波 (#104) — 第 12〜26 波棚卸し後の最薄タイプ palatalization (口蓋化) と intrusion (侵入) の補強** および **v1.50 (build 62) の承認記録転記**。
+  - 根拠 (本版前の全 113 レッスン / 1,312 文 / 注釈 2,060 件の実物棚卸し・04:05 JST、`origin/main` = `6ac8f5f`): linking 432 (103 本) / weak-form 242 (57 本・焦点 8) / flapping 241 (81 本・焦点 6) / elision 238 (67 本・焦点 10) / reduction 238 (51 本・焦点 18) / assimilation 234 (30 本・焦点 21) / **intrusion 223 (38 本・焦点 17)** / **palatalization 212 (43 本・焦点 18)**。最薄は palatalization、次点は intrusion で、v1.50 台帳の見込みと一致した。次版計画 `files/next-version-plan.md` は Mac mini 上で見つからず (mdfind・ホーム配下 4 階層検索 0 件)、前版 #248 と同じ「最薄 2 タイプを 2 本ずつ」を実施した (issue #251 に記録)。
+  - omp は 04:06 JST に既定モデル未設定 (`ZAI_API_KEY` なし、`~/.omp/agent/models.yml` 未設定で停止) を確認し、指示の例外規定に従い DSH 本体で実施した (issue #251 に記録)。`generate_scripts.py` の Gemini API キーは gemini-billing-guard で意図的に無効化されたままなので復元せず、DSH 本体で執筆した台本を `validate_script` (focus `{type, minCount}` を含む) で検証した。新規 4 本の 54 注釈すべてが、アプリの `wordLinkMap` と同じ「空白区切りの全トークン一致 (句読点・引用符を含む)」で本文に一意に対応し、同じ行の span が重ならないことを確認した。
+    - `at-the-post-office` (会話・初級・郵便局で荷物を送る): 口蓋化 8 件 (注釈計 12)。既存の `mailing-a-package` (v1.26・中級・同化) と同じ郵便局だが、本版は初級で口蓋化焦点・扱う内容 (用紙記入・テープ・切手) も別にした。計画の「シチュエーションは重複しない」からは外れるため issue に判断を記録
+    - `my-first-flight` (モノローグ・中級・初めての飛行機に乗る): 口蓋化 10 件 (注釈計 14)
+    - `at-the-camera-shop` (会話・初級・カメラ店で写真のプリントを頼む): 侵入 8 件 (注釈計 14)
+    - `baking-cookies-for-the-first-time` (モノローグ・初級・初めてクッキーを焼く): 侵入 8 件 (注釈計 14)
+  - 音変化タイプ別の母数 (前後・全レッスン 113 → 117 本 / 1,312 → 1,354 文 / 注釈 2,060 → 2,114 件・04:34 JST 実測 (独立レビュー 2 ラウンド対応後)):
+    - `palatalization` (口蓋化): **43 → 46 レッスン** / **212 → 232 注釈** (+20)。焦点特化レッスンは **18 → 20 本**。
+    - `intrusion` (侵入): **38 → 41 レッスン** / **223 → 240 注釈** (+17)。焦点特化レッスンは **17 → 19 本**。
+    - 参考: linking 432 → 437 件、flapping 241 → 245 件、weak-form 242 → 244 件、elision 238 → 243 件、reduction 238 → 239 件、assimilation 234 件 (変化なし)。会話 65 → 67 本 / モノローグ 48 → 50 本、初級 58 → 61 本 / 中級 55 → 56 本。本版後の最薄は assimilation 234 / palatalization 232。
+  - TTS 使用量 (`tools/content/usage/monthly-2026-12.json`): 2026-12 累計 **109,357 → 118,426 文字 / 1,476 → 1,558 リクエスト** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 13.16%)。内訳は新規 4 本の初回生成 4,607 文字、独立レビュー対応で 29 行を再生成した分 2,962 文字と、**破棄した 1,117 文字** (侵入会話を `at-the-laundromat` で起草したところ、id 検索を `laundry` で行ったため v1.44 第 20 波の既存レッスン `at-the-laundromat` と同じ id だと気付かず TTS を生成してしまった分。既存レッスン改変は禁止のため `assets/` `targets/watch/` `tools/content/lessons/` とも `origin/main` から復元し、台本を `at-the-camera-shop` として書き直した。使用量は実際に消費したので削除していない)。一貫性ゲートは 4 本とも初回で GATE PASS した。
+  - 独立レビュー (Claude Opus 5.5 via claude CLI。Gemini Neon は agy の認証タイムアウトで未実施) の指摘を反映: 口蓋化の規約 (/t d s z/ + /j/ の融合) から外れていた Can you ×2・Thank you・take your・for you・Do you・see you・Should I を linking / flapping / weak-form / reduction / elision に修正し、Last year / This year / Next year の IPA を main の規約 (/læʃ jɪr/ 等・t 脱落 + s+/j/ → /ʃ/) に揃え、Here's your (/hɪrʒər/) を口蓋化として追加した。侵入も子音終わりの語 (Can I / did it) を除外し、a way (w 二重) を削除。本文の矛盾 (both numbers の数・「バニラを加えた」直後の「バニラがなかった」・去年の話に「今年」・切手を渡す流れ・「ゆっくり入れました」vs「一度に全部」) と誤訳 (shared the rest with) を修正した。再レビューでは in that (子音+子音で侵入ではない) を put it の弾音化に変え、郵便局 3 行目の会話の流れ (用紙を渡してもらう→表に記名→裏に電話番号) を整え、flour went / meet me / put my を linking の規約 (子音→母音) に沿って cloud of / elision に変え、「The man」を カウンターの店員 と特定した。第 3 回レビューで郵便局 5 行目の both numbers の指示先を解消した (計 29 行を TTS 再生成)。
+  - 検証: `check_voice_consistency.py` 4 本とも GATE PASS (再生成後も PASS)、`audit_word_timings.py` は新規 4 本 0 件 (TOTAL 10 件は main に以前からある分と同じ)、Watch 同期 234 ファイル (= 117 × 2)。提出経路・時刻・ゲート結果は申請記録 PR で追記する。
+  - アプリバージョンを `src/config/appConfig.json` で `1.50 → 1.51` に更新。build は ASC の実物 (v1.50 に割当てられた build 62・VALID、最大 build 62、04:14 JST 確認) の次の **63**。説明文・プロモーションテキスト・レビューノートの収録数を 117 本 / 2,114 か所 (会話 67・モノローグ 50・初級 61・中級 56) に更新した (効果の断言・競合への言及は追加していない)。What's New (ja) を追加。価格・課金・法務申告・アプリ本体コードの変更は無し。advanced レベルは導入していない。
+
+### 前版 v1.50 (build 62) の承認・公開 (2026-12-29 03:44:05 JST 公開 / 03:56 JST 監督側公開確認・04:16 JST v1.51 セッション記録)
+
+v1.50 の申請記録 PR #250 は open のまま未マージ (後続 PR との衝突を避け、本節に置いた。#247 も同様に open のまま)。
+
+| 項目 | 値 | 取得元・時刻 |
+|---|---|---|
+| 公開日時 | **2026-12-28T18:44:05Z (= 2026-12-29 03:44:05 JST)** / version 1.50 | iTunes Lookup (`id=6837503600&country=jp`、キャッシュバスター付き、`currentVersionReleaseDate`)。監督側の 2026-12-29 03:56 JST 定期チェック、v1.51 セッションが 04:15 JST に再確認 (jp = 1.50) |
+| reviewSubmission | `a13b0012-6a37-4e9f-a095-9572323eda03` (IOS)、state = **COMPLETE**、`submittedDate = 2026-12-28T08:24:43.603Z` | ASC API (`apps/6837503600/reviewSubmissions`) / 2026-12-29 04:16 JST (id は PR #250 の記録と一致) |
+| ASC 版状態 | **v1.50 = READY_FOR_SALE** (`appVersionState = READY_FOR_DISTRIBUTION`、`releaseType = AFTER_APPROVAL`) | ASC API (`appStoreVersions?filter[versionString]=1.50`) / 2026-12-29 04:16 JST。GitHub Actions `appstore.yml` `mode=status` (run 52366269745、04:14 JST) でも READY_FOR_SALE / AFTER_APPROVAL を確認 |
+| build | **62** (`processingState = VALID`、`usesNonExemptEncryption = false`、`uploadedDate = 2026-12-28T00:16:13-08:00` = `2026-12-28 17:16:13 JST`) | ASC API (`appStoreVersions/{id}/build`) / 2026-12-29 04:16 JST。最大 build = 62 → 次は **build 63** |
+| 提出 | `submittedDate = 2026-12-28T08:24:43.603Z` (= `2026-12-28 17:24:44 JST`)、upload は GitHub Actions `appstore.yml` (self-hosted `m1-eng-listening`) run 52253293784 | PR #250 (v1.50 申請記録) の記録 |
+| 所要 | 提出 `2026-12-28 17:24:44 JST` (`submittedDate`) → 公開 `2026-12-29 03:44:05 JST` = **約 10 時間 20 分** (前版 v1.49 は約 6 時間 31 分) | `submittedDate` と公開日時 (Lookup) から算出 |
+
 ## v1.50 (build 62) — 2026-12-28 (希少音変化レッスン拡充・第 26 波 #104 reduction 補強 + assimilation 補強 + v1.49 承認記録)
 
 - セッション開始: **2026-12-28 16:33 JST** (提出期限 19:33 JST)。v1.49 (build 61) の公開検知 (iTunes Lookup jp = 1.49 @ `currentVersionReleaseDate = 2026-12-28T07:05:11Z` = `2026-12-28 16:05:11 JST`、監督側 16:26 JST 定期チェック。本セッションが 16:36 JST に再確認) により自動開始 (オーナー決定 2026-12-07 / 2026-12-14)。release-prep #248。開始時の Mac mini 負荷は load averages 1.66 / 1.57 / 1.56 (上位は Spotlight の mds 49.9%・osanalyticshelper 17.5%。他作業・システムによるものと判断して止めていない)。TTS・アライメントは直列で実行した。

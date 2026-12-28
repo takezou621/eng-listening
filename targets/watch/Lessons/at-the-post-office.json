@@ -1,0 +1,1391 @@
+{
+ "id": "at-the-post-office",
+ "title": "At the Post Office",
+ "titleJa": "郵便局で荷物を送る",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "post-office",
+ "audio": "audio.m4a",
+ "durationSec": 62.484,
+ "speakerNames": {
+  "female": "Customer",
+  "male": "Clerk"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-28T19:35:47Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "female",
+   "startSec": 0.0,
+   "endSec": 5.433,
+   "text": "Good morning. Could you check this package for me? I want to send it to my aunt in Osaka.",
+   "translationJa": "おはようございます。この荷物を見ていただけますか。大阪の叔母に送りたいのです。",
+   "chunks": [
+    {
+     "text": "Good morning.",
+     "startSec": 0.0,
+     "endSec": 0.54
+    },
+    {
+     "text": "Could you check this package for me?",
+     "startSec": 0.92,
+     "endSec": 2.44
+    },
+    {
+     "text": "I want to send it to my aunt in Osaka.",
+     "startSec": 2.84,
+     "endSec": 4.74
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 0.0,
+     "endSec": 0.16
+    },
+    {
+     "text": "morning.",
+     "startSec": 0.16,
+     "endSec": 0.54
+    },
+    {
+     "text": "Could",
+     "startSec": 0.92,
+     "endSec": 1.1
+    },
+    {
+     "text": "you",
+     "startSec": 1.1,
+     "endSec": 1.22
+    },
+    {
+     "text": "check",
+     "startSec": 1.22,
+     "endSec": 1.44
+    },
+    {
+     "text": "this",
+     "startSec": 1.44,
+     "endSec": 1.64
+    },
+    {
+     "text": "package",
+     "startSec": 1.64,
+     "endSec": 1.98
+    },
+    {
+     "text": "for",
+     "startSec": 1.98,
+     "endSec": 2.26
+    },
+    {
+     "text": "me?",
+     "startSec": 2.26,
+     "endSec": 2.44
+    },
+    {
+     "text": "I",
+     "startSec": 2.84,
+     "endSec": 2.98
+    },
+    {
+     "text": "want",
+     "startSec": 2.98,
+     "endSec": 3.16
+    },
+    {
+     "text": "to",
+     "startSec": 3.16,
+     "endSec": 3.32
+    },
+    {
+     "text": "send",
+     "startSec": 3.32,
+     "endSec": 3.52
+    },
+    {
+     "text": "it",
+     "startSec": 3.52,
+     "endSec": 3.7
+    },
+    {
+     "text": "to",
+     "startSec": 3.7,
+     "endSec": 3.82
+    },
+    {
+     "text": "my",
+     "startSec": 3.82,
+     "endSec": 3.96
+    },
+    {
+     "text": "aunt",
+     "startSec": 3.96,
+     "endSec": 4.2
+    },
+    {
+     "text": "in",
+     "startSec": 4.2,
+     "endSec": 4.4
+    },
+    {
+     "text": "Osaka.",
+     "startSec": 4.4,
+     "endSec": 4.74
+    }
+   ],
+   "linking": [
+    {
+     "span": "Could you",
+     "type": "palatalization",
+     "ipa": "/kʊdʒə/",
+     "noteJa": "Could の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「クドゥ ユー」ではなく「クジャ」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "male",
+   "startSec": 5.933,
+   "endSec": 10.55,
+   "text": "Of course. Did you fill out the form? You need your name and the address on the front.",
+   "translationJa": "もちろんです。用紙に記入しましたか。表面にお名前と住所が必要です。",
+   "chunks": [
+    {
+     "text": "Of course.",
+     "startSec": 5.933,
+     "endSec": 6.273
+    },
+    {
+     "text": "Did you fill out the form?",
+     "startSec": 6.773,
+     "endSec": 7.733
+    },
+    {
+     "text": "You need your name and the address on the front.",
+     "startSec": 8.233,
+     "endSec": 10.033
+    }
+   ],
+   "words": [
+    {
+     "text": "Of",
+     "startSec": 5.933,
+     "endSec": 6.033
+    },
+    {
+     "text": "course.",
+     "startSec": 6.033,
+     "endSec": 6.273
+    },
+    {
+     "text": "Did",
+     "startSec": 6.773,
+     "endSec": 6.913
+    },
+    {
+     "text": "you",
+     "startSec": 6.913,
+     "endSec": 7.053
+    },
+    {
+     "text": "fill",
+     "startSec": 7.053,
+     "endSec": 7.213
+    },
+    {
+     "text": "out",
+     "startSec": 7.213,
+     "endSec": 7.373
+    },
+    {
+     "text": "the",
+     "startSec": 7.373,
+     "endSec": 7.493
+    },
+    {
+     "text": "form?",
+     "startSec": 7.493,
+     "endSec": 7.733
+    },
+    {
+     "text": "You",
+     "startSec": 8.233,
+     "endSec": 8.313
+    },
+    {
+     "text": "need",
+     "startSec": 8.313,
+     "endSec": 8.433
+    },
+    {
+     "text": "your",
+     "startSec": 8.433,
+     "endSec": 8.633
+    },
+    {
+     "text": "name",
+     "startSec": 8.633,
+     "endSec": 8.833
+    },
+    {
+     "text": "and",
+     "startSec": 8.833,
+     "endSec": 9.033
+    },
+    {
+     "text": "the",
+     "startSec": 9.033,
+     "endSec": 9.133
+    },
+    {
+     "text": "address",
+     "startSec": 9.133,
+     "endSec": 9.413
+    },
+    {
+     "text": "on",
+     "startSec": 9.413,
+     "endSec": 9.673
+    },
+    {
+     "text": "the",
+     "startSec": 9.673,
+     "endSec": 9.773
+    },
+    {
+     "text": "front.",
+     "startSec": 9.773,
+     "endSec": 10.033
+    }
+   ],
+   "linking": [
+    {
+     "span": "Did you",
+     "type": "palatalization",
+     "ipa": "/dɪdʒə/",
+     "noteJa": "Did の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「ディドゥ ユー」ではなく「ディジャ」と聞こえます。"
+    },
+    {
+     "span": "need your",
+     "type": "palatalization",
+     "ipa": "/niːdʒər/",
+     "noteJa": "need の語尾の /d/ が your の /j/ と融合して /dʒ/ になり、「ニード ヨア」ではなく「ニージャー」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "startSec": 11.05,
+   "endSec": 16.437,
+   "text": "Not yet. Would you hand me the form? I'll write my name and my aunt's address on the front.",
+   "translationJa": "まだです。用紙を渡していただけますか。表に私の名前と叔母の住所を書きます。",
+   "chunks": [
+    {
+     "text": "Not yet.",
+     "startSec": 11.05,
+     "endSec": 11.55
+    },
+    {
+     "text": "Would you hand me the form?",
+     "startSec": 11.93,
+     "endSec": 12.95
+    },
+    {
+     "text": "I'll write my name and my aunt's address on the front.",
+     "startSec": 13.51,
+     "endSec": 15.83
+    }
+   ],
+   "words": [
+    {
+     "text": "Not",
+     "startSec": 11.05,
+     "endSec": 11.27
+    },
+    {
+     "text": "yet.",
+     "startSec": 11.27,
+     "endSec": 11.55
+    },
+    {
+     "text": "Would",
+     "startSec": 11.93,
+     "endSec": 12.09
+    },
+    {
+     "text": "you",
+     "startSec": 12.09,
+     "endSec": 12.21
+    },
+    {
+     "text": "hand",
+     "startSec": 12.21,
+     "endSec": 12.45
+    },
+    {
+     "text": "me",
+     "startSec": 12.45,
+     "endSec": 12.59
+    },
+    {
+     "text": "the",
+     "startSec": 12.59,
+     "endSec": 12.71
+    },
+    {
+     "text": "form?",
+     "startSec": 12.71,
+     "endSec": 12.95
+    },
+    {
+     "text": "I'll",
+     "startSec": 13.51,
+     "endSec": 13.67
+    },
+    {
+     "text": "write",
+     "startSec": 13.67,
+     "endSec": 13.81
+    },
+    {
+     "text": "my",
+     "startSec": 13.81,
+     "endSec": 14.01
+    },
+    {
+     "text": "name",
+     "startSec": 14.01,
+     "endSec": 14.25
+    },
+    {
+     "text": "and",
+     "startSec": 14.25,
+     "endSec": 14.43
+    },
+    {
+     "text": "my",
+     "startSec": 14.43,
+     "endSec": 14.57
+    },
+    {
+     "text": "aunt's",
+     "startSec": 14.57,
+     "endSec": 14.95
+    },
+    {
+     "text": "address",
+     "startSec": 14.95,
+     "endSec": 15.21
+    },
+    {
+     "text": "on",
+     "startSec": 15.21,
+     "endSec": 15.49
+    },
+    {
+     "text": "the",
+     "startSec": 15.49,
+     "endSec": 15.59
+    },
+    {
+     "text": "front.",
+     "startSec": 15.59,
+     "endSec": 15.83
+    }
+   ],
+   "linking": [
+    {
+     "span": "Would you",
+     "type": "palatalization",
+     "ipa": "/wʊdʒə/",
+     "noteJa": "Would の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「ウドゥ ユー」ではなく「ウジャ」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "startSec": 16.937,
+   "endSec": 21.91,
+   "text": "Here you go. And could you write your phone number too, in case we can't read the address?",
+   "translationJa": "どうぞ。それと、住所が読めない場合に備えて、電話番号も書いていただけますか。",
+   "chunks": [
+    {
+     "text": "Here you go.",
+     "startSec": 16.937,
+     "endSec": 17.397
+    },
+    {
+     "text": "And could you write your phone number too,",
+     "startSec": 17.397,
+     "endSec": 19.217
+    },
+    {
+     "text": "in case we can't read the address?",
+     "startSec": 19.597,
+     "endSec": 20.977
+    }
+   ],
+   "words": [
+    {
+     "text": "Here",
+     "startSec": 16.937,
+     "endSec": 17.057
+    },
+    {
+     "text": "you",
+     "startSec": 17.057,
+     "endSec": 17.157
+    },
+    {
+     "text": "go.",
+     "startSec": 17.157,
+     "endSec": 17.397
+    },
+    {
+     "text": "And",
+     "startSec": 17.397,
+     "endSec": 17.837
+    },
+    {
+     "text": "could",
+     "startSec": 17.837,
+     "endSec": 17.977
+    },
+    {
+     "text": "you",
+     "startSec": 17.977,
+     "endSec": 18.097
+    },
+    {
+     "text": "write",
+     "startSec": 18.097,
+     "endSec": 18.237
+    },
+    {
+     "text": "your",
+     "startSec": 18.237,
+     "endSec": 18.397
+    },
+    {
+     "text": "phone",
+     "startSec": 18.397,
+     "endSec": 18.617
+    },
+    {
+     "text": "number",
+     "startSec": 18.617,
+     "endSec": 18.857
+    },
+    {
+     "text": "too,",
+     "startSec": 18.857,
+     "endSec": 19.217
+    },
+    {
+     "text": "in",
+     "startSec": 19.597,
+     "endSec": 19.737
+    },
+    {
+     "text": "case",
+     "startSec": 19.737,
+     "endSec": 19.917
+    },
+    {
+     "text": "we",
+     "startSec": 19.917,
+     "endSec": 20.117
+    },
+    {
+     "text": "can't",
+     "startSec": 20.117,
+     "endSec": 20.397
+    },
+    {
+     "text": "read",
+     "startSec": 20.397,
+     "endSec": 20.497
+    },
+    {
+     "text": "the",
+     "startSec": 20.497,
+     "endSec": 20.637
+    },
+    {
+     "text": "address?",
+     "startSec": 20.637,
+     "endSec": 20.977
+    }
+   ],
+   "linking": [
+    {
+     "span": "could you",
+     "type": "palatalization",
+     "ipa": "/kʊdʒə/",
+     "noteJa": "could の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「クドゥ ユー」ではなく「クジャ」と聞こえます。"
+    },
+    {
+     "span": "write your",
+     "type": "palatalization",
+     "ipa": "/raɪtʃər/",
+     "noteJa": "write の語尾の /t/ が your の /j/ と融合して /tʃ/ になり、「ライト ヨア」ではなく「ライチャー」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "startSec": 22.41,
+   "endSec": 30.185,
+   "text": "Sure. I'll write my number and my aunt's number on the back. Is this box okay? It's full of books, so it's a little heavy.",
+   "translationJa": "もちろんです。私と叔母の電話番号を裏に書きます。この箱で大丈夫ですか。本がいっぱいで、少し重いのですが。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 22.41,
+     "endSec": 22.67
+    },
+    {
+     "text": "I'll write my number and my aunt's number on the back.",
+     "startSec": 23.01,
+     "endSec": 25.37
+    },
+    {
+     "text": "Is this box okay?",
+     "startSec": 25.37,
+     "endSec": 26.97
+    },
+    {
+     "text": "It's full of books,",
+     "startSec": 27.41,
+     "endSec": 28.17
+    },
+    {
+     "text": "so it's a little heavy.",
+     "startSec": 28.59,
+     "endSec": 29.61
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 22.41,
+     "endSec": 22.67
+    },
+    {
+     "text": "I'll",
+     "startSec": 23.01,
+     "endSec": 23.23
+    },
+    {
+     "text": "write",
+     "startSec": 23.23,
+     "endSec": 23.39
+    },
+    {
+     "text": "my",
+     "startSec": 23.39,
+     "endSec": 23.59
+    },
+    {
+     "text": "number",
+     "startSec": 23.59,
+     "endSec": 23.91
+    },
+    {
+     "text": "and",
+     "startSec": 23.91,
+     "endSec": 24.09
+    },
+    {
+     "text": "my",
+     "startSec": 24.09,
+     "endSec": 24.23
+    },
+    {
+     "text": "aunt's",
+     "startSec": 24.23,
+     "endSec": 24.59
+    },
+    {
+     "text": "number",
+     "startSec": 24.59,
+     "endSec": 24.87
+    },
+    {
+     "text": "on",
+     "startSec": 24.87,
+     "endSec": 25.03
+    },
+    {
+     "text": "the",
+     "startSec": 25.03,
+     "endSec": 25.13
+    },
+    {
+     "text": "back.",
+     "startSec": 25.13,
+     "endSec": 25.37
+    },
+    {
+     "text": "Is",
+     "startSec": 25.37,
+     "endSec": 26.05
+    },
+    {
+     "text": "this",
+     "startSec": 26.05,
+     "endSec": 26.19
+    },
+    {
+     "text": "box",
+     "startSec": 26.19,
+     "endSec": 26.47
+    },
+    {
+     "text": "okay?",
+     "startSec": 26.47,
+     "endSec": 26.97
+    },
+    {
+     "text": "It's",
+     "startSec": 27.41,
+     "endSec": 27.61
+    },
+    {
+     "text": "full",
+     "startSec": 27.61,
+     "endSec": 27.75
+    },
+    {
+     "text": "of",
+     "startSec": 27.75,
+     "endSec": 27.91
+    },
+    {
+     "text": "books,",
+     "startSec": 27.91,
+     "endSec": 28.17
+    },
+    {
+     "text": "so",
+     "startSec": 28.59,
+     "endSec": 28.79
+    },
+    {
+     "text": "it's",
+     "startSec": 28.79,
+     "endSec": 29.03
+    },
+    {
+     "text": "a",
+     "startSec": 29.03,
+     "endSec": 29.11
+    },
+    {
+     "text": "little",
+     "startSec": 29.11,
+     "endSec": 29.27
+    },
+    {
+     "text": "heavy.",
+     "startSec": 29.27,
+     "endSec": 29.61
+    }
+   ],
+   "linking": [
+    {
+     "span": "so it's",
+     "type": "intrusion",
+     "ipa": "/soʊ‿w‿ɪts/",
+     "noteJa": "so の母音 /oʊ/ の後ろに /w/ が挟まって it's につながり、「ソー イツ」ではなく「ソウィツ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "startSec": 30.685,
+   "endSec": 35.88,
+   "text": "Yes, it's fine. But I need to check the weight first, so could you put it on the scale for me?",
+   "translationJa": "ええ、大丈夫ですよ。ただ、まず重さを確認する必要があるので、量りに載せていただけますか。",
+   "chunks": [
+    {
+     "text": "Yes, it's fine.",
+     "startSec": 30.685,
+     "endSec": 31.605
+    },
+    {
+     "text": "But I need to check the weight first,",
+     "startSec": 31.905,
+     "endSec": 33.265
+    },
+    {
+     "text": "so could you put it on the scale for me?",
+     "startSec": 33.625,
+     "endSec": 35.105
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 30.685,
+     "endSec": 30.885
+    },
+    {
+     "text": "it's",
+     "startSec": 31.145,
+     "endSec": 31.305
+    },
+    {
+     "text": "fine.",
+     "startSec": 31.305,
+     "endSec": 31.605
+    },
+    {
+     "text": "But",
+     "startSec": 31.905,
+     "endSec": 32.045
+    },
+    {
+     "text": "I",
+     "startSec": 32.045,
+     "endSec": 32.145
+    },
+    {
+     "text": "need",
+     "startSec": 32.145,
+     "endSec": 32.285
+    },
+    {
+     "text": "to",
+     "startSec": 32.285,
+     "endSec": 32.405
+    },
+    {
+     "text": "check",
+     "startSec": 32.405,
+     "endSec": 32.565
+    },
+    {
+     "text": "the",
+     "startSec": 32.565,
+     "endSec": 32.725
+    },
+    {
+     "text": "weight",
+     "startSec": 32.725,
+     "endSec": 32.905
+    },
+    {
+     "text": "first,",
+     "startSec": 32.905,
+     "endSec": 33.265
+    },
+    {
+     "text": "so",
+     "startSec": 33.625,
+     "endSec": 33.745
+    },
+    {
+     "text": "could",
+     "startSec": 33.745,
+     "endSec": 33.885
+    },
+    {
+     "text": "you",
+     "startSec": 33.885,
+     "endSec": 33.985
+    },
+    {
+     "text": "put",
+     "startSec": 33.985,
+     "endSec": 34.165
+    },
+    {
+     "text": "it",
+     "startSec": 34.165,
+     "endSec": 34.285
+    },
+    {
+     "text": "on",
+     "startSec": 34.285,
+     "endSec": 34.385
+    },
+    {
+     "text": "the",
+     "startSec": 34.385,
+     "endSec": 34.485
+    },
+    {
+     "text": "scale",
+     "startSec": 34.485,
+     "endSec": 34.725
+    },
+    {
+     "text": "for",
+     "startSec": 34.725,
+     "endSec": 34.965
+    },
+    {
+     "text": "me?",
+     "startSec": 34.965,
+     "endSec": 35.105
+    }
+   ],
+   "linking": [
+    {
+     "span": "could you",
+     "type": "palatalization",
+     "ipa": "/kʊdʒə/",
+     "noteJa": "could の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「クドゥ ユー」ではなく「クジャ」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "startSec": 36.38,
+   "endSec": 42.731,
+   "text": "Okay. It says two kilos. How long does it take to get to Osaka? Will she get it this week?",
+   "translationJa": "わかりました。2 キロと出ています。大阪までどのくらいかかりますか。今週中に届きますか。",
+   "chunks": [
+    {
+     "text": "Okay.",
+     "startSec": 36.38,
+     "endSec": 36.7
+    },
+    {
+     "text": "It says two kilos.",
+     "startSec": 37.06,
+     "endSec": 38.42
+    },
+    {
+     "text": "How long does it take to get to Osaka?",
+     "startSec": 38.42,
+     "endSec": 40.46
+    },
+    {
+     "text": "Will she get it this week?",
+     "startSec": 41.16,
+     "endSec": 42.18
+    }
+   ],
+   "words": [
+    {
+     "text": "Okay.",
+     "startSec": 36.38,
+     "endSec": 36.7
+    },
+    {
+     "text": "It",
+     "startSec": 37.06,
+     "endSec": 37.26
+    },
+    {
+     "text": "says",
+     "startSec": 37.26,
+     "endSec": 37.46
+    },
+    {
+     "text": "two",
+     "startSec": 37.46,
+     "endSec": 37.8
+    },
+    {
+     "text": "kilos.",
+     "startSec": 37.8,
+     "endSec": 38.42
+    },
+    {
+     "text": "How",
+     "startSec": 38.42,
+     "endSec": 38.94
+    },
+    {
+     "text": "long",
+     "startSec": 38.94,
+     "endSec": 39.16
+    },
+    {
+     "text": "does",
+     "startSec": 39.16,
+     "endSec": 39.4
+    },
+    {
+     "text": "it",
+     "startSec": 39.4,
+     "endSec": 39.52
+    },
+    {
+     "text": "take",
+     "startSec": 39.52,
+     "endSec": 39.7
+    },
+    {
+     "text": "to",
+     "startSec": 39.7,
+     "endSec": 39.88
+    },
+    {
+     "text": "get",
+     "startSec": 39.88,
+     "endSec": 40.04
+    },
+    {
+     "text": "to",
+     "startSec": 40.04,
+     "endSec": 40.18
+    },
+    {
+     "text": "Osaka?",
+     "startSec": 40.18,
+     "endSec": 40.46
+    },
+    {
+     "text": "Will",
+     "startSec": 41.16,
+     "endSec": 41.24
+    },
+    {
+     "text": "she",
+     "startSec": 41.24,
+     "endSec": 41.44
+    },
+    {
+     "text": "get",
+     "startSec": 41.44,
+     "endSec": 41.64
+    },
+    {
+     "text": "it",
+     "startSec": 41.64,
+     "endSec": 41.76
+    },
+    {
+     "text": "this",
+     "startSec": 41.76,
+     "endSec": 41.94
+    },
+    {
+     "text": "week?",
+     "startSec": 41.94,
+     "endSec": 42.18
+    }
+   ],
+   "linking": [
+    {
+     "span": "get it",
+     "type": "flapping",
+     "ipa": "/ɡɛɾ‿ɪt/",
+     "noteJa": "get の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「ゲット イット」ではなく「ゲリット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "startSec": 43.231,
+   "endSec": 49.168,
+   "text": "It usually takes two days. Can you close the box with this tape? Then I'll put the stamps on top.",
+   "translationJa": "通常は 2 日かかります。このテープで箱を閉じていただけますか。それから私が上に切手を貼ります。",
+   "chunks": [
+    {
+     "text": "It usually takes two days.",
+     "startSec": 43.231,
+     "endSec": 44.651
+    },
+    {
+     "text": "Can you close the box with this tape?",
+     "startSec": 45.271,
+     "endSec": 46.731
+    },
+    {
+     "text": "Then I'll put the stamps on top.",
+     "startSec": 47.231,
+     "endSec": 48.591
+    }
+   ],
+   "words": [
+    {
+     "text": "It",
+     "startSec": 43.231,
+     "endSec": 43.351
+    },
+    {
+     "text": "usually",
+     "startSec": 43.351,
+     "endSec": 43.651
+    },
+    {
+     "text": "takes",
+     "startSec": 43.651,
+     "endSec": 44.031
+    },
+    {
+     "text": "two",
+     "startSec": 44.031,
+     "endSec": 44.311
+    },
+    {
+     "text": "days.",
+     "startSec": 44.311,
+     "endSec": 44.651
+    },
+    {
+     "text": "Can",
+     "startSec": 45.271,
+     "endSec": 45.371
+    },
+    {
+     "text": "you",
+     "startSec": 45.371,
+     "endSec": 45.471
+    },
+    {
+     "text": "close",
+     "startSec": 45.471,
+     "endSec": 45.691
+    },
+    {
+     "text": "the",
+     "startSec": 45.691,
+     "endSec": 45.911
+    },
+    {
+     "text": "box",
+     "startSec": 45.911,
+     "endSec": 46.131
+    },
+    {
+     "text": "with",
+     "startSec": 46.131,
+     "endSec": 46.371
+    },
+    {
+     "text": "this",
+     "startSec": 46.371,
+     "endSec": 46.511
+    },
+    {
+     "text": "tape?",
+     "startSec": 46.511,
+     "endSec": 46.731
+    },
+    {
+     "text": "Then",
+     "startSec": 47.231,
+     "endSec": 47.351
+    },
+    {
+     "text": "I'll",
+     "startSec": 47.351,
+     "endSec": 47.511
+    },
+    {
+     "text": "put",
+     "startSec": 47.511,
+     "endSec": 47.671
+    },
+    {
+     "text": "the",
+     "startSec": 47.671,
+     "endSec": 47.791
+    },
+    {
+     "text": "stamps",
+     "startSec": 47.791,
+     "endSec": 48.011
+    },
+    {
+     "text": "on",
+     "startSec": 48.011,
+     "endSec": 48.331
+    },
+    {
+     "text": "top.",
+     "startSec": 48.331,
+     "endSec": 48.591
+    }
+   ],
+   "linking": [
+    {
+     "span": "Can you",
+     "type": "linking",
+     "ipa": "/kæn‿ju/",
+     "noteJa": "Can の語尾の /n/ が you の /j/ につながり、「キャン ユー」ではなく「キャニュー」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "startSec": 49.668,
+   "endSec": 57.331,
+   "text": "Sure, no problem. Should I press the sides down too, or just the top? I want to make sure it stays closed.",
+   "translationJa": "ええ、問題ありません。横も押さえたほうがいいですか、それとも上だけですか。しっかり閉じておきたいので。",
+   "chunks": [
+    {
+     "text": "Sure, no problem.",
+     "startSec": 49.668,
+     "endSec": 50.988
+    },
+    {
+     "text": "Should I press the sides down too,",
+     "startSec": 51.348,
+     "endSec": 52.888
+    },
+    {
+     "text": "or just the top?",
+     "startSec": 53.268,
+     "endSec": 54.068
+    },
+    {
+     "text": "I want to make sure it stays closed.",
+     "startSec": 54.808,
+     "endSec": 56.688
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure,",
+     "startSec": 49.668,
+     "endSec": 49.908
+    },
+    {
+     "text": "no",
+     "startSec": 50.288,
+     "endSec": 50.528
+    },
+    {
+     "text": "problem.",
+     "startSec": 50.528,
+     "endSec": 50.988
+    },
+    {
+     "text": "Should",
+     "startSec": 51.348,
+     "endSec": 51.568
+    },
+    {
+     "text": "I",
+     "startSec": 51.568,
+     "endSec": 51.688
+    },
+    {
+     "text": "press",
+     "startSec": 51.688,
+     "endSec": 51.888
+    },
+    {
+     "text": "the",
+     "startSec": 51.888,
+     "endSec": 52.068
+    },
+    {
+     "text": "sides",
+     "startSec": 52.068,
+     "endSec": 52.348
+    },
+    {
+     "text": "down",
+     "startSec": 52.348,
+     "endSec": 52.608
+    },
+    {
+     "text": "too,",
+     "startSec": 52.608,
+     "endSec": 52.888
+    },
+    {
+     "text": "or",
+     "startSec": 53.268,
+     "endSec": 53.408
+    },
+    {
+     "text": "just",
+     "startSec": 53.408,
+     "endSec": 53.608
+    },
+    {
+     "text": "the",
+     "startSec": 53.608,
+     "endSec": 53.808
+    },
+    {
+     "text": "top?",
+     "startSec": 53.808,
+     "endSec": 54.068
+    },
+    {
+     "text": "I",
+     "startSec": 54.808,
+     "endSec": 55.068
+    },
+    {
+     "text": "want",
+     "startSec": 55.068,
+     "endSec": 55.228
+    },
+    {
+     "text": "to",
+     "startSec": 55.228,
+     "endSec": 55.388
+    },
+    {
+     "text": "make",
+     "startSec": 55.388,
+     "endSec": 55.548
+    },
+    {
+     "text": "sure",
+     "startSec": 55.548,
+     "endSec": 55.808
+    },
+    {
+     "text": "it",
+     "startSec": 55.808,
+     "endSec": 55.988
+    },
+    {
+     "text": "stays",
+     "startSec": 55.988,
+     "endSec": 56.208
+    },
+    {
+     "text": "closed.",
+     "startSec": 56.208,
+     "endSec": 56.688
+    }
+   ],
+   "linking": [
+    {
+     "span": "Should I",
+     "type": "flapping",
+     "ipa": "/ʃʊɾ‿aɪ/",
+     "noteJa": "should の /d/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「シュッド アイ」ではなく「シュライ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "startSec": 57.831,
+   "endSec": 62.484,
+   "text": "Just the top is fine. Here's your receipt. Thank you, and have a nice day!",
+   "translationJa": "上だけで大丈夫ですよ。こちらが領収書です。ありがとうございました。良い一日を！",
+   "chunks": [
+    {
+     "text": "Just the top is fine.",
+     "startSec": 57.831,
+     "endSec": 58.951
+    },
+    {
+     "text": "Here's your receipt.",
+     "startSec": 59.471,
+     "endSec": 60.111
+    },
+    {
+     "text": "Thank you, and have a nice day!",
+     "startSec": 60.551,
+     "endSec": 61.931
+    }
+   ],
+   "words": [
+    {
+     "text": "Just",
+     "startSec": 57.831,
+     "endSec": 58.011
+    },
+    {
+     "text": "the",
+     "startSec": 58.011,
+     "endSec": 58.191
+    },
+    {
+     "text": "top",
+     "startSec": 58.191,
+     "endSec": 58.391
+    },
+    {
+     "text": "is",
+     "startSec": 58.391,
+     "endSec": 58.611
+    },
+    {
+     "text": "fine.",
+     "startSec": 58.611,
+     "endSec": 58.951
+    },
+    {
+     "text": "Here's",
+     "startSec": 59.471,
+     "endSec": 59.651
+    },
+    {
+     "text": "your",
+     "startSec": 59.651,
+     "endSec": 59.751
+    },
+    {
+     "text": "receipt.",
+     "startSec": 59.751,
+     "endSec": 60.111
+    },
+    {
+     "text": "Thank",
+     "startSec": 60.551,
+     "endSec": 60.671
+    },
+    {
+     "text": "you,",
+     "startSec": 60.671,
+     "endSec": 60.911
+    },
+    {
+     "text": "and",
+     "startSec": 60.911,
+     "endSec": 61.191
+    },
+    {
+     "text": "have",
+     "startSec": 61.191,
+     "endSec": 61.371
+    },
+    {
+     "text": "a",
+     "startSec": 61.371,
+     "endSec": 61.451
+    },
+    {
+     "text": "nice",
+     "startSec": 61.451,
+     "endSec": 61.631
+    },
+    {
+     "text": "day!",
+     "startSec": 61.631,
+     "endSec": 61.931
+    }
+   ],
+   "linking": [
+    {
+     "span": "Here's your",
+     "type": "palatalization",
+     "ipa": "/hɪrʒər/",
+     "noteJa": "Here's の語尾の /z/ が your の /j/ と融合して /ʒ/ になり、「ヒアズ ヨア」ではなく「ヒアジャー」と聞こえます。"
+    }
+   ]
+  }
+ ]
+}

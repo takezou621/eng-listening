@@ -1,0 +1,109 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "at-the-camera-shop",
+ "lines": {
+  "L01_female.wav": {
+   "index": 1,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Hello. I have photos of my trip on this card. Could you print three of them for me?",
+   "chars": 83,
+   "durationSec": 5.075,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_male.wav": {
+   "index": 2,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Sure. Here, put it in that machine and touch the screen. We can print them while you wait.",
+   "chars": 90,
+   "durationSec": 5.143,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_female.wav": {
+   "index": 3,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Okay. I see the photos on the screen now. They are all a little dark, but I just want to pick the best three.",
+   "chars": 109,
+   "durationSec": 6.982,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_male.wav": {
+   "index": 4,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "The machine can fix the brightness for you. See the button on the right? Press it, and the photo gets a little brighter.",
+   "chars": 120,
+   "durationSec": 6.404,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_female.wav": {
+   "index": 5,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Oh, I see it. That looks much better. How much is a print? I want two of each, so I can send one to my parents.",
+   "chars": 111,
+   "durationSec": 8.527,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_male.wav": {
+   "index": 6,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "It's fifty yen a print. So three photos, two of each, is six prints. Do you want a small album, too? We have a sale today.",
+   "chars": 122,
+   "durationSec": 8.163,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_female.wav": {
+   "index": 7,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Yes, please. I also have a video on the card. Is there a way to put it on a DVD, or are DVDs too old-fashioned now?",
+   "chars": 115,
+   "durationSec": 8.446,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_male.wav": {
+   "index": 8,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Yes, we can still do that. It takes a little longer, so you would have to come back in an hour. You are welcome to leave the card here.",
+   "chars": 135,
+   "durationSec": 7.348,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_female.wav": {
+   "index": 9,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Great. I'll go out for a coffee and come back. How about the prints? Should I pay now, or when I return?",
+   "chars": 104,
+   "durationSec": 6.991,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_male.wav": {
+   "index": 10,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "You can pay all at once when you return. I'll put your name on the bag, and I'll see you in an hour.",
+   "chars": 100,
+   "durationSec": 5.479,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 115,
+  "lessonRequests": 1,
+  "monthChars": 118183,
+  "monthRequests": 1556,
+  "monthlyStopChars": 900000
+ }
+}
