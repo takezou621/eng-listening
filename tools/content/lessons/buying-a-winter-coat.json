@@ -1,0 +1,236 @@
+{
+  "id": "buying-a-winter-coat",
+  "title": "Buying a Winter Coat",
+  "titleJa": "冬用のコートを買いに行く",
+  "type": "conversation",
+  "level": "intermediate",
+  "category": "winter-coat",
+  "speakerNames": {
+    "male": "Daniel",
+    "female": "Emma"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "female",
+      "text": "Excuse me, can I try on that brown coat in the window?",
+      "chunks": [
+        "Excuse me,",
+        "can I try on that brown coat in the window?"
+      ],
+      "translationJa": "すみません、ショーウィンドウのあの茶色いコートを試着できますか。",
+      "linking": [
+        {
+          "span": "that brown",
+          "type": "assimilation",
+          "ipa": "/ðæp ˈbraʊn/",
+          "noteJa": "that の語尾の /t/ が次の両唇音 /b/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ザット ブラウン」ではなく「ザップラウン」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "male",
+      "text": "That brown one is a very good pick, and it's warm. What size do you usually take in coats?",
+      "chunks": [
+        "That brown one is a very good pick, and it's warm.",
+        "What size do you usually take in coats?"
+      ],
+      "translationJa": "その茶色はとてもいい選択ですし、暖かいですよ。コートでは普段どのサイズを着ますか。",
+      "linking": [
+        {
+          "span": "good pick,",
+          "type": "assimilation",
+          "ipa": "/ɡʊb ˈpɪk/",
+          "noteJa": "good の語尾の /d/ が次の両唇音 /p/ の影響で /b/ に変わり、「グッド ピック」ではなく「グッブピック」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "female",
+      "text": "I take a medium, but I like a loose fit in case I wear a thick sweater.",
+      "chunks": [
+        "I take a medium,",
+        "but I like a loose fit",
+        "in case I wear a thick sweater."
+      ],
+      "translationJa": "M サイズですが、厚いセーターを着る場合に備えて、少しゆとりのあるものが好きです。",
+      "linking": [
+        {
+          "span": "in case",
+          "type": "assimilation",
+          "ipa": "/ɪŋ ˈkeɪs/",
+          "noteJa": "in の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「イン ケース」ではなく「イングケース」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "male",
+      "text": "Then I can give you this one in a large. It's discounted until Sunday afternoon, so today is a good opportunity.",
+      "chunks": [
+        "Then I can give you this one in a large.",
+        "It's discounted until Sunday afternoon,",
+        "so today is a good opportunity."
+      ],
+      "translationJa": "ではこちらの L サイズをお渡しできますよ。日曜の午後まで値引き中なので、今日が買い時ですよ。",
+      "linking": [
+        {
+          "span": "can give",
+          "type": "assimilation",
+          "ipa": "/kəŋ ˈɡɪv/",
+          "noteJa": "弱形の can (/kən/) の語尾の /n/ が次の軟口蓋音 /ɡ/ に合わせて /ŋ/ に変わり、「キャン ギヴ」ではなく「カンギヴ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "female",
+      "text": "Great. Can I put it on right here in front of that big mirror?",
+      "chunks": [
+        "Great.",
+        "Can I put it on right here",
+        "in front of that big mirror?"
+      ],
+      "translationJa": "いいですね。あの大きい鏡の前で試着してもいいですか。",
+      "linking": [
+        {
+          "span": "that big",
+          "type": "assimilation",
+          "ipa": "/ðæb ˈbɪɡ/",
+          "noteJa": "that の語尾の /t/ が次の両唇音 /b/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ザット ビッグ」ではなく「ザップビッグ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "male",
+      "text": "There's a big mirror just past the green coats, on the left side.",
+      "chunks": [
+        "There's a big mirror",
+        "just past the green coats, on the left side."
+      ],
+      "translationJa": "緑のコートの奥の左側に大きな鏡があります。",
+      "linking": [
+        {
+          "span": "green coats,",
+          "type": "assimilation",
+          "ipa": "/ɡriːŋ ˈkoʊts/",
+          "noteJa": "green の語尾の /n/ が次の軟口蓋音 /k/ に引きずられて /ŋ/ に変わり、「グリーン コーツ」ではなく「グリーンゴーツ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "female",
+      "text": "I like it. It's light, but it feels warm. Does it come in black as well?",
+      "chunks": [
+        "I like it.",
+        "It's light, but it feels warm.",
+        "Does it come in black as well?"
+      ],
+      "translationJa": "気に入りました。軽いのに暖かい感じがします。黒もありますか。",
+      "linking": [
+        {
+          "span": "in black",
+          "type": "assimilation",
+          "ipa": "/ɪm ˈblæk/",
+          "noteJa": "in の語尾の /n/ が次の両唇音 /b/ に合わせて /m/ に変わり、「イン ブラック」ではなく「イムブラック」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "male",
+      "text": "Yes, and the black one is on sale this week, too. It comes to eighty dollars with tax.",
+      "chunks": [
+        "Yes, and the black one is on sale this week, too.",
+        "It comes to eighty dollars with tax."
+      ],
+      "translationJa": "ええ、黒もセール対象です。税込みで 80 ドルになります。",
+      "linking": [
+        {
+          "span": "It comes",
+          "type": "assimilation",
+          "ipa": "/ɪk ˈkʌmz/",
+          "noteJa": "It の語尾の /t/ が次の軟口蓋音 /k/ の影響で /k/ に近づき、破裂せずに次へ移るため、「イット カムズ」ではなく「イッカムズ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "female",
+      "text": "Good. In that case, I'll take the black one in a large.",
+      "chunks": [
+        "Good.",
+        "In that case,",
+        "I'll take the black one in a large."
+      ],
+      "translationJa": "わかりました。それでは黒の L サイズにします。",
+      "linking": [
+        {
+          "span": "that case,",
+          "type": "assimilation",
+          "ipa": "/ðæk ˈkeɪs/",
+          "noteJa": "that の語尾の /t/ が次の軟口蓋音 /k/ の影響で /k/ に近づき、破裂せずに次へ移るため、「ザット ケース」ではなく「ザックケイス」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "male",
+      "text": "Good choice. A wool hat would keep you warm. They're in that bin by the door.",
+      "chunks": [
+        "Good choice.",
+        "A wool hat would keep you warm.",
+        "They're in that bin by the door."
+      ],
+      "translationJa": "いい選択です。ウールの帽子も暖かいですよ。ドアのそばのかごに入っています。",
+      "linking": [
+        {
+          "span": "that bin",
+          "type": "assimilation",
+          "ipa": "/ðæb ˈbɪn/",
+          "noteJa": "that の語尾の /t/ が次の両唇音 /b/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ザット ビン」ではなく「ザッビン」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "female",
+      "text": "Sure, why not? I can put the hat in the same bag.",
+      "chunks": [
+        "Sure, why not?",
+        "I can put the hat in the same bag."
+      ],
+      "translationJa": "じゃあ、お願いします。帽子は同じ袋に入れてもらえますか。",
+      "linking": [
+        {
+          "span": "can put",
+          "type": "assimilation",
+          "ipa": "/kəm ˈpʊt/",
+          "noteJa": "弱形の can (/kən/) の語尾の /n/ が次の両唇音 /p/ に合わせて /m/ に変わり、「キャン プット」ではなく「カムプット」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "speaker": "male",
+      "text": "In that case, your total is ninety dollars. Thank you, and stay warm this winter!",
+      "chunks": [
+        "In that case, your total is ninety dollars.",
+        "Thank you, and stay warm this winter!"
+      ],
+      "translationJa": "それだと合計 90 ドルです。ありがとうございました。この冬も暖かくお過ごしください！",
+      "linking": [
+        {
+          "span": "that case,",
+          "type": "assimilation",
+          "ipa": "/ðæk ˈkeɪs/",
+          "noteJa": "that の語尾の /t/ が次の軟口蓋音 /k/ の影響で /k/ に近づき、破裂せずに次へ移るため、「ザット ケース」ではなく「ザックケイス」のように聞こえます。"
+        }
+      ]
+    }
+  ]
+}

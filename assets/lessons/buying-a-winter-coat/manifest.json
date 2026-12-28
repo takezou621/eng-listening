@@ -1,0 +1,127 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "buying-a-winter-coat",
+ "lines": {
+  "L01_female.wav": {
+   "index": 1,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Excuse me, can I try on that brown coat in the window?",
+   "chars": 54,
+   "durationSec": 3.738,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_male.wav": {
+   "index": 2,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "That brown one is a very good pick, and it's warm. What size do you usually take in coats?",
+   "chars": 90,
+   "durationSec": 5.838,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_female.wav": {
+   "index": 3,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "I take a medium, but I like a loose fit in case I wear a thick sweater.",
+   "chars": 71,
+   "durationSec": 4.66,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_male.wav": {
+   "index": 4,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Then I can give you this one in a large. It's discounted until Sunday afternoon, so today is a good opportunity.",
+   "chars": 112,
+   "durationSec": 6.626,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_female.wav": {
+   "index": 5,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Great. Can I put it on right here in front of that big mirror?",
+   "chars": 62,
+   "durationSec": 4.011,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_male.wav": {
+   "index": 6,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "There's a big mirror just past the green coats, on the left side.",
+   "chars": 65,
+   "durationSec": 4.058,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_female.wav": {
+   "index": 7,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "I like it. It's light, but it feels warm. Does it come in black as well?",
+   "chars": 72,
+   "durationSec": 5.141,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_male.wav": {
+   "index": 8,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Yes, and the black one is on sale this week, too. It comes to eighty dollars with tax.",
+   "chars": 86,
+   "durationSec": 5.667,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_female.wav": {
+   "index": 9,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Good. In that case, I'll take the black one in a large.",
+   "chars": 55,
+   "durationSec": 4.061,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_male.wav": {
+   "index": 10,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Good choice. A wool hat would keep you warm. They're in that bin by the door.",
+   "chars": 77,
+   "durationSec": 4.698,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_female.wav": {
+   "index": 11,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Sure, why not? I can put the hat in the same bag.",
+   "chars": 49,
+   "durationSec": 3.72,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L12_male.wav": {
+   "index": 12,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "In that case, your total is ninety dollars. Thank you, and stay warm this winter!",
+   "chars": 81,
+   "durationSec": 4.891,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 189,
+  "lessonRequests": 2,
+  "monthChars": 109147,
+  "monthRequests": 1473,
+  "monthlyStopChars": 900000
+ }
+}
