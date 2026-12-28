@@ -22,28 +22,28 @@
       "linking": [
         {
           "span": "tried to",
-          "type": "linking",
-          "ipa": "/traɪd‿tu/",
-          "noteJa": "tried の語尾の /d/ が to の /t/ と重なり、「トライド トゥ」ではなく「トライドゥ」のように一息で聞こえます。"
+          "type": "elision",
+          "ipa": "/traɪ(d)‿tə/",
+          "noteJa": "tried の語尾の /d/ が次の /t/ の前でほとんど聞こえなくなり、「トライドゥ トゥ」ではなく「トライトゥ」のように聞こえます。"
         },
         {
           "span": "went out",
-          "type": "linking",
-          "ipa": "/wɛnt‿aʊt/",
-          "noteJa": "went の語尾の /t/ が out の母音につながり、「ウェント アウト」ではなく「ウェナウト」のように聞こえます。"
+          "type": "elision",
+          "ipa": "/wɛn(t)‿aʊt/",
+          "noteJa": "went の語尾の /t/ が次の母音の前で落ちて、「ウェント アウト」ではなく「ウェナウト」のように聞こえます。"
         }
       ]
     },
     {
       "index": 2,
       "speaker": "narrator",
-      "text": "At the store, the idea was to buy everything on my list. But I saw a new kind of chocolate and threw it in the basket, too.",
+      "text": "At the store, the idea was to buy only what was on my list. But I saw a new kind of chocolate and threw it in the basket, too.",
       "chunks": [
-        "At the store, the idea was to buy everything on my list.",
+        "At the store, the idea was to buy only what was on my list.",
         "But I saw a new kind of chocolate",
         "and threw it in the basket, too."
       ],
-      "translationJa": "お店では、リストのものを全部買うつもりでした。でも、新しい種類のチョコレートを見つけて、それもかごに入れてしまいました。",
+      "translationJa": "お店では、リストにあるものだけを買うつもりでした。でも、新しい種類のチョコレートを見つけて、それもかごに入れてしまいました。",
       "linking": [
         {
           "span": "the idea",
@@ -82,37 +82,37 @@
     {
       "index": 4,
       "speaker": "narrator",
-      "text": "The recipe said to mix the butter and sugar until the mix looks light. My arm got tired after three minutes, so I took a short break.",
+      "text": "The recipe said to mix the butter and sugar until it looked light and fluffy. My arm got tired after three minutes, so I took a short break.",
       "chunks": [
         "The recipe said to mix the butter and sugar",
-        "until the mix looks light.",
+        "until it looked light and fluffy.",
         "My arm got tired after three minutes,",
         "so I took a short break."
       ],
-      "translationJa": "レシピには、混ぜたものが白っぽくなるまでバターと砂糖を混ぜると書いてありました。3 分で腕が疲れたので、少し休憩しました。",
+      "translationJa": "レシピには、白っぽくふわふわになるまでバターと砂糖を混ぜると書いてありました。3 分で腕が疲れたので、少し休憩しました。",
       "linking": [
         {
-          "span": "mix looks",
-          "type": "linking",
-          "ipa": "/mɪks‿lʊks/",
-          "noteJa": "mix の語尾の /s/ が looks の /l/ につながり、「ミックス ルックス」ではなく「ミックスルックス」のように一息で聞こえます。"
+          "span": "looked light",
+          "type": "elision",
+          "ipa": "/lʊk(t)‿laɪt/",
+          "noteJa": "looked の語尾の /t/ が次の /l/ の前で落ちて、「ルックト ライト」ではなく「ルックライト」のように聞こえます。"
         }
       ]
     },
     {
       "index": 5,
       "speaker": "narrator",
-      "text": "Then I added two eggs and a little vanilla. I didn't have vanilla, so I used honey instead, and I hoped it would be okay.",
+      "text": "Then I added two eggs. The recipe also needed a little vanilla, but I didn't have any, so I used honey instead.",
       "chunks": [
-        "Then I added two eggs and a little vanilla.",
-        "I didn't have vanilla,",
-        "so I used honey instead,",
-        "and I hoped it would be okay."
+        "Then I added two eggs.",
+        "The recipe also needed a little vanilla,",
+        "but I didn't have any,",
+        "so I used honey instead."
       ],
-      "translationJa": "それから卵 2 個と少々のバニラを加えました。バニラがなかったので、代わりにはちみつを使って、うまくいくことを祈りました。",
+      "translationJa": "それから卵 2 個を加えました。レシピでは少々のバニラも必要でしたが、手元になかったので、代わりにはちみつを使いました。",
       "linking": [
         {
-          "span": "two eggs",
+          "span": "two eggs.",
           "type": "intrusion",
           "ipa": "/tu‿w‿ɛɡz/",
           "noteJa": "two の母音 /u/ の後ろに /w/ が挟まって eggs につながり、「トゥー エッグズ」ではなく「トゥーウェッグズ」のように聞こえます。"
@@ -122,13 +122,13 @@
     {
       "index": 6,
       "speaker": "narrator",
-      "text": "After that, I poured in the flour slowly. The recipe said to do it in three steps, but I did it all at once because I was excited.",
+      "text": "After that, I added the flour. The recipe said to do it in three steps, but I did it all at once because I was excited.",
       "chunks": [
-        "After that, I poured in the flour slowly.",
+        "After that, I added the flour.",
         "The recipe said to do it in three steps,",
         "but I did it all at once because I was excited."
       ],
-      "translationJa": "その後、小麦粉をゆっくり入れました。レシピには 3 回に分けてと書いてありましたが、私は興奮して一度に全部入れてしまいました。",
+      "translationJa": "その後、小麦粉を加えました。レシピには 3 回に分けてと書いてありましたが、私は興奮して一度に全部入れてしまいました。",
       "linking": [
         {
           "span": "do it",
@@ -138,29 +138,29 @@
         },
         {
           "span": "did it",
-          "type": "intrusion",
-          "ipa": "/dɪd‿j‿ɪt/",
-          "noteJa": "did の母音 /ɪ/ の後ろに /j/ が挟まって it につながり、「ディドゥ イット」ではなく「ディディット」のように一息で聞こえます。"
+          "type": "flapping",
+          "ipa": "/dɪɾ‿ɪt/",
+          "noteJa": "did の /d/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「ディドゥ イット」ではなく「ディリット」のように聞こえます。"
         }
       ]
     },
     {
       "index": 7,
       "speaker": "narrator",
-      "text": "A cloud of flour went up, and I had to open a window. My cat, Mugi, came in to see it, and she got some flour on her nose.",
+      "text": "A cloud of flour went up, and I had to open a window. My cat, Mugi, came in to see what happened, and she got some flour on her nose.",
       "chunks": [
         "A cloud of flour went up,",
         "and I had to open a window.",
-        "My cat, Mugi, came in to see it,",
+        "My cat, Mugi, came in to see what happened,",
         "and she got some flour on her nose."
       ],
-      "translationJa": "小麦粉が粉塵のように舞い上がり、窓を開けないといけませんでした。猫のムギがそれを見に来て、鼻に小麦粉がついてしまいました。",
+      "translationJa": "小麦粉が粉塵のように舞い上がり、窓を開けないといけませんでした。猫のムギが何が起きたのか見に来て、鼻に小麦粉がついてしまいました。",
       "linking": [
         {
-          "span": "see it,",
-          "type": "intrusion",
-          "ipa": "/si‿j‿ɪt/",
-          "noteJa": "see の母音 /i/ の後ろに /j/ が挟まって it につながり、「シー イット」ではなく「シーヤット」のように聞こえます。"
+          "span": "flour went",
+          "type": "linking",
+          "ipa": "/ˈflaʊər‿wɛnt/",
+          "noteJa": "flour の語尾の /r/ が went の /w/ につながり、「フラワー ウェント」ではなく「フラワーウェント」のように一息で聞こえます。"
         }
       ]
     },
@@ -186,14 +186,14 @@
     {
       "index": 9,
       "speaker": "narrator",
-      "text": "I put them on a tray and set the timer for twelve minutes. While I waited, I threw the dirty bowls in the sink and filled it with water.",
+      "text": "I put them on a tray and set the timer for twelve minutes. While I waited, I put the dirty bowls in the sink and filled it with water.",
       "chunks": [
         "I put them on a tray and set the timer for twelve minutes.",
         "While I waited,",
-        "I threw the dirty bowls in the sink",
+        "I put the dirty bowls in the sink",
         "and filled it with water."
       ],
-      "translationJa": "それらをトレイに並べて、タイマーを 12 分にセットしました。待っている間に、汚れたボールをシンクに入れて水をためました。",
+      "translationJa": "それらをトレイに並べて、タイマーを 12 分にセットしました。待っている間に、汚れたボウルをシンクに入れて水をためました。",
       "linking": [
         {
           "span": "filled it",
@@ -226,20 +226,20 @@
     {
       "index": 11,
       "speaker": "narrator",
-      "text": "The first one was a little hard, but the second one was very easy to eat. I ate three, and then I shared the rest with my family.",
+      "text": "The first one was a little hard, but the second one was much softer. I ate three, and then I shared the rest with my family.",
       "chunks": [
         "The first one was a little hard,",
-        "but the second one was very easy to eat.",
+        "but the second one was much softer.",
         "I ate three,",
         "and then I shared the rest with my family."
       ],
-      "translationJa": "1 つ目は少し硬かったですが、2 つ目はとても食べやすかったです。3 つ食べて、残りは家族のために箱に入れました。",
+      "translationJa": "1 つ目は少し硬かったですが、2 つ目はずっと柔らかでした。3 つ食べて、残りは家族と分けました。",
       "linking": [
         {
-          "span": "very easy",
+          "span": "three, and",
           "type": "intrusion",
-          "ipa": "/ˈvɛri‿j‿ˈiːzi/",
-          "noteJa": "very の母音 /i/ の後ろに /j/ が挟まって easy につながり、「ベリー イージー」ではなく「ベリヤイージー」のように聞こえます。"
+          "ipa": "/θri‿j‿ænd/",
+          "noteJa": "three の母音 /i/ の後ろに /j/ が挟まって and につながり、「スリー アンド」ではなく「スリーヤンド」のように聞こえます。"
         }
       ]
     }

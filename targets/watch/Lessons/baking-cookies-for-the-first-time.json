@@ -6,7 +6,7 @@
  "level": "beginner",
  "category": "baking-cookies",
  "audio": "audio.m4a",
- "durationSec": 95.97,
+ "durationSec": 96.182,
  "speakerNames": {
   "narrator": "Narrator"
  },
@@ -17,7 +17,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-28T19:10:07Z",
+ "generatedAtUtc": "2026-12-28T19:30:08Z",
  "sentences": [
   {
    "index": 0,
@@ -183,15 +183,15 @@
    "linking": [
     {
      "span": "tried to",
-     "type": "linking",
-     "ipa": "/traɪd‿tu/",
-     "noteJa": "tried の語尾の /d/ が to の /t/ と重なり、「トライド トゥ」ではなく「トライドゥ」のように一息で聞こえます。"
+     "type": "elision",
+     "ipa": "/traɪ(d)‿tə/",
+     "noteJa": "tried の語尾の /d/ が次の /t/ の前でほとんど聞こえなくなり、「トライドゥ トゥ」ではなく「トライトゥ」のように聞こえます。"
     },
     {
      "span": "went out",
-     "type": "linking",
-     "ipa": "/wɛnt‿aʊt/",
-     "noteJa": "went の語尾の /t/ が out の母音につながり、「ウェント アウト」ではなく「ウェナウト」のように聞こえます。"
+     "type": "elision",
+     "ipa": "/wɛn(t)‿aʊt/",
+     "noteJa": "went の語尾の /t/ が次の母音の前で落ちて、「ウェント アウト」ではなく「ウェナウト」のように聞こえます。"
     }
    ]
   },
@@ -199,24 +199,24 @@
    "index": 1,
    "speaker": "narrator",
    "startSec": 9.21,
-   "endSec": 17.367,
-   "text": "At the store, the idea was to buy everything on my list. But I saw a new kind of chocolate and threw it in the basket, too.",
-   "translationJa": "お店では、リストのものを全部買うつもりでした。でも、新しい種類のチョコレートを見つけて、それもかごに入れてしまいました。",
+   "endSec": 17.661,
+   "text": "At the store, the idea was to buy only what was on my list. But I saw a new kind of chocolate and threw it in the basket, too.",
+   "translationJa": "お店では、リストにあるものだけを買うつもりでした。でも、新しい種類のチョコレートを見つけて、それもかごに入れてしまいました。",
    "chunks": [
     {
-     "text": "At the store, the idea was to buy everything on my list.",
+     "text": "At the store, the idea was to buy only what was on my list.",
      "startSec": 9.21,
-     "endSec": 12.19
+     "endSec": 12.47
     },
     {
      "text": "But I saw a new kind of chocolate",
-     "startSec": 13.11,
-     "endSec": 14.67
+     "startSec": 13.25,
+     "endSec": 14.97
     },
     {
      "text": "and threw it in the basket, too.",
-     "startSec": 14.67,
-     "endSec": 16.47
+     "startSec": 14.97,
+     "endSec": 16.77
     }
    ],
    "words": [
@@ -237,123 +237,133 @@
     },
     {
      "text": "the",
-     "startSec": 10.07,
+     "startSec": 10.05,
      "endSec": 10.15
     },
     {
      "text": "idea",
      "startSec": 10.15,
-     "endSec": 10.43
+     "endSec": 10.39
     },
     {
      "text": "was",
-     "startSec": 10.43,
-     "endSec": 10.73
+     "startSec": 10.39,
+     "endSec": 10.71
     },
     {
      "text": "to",
-     "startSec": 10.73,
+     "startSec": 10.71,
      "endSec": 10.89
     },
     {
      "text": "buy",
      "startSec": 10.89,
-     "endSec": 11.05
+     "endSec": 11.09
     },
     {
-     "text": "everything",
-     "startSec": 11.05,
-     "endSec": 11.47
+     "text": "only",
+     "startSec": 11.09,
+     "endSec": 11.51
     },
     {
-     "text": "on",
-     "startSec": 11.47,
-     "endSec": 11.77
+     "text": "what",
+     "startSec": 11.51,
+     "endSec": 11.75
     },
     {
-     "text": "my",
-     "startSec": 11.77,
+     "text": "was",
+     "startSec": 11.75,
      "endSec": 11.91
     },
     {
-     "text": "list.",
+     "text": "on",
      "startSec": 11.91,
-     "endSec": 12.19
+     "endSec": 12.05
+    },
+    {
+     "text": "my",
+     "startSec": 12.05,
+     "endSec": 12.21
+    },
+    {
+     "text": "list.",
+     "startSec": 12.21,
+     "endSec": 12.47
     },
     {
      "text": "But",
-     "startSec": 13.11,
-     "endSec": 13.21
+     "startSec": 13.25,
+     "endSec": 13.51
     },
     {
      "text": "I",
-     "startSec": 13.21,
-     "endSec": 13.37
+     "startSec": 13.51,
+     "endSec": 13.65
     },
     {
      "text": "saw",
-     "startSec": 13.37,
-     "endSec": 13.63
+     "startSec": 13.65,
+     "endSec": 13.93
     },
     {
      "text": "a",
-     "startSec": 13.63,
-     "endSec": 13.79
+     "startSec": 13.93,
+     "endSec": 14.09
     },
     {
      "text": "new",
-     "startSec": 13.79,
-     "endSec": 13.97
+     "startSec": 14.09,
+     "endSec": 14.25
     },
     {
      "text": "kind",
-     "startSec": 13.97,
-     "endSec": 14.27
+     "startSec": 14.25,
+     "endSec": 14.55
     },
     {
      "text": "of",
-     "startSec": 14.27,
-     "endSec": 14.41
+     "startSec": 14.55,
+     "endSec": 14.69
     },
     {
      "text": "chocolate",
-     "startSec": 14.41,
-     "endSec": 14.67
+     "startSec": 14.69,
+     "endSec": 14.97
     },
     {
      "text": "and",
-     "startSec": 14.67,
-     "endSec": 15.07
+     "startSec": 14.97,
+     "endSec": 15.35
     },
     {
      "text": "threw",
-     "startSec": 15.07,
-     "endSec": 15.29
+     "startSec": 15.35,
+     "endSec": 15.59
     },
     {
      "text": "it",
-     "startSec": 15.29,
-     "endSec": 15.49
+     "startSec": 15.59,
+     "endSec": 15.77
     },
     {
      "text": "in",
-     "startSec": 15.49,
-     "endSec": 15.57
+     "startSec": 15.77,
+     "endSec": 15.87
     },
     {
      "text": "the",
-     "startSec": 15.57,
-     "endSec": 15.67
+     "startSec": 15.87,
+     "endSec": 15.97
     },
     {
      "text": "basket,",
-     "startSec": 15.67,
-     "endSec": 16.01
+     "startSec": 15.97,
+     "endSec": 16.25
     },
     {
      "text": "too.",
-     "startSec": 16.31,
-     "endSec": 16.47
+     "startSec": 16.59,
+     "endSec": 16.77
     }
    ],
    "linking": [
@@ -374,167 +384,167 @@
   {
    "index": 2,
    "speaker": "narrator",
-   "startSec": 17.867,
-   "endSec": 25.732,
+   "startSec": 18.161,
+   "endSec": 26.027,
    "text": "When I got home, I put the butter on the table to soften. I also turned on the oven so it would be ready in ten minutes.",
    "translationJa": "家に帰ると、バターを柔らかくするためにテーブルに置きました。10 分後に使えるように、オーブンもつけました。",
    "chunks": [
     {
      "text": "When I got home,",
-     "startSec": 17.867,
-     "endSec": 18.627
+     "startSec": 18.161,
+     "endSec": 18.921
     },
     {
      "text": "I put the butter on the table to soften.",
-     "startSec": 18.987,
-     "endSec": 20.747
+     "startSec": 19.281,
+     "endSec": 21.041
     },
     {
      "text": "I also turned on the oven",
-     "startSec": 21.687,
-     "endSec": 22.987
+     "startSec": 21.981,
+     "endSec": 23.281
     },
     {
      "text": "so it would be ready in ten minutes.",
-     "startSec": 22.987,
-     "endSec": 24.747
+     "startSec": 23.281,
+     "endSec": 25.041
     }
    ],
    "words": [
     {
      "text": "When",
-     "startSec": 17.867,
-     "endSec": 17.967
+     "startSec": 18.161,
+     "endSec": 18.261
     },
     {
      "text": "I",
-     "startSec": 17.967,
-     "endSec": 18.107
+     "startSec": 18.261,
+     "endSec": 18.401
     },
     {
      "text": "got",
-     "startSec": 18.107,
-     "endSec": 18.307
+     "startSec": 18.401,
+     "endSec": 18.601
     },
     {
      "text": "home,",
-     "startSec": 18.307,
-     "endSec": 18.627
+     "startSec": 18.601,
+     "endSec": 18.921
     },
     {
      "text": "I",
-     "startSec": 18.987,
-     "endSec": 19.067
+     "startSec": 19.281,
+     "endSec": 19.361
     },
     {
      "text": "put",
-     "startSec": 19.067,
-     "endSec": 19.247
+     "startSec": 19.361,
+     "endSec": 19.541
     },
     {
      "text": "the",
-     "startSec": 19.247,
-     "endSec": 19.387
+     "startSec": 19.541,
+     "endSec": 19.681
     },
     {
      "text": "butter",
-     "startSec": 19.387,
-     "endSec": 19.627
+     "startSec": 19.681,
+     "endSec": 19.921
     },
     {
      "text": "on",
-     "startSec": 19.627,
-     "endSec": 19.827
+     "startSec": 19.921,
+     "endSec": 20.121
     },
     {
      "text": "the",
-     "startSec": 19.827,
-     "endSec": 19.947
+     "startSec": 20.121,
+     "endSec": 20.241
     },
     {
      "text": "table",
-     "startSec": 19.947,
-     "endSec": 20.187
+     "startSec": 20.241,
+     "endSec": 20.481
     },
     {
      "text": "to",
-     "startSec": 20.187,
-     "endSec": 20.487
+     "startSec": 20.481,
+     "endSec": 20.781
     },
     {
      "text": "soften.",
-     "startSec": 20.487,
-     "endSec": 20.747
+     "startSec": 20.781,
+     "endSec": 21.041
     },
     {
      "text": "I",
-     "startSec": 21.687,
-     "endSec": 21.807
+     "startSec": 21.981,
+     "endSec": 22.101
     },
     {
      "text": "also",
-     "startSec": 21.807,
-     "endSec": 22.007
+     "startSec": 22.101,
+     "endSec": 22.301
     },
     {
      "text": "turned",
-     "startSec": 22.007,
-     "endSec": 22.447
+     "startSec": 22.301,
+     "endSec": 22.741
     },
     {
      "text": "on",
-     "startSec": 22.447,
-     "endSec": 22.627
+     "startSec": 22.741,
+     "endSec": 22.921
     },
     {
      "text": "the",
-     "startSec": 22.627,
-     "endSec": 22.767
+     "startSec": 22.921,
+     "endSec": 23.061
     },
     {
      "text": "oven",
-     "startSec": 22.767,
-     "endSec": 22.987
+     "startSec": 23.061,
+     "endSec": 23.281
     },
     {
      "text": "so",
-     "startSec": 22.987,
-     "endSec": 23.327
+     "startSec": 23.281,
+     "endSec": 23.621
     },
     {
      "text": "it",
-     "startSec": 23.327,
-     "endSec": 23.487
+     "startSec": 23.621,
+     "endSec": 23.781
     },
     {
      "text": "would",
-     "startSec": 23.487,
-     "endSec": 23.627
+     "startSec": 23.781,
+     "endSec": 23.921
     },
     {
      "text": "be",
-     "startSec": 23.627,
-     "endSec": 23.767
+     "startSec": 23.921,
+     "endSec": 24.061
     },
     {
      "text": "ready",
-     "startSec": 23.767,
-     "endSec": 23.967
+     "startSec": 24.061,
+     "endSec": 24.261
     },
     {
      "text": "in",
-     "startSec": 23.967,
-     "endSec": 24.247
+     "startSec": 24.261,
+     "endSec": 24.541
     },
     {
      "text": "ten",
-     "startSec": 24.247,
-     "endSec": 24.447
+     "startSec": 24.541,
+     "endSec": 24.741
     },
     {
      "text": "minutes.",
-     "startSec": 24.447,
-     "endSec": 24.747
+     "startSec": 24.741,
+     "endSec": 25.041
     }
    ],
    "linking": [
@@ -549,337 +559,327 @@
   {
    "index": 3,
    "speaker": "narrator",
-   "startSec": 26.232,
-   "endSec": 35.219,
-   "text": "The recipe said to mix the butter and sugar until the mix looks light. My arm got tired after three minutes, so I took a short break.",
-   "translationJa": "レシピには、混ぜたものが白っぽくなるまでバターと砂糖を混ぜると書いてありました。3 分で腕が疲れたので、少し休憩しました。",
+   "startSec": 26.527,
+   "endSec": 35.81,
+   "text": "The recipe said to mix the butter and sugar until it looked light and fluffy. My arm got tired after three minutes, so I took a short break.",
+   "translationJa": "レシピには、白っぽくふわふわになるまでバターと砂糖を混ぜると書いてありました。3 分で腕が疲れたので、少し休憩しました。",
    "chunks": [
     {
      "text": "The recipe said to mix the butter and sugar",
-     "startSec": 26.232,
-     "endSec": 28.512
+     "startSec": 26.527,
+     "endSec": 28.747
     },
     {
-     "text": "until the mix looks light.",
-     "startSec": 28.512,
-     "endSec": 29.912
+     "text": "until it looked light and fluffy.",
+     "startSec": 28.747,
+     "endSec": 30.427
     },
     {
      "text": "My arm got tired after three minutes,",
-     "startSec": 30.752,
-     "endSec": 32.772
+     "startSec": 31.367,
+     "endSec": 33.367
     },
     {
      "text": "so I took a short break.",
-     "startSec": 33.132,
-     "endSec": 34.352
+     "startSec": 33.727,
+     "endSec": 34.907
     }
    ],
    "words": [
     {
      "text": "The",
-     "startSec": 26.232,
-     "endSec": 26.312
+     "startSec": 26.527,
+     "endSec": 26.607
     },
     {
      "text": "recipe",
-     "startSec": 26.312,
-     "endSec": 26.612
+     "startSec": 26.607,
+     "endSec": 26.927
     },
     {
      "text": "said",
-     "startSec": 26.612,
-     "endSec": 27.092
+     "startSec": 26.927,
+     "endSec": 27.407
     },
     {
      "text": "to",
-     "startSec": 27.092,
-     "endSec": 27.272
+     "startSec": 27.407,
+     "endSec": 27.567
     },
     {
      "text": "mix",
-     "startSec": 27.272,
-     "endSec": 27.432
+     "startSec": 27.567,
+     "endSec": 27.727
     },
     {
      "text": "the",
-     "startSec": 27.432,
-     "endSec": 27.672
+     "startSec": 27.727,
+     "endSec": 27.967
     },
     {
      "text": "butter",
-     "startSec": 27.672,
-     "endSec": 27.932
+     "startSec": 27.967,
+     "endSec": 28.207
     },
     {
      "text": "and",
-     "startSec": 27.932,
-     "endSec": 28.152
+     "startSec": 28.207,
+     "endSec": 28.447
     },
     {
      "text": "sugar",
-     "startSec": 28.152,
-     "endSec": 28.512
+     "startSec": 28.447,
+     "endSec": 28.747
     },
     {
      "text": "until",
-     "startSec": 28.512,
-     "endSec": 28.852
+     "startSec": 28.747,
+     "endSec": 29.167
     },
     {
-     "text": "the",
-     "startSec": 28.852,
-     "endSec": 29.052
+     "text": "it",
+     "startSec": 29.167,
+     "endSec": 29.327
     },
     {
-     "text": "mix",
-     "startSec": 29.052,
-     "endSec": 29.252
+     "text": "looked",
+     "startSec": 29.327,
+     "endSec": 29.507
     },
     {
-     "text": "looks",
-     "startSec": 29.252,
-     "endSec": 29.572
+     "text": "light",
+     "startSec": 29.507,
+     "endSec": 29.807
     },
     {
-     "text": "light.",
-     "startSec": 29.572,
-     "endSec": 29.912
+     "text": "and",
+     "startSec": 29.807,
+     "endSec": 30.107
+    },
+    {
+     "text": "fluffy.",
+     "startSec": 30.107,
+     "endSec": 30.427
     },
     {
      "text": "My",
-     "startSec": 30.752,
-     "endSec": 30.892
+     "startSec": 31.367,
+     "endSec": 31.487
     },
     {
      "text": "arm",
-     "startSec": 30.892,
-     "endSec": 31.172
+     "startSec": 31.487,
+     "endSec": 31.767
     },
     {
      "text": "got",
-     "startSec": 31.172,
-     "endSec": 31.412
+     "startSec": 31.767,
+     "endSec": 31.987
     },
     {
      "text": "tired",
-     "startSec": 31.412,
-     "endSec": 31.812
+     "startSec": 31.987,
+     "endSec": 32.307
     },
     {
      "text": "after",
-     "startSec": 31.812,
-     "endSec": 32.092
+     "startSec": 32.307,
+     "endSec": 32.687
     },
     {
      "text": "three",
-     "startSec": 32.092,
-     "endSec": 32.452
+     "startSec": 32.687,
+     "endSec": 33.047
     },
     {
      "text": "minutes,",
-     "startSec": 32.452,
-     "endSec": 32.772
+     "startSec": 33.047,
+     "endSec": 33.367
     },
     {
      "text": "so",
-     "startSec": 33.132,
-     "endSec": 33.272
+     "startSec": 33.727,
+     "endSec": 33.867
     },
     {
      "text": "I",
-     "startSec": 33.272,
-     "endSec": 33.412
+     "startSec": 33.867,
+     "endSec": 34.007
     },
     {
      "text": "took",
-     "startSec": 33.412,
-     "endSec": 33.592
+     "startSec": 34.007,
+     "endSec": 34.187
     },
     {
      "text": "a",
-     "startSec": 33.592,
-     "endSec": 33.732
+     "startSec": 34.187,
+     "endSec": 34.327
     },
     {
      "text": "short",
-     "startSec": 33.732,
-     "endSec": 33.932
+     "startSec": 34.327,
+     "endSec": 34.567
     },
     {
      "text": "break.",
-     "startSec": 33.932,
-     "endSec": 34.352
+     "startSec": 34.567,
+     "endSec": 34.907
     }
    ],
    "linking": [
     {
-     "span": "mix looks",
-     "type": "linking",
-     "ipa": "/mɪks‿lʊks/",
-     "noteJa": "mix の語尾の /s/ が looks の /l/ につながり、「ミックス ルックス」ではなく「ミックスルックス」のように一息で聞こえます。"
+     "span": "looked light",
+     "type": "elision",
+     "ipa": "/lʊk(t)‿laɪt/",
+     "noteJa": "looked の語尾の /t/ が次の /l/ の前で落ちて、「ルックト ライト」ではなく「ルックライト」のように聞こえます。"
     }
    ]
   },
   {
    "index": 4,
    "speaker": "narrator",
-   "startSec": 35.719,
-   "endSec": 43.429,
-   "text": "Then I added two eggs and a little vanilla. I didn't have vanilla, so I used honey instead, and I hoped it would be okay.",
-   "translationJa": "それから卵 2 個と少々のバニラを加えました。バニラがなかったので、代わりにはちみつを使って、うまくいくことを祈りました。",
+   "startSec": 36.31,
+   "endSec": 44.047,
+   "text": "Then I added two eggs. The recipe also needed a little vanilla, but I didn't have any, so I used honey instead.",
+   "translationJa": "それから卵 2 個を加えました。レシピでは少々のバニラも必要でしたが、手元になかったので、代わりにはちみつを使いました。",
    "chunks": [
     {
-     "text": "Then I added two eggs and a little vanilla.",
-     "startSec": 35.719,
-     "endSec": 37.779
+     "text": "Then I added two eggs.",
+     "startSec": 36.31,
+     "endSec": 37.59
     },
     {
-     "text": "I didn't have vanilla,",
-     "startSec": 38.339,
-     "endSec": 39.279
+     "text": "The recipe also needed a little vanilla,",
+     "startSec": 37.59,
+     "endSec": 40.17
     },
     {
-     "text": "so I used honey instead,",
-     "startSec": 39.659,
-     "endSec": 40.919
+     "text": "but I didn't have any,",
+     "startSec": 40.55,
+     "endSec": 41.49
     },
     {
-     "text": "and I hoped it would be okay.",
-     "startSec": 41.279,
-     "endSec": 42.519
+     "text": "so I used honey instead.",
+     "startSec": 41.83,
+     "endSec": 43.15
     }
    ],
    "words": [
     {
      "text": "Then",
-     "startSec": 35.719,
-     "endSec": 35.899
+     "startSec": 36.31,
+     "endSec": 36.49
     },
     {
      "text": "I",
-     "startSec": 35.899,
-     "endSec": 36.059
+     "startSec": 36.49,
+     "endSec": 36.67
     },
     {
      "text": "added",
-     "startSec": 36.059,
-     "endSec": 36.319
+     "startSec": 36.67,
+     "endSec": 36.95
     },
     {
      "text": "two",
-     "startSec": 36.319,
-     "endSec": 36.619
+     "startSec": 36.95,
+     "endSec": 37.25
     },
     {
-     "text": "eggs",
-     "startSec": 36.619,
-     "endSec": 36.919
+     "text": "eggs.",
+     "startSec": 37.25,
+     "endSec": 37.59
     },
     {
-     "text": "and",
-     "startSec": 36.919,
-     "endSec": 37.199
+     "text": "The",
+     "startSec": 37.59,
+     "endSec": 38.29
+    },
+    {
+     "text": "recipe",
+     "startSec": 38.29,
+     "endSec": 38.61
+    },
+    {
+     "text": "also",
+     "startSec": 38.61,
+     "endSec": 39.09
+    },
+    {
+     "text": "needed",
+     "startSec": 39.09,
+     "endSec": 39.37
     },
     {
      "text": "a",
-     "startSec": 37.199,
-     "endSec": 37.279
+     "startSec": 39.37,
+     "endSec": 39.61
     },
     {
      "text": "little",
-     "startSec": 37.279,
-     "endSec": 37.439
-    },
-    {
-     "text": "vanilla.",
-     "startSec": 37.439,
-     "endSec": 37.779
-    },
-    {
-     "text": "I",
-     "startSec": 38.339,
-     "endSec": 38.439
-    },
-    {
-     "text": "didn't",
-     "startSec": 38.439,
-     "endSec": 38.779
-    },
-    {
-     "text": "have",
-     "startSec": 38.779,
-     "endSec": 38.939
+     "startSec": 39.61,
+     "endSec": 39.77
     },
     {
      "text": "vanilla,",
-     "startSec": 38.939,
-     "endSec": 39.279
+     "startSec": 39.77,
+     "endSec": 40.17
+    },
+    {
+     "text": "but",
+     "startSec": 40.55,
+     "endSec": 40.65
+    },
+    {
+     "text": "I",
+     "startSec": 40.65,
+     "endSec": 40.75
+    },
+    {
+     "text": "didn't",
+     "startSec": 40.75,
+     "endSec": 41.05
+    },
+    {
+     "text": "have",
+     "startSec": 41.05,
+     "endSec": 41.21
+    },
+    {
+     "text": "any,",
+     "startSec": 41.21,
+     "endSec": 41.49
     },
     {
      "text": "so",
-     "startSec": 39.659,
-     "endSec": 39.799
+     "startSec": 41.83,
+     "endSec": 41.99
     },
     {
      "text": "I",
-     "startSec": 39.799,
-     "endSec": 39.959
+     "startSec": 41.99,
+     "endSec": 42.13
     },
     {
      "text": "used",
-     "startSec": 39.959,
-     "endSec": 40.159
+     "startSec": 42.13,
+     "endSec": 42.37
     },
     {
      "text": "honey",
-     "startSec": 40.159,
-     "endSec": 40.439
+     "startSec": 42.37,
+     "endSec": 42.67
     },
     {
-     "text": "instead,",
-     "startSec": 40.439,
-     "endSec": 40.919
-    },
-    {
-     "text": "and",
-     "startSec": 41.279,
-     "endSec": 41.379
-    },
-    {
-     "text": "I",
-     "startSec": 41.379,
-     "endSec": 41.499
-    },
-    {
-     "text": "hoped",
-     "startSec": 41.499,
-     "endSec": 41.699
-    },
-    {
-     "text": "it",
-     "startSec": 41.699,
-     "endSec": 41.899
-    },
-    {
-     "text": "would",
-     "startSec": 41.899,
-     "endSec": 42.039
-    },
-    {
-     "text": "be",
-     "startSec": 42.039,
-     "endSec": 42.199
-    },
-    {
-     "text": "okay.",
-     "startSec": 42.199,
-     "endSec": 42.519
+     "text": "instead.",
+     "startSec": 42.67,
+     "endSec": 43.15
     }
    ],
    "linking": [
     {
-     "span": "two eggs",
+     "span": "two eggs.",
      "type": "intrusion",
      "ipa": "/tu‿w‿ɛɡz/",
      "noteJa": "two の母音 /u/ の後ろに /w/ が挟まって eggs につながり、「トゥー エッグズ」ではなく「トゥーウェッグズ」のように聞こえます。"
@@ -889,167 +889,157 @@
   {
    "index": 5,
    "speaker": "narrator",
-   "startSec": 43.929,
-   "endSec": 52.352,
-   "text": "After that, I poured in the flour slowly. The recipe said to do it in three steps, but I did it all at once because I was excited.",
-   "translationJa": "その後、小麦粉をゆっくり入れました。レシピには 3 回に分けてと書いてありましたが、私は興奮して一度に全部入れてしまいました。",
+   "startSec": 44.547,
+   "endSec": 52.376,
+   "text": "After that, I added the flour. The recipe said to do it in three steps, but I did it all at once because I was excited.",
+   "translationJa": "その後、小麦粉を加えました。レシピには 3 回に分けてと書いてありましたが、私は興奮して一度に全部入れてしまいました。",
    "chunks": [
     {
-     "text": "After that, I poured in the flour slowly.",
-     "startSec": 43.929,
-     "endSec": 46.149
+     "text": "After that, I added the flour.",
+     "startSec": 44.547,
+     "endSec": 46.147
     },
     {
      "text": "The recipe said to do it in three steps,",
-     "startSec": 46.149,
-     "endSec": 48.929
+     "startSec": 46.147,
+     "endSec": 48.867
     },
     {
      "text": "but I did it all at once because I was excited.",
-     "startSec": 49.169,
-     "endSec": 51.429
+     "startSec": 49.207,
+     "endSec": 51.427
     }
    ],
    "words": [
     {
      "text": "After",
-     "startSec": 43.929,
-     "endSec": 44.109
+     "startSec": 44.547,
+     "endSec": 44.727
     },
     {
      "text": "that,",
-     "startSec": 44.109,
-     "endSec": 44.509
+     "startSec": 44.727,
+     "endSec": 45.127
     },
     {
      "text": "I",
-     "startSec": 44.709,
-     "endSec": 44.829
+     "startSec": 45.327,
+     "endSec": 45.447
     },
     {
-     "text": "poured",
-     "startSec": 44.829,
-     "endSec": 45.089
-    },
-    {
-     "text": "in",
-     "startSec": 45.089,
-     "endSec": 45.289
+     "text": "added",
+     "startSec": 45.447,
+     "endSec": 45.667
     },
     {
      "text": "the",
-     "startSec": 45.289,
-     "endSec": 45.389
+     "startSec": 45.667,
+     "endSec": 45.867
     },
     {
-     "text": "flour",
-     "startSec": 45.389,
-     "endSec": 45.629
-    },
-    {
-     "text": "slowly.",
-     "startSec": 45.629,
-     "endSec": 46.149
+     "text": "flour.",
+     "startSec": 45.867,
+     "endSec": 46.147
     },
     {
      "text": "The",
-     "startSec": 46.149,
-     "endSec": 46.829
+     "startSec": 46.147,
+     "endSec": 46.847
     },
     {
      "text": "recipe",
-     "startSec": 46.829,
-     "endSec": 47.149
+     "startSec": 46.847,
+     "endSec": 47.167
     },
     {
      "text": "said",
-     "startSec": 47.149,
-     "endSec": 47.609
+     "startSec": 47.167,
+     "endSec": 47.627
     },
     {
      "text": "to",
-     "startSec": 47.609,
-     "endSec": 47.769
+     "startSec": 47.627,
+     "endSec": 47.787
     },
     {
      "text": "do",
-     "startSec": 47.769,
-     "endSec": 47.929
+     "startSec": 47.787,
+     "endSec": 47.967
     },
     {
      "text": "it",
-     "startSec": 47.929,
-     "endSec": 48.089
+     "startSec": 47.967,
+     "endSec": 48.127
     },
     {
      "text": "in",
-     "startSec": 48.089,
-     "endSec": 48.209
+     "startSec": 48.127,
+     "endSec": 48.227
     },
     {
      "text": "three",
-     "startSec": 48.209,
-     "endSec": 48.389
+     "startSec": 48.227,
+     "endSec": 48.427
     },
     {
      "text": "steps,",
-     "startSec": 48.389,
-     "endSec": 48.929
+     "startSec": 48.427,
+     "endSec": 48.867
     },
     {
      "text": "but",
-     "startSec": 49.169,
-     "endSec": 49.309
+     "startSec": 49.207,
+     "endSec": 49.327
     },
     {
      "text": "I",
-     "startSec": 49.309,
-     "endSec": 49.429
+     "startSec": 49.327,
+     "endSec": 49.447
     },
     {
      "text": "did",
-     "startSec": 49.429,
-     "endSec": 49.589
+     "startSec": 49.447,
+     "endSec": 49.607
     },
     {
      "text": "it",
-     "startSec": 49.589,
-     "endSec": 49.709
+     "startSec": 49.607,
+     "endSec": 49.727
     },
     {
      "text": "all",
-     "startSec": 49.709,
-     "endSec": 49.889
+     "startSec": 49.727,
+     "endSec": 49.927
     },
     {
      "text": "at",
-     "startSec": 49.889,
-     "endSec": 50.069
+     "startSec": 49.927,
+     "endSec": 50.107
     },
     {
      "text": "once",
-     "startSec": 50.069,
-     "endSec": 50.289
+     "startSec": 50.107,
+     "endSec": 50.327
     },
     {
      "text": "because",
-     "startSec": 50.289,
-     "endSec": 50.629
+     "startSec": 50.327,
+     "endSec": 50.647
     },
     {
      "text": "I",
-     "startSec": 50.629,
-     "endSec": 50.949
+     "startSec": 50.647,
+     "endSec": 50.967
     },
     {
      "text": "was",
-     "startSec": 50.949,
-     "endSec": 51.069
+     "startSec": 50.967,
+     "endSec": 51.107
     },
     {
      "text": "excited.",
-     "startSec": 51.069,
-     "endSec": 51.429
+     "startSec": 51.107,
+     "endSec": 51.427
     }
    ],
    "linking": [
@@ -1061,356 +1051,361 @@
     },
     {
      "span": "did it",
-     "type": "intrusion",
-     "ipa": "/dɪd‿j‿ɪt/",
-     "noteJa": "did の母音 /ɪ/ の後ろに /j/ が挟まって it につながり、「ディドゥ イット」ではなく「ディディット」のように一息で聞こえます。"
+     "type": "flapping",
+     "ipa": "/dɪɾ‿ɪt/",
+     "noteJa": "did の /d/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「ディドゥ イット」ではなく「ディリット」のように聞こえます。"
     }
    ]
   },
   {
    "index": 6,
    "speaker": "narrator",
-   "startSec": 52.852,
-   "endSec": 61.766,
-   "text": "A cloud of flour went up, and I had to open a window. My cat, Mugi, came in to see it, and she got some flour on her nose.",
-   "translationJa": "小麦粉が粉塵のように舞い上がり、窓を開けないといけませんでした。猫のムギがそれを見に来て、鼻に小麦粉がついてしまいました。",
+   "startSec": 52.876,
+   "endSec": 62.124,
+   "text": "A cloud of flour went up, and I had to open a window. My cat, Mugi, came in to see what happened, and she got some flour on her nose.",
+   "translationJa": "小麦粉が粉塵のように舞い上がり、窓を開けないといけませんでした。猫のムギが何が起きたのか見に来て、鼻に小麦粉がついてしまいました。",
    "chunks": [
     {
      "text": "A cloud of flour went up,",
-     "startSec": 52.852,
-     "endSec": 54.352
+     "startSec": 52.876,
+     "endSec": 54.376
     },
     {
      "text": "and I had to open a window.",
-     "startSec": 54.632,
-     "endSec": 55.892
+     "startSec": 54.636,
+     "endSec": 55.896
     },
     {
-     "text": "My cat, Mugi, came in to see it,",
-     "startSec": 56.692,
-     "endSec": 58.852
+     "text": "My cat, Mugi, came in to see what happened,",
+     "startSec": 56.716,
+     "endSec": 59.176
     },
     {
      "text": "and she got some flour on her nose.",
-     "startSec": 59.052,
-     "endSec": 60.812
+     "startSec": 59.496,
+     "endSec": 61.156
     }
    ],
    "words": [
     {
      "text": "A",
-     "startSec": 52.852,
-     "endSec": 52.932
+     "startSec": 52.876,
+     "endSec": 52.956
     },
     {
      "text": "cloud",
-     "startSec": 52.932,
-     "endSec": 53.172
+     "startSec": 52.956,
+     "endSec": 53.196
     },
     {
      "text": "of",
-     "startSec": 53.172,
-     "endSec": 53.412
+     "startSec": 53.196,
+     "endSec": 53.436
     },
     {
      "text": "flour",
-     "startSec": 53.412,
-     "endSec": 53.712
+     "startSec": 53.436,
+     "endSec": 53.736
     },
     {
      "text": "went",
-     "startSec": 53.712,
-     "endSec": 54.092
+     "startSec": 53.736,
+     "endSec": 54.116
     },
     {
      "text": "up,",
-     "startSec": 54.092,
-     "endSec": 54.352
+     "startSec": 54.116,
+     "endSec": 54.376
     },
     {
      "text": "and",
-     "startSec": 54.632,
-     "endSec": 54.732
+     "startSec": 54.636,
+     "endSec": 54.756
     },
     {
      "text": "I",
-     "startSec": 54.732,
-     "endSec": 54.872
+     "startSec": 54.756,
+     "endSec": 54.876
     },
     {
      "text": "had",
-     "startSec": 54.872,
-     "endSec": 55.052
+     "startSec": 54.876,
+     "endSec": 55.076
     },
     {
      "text": "to",
-     "startSec": 55.052,
-     "endSec": 55.192
+     "startSec": 55.076,
+     "endSec": 55.216
     },
     {
      "text": "open",
-     "startSec": 55.192,
-     "endSec": 55.432
+     "startSec": 55.216,
+     "endSec": 55.436
     },
     {
      "text": "a",
-     "startSec": 55.432,
-     "endSec": 55.552
+     "startSec": 55.436,
+     "endSec": 55.576
     },
     {
      "text": "window.",
-     "startSec": 55.552,
-     "endSec": 55.892
+     "startSec": 55.576,
+     "endSec": 55.896
     },
     {
      "text": "My",
-     "startSec": 56.692,
-     "endSec": 56.852
+     "startSec": 56.716,
+     "endSec": 56.876
     },
     {
      "text": "cat,",
-     "startSec": 56.852,
-     "endSec": 57.152
+     "startSec": 56.876,
+     "endSec": 57.176
     },
     {
      "text": "Mugi,",
-     "startSec": 57.492,
-     "endSec": 57.812
+     "startSec": 57.496,
+     "endSec": 57.836
     },
     {
      "text": "came",
-     "startSec": 58.032,
-     "endSec": 58.132
+     "startSec": 58.056,
+     "endSec": 58.156
     },
     {
      "text": "in",
-     "startSec": 58.132,
-     "endSec": 58.312
+     "startSec": 58.156,
+     "endSec": 58.356
     },
     {
      "text": "to",
-     "startSec": 58.312,
-     "endSec": 58.452
+     "startSec": 58.356,
+     "endSec": 58.476
     },
     {
      "text": "see",
-     "startSec": 58.452,
-     "endSec": 58.652
+     "startSec": 58.476,
+     "endSec": 58.656
     },
     {
-     "text": "it,",
-     "startSec": 58.652,
-     "endSec": 58.852
+     "text": "what",
+     "startSec": 58.656,
+     "endSec": 58.856
+    },
+    {
+     "text": "happened,",
+     "startSec": 58.856,
+     "endSec": 59.176
     },
     {
      "text": "and",
-     "startSec": 59.052,
-     "endSec": 59.212
+     "startSec": 59.496,
+     "endSec": 59.636
     },
     {
      "text": "she",
-     "startSec": 59.212,
-     "endSec": 59.372
+     "startSec": 59.636,
+     "endSec": 59.796
     },
     {
      "text": "got",
-     "startSec": 59.372,
-     "endSec": 59.552
+     "startSec": 59.796,
+     "endSec": 59.976
     },
     {
      "text": "some",
-     "startSec": 59.552,
-     "endSec": 59.792
+     "startSec": 59.976,
+     "endSec": 60.156
     },
     {
      "text": "flour",
-     "startSec": 59.792,
-     "endSec": 60.072
+     "startSec": 60.156,
+     "endSec": 60.456
     },
     {
      "text": "on",
-     "startSec": 60.072,
-     "endSec": 60.392
+     "startSec": 60.456,
+     "endSec": 60.756
     },
     {
      "text": "her",
-     "startSec": 60.392,
-     "endSec": 60.492
+     "startSec": 60.756,
+     "endSec": 60.876
     },
     {
      "text": "nose.",
-     "startSec": 60.492,
-     "endSec": 60.812
+     "startSec": 60.876,
+     "endSec": 61.156
     }
    ],
    "linking": [
     {
-     "span": "see it,",
-     "type": "intrusion",
-     "ipa": "/si‿j‿ɪt/",
-     "noteJa": "see の母音 /i/ の後ろに /j/ が挟まって it につながり、「シー イット」ではなく「シーヤット」のように聞こえます。"
+     "span": "flour went",
+     "type": "linking",
+     "ipa": "/ˈflaʊər‿wɛnt/",
+     "noteJa": "flour の語尾の /r/ が went の /w/ につながり、「フラワー ウェント」ではなく「フラワーウェント」のように一息で聞こえます。"
     }
    ]
   },
   {
    "index": 7,
    "speaker": "narrator",
-   "startSec": 62.266,
-   "endSec": 70.291,
+   "startSec": 62.624,
+   "endSec": 70.649,
    "text": "I washed my hands and made small balls with the dough. The first few looked strange, but the idea is that they get flat in the oven.",
    "translationJa": "手を洗って、生地で小さなボールを作りました。最初のいくつかは変な形でしたが、オーブンで平たくなるはずなのです。",
    "chunks": [
     {
      "text": "I washed my hands and made small balls with the dough.",
-     "startSec": 62.266,
-     "endSec": 65.006
+     "startSec": 62.624,
+     "endSec": 65.364
     },
     {
      "text": "The first few looked strange,",
-     "startSec": 65.486,
-     "endSec": 66.866
+     "startSec": 65.844,
+     "endSec": 67.224
     },
     {
      "text": "but the idea is that they get flat in the oven.",
-     "startSec": 66.866,
-     "endSec": 69.406
+     "startSec": 67.224,
+     "endSec": 69.764
     }
    ],
    "words": [
     {
      "text": "I",
-     "startSec": 62.266,
-     "endSec": 62.346
+     "startSec": 62.624,
+     "endSec": 62.704
     },
     {
      "text": "washed",
-     "startSec": 62.346,
-     "endSec": 62.626
+     "startSec": 62.704,
+     "endSec": 62.984
     },
     {
      "text": "my",
-     "startSec": 62.626,
-     "endSec": 62.906
+     "startSec": 62.984,
+     "endSec": 63.264
     },
     {
      "text": "hands",
-     "startSec": 62.906,
-     "endSec": 63.246
+     "startSec": 63.264,
+     "endSec": 63.604
     },
     {
      "text": "and",
-     "startSec": 63.246,
-     "endSec": 63.486
+     "startSec": 63.604,
+     "endSec": 63.844
     },
     {
      "text": "made",
-     "startSec": 63.486,
-     "endSec": 63.666
+     "startSec": 63.844,
+     "endSec": 64.024
     },
     {
      "text": "small",
-     "startSec": 63.666,
-     "endSec": 64.006
+     "startSec": 64.024,
+     "endSec": 64.364
     },
     {
      "text": "balls",
-     "startSec": 64.006,
-     "endSec": 64.306
+     "startSec": 64.364,
+     "endSec": 64.664
     },
     {
      "text": "with",
-     "startSec": 64.306,
-     "endSec": 64.666
+     "startSec": 64.664,
+     "endSec": 65.024
     },
     {
      "text": "the",
-     "startSec": 64.666,
-     "endSec": 64.786
+     "startSec": 65.024,
+     "endSec": 65.144
     },
     {
      "text": "dough.",
-     "startSec": 64.786,
-     "endSec": 65.006
+     "startSec": 65.144,
+     "endSec": 65.364
     },
     {
      "text": "The",
-     "startSec": 65.486,
-     "endSec": 65.586
+     "startSec": 65.844,
+     "endSec": 65.944
     },
     {
      "text": "first",
-     "startSec": 65.586,
-     "endSec": 65.826
+     "startSec": 65.944,
+     "endSec": 66.184
     },
     {
      "text": "few",
-     "startSec": 65.826,
-     "endSec": 66.146
+     "startSec": 66.184,
+     "endSec": 66.504
     },
     {
      "text": "looked",
-     "startSec": 66.146,
-     "endSec": 66.426
+     "startSec": 66.504,
+     "endSec": 66.784
     },
     {
      "text": "strange,",
-     "startSec": 66.426,
-     "endSec": 66.866
+     "startSec": 66.784,
+     "endSec": 67.224
     },
     {
      "text": "but",
-     "startSec": 66.866,
-     "endSec": 67.386
+     "startSec": 67.224,
+     "endSec": 67.744
     },
     {
      "text": "the",
-     "startSec": 67.386,
-     "endSec": 67.486
+     "startSec": 67.744,
+     "endSec": 67.844
     },
     {
      "text": "idea",
-     "startSec": 67.486,
-     "endSec": 67.766
+     "startSec": 67.844,
+     "endSec": 68.124
     },
     {
      "text": "is",
-     "startSec": 67.766,
-     "endSec": 68.086
+     "startSec": 68.124,
+     "endSec": 68.444
     },
     {
      "text": "that",
-     "startSec": 68.086,
-     "endSec": 68.206
+     "startSec": 68.444,
+     "endSec": 68.564
     },
     {
      "text": "they",
-     "startSec": 68.206,
-     "endSec": 68.366
+     "startSec": 68.564,
+     "endSec": 68.724
     },
     {
      "text": "get",
-     "startSec": 68.366,
-     "endSec": 68.526
+     "startSec": 68.724,
+     "endSec": 68.884
     },
     {
      "text": "flat",
-     "startSec": 68.526,
-     "endSec": 68.786
+     "startSec": 68.884,
+     "endSec": 69.144
     },
     {
      "text": "in",
-     "startSec": 68.786,
-     "endSec": 69.086
+     "startSec": 69.144,
+     "endSec": 69.444
     },
     {
      "text": "the",
-     "startSec": 69.086,
-     "endSec": 69.206
+     "startSec": 69.444,
+     "endSec": 69.564
     },
     {
      "text": "oven.",
-     "startSec": 69.206,
-     "endSec": 69.406
+     "startSec": 69.564,
+     "endSec": 69.764
     }
    ],
    "linking": [
@@ -1425,177 +1420,177 @@
   {
    "index": 8,
    "speaker": "narrator",
-   "startSec": 70.791,
-   "endSec": 79.405,
-   "text": "I put them on a tray and set the timer for twelve minutes. While I waited, I threw the dirty bowls in the sink and filled it with water.",
-   "translationJa": "それらをトレイに並べて、タイマーを 12 分にセットしました。待っている間に、汚れたボールをシンクに入れて水をためました。",
+   "startSec": 71.149,
+   "endSec": 79.683,
+   "text": "I put them on a tray and set the timer for twelve minutes. While I waited, I put the dirty bowls in the sink and filled it with water.",
+   "translationJa": "それらをトレイに並べて、タイマーを 12 分にセットしました。待っている間に、汚れたボウルをシンクに入れて水をためました。",
    "chunks": [
     {
      "text": "I put them on a tray and set the timer for twelve minutes.",
-     "startSec": 70.791,
-     "endSec": 73.671
+     "startSec": 71.149,
+     "endSec": 74.029
     },
     {
      "text": "While I waited,",
-     "startSec": 74.611,
-     "endSec": 75.251
+     "startSec": 74.969,
+     "endSec": 75.609
     },
     {
-     "text": "I threw the dirty bowls in the sink",
-     "startSec": 75.251,
-     "endSec": 77.271
+     "text": "I put the dirty bowls in the sink",
+     "startSec": 75.609,
+     "endSec": 77.569
     },
     {
      "text": "and filled it with water.",
-     "startSec": 77.271,
-     "endSec": 78.491
+     "startSec": 77.569,
+     "endSec": 78.769
     }
    ],
    "words": [
     {
      "text": "I",
-     "startSec": 70.791,
-     "endSec": 70.871
+     "startSec": 71.149,
+     "endSec": 71.229
     },
     {
      "text": "put",
-     "startSec": 70.871,
-     "endSec": 71.111
+     "startSec": 71.229,
+     "endSec": 71.449
     },
     {
      "text": "them",
-     "startSec": 71.111,
-     "endSec": 71.291
+     "startSec": 71.449,
+     "endSec": 71.649
     },
     {
      "text": "on",
-     "startSec": 71.291,
-     "endSec": 71.451
+     "startSec": 71.649,
+     "endSec": 71.809
     },
     {
      "text": "a",
-     "startSec": 71.451,
-     "endSec": 71.571
+     "startSec": 71.809,
+     "endSec": 71.929
     },
     {
      "text": "tray",
-     "startSec": 71.571,
-     "endSec": 71.811
+     "startSec": 71.929,
+     "endSec": 72.189
     },
     {
      "text": "and",
-     "startSec": 71.811,
-     "endSec": 72.111
+     "startSec": 72.189,
+     "endSec": 72.469
     },
     {
      "text": "set",
-     "startSec": 72.111,
-     "endSec": 72.311
+     "startSec": 72.469,
+     "endSec": 72.669
     },
     {
      "text": "the",
-     "startSec": 72.311,
-     "endSec": 72.471
+     "startSec": 72.669,
+     "endSec": 72.829
     },
     {
      "text": "timer",
-     "startSec": 72.471,
-     "endSec": 72.731
+     "startSec": 72.829,
+     "endSec": 73.089
     },
     {
      "text": "for",
-     "startSec": 72.731,
-     "endSec": 73.051
+     "startSec": 73.089,
+     "endSec": 73.409
     },
     {
      "text": "twelve",
-     "startSec": 73.051,
-     "endSec": 73.371
+     "startSec": 73.409,
+     "endSec": 73.729
     },
     {
      "text": "minutes.",
-     "startSec": 73.371,
-     "endSec": 73.671
+     "startSec": 73.729,
+     "endSec": 74.029
     },
     {
      "text": "While",
-     "startSec": 74.611,
-     "endSec": 74.771
+     "startSec": 74.969,
+     "endSec": 75.129
     },
     {
      "text": "I",
-     "startSec": 74.771,
-     "endSec": 74.931
+     "startSec": 75.129,
+     "endSec": 75.289
     },
     {
      "text": "waited,",
-     "startSec": 74.931,
-     "endSec": 75.251
+     "startSec": 75.289,
+     "endSec": 75.609
     },
     {
      "text": "I",
-     "startSec": 75.251,
-     "endSec": 75.631
+     "startSec": 75.609,
+     "endSec": 75.989
     },
     {
-     "text": "threw",
-     "startSec": 75.631,
-     "endSec": 75.891
+     "text": "put",
+     "startSec": 75.989,
+     "endSec": 76.189
     },
     {
      "text": "the",
-     "startSec": 75.891,
-     "endSec": 76.031
+     "startSec": 76.189,
+     "endSec": 76.329
     },
     {
      "text": "dirty",
-     "startSec": 76.031,
-     "endSec": 76.271
+     "startSec": 76.329,
+     "endSec": 76.549
     },
     {
      "text": "bowls",
-     "startSec": 76.271,
-     "endSec": 76.591
+     "startSec": 76.549,
+     "endSec": 76.849
     },
     {
      "text": "in",
-     "startSec": 76.591,
-     "endSec": 76.911
+     "startSec": 76.849,
+     "endSec": 77.209
     },
     {
      "text": "the",
-     "startSec": 76.911,
-     "endSec": 77.031
+     "startSec": 77.209,
+     "endSec": 77.309
     },
     {
      "text": "sink",
-     "startSec": 77.031,
-     "endSec": 77.271
+     "startSec": 77.309,
+     "endSec": 77.569
     },
     {
      "text": "and",
-     "startSec": 77.271,
-     "endSec": 77.591
+     "startSec": 77.569,
+     "endSec": 77.869
     },
     {
      "text": "filled",
-     "startSec": 77.591,
-     "endSec": 77.831
+     "startSec": 77.869,
+     "endSec": 78.109
     },
     {
      "text": "it",
-     "startSec": 77.831,
-     "endSec": 78.051
+     "startSec": 78.109,
+     "endSec": 78.329
     },
     {
      "text": "with",
-     "startSec": 78.051,
-     "endSec": 78.191
+     "startSec": 78.329,
+     "endSec": 78.469
     },
     {
      "text": "water.",
-     "startSec": 78.191,
-     "endSec": 78.491
+     "startSec": 78.469,
+     "endSec": 78.769
     }
    ],
    "linking": [
@@ -1610,142 +1605,142 @@
   {
    "index": 9,
    "speaker": "narrator",
-   "startSec": 79.905,
-   "endSec": 86.965,
+   "startSec": 80.183,
+   "endSec": 87.243,
    "text": "Soon the kitchen smelled great. When the timer rang, I pulled the tray out and let the cookies cool on a rack.",
    "translationJa": "すぐにキッチンがいい匂いになりました。タイマーが鳴ると、トレイを取り出して、クッキーを網の上で冷ましました。",
    "chunks": [
     {
      "text": "Soon the kitchen smelled great.",
-     "startSec": 79.905,
-     "endSec": 81.625
+     "startSec": 80.183,
+     "endSec": 81.903
     },
     {
      "text": "When the timer rang,",
-     "startSec": 82.145,
-     "endSec": 83.085
+     "startSec": 82.423,
+     "endSec": 83.363
     },
     {
      "text": "I pulled the tray out",
-     "startSec": 83.085,
-     "endSec": 84.385
+     "startSec": 83.363,
+     "endSec": 84.663
     },
     {
      "text": "and let the cookies cool on a rack.",
-     "startSec": 84.385,
-     "endSec": 86.065
+     "startSec": 84.663,
+     "endSec": 86.343
     }
    ],
    "words": [
     {
      "text": "Soon",
-     "startSec": 79.905,
-     "endSec": 80.165
+     "startSec": 80.183,
+     "endSec": 80.443
     },
     {
      "text": "the",
-     "startSec": 80.165,
-     "endSec": 80.385
+     "startSec": 80.443,
+     "endSec": 80.663
     },
     {
      "text": "kitchen",
-     "startSec": 80.385,
-     "endSec": 80.685
+     "startSec": 80.663,
+     "endSec": 80.963
     },
     {
      "text": "smelled",
-     "startSec": 80.685,
-     "endSec": 81.125
+     "startSec": 80.963,
+     "endSec": 81.403
     },
     {
      "text": "great.",
-     "startSec": 81.125,
-     "endSec": 81.625
+     "startSec": 81.403,
+     "endSec": 81.903
     },
     {
      "text": "When",
-     "startSec": 82.145,
-     "endSec": 82.265
+     "startSec": 82.423,
+     "endSec": 82.543
     },
     {
      "text": "the",
-     "startSec": 82.265,
-     "endSec": 82.425
+     "startSec": 82.543,
+     "endSec": 82.703
     },
     {
      "text": "timer",
-     "startSec": 82.425,
-     "endSec": 82.665
+     "startSec": 82.703,
+     "endSec": 82.943
     },
     {
      "text": "rang,",
-     "startSec": 82.665,
-     "endSec": 83.085
+     "startSec": 82.943,
+     "endSec": 83.363
     },
     {
      "text": "I",
-     "startSec": 83.085,
-     "endSec": 83.505
+     "startSec": 83.363,
+     "endSec": 83.783
     },
     {
      "text": "pulled",
-     "startSec": 83.505,
-     "endSec": 83.745
+     "startSec": 83.783,
+     "endSec": 84.023
     },
     {
      "text": "the",
-     "startSec": 83.745,
-     "endSec": 83.925
+     "startSec": 84.023,
+     "endSec": 84.203
     },
     {
      "text": "tray",
-     "startSec": 83.925,
-     "endSec": 84.105
+     "startSec": 84.203,
+     "endSec": 84.383
     },
     {
      "text": "out",
-     "startSec": 84.105,
-     "endSec": 84.385
+     "startSec": 84.383,
+     "endSec": 84.663
     },
     {
      "text": "and",
-     "startSec": 84.385,
-     "endSec": 84.545
+     "startSec": 84.663,
+     "endSec": 84.823
     },
     {
      "text": "let",
-     "startSec": 84.545,
-     "endSec": 84.725
+     "startSec": 84.823,
+     "endSec": 85.003
     },
     {
      "text": "the",
-     "startSec": 84.725,
-     "endSec": 84.845
+     "startSec": 85.003,
+     "endSec": 85.123
     },
     {
      "text": "cookies",
-     "startSec": 84.845,
-     "endSec": 85.105
+     "startSec": 85.123,
+     "endSec": 85.383
     },
     {
      "text": "cool",
-     "startSec": 85.105,
-     "endSec": 85.525
+     "startSec": 85.383,
+     "endSec": 85.803
     },
     {
      "text": "on",
-     "startSec": 85.525,
-     "endSec": 85.785
+     "startSec": 85.803,
+     "endSec": 86.063
     },
     {
      "text": "a",
-     "startSec": 85.785,
-     "endSec": 85.865
+     "startSec": 86.063,
+     "endSec": 86.143
     },
     {
      "text": "rack.",
-     "startSec": 85.865,
-     "endSec": 86.065
+     "startSec": 86.143,
+     "endSec": 86.343
     }
    ],
    "linking": [
@@ -1760,180 +1755,170 @@
   {
    "index": 10,
    "speaker": "narrator",
-   "startSec": 87.465,
-   "endSec": 95.97,
-   "text": "The first one was a little hard, but the second one was very easy to eat. I ate three, and then I shared the rest with my family.",
-   "translationJa": "1 つ目は少し硬かったですが、2 つ目はとても食べやすかったです。3 つ食べて、残りは家族のために箱に入れました。",
+   "startSec": 87.743,
+   "endSec": 96.182,
+   "text": "The first one was a little hard, but the second one was much softer. I ate three, and then I shared the rest with my family.",
+   "translationJa": "1 つ目は少し硬かったですが、2 つ目はずっと柔らかでした。3 つ食べて、残りは家族と分けました。",
    "chunks": [
     {
      "text": "The first one was a little hard,",
-     "startSec": 87.465,
-     "endSec": 89.065
+     "startSec": 87.743,
+     "endSec": 89.363
     },
     {
-     "text": "but the second one was very easy to eat.",
-     "startSec": 89.345,
-     "endSec": 91.385
+     "text": "but the second one was much softer.",
+     "startSec": 89.683,
+     "endSec": 91.543
     },
     {
      "text": "I ate three,",
-     "startSec": 92.165,
-     "endSec": 92.845
+     "startSec": 92.383,
+     "endSec": 93.063
     },
     {
      "text": "and then I shared the rest with my family.",
-     "startSec": 92.845,
-     "endSec": 95.065
+     "startSec": 93.063,
+     "endSec": 95.283
     }
    ],
    "words": [
     {
      "text": "The",
-     "startSec": 87.465,
-     "endSec": 87.545
+     "startSec": 87.743,
+     "endSec": 87.823
     },
     {
      "text": "first",
-     "startSec": 87.545,
-     "endSec": 87.825
+     "startSec": 87.823,
+     "endSec": 88.123
     },
     {
      "text": "one",
-     "startSec": 87.825,
-     "endSec": 88.145
+     "startSec": 88.123,
+     "endSec": 88.443
     },
     {
      "text": "was",
-     "startSec": 88.145,
-     "endSec": 88.365
+     "startSec": 88.443,
+     "endSec": 88.663
     },
     {
      "text": "a",
-     "startSec": 88.365,
-     "endSec": 88.505
+     "startSec": 88.663,
+     "endSec": 88.803
     },
     {
      "text": "little",
-     "startSec": 88.505,
-     "endSec": 88.685
+     "startSec": 88.803,
+     "endSec": 89.003
     },
     {
      "text": "hard,",
-     "startSec": 88.685,
-     "endSec": 89.065
+     "startSec": 89.003,
+     "endSec": 89.363
     },
     {
      "text": "but",
-     "startSec": 89.345,
-     "endSec": 89.465
+     "startSec": 89.683,
+     "endSec": 89.803
     },
     {
      "text": "the",
-     "startSec": 89.465,
-     "endSec": 89.585
+     "startSec": 89.803,
+     "endSec": 89.923
     },
     {
      "text": "second",
-     "startSec": 89.585,
-     "endSec": 89.905
+     "startSec": 89.923,
+     "endSec": 90.263
     },
     {
      "text": "one",
-     "startSec": 89.905,
-     "endSec": 90.185
+     "startSec": 90.263,
+     "endSec": 90.563
     },
     {
      "text": "was",
-     "startSec": 90.185,
-     "endSec": 90.365
+     "startSec": 90.563,
+     "endSec": 90.743
     },
     {
-     "text": "very",
-     "startSec": 90.365,
-     "endSec": 90.605
+     "text": "much",
+     "startSec": 90.743,
+     "endSec": 90.963
     },
     {
-     "text": "easy",
-     "startSec": 90.605,
-     "endSec": 90.985
-    },
-    {
-     "text": "to",
-     "startSec": 90.985,
-     "endSec": 91.185
-    },
-    {
-     "text": "eat.",
-     "startSec": 91.185,
-     "endSec": 91.385
+     "text": "softer.",
+     "startSec": 90.963,
+     "endSec": 91.543
     },
     {
      "text": "I",
-     "startSec": 92.165,
-     "endSec": 92.285
+     "startSec": 92.383,
+     "endSec": 92.503
     },
     {
      "text": "ate",
-     "startSec": 92.285,
-     "endSec": 92.545
+     "startSec": 92.503,
+     "endSec": 92.743
     },
     {
      "text": "three,",
-     "startSec": 92.545,
-     "endSec": 92.845
+     "startSec": 92.743,
+     "endSec": 93.063
     },
     {
      "text": "and",
-     "startSec": 92.845,
-     "endSec": 93.285
+     "startSec": 93.063,
+     "endSec": 93.483
     },
     {
      "text": "then",
-     "startSec": 93.285,
-     "endSec": 93.445
+     "startSec": 93.483,
+     "endSec": 93.663
     },
     {
      "text": "I",
-     "startSec": 93.445,
-     "endSec": 93.605
+     "startSec": 93.663,
+     "endSec": 93.823
     },
     {
      "text": "shared",
-     "startSec": 93.605,
-     "endSec": 93.845
+     "startSec": 93.823,
+     "endSec": 94.063
     },
     {
      "text": "the",
-     "startSec": 93.845,
-     "endSec": 94.065
+     "startSec": 94.063,
+     "endSec": 94.283
     },
     {
      "text": "rest",
-     "startSec": 94.065,
-     "endSec": 94.265
+     "startSec": 94.283,
+     "endSec": 94.483
     },
     {
      "text": "with",
-     "startSec": 94.265,
-     "endSec": 94.525
+     "startSec": 94.483,
+     "endSec": 94.743
     },
     {
      "text": "my",
-     "startSec": 94.525,
-     "endSec": 94.705
+     "startSec": 94.743,
+     "endSec": 94.923
     },
     {
      "text": "family.",
-     "startSec": 94.705,
-     "endSec": 95.065
+     "startSec": 94.923,
+     "endSec": 95.283
     }
    ],
    "linking": [
     {
-     "span": "very easy",
+     "span": "three, and",
      "type": "intrusion",
-     "ipa": "/ˈvɛri‿j‿ˈiːzi/",
-     "noteJa": "very の母音 /i/ の後ろに /j/ が挟まって easy につながり、「ベリー イージー」ではなく「ベリヤイージー」のように聞こえます。"
+     "ipa": "/θri‿j‿ænd/",
+     "noteJa": "three の母音 /i/ の後ろに /j/ が挟まって and につながり、「スリー アンド」ではなく「スリーヤンド」のように聞こえます。"
     }
    ]
   }

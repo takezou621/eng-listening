@@ -12,39 +12,39 @@
     {
       "index": 1,
       "speaker": "narrator",
-      "text": "Last year, I took a plane for the first time in my life. I was nervous, but my sister promised to meet me at the gate.",
+      "text": "Last year, I took a plane for the first time in my life. I was nervous, but my sister promised to meet me at the airport when I landed.",
       "chunks": [
         "Last year, I took a plane for the first time in my life.",
         "I was nervous,",
-        "but my sister promised to meet me at the gate."
+        "but my sister promised to meet me at the airport when I landed."
       ],
-      "translationJa": "昨年、人生で初めて飛行機に乗りました。緊張していましたが、姉はゲートで会おうと言ってくれました。",
+      "translationJa": "昨年、人生で初めて飛行機に乗りました。緊張していましたが、姉は着いたら空港で会うと約束してくれました。",
       "linking": [
         {
           "span": "Last year,",
           "type": "palatalization",
-          "ipa": "/læs(t) ˈjɪr/",
-          "noteJa": "Last の語尾の /st/ と year の /j/ がつながり、「ラスト イヤー」ではなく「ラシチャー」のように聞こえます。"
+          "ipa": "/læʃ‿jɪr/",
+          "noteJa": "last の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ラスト イヤー」ではなく「ラシュアー」のように聞こえます。"
         },
         {
           "span": "meet me",
           "type": "linking",
           "ipa": "/miːt‿mi/",
-          "noteJa": "meet の語尾の /t/ が me の /m/ につながり、「ミート ミー」ではなく「ミートミー」のように一息で聞こえます。"
+          "noteJa": "meet の語尾の /t/ は次の /m/ の前でほとんど破裂せず、「ミート ミー」ではなく「ミーッミー」のように一息で聞こえます。"
         }
       ]
     },
     {
       "index": 2,
       "speaker": "narrator",
-      "text": "When I got to the airport, I couldn't find the right counter, so I asked a worker, \"Excuse me, could you help me?\"",
+      "text": "When I got to the airport, I couldn't find the right counter, so I asked an airline worker, \"Excuse me, could you help me?\"",
       "chunks": [
         "When I got to the airport,",
         "I couldn't find the right counter,",
-        "so I asked a worker,",
+        "so I asked an airline worker,",
         "\"Excuse me, could you help me?\""
       ],
-      "translationJa": "空港に着くと、正しいカウンターが見つからなかったので、職員に「すみません、手伝っていただけますか」と尋ねました。",
+      "translationJa": "空港に着くと、正しいカウンターが見つからなかったので、航空会社の職員に「すみません、手伝っていただけますか」と尋ねました。",
       "linking": [
         {
           "span": "could you",
@@ -102,13 +102,13 @@
     {
       "index": 5,
       "speaker": "narrator",
-      "text": "At security, a man asked, \"Could you take your laptop out of the bag?\" My hands were shaking a little.",
+      "text": "At security, a man asked, \"Could you put your laptop in this tray?\" My hands were shaking a little.",
       "chunks": [
         "At security, a man asked,",
-        "\"Could you take your laptop out of the bag?\"",
+        "\"Could you put your laptop in this tray?\"",
         "My hands were shaking a little."
       ],
-      "translationJa": "セキュリティで、男性が「バッグからノートパソコンを取り出していただけますか」と尋ねました。手が少し震えていました。",
+      "translationJa": "セキュリティで、男性が「ノートパソコンをこのトレイに入れていただけますか」と尋ねました。手が少し震えていました。",
       "linking": [
         {
           "span": "\"Could you",
@@ -117,29 +117,30 @@
           "noteJa": "Could の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「クドゥ ユー」ではなく「クジュ」と聞こえます。"
         },
         {
-          "span": "take your",
+          "span": "put your",
           "type": "palatalization",
-          "ipa": "/teɪkʃər/",
-          "noteJa": "take の語尾の /k/ が your の /j/ と融合して /kʃ/ になり、「テイク ヨア」ではなく「テイクシャー」と聞こえます。"
+          "ipa": "/pʊtʃər/",
+          "noteJa": "put の語尾の /t/ が your の /j/ と融合して /tʃ/ になり、「プット ヨア」ではなく「プチャー」と聞こえます。"
         }
       ]
     },
     {
       "index": 6,
       "speaker": "narrator",
-      "text": "After that, I found my gate and sat down. This year, the airport has a new coffee shop, so I bought a warm tea.",
+      "text": "After that, I found my gate and sat down. There was a new coffee shop near the gate, so I bought a hot tea. The man said, \"Here's your tea.\"",
       "chunks": [
         "After that, I found my gate and sat down.",
-        "This year, the airport has a new coffee shop,",
-        "so I bought a warm tea."
+        "There was a new coffee shop near the gate,",
+        "so I bought a hot tea.",
+        "The man said, \"Here's your tea.\""
       ],
-      "translationJa": "その後、搭乗口を見つけて座りました。今年は空港に新しいコーヒーショップができたので、温かいお茶を買いました。",
+      "translationJa": "その後、搭乗口を見つけて座りました。搭乗口の近くに新しいコーヒーショップがあったので、温かいお茶を買いました。店員は「こちらお茶です」と言いました。",
       "linking": [
         {
-          "span": "This year,",
+          "span": "\"Here's your",
           "type": "palatalization",
-          "ipa": "/ðɪs ˈjɪr/",
-          "noteJa": "This の語尾の /s/ と year の /j/ がつながり、「ディス イヤー」ではなく「ディシヤー」のように聞こえます。"
+          "ipa": "/hɪrʒər/",
+          "noteJa": "Here's の語尾の /z/ が your の /j/ と融合して /ʒ/ になり、「ヒアズ ヨア」ではなく「ヒアジャー」と聞こえます。"
         }
       ]
     },
@@ -186,40 +187,40 @@
     {
       "index": 9,
       "speaker": "narrator",
-      "text": "I said no, but I was happy she asked. When we got on the plane, a flight attendant said, \"Welcome! Can you show me your pass?\"",
+      "text": "I said no, but I was happy she asked. When we got on the plane, a flight attendant said, \"Welcome! Can you show me your boarding pass?\"",
       "chunks": [
         "I said no, but I was happy she asked.",
         "When we got on the plane,",
         "a flight attendant said,",
         "\"Welcome!",
-        "Can you show me your pass?\""
+        "Can you show me your boarding pass?\""
       ],
-      "translationJa": "私は断りましたが、聞いてくれてうれしかったです。飛行機に乗ると、客室乗務員が「ようこそ！パスを見せていただけますか」と言いました。",
+      "translationJa": "私は断りましたが、聞いてくれてうれしかったです。飛行機に乗ると、客室乗務員が「ようこそ！搭乗券を見せていただけますか」と言いました。",
       "linking": [
         {
           "span": "Can you",
-          "type": "palatalization",
-          "ipa": "/kænju/",
-          "noteJa": "Can の語尾の /n/ が you の /j/ と融合して一つの音になり、「キャン ユー」ではなく「キャニュー」と聞こえます。"
+          "type": "linking",
+          "ipa": "/kən‿jə/",
+          "noteJa": "Can の語尾の /n/ が you の /j/ につながり、「キャン ユー」ではなく「キャニュー」と聞こえます。"
         }
       ]
     },
     {
       "index": 10,
       "speaker": "narrator",
-      "text": "I showed it to her and found my seat. A kind man helped me put my bag up, and I thanked him twice.",
+      "text": "I showed it to her and found my seat. A kind man helped me put my bag in the overhead bin, and I thanked him twice.",
       "chunks": [
         "I showed it to her and found my seat.",
-        "A kind man helped me put my bag up,",
+        "A kind man helped me put my bag in the overhead bin,",
         "and I thanked him twice."
       ],
-      "translationJa": "彼女に見せて席を見つけました。親切な男性が荷物を上に上げるのを手伝ってくれて、二回お礼を言いました。",
+      "translationJa": "彼女に見せて席を見つけました。親切な男性が荷物を頭上の棚に上げるのを手伝ってくれて、二回お礼を言いました。",
       "linking": [
         {
           "span": "put my",
           "type": "linking",
           "ipa": "/pʊt‿maɪ/",
-          "noteJa": "put の語尾の /t/ が my の /m/ につながり、「プット マイ」ではなく「プットマイ」のように一息で聞こえます。"
+          "noteJa": "put の語尾の /t/ は次の /m/ の前でほとんど破裂せず、「プット マイ」ではなく「プッマイ」のように一息で聞こえます。"
         }
       ]
     },
@@ -237,8 +238,8 @@
         {
           "span": "Next year,",
           "type": "palatalization",
-          "ipa": "/nɛks(t) ˈjɪr/",
-          "noteJa": "Next の語尾の /kst/ と year の /j/ がつながり、「ネクスト イヤー」ではなく「ネクスチャー」のように聞こえます。"
+          "ipa": "/nɛkʃ‿jɪr/",
+          "noteJa": "next の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ネクスト イヤー」ではなく「ネクシャー」のように聞こえます。"
         }
       ]
     }
