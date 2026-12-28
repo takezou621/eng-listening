@@ -1,0 +1,1324 @@
+{
+ "id": "buying-a-winter-coat",
+ "title": "Buying a Winter Coat",
+ "titleJa": "冬用のコートを買いに行く",
+ "type": "conversation",
+ "level": "intermediate",
+ "category": "winter-coat",
+ "audio": "audio.m4a",
+ "durationSec": 61.929,
+ "speakerNames": {
+  "male": "Daniel",
+  "female": "Emma"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-28T08:01:35Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "female",
+   "startSec": 0.0,
+   "endSec": 3.738,
+   "text": "Excuse me, can I try on that brown coat in the window?",
+   "translationJa": "すみません、ショーウィンドウのあの茶色いコートを試着できますか。",
+   "chunks": [
+    {
+     "text": "Excuse me,",
+     "startSec": 0.0,
+     "endSec": 0.64
+    },
+    {
+     "text": "can I try on that brown coat in the window?",
+     "startSec": 0.94,
+     "endSec": 2.82
+    }
+   ],
+   "words": [
+    {
+     "text": "Excuse",
+     "startSec": 0.0,
+     "endSec": 0.46
+    },
+    {
+     "text": "me,",
+     "startSec": 0.46,
+     "endSec": 0.64
+    },
+    {
+     "text": "can",
+     "startSec": 0.94,
+     "endSec": 1.08
+    },
+    {
+     "text": "I",
+     "startSec": 1.08,
+     "endSec": 1.18
+    },
+    {
+     "text": "try",
+     "startSec": 1.18,
+     "endSec": 1.38
+    },
+    {
+     "text": "on",
+     "startSec": 1.38,
+     "endSec": 1.58
+    },
+    {
+     "text": "that",
+     "startSec": 1.58,
+     "endSec": 1.72
+    },
+    {
+     "text": "brown",
+     "startSec": 1.72,
+     "endSec": 1.96
+    },
+    {
+     "text": "coat",
+     "startSec": 1.96,
+     "endSec": 2.28
+    },
+    {
+     "text": "in",
+     "startSec": 2.28,
+     "endSec": 2.46
+    },
+    {
+     "text": "the",
+     "startSec": 2.46,
+     "endSec": 2.56
+    },
+    {
+     "text": "window?",
+     "startSec": 2.56,
+     "endSec": 2.82
+    }
+   ],
+   "linking": [
+    {
+     "span": "that brown",
+     "type": "assimilation",
+     "ipa": "/ðæp ˈbraʊn/",
+     "noteJa": "that の語尾の /t/ が次の両唇音 /b/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ザット ブラウン」ではなく「ザップラウン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "male",
+   "startSec": 4.238,
+   "endSec": 10.077,
+   "text": "That brown one is a very good pick, and it's warm. What size do you usually take in coats?",
+   "translationJa": "その茶色はとてもいい選択ですし、暖かいですよ。コートでは普段どのサイズを着ますか。",
+   "chunks": [
+    {
+     "text": "That brown one is a very good pick, and it's warm.",
+     "startSec": 4.238,
+     "endSec": 6.758
+    },
+    {
+     "text": "What size do you usually take in coats?",
+     "startSec": 7.598,
+     "endSec": 9.418
+    }
+   ],
+   "words": [
+    {
+     "text": "That",
+     "startSec": 4.238,
+     "endSec": 4.418
+    },
+    {
+     "text": "brown",
+     "startSec": 4.418,
+     "endSec": 4.638
+    },
+    {
+     "text": "one",
+     "startSec": 4.638,
+     "endSec": 4.958
+    },
+    {
+     "text": "is",
+     "startSec": 4.958,
+     "endSec": 5.138
+    },
+    {
+     "text": "a",
+     "startSec": 5.138,
+     "endSec": 5.218
+    },
+    {
+     "text": "very",
+     "startSec": 5.218,
+     "endSec": 5.438
+    },
+    {
+     "text": "good",
+     "startSec": 5.438,
+     "endSec": 5.678
+    },
+    {
+     "text": "pick,",
+     "startSec": 5.678,
+     "endSec": 5.938
+    },
+    {
+     "text": "and",
+     "startSec": 5.938,
+     "endSec": 6.318
+    },
+    {
+     "text": "it's",
+     "startSec": 6.318,
+     "endSec": 6.498
+    },
+    {
+     "text": "warm.",
+     "startSec": 6.498,
+     "endSec": 6.758
+    },
+    {
+     "text": "What",
+     "startSec": 7.598,
+     "endSec": 7.738
+    },
+    {
+     "text": "size",
+     "startSec": 7.738,
+     "endSec": 7.958
+    },
+    {
+     "text": "do",
+     "startSec": 7.958,
+     "endSec": 8.258
+    },
+    {
+     "text": "you",
+     "startSec": 8.258,
+     "endSec": 8.338
+    },
+    {
+     "text": "usually",
+     "startSec": 8.338,
+     "endSec": 8.658
+    },
+    {
+     "text": "take",
+     "startSec": 8.658,
+     "endSec": 9.018
+    },
+    {
+     "text": "in",
+     "startSec": 9.018,
+     "endSec": 9.118
+    },
+    {
+     "text": "coats?",
+     "startSec": 9.118,
+     "endSec": 9.418
+    }
+   ],
+   "linking": [
+    {
+     "span": "good pick,",
+     "type": "assimilation",
+     "ipa": "/ɡʊb ˈpɪk/",
+     "noteJa": "good の語尾の /d/ が次の両唇音 /p/ の影響で /b/ に変わり、「グッド ピック」ではなく「グッブピック」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "startSec": 10.577,
+   "endSec": 15.237,
+   "text": "I take a medium, but I like a loose fit in case I wear a thick sweater.",
+   "translationJa": "M サイズですが、厚いセーターを着る場合に備えて、少しゆとりのあるものが好きです。",
+   "chunks": [
+    {
+     "text": "I take a medium,",
+     "startSec": 10.577,
+     "endSec": 11.397
+    },
+    {
+     "text": "but I like a loose fit",
+     "startSec": 11.777,
+     "endSec": 12.817
+    },
+    {
+     "text": "in case I wear a thick sweater.",
+     "startSec": 12.817,
+     "endSec": 14.277
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 10.577,
+     "endSec": 10.657
+    },
+    {
+     "text": "take",
+     "startSec": 10.657,
+     "endSec": 10.877
+    },
+    {
+     "text": "a",
+     "startSec": 10.877,
+     "endSec": 11.057
+    },
+    {
+     "text": "medium,",
+     "startSec": 11.057,
+     "endSec": 11.397
+    },
+    {
+     "text": "but",
+     "startSec": 11.777,
+     "endSec": 11.897
+    },
+    {
+     "text": "I",
+     "startSec": 11.897,
+     "endSec": 11.997
+    },
+    {
+     "text": "like",
+     "startSec": 11.997,
+     "endSec": 12.197
+    },
+    {
+     "text": "a",
+     "startSec": 12.197,
+     "endSec": 12.357
+    },
+    {
+     "text": "loose",
+     "startSec": 12.357,
+     "endSec": 12.537
+    },
+    {
+     "text": "fit",
+     "startSec": 12.537,
+     "endSec": 12.817
+    },
+    {
+     "text": "in",
+     "startSec": 12.817,
+     "endSec": 13.017
+    },
+    {
+     "text": "case",
+     "startSec": 13.017,
+     "endSec": 13.237
+    },
+    {
+     "text": "I",
+     "startSec": 13.237,
+     "endSec": 13.457
+    },
+    {
+     "text": "wear",
+     "startSec": 13.457,
+     "endSec": 13.637
+    },
+    {
+     "text": "a",
+     "startSec": 13.637,
+     "endSec": 13.737
+    },
+    {
+     "text": "thick",
+     "startSec": 13.737,
+     "endSec": 13.917
+    },
+    {
+     "text": "sweater.",
+     "startSec": 13.917,
+     "endSec": 14.277
+    }
+   ],
+   "linking": [
+    {
+     "span": "in case",
+     "type": "assimilation",
+     "ipa": "/ɪŋ ˈkeɪs/",
+     "noteJa": "in の語尾の /n/ が次の軟口蓋音 /k/ に合わせて /ŋ/ に変わり、「イン ケース」ではなく「イングケース」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "startSec": 15.737,
+   "endSec": 22.363,
+   "text": "Then I can give you this one in a large. It's discounted until Sunday afternoon, so today is a good opportunity.",
+   "translationJa": "ではこちらの L サイズをお渡しできますよ。日曜の午後まで値引き中なので、今日が買い時ですよ。",
+   "chunks": [
+    {
+     "text": "Then I can give you this one in a large.",
+     "startSec": 15.737,
+     "endSec": 17.297
+    },
+    {
+     "text": "It's discounted until Sunday afternoon,",
+     "startSec": 17.857,
+     "endSec": 19.817
+    },
+    {
+     "text": "so today is a good opportunity.",
+     "startSec": 20.077,
+     "endSec": 21.237
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 15.737,
+     "endSec": 15.857
+    },
+    {
+     "text": "I",
+     "startSec": 15.857,
+     "endSec": 15.937
+    },
+    {
+     "text": "can",
+     "startSec": 15.937,
+     "endSec": 16.057
+    },
+    {
+     "text": "give",
+     "startSec": 16.057,
+     "endSec": 16.237
+    },
+    {
+     "text": "you",
+     "startSec": 16.237,
+     "endSec": 16.397
+    },
+    {
+     "text": "this",
+     "startSec": 16.397,
+     "endSec": 16.577
+    },
+    {
+     "text": "one",
+     "startSec": 16.577,
+     "endSec": 16.777
+    },
+    {
+     "text": "in",
+     "startSec": 16.777,
+     "endSec": 16.897
+    },
+    {
+     "text": "a",
+     "startSec": 16.897,
+     "endSec": 16.997
+    },
+    {
+     "text": "large.",
+     "startSec": 16.997,
+     "endSec": 17.297
+    },
+    {
+     "text": "It's",
+     "startSec": 17.857,
+     "endSec": 18.037
+    },
+    {
+     "text": "discounted",
+     "startSec": 18.037,
+     "endSec": 18.397
+    },
+    {
+     "text": "until",
+     "startSec": 18.397,
+     "endSec": 18.817
+    },
+    {
+     "text": "Sunday",
+     "startSec": 18.817,
+     "endSec": 19.117
+    },
+    {
+     "text": "afternoon,",
+     "startSec": 19.117,
+     "endSec": 19.817
+    },
+    {
+     "text": "so",
+     "startSec": 20.077,
+     "endSec": 20.197
+    },
+    {
+     "text": "today",
+     "startSec": 20.197,
+     "endSec": 20.397
+    },
+    {
+     "text": "is",
+     "startSec": 20.397,
+     "endSec": 20.597
+    },
+    {
+     "text": "a",
+     "startSec": 20.597,
+     "endSec": 20.677
+    },
+    {
+     "text": "good",
+     "startSec": 20.677,
+     "endSec": 20.817
+    },
+    {
+     "text": "opportunity.",
+     "startSec": 20.817,
+     "endSec": 21.237
+    }
+   ],
+   "linking": [
+    {
+     "span": "can give",
+     "type": "assimilation",
+     "ipa": "/kəŋ ˈɡɪv/",
+     "noteJa": "弱形の can (/kən/) の語尾の /n/ が次の軟口蓋音 /ɡ/ に合わせて /ŋ/ に変わり、「キャン ギヴ」ではなく「カンギヴ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "startSec": 22.863,
+   "endSec": 26.873,
+   "text": "Great. Can I put it on right here in front of that big mirror?",
+   "translationJa": "いいですね。あの大きい鏡の前で試着してもいいですか。",
+   "chunks": [
+    {
+     "text": "Great.",
+     "startSec": 22.863,
+     "endSec": 23.143
+    },
+    {
+     "text": "Can I put it on right here",
+     "startSec": 23.583,
+     "endSec": 24.703
+    },
+    {
+     "text": "in front of that big mirror?",
+     "startSec": 24.703,
+     "endSec": 25.883
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 22.863,
+     "endSec": 23.143
+    },
+    {
+     "text": "Can",
+     "startSec": 23.583,
+     "endSec": 23.763
+    },
+    {
+     "text": "I",
+     "startSec": 23.763,
+     "endSec": 23.863
+    },
+    {
+     "text": "put",
+     "startSec": 23.863,
+     "endSec": 24.063
+    },
+    {
+     "text": "it",
+     "startSec": 24.063,
+     "endSec": 24.163
+    },
+    {
+     "text": "on",
+     "startSec": 24.163,
+     "endSec": 24.303
+    },
+    {
+     "text": "right",
+     "startSec": 24.303,
+     "endSec": 24.503
+    },
+    {
+     "text": "here",
+     "startSec": 24.503,
+     "endSec": 24.703
+    },
+    {
+     "text": "in",
+     "startSec": 24.703,
+     "endSec": 24.863
+    },
+    {
+     "text": "front",
+     "startSec": 24.863,
+     "endSec": 25.063
+    },
+    {
+     "text": "of",
+     "startSec": 25.063,
+     "endSec": 25.263
+    },
+    {
+     "text": "that",
+     "startSec": 25.263,
+     "endSec": 25.443
+    },
+    {
+     "text": "big",
+     "startSec": 25.443,
+     "endSec": 25.643
+    },
+    {
+     "text": "mirror?",
+     "startSec": 25.643,
+     "endSec": 25.883
+    }
+   ],
+   "linking": [
+    {
+     "span": "that big",
+     "type": "assimilation",
+     "ipa": "/ðæp ˈbɪɡ/",
+     "noteJa": "that の語尾の /t/ が次の両唇音 /b/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ザット ビッグ」ではなく「ザップビッグ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "startSec": 27.373,
+   "endSec": 30.751,
+   "text": "Sure. The big mirror is just past the green coats.",
+   "translationJa": "どうぞ。大きい鏡は緑のコートの奥にあります。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 27.373,
+     "endSec": 27.633
+    },
+    {
+     "text": "The big mirror is just past the green coats.",
+     "startSec": 27.933,
+     "endSec": 30.113
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 27.373,
+     "endSec": 27.633
+    },
+    {
+     "text": "The",
+     "startSec": 27.933,
+     "endSec": 28.053
+    },
+    {
+     "text": "big",
+     "startSec": 28.053,
+     "endSec": 28.273
+    },
+    {
+     "text": "mirror",
+     "startSec": 28.273,
+     "endSec": 28.513
+    },
+    {
+     "text": "is",
+     "startSec": 28.513,
+     "endSec": 28.873
+    },
+    {
+     "text": "just",
+     "startSec": 28.873,
+     "endSec": 29.053
+    },
+    {
+     "text": "past",
+     "startSec": 29.053,
+     "endSec": 29.353
+    },
+    {
+     "text": "the",
+     "startSec": 29.353,
+     "endSec": 29.573
+    },
+    {
+     "text": "green",
+     "startSec": 29.573,
+     "endSec": 29.753
+    },
+    {
+     "text": "coats.",
+     "startSec": 29.753,
+     "endSec": 30.113
+    }
+   ],
+   "linking": [
+    {
+     "span": "green coats.",
+     "type": "assimilation",
+     "ipa": "/ɡriːŋ ˈkoʊts/",
+     "noteJa": "green の語尾の /n/ が次の軟口蓋音 /k/ に引きずられて /ŋ/ に変わり、「グリーン コーツ」ではなく「グリーンコーツ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "startSec": 31.251,
+   "endSec": 36.393,
+   "text": "I like it. It's light, but it feels warm. Does it come in black as well?",
+   "translationJa": "気に入りました。軽いのに暖かい感じがします。黒もありますか。",
+   "chunks": [
+    {
+     "text": "I like it.",
+     "startSec": 31.251,
+     "endSec": 31.851
+    },
+    {
+     "text": "It's light, but it feels warm.",
+     "startSec": 32.171,
+     "endSec": 34.011
+    },
+    {
+     "text": "Does it come in black as well?",
+     "startSec": 34.551,
+     "endSec": 35.811
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 31.251,
+     "endSec": 31.331
+    },
+    {
+     "text": "like",
+     "startSec": 31.331,
+     "endSec": 31.591
+    },
+    {
+     "text": "it.",
+     "startSec": 31.591,
+     "endSec": 31.851
+    },
+    {
+     "text": "It's",
+     "startSec": 32.171,
+     "endSec": 32.431
+    },
+    {
+     "text": "light,",
+     "startSec": 32.431,
+     "endSec": 32.651
+    },
+    {
+     "text": "but",
+     "startSec": 33.071,
+     "endSec": 33.151
+    },
+    {
+     "text": "it",
+     "startSec": 33.151,
+     "endSec": 33.271
+    },
+    {
+     "text": "feels",
+     "startSec": 33.271,
+     "endSec": 33.551
+    },
+    {
+     "text": "warm.",
+     "startSec": 33.551,
+     "endSec": 34.011
+    },
+    {
+     "text": "Does",
+     "startSec": 34.551,
+     "endSec": 34.651
+    },
+    {
+     "text": "it",
+     "startSec": 34.651,
+     "endSec": 34.791
+    },
+    {
+     "text": "come",
+     "startSec": 34.791,
+     "endSec": 34.991
+    },
+    {
+     "text": "in",
+     "startSec": 34.991,
+     "endSec": 35.131
+    },
+    {
+     "text": "black",
+     "startSec": 35.131,
+     "endSec": 35.351
+    },
+    {
+     "text": "as",
+     "startSec": 35.351,
+     "endSec": 35.631
+    },
+    {
+     "text": "well?",
+     "startSec": 35.631,
+     "endSec": 35.811
+    }
+   ],
+   "linking": [
+    {
+     "span": "in black",
+     "type": "assimilation",
+     "ipa": "/ɪm ˈblæk/",
+     "noteJa": "in の語尾の /n/ が次の両唇音 /b/ に合わせて /m/ に変わり、「イン ブラック」ではなく「イムブラック」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "startSec": 36.893,
+   "endSec": 42.56,
+   "text": "Yes, and the black one is on sale this week, too. It comes to eighty dollars with tax.",
+   "translationJa": "ええ、黒もセール対象です。税込みで 80 ドルになります。",
+   "chunks": [
+    {
+     "text": "Yes, and the black one is on sale this week, too.",
+     "startSec": 36.893,
+     "endSec": 39.413
+    },
+    {
+     "text": "It comes to eighty dollars with tax.",
+     "startSec": 40.253,
+     "endSec": 41.913
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 36.893,
+     "endSec": 37.133
+    },
+    {
+     "text": "and",
+     "startSec": 37.393,
+     "endSec": 37.493
+    },
+    {
+     "text": "the",
+     "startSec": 37.493,
+     "endSec": 37.593
+    },
+    {
+     "text": "black",
+     "startSec": 37.593,
+     "endSec": 37.813
+    },
+    {
+     "text": "one",
+     "startSec": 37.813,
+     "endSec": 38.093
+    },
+    {
+     "text": "is",
+     "startSec": 38.093,
+     "endSec": 38.213
+    },
+    {
+     "text": "on",
+     "startSec": 38.213,
+     "endSec": 38.353
+    },
+    {
+     "text": "sale",
+     "startSec": 38.353,
+     "endSec": 38.593
+    },
+    {
+     "text": "this",
+     "startSec": 38.593,
+     "endSec": 38.833
+    },
+    {
+     "text": "week,",
+     "startSec": 38.833,
+     "endSec": 39.053
+    },
+    {
+     "text": "too.",
+     "startSec": 39.253,
+     "endSec": 39.413
+    },
+    {
+     "text": "It",
+     "startSec": 40.253,
+     "endSec": 40.393
+    },
+    {
+     "text": "comes",
+     "startSec": 40.393,
+     "endSec": 40.573
+    },
+    {
+     "text": "to",
+     "startSec": 40.573,
+     "endSec": 40.793
+    },
+    {
+     "text": "eighty",
+     "startSec": 40.793,
+     "endSec": 40.931
+    },
+    {
+     "text": "dollars",
+     "startSec": 40.931,
+     "endSec": 41.093
+    },
+    {
+     "text": "with",
+     "startSec": 41.093,
+     "endSec": 41.613
+    },
+    {
+     "text": "tax.",
+     "startSec": 41.613,
+     "endSec": 41.913
+    }
+   ],
+   "linking": [
+    {
+     "span": "It comes",
+     "type": "assimilation",
+     "ipa": "/ɪk ˈkʌmz/",
+     "noteJa": "It の語尾の /t/ が次の軟口蓋音 /k/ の影響で /k/ に近づき、破裂せずに次へ移るため、「イット カムズ」ではなく「イッカムズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "startSec": 43.06,
+   "endSec": 47.121,
+   "text": "Good. In that case, I'll take the black one in a large.",
+   "translationJa": "わかりました。それでは黒の L サイズにします。",
+   "chunks": [
+    {
+     "text": "Good.",
+     "startSec": 43.06,
+     "endSec": 43.3
+    },
+    {
+     "text": "In that case,",
+     "startSec": 43.64,
+     "endSec": 44.32
+    },
+    {
+     "text": "I'll take the black one in a large.",
+     "startSec": 44.68,
+     "endSec": 46.14
+    }
+   ],
+   "words": [
+    {
+     "text": "Good.",
+     "startSec": 43.06,
+     "endSec": 43.3
+    },
+    {
+     "text": "In",
+     "startSec": 43.64,
+     "endSec": 43.82
+    },
+    {
+     "text": "that",
+     "startSec": 43.82,
+     "endSec": 43.98
+    },
+    {
+     "text": "case,",
+     "startSec": 43.98,
+     "endSec": 44.32
+    },
+    {
+     "text": "I'll",
+     "startSec": 44.68,
+     "endSec": 44.84
+    },
+    {
+     "text": "take",
+     "startSec": 44.84,
+     "endSec": 45.02
+    },
+    {
+     "text": "the",
+     "startSec": 45.02,
+     "endSec": 45.18
+    },
+    {
+     "text": "black",
+     "startSec": 45.18,
+     "endSec": 45.4
+    },
+    {
+     "text": "one",
+     "startSec": 45.4,
+     "endSec": 45.68
+    },
+    {
+     "text": "in",
+     "startSec": 45.68,
+     "endSec": 45.82
+    },
+    {
+     "text": "a",
+     "startSec": 45.82,
+     "endSec": 45.9
+    },
+    {
+     "text": "large.",
+     "startSec": 45.9,
+     "endSec": 46.14
+    }
+   ],
+   "linking": [
+    {
+     "span": "that case,",
+     "type": "assimilation",
+     "ipa": "/ðæk ˈkeɪs/",
+     "noteJa": "that の語尾の /t/ が次の軟口蓋音 /k/ の影響で /k/ に近づき、破裂せずに次へ移るため、「ザット ケース」ではなく「ザックケイス」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "startSec": 47.621,
+   "endSec": 52.318,
+   "text": "Good choice. A wool hat would keep you warm. They're in that bin by the door.",
+   "translationJa": "いい選択です。ウールの帽子も暖かいですよ。ドアのそばのかごに入っています。",
+   "chunks": [
+    {
+     "text": "Good choice.",
+     "startSec": 47.621,
+     "endSec": 48.141
+    },
+    {
+     "text": "A wool hat would keep you warm.",
+     "startSec": 48.581,
+     "endSec": 50.041
+    },
+    {
+     "text": "They're in that bin by the door.",
+     "startSec": 50.501,
+     "endSec": 51.741
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 47.621,
+     "endSec": 47.781
+    },
+    {
+     "text": "choice.",
+     "startSec": 47.781,
+     "endSec": 48.141
+    },
+    {
+     "text": "A",
+     "startSec": 48.581,
+     "endSec": 48.681
+    },
+    {
+     "text": "wool",
+     "startSec": 48.681,
+     "endSec": 48.881
+    },
+    {
+     "text": "hat",
+     "startSec": 48.881,
+     "endSec": 49.161
+    },
+    {
+     "text": "would",
+     "startSec": 49.161,
+     "endSec": 49.341
+    },
+    {
+     "text": "keep",
+     "startSec": 49.341,
+     "endSec": 49.541
+    },
+    {
+     "text": "you",
+     "startSec": 49.541,
+     "endSec": 49.701
+    },
+    {
+     "text": "warm.",
+     "startSec": 49.701,
+     "endSec": 50.041
+    },
+    {
+     "text": "They're",
+     "startSec": 50.501,
+     "endSec": 50.661
+    },
+    {
+     "text": "in",
+     "startSec": 50.661,
+     "endSec": 50.761
+    },
+    {
+     "text": "that",
+     "startSec": 50.761,
+     "endSec": 50.901
+    },
+    {
+     "text": "bin",
+     "startSec": 50.901,
+     "endSec": 51.141
+    },
+    {
+     "text": "by",
+     "startSec": 51.141,
+     "endSec": 51.401
+    },
+    {
+     "text": "the",
+     "startSec": 51.401,
+     "endSec": 51.501
+    },
+    {
+     "text": "door.",
+     "startSec": 51.501,
+     "endSec": 51.741
+    }
+   ],
+   "linking": [
+    {
+     "span": "that bin",
+     "type": "assimilation",
+     "ipa": "/ðæp ˈbɪn/",
+     "noteJa": "that の語尾の /t/ が次の両唇音 /b/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ザット ビン」ではなく「ザップビン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "startSec": 52.818,
+   "endSec": 56.538,
+   "text": "Sure, why not? I can put the hat in the same bag.",
+   "translationJa": "じゃあ、お願いします。帽子は同じ袋に入れて大丈夫ですよ。",
+   "chunks": [
+    {
+     "text": "Sure, why not?",
+     "startSec": 52.818,
+     "endSec": 53.898
+    },
+    {
+     "text": "I can put the hat in the same bag.",
+     "startSec": 54.298,
+     "endSec": 55.958
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure,",
+     "startSec": 52.818,
+     "endSec": 53.078
+    },
+    {
+     "text": "why",
+     "startSec": 53.418,
+     "endSec": 53.678
+    },
+    {
+     "text": "not?",
+     "startSec": 53.678,
+     "endSec": 53.898
+    },
+    {
+     "text": "I",
+     "startSec": 54.298,
+     "endSec": 54.458
+    },
+    {
+     "text": "can",
+     "startSec": 54.458,
+     "endSec": 54.638
+    },
+    {
+     "text": "put",
+     "startSec": 54.638,
+     "endSec": 54.818
+    },
+    {
+     "text": "the",
+     "startSec": 54.818,
+     "endSec": 54.958
+    },
+    {
+     "text": "hat",
+     "startSec": 54.958,
+     "endSec": 55.158
+    },
+    {
+     "text": "in",
+     "startSec": 55.158,
+     "endSec": 55.338
+    },
+    {
+     "text": "the",
+     "startSec": 55.338,
+     "endSec": 55.438
+    },
+    {
+     "text": "same",
+     "startSec": 55.438,
+     "endSec": 55.678
+    },
+    {
+     "text": "bag.",
+     "startSec": 55.678,
+     "endSec": 55.958
+    }
+   ],
+   "linking": [
+    {
+     "span": "can put",
+     "type": "assimilation",
+     "ipa": "/kəm ˈpʊt/",
+     "noteJa": "弱形の can (/kən/) の語尾の /n/ が次の両唇音 /p/ に合わせて /m/ に変わり、「キャン プット」ではなく「カムプット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "male",
+   "startSec": 57.038,
+   "endSec": 61.929,
+   "text": "In that case, your total is ninety dollars. Thank you, and stay warm this winter!",
+   "translationJa": "それだと合計 90 ドルです。ありがとうございました。この冬も暖かくお過ごしください！",
+   "chunks": [
+    {
+     "text": "In that case, your total is ninety dollars.",
+     "startSec": 57.038,
+     "endSec": 58.778
+    },
+    {
+     "text": "Thank you, and stay warm this winter!",
+     "startSec": 59.558,
+     "endSec": 61.258
+    }
+   ],
+   "words": [
+    {
+     "text": "In",
+     "startSec": 57.038,
+     "endSec": 57.138
+    },
+    {
+     "text": "that",
+     "startSec": 57.138,
+     "endSec": 57.258
+    },
+    {
+     "text": "case,",
+     "startSec": 57.258,
+     "endSec": 57.558
+    },
+    {
+     "text": "your",
+     "startSec": 57.558,
+     "endSec": 57.878
+    },
+    {
+     "text": "total",
+     "startSec": 57.878,
+     "endSec": 58.138
+    },
+    {
+     "text": "is",
+     "startSec": 58.138,
+     "endSec": 58.418
+    },
+    {
+     "text": "ninety",
+     "startSec": 58.418,
+     "endSec": 58.572
+    },
+    {
+     "text": "dollars.",
+     "startSec": 58.572,
+     "endSec": 58.778
+    },
+    {
+     "text": "Thank",
+     "startSec": 59.558,
+     "endSec": 59.838
+    },
+    {
+     "text": "you,",
+     "startSec": 59.838,
+     "endSec": 60.078
+    },
+    {
+     "text": "and",
+     "startSec": 60.078,
+     "endSec": 60.378
+    },
+    {
+     "text": "stay",
+     "startSec": 60.378,
+     "endSec": 60.578
+    },
+    {
+     "text": "warm",
+     "startSec": 60.578,
+     "endSec": 60.838
+    },
+    {
+     "text": "this",
+     "startSec": 60.838,
+     "endSec": 61.038
+    },
+    {
+     "text": "winter!",
+     "startSec": 61.038,
+     "endSec": 61.258
+    }
+   ],
+   "linking": [
+    {
+     "span": "that case,",
+     "type": "assimilation",
+     "ipa": "/ðæk ˈkeɪs/",
+     "noteJa": "that の語尾の /t/ が次の軟口蓋音 /k/ の影響で /k/ に近づき、破裂せずに次へ移るため、「ザット ケース」ではなく「ザックケイス」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

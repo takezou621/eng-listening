@@ -1,0 +1,109 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "at-the-school-cafeteria",
+ "lines": {
+  "L01_male.wav": {
+   "index": 1,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Good morning. What kind of sandwich would you like today?",
+   "chars": 57,
+   "durationSec": 2.955,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_female.wav": {
+   "index": 2,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "I want to try the chicken one. And can I get a lot of salad, please?",
+   "chars": 68,
+   "durationSec": 4.348,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_male.wav": {
+   "index": 3,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Of course. We have tomato soup today. I'm going to give you a small cup.",
+   "chars": 72,
+   "durationSec": 4.514,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_female.wav": {
+   "index": 4,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Thanks. My friend is kind of picky, so I'm going to get her a plain roll.",
+   "chars": 73,
+   "durationSec": 4.976,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_male.wav": {
+   "index": 5,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "No problem. I have to check what kind of juice we have today.",
+   "chars": 61,
+   "durationSec": 3.461,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_female.wav": {
+   "index": 6,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "She always has to have orange juice, but apple is fine, too.",
+   "chars": 60,
+   "durationSec": 4.372,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_male.wav": {
+   "index": 7,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Then apple it is. I'm going to add a cookie for each of you. They're free today.",
+   "chars": 80,
+   "durationSec": 4.599,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_female.wav": {
+   "index": 8,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "That's great. I didn't have to bring much money today.",
+   "chars": 54,
+   "durationSec": 3.317,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_male.wav": {
+   "index": 9,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "It's a special day. Let me know if you need anything else.",
+   "chars": 58,
+   "durationSec": 3.259,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_female.wav": {
+   "index": 10,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "I think we're good. We're going to sit by the window. Thank you!",
+   "chars": 64,
+   "durationSec": 3.845,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 647,
+  "lessonRequests": 10,
+  "monthChars": 104193,
+  "monthRequests": 1414,
+  "monthlyStopChars": 900000
+ }
+}

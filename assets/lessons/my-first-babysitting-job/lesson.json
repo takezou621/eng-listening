@@ -1,0 +1,1511 @@
+{
+ "id": "my-first-babysitting-job",
+ "title": "My First Babysitting Job",
+ "titleJa": "初めてのベビーシッターの仕事",
+ "type": "monologue",
+ "level": "intermediate",
+ "category": "babysitting",
+ "audio": "audio.m4a",
+ "durationSec": 72.034,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-28T08:01:02Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 6.619,
+   "text": "Last Saturday, I had to watch my neighbor's son for the first time. His parents were going to a dinner party.",
+   "translationJa": "先週の土曜日、初めて隣の家の息子の世話をすることになりました。両親は夕食会に出かける予定だったのです。",
+   "chunks": [
+    {
+     "text": "Last Saturday, I had to watch my neighbor's son for the first time.",
+     "startSec": 0.0,
+     "endSec": 3.44
+    },
+    {
+     "text": "His parents were going to a dinner party.",
+     "startSec": 4.24,
+     "endSec": 6.04
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.18
+    },
+    {
+     "text": "Saturday,",
+     "startSec": 0.18,
+     "endSec": 0.7
+    },
+    {
+     "text": "I",
+     "startSec": 1.02,
+     "endSec": 1.12
+    },
+    {
+     "text": "had",
+     "startSec": 1.12,
+     "endSec": 1.28
+    },
+    {
+     "text": "to",
+     "startSec": 1.28,
+     "endSec": 1.4
+    },
+    {
+     "text": "watch",
+     "startSec": 1.4,
+     "endSec": 1.6
+    },
+    {
+     "text": "my",
+     "startSec": 1.6,
+     "endSec": 1.82
+    },
+    {
+     "text": "neighbor's",
+     "startSec": 1.82,
+     "endSec": 2.28
+    },
+    {
+     "text": "son",
+     "startSec": 2.28,
+     "endSec": 2.48
+    },
+    {
+     "text": "for",
+     "startSec": 2.48,
+     "endSec": 2.7
+    },
+    {
+     "text": "the",
+     "startSec": 2.7,
+     "endSec": 2.82
+    },
+    {
+     "text": "first",
+     "startSec": 2.82,
+     "endSec": 3.04
+    },
+    {
+     "text": "time.",
+     "startSec": 3.04,
+     "endSec": 3.44
+    },
+    {
+     "text": "His",
+     "startSec": 4.24,
+     "endSec": 4.4
+    },
+    {
+     "text": "parents",
+     "startSec": 4.4,
+     "endSec": 4.76
+    },
+    {
+     "text": "were",
+     "startSec": 4.76,
+     "endSec": 5.0
+    },
+    {
+     "text": "going",
+     "startSec": 5.0,
+     "endSec": 5.24
+    },
+    {
+     "text": "to",
+     "startSec": 5.24,
+     "endSec": 5.44
+    },
+    {
+     "text": "a",
+     "startSec": 5.44,
+     "endSec": 5.54
+    },
+    {
+     "text": "dinner",
+     "startSec": 5.54,
+     "endSec": 5.68
+    },
+    {
+     "text": "party.",
+     "startSec": 5.68,
+     "endSec": 6.04
+    }
+   ],
+   "linking": [
+    {
+     "span": "had to",
+     "type": "reduction",
+     "ipa": "/ˈhætə/",
+     "noteJa": "had to が /ˈhæd tu/ から /ˈhætə/ に縮まり、「ハッド トゥ」ではなく「ハタ」のように聞こえます。"
+    },
+    {
+     "span": "going to",
+     "type": "reduction",
+     "ipa": "/ˈɡənə/",
+     "noteJa": "going to が /ˈɡoʊɪŋ tu/ から /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 7.119,
+   "endSec": 11.161,
+   "text": "I was kind of nervous, because I didn't know what games he liked.",
+   "translationJa": "彼がどんなゲームが好きなのか知らなかったので、少し緊張していました。",
+   "chunks": [
+    {
+     "text": "I was kind of nervous,",
+     "startSec": 7.119,
+     "endSec": 8.219
+    },
+    {
+     "text": "because I didn't know what games he liked.",
+     "startSec": 8.219,
+     "endSec": 10.259
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 7.119,
+     "endSec": 7.219
+    },
+    {
+     "text": "was",
+     "startSec": 7.219,
+     "endSec": 7.359
+    },
+    {
+     "text": "kind",
+     "startSec": 7.359,
+     "endSec": 7.579
+    },
+    {
+     "text": "of",
+     "startSec": 7.579,
+     "endSec": 7.779
+    },
+    {
+     "text": "nervous,",
+     "startSec": 7.779,
+     "endSec": 8.219
+    },
+    {
+     "text": "because",
+     "startSec": 8.219,
+     "endSec": 8.639
+    },
+    {
+     "text": "I",
+     "startSec": 8.639,
+     "endSec": 8.819
+    },
+    {
+     "text": "didn't",
+     "startSec": 8.819,
+     "endSec": 9.099
+    },
+    {
+     "text": "know",
+     "startSec": 9.099,
+     "endSec": 9.279
+    },
+    {
+     "text": "what",
+     "startSec": 9.279,
+     "endSec": 9.479
+    },
+    {
+     "text": "games",
+     "startSec": 9.479,
+     "endSec": 9.739
+    },
+    {
+     "text": "he",
+     "startSec": 9.739,
+     "endSec": 9.999
+    },
+    {
+     "text": "liked.",
+     "startSec": 9.999,
+     "endSec": 10.259
+    }
+   ],
+   "linking": [
+    {
+     "span": "kind of nervous,",
+     "type": "reduction",
+     "ipa": "/ˈkaɪndə ˈnɜːrvəs/",
+     "noteJa": "kind of nervous, が /ˈkaɪnd əv ˈnɜːrvəs/ から /ˈkaɪndə ˈnɜːrvəs/ に縮まり、「カインド オブ ナーバス」ではなく「カインダナーバス」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 11.661,
+   "endSec": 16.733,
+   "text": "His mom told me, \"He is going to fight his nap, but he always sleeps in the end.\"",
+   "translationJa": "お母さんは「昼寝を嫌がるけど、最後は必ず寝ますから」と言いました。",
+   "chunks": [
+    {
+     "text": "His mom told me,",
+     "startSec": 11.661,
+     "endSec": 12.581
+    },
+    {
+     "text": "\"He is going to fight his nap,",
+     "startSec": 12.581,
+     "endSec": 14.121
+    },
+    {
+     "text": "but he always sleeps in the end.\"",
+     "startSec": 14.461,
+     "endSec": 15.921
+    }
+   ],
+   "words": [
+    {
+     "text": "His",
+     "startSec": 11.661,
+     "endSec": 11.801
+    },
+    {
+     "text": "mom",
+     "startSec": 11.801,
+     "endSec": 11.981
+    },
+    {
+     "text": "told",
+     "startSec": 11.981,
+     "endSec": 12.321
+    },
+    {
+     "text": "me,",
+     "startSec": 12.321,
+     "endSec": 12.581
+    },
+    {
+     "text": "\"He",
+     "startSec": 12.581,
+     "endSec": 12.901
+    },
+    {
+     "text": "is",
+     "startSec": 12.901,
+     "endSec": 13.041
+    },
+    {
+     "text": "going",
+     "startSec": 13.041,
+     "endSec": 13.261
+    },
+    {
+     "text": "to",
+     "startSec": 13.261,
+     "endSec": 13.421
+    },
+    {
+     "text": "fight",
+     "startSec": 13.421,
+     "endSec": 13.621
+    },
+    {
+     "text": "his",
+     "startSec": 13.621,
+     "endSec": 13.821
+    },
+    {
+     "text": "nap,",
+     "startSec": 13.821,
+     "endSec": 14.121
+    },
+    {
+     "text": "but",
+     "startSec": 14.461,
+     "endSec": 14.561
+    },
+    {
+     "text": "he",
+     "startSec": 14.561,
+     "endSec": 14.681
+    },
+    {
+     "text": "always",
+     "startSec": 14.681,
+     "endSec": 14.941
+    },
+    {
+     "text": "sleeps",
+     "startSec": 14.941,
+     "endSec": 15.321
+    },
+    {
+     "text": "in",
+     "startSec": 15.321,
+     "endSec": 15.601
+    },
+    {
+     "text": "the",
+     "startSec": 15.601,
+     "endSec": 15.721
+    },
+    {
+     "text": "end.\"",
+     "startSec": 15.721,
+     "endSec": 15.921
+    }
+   ],
+   "linking": [
+    {
+     "span": "going to",
+     "type": "reduction",
+     "ipa": "/ˈɡənə/",
+     "noteJa": "going to が /ˈɡoʊɪŋ tu/ から /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 17.233,
+   "endSec": 23.55,
+   "text": "When they left, the boy looked at me for a long time. Then he said, \"I want to build a garage.\"",
+   "translationJa": "二人が出かけると、男の子は長い間私を見つめてから、「ガレージを作りたい」と言いました。",
+   "chunks": [
+    {
+     "text": "When they left, the boy looked at me for a long time.",
+     "startSec": 17.233,
+     "endSec": 20.053
+    },
+    {
+     "text": "Then he said,",
+     "startSec": 20.853,
+     "endSec": 21.513
+    },
+    {
+     "text": "\"I want to build a garage.\"",
+     "startSec": 21.773,
+     "endSec": 22.853
+    }
+   ],
+   "words": [
+    {
+     "text": "When",
+     "startSec": 17.233,
+     "endSec": 17.373
+    },
+    {
+     "text": "they",
+     "startSec": 17.373,
+     "endSec": 17.513
+    },
+    {
+     "text": "left,",
+     "startSec": 17.513,
+     "endSec": 17.853
+    },
+    {
+     "text": "the",
+     "startSec": 18.133,
+     "endSec": 18.213
+    },
+    {
+     "text": "boy",
+     "startSec": 18.213,
+     "endSec": 18.413
+    },
+    {
+     "text": "looked",
+     "startSec": 18.413,
+     "endSec": 18.713
+    },
+    {
+     "text": "at",
+     "startSec": 18.713,
+     "endSec": 18.873
+    },
+    {
+     "text": "me",
+     "startSec": 18.873,
+     "endSec": 19.033
+    },
+    {
+     "text": "for",
+     "startSec": 19.033,
+     "endSec": 19.273
+    },
+    {
+     "text": "a",
+     "startSec": 19.273,
+     "endSec": 19.393
+    },
+    {
+     "text": "long",
+     "startSec": 19.393,
+     "endSec": 19.613
+    },
+    {
+     "text": "time.",
+     "startSec": 19.613,
+     "endSec": 20.053
+    },
+    {
+     "text": "Then",
+     "startSec": 20.853,
+     "endSec": 21.033
+    },
+    {
+     "text": "he",
+     "startSec": 21.033,
+     "endSec": 21.193
+    },
+    {
+     "text": "said,",
+     "startSec": 21.193,
+     "endSec": 21.513
+    },
+    {
+     "text": "\"I",
+     "startSec": 21.773,
+     "endSec": 21.893
+    },
+    {
+     "text": "want",
+     "startSec": 21.893,
+     "endSec": 22.073
+    },
+    {
+     "text": "to",
+     "startSec": 22.073,
+     "endSec": 22.233
+    },
+    {
+     "text": "build",
+     "startSec": 22.233,
+     "endSec": 22.393
+    },
+    {
+     "text": "a",
+     "startSec": 22.393,
+     "endSec": 22.553
+    },
+    {
+     "text": "garage.\"",
+     "startSec": 22.553,
+     "endSec": 22.853
+    }
+   ],
+   "linking": [
+    {
+     "span": "want to",
+     "type": "reduction",
+     "ipa": "/ˈwɑnə/",
+     "noteJa": "want to が /ˈwɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 24.05,
+   "endSec": 29.58,
+   "text": "So we did. We used a lot of blocks, and I had to kneel on the floor for an hour.",
+   "translationJa": "それで作ることにしました。ブロックをたくさん使い、私は 1 時間床にひざをついていなければなりませんでした。",
+   "chunks": [
+    {
+     "text": "So we did.",
+     "startSec": 24.05,
+     "endSec": 24.77
+    },
+    {
+     "text": "We used a lot of blocks,",
+     "startSec": 25.11,
+     "endSec": 26.21
+    },
+    {
+     "text": "and I had to kneel on the floor for an hour.",
+     "startSec": 26.21,
+     "endSec": 28.69
+    }
+   ],
+   "words": [
+    {
+     "text": "So",
+     "startSec": 24.05,
+     "endSec": 24.27
+    },
+    {
+     "text": "we",
+     "startSec": 24.27,
+     "endSec": 24.51
+    },
+    {
+     "text": "did.",
+     "startSec": 24.51,
+     "endSec": 24.77
+    },
+    {
+     "text": "We",
+     "startSec": 25.11,
+     "endSec": 25.25
+    },
+    {
+     "text": "used",
+     "startSec": 25.25,
+     "endSec": 25.51
+    },
+    {
+     "text": "a",
+     "startSec": 25.51,
+     "endSec": 25.67
+    },
+    {
+     "text": "lot",
+     "startSec": 25.67,
+     "endSec": 25.85
+    },
+    {
+     "text": "of",
+     "startSec": 25.85,
+     "endSec": 25.99
+    },
+    {
+     "text": "blocks,",
+     "startSec": 25.99,
+     "endSec": 26.21
+    },
+    {
+     "text": "and",
+     "startSec": 26.21,
+     "endSec": 26.81
+    },
+    {
+     "text": "I",
+     "startSec": 26.81,
+     "endSec": 26.95
+    },
+    {
+     "text": "had",
+     "startSec": 26.95,
+     "endSec": 27.13
+    },
+    {
+     "text": "to",
+     "startSec": 27.13,
+     "endSec": 27.25
+    },
+    {
+     "text": "kneel",
+     "startSec": 27.25,
+     "endSec": 27.61
+    },
+    {
+     "text": "on",
+     "startSec": 27.61,
+     "endSec": 27.71
+    },
+    {
+     "text": "the",
+     "startSec": 27.71,
+     "endSec": 27.81
+    },
+    {
+     "text": "floor",
+     "startSec": 27.81,
+     "endSec": 28.03
+    },
+    {
+     "text": "for",
+     "startSec": 28.03,
+     "endSec": 28.35
+    },
+    {
+     "text": "an",
+     "startSec": 28.35,
+     "endSec": 28.47
+    },
+    {
+     "text": "hour.",
+     "startSec": 28.47,
+     "endSec": 28.69
+    }
+   ],
+   "linking": [
+    {
+     "span": "a lot of",
+     "type": "reduction",
+     "ipa": "/ə ˈlɑɾə/",
+     "noteJa": "a lot of が /ə ˈlɑt əv/ から /ə ˈlɑɾə/ に縮まり、「ア ロット オブ」ではなく「ア ララ」のように聞こえます。"
+    },
+    {
+     "span": "had to",
+     "type": "reduction",
+     "ipa": "/ˈhætə/",
+     "noteJa": "had to が /ˈhæd tu/ から /ˈhætə/ に縮まり、「ハッド トゥ」ではなく「ハタ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 30.08,
+   "endSec": 35.703,
+   "text": "After that, he asked me to read to him. \"Of course,\" I said. \"What do you want to hear?\"",
+   "translationJa": "そのあと、彼は絵本を読んでほしいと言いました。「もちろん。何が聞きたい？」と私は聞きました。",
+   "chunks": [
+    {
+     "text": "After that, he asked me to read to him.",
+     "startSec": 30.08,
+     "endSec": 32.1
+    },
+    {
+     "text": "\"Of course,\" I said.",
+     "startSec": 32.54,
+     "endSec": 33.72
+    },
+    {
+     "text": "\"What do you want to hear?\"",
+     "startSec": 34.1,
+     "endSec": 35.18
+    }
+   ],
+   "words": [
+    {
+     "text": "After",
+     "startSec": 30.08,
+     "endSec": 30.32
+    },
+    {
+     "text": "that,",
+     "startSec": 30.32,
+     "endSec": 30.66
+    },
+    {
+     "text": "he",
+     "startSec": 30.86,
+     "endSec": 30.94
+    },
+    {
+     "text": "asked",
+     "startSec": 30.94,
+     "endSec": 31.18
+    },
+    {
+     "text": "me",
+     "startSec": 31.18,
+     "endSec": 31.44
+    },
+    {
+     "text": "to",
+     "startSec": 31.44,
+     "endSec": 31.56
+    },
+    {
+     "text": "read",
+     "startSec": 31.56,
+     "endSec": 31.72
+    },
+    {
+     "text": "to",
+     "startSec": 31.72,
+     "endSec": 31.92
+    },
+    {
+     "text": "him.",
+     "startSec": 31.92,
+     "endSec": 32.1
+    },
+    {
+     "text": "\"Of",
+     "startSec": 32.54,
+     "endSec": 32.64
+    },
+    {
+     "text": "course,\"",
+     "startSec": 32.64,
+     "endSec": 32.9
+    },
+    {
+     "text": "I",
+     "startSec": 33.28,
+     "endSec": 33.38
+    },
+    {
+     "text": "said.",
+     "startSec": 33.38,
+     "endSec": 33.72
+    },
+    {
+     "text": "\"What",
+     "startSec": 34.1,
+     "endSec": 34.32
+    },
+    {
+     "text": "do",
+     "startSec": 34.32,
+     "endSec": 34.5
+    },
+    {
+     "text": "you",
+     "startSec": 34.5,
+     "endSec": 34.62
+    },
+    {
+     "text": "want",
+     "startSec": 34.62,
+     "endSec": 34.8
+    },
+    {
+     "text": "to",
+     "startSec": 34.8,
+     "endSec": 34.94
+    },
+    {
+     "text": "hear?\"",
+     "startSec": 34.94,
+     "endSec": 35.18
+    }
+   ],
+   "linking": [
+    {
+     "span": "\"What do you",
+     "type": "reduction",
+     "ipa": "/ˈwʌɾəjə/",
+     "noteJa": "What do you が /ˈwʌt du ju/ から /ˈwʌɾəjə/ に縮まり、「ホワット ドゥ ユー」ではなく「ワダヤ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 36.203,
+   "endSec": 40.749,
+   "text": "He chose the same book three times. I sort of know it by heart now.",
+   "translationJa": "彼は同じ本を 3 回選びました。今ではその本をほぼ暗記しています。",
+   "chunks": [
+    {
+     "text": "He chose the same book three times.",
+     "startSec": 36.203,
+     "endSec": 38.103
+    },
+    {
+     "text": "I sort of know it by heart now.",
+     "startSec": 38.643,
+     "endSec": 40.223
+    }
+   ],
+   "words": [
+    {
+     "text": "He",
+     "startSec": 36.203,
+     "endSec": 36.303
+    },
+    {
+     "text": "chose",
+     "startSec": 36.303,
+     "endSec": 36.523
+    },
+    {
+     "text": "the",
+     "startSec": 36.523,
+     "endSec": 36.763
+    },
+    {
+     "text": "same",
+     "startSec": 36.763,
+     "endSec": 37.043
+    },
+    {
+     "text": "book",
+     "startSec": 37.043,
+     "endSec": 37.323
+    },
+    {
+     "text": "three",
+     "startSec": 37.323,
+     "endSec": 37.663
+    },
+    {
+     "text": "times.",
+     "startSec": 37.663,
+     "endSec": 38.103
+    },
+    {
+     "text": "I",
+     "startSec": 38.643,
+     "endSec": 38.763
+    },
+    {
+     "text": "sort",
+     "startSec": 38.763,
+     "endSec": 39.023
+    },
+    {
+     "text": "of",
+     "startSec": 39.023,
+     "endSec": 39.163
+    },
+    {
+     "text": "know",
+     "startSec": 39.163,
+     "endSec": 39.363
+    },
+    {
+     "text": "it",
+     "startSec": 39.363,
+     "endSec": 39.563
+    },
+    {
+     "text": "by",
+     "startSec": 39.563,
+     "endSec": 39.723
+    },
+    {
+     "text": "heart",
+     "startSec": 39.723,
+     "endSec": 39.943
+    },
+    {
+     "text": "now.",
+     "startSec": 39.943,
+     "endSec": 40.223
+    }
+   ],
+   "linking": [
+    {
+     "span": "sort of",
+     "type": "reduction",
+     "ipa": "/ˈsɔrɾə/",
+     "noteJa": "sort of が /ˈsɔrt əv/ から /ˈsɔrɾə/ に縮まり、「ソート オブ」ではなく「ソーラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 41.249,
+   "endSec": 47.355,
+   "text": "Around noon, I had to make lunch. He wanted pasta, but I wasn't sure how long to cook it.",
+   "translationJa": "正午ごろ、昼食を作らなければなりませんでした。彼はパスタを欲しがりましたが、どれだけ茹でればいいか確信がありませんでした。",
+   "chunks": [
+    {
+     "text": "Around noon, I had to make lunch.",
+     "startSec": 41.249,
+     "endSec": 43.069
+    },
+    {
+     "text": "He wanted pasta,",
+     "startSec": 43.609,
+     "endSec": 44.549
+    },
+    {
+     "text": "but I wasn't sure how long to cook it.",
+     "startSec": 44.549,
+     "endSec": 46.569
+    }
+   ],
+   "words": [
+    {
+     "text": "Around",
+     "startSec": 41.249,
+     "endSec": 41.469
+    },
+    {
+     "text": "noon,",
+     "startSec": 41.469,
+     "endSec": 41.809
+    },
+    {
+     "text": "I",
+     "startSec": 42.169,
+     "endSec": 42.249
+    },
+    {
+     "text": "had",
+     "startSec": 42.249,
+     "endSec": 42.409
+    },
+    {
+     "text": "to",
+     "startSec": 42.409,
+     "endSec": 42.549
+    },
+    {
+     "text": "make",
+     "startSec": 42.549,
+     "endSec": 42.709
+    },
+    {
+     "text": "lunch.",
+     "startSec": 42.709,
+     "endSec": 43.069
+    },
+    {
+     "text": "He",
+     "startSec": 43.609,
+     "endSec": 43.729
+    },
+    {
+     "text": "wanted",
+     "startSec": 43.729,
+     "endSec": 43.949
+    },
+    {
+     "text": "pasta,",
+     "startSec": 43.949,
+     "endSec": 44.549
+    },
+    {
+     "text": "but",
+     "startSec": 44.549,
+     "endSec": 44.909
+    },
+    {
+     "text": "I",
+     "startSec": 44.909,
+     "endSec": 45.029
+    },
+    {
+     "text": "wasn't",
+     "startSec": 45.029,
+     "endSec": 45.369
+    },
+    {
+     "text": "sure",
+     "startSec": 45.369,
+     "endSec": 45.569
+    },
+    {
+     "text": "how",
+     "startSec": 45.569,
+     "endSec": 45.829
+    },
+    {
+     "text": "long",
+     "startSec": 45.829,
+     "endSec": 46.029
+    },
+    {
+     "text": "to",
+     "startSec": 46.029,
+     "endSec": 46.209
+    },
+    {
+     "text": "cook",
+     "startSec": 46.209,
+     "endSec": 46.389
+    },
+    {
+     "text": "it.",
+     "startSec": 46.389,
+     "endSec": 46.569
+    }
+   ],
+   "linking": [
+    {
+     "span": "had to",
+     "type": "reduction",
+     "ipa": "/ˈhætə/",
+     "noteJa": "had to が /ˈhæd tu/ から /ˈhætə/ に縮まり、「ハッド トゥ」ではなく「ハタ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 47.855,
+   "endSec": 53.752,
+   "text": "While we ate, he told me a lot of things about dinosaurs. I didn't understand half of them.",
+   "translationJa": "食べている間に、彼は恐竜のことをたくさん話してくれました。半分も理解できませんでした。",
+   "chunks": [
+    {
+     "text": "While we ate, he told me a lot of things about dinosaurs.",
+     "startSec": 47.855,
+     "endSec": 50.595
+    },
+    {
+     "text": "I didn't understand half of them.",
+     "startSec": 51.695,
+     "endSec": 53.295
+    }
+   ],
+   "words": [
+    {
+     "text": "While",
+     "startSec": 47.855,
+     "endSec": 48.035
+    },
+    {
+     "text": "we",
+     "startSec": 48.035,
+     "endSec": 48.175
+    },
+    {
+     "text": "ate,",
+     "startSec": 48.175,
+     "endSec": 48.455
+    },
+    {
+     "text": "he",
+     "startSec": 48.455,
+     "endSec": 48.775
+    },
+    {
+     "text": "told",
+     "startSec": 48.775,
+     "endSec": 48.975
+    },
+    {
+     "text": "me",
+     "startSec": 48.975,
+     "endSec": 49.195
+    },
+    {
+     "text": "a",
+     "startSec": 49.195,
+     "endSec": 49.315
+    },
+    {
+     "text": "lot",
+     "startSec": 49.315,
+     "endSec": 49.475
+    },
+    {
+     "text": "of",
+     "startSec": 49.475,
+     "endSec": 49.615
+    },
+    {
+     "text": "things",
+     "startSec": 49.615,
+     "endSec": 49.815
+    },
+    {
+     "text": "about",
+     "startSec": 49.815,
+     "endSec": 50.115
+    },
+    {
+     "text": "dinosaurs.",
+     "startSec": 50.115,
+     "endSec": 50.595
+    },
+    {
+     "text": "I",
+     "startSec": 51.695,
+     "endSec": 51.815
+    },
+    {
+     "text": "didn't",
+     "startSec": 51.815,
+     "endSec": 52.135
+    },
+    {
+     "text": "understand",
+     "startSec": 52.135,
+     "endSec": 52.395
+    },
+    {
+     "text": "half",
+     "startSec": 52.395,
+     "endSec": 52.935
+    },
+    {
+     "text": "of",
+     "startSec": 52.935,
+     "endSec": 53.095
+    },
+    {
+     "text": "them.",
+     "startSec": 53.095,
+     "endSec": 53.295
+    }
+   ],
+   "linking": [
+    {
+     "span": "a lot of",
+     "type": "reduction",
+     "ipa": "/ə ˈlɑɾə/",
+     "noteJa": "a lot of が /ə ˈlɑt əv/ から /ə ˈlɑɾə/ に縮まり、「ア ロット オブ」ではなく「ア ララ」のように聞こえます。"
+    },
+    {
+     "span": "half of them.",
+     "type": "reduction",
+     "ipa": "/ˈhæfə ðɛm/",
+     "noteJa": "half of them. の of の /v/ が落ちて /ə/ だけになり、/ˈhæf əv ðɛm/ から /ˈhæfə ðɛm/ に縮まり、「ハーフ オブ ゼム」ではなく「ハーファゼム」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 54.252,
+   "endSec": 59.493,
+   "text": "After lunch, he finally got sleepy. I guess I'm going to be good at this after all.",
+   "translationJa": "昼食のあと、彼はようやく眠くなりました。これなら案外向いているかもしれません。",
+   "chunks": [
+    {
+     "text": "After lunch, he finally got sleepy.",
+     "startSec": 54.252,
+     "endSec": 56.172
+    },
+    {
+     "text": "I guess I'm going to be good at this after all.",
+     "startSec": 56.772,
+     "endSec": 58.972
+    }
+   ],
+   "words": [
+    {
+     "text": "After",
+     "startSec": 54.252,
+     "endSec": 54.512
+    },
+    {
+     "text": "lunch,",
+     "startSec": 54.512,
+     "endSec": 54.812
+    },
+    {
+     "text": "he",
+     "startSec": 54.812,
+     "endSec": 55.152
+    },
+    {
+     "text": "finally",
+     "startSec": 55.152,
+     "endSec": 55.472
+    },
+    {
+     "text": "got",
+     "startSec": 55.472,
+     "endSec": 55.832
+    },
+    {
+     "text": "sleepy.",
+     "startSec": 55.832,
+     "endSec": 56.172
+    },
+    {
+     "text": "I",
+     "startSec": 56.772,
+     "endSec": 56.912
+    },
+    {
+     "text": "guess",
+     "startSec": 56.912,
+     "endSec": 57.132
+    },
+    {
+     "text": "I'm",
+     "startSec": 57.132,
+     "endSec": 57.412
+    },
+    {
+     "text": "going",
+     "startSec": 57.412,
+     "endSec": 57.552
+    },
+    {
+     "text": "to",
+     "startSec": 57.552,
+     "endSec": 57.732
+    },
+    {
+     "text": "be",
+     "startSec": 57.732,
+     "endSec": 57.872
+    },
+    {
+     "text": "good",
+     "startSec": 57.872,
+     "endSec": 58.072
+    },
+    {
+     "text": "at",
+     "startSec": 58.072,
+     "endSec": 58.212
+    },
+    {
+     "text": "this",
+     "startSec": 58.212,
+     "endSec": 58.352
+    },
+    {
+     "text": "after",
+     "startSec": 58.352,
+     "endSec": 58.652
+    },
+    {
+     "text": "all.",
+     "startSec": 58.652,
+     "endSec": 58.972
+    }
+   ],
+   "linking": [
+    {
+     "span": "going to",
+     "type": "reduction",
+     "ipa": "/ˈɡənə/",
+     "noteJa": "going to が /ˈɡoʊɪŋ tu/ から /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 59.993,
+   "endSec": 66.582,
+   "text": "His parents came home at ten. \"You did a great job,\" they said. \"We want to book you for every Friday.\"",
+   "translationJa": "両親は 10 時に帰ってきました。「本当にいい仕事をしてくれました。毎週金曜日にお願いしたいです」と言われました。",
+   "chunks": [
+    {
+     "text": "His parents came home at ten.",
+     "startSec": 59.993,
+     "endSec": 61.513
+    },
+    {
+     "text": "\"You did a great job,\" they said.",
+     "startSec": 61.973,
+     "endSec": 63.893
+    },
+    {
+     "text": "\"We want to book you for every Friday.\"",
+     "startSec": 64.373,
+     "endSec": 65.973
+    }
+   ],
+   "words": [
+    {
+     "text": "His",
+     "startSec": 59.993,
+     "endSec": 60.113
+    },
+    {
+     "text": "parents",
+     "startSec": 60.113,
+     "endSec": 60.473
+    },
+    {
+     "text": "came",
+     "startSec": 60.473,
+     "endSec": 60.753
+    },
+    {
+     "text": "home",
+     "startSec": 60.753,
+     "endSec": 61.073
+    },
+    {
+     "text": "at",
+     "startSec": 61.073,
+     "endSec": 61.273
+    },
+    {
+     "text": "ten.",
+     "startSec": 61.273,
+     "endSec": 61.513
+    },
+    {
+     "text": "\"You",
+     "startSec": 61.973,
+     "endSec": 62.153
+    },
+    {
+     "text": "did",
+     "startSec": 62.153,
+     "endSec": 62.353
+    },
+    {
+     "text": "a",
+     "startSec": 62.353,
+     "endSec": 62.493
+    },
+    {
+     "text": "great",
+     "startSec": 62.493,
+     "endSec": 62.713
+    },
+    {
+     "text": "job,\"",
+     "startSec": 62.713,
+     "endSec": 63.173
+    },
+    {
+     "text": "they",
+     "startSec": 63.433,
+     "endSec": 63.573
+    },
+    {
+     "text": "said.",
+     "startSec": 63.573,
+     "endSec": 63.893
+    },
+    {
+     "text": "\"We",
+     "startSec": 64.373,
+     "endSec": 64.473
+    },
+    {
+     "text": "want",
+     "startSec": 64.473,
+     "endSec": 64.673
+    },
+    {
+     "text": "to",
+     "startSec": 64.673,
+     "endSec": 64.813
+    },
+    {
+     "text": "book",
+     "startSec": 64.813,
+     "endSec": 64.993
+    },
+    {
+     "text": "you",
+     "startSec": 64.993,
+     "endSec": 65.213
+    },
+    {
+     "text": "for",
+     "startSec": 65.213,
+     "endSec": 65.393
+    },
+    {
+     "text": "every",
+     "startSec": 65.393,
+     "endSec": 65.593
+    },
+    {
+     "text": "Friday.\"",
+     "startSec": 65.593,
+     "endSec": 65.973
+    }
+   ],
+   "linking": [
+    {
+     "span": "want to",
+     "type": "reduction",
+     "ipa": "/ˈwɑnə/",
+     "noteJa": "want to が /ˈwɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 67.082,
+   "endSec": 72.034,
+   "text": "I walked home smiling. I'm probably going to buy some dinosaur books this week.",
+   "translationJa": "笑いながら帰りました。今週、恐竜の本を何冊か買うだろうと思います。",
+   "chunks": [
+    {
+     "text": "I walked home smiling.",
+     "startSec": 67.082,
+     "endSec": 68.242
+    },
+    {
+     "text": "I'm probably going to buy some dinosaur books this week.",
+     "startSec": 68.702,
+     "endSec": 71.522
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 67.082,
+     "endSec": 67.202
+    },
+    {
+     "text": "walked",
+     "startSec": 67.202,
+     "endSec": 67.442
+    },
+    {
+     "text": "home",
+     "startSec": 67.442,
+     "endSec": 67.762
+    },
+    {
+     "text": "smiling.",
+     "startSec": 67.762,
+     "endSec": 68.242
+    },
+    {
+     "text": "I'm",
+     "startSec": 68.702,
+     "endSec": 68.862
+    },
+    {
+     "text": "probably",
+     "startSec": 68.862,
+     "endSec": 69.182
+    },
+    {
+     "text": "going",
+     "startSec": 69.182,
+     "endSec": 69.602
+    },
+    {
+     "text": "to",
+     "startSec": 69.602,
+     "endSec": 69.782
+    },
+    {
+     "text": "buy",
+     "startSec": 69.782,
+     "endSec": 69.942
+    },
+    {
+     "text": "some",
+     "startSec": 69.942,
+     "endSec": 70.222
+    },
+    {
+     "text": "dinosaur",
+     "startSec": 70.222,
+     "endSec": 70.502
+    },
+    {
+     "text": "books",
+     "startSec": 70.502,
+     "endSec": 70.962
+    },
+    {
+     "text": "this",
+     "startSec": 70.962,
+     "endSec": 71.222
+    },
+    {
+     "text": "week.",
+     "startSec": 71.222,
+     "endSec": 71.522
+    }
+   ],
+   "linking": [
+    {
+     "span": "going to",
+     "type": "reduction",
+     "ipa": "/ˈɡənə/",
+     "noteJa": "going to が /ˈɡoʊɪŋ tu/ から /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}
