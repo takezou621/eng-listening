@@ -6,7 +6,7 @@
  "level": "intermediate",
  "category": "winter-coat",
  "audio": "audio.m4a",
- "durationSec": 62.609,
+ "durationSec": 61.929,
  "speakerNames": {
   "male": "Daniel",
   "female": "Emma"
@@ -18,7 +18,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-28T07:49:28Z",
+ "generatedAtUtc": "2026-12-28T08:01:35Z",
  "sentences": [
   {
    "index": 0,
@@ -595,7 +595,7 @@
     {
      "span": "that big",
      "type": "assimilation",
-     "ipa": "/ðæb ˈbɪɡ/",
+     "ipa": "/ðæp ˈbɪɡ/",
      "noteJa": "that の語尾の /t/ が次の両唇音 /b/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ザット ビッグ」ではなく「ザップビッグ」のように聞こえます。"
     }
    ]
@@ -604,201 +604,186 @@
    "index": 5,
    "speaker": "male",
    "startSec": 27.373,
-   "endSec": 31.431,
-   "text": "There's a big mirror just past the green coats, on the left side.",
-   "translationJa": "緑のコートの奥の左側に大きな鏡があります。",
+   "endSec": 30.751,
+   "text": "Sure. The big mirror is just past the green coats.",
+   "translationJa": "どうぞ。大きい鏡は緑のコートの奥にあります。",
    "chunks": [
     {
-     "text": "There's a big mirror",
+     "text": "Sure.",
      "startSec": 27.373,
-     "endSec": 28.153
+     "endSec": 27.633
     },
     {
-     "text": "just past the green coats, on the left side.",
-     "startSec": 28.153,
-     "endSec": 30.613
+     "text": "The big mirror is just past the green coats.",
+     "startSec": 27.933,
+     "endSec": 30.113
     }
    ],
    "words": [
     {
-     "text": "There's",
+     "text": "Sure.",
      "startSec": 27.373,
-     "endSec": 27.553
-    },
-    {
-     "text": "a",
-     "startSec": 27.553,
      "endSec": 27.633
     },
     {
+     "text": "The",
+     "startSec": 27.933,
+     "endSec": 28.053
+    },
+    {
      "text": "big",
-     "startSec": 27.633,
-     "endSec": 27.853
+     "startSec": 28.053,
+     "endSec": 28.273
     },
     {
      "text": "mirror",
-     "startSec": 27.853,
-     "endSec": 28.153
-    },
-    {
-     "text": "just",
-     "startSec": 28.153,
+     "startSec": 28.273,
      "endSec": 28.513
     },
     {
-     "text": "past",
+     "text": "is",
      "startSec": 28.513,
-     "endSec": 28.813
+     "endSec": 28.873
     },
     {
-     "text": "the",
-     "startSec": 28.813,
+     "text": "just",
+     "startSec": 28.873,
      "endSec": 29.053
     },
     {
-     "text": "green",
+     "text": "past",
      "startSec": 29.053,
-     "endSec": 29.233
-    },
-    {
-     "text": "coats,",
-     "startSec": 29.233,
-     "endSec": 29.613
-    },
-    {
-     "text": "on",
-     "startSec": 29.613,
-     "endSec": 29.993
+     "endSec": 29.353
     },
     {
      "text": "the",
-     "startSec": 29.993,
-     "endSec": 30.073
+     "startSec": 29.353,
+     "endSec": 29.573
     },
     {
-     "text": "left",
-     "startSec": 30.073,
-     "endSec": 30.233
+     "text": "green",
+     "startSec": 29.573,
+     "endSec": 29.753
     },
     {
-     "text": "side.",
-     "startSec": 30.233,
-     "endSec": 30.613
+     "text": "coats.",
+     "startSec": 29.753,
+     "endSec": 30.113
     }
    ],
    "linking": [
     {
-     "span": "green coats,",
+     "span": "green coats.",
      "type": "assimilation",
      "ipa": "/ɡriːŋ ˈkoʊts/",
-     "noteJa": "green の語尾の /n/ が次の軟口蓋音 /k/ に引きずられて /ŋ/ に変わり、「グリーン コーツ」ではなく「グリーンゴーツ」のように聞こえます。"
+     "noteJa": "green の語尾の /n/ が次の軟口蓋音 /k/ に引きずられて /ŋ/ に変わり、「グリーン コーツ」ではなく「グリーンコーツ」のように聞こえます。"
     }
    ]
   },
   {
    "index": 6,
    "speaker": "female",
-   "startSec": 31.931,
-   "endSec": 37.072,
+   "startSec": 31.251,
+   "endSec": 36.393,
    "text": "I like it. It's light, but it feels warm. Does it come in black as well?",
    "translationJa": "気に入りました。軽いのに暖かい感じがします。黒もありますか。",
    "chunks": [
     {
      "text": "I like it.",
-     "startSec": 31.931,
-     "endSec": 32.531
+     "startSec": 31.251,
+     "endSec": 31.851
     },
     {
      "text": "It's light, but it feels warm.",
-     "startSec": 32.851,
-     "endSec": 34.691
+     "startSec": 32.171,
+     "endSec": 34.011
     },
     {
      "text": "Does it come in black as well?",
-     "startSec": 35.231,
-     "endSec": 36.491
+     "startSec": 34.551,
+     "endSec": 35.811
     }
    ],
    "words": [
     {
      "text": "I",
-     "startSec": 31.931,
-     "endSec": 32.011
+     "startSec": 31.251,
+     "endSec": 31.331
     },
     {
      "text": "like",
-     "startSec": 32.011,
-     "endSec": 32.271
+     "startSec": 31.331,
+     "endSec": 31.591
     },
     {
      "text": "it.",
-     "startSec": 32.271,
-     "endSec": 32.531
+     "startSec": 31.591,
+     "endSec": 31.851
     },
     {
      "text": "It's",
-     "startSec": 32.851,
-     "endSec": 33.111
+     "startSec": 32.171,
+     "endSec": 32.431
     },
     {
      "text": "light,",
-     "startSec": 33.111,
-     "endSec": 33.331
+     "startSec": 32.431,
+     "endSec": 32.651
     },
     {
      "text": "but",
-     "startSec": 33.751,
-     "endSec": 33.831
+     "startSec": 33.071,
+     "endSec": 33.151
     },
     {
      "text": "it",
-     "startSec": 33.831,
-     "endSec": 33.951
+     "startSec": 33.151,
+     "endSec": 33.271
     },
     {
      "text": "feels",
-     "startSec": 33.951,
-     "endSec": 34.231
+     "startSec": 33.271,
+     "endSec": 33.551
     },
     {
      "text": "warm.",
-     "startSec": 34.231,
-     "endSec": 34.691
+     "startSec": 33.551,
+     "endSec": 34.011
     },
     {
      "text": "Does",
-     "startSec": 35.231,
-     "endSec": 35.331
+     "startSec": 34.551,
+     "endSec": 34.651
     },
     {
      "text": "it",
-     "startSec": 35.331,
-     "endSec": 35.471
+     "startSec": 34.651,
+     "endSec": 34.791
     },
     {
      "text": "come",
-     "startSec": 35.471,
-     "endSec": 35.671
+     "startSec": 34.791,
+     "endSec": 34.991
     },
     {
      "text": "in",
-     "startSec": 35.671,
-     "endSec": 35.811
+     "startSec": 34.991,
+     "endSec": 35.131
     },
     {
      "text": "black",
-     "startSec": 35.811,
-     "endSec": 36.031
+     "startSec": 35.131,
+     "endSec": 35.351
     },
     {
      "text": "as",
-     "startSec": 36.031,
-     "endSec": 36.311
+     "startSec": 35.351,
+     "endSec": 35.631
     },
     {
      "text": "well?",
-     "startSec": 36.311,
-     "endSec": 36.491
+     "startSec": 35.631,
+     "endSec": 35.811
     }
    ],
    "linking": [
@@ -813,112 +798,112 @@
   {
    "index": 7,
    "speaker": "male",
-   "startSec": 37.572,
-   "endSec": 43.24,
+   "startSec": 36.893,
+   "endSec": 42.56,
    "text": "Yes, and the black one is on sale this week, too. It comes to eighty dollars with tax.",
    "translationJa": "ええ、黒もセール対象です。税込みで 80 ドルになります。",
    "chunks": [
     {
      "text": "Yes, and the black one is on sale this week, too.",
-     "startSec": 37.572,
-     "endSec": 40.092
+     "startSec": 36.893,
+     "endSec": 39.413
     },
     {
      "text": "It comes to eighty dollars with tax.",
-     "startSec": 40.932,
-     "endSec": 42.592
+     "startSec": 40.253,
+     "endSec": 41.913
     }
    ],
    "words": [
     {
      "text": "Yes,",
-     "startSec": 37.572,
-     "endSec": 37.812
+     "startSec": 36.893,
+     "endSec": 37.133
     },
     {
      "text": "and",
-     "startSec": 38.072,
-     "endSec": 38.172
+     "startSec": 37.393,
+     "endSec": 37.493
     },
     {
      "text": "the",
-     "startSec": 38.172,
-     "endSec": 38.272
+     "startSec": 37.493,
+     "endSec": 37.593
     },
     {
      "text": "black",
-     "startSec": 38.272,
-     "endSec": 38.492
+     "startSec": 37.593,
+     "endSec": 37.813
     },
     {
      "text": "one",
-     "startSec": 38.492,
-     "endSec": 38.772
+     "startSec": 37.813,
+     "endSec": 38.093
     },
     {
      "text": "is",
-     "startSec": 38.772,
-     "endSec": 38.892
+     "startSec": 38.093,
+     "endSec": 38.213
     },
     {
      "text": "on",
-     "startSec": 38.892,
-     "endSec": 39.032
+     "startSec": 38.213,
+     "endSec": 38.353
     },
     {
      "text": "sale",
-     "startSec": 39.032,
-     "endSec": 39.272
+     "startSec": 38.353,
+     "endSec": 38.593
     },
     {
      "text": "this",
-     "startSec": 39.272,
-     "endSec": 39.512
+     "startSec": 38.593,
+     "endSec": 38.833
     },
     {
      "text": "week,",
-     "startSec": 39.512,
-     "endSec": 39.732
+     "startSec": 38.833,
+     "endSec": 39.053
     },
     {
      "text": "too.",
-     "startSec": 39.932,
-     "endSec": 40.092
+     "startSec": 39.253,
+     "endSec": 39.413
     },
     {
      "text": "It",
-     "startSec": 40.932,
-     "endSec": 41.072
+     "startSec": 40.253,
+     "endSec": 40.393
     },
     {
      "text": "comes",
-     "startSec": 41.072,
-     "endSec": 41.252
+     "startSec": 40.393,
+     "endSec": 40.573
     },
     {
      "text": "to",
-     "startSec": 41.252,
-     "endSec": 41.472
+     "startSec": 40.573,
+     "endSec": 40.793
     },
     {
      "text": "eighty",
-     "startSec": 41.472,
-     "endSec": 41.61
+     "startSec": 40.793,
+     "endSec": 40.931
     },
     {
      "text": "dollars",
-     "startSec": 41.61,
-     "endSec": 41.772
+     "startSec": 40.931,
+     "endSec": 41.093
     },
     {
      "text": "with",
-     "startSec": 41.772,
-     "endSec": 42.292
+     "startSec": 41.093,
+     "endSec": 41.613
     },
     {
      "text": "tax.",
-     "startSec": 42.292,
-     "endSec": 42.592
+     "startSec": 41.613,
+     "endSec": 41.913
     }
    ],
    "linking": [
@@ -933,87 +918,87 @@
   {
    "index": 8,
    "speaker": "female",
-   "startSec": 43.74,
-   "endSec": 47.801,
+   "startSec": 43.06,
+   "endSec": 47.121,
    "text": "Good. In that case, I'll take the black one in a large.",
    "translationJa": "わかりました。それでは黒の L サイズにします。",
    "chunks": [
     {
      "text": "Good.",
-     "startSec": 43.74,
-     "endSec": 43.98
+     "startSec": 43.06,
+     "endSec": 43.3
     },
     {
      "text": "In that case,",
-     "startSec": 44.32,
-     "endSec": 45.0
+     "startSec": 43.64,
+     "endSec": 44.32
     },
     {
      "text": "I'll take the black one in a large.",
-     "startSec": 45.36,
-     "endSec": 46.82
+     "startSec": 44.68,
+     "endSec": 46.14
     }
    ],
    "words": [
     {
      "text": "Good.",
-     "startSec": 43.74,
-     "endSec": 43.98
+     "startSec": 43.06,
+     "endSec": 43.3
     },
     {
      "text": "In",
-     "startSec": 44.32,
-     "endSec": 44.5
+     "startSec": 43.64,
+     "endSec": 43.82
     },
     {
      "text": "that",
-     "startSec": 44.5,
-     "endSec": 44.66
+     "startSec": 43.82,
+     "endSec": 43.98
     },
     {
      "text": "case,",
-     "startSec": 44.66,
-     "endSec": 45.0
+     "startSec": 43.98,
+     "endSec": 44.32
     },
     {
      "text": "I'll",
-     "startSec": 45.36,
-     "endSec": 45.52
+     "startSec": 44.68,
+     "endSec": 44.84
     },
     {
      "text": "take",
-     "startSec": 45.52,
-     "endSec": 45.7
+     "startSec": 44.84,
+     "endSec": 45.02
     },
     {
      "text": "the",
-     "startSec": 45.7,
-     "endSec": 45.86
+     "startSec": 45.02,
+     "endSec": 45.18
     },
     {
      "text": "black",
-     "startSec": 45.86,
-     "endSec": 46.08
+     "startSec": 45.18,
+     "endSec": 45.4
     },
     {
      "text": "one",
-     "startSec": 46.08,
-     "endSec": 46.36
+     "startSec": 45.4,
+     "endSec": 45.68
     },
     {
      "text": "in",
-     "startSec": 46.36,
-     "endSec": 46.5
+     "startSec": 45.68,
+     "endSec": 45.82
     },
     {
      "text": "a",
-     "startSec": 46.5,
-     "endSec": 46.58
+     "startSec": 45.82,
+     "endSec": 45.9
     },
     {
      "text": "large.",
-     "startSec": 46.58,
-     "endSec": 46.82
+     "startSec": 45.9,
+     "endSec": 46.14
     }
    ],
    "linking": [
@@ -1028,197 +1013,197 @@
   {
    "index": 9,
    "speaker": "male",
-   "startSec": 48.301,
-   "endSec": 52.998,
+   "startSec": 47.621,
+   "endSec": 52.318,
    "text": "Good choice. A wool hat would keep you warm. They're in that bin by the door.",
    "translationJa": "いい選択です。ウールの帽子も暖かいですよ。ドアのそばのかごに入っています。",
    "chunks": [
     {
      "text": "Good choice.",
-     "startSec": 48.301,
-     "endSec": 48.821
+     "startSec": 47.621,
+     "endSec": 48.141
     },
     {
      "text": "A wool hat would keep you warm.",
-     "startSec": 49.261,
-     "endSec": 50.721
+     "startSec": 48.581,
+     "endSec": 50.041
     },
     {
      "text": "They're in that bin by the door.",
-     "startSec": 51.181,
-     "endSec": 52.421
+     "startSec": 50.501,
+     "endSec": 51.741
     }
    ],
    "words": [
     {
      "text": "Good",
-     "startSec": 48.301,
-     "endSec": 48.461
+     "startSec": 47.621,
+     "endSec": 47.781
     },
     {
      "text": "choice.",
-     "startSec": 48.461,
-     "endSec": 48.821
+     "startSec": 47.781,
+     "endSec": 48.141
     },
     {
      "text": "A",
-     "startSec": 49.261,
-     "endSec": 49.361
+     "startSec": 48.581,
+     "endSec": 48.681
     },
     {
      "text": "wool",
-     "startSec": 49.361,
-     "endSec": 49.561
+     "startSec": 48.681,
+     "endSec": 48.881
     },
     {
      "text": "hat",
-     "startSec": 49.561,
-     "endSec": 49.841
+     "startSec": 48.881,
+     "endSec": 49.161
     },
     {
      "text": "would",
-     "startSec": 49.841,
-     "endSec": 50.021
+     "startSec": 49.161,
+     "endSec": 49.341
     },
     {
      "text": "keep",
-     "startSec": 50.021,
-     "endSec": 50.221
+     "startSec": 49.341,
+     "endSec": 49.541
     },
     {
      "text": "you",
-     "startSec": 50.221,
-     "endSec": 50.381
+     "startSec": 49.541,
+     "endSec": 49.701
     },
     {
      "text": "warm.",
-     "startSec": 50.381,
-     "endSec": 50.721
+     "startSec": 49.701,
+     "endSec": 50.041
     },
     {
      "text": "They're",
-     "startSec": 51.181,
-     "endSec": 51.341
+     "startSec": 50.501,
+     "endSec": 50.661
     },
     {
      "text": "in",
-     "startSec": 51.341,
-     "endSec": 51.441
+     "startSec": 50.661,
+     "endSec": 50.761
     },
     {
      "text": "that",
-     "startSec": 51.441,
-     "endSec": 51.581
+     "startSec": 50.761,
+     "endSec": 50.901
     },
     {
      "text": "bin",
-     "startSec": 51.581,
-     "endSec": 51.821
+     "startSec": 50.901,
+     "endSec": 51.141
     },
     {
      "text": "by",
-     "startSec": 51.821,
-     "endSec": 52.081
+     "startSec": 51.141,
+     "endSec": 51.401
     },
     {
      "text": "the",
-     "startSec": 52.081,
-     "endSec": 52.181
+     "startSec": 51.401,
+     "endSec": 51.501
     },
     {
      "text": "door.",
-     "startSec": 52.181,
-     "endSec": 52.421
+     "startSec": 51.501,
+     "endSec": 51.741
     }
    ],
    "linking": [
     {
      "span": "that bin",
      "type": "assimilation",
-     "ipa": "/ðæb ˈbɪn/",
-     "noteJa": "that の語尾の /t/ が次の両唇音 /b/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ザット ビン」ではなく「ザッビン」のように聞こえます。"
+     "ipa": "/ðæp ˈbɪn/",
+     "noteJa": "that の語尾の /t/ が次の両唇音 /b/ の影響で /p/ に近づき、破裂せずに次へ移るため、「ザット ビン」ではなく「ザップビン」のように聞こえます。"
     }
    ]
   },
   {
    "index": 10,
    "speaker": "female",
-   "startSec": 53.498,
-   "endSec": 57.218,
+   "startSec": 52.818,
+   "endSec": 56.538,
    "text": "Sure, why not? I can put the hat in the same bag.",
-   "translationJa": "じゃあ、お願いします。帽子は同じ袋に入れてもらえますか。",
+   "translationJa": "じゃあ、お願いします。帽子は同じ袋に入れて大丈夫ですよ。",
    "chunks": [
     {
      "text": "Sure, why not?",
-     "startSec": 53.498,
-     "endSec": 54.578
+     "startSec": 52.818,
+     "endSec": 53.898
     },
     {
      "text": "I can put the hat in the same bag.",
-     "startSec": 54.978,
-     "endSec": 56.638
+     "startSec": 54.298,
+     "endSec": 55.958
     }
    ],
    "words": [
     {
      "text": "Sure,",
-     "startSec": 53.498,
-     "endSec": 53.758
+     "startSec": 52.818,
+     "endSec": 53.078
     },
     {
      "text": "why",
-     "startSec": 54.098,
-     "endSec": 54.358
+     "startSec": 53.418,
+     "endSec": 53.678
     },
     {
      "text": "not?",
-     "startSec": 54.358,
-     "endSec": 54.578
+     "startSec": 53.678,
+     "endSec": 53.898
     },
     {
      "text": "I",
-     "startSec": 54.978,
-     "endSec": 55.138
+     "startSec": 54.298,
+     "endSec": 54.458
     },
     {
      "text": "can",
-     "startSec": 55.138,
-     "endSec": 55.318
+     "startSec": 54.458,
+     "endSec": 54.638
     },
     {
      "text": "put",
-     "startSec": 55.318,
-     "endSec": 55.498
+     "startSec": 54.638,
+     "endSec": 54.818
     },
     {
      "text": "the",
-     "startSec": 55.498,
-     "endSec": 55.638
+     "startSec": 54.818,
+     "endSec": 54.958
     },
     {
      "text": "hat",
-     "startSec": 55.638,
-     "endSec": 55.838
+     "startSec": 54.958,
+     "endSec": 55.158
     },
     {
      "text": "in",
-     "startSec": 55.838,
-     "endSec": 56.018
+     "startSec": 55.158,
+     "endSec": 55.338
     },
     {
      "text": "the",
-     "startSec": 56.018,
-     "endSec": 56.118
+     "startSec": 55.338,
+     "endSec": 55.438
     },
     {
      "text": "same",
-     "startSec": 56.118,
-     "endSec": 56.358
+     "startSec": 55.438,
+     "endSec": 55.678
     },
     {
      "text": "bag.",
-     "startSec": 56.358,
-     "endSec": 56.638
+     "startSec": 55.678,
+     "endSec": 55.958
     }
    ],
    "linking": [
@@ -1233,97 +1218,97 @@
   {
    "index": 11,
    "speaker": "male",
-   "startSec": 57.718,
-   "endSec": 62.609,
+   "startSec": 57.038,
+   "endSec": 61.929,
    "text": "In that case, your total is ninety dollars. Thank you, and stay warm this winter!",
    "translationJa": "それだと合計 90 ドルです。ありがとうございました。この冬も暖かくお過ごしください！",
    "chunks": [
     {
      "text": "In that case, your total is ninety dollars.",
-     "startSec": 57.718,
-     "endSec": 59.458
+     "startSec": 57.038,
+     "endSec": 58.778
     },
     {
      "text": "Thank you, and stay warm this winter!",
-     "startSec": 60.238,
-     "endSec": 61.938
+     "startSec": 59.558,
+     "endSec": 61.258
     }
    ],
    "words": [
     {
      "text": "In",
-     "startSec": 57.718,
-     "endSec": 57.818
+     "startSec": 57.038,
+     "endSec": 57.138
     },
     {
      "text": "that",
-     "startSec": 57.818,
-     "endSec": 57.938
+     "startSec": 57.138,
+     "endSec": 57.258
     },
     {
      "text": "case,",
-     "startSec": 57.938,
-     "endSec": 58.238
+     "startSec": 57.258,
+     "endSec": 57.558
     },
     {
      "text": "your",
-     "startSec": 58.238,
-     "endSec": 58.558
+     "startSec": 57.558,
+     "endSec": 57.878
     },
     {
      "text": "total",
-     "startSec": 58.558,
-     "endSec": 58.818
+     "startSec": 57.878,
+     "endSec": 58.138
     },
     {
      "text": "is",
-     "startSec": 58.818,
-     "endSec": 59.098
+     "startSec": 58.138,
+     "endSec": 58.418
     },
     {
      "text": "ninety",
-     "startSec": 59.098,
-     "endSec": 59.252
+     "startSec": 58.418,
+     "endSec": 58.572
     },
     {
      "text": "dollars.",
-     "startSec": 59.252,
-     "endSec": 59.458
+     "startSec": 58.572,
+     "endSec": 58.778
     },
     {
      "text": "Thank",
-     "startSec": 60.238,
-     "endSec": 60.518
+     "startSec": 59.558,
+     "endSec": 59.838
     },
     {
      "text": "you,",
-     "startSec": 60.518,
-     "endSec": 60.758
+     "startSec": 59.838,
+     "endSec": 60.078
     },
     {
      "text": "and",
-     "startSec": 60.758,
-     "endSec": 61.058
+     "startSec": 60.078,
+     "endSec": 60.378
     },
     {
      "text": "stay",
-     "startSec": 61.058,
-     "endSec": 61.258
+     "startSec": 60.378,
+     "endSec": 60.578
     },
     {
      "text": "warm",
-     "startSec": 61.258,
-     "endSec": 61.518
+     "startSec": 60.578,
+     "endSec": 60.838
     },
     {
      "text": "this",
-     "startSec": 61.518,
-     "endSec": 61.718
+     "startSec": 60.838,
+     "endSec": 61.038
     },
     {
      "text": "winter!",
-     "startSec": 61.718,
-     "endSec": 61.938
+     "startSec": 61.038,
+     "endSec": 61.258
     }
    ],
    "linking": [
