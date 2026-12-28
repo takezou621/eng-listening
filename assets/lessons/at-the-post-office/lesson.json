@@ -6,7 +6,7 @@
  "level": "beginner",
  "category": "post-office",
  "audio": "audio.m4a",
- "durationSec": 61.787,
+ "durationSec": 62.484,
  "speakerNames": {
   "female": "Customer",
   "male": "Clerk"
@@ -18,7 +18,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-28T19:33:29Z",
+ "generatedAtUtc": "2026-12-28T19:35:47Z",
  "sentences": [
   {
    "index": 0,
@@ -546,9 +546,9 @@
    "index": 4,
    "speaker": "female",
    "startSec": 22.41,
-   "endSec": 29.488,
-   "text": "Sure. I'll write both numbers on the back. Is this box okay? It's full of books, so it's a little heavy.",
-   "translationJa": "もちろんです。両方の番号を裏に書きます。この箱で大丈夫ですか。本がいっぱいで、少し重いのですが。",
+   "endSec": 30.185,
+   "text": "Sure. I'll write my number and my aunt's number on the back. Is this box okay? It's full of books, so it's a little heavy.",
+   "translationJa": "もちろんです。私と叔母の電話番号を裏に書きます。この箱で大丈夫ですか。本がいっぱいで、少し重いのですが。",
    "chunks": [
     {
      "text": "Sure.",
@@ -556,24 +556,24 @@
      "endSec": 22.67
     },
     {
-     "text": "I'll write both numbers on the back.",
-     "startSec": 23.03,
-     "endSec": 24.67
+     "text": "I'll write my number and my aunt's number on the back.",
+     "startSec": 23.01,
+     "endSec": 25.37
     },
     {
      "text": "Is this box okay?",
-     "startSec": 24.67,
-     "endSec": 26.27
+     "startSec": 25.37,
+     "endSec": 26.97
     },
     {
      "text": "It's full of books,",
-     "startSec": 26.73,
-     "endSec": 27.45
+     "startSec": 27.41,
+     "endSec": 28.17
     },
     {
      "text": "so it's a little heavy.",
-     "startSec": 27.89,
-     "endSec": 28.93
+     "startSec": 28.59,
+     "endSec": 29.61
     }
    ],
    "words": [
@@ -584,103 +584,123 @@
     },
     {
      "text": "I'll",
-     "startSec": 23.03,
-     "endSec": 23.25
+     "startSec": 23.01,
+     "endSec": 23.23
     },
     {
      "text": "write",
-     "startSec": 23.25,
-     "endSec": 23.41
+     "startSec": 23.23,
+     "endSec": 23.39
     },
     {
-     "text": "both",
-     "startSec": 23.41,
-     "endSec": 23.67
+     "text": "my",
+     "startSec": 23.39,
+     "endSec": 23.59
     },
     {
-     "text": "numbers",
-     "startSec": 23.67,
+     "text": "number",
+     "startSec": 23.59,
+     "endSec": 23.91
+    },
+    {
+     "text": "and",
+     "startSec": 23.91,
      "endSec": 24.09
     },
     {
-     "text": "on",
+     "text": "my",
      "startSec": 24.09,
-     "endSec": 24.33
+     "endSec": 24.23
+    },
+    {
+     "text": "aunt's",
+     "startSec": 24.23,
+     "endSec": 24.59
+    },
+    {
+     "text": "number",
+     "startSec": 24.59,
+     "endSec": 24.87
+    },
+    {
+     "text": "on",
+     "startSec": 24.87,
+     "endSec": 25.03
     },
     {
      "text": "the",
-     "startSec": 24.33,
-     "endSec": 24.43
+     "startSec": 25.03,
+     "endSec": 25.13
     },
     {
      "text": "back.",
-     "startSec": 24.43,
-     "endSec": 24.67
+     "startSec": 25.13,
+     "endSec": 25.37
     },
     {
      "text": "Is",
-     "startSec": 24.67,
-     "endSec": 25.35
+     "startSec": 25.37,
+     "endSec": 26.05
     },
     {
      "text": "this",
-     "startSec": 25.35,
-     "endSec": 25.51
+     "startSec": 26.05,
+     "endSec": 26.19
     },
     {
      "text": "box",
-     "startSec": 25.51,
-     "endSec": 25.77
+     "startSec": 26.19,
+     "endSec": 26.47
     },
     {
      "text": "okay?",
-     "startSec": 25.77,
-     "endSec": 26.27
+     "startSec": 26.47,
+     "endSec": 26.97
     },
     {
      "text": "It's",
-     "startSec": 26.73,
-     "endSec": 26.91
+     "startSec": 27.41,
+     "endSec": 27.61
     },
     {
      "text": "full",
-     "startSec": 26.91,
-     "endSec": 27.07
+     "startSec": 27.61,
+     "endSec": 27.75
     },
     {
      "text": "of",
-     "startSec": 27.07,
-     "endSec": 27.23
+     "startSec": 27.75,
+     "endSec": 27.91
     },
     {
      "text": "books,",
-     "startSec": 27.23,
-     "endSec": 27.45
+     "startSec": 27.91,
+     "endSec": 28.17
     },
     {
      "text": "so",
-     "startSec": 27.89,
-     "endSec": 28.11
+     "startSec": 28.59,
+     "endSec": 28.79
     },
     {
      "text": "it's",
-     "startSec": 28.11,
-     "endSec": 28.35
+     "startSec": 28.79,
+     "endSec": 29.03
     },
     {
      "text": "a",
-     "startSec": 28.35,
-     "endSec": 28.41
+     "startSec": 29.03,
+     "endSec": 29.11
     },
     {
      "text": "little",
-     "startSec": 28.41,
-     "endSec": 28.57
+     "startSec": 29.11,
+     "endSec": 29.27
     },
     {
      "text": "heavy.",
-     "startSec": 28.57,
-     "endSec": 28.93
+     "startSec": 29.27,
+     "endSec": 29.61
     }
    ],
    "linking": [
@@ -695,132 +715,132 @@
   {
    "index": 5,
    "speaker": "male",
-   "startSec": 29.988,
-   "endSec": 35.183,
+   "startSec": 30.685,
+   "endSec": 35.88,
    "text": "Yes, it's fine. But I need to check the weight first, so could you put it on the scale for me?",
    "translationJa": "ええ、大丈夫ですよ。ただ、まず重さを確認する必要があるので、量りに載せていただけますか。",
    "chunks": [
     {
      "text": "Yes, it's fine.",
-     "startSec": 29.988,
-     "endSec": 30.908
+     "startSec": 30.685,
+     "endSec": 31.605
     },
     {
      "text": "But I need to check the weight first,",
-     "startSec": 31.208,
-     "endSec": 32.568
+     "startSec": 31.905,
+     "endSec": 33.265
     },
     {
      "text": "so could you put it on the scale for me?",
-     "startSec": 32.928,
-     "endSec": 34.408
+     "startSec": 33.625,
+     "endSec": 35.105
     }
    ],
    "words": [
     {
      "text": "Yes,",
-     "startSec": 29.988,
-     "endSec": 30.188
+     "startSec": 30.685,
+     "endSec": 30.885
     },
     {
      "text": "it's",
-     "startSec": 30.448,
-     "endSec": 30.608
+     "startSec": 31.145,
+     "endSec": 31.305
     },
     {
      "text": "fine.",
-     "startSec": 30.608,
-     "endSec": 30.908
+     "startSec": 31.305,
+     "endSec": 31.605
     },
     {
      "text": "But",
-     "startSec": 31.208,
-     "endSec": 31.348
+     "startSec": 31.905,
+     "endSec": 32.045
     },
     {
      "text": "I",
-     "startSec": 31.348,
-     "endSec": 31.448
+     "startSec": 32.045,
+     "endSec": 32.145
     },
     {
      "text": "need",
-     "startSec": 31.448,
-     "endSec": 31.588
+     "startSec": 32.145,
+     "endSec": 32.285
     },
     {
      "text": "to",
-     "startSec": 31.588,
-     "endSec": 31.708
+     "startSec": 32.285,
+     "endSec": 32.405
     },
     {
      "text": "check",
-     "startSec": 31.708,
-     "endSec": 31.868
+     "startSec": 32.405,
+     "endSec": 32.565
     },
     {
      "text": "the",
-     "startSec": 31.868,
-     "endSec": 32.028
+     "startSec": 32.565,
+     "endSec": 32.725
     },
     {
      "text": "weight",
-     "startSec": 32.028,
-     "endSec": 32.208
+     "startSec": 32.725,
+     "endSec": 32.905
     },
     {
      "text": "first,",
-     "startSec": 32.208,
-     "endSec": 32.568
+     "startSec": 32.905,
+     "endSec": 33.265
     },
     {
      "text": "so",
-     "startSec": 32.928,
-     "endSec": 33.048
+     "startSec": 33.625,
+     "endSec": 33.745
     },
     {
      "text": "could",
-     "startSec": 33.048,
-     "endSec": 33.188
+     "startSec": 33.745,
+     "endSec": 33.885
     },
     {
      "text": "you",
-     "startSec": 33.188,
-     "endSec": 33.288
+     "startSec": 33.885,
+     "endSec": 33.985
     },
     {
      "text": "put",
-     "startSec": 33.288,
-     "endSec": 33.468
+     "startSec": 33.985,
+     "endSec": 34.165
     },
     {
      "text": "it",
-     "startSec": 33.468,
-     "endSec": 33.588
+     "startSec": 34.165,
+     "endSec": 34.285
     },
     {
      "text": "on",
-     "startSec": 33.588,
-     "endSec": 33.688
+     "startSec": 34.285,
+     "endSec": 34.385
     },
     {
      "text": "the",
-     "startSec": 33.688,
-     "endSec": 33.788
+     "startSec": 34.385,
+     "endSec": 34.485
     },
     {
      "text": "scale",
-     "startSec": 33.788,
-     "endSec": 34.028
+     "startSec": 34.485,
+     "endSec": 34.725
     },
     {
      "text": "for",
-     "startSec": 34.028,
-     "endSec": 34.268
+     "startSec": 34.725,
+     "endSec": 34.965
     },
     {
      "text": "me?",
-     "startSec": 34.268,
-     "endSec": 34.408
+     "startSec": 34.965,
+     "endSec": 35.105
     }
    ],
    "linking": [
@@ -835,132 +855,132 @@
   {
    "index": 6,
    "speaker": "female",
-   "startSec": 35.683,
-   "endSec": 42.034,
+   "startSec": 36.38,
+   "endSec": 42.731,
    "text": "Okay. It says two kilos. How long does it take to get to Osaka? Will she get it this week?",
    "translationJa": "わかりました。2 キロと出ています。大阪までどのくらいかかりますか。今週中に届きますか。",
    "chunks": [
     {
      "text": "Okay.",
-     "startSec": 35.683,
-     "endSec": 36.003
+     "startSec": 36.38,
+     "endSec": 36.7
     },
     {
      "text": "It says two kilos.",
-     "startSec": 36.363,
-     "endSec": 37.723
+     "startSec": 37.06,
+     "endSec": 38.42
     },
     {
      "text": "How long does it take to get to Osaka?",
-     "startSec": 38.163,
-     "endSec": 39.763
+     "startSec": 38.42,
+     "endSec": 40.46
     },
     {
      "text": "Will she get it this week?",
-     "startSec": 39.763,
-     "endSec": 41.483
+     "startSec": 41.16,
+     "endSec": 42.18
     }
    ],
    "words": [
     {
      "text": "Okay.",
-     "startSec": 35.683,
-     "endSec": 36.003
+     "startSec": 36.38,
+     "endSec": 36.7
     },
     {
      "text": "It",
-     "startSec": 36.363,
-     "endSec": 36.563
+     "startSec": 37.06,
+     "endSec": 37.26
     },
     {
      "text": "says",
-     "startSec": 36.563,
-     "endSec": 36.763
+     "startSec": 37.26,
+     "endSec": 37.46
     },
     {
      "text": "two",
-     "startSec": 36.763,
-     "endSec": 37.103
+     "startSec": 37.46,
+     "endSec": 37.8
     },
     {
      "text": "kilos.",
-     "startSec": 37.103,
-     "endSec": 37.723
+     "startSec": 37.8,
+     "endSec": 38.42
     },
     {
      "text": "How",
-     "startSec": 38.163,
-     "endSec": 38.243
+     "startSec": 38.42,
+     "endSec": 38.94
     },
     {
      "text": "long",
-     "startSec": 38.243,
-     "endSec": 38.463
+     "startSec": 38.94,
+     "endSec": 39.16
     },
     {
      "text": "does",
-     "startSec": 38.463,
-     "endSec": 38.703
+     "startSec": 39.16,
+     "endSec": 39.4
     },
     {
      "text": "it",
-     "startSec": 38.703,
-     "endSec": 38.823
+     "startSec": 39.4,
+     "endSec": 39.52
     },
     {
      "text": "take",
-     "startSec": 38.823,
-     "endSec": 39.003
+     "startSec": 39.52,
+     "endSec": 39.7
     },
     {
      "text": "to",
-     "startSec": 39.003,
-     "endSec": 39.183
+     "startSec": 39.7,
+     "endSec": 39.88
     },
     {
      "text": "get",
-     "startSec": 39.183,
-     "endSec": 39.343
+     "startSec": 39.88,
+     "endSec": 40.04
     },
     {
      "text": "to",
-     "startSec": 39.343,
-     "endSec": 39.483
+     "startSec": 40.04,
+     "endSec": 40.18
     },
     {
      "text": "Osaka?",
-     "startSec": 39.483,
-     "endSec": 39.763
+     "startSec": 40.18,
+     "endSec": 40.46
     },
     {
      "text": "Will",
-     "startSec": 39.763,
-     "endSec": 40.543
+     "startSec": 41.16,
+     "endSec": 41.24
     },
     {
      "text": "she",
-     "startSec": 40.543,
-     "endSec": 40.743
+     "startSec": 41.24,
+     "endSec": 41.44
     },
     {
      "text": "get",
-     "startSec": 40.743,
-     "endSec": 40.943
+     "startSec": 41.44,
+     "endSec": 41.64
     },
     {
      "text": "it",
-     "startSec": 40.943,
-     "endSec": 41.063
+     "startSec": 41.64,
+     "endSec": 41.76
     },
     {
      "text": "this",
-     "startSec": 41.063,
-     "endSec": 41.243
+     "startSec": 41.76,
+     "endSec": 41.94
     },
     {
      "text": "week?",
-     "startSec": 41.243,
-     "endSec": 41.483
+     "startSec": 41.94,
+     "endSec": 42.18
     }
    ],
    "linking": [
@@ -975,127 +995,127 @@
   {
    "index": 7,
    "speaker": "male",
-   "startSec": 42.534,
-   "endSec": 48.471,
+   "startSec": 43.231,
+   "endSec": 49.168,
    "text": "It usually takes two days. Can you close the box with this tape? Then I'll put the stamps on top.",
    "translationJa": "通常は 2 日かかります。このテープで箱を閉じていただけますか。それから私が上に切手を貼ります。",
    "chunks": [
     {
      "text": "It usually takes two days.",
-     "startSec": 42.534,
-     "endSec": 43.954
+     "startSec": 43.231,
+     "endSec": 44.651
     },
     {
      "text": "Can you close the box with this tape?",
-     "startSec": 44.574,
-     "endSec": 46.034
+     "startSec": 45.271,
+     "endSec": 46.731
     },
     {
      "text": "Then I'll put the stamps on top.",
-     "startSec": 46.534,
-     "endSec": 47.894
+     "startSec": 47.231,
+     "endSec": 48.591
     }
    ],
    "words": [
     {
      "text": "It",
-     "startSec": 42.534,
-     "endSec": 42.654
+     "startSec": 43.231,
+     "endSec": 43.351
     },
     {
      "text": "usually",
-     "startSec": 42.654,
-     "endSec": 42.954
+     "startSec": 43.351,
+     "endSec": 43.651
     },
     {
      "text": "takes",
-     "startSec": 42.954,
-     "endSec": 43.334
+     "startSec": 43.651,
+     "endSec": 44.031
     },
     {
      "text": "two",
-     "startSec": 43.334,
-     "endSec": 43.614
+     "startSec": 44.031,
+     "endSec": 44.311
     },
     {
      "text": "days.",
-     "startSec": 43.614,
-     "endSec": 43.954
+     "startSec": 44.311,
+     "endSec": 44.651
     },
     {
      "text": "Can",
-     "startSec": 44.574,
-     "endSec": 44.674
+     "startSec": 45.271,
+     "endSec": 45.371
     },
     {
      "text": "you",
-     "startSec": 44.674,
-     "endSec": 44.774
+     "startSec": 45.371,
+     "endSec": 45.471
     },
     {
      "text": "close",
-     "startSec": 44.774,
-     "endSec": 44.994
+     "startSec": 45.471,
+     "endSec": 45.691
     },
     {
      "text": "the",
-     "startSec": 44.994,
-     "endSec": 45.214
+     "startSec": 45.691,
+     "endSec": 45.911
     },
     {
      "text": "box",
-     "startSec": 45.214,
-     "endSec": 45.434
+     "startSec": 45.911,
+     "endSec": 46.131
     },
     {
      "text": "with",
-     "startSec": 45.434,
-     "endSec": 45.674
+     "startSec": 46.131,
+     "endSec": 46.371
     },
     {
      "text": "this",
-     "startSec": 45.674,
-     "endSec": 45.814
+     "startSec": 46.371,
+     "endSec": 46.511
     },
     {
      "text": "tape?",
-     "startSec": 45.814,
-     "endSec": 46.034
+     "startSec": 46.511,
+     "endSec": 46.731
     },
     {
      "text": "Then",
-     "startSec": 46.534,
-     "endSec": 46.654
+     "startSec": 47.231,
+     "endSec": 47.351
     },
     {
      "text": "I'll",
-     "startSec": 46.654,
-     "endSec": 46.814
+     "startSec": 47.351,
+     "endSec": 47.511
     },
     {
      "text": "put",
-     "startSec": 46.814,
-     "endSec": 46.974
+     "startSec": 47.511,
+     "endSec": 47.671
     },
     {
      "text": "the",
-     "startSec": 46.974,
-     "endSec": 47.094
+     "startSec": 47.671,
+     "endSec": 47.791
     },
     {
      "text": "stamps",
-     "startSec": 47.094,
-     "endSec": 47.314
+     "startSec": 47.791,
+     "endSec": 48.011
     },
     {
      "text": "on",
-     "startSec": 47.314,
-     "endSec": 47.634
+     "startSec": 48.011,
+     "endSec": 48.331
     },
     {
      "text": "top.",
-     "startSec": 47.634,
-     "endSec": 47.894
+     "startSec": 48.331,
+     "endSec": 48.591
     }
    ],
    "linking": [
@@ -1110,142 +1130,142 @@
   {
    "index": 8,
    "speaker": "female",
-   "startSec": 48.971,
-   "endSec": 56.635,
+   "startSec": 49.668,
+   "endSec": 57.331,
    "text": "Sure, no problem. Should I press the sides down too, or just the top? I want to make sure it stays closed.",
    "translationJa": "ええ、問題ありません。横も押さえたほうがいいですか、それとも上だけですか。しっかり閉じておきたいので。",
    "chunks": [
     {
      "text": "Sure, no problem.",
-     "startSec": 48.971,
-     "endSec": 50.291
+     "startSec": 49.668,
+     "endSec": 50.988
     },
     {
      "text": "Should I press the sides down too,",
-     "startSec": 50.651,
-     "endSec": 52.191
+     "startSec": 51.348,
+     "endSec": 52.888
     },
     {
      "text": "or just the top?",
-     "startSec": 52.571,
-     "endSec": 53.371
+     "startSec": 53.268,
+     "endSec": 54.068
     },
     {
      "text": "I want to make sure it stays closed.",
-     "startSec": 54.111,
-     "endSec": 55.991
+     "startSec": 54.808,
+     "endSec": 56.688
     }
    ],
    "words": [
     {
      "text": "Sure,",
-     "startSec": 48.971,
-     "endSec": 49.211
+     "startSec": 49.668,
+     "endSec": 49.908
     },
     {
      "text": "no",
-     "startSec": 49.591,
-     "endSec": 49.831
+     "startSec": 50.288,
+     "endSec": 50.528
     },
     {
      "text": "problem.",
-     "startSec": 49.831,
-     "endSec": 50.291
+     "startSec": 50.528,
+     "endSec": 50.988
     },
     {
      "text": "Should",
-     "startSec": 50.651,
-     "endSec": 50.871
+     "startSec": 51.348,
+     "endSec": 51.568
     },
     {
      "text": "I",
-     "startSec": 50.871,
-     "endSec": 50.991
+     "startSec": 51.568,
+     "endSec": 51.688
     },
     {
      "text": "press",
-     "startSec": 50.991,
-     "endSec": 51.191
+     "startSec": 51.688,
+     "endSec": 51.888
     },
     {
      "text": "the",
-     "startSec": 51.191,
-     "endSec": 51.371
+     "startSec": 51.888,
+     "endSec": 52.068
     },
     {
      "text": "sides",
-     "startSec": 51.371,
-     "endSec": 51.651
+     "startSec": 52.068,
+     "endSec": 52.348
     },
     {
      "text": "down",
-     "startSec": 51.651,
-     "endSec": 51.911
+     "startSec": 52.348,
+     "endSec": 52.608
     },
     {
      "text": "too,",
-     "startSec": 51.911,
-     "endSec": 52.191
+     "startSec": 52.608,
+     "endSec": 52.888
     },
     {
      "text": "or",
-     "startSec": 52.571,
-     "endSec": 52.711
+     "startSec": 53.268,
+     "endSec": 53.408
     },
     {
      "text": "just",
-     "startSec": 52.711,
-     "endSec": 52.911
+     "startSec": 53.408,
+     "endSec": 53.608
     },
     {
      "text": "the",
-     "startSec": 52.911,
-     "endSec": 53.111
+     "startSec": 53.608,
+     "endSec": 53.808
     },
     {
      "text": "top?",
-     "startSec": 53.111,
-     "endSec": 53.371
+     "startSec": 53.808,
+     "endSec": 54.068
     },
     {
      "text": "I",
-     "startSec": 54.111,
-     "endSec": 54.371
+     "startSec": 54.808,
+     "endSec": 55.068
     },
     {
      "text": "want",
-     "startSec": 54.371,
-     "endSec": 54.531
+     "startSec": 55.068,
+     "endSec": 55.228
     },
     {
      "text": "to",
-     "startSec": 54.531,
-     "endSec": 54.691
+     "startSec": 55.228,
+     "endSec": 55.388
     },
     {
      "text": "make",
-     "startSec": 54.691,
-     "endSec": 54.851
+     "startSec": 55.388,
+     "endSec": 55.548
     },
     {
      "text": "sure",
-     "startSec": 54.851,
-     "endSec": 55.111
+     "startSec": 55.548,
+     "endSec": 55.808
     },
     {
      "text": "it",
-     "startSec": 55.111,
-     "endSec": 55.291
+     "startSec": 55.808,
+     "endSec": 55.988
     },
     {
      "text": "stays",
-     "startSec": 55.291,
-     "endSec": 55.511
+     "startSec": 55.988,
+     "endSec": 56.208
     },
     {
      "text": "closed.",
-     "startSec": 55.511,
-     "endSec": 55.991
+     "startSec": 56.208,
+     "endSec": 56.688
     }
    ],
    "linking": [
@@ -1260,102 +1280,102 @@
   {
    "index": 9,
    "speaker": "male",
-   "startSec": 57.135,
-   "endSec": 61.787,
+   "startSec": 57.831,
+   "endSec": 62.484,
    "text": "Just the top is fine. Here's your receipt. Thank you, and have a nice day!",
    "translationJa": "上だけで大丈夫ですよ。こちらが領収書です。ありがとうございました。良い一日を！",
    "chunks": [
     {
      "text": "Just the top is fine.",
-     "startSec": 57.135,
-     "endSec": 58.255
+     "startSec": 57.831,
+     "endSec": 58.951
     },
     {
      "text": "Here's your receipt.",
-     "startSec": 58.775,
-     "endSec": 59.415
+     "startSec": 59.471,
+     "endSec": 60.111
     },
     {
      "text": "Thank you, and have a nice day!",
-     "startSec": 59.855,
-     "endSec": 61.235
+     "startSec": 60.551,
+     "endSec": 61.931
     }
    ],
    "words": [
     {
      "text": "Just",
-     "startSec": 57.135,
-     "endSec": 57.315
+     "startSec": 57.831,
+     "endSec": 58.011
     },
     {
      "text": "the",
-     "startSec": 57.315,
-     "endSec": 57.495
+     "startSec": 58.011,
+     "endSec": 58.191
     },
     {
      "text": "top",
-     "startSec": 57.495,
-     "endSec": 57.695
+     "startSec": 58.191,
+     "endSec": 58.391
     },
     {
      "text": "is",
-     "startSec": 57.695,
-     "endSec": 57.915
+     "startSec": 58.391,
+     "endSec": 58.611
     },
     {
      "text": "fine.",
-     "startSec": 57.915,
-     "endSec": 58.255
+     "startSec": 58.611,
+     "endSec": 58.951
     },
     {
      "text": "Here's",
-     "startSec": 58.775,
-     "endSec": 58.955
+     "startSec": 59.471,
+     "endSec": 59.651
     },
     {
      "text": "your",
-     "startSec": 58.955,
-     "endSec": 59.055
+     "startSec": 59.651,
+     "endSec": 59.751
     },
     {
      "text": "receipt.",
-     "startSec": 59.055,
-     "endSec": 59.415
+     "startSec": 59.751,
+     "endSec": 60.111
     },
     {
      "text": "Thank",
-     "startSec": 59.855,
-     "endSec": 59.975
+     "startSec": 60.551,
+     "endSec": 60.671
     },
     {
      "text": "you,",
-     "startSec": 59.975,
-     "endSec": 60.215
+     "startSec": 60.671,
+     "endSec": 60.911
     },
     {
      "text": "and",
-     "startSec": 60.215,
-     "endSec": 60.495
+     "startSec": 60.911,
+     "endSec": 61.191
     },
     {
      "text": "have",
-     "startSec": 60.495,
-     "endSec": 60.675
+     "startSec": 61.191,
+     "endSec": 61.371
     },
     {
      "text": "a",
-     "startSec": 60.675,
-     "endSec": 60.755
+     "startSec": 61.371,
+     "endSec": 61.451
     },
     {
      "text": "nice",
-     "startSec": 60.755,
-     "endSec": 60.935
+     "startSec": 61.451,
+     "endSec": 61.631
     },
     {
      "text": "day!",
-     "startSec": 60.935,
-     "endSec": 61.235
+     "startSec": 61.631,
+     "endSec": 61.931
     }
    ],
    "linking": [
