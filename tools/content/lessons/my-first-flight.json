@@ -24,13 +24,13 @@
           "span": "Last year,",
           "type": "palatalization",
           "ipa": "/læʃ‿jɪr/",
-          "noteJa": "last の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ラスト イヤー」ではなく「ラシュアー」のように聞こえます。"
+          "noteJa": "last の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ラスト イヤー」ではなく「ラシャー」のように聞こえます。"
         },
         {
           "span": "meet me",
-          "type": "linking",
-          "ipa": "/miːt‿mi/",
-          "noteJa": "meet の語尾の /t/ は次の /m/ の前でほとんど破裂せず、「ミート ミー」ではなく「ミーッミー」のように一息で聞こえます。"
+          "type": "elision",
+          "ipa": "/miː(t)‿mi/",
+          "noteJa": "meet の語尾の /t/ は次の /m/ の前でほとんど破裂せず、「ミート ミー」ではなく「ミーッミー」のように聞こえます。"
         }
       ]
     },
@@ -50,7 +50,7 @@
           "span": "could you",
           "type": "palatalization",
           "ipa": "/kʊdʒə/",
-          "noteJa": "could の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「クドゥ ユー」ではなく「クジュ」と聞こえます。"
+          "noteJa": "could の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「クドゥ ユー」ではなく「クジャ」と聞こえます。"
         }
       ]
     },
@@ -114,7 +114,7 @@
           "span": "\"Could you",
           "type": "palatalization",
           "ipa": "/kʊdʒə/",
-          "noteJa": "Could の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「クドゥ ユー」ではなく「クジュ」と聞こえます。"
+          "noteJa": "Could の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「クドゥ ユー」ではなく「クジャ」と聞こえます。"
         },
         {
           "span": "put your",
@@ -127,12 +127,12 @@
     {
       "index": 6,
       "speaker": "narrator",
-      "text": "After that, I found my gate and sat down. There was a new coffee shop near the gate, so I bought a hot tea. The man said, \"Here's your tea.\"",
+      "text": "After that, I found my gate and sat down. There was a new coffee shop near the gate, so I bought a hot tea. The man at the counter said, \"Here's your tea.\"",
       "chunks": [
         "After that, I found my gate and sat down.",
         "There was a new coffee shop near the gate,",
         "so I bought a hot tea.",
-        "The man said, \"Here's your tea.\""
+        "The man at the counter said, \"Here's your tea.\""
       ],
       "translationJa": "その後、搭乗口を見つけて座りました。搭乗口の近くに新しいコーヒーショップがあったので、温かいお茶を買いました。店員は「こちらお茶です」と言いました。",
       "linking": [
@@ -180,7 +180,7 @@
           "span": "\"Would you",
           "type": "palatalization",
           "ipa": "/wʊdʒə/",
-          "noteJa": "Would の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「ウドゥ ユー」ではなく「ウジュ」と聞こえます。"
+          "noteJa": "Would の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「ウドゥ ユー」ではなく「ウジャ」と聞こえます。"
         }
       ]
     },
@@ -200,7 +200,7 @@
         {
           "span": "Can you",
           "type": "linking",
-          "ipa": "/kən‿jə/",
+          "ipa": "/kæn‿ju/",
           "noteJa": "Can の語尾の /n/ が you の /j/ につながり、「キャン ユー」ではなく「キャニュー」と聞こえます。"
         }
       ]
@@ -218,9 +218,9 @@
       "linking": [
         {
           "span": "put my",
-          "type": "linking",
-          "ipa": "/pʊt‿maɪ/",
-          "noteJa": "put の語尾の /t/ は次の /m/ の前でほとんど破裂せず、「プット マイ」ではなく「プッマイ」のように一息で聞こえます。"
+          "type": "elision",
+          "ipa": "/pʊ(t)‿maɪ/",
+          "noteJa": "put の語尾の /t/ は次の /m/ の前でほとんど破裂せず、「プット マイ」ではなく「プッマイ」のように聞こえます。"
         }
       ]
     },

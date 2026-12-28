@@ -6,7 +6,7 @@
  "level": "intermediate",
  "category": "first-flight",
  "audio": "audio.m4a",
- "durationSec": 86.537,
+ "durationSec": 87.134,
  "speakerNames": {
   "narrator": "Narrator"
  },
@@ -17,7 +17,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-28T19:29:32Z",
+ "generatedAtUtc": "2026-12-28T19:33:38Z",
  "sentences": [
   {
    "index": 0,
@@ -195,13 +195,13 @@
      "span": "Last year,",
      "type": "palatalization",
      "ipa": "/læʃ‿jɪr/",
-     "noteJa": "last の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ラスト イヤー」ではなく「ラシュアー」のように聞こえます。"
+     "noteJa": "last の語尾の /t/ が脱落し、残った /s/ が次の year の /j/ と混ざって /ʃ/ になり、「ラスト イヤー」ではなく「ラシャー」のように聞こえます。"
     },
     {
      "span": "meet me",
-     "type": "linking",
-     "ipa": "/miːt‿mi/",
-     "noteJa": "meet の語尾の /t/ は次の /m/ の前でほとんど破裂せず、「ミート ミー」ではなく「ミーッミー」のように一息で聞こえます。"
+     "type": "elision",
+     "ipa": "/miː(t)‿mi/",
+     "noteJa": "meet の語尾の /t/ は次の /m/ の前でほとんど破裂せず、「ミート ミー」ではなく「ミーッミー」のように聞こえます。"
     }
    ]
   },
@@ -361,7 +361,7 @@
      "span": "could you",
      "type": "palatalization",
      "ipa": "/kʊdʒə/",
-     "noteJa": "could の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「クドゥ ユー」ではなく「クジュ」と聞こえます。"
+     "noteJa": "could の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「クドゥ ユー」ではなく「クジャ」と聞こえます。"
     }
    ]
   },
@@ -772,7 +772,7 @@
      "span": "\"Could you",
      "type": "palatalization",
      "ipa": "/kʊdʒə/",
-     "noteJa": "Could の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「クドゥ ユー」ではなく「クジュ」と聞こえます。"
+     "noteJa": "Could の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「クドゥ ユー」ではなく「クジャ」と聞こえます。"
     },
     {
      "span": "put your",
@@ -786,55 +786,55 @@
    "index": 5,
    "speaker": "narrator",
    "startSec": 37.168,
-   "endSec": 46.366,
-   "text": "After that, I found my gate and sat down. There was a new coffee shop near the gate, so I bought a hot tea. The man said, \"Here's your tea.\"",
+   "endSec": 46.962,
+   "text": "After that, I found my gate and sat down. There was a new coffee shop near the gate, so I bought a hot tea. The man at the counter said, \"Here's your tea.\"",
    "translationJa": "その後、搭乗口を見つけて座りました。搭乗口の近くに新しいコーヒーショップがあったので、温かいお茶を買いました。店員は「こちらお茶です」と言いました。",
    "chunks": [
     {
      "text": "After that, I found my gate and sat down.",
      "startSec": 37.168,
-     "endSec": 39.508
+     "endSec": 39.548
     },
     {
      "text": "There was a new coffee shop near the gate,",
-     "startSec": 40.008,
+     "startSec": 40.028,
      "endSec": 42.008
     },
     {
      "text": "so I bought a hot tea.",
-     "startSec": 42.348,
+     "startSec": 42.328,
      "endSec": 43.468
     },
     {
-     "text": "The man said, \"Here's your tea.\"",
+     "text": "The man at the counter said, \"Here's your tea.\"",
      "startSec": 44.268,
-     "endSec": 45.808
+     "endSec": 46.428
     }
    ],
    "words": [
     {
      "text": "After",
      "startSec": 37.168,
-     "endSec": 37.408
+     "endSec": 37.368
     },
     {
      "text": "that,",
-     "startSec": 37.408,
-     "endSec": 37.688
+     "startSec": 37.368,
+     "endSec": 37.728
     },
     {
      "text": "I",
-     "startSec": 37.688,
+     "startSec": 37.948,
      "endSec": 38.048
     },
     {
      "text": "found",
      "startSec": 38.048,
-     "endSec": 38.288
+     "endSec": 38.268
     },
     {
      "text": "my",
-     "startSec": 38.288,
+     "startSec": 38.268,
      "endSec": 38.468
     },
     {
@@ -855,11 +855,11 @@
     {
      "text": "down.",
      "startSec": 39.128,
-     "endSec": 39.508
+     "endSec": 39.548
     },
     {
      "text": "There",
-     "startSec": 40.008,
+     "startSec": 40.028,
      "endSec": 40.148
     },
     {
@@ -870,11 +870,11 @@
     {
      "text": "a",
      "startSec": 40.308,
-     "endSec": 40.448
+     "endSec": 40.468
     },
     {
      "text": "new",
-     "startSec": 40.448,
+     "startSec": 40.468,
      "endSec": 40.628
     },
     {
@@ -885,11 +885,11 @@
     {
      "text": "shop",
      "startSec": 40.908,
-     "endSec": 41.348
+     "endSec": 41.388
     },
     {
      "text": "near",
-     "startSec": 41.348,
+     "startSec": 41.388,
      "endSec": 41.628
     },
     {
@@ -904,27 +904,27 @@
     },
     {
      "text": "so",
-     "startSec": 42.348,
+     "startSec": 42.328,
      "endSec": 42.468
     },
     {
      "text": "I",
      "startSec": 42.468,
-     "endSec": 42.608
+     "endSec": 42.628
     },
     {
      "text": "bought",
-     "startSec": 42.608,
-     "endSec": 42.828
+     "startSec": 42.628,
+     "endSec": 42.788
     },
     {
      "text": "a",
-     "startSec": 42.828,
-     "endSec": 42.988
+     "startSec": 42.788,
+     "endSec": 43.008
     },
     {
      "text": "hot",
-     "startSec": 42.988,
+     "startSec": 43.008,
      "endSec": 43.168
     },
     {
@@ -935,32 +935,47 @@
     {
      "text": "The",
      "startSec": 44.268,
-     "endSec": 44.408
+     "endSec": 44.388
     },
     {
      "text": "man",
-     "startSec": 44.408,
+     "startSec": 44.388,
      "endSec": 44.588
     },
     {
-     "text": "said,",
+     "text": "at",
      "startSec": 44.588,
-     "endSec": 44.988
+     "endSec": 44.788
+    },
+    {
+     "text": "the",
+     "startSec": 44.788,
+     "endSec": 44.888
+    },
+    {
+     "text": "counter",
+     "startSec": 44.888,
+     "endSec": 45.128
+    },
+    {
+     "text": "said,",
+     "startSec": 45.128,
+     "endSec": 45.548
     },
     {
      "text": "\"Here's",
-     "startSec": 45.248,
-     "endSec": 45.508
+     "startSec": 45.848,
+     "endSec": 46.088
     },
     {
      "text": "your",
-     "startSec": 45.508,
-     "endSec": 45.588
+     "startSec": 46.088,
+     "endSec": 46.188
     },
     {
      "text": "tea.\"",
-     "startSec": 45.588,
-     "endSec": 45.808
+     "startSec": 46.188,
+     "endSec": 46.428
     }
    ],
    "linking": [
@@ -975,152 +990,152 @@
   {
    "index": 6,
    "speaker": "narrator",
-   "startSec": 46.866,
-   "endSec": 55.027,
+   "startSec": 47.462,
+   "endSec": 55.624,
    "text": "A woman next to me asked, \"Is this your first flight?\" I said yes, and she told me that landing feels a little strange.",
    "translationJa": "隣の女性が「これが初めてのフライトですか」と尋ねました。はいと答えると、着陸は少し変な感覚だと教えてくれました。",
    "chunks": [
     {
      "text": "A woman next to me asked,",
-     "startSec": 46.866,
-     "endSec": 48.286
+     "startSec": 47.462,
+     "endSec": 48.882
     },
     {
      "text": "\"Is this your first flight?\"",
-     "startSec": 48.586,
-     "endSec": 49.726
+     "startSec": 49.182,
+     "endSec": 50.322
     },
     {
      "text": "I said yes,",
-     "startSec": 50.526,
-     "endSec": 51.286
+     "startSec": 51.122,
+     "endSec": 51.882
     },
     {
      "text": "and she told me that landing feels a little strange.",
-     "startSec": 51.626,
-     "endSec": 54.026
+     "startSec": 52.222,
+     "endSec": 54.622
     }
    ],
    "words": [
     {
      "text": "A",
-     "startSec": 46.866,
-     "endSec": 46.946
+     "startSec": 47.462,
+     "endSec": 47.542
     },
     {
      "text": "woman",
-     "startSec": 46.946,
-     "endSec": 47.226
+     "startSec": 47.542,
+     "endSec": 47.822
     },
     {
      "text": "next",
-     "startSec": 47.226,
-     "endSec": 47.506
+     "startSec": 47.822,
+     "endSec": 48.102
     },
     {
      "text": "to",
-     "startSec": 47.506,
-     "endSec": 47.766
+     "startSec": 48.102,
+     "endSec": 48.362
     },
     {
      "text": "me",
-     "startSec": 47.766,
-     "endSec": 47.866
+     "startSec": 48.362,
+     "endSec": 48.462
     },
     {
      "text": "asked,",
-     "startSec": 47.866,
-     "endSec": 48.286
+     "startSec": 48.462,
+     "endSec": 48.882
     },
     {
      "text": "\"Is",
-     "startSec": 48.586,
-     "endSec": 48.726
+     "startSec": 49.182,
+     "endSec": 49.322
     },
     {
      "text": "this",
-     "startSec": 48.726,
-     "endSec": 48.906
+     "startSec": 49.322,
+     "endSec": 49.502
     },
     {
      "text": "your",
-     "startSec": 48.906,
-     "endSec": 49.086
+     "startSec": 49.502,
+     "endSec": 49.682
     },
     {
      "text": "first",
-     "startSec": 49.086,
-     "endSec": 49.366
+     "startSec": 49.682,
+     "endSec": 49.962
     },
     {
      "text": "flight?\"",
-     "startSec": 49.366,
-     "endSec": 49.726
+     "startSec": 49.962,
+     "endSec": 50.322
     },
     {
      "text": "I",
-     "startSec": 50.526,
-     "endSec": 50.686
+     "startSec": 51.122,
+     "endSec": 51.282
     },
     {
      "text": "said",
-     "startSec": 50.686,
-     "endSec": 50.926
+     "startSec": 51.282,
+     "endSec": 51.522
     },
     {
      "text": "yes,",
-     "startSec": 50.926,
-     "endSec": 51.286
+     "startSec": 51.522,
+     "endSec": 51.882
     },
     {
      "text": "and",
-     "startSec": 51.626,
-     "endSec": 51.726
+     "startSec": 52.222,
+     "endSec": 52.322
     },
     {
      "text": "she",
-     "startSec": 51.726,
-     "endSec": 51.886
+     "startSec": 52.322,
+     "endSec": 52.482
     },
     {
      "text": "told",
-     "startSec": 51.886,
-     "endSec": 52.086
+     "startSec": 52.482,
+     "endSec": 52.682
     },
     {
      "text": "me",
-     "startSec": 52.086,
-     "endSec": 52.346
+     "startSec": 52.682,
+     "endSec": 52.942
     },
     {
      "text": "that",
-     "startSec": 52.346,
-     "endSec": 52.526
+     "startSec": 52.942,
+     "endSec": 53.122
     },
     {
      "text": "landing",
-     "startSec": 52.526,
-     "endSec": 52.806
+     "startSec": 53.122,
+     "endSec": 53.402
     },
     {
      "text": "feels",
-     "startSec": 52.806,
-     "endSec": 53.206
+     "startSec": 53.402,
+     "endSec": 53.802
     },
     {
      "text": "a",
-     "startSec": 53.206,
-     "endSec": 53.446
+     "startSec": 53.802,
+     "endSec": 54.042
     },
     {
      "text": "little",
-     "startSec": 53.446,
-     "endSec": 53.626
+     "startSec": 54.042,
+     "endSec": 54.222
     },
     {
      "text": "strange.",
-     "startSec": 53.626,
-     "endSec": 54.026
+     "startSec": 54.222,
+     "endSec": 54.622
     }
    ],
    "linking": [
@@ -1135,137 +1150,137 @@
   {
    "index": 7,
    "speaker": "narrator",
-   "startSec": 55.527,
-   "endSec": 61.57,
+   "startSec": 56.124,
+   "endSec": 62.166,
    "text": "While we waited, she asked, \"Would you like a window seat? I can ask them to change it if you want.\"",
    "translationJa": "待っている間、彼女は「窓側の席がいいですか。希望なら変えてもらえるように聞いてみますよ」と言いました。",
    "chunks": [
     {
      "text": "While we waited,",
-     "startSec": 55.527,
-     "endSec": 56.227
+     "startSec": 56.124,
+     "endSec": 56.824
     },
     {
      "text": "she asked,",
-     "startSec": 56.467,
-     "endSec": 56.907
+     "startSec": 57.064,
+     "endSec": 57.504
     },
     {
      "text": "\"Would you like a window seat?",
-     "startSec": 57.267,
-     "endSec": 58.387
+     "startSec": 57.864,
+     "endSec": 58.984
     },
     {
      "text": "I can ask them to change it if you want.\"",
-     "startSec": 59.147,
-     "endSec": 61.047
+     "startSec": 59.744,
+     "endSec": 61.644
     }
    ],
    "words": [
     {
      "text": "While",
-     "startSec": 55.527,
-     "endSec": 55.687
+     "startSec": 56.124,
+     "endSec": 56.284
     },
     {
      "text": "we",
-     "startSec": 55.687,
-     "endSec": 55.847
+     "startSec": 56.284,
+     "endSec": 56.444
     },
     {
      "text": "waited,",
-     "startSec": 55.847,
-     "endSec": 56.227
+     "startSec": 56.444,
+     "endSec": 56.824
     },
     {
      "text": "she",
-     "startSec": 56.467,
-     "endSec": 56.587
+     "startSec": 57.064,
+     "endSec": 57.184
     },
     {
      "text": "asked,",
-     "startSec": 56.587,
-     "endSec": 56.907
+     "startSec": 57.184,
+     "endSec": 57.504
     },
     {
      "text": "\"Would",
-     "startSec": 57.267,
-     "endSec": 57.387
+     "startSec": 57.864,
+     "endSec": 57.984
     },
     {
      "text": "you",
-     "startSec": 57.387,
-     "endSec": 57.527
+     "startSec": 57.984,
+     "endSec": 58.124
     },
     {
      "text": "like",
-     "startSec": 57.527,
-     "endSec": 57.707
+     "startSec": 58.124,
+     "endSec": 58.304
     },
     {
      "text": "a",
-     "startSec": 57.707,
-     "endSec": 57.827
+     "startSec": 58.304,
+     "endSec": 58.424
     },
     {
      "text": "window",
-     "startSec": 57.827,
-     "endSec": 58.007
+     "startSec": 58.424,
+     "endSec": 58.604
     },
     {
      "text": "seat?",
-     "startSec": 58.007,
-     "endSec": 58.387
+     "startSec": 58.604,
+     "endSec": 58.984
     },
     {
      "text": "I",
-     "startSec": 59.147,
-     "endSec": 59.307
+     "startSec": 59.744,
+     "endSec": 59.904
     },
     {
      "text": "can",
-     "startSec": 59.307,
-     "endSec": 59.467
+     "startSec": 59.904,
+     "endSec": 60.064
     },
     {
      "text": "ask",
-     "startSec": 59.467,
-     "endSec": 59.707
+     "startSec": 60.064,
+     "endSec": 60.304
     },
     {
      "text": "them",
-     "startSec": 59.707,
-     "endSec": 59.967
+     "startSec": 60.304,
+     "endSec": 60.564
     },
     {
      "text": "to",
-     "startSec": 59.967,
-     "endSec": 60.087
+     "startSec": 60.564,
+     "endSec": 60.684
     },
     {
      "text": "change",
-     "startSec": 60.087,
-     "endSec": 60.347
+     "startSec": 60.684,
+     "endSec": 60.944
     },
     {
      "text": "it",
-     "startSec": 60.347,
-     "endSec": 60.567
+     "startSec": 60.944,
+     "endSec": 61.164
     },
     {
      "text": "if",
-     "startSec": 60.567,
-     "endSec": 60.707
+     "startSec": 61.164,
+     "endSec": 61.304
     },
     {
      "text": "you",
-     "startSec": 60.707,
-     "endSec": 60.827
+     "startSec": 61.304,
+     "endSec": 61.424
     },
     {
      "text": "want.\"",
-     "startSec": 60.827,
-     "endSec": 61.047
+     "startSec": 61.424,
+     "endSec": 61.644
     }
    ],
    "linking": [
@@ -1273,186 +1288,186 @@
      "span": "\"Would you",
      "type": "palatalization",
      "ipa": "/wʊdʒə/",
-     "noteJa": "Would の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「ウドゥ ユー」ではなく「ウジュ」と聞こえます。"
+     "noteJa": "Would の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「ウドゥ ユー」ではなく「ウジャ」と聞こえます。"
     }
    ]
   },
   {
    "index": 8,
    "speaker": "narrator",
-   "startSec": 62.07,
-   "endSec": 70.875,
+   "startSec": 62.666,
+   "endSec": 71.472,
    "text": "I said no, but I was happy she asked. When we got on the plane, a flight attendant said, \"Welcome! Can you show me your boarding pass?\"",
    "translationJa": "私は断りましたが、聞いてくれてうれしかったです。飛行機に乗ると、客室乗務員が「ようこそ！搭乗券を見せていただけますか」と言いました。",
    "chunks": [
     {
      "text": "I said no, but I was happy she asked.",
-     "startSec": 62.07,
-     "endSec": 64.17
+     "startSec": 62.666,
+     "endSec": 64.766
     },
     {
      "text": "When we got on the plane,",
-     "startSec": 64.17,
-     "endSec": 65.91
+     "startSec": 64.766,
+     "endSec": 66.506
     },
     {
      "text": "a flight attendant said,",
-     "startSec": 65.91,
-     "endSec": 67.27
+     "startSec": 66.506,
+     "endSec": 67.866
     },
     {
      "text": "\"Welcome!",
-     "startSec": 67.57,
-     "endSec": 67.91
+     "startSec": 68.166,
+     "endSec": 68.506
     },
     {
      "text": "Can you show me your boarding pass?\"",
-     "startSec": 67.91,
-     "endSec": 70.23
+     "startSec": 68.506,
+     "endSec": 70.826
     }
    ],
    "words": [
     {
      "text": "I",
-     "startSec": 62.07,
-     "endSec": 62.15
+     "startSec": 62.666,
+     "endSec": 62.746
     },
     {
      "text": "said",
-     "startSec": 62.15,
-     "endSec": 62.41
+     "startSec": 62.746,
+     "endSec": 63.006
     },
     {
      "text": "no,",
-     "startSec": 62.41,
-     "endSec": 62.75
+     "startSec": 63.006,
+     "endSec": 63.346
     },
     {
      "text": "but",
-     "startSec": 63.01,
-     "endSec": 63.11
+     "startSec": 63.606,
+     "endSec": 63.706
     },
     {
      "text": "I",
-     "startSec": 63.11,
-     "endSec": 63.21
+     "startSec": 63.706,
+     "endSec": 63.806
     },
     {
      "text": "was",
-     "startSec": 63.21,
-     "endSec": 63.35
+     "startSec": 63.806,
+     "endSec": 63.946
     },
     {
      "text": "happy",
-     "startSec": 63.35,
-     "endSec": 63.61
+     "startSec": 63.946,
+     "endSec": 64.206
     },
     {
      "text": "she",
-     "startSec": 63.61,
-     "endSec": 63.87
+     "startSec": 64.206,
+     "endSec": 64.466
     },
     {
      "text": "asked.",
-     "startSec": 63.87,
-     "endSec": 64.17
+     "startSec": 64.466,
+     "endSec": 64.766
     },
     {
      "text": "When",
-     "startSec": 64.17,
-     "endSec": 64.89
+     "startSec": 64.766,
+     "endSec": 65.486
     },
     {
      "text": "we",
-     "startSec": 64.89,
-     "endSec": 65.07
+     "startSec": 65.486,
+     "endSec": 65.666
     },
     {
      "text": "got",
-     "startSec": 65.07,
-     "endSec": 65.27
+     "startSec": 65.666,
+     "endSec": 65.866
     },
     {
      "text": "on",
-     "startSec": 65.27,
-     "endSec": 65.45
+     "startSec": 65.866,
+     "endSec": 66.046
     },
     {
      "text": "the",
-     "startSec": 65.45,
-     "endSec": 65.57
+     "startSec": 66.046,
+     "endSec": 66.166
     },
     {
      "text": "plane,",
-     "startSec": 65.57,
-     "endSec": 65.91
+     "startSec": 66.166,
+     "endSec": 66.506
     },
     {
      "text": "a",
-     "startSec": 65.91,
-     "endSec": 66.27
+     "startSec": 66.506,
+     "endSec": 66.866
     },
     {
      "text": "flight",
-     "startSec": 66.27,
-     "endSec": 66.51
+     "startSec": 66.866,
+     "endSec": 67.106
     },
     {
      "text": "attendant",
-     "startSec": 66.51,
-     "endSec": 66.81
+     "startSec": 67.106,
+     "endSec": 67.406
     },
     {
      "text": "said,",
-     "startSec": 66.81,
-     "endSec": 67.27
+     "startSec": 67.406,
+     "endSec": 67.866
     },
     {
      "text": "\"Welcome!",
-     "startSec": 67.57,
-     "endSec": 67.91
+     "startSec": 68.166,
+     "endSec": 68.506
     },
     {
      "text": "Can",
-     "startSec": 67.91,
-     "endSec": 68.89
+     "startSec": 68.506,
+     "endSec": 69.486
     },
     {
      "text": "you",
-     "startSec": 68.89,
-     "endSec": 69.05
+     "startSec": 69.486,
+     "endSec": 69.646
     },
     {
      "text": "show",
-     "startSec": 69.05,
-     "endSec": 69.31
+     "startSec": 69.646,
+     "endSec": 69.906
     },
     {
      "text": "me",
-     "startSec": 69.31,
-     "endSec": 69.49
+     "startSec": 69.906,
+     "endSec": 70.086
     },
     {
      "text": "your",
-     "startSec": 69.49,
-     "endSec": 69.63
+     "startSec": 70.086,
+     "endSec": 70.226
     },
     {
      "text": "boarding",
-     "startSec": 69.63,
-     "endSec": 69.83
+     "startSec": 70.226,
+     "endSec": 70.426
     },
     {
      "text": "pass?\"",
-     "startSec": 69.83,
-     "endSec": 70.23
+     "startSec": 70.426,
+     "endSec": 70.826
     }
    ],
    "linking": [
     {
      "span": "Can you",
      "type": "linking",
-     "ipa": "/kən‿jə/",
+     "ipa": "/kæn‿ju/",
      "noteJa": "Can の語尾の /n/ が you の /j/ につながり、「キャン ユー」ではなく「キャニュー」と聞こえます。"
     }
    ]
@@ -1460,292 +1475,292 @@
   {
    "index": 9,
    "speaker": "narrator",
-   "startSec": 71.375,
-   "endSec": 79.15,
+   "startSec": 71.972,
+   "endSec": 79.746,
    "text": "I showed it to her and found my seat. A kind man helped me put my bag in the overhead bin, and I thanked him twice.",
    "translationJa": "彼女に見せて席を見つけました。親切な男性が荷物を頭上の棚に上げるのを手伝ってくれて、二回お礼を言いました。",
    "chunks": [
     {
      "text": "I showed it to her and found my seat.",
-     "startSec": 71.375,
-     "endSec": 73.255
+     "startSec": 71.972,
+     "endSec": 73.852
     },
     {
      "text": "A kind man helped me put my bag in the overhead bin,",
-     "startSec": 73.255,
-     "endSec": 76.655
+     "startSec": 73.852,
+     "endSec": 77.252
     },
     {
      "text": "and I thanked him twice.",
-     "startSec": 77.055,
-     "endSec": 78.055
+     "startSec": 77.652,
+     "endSec": 78.652
     }
    ],
    "words": [
     {
      "text": "I",
-     "startSec": 71.375,
-     "endSec": 71.455
+     "startSec": 71.972,
+     "endSec": 72.052
     },
     {
      "text": "showed",
-     "startSec": 71.455,
-     "endSec": 71.735
+     "startSec": 72.052,
+     "endSec": 72.332
     },
     {
      "text": "it",
-     "startSec": 71.735,
-     "endSec": 71.895
+     "startSec": 72.332,
+     "endSec": 72.492
     },
     {
      "text": "to",
-     "startSec": 71.895,
-     "endSec": 72.035
+     "startSec": 72.492,
+     "endSec": 72.632
     },
     {
      "text": "her",
-     "startSec": 72.035,
-     "endSec": 72.195
+     "startSec": 72.632,
+     "endSec": 72.792
     },
     {
      "text": "and",
-     "startSec": 72.195,
-     "endSec": 72.455
+     "startSec": 72.792,
+     "endSec": 73.052
     },
     {
      "text": "found",
-     "startSec": 72.455,
-     "endSec": 72.675
+     "startSec": 73.052,
+     "endSec": 73.272
     },
     {
      "text": "my",
-     "startSec": 72.675,
-     "endSec": 72.955
+     "startSec": 73.272,
+     "endSec": 73.552
     },
     {
      "text": "seat.",
-     "startSec": 72.955,
-     "endSec": 73.255
+     "startSec": 73.552,
+     "endSec": 73.852
     },
     {
      "text": "A",
-     "startSec": 73.255,
-     "endSec": 73.855
+     "startSec": 73.852,
+     "endSec": 74.452
     },
     {
      "text": "kind",
-     "startSec": 73.855,
-     "endSec": 74.055
+     "startSec": 74.452,
+     "endSec": 74.652
     },
     {
      "text": "man",
-     "startSec": 74.055,
-     "endSec": 74.415
+     "startSec": 74.652,
+     "endSec": 75.012
     },
     {
      "text": "helped",
-     "startSec": 74.415,
-     "endSec": 74.735
+     "startSec": 75.012,
+     "endSec": 75.332
     },
     {
      "text": "me",
-     "startSec": 74.735,
-     "endSec": 74.995
+     "startSec": 75.332,
+     "endSec": 75.592
     },
     {
      "text": "put",
-     "startSec": 74.995,
-     "endSec": 75.175
+     "startSec": 75.592,
+     "endSec": 75.772
     },
     {
      "text": "my",
-     "startSec": 75.175,
-     "endSec": 75.335
+     "startSec": 75.772,
+     "endSec": 75.932
     },
     {
      "text": "bag",
-     "startSec": 75.335,
-     "endSec": 75.595
+     "startSec": 75.932,
+     "endSec": 76.192
     },
     {
      "text": "in",
-     "startSec": 75.595,
-     "endSec": 75.855
+     "startSec": 76.192,
+     "endSec": 76.452
     },
     {
      "text": "the",
-     "startSec": 75.855,
-     "endSec": 75.975
+     "startSec": 76.452,
+     "endSec": 76.572
     },
     {
      "text": "overhead",
-     "startSec": 75.975,
-     "endSec": 76.215
+     "startSec": 76.572,
+     "endSec": 76.812
     },
     {
      "text": "bin,",
-     "startSec": 76.215,
-     "endSec": 76.655
+     "startSec": 76.812,
+     "endSec": 77.252
     },
     {
      "text": "and",
-     "startSec": 77.055,
-     "endSec": 77.175
+     "startSec": 77.652,
+     "endSec": 77.772
     },
     {
      "text": "I",
-     "startSec": 77.175,
-     "endSec": 77.295
+     "startSec": 77.772,
+     "endSec": 77.892
     },
     {
      "text": "thanked",
-     "startSec": 77.295,
-     "endSec": 77.535
+     "startSec": 77.892,
+     "endSec": 78.132
     },
     {
      "text": "him",
-     "startSec": 77.535,
-     "endSec": 77.795
+     "startSec": 78.132,
+     "endSec": 78.392
     },
     {
      "text": "twice.",
-     "startSec": 77.795,
-     "endSec": 78.055
+     "startSec": 78.392,
+     "endSec": 78.652
     }
    ],
    "linking": [
     {
      "span": "put my",
-     "type": "linking",
-     "ipa": "/pʊt‿maɪ/",
-     "noteJa": "put の語尾の /t/ は次の /m/ の前でほとんど破裂せず、「プット マイ」ではなく「プッマイ」のように一息で聞こえます。"
+     "type": "elision",
+     "ipa": "/pʊ(t)‿maɪ/",
+     "noteJa": "put の語尾の /t/ は次の /m/ の前でほとんど破裂せず、「プット マイ」ではなく「プッマイ」のように聞こえます。"
     }
    ]
   },
   {
    "index": 10,
    "speaker": "narrator",
-   "startSec": 79.65,
-   "endSec": 86.537,
+   "startSec": 80.246,
+   "endSec": 87.134,
    "text": "The takeoff was smoother than I expected. Next year, I want to fly again and visit my aunt in Hokkaido.",
    "translationJa": "離陸は思ったより滑らかでした。来年はまた飛んで、北海道の叔母を訪ねたいです。",
    "chunks": [
     {
      "text": "The takeoff was smoother than I expected.",
-     "startSec": 79.65,
-     "endSec": 81.61
+     "startSec": 80.246,
+     "endSec": 82.206
     },
     {
      "text": "Next year, I want to fly again",
-     "startSec": 82.17,
-     "endSec": 84.01
+     "startSec": 82.766,
+     "endSec": 84.606
     },
     {
      "text": "and visit my aunt in Hokkaido.",
-     "startSec": 84.01,
-     "endSec": 85.65
+     "startSec": 84.606,
+     "endSec": 86.246
     }
    ],
    "words": [
     {
      "text": "The",
-     "startSec": 79.65,
-     "endSec": 79.73
+     "startSec": 80.246,
+     "endSec": 80.326
     },
     {
      "text": "takeoff",
-     "startSec": 79.73,
-     "endSec": 80.01
+     "startSec": 80.326,
+     "endSec": 80.606
     },
     {
      "text": "was",
-     "startSec": 80.01,
-     "endSec": 80.43
+     "startSec": 80.606,
+     "endSec": 81.026
     },
     {
      "text": "smoother",
-     "startSec": 80.43,
-     "endSec": 80.73
+     "startSec": 81.026,
+     "endSec": 81.326
     },
     {
      "text": "than",
-     "startSec": 80.73,
-     "endSec": 81.07
+     "startSec": 81.326,
+     "endSec": 81.666
     },
     {
      "text": "I",
-     "startSec": 81.07,
-     "endSec": 81.19
+     "startSec": 81.666,
+     "endSec": 81.786
     },
     {
      "text": "expected.",
-     "startSec": 81.19,
-     "endSec": 81.61
+     "startSec": 81.786,
+     "endSec": 82.206
     },
     {
      "text": "Next",
-     "startSec": 82.17,
-     "endSec": 82.35
+     "startSec": 82.766,
+     "endSec": 82.946
     },
     {
      "text": "year,",
-     "startSec": 82.35,
-     "endSec": 82.77
+     "startSec": 82.946,
+     "endSec": 83.366
     },
     {
      "text": "I",
-     "startSec": 83.07,
-     "endSec": 83.15
+     "startSec": 83.366,
+     "endSec": 83.746
     },
     {
      "text": "want",
-     "startSec": 83.15,
-     "endSec": 83.31
+     "startSec": 83.746,
+     "endSec": 83.906
     },
     {
      "text": "to",
-     "startSec": 83.31,
-     "endSec": 83.45
+     "startSec": 83.906,
+     "endSec": 84.046
     },
     {
      "text": "fly",
-     "startSec": 83.45,
-     "endSec": 83.61
+     "startSec": 84.046,
+     "endSec": 84.206
     },
     {
      "text": "again",
-     "startSec": 83.61,
-     "endSec": 84.01
+     "startSec": 84.206,
+     "endSec": 84.606
     },
     {
      "text": "and",
-     "startSec": 84.01,
-     "endSec": 84.27
+     "startSec": 84.606,
+     "endSec": 84.866
     },
     {
      "text": "visit",
-     "startSec": 84.27,
-     "endSec": 84.53
+     "startSec": 84.866,
+     "endSec": 85.126
     },
     {
      "text": "my",
-     "startSec": 84.53,
-     "endSec": 84.77
+     "startSec": 85.126,
+     "endSec": 85.366
     },
     {
      "text": "aunt",
-     "startSec": 84.77,
-     "endSec": 85.01
+     "startSec": 85.366,
+     "endSec": 85.606
     },
     {
      "text": "in",
-     "startSec": 85.01,
-     "endSec": 85.19
+     "startSec": 85.606,
+     "endSec": 85.786
     },
     {
      "text": "Hokkaido.",
-     "startSec": 85.19,
-     "endSec": 85.65
+     "startSec": 85.786,
+     "endSec": 86.246
     }
    ],
    "linking": [

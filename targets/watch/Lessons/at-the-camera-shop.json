@@ -6,7 +6,7 @@
  "level": "beginner",
  "category": "camera-shop",
  "audio": "audio.m4a",
- "durationSec": 73.026,
+ "durationSec": 73.059,
  "speakerNames": {
   "female": "Customer",
   "male": "Clerk"
@@ -18,7 +18,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-28T19:29:48Z",
+ "generatedAtUtc": "2026-12-28T19:33:46Z",
  "sentences": [
   {
    "index": 0,
@@ -141,7 +141,7 @@
      "span": "Could you",
      "type": "palatalization",
      "ipa": "/kʊdʒə/",
-     "noteJa": "Could の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「クドゥ ユー」ではなく「クジュ」と聞こえます。"
+     "noteJa": "Could の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「クドゥ ユー」ではなく「クジャ」と聞こえます。"
     },
     {
      "span": "three of",
@@ -157,7 +157,7 @@
    "startSec": 5.575,
    "endSec": 10.718,
    "text": "Sure. Here, put it in that machine and touch the screen. We can print them while you wait.",
-   "translationJa": "もちろんです。ほら、あの機械に入れて画面に触れてください。お待ちの間にプリントできますよ。",
+   "translationJa": "もちろんです。では、あの機械に入れて画面に触れてください。お待ちの間にプリントできますよ。",
    "chunks": [
     {
      "text": "Sure.",
@@ -269,10 +269,10 @@
    ],
    "linking": [
     {
-     "span": "in that",
-     "type": "intrusion",
-     "ipa": "/ɪn‿j‿ðæt/",
-     "noteJa": "in の母音 /ɪ/ の後ろに /j/ が挟まって that につながり、「イン ザット」ではなく「ィニャット」のように聞こえます。"
+     "span": "put it",
+     "type": "flapping",
+     "ipa": "/pʊɾ‿ɪt/",
+     "noteJa": "put の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「プット イット」ではなく「プリット」のように聞こえます。"
     }
    ]
   },
@@ -586,8 +586,8 @@
     {
      "span": "for you.",
      "type": "weak-form",
-     "ipa": "/fər‿jə/",
-     "noteJa": "for が弱形になって /fər/ のようになり、you も /jə/ に弱り、「フォー ユー」ではなく「ファヤー」のように聞こえます。"
+     "ipa": "/fər‿ju/",
+     "noteJa": "for が弱形になって /fər/ のようになり、「フォー ユー」ではなく「ファユー」のように聞こえます。"
     }
    ]
   },
@@ -597,7 +597,7 @@
    "startSec": 25.604,
    "endSec": 34.131,
    "text": "Oh, I see it. That looks much better. How much is a print? I want two of each, so I can send one to my parents.",
-   "translationJa": "あ、見えました。ずっと良く見えます。1 枚いくらですか。両親に 1 枚ずつ送れるように、それぞれ 2 枚欲しいです。",
+   "translationJa": "あ、見えました。ずっと良く見えます。1 枚いくらですか。両親に 1 セット送れるように、それぞれ 2 枚欲しいです。",
    "chunks": [
     {
      "text": "Oh, I see it.",
@@ -938,7 +938,7 @@
      "span": "Do you",
      "type": "reduction",
      "ipa": "/dʒə/",
-     "noteJa": "Do の母音が弱って短くなり、語尾の /d/ が you の /j/ と混ざって /dʒ/ になり、「ドゥー ユー」ではなく「ジャ」のように一語で聞こえます。"
+     "noteJa": "Do の母音が落ちて、/d/ が you の /j/ と混ざって /dʒ/ になり、「ドゥー ユー」ではなく「ジャ」のように一語で聞こえます。"
     }
    ]
   },
@@ -946,8 +946,8 @@
    "index": 6,
    "speaker": "female",
    "startSec": 43.294,
-   "endSec": 51.708,
-   "text": "Yes, please. I also have a video on the card. Is there a way to put it on a DVD, or is DVD too old-fashioned now?",
+   "endSec": 51.741,
+   "text": "Yes, please. I also have a video on the card. Is there a way to put it on a DVD, or are DVDs too old-fashioned now?",
    "translationJa": "はい、お願いします。カードに動画もあるのです。DVD に保存する方法はありますか。それとも今は DVD は古すぎますか。",
    "chunks": [
     {
@@ -957,18 +957,18 @@
     },
     {
      "text": "I also have a video on the card.",
-     "startSec": 44.174,
+     "startSec": 44.634,
      "endSec": 46.334
     },
     {
      "text": "Is there a way to put it on a DVD,",
      "startSec": 46.334,
-     "endSec": 48.214
+     "endSec": 48.234
     },
     {
-     "text": "or is DVD too old-fashioned now?",
-     "startSec": 48.994,
-     "endSec": 50.854
+     "text": "or are DVDs too old-fashioned now?",
+     "startSec": 48.894,
+     "endSec": 50.874
     }
    ],
    "words": [
@@ -984,17 +984,17 @@
     },
     {
      "text": "I",
-     "startSec": 44.174,
+     "startSec": 44.634,
      "endSec": 44.814
     },
     {
      "text": "also",
      "startSec": 44.814,
-     "endSec": 45.034
+     "endSec": 45.054
     },
     {
      "text": "have",
-     "startSec": 45.034,
+     "startSec": 45.054,
      "endSec": 45.334
     },
     {
@@ -1045,11 +1045,11 @@
     {
      "text": "to",
      "startSec": 47.374,
-     "endSec": 47.494
+     "endSec": 47.514
     },
     {
      "text": "put",
-     "startSec": 47.494,
+     "startSec": 47.514,
      "endSec": 47.694
     },
     {
@@ -1070,222 +1070,222 @@
     {
      "text": "DVD,",
      "startSec": 48.054,
-     "endSec": 48.214
+     "endSec": 48.234
     },
     {
      "text": "or",
-     "startSec": 48.994,
-     "endSec": 49.134
+     "startSec": 48.894,
+     "endSec": 49.074
     },
     {
-     "text": "is",
-     "startSec": 49.134,
-     "endSec": 49.274
+     "text": "are",
+     "startSec": 49.074,
+     "endSec": 49.27
     },
     {
-     "text": "DVD",
-     "startSec": 49.274,
-     "endSec": 49.494
+     "text": "DVDs",
+     "startSec": 49.27,
+     "endSec": 49.531
     },
     {
      "text": "too",
-     "startSec": 49.494,
-     "endSec": 49.67
+     "startSec": 49.531,
+     "endSec": 49.726
     },
     {
      "text": "old-fashioned",
-     "startSec": 49.67,
-     "endSec": 50.434
+     "startSec": 49.726,
+     "endSec": 50.574
     },
     {
      "text": "now?",
-     "startSec": 50.434,
-     "endSec": 50.854
+     "startSec": 50.574,
+     "endSec": 50.874
     }
    ],
    "linking": [
     {
-     "span": "too old-fashioned",
+     "span": "too old-",
      "type": "intrusion",
      "ipa": "/tu‿w‿oʊld/",
-     "noteJa": "too の母音 /u/ の後ろに /w/ が挟まって old-fashioned につながり、「トゥー オールドファッションド」ではなく「トゥーウォールドファッションド」のように聞こえます。"
+     "noteJa": "too の母音 /u/ の後ろに /w/ が挟まって old- につながり、「トゥー オールド」ではなく「トゥーウォウルド」のように聞こえます。"
     }
    ]
   },
   {
    "index": 7,
    "speaker": "male",
-   "startSec": 52.208,
-   "endSec": 59.556,
+   "startSec": 52.241,
+   "endSec": 59.589,
    "text": "Yes, we can still do that. It takes a little longer, so you would have to come back in an hour. You are welcome to leave the card here.",
    "translationJa": "はい、それもできますよ。少しだけ時間がかかるので、1 時間後に取りに来ていただくことになります。カードをここに置いていってもかまいません。",
    "chunks": [
     {
      "text": "Yes, we can still do that.",
-     "startSec": 52.208,
-     "endSec": 53.628
+     "startSec": 52.241,
+     "endSec": 53.661
     },
     {
      "text": "It takes a little longer,",
-     "startSec": 54.068,
-     "endSec": 55.128
+     "startSec": 53.661,
+     "endSec": 55.161
     },
     {
      "text": "so you would have to come back in an hour.",
-     "startSec": 55.388,
-     "endSec": 56.748
+     "startSec": 55.161,
+     "endSec": 56.781
     },
     {
      "text": "You are welcome to leave the card here.",
-     "startSec": 57.528,
-     "endSec": 59.108
+     "startSec": 57.561,
+     "endSec": 59.141
     }
    ],
    "words": [
     {
      "text": "Yes,",
-     "startSec": 52.208,
-     "endSec": 52.428
+     "startSec": 52.241,
+     "endSec": 52.461
     },
     {
      "text": "we",
-     "startSec": 52.648,
-     "endSec": 52.768
+     "startSec": 52.681,
+     "endSec": 52.801
     },
     {
      "text": "can",
-     "startSec": 52.768,
-     "endSec": 52.908
+     "startSec": 52.801,
+     "endSec": 52.941
     },
     {
      "text": "still",
-     "startSec": 52.908,
-     "endSec": 53.188
+     "startSec": 52.941,
+     "endSec": 53.221
     },
     {
      "text": "do",
-     "startSec": 53.188,
-     "endSec": 53.388
+     "startSec": 53.221,
+     "endSec": 53.421
     },
     {
      "text": "that.",
-     "startSec": 53.388,
-     "endSec": 53.628
+     "startSec": 53.421,
+     "endSec": 53.661
     },
     {
      "text": "It",
-     "startSec": 54.068,
-     "endSec": 54.148
+     "startSec": 53.661,
+     "endSec": 54.181
     },
     {
      "text": "takes",
-     "startSec": 54.148,
-     "endSec": 54.328
+     "startSec": 54.181,
+     "endSec": 54.361
     },
     {
      "text": "a",
-     "startSec": 54.328,
-     "endSec": 54.508
+     "startSec": 54.361,
+     "endSec": 54.541
     },
     {
      "text": "little",
-     "startSec": 54.508,
-     "endSec": 54.668
+     "startSec": 54.541,
+     "endSec": 54.701
     },
     {
      "text": "longer,",
-     "startSec": 54.668,
-     "endSec": 55.128
+     "startSec": 54.701,
+     "endSec": 55.161
     },
     {
      "text": "so",
-     "startSec": 55.388,
-     "endSec": 55.468
+     "startSec": 55.161,
+     "endSec": 55.501
     },
     {
      "text": "you",
-     "startSec": 55.468,
-     "endSec": 55.548
+     "startSec": 55.501,
+     "endSec": 55.581
     },
     {
      "text": "would",
-     "startSec": 55.548,
-     "endSec": 55.668
+     "startSec": 55.581,
+     "endSec": 55.701
     },
     {
      "text": "have",
-     "startSec": 55.668,
-     "endSec": 55.788
+     "startSec": 55.701,
+     "endSec": 55.821
     },
     {
      "text": "to",
-     "startSec": 55.788,
-     "endSec": 55.908
+     "startSec": 55.821,
+     "endSec": 55.941
     },
     {
      "text": "come",
-     "startSec": 55.908,
-     "endSec": 56.068
+     "startSec": 55.941,
+     "endSec": 56.101
     },
     {
      "text": "back",
-     "startSec": 56.068,
-     "endSec": 56.248
+     "startSec": 56.101,
+     "endSec": 56.281
     },
     {
      "text": "in",
-     "startSec": 56.248,
-     "endSec": 56.408
+     "startSec": 56.281,
+     "endSec": 56.441
     },
     {
      "text": "an",
-     "startSec": 56.408,
-     "endSec": 56.468
+     "startSec": 56.441,
+     "endSec": 56.501
     },
     {
      "text": "hour.",
-     "startSec": 56.468,
-     "endSec": 56.748
+     "startSec": 56.501,
+     "endSec": 56.781
     },
     {
      "text": "You",
-     "startSec": 57.528,
-     "endSec": 57.708
+     "startSec": 57.561,
+     "endSec": 57.741
     },
     {
      "text": "are",
-     "startSec": 57.708,
-     "endSec": 57.808
+     "startSec": 57.741,
+     "endSec": 57.841
     },
     {
      "text": "welcome",
-     "startSec": 57.808,
-     "endSec": 58.088
+     "startSec": 57.841,
+     "endSec": 58.121
     },
     {
      "text": "to",
-     "startSec": 58.088,
-     "endSec": 58.288
+     "startSec": 58.121,
+     "endSec": 58.321
     },
     {
      "text": "leave",
-     "startSec": 58.288,
-     "endSec": 58.448
+     "startSec": 58.321,
+     "endSec": 58.481
     },
     {
      "text": "the",
-     "startSec": 58.448,
-     "endSec": 58.588
+     "startSec": 58.481,
+     "endSec": 58.621
     },
     {
      "text": "card",
-     "startSec": 58.588,
-     "endSec": 58.768
+     "startSec": 58.621,
+     "endSec": 58.801
     },
     {
      "text": "here.",
-     "startSec": 58.768,
-     "endSec": 59.108
+     "startSec": 58.801,
+     "endSec": 59.141
     }
    ],
    "linking": [
@@ -1300,147 +1300,147 @@
   {
    "index": 8,
    "speaker": "female",
-   "startSec": 60.056,
-   "endSec": 67.047,
+   "startSec": 60.089,
+   "endSec": 67.08,
    "text": "Great. I'll go out for a coffee and come back. How about the prints? Should I pay now, or when I return?",
    "translationJa": "よかった。コーヒーを飲みに行ってから戻ってきます。プリントはどうしますか。今支払いますか、戻ったときですか。",
    "chunks": [
     {
      "text": "Great.",
-     "startSec": 60.056,
-     "endSec": 60.316
+     "startSec": 60.089,
+     "endSec": 60.349
     },
     {
      "text": "I'll go out for a coffee and come back.",
-     "startSec": 60.756,
-     "endSec": 62.636
+     "startSec": 60.789,
+     "endSec": 62.669
     },
     {
      "text": "How about the prints?",
-     "startSec": 62.636,
-     "endSec": 64.016
+     "startSec": 63.309,
+     "endSec": 64.049
     },
     {
      "text": "Should I pay now,",
-     "startSec": 64.016,
-     "endSec": 65.336
+     "startSec": 64.049,
+     "endSec": 65.369
     },
     {
      "text": "or when I return?",
-     "startSec": 65.656,
-     "endSec": 66.396
+     "startSec": 65.689,
+     "endSec": 66.429
     }
    ],
    "words": [
     {
      "text": "Great.",
-     "startSec": 60.056,
-     "endSec": 60.316
+     "startSec": 60.089,
+     "endSec": 60.349
     },
     {
      "text": "I'll",
-     "startSec": 60.756,
-     "endSec": 60.996
+     "startSec": 60.789,
+     "endSec": 61.029
     },
     {
      "text": "go",
-     "startSec": 60.996,
-     "endSec": 61.136
+     "startSec": 61.029,
+     "endSec": 61.169
     },
     {
      "text": "out",
-     "startSec": 61.136,
-     "endSec": 61.276
+     "startSec": 61.169,
+     "endSec": 61.309
     },
     {
      "text": "for",
-     "startSec": 61.276,
-     "endSec": 61.476
+     "startSec": 61.309,
+     "endSec": 61.509
     },
     {
      "text": "a",
-     "startSec": 61.476,
-     "endSec": 61.576
+     "startSec": 61.509,
+     "endSec": 61.609
     },
     {
      "text": "coffee",
-     "startSec": 61.576,
-     "endSec": 61.856
+     "startSec": 61.609,
+     "endSec": 61.889
     },
     {
      "text": "and",
-     "startSec": 61.856,
-     "endSec": 62.156
+     "startSec": 61.889,
+     "endSec": 62.189
     },
     {
      "text": "come",
-     "startSec": 62.156,
-     "endSec": 62.336
+     "startSec": 62.189,
+     "endSec": 62.369
     },
     {
      "text": "back.",
-     "startSec": 62.336,
-     "endSec": 62.636
+     "startSec": 62.369,
+     "endSec": 62.669
     },
     {
      "text": "How",
-     "startSec": 62.636,
-     "endSec": 63.356
+     "startSec": 63.309,
+     "endSec": 63.389
     },
     {
      "text": "about",
-     "startSec": 63.356,
-     "endSec": 63.576
+     "startSec": 63.389,
+     "endSec": 63.609
     },
     {
      "text": "the",
-     "startSec": 63.576,
-     "endSec": 63.776
+     "startSec": 63.609,
+     "endSec": 63.809
     },
     {
      "text": "prints?",
-     "startSec": 63.776,
-     "endSec": 64.016
+     "startSec": 63.809,
+     "endSec": 64.049
     },
     {
      "text": "Should",
-     "startSec": 64.016,
-     "endSec": 64.756
+     "startSec": 64.049,
+     "endSec": 64.789
     },
     {
      "text": "I",
-     "startSec": 64.756,
-     "endSec": 64.896
+     "startSec": 64.789,
+     "endSec": 64.929
     },
     {
      "text": "pay",
-     "startSec": 64.896,
-     "endSec": 65.056
+     "startSec": 64.929,
+     "endSec": 65.089
     },
     {
      "text": "now,",
-     "startSec": 65.056,
-     "endSec": 65.336
+     "startSec": 65.089,
+     "endSec": 65.369
     },
     {
      "text": "or",
-     "startSec": 65.656,
-     "endSec": 65.796
+     "startSec": 65.689,
+     "endSec": 65.829
     },
     {
      "text": "when",
-     "startSec": 65.796,
-     "endSec": 65.976
+     "startSec": 65.829,
+     "endSec": 66.009
     },
     {
      "text": "I",
-     "startSec": 65.976,
-     "endSec": 66.116
+     "startSec": 66.009,
+     "endSec": 66.149
     },
     {
      "text": "return?",
-     "startSec": 66.116,
-     "endSec": 66.396
+     "startSec": 66.149,
+     "endSec": 66.429
     }
    ],
    "linking": [
@@ -1461,142 +1461,142 @@
   {
    "index": 9,
    "speaker": "male",
-   "startSec": 67.547,
-   "endSec": 73.026,
+   "startSec": 67.58,
+   "endSec": 73.059,
    "text": "You can pay all at once when you return. I'll put your name on the bag, and I'll see you in an hour.",
    "translationJa": "戻られたときに全部まとめてお支払いいただけます。袋にお名前を書いておきますね。1 時間後にお会いしましょう。",
    "chunks": [
     {
      "text": "You can pay all at once when you return.",
-     "startSec": 67.547,
-     "endSec": 69.107
+     "startSec": 67.58,
+     "endSec": 69.14
     },
     {
      "text": "I'll put your name on the bag,",
-     "startSec": 69.727,
-     "endSec": 70.907
+     "startSec": 69.76,
+     "endSec": 70.94
     },
     {
      "text": "and I'll see you in an hour.",
-     "startSec": 70.907,
-     "endSec": 72.167
+     "startSec": 70.94,
+     "endSec": 72.2
     }
    ],
    "words": [
     {
      "text": "You",
-     "startSec": 67.547,
-     "endSec": 67.647
+     "startSec": 67.58,
+     "endSec": 67.68
     },
     {
      "text": "can",
-     "startSec": 67.647,
-     "endSec": 67.767
+     "startSec": 67.68,
+     "endSec": 67.8
     },
     {
      "text": "pay",
-     "startSec": 67.767,
-     "endSec": 67.967
+     "startSec": 67.8,
+     "endSec": 68.0
     },
     {
      "text": "all",
-     "startSec": 67.967,
-     "endSec": 68.167
+     "startSec": 68.0,
+     "endSec": 68.2
     },
     {
      "text": "at",
-     "startSec": 68.167,
-     "endSec": 68.307
+     "startSec": 68.2,
+     "endSec": 68.34
     },
     {
      "text": "once",
-     "startSec": 68.307,
-     "endSec": 68.507
+     "startSec": 68.34,
+     "endSec": 68.54
     },
     {
      "text": "when",
-     "startSec": 68.507,
-     "endSec": 68.747
+     "startSec": 68.54,
+     "endSec": 68.78
     },
     {
      "text": "you",
-     "startSec": 68.747,
-     "endSec": 68.847
+     "startSec": 68.78,
+     "endSec": 68.88
     },
     {
      "text": "return.",
-     "startSec": 68.847,
-     "endSec": 69.107
+     "startSec": 68.88,
+     "endSec": 69.14
     },
     {
      "text": "I'll",
-     "startSec": 69.727,
-     "endSec": 69.847
+     "startSec": 69.76,
+     "endSec": 69.88
     },
     {
      "text": "put",
-     "startSec": 69.847,
-     "endSec": 69.987
+     "startSec": 69.88,
+     "endSec": 70.02
     },
     {
      "text": "your",
-     "startSec": 69.987,
-     "endSec": 70.147
+     "startSec": 70.02,
+     "endSec": 70.18
     },
     {
      "text": "name",
-     "startSec": 70.147,
-     "endSec": 70.307
+     "startSec": 70.18,
+     "endSec": 70.34
     },
     {
      "text": "on",
-     "startSec": 70.307,
-     "endSec": 70.487
+     "startSec": 70.34,
+     "endSec": 70.52
     },
     {
      "text": "the",
-     "startSec": 70.487,
-     "endSec": 70.627
+     "startSec": 70.52,
+     "endSec": 70.66
     },
     {
      "text": "bag,",
-     "startSec": 70.627,
-     "endSec": 70.907
+     "startSec": 70.66,
+     "endSec": 70.94
     },
     {
      "text": "and",
-     "startSec": 70.907,
-     "endSec": 71.247
+     "startSec": 70.94,
+     "endSec": 71.28
     },
     {
      "text": "I'll",
-     "startSec": 71.247,
-     "endSec": 71.367
+     "startSec": 71.28,
+     "endSec": 71.4
     },
     {
      "text": "see",
-     "startSec": 71.367,
-     "endSec": 71.547
+     "startSec": 71.4,
+     "endSec": 71.58
     },
     {
      "text": "you",
-     "startSec": 71.547,
-     "endSec": 71.707
+     "startSec": 71.58,
+     "endSec": 71.74
     },
     {
      "text": "in",
-     "startSec": 71.707,
-     "endSec": 71.807
+     "startSec": 71.74,
+     "endSec": 71.84
     },
     {
      "text": "an",
-     "startSec": 71.807,
-     "endSec": 71.887
+     "startSec": 71.84,
+     "endSec": 71.92
     },
     {
      "text": "hour.",
-     "startSec": 71.887,
-     "endSec": 72.167
+     "startSec": 71.92,
+     "endSec": 72.2
     }
    ],
    "linking": [

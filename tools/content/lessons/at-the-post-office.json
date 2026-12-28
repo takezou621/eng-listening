@@ -57,13 +57,13 @@
     {
       "index": 3,
       "speaker": "female",
-      "text": "Not yet. Would you turn the paper toward me? I'll write my number and my aunt's number on the back.",
+      "text": "Not yet. Would you hand me the form? I'll write my name and my aunt's address on the front.",
       "chunks": [
         "Not yet.",
-        "Would you turn the paper toward me?",
-        "I'll write my number and my aunt's number on the back."
+        "Would you hand me the form?",
+        "I'll write my name and my aunt's address on the front."
       ],
-      "translationJa": "まだです。用紙をこちらに向けていただけますか。私と叔母の電話番号を裏に書きます。",
+      "translationJa": "まだです。用紙を渡していただけますか。表に私の名前と叔母の住所を書きます。",
       "linking": [
         {
           "span": "Would you",
@@ -172,7 +172,7 @@
         {
           "span": "Can you",
           "type": "linking",
-          "ipa": "/kən‿jə/",
+          "ipa": "/kæn‿ju/",
           "noteJa": "Can の語尾の /n/ が you の /j/ につながり、「キャン ユー」ではなく「キャニュー」と聞こえます。"
         }
       ]
