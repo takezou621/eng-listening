@@ -1,0 +1,250 @@
+{
+  "id": "at-the-camera-shop",
+  "title": "At the Camera Shop",
+  "titleJa": "カメラ店で写真のプリントを頼む",
+  "type": "conversation",
+  "level": "beginner",
+  "category": "camera-shop",
+  "speakerNames": {
+    "female": "Customer",
+    "male": "Clerk"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "female",
+      "text": "Hello. I have photos of my trip on this card. Could you print three of them for me?",
+      "chunks": [
+        "Hello.",
+        "I have photos of my trip on this card.",
+        "Could you print three of them for me?"
+      ],
+      "translationJa": "こんにちは。このカードに旅行の写真が入っています。3 枚プリントしていただけますか。",
+      "linking": [
+        {
+          "span": "Could you",
+          "type": "palatalization",
+          "ipa": "/kʊdʒə/",
+          "noteJa": "Could の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「クドゥ ユー」ではなく「クジュ」と聞こえます。"
+        },
+        {
+          "span": "three of",
+          "type": "intrusion",
+          "ipa": "/θri‿j‿əv/",
+          "noteJa": "three の母音 /i/ の後ろに /j/ が挟まって of につながり、「スリー オブ」ではなく「スリーヤブ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "male",
+      "text": "Sure. May I see the card? We can print them while you wait. Go over to that machine and touch the screen.",
+      "chunks": [
+        "Sure.",
+        "May I see the card?",
+        "We can print them while you wait.",
+        "Go over to that machine and touch the screen."
+      ],
+      "translationJa": "もちろんです。カードを見せていただけますか。お待ちの間にプリントできますよ。あの機械に行って、画面に触れてください。",
+      "linking": [
+        {
+          "span": "May I",
+          "type": "intrusion",
+          "ipa": "/meɪ‿j‿aɪ/",
+          "noteJa": "May の母音 /eɪ/ の後ろに /j/ が挟まって I につながり、「メイ アイ」ではなく「メイヤイ」のように聞こえます。"
+        },
+        {
+          "span": "Go over",
+          "type": "intrusion",
+          "ipa": "/ɡoʊ‿w‿ˈoʊvər/",
+          "noteJa": "go の母音 /oʊ/ の後ろに /w/ が挟まって over につながり、「ゴー オーバー」ではなく「ゴウウォーバー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "female",
+      "text": "Okay. I see the photos on the screen now. They are all a little dark, but the idea is to pick the best ones.",
+      "chunks": [
+        "Okay.",
+        "I see the photos on the screen now.",
+        "They are all a little dark,",
+        "but the idea is to pick the best ones."
+      ],
+      "translationJa": "わかりました。今、画面に写真が見えています。どれも少し暗いのですが、一番良いものを選ぶつもりです。",
+      "linking": [
+        {
+          "span": "They are",
+          "type": "intrusion",
+          "ipa": "/ðeɪ‿j‿ɑr/",
+          "noteJa": "They の母音 /eɪ/ の後ろに /j/ が挟まって are につながり、「ゼイ アー」ではなく「ゼイヤー」のように聞こえます。"
+        },
+        {
+          "span": "the idea",
+          "type": "intrusion",
+          "ipa": "/ði‿j‿aɪˈdiːə/",
+          "noteJa": "the の母音 /i/ の後ろに /j/ が挟まって idea につながり、「ジ アイディア」ではなく「ジヤイディア」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "male",
+      "text": "The machine can fix the light for you. See the button on the right? Press it, and the photo gets a little brighter.",
+      "chunks": [
+        "The machine can fix the light for you.",
+        "See the button on the right?",
+        "Press it,",
+        "and the photo gets a little brighter."
+      ],
+      "translationJa": "機械が明るさを調整してくれますよ。右側のボタンが見えますか。押すと、写真が少し明るくなります。",
+      "linking": [
+        {
+          "span": "for you.",
+          "type": "palatalization",
+          "ipa": "/fərju/",
+          "noteJa": "for の語尾の /r/ が you の /j/ と融合して一つの音になり、「フォー ユー」ではなく「フォリュー」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "female",
+      "text": "Oh, I see it. That looks much better. How much is a print? I want two of each, so I can send one to my parents.",
+      "chunks": [
+        "Oh, I see it.",
+        "That looks much better.",
+        "How much is a print?",
+        "I want two of each,",
+        "so I can send one to my parents."
+      ],
+      "translationJa": "あ、見えました。ずっと良く見えます。1 枚いくらですか。それぞれ 2 枚ずつ欲しいので、両親に 1 枚送れます。",
+      "linking": [
+        {
+          "span": "see it.",
+          "type": "intrusion",
+          "ipa": "/si‿j‿ɪt/",
+          "noteJa": "see の母音 /i/ の後ろに /j/ が挟まって it につながり、「シー イット」ではなく「シーヤット」のように聞こえます。"
+        },
+        {
+          "span": "two of",
+          "type": "intrusion",
+          "ipa": "/tu‿w‿əv/",
+          "noteJa": "two の母音 /u/ の後ろに /w/ が挟まって of につながり、「トゥー オブ」ではなく「トゥーウォブ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "male",
+      "text": "It's fifty yen a print. So three photos, two of each, is six prints. Do you want a small album, too? We have a sale today.",
+      "chunks": [
+        "It's fifty yen a print.",
+        "So three photos, two of each, is six prints.",
+        "Do you want a small album, too?",
+        "We have a sale today."
+      ],
+      "translationJa": "1 枚 50 円です。写真 3 枚をそれぞれ 2 枚ずつで、6 枚になりますね。小さなアルバムもいりますか。今日はセール中ですよ。",
+      "linking": [
+        {
+          "span": "Do you",
+          "type": "palatalization",
+          "ipa": "/duʒu/",
+          "noteJa": "Do の母音 /u/ の後ろに /w/ が入って you につながり、さらに /j/ と融けて、「ドゥー ユー」ではなく「ドゥージュー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "female",
+      "text": "Yes, please. I also have a video on the card. Is there a way to put it on a DVD, or is that too old?",
+      "chunks": [
+        "Yes, please.",
+        "I also have a video on the card.",
+        "Is there a way to put it on a DVD,",
+        "or is that too old?"
+      ],
+      "translationJa": "はい、お願いします。カードに動画もあるのです。DVD に保存する方法はありますか。それとも古すぎますか。",
+      "linking": [
+        {
+          "span": "a way",
+          "type": "intrusion",
+          "ipa": "/ə‿w‿weɪ/",
+          "noteJa": "a の母音 /ə/ の後ろに /w/ が挟まって way につながり、「ア ウェイ」ではなく「アウェイ」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "male",
+      "text": "We still do it. It takes a little longer, so you would have to come back in an hour. You are welcome to leave the card here.",
+      "chunks": [
+        "We still do it.",
+        "It takes a little longer,",
+        "so you would have to come back in an hour.",
+        "You are welcome to leave the card here."
+      ],
+      "translationJa": "それもやっていますよ。少しだけ時間がかかるので、1 時間後に取りに来ていただくことになります。カードをここに置いていってもかまいません。",
+      "linking": [
+        {
+          "span": "You are",
+          "type": "intrusion",
+          "ipa": "/ju‿w‿ɑr/",
+          "noteJa": "You の母音 /u/ の後ろに /w/ が挟まって are につながり、「ユー アー」ではなく「ユーワー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "female",
+      "text": "Great. I'll go out for a coffee and come back. How about the prints? Should I pay now, or when I return?",
+      "chunks": [
+        "Great.",
+        "I'll go out for a coffee and come back.",
+        "How about the prints?",
+        "Should I pay now,",
+        "or when I return?"
+      ],
+      "translationJa": "よかった。コーヒーを飲みに行ってから戻ってきます。プリントはどうしますか。今支払いますか、戻ったときですか。",
+      "linking": [
+        {
+          "span": "go out",
+          "type": "intrusion",
+          "ipa": "/ɡoʊ‿w‿aʊt/",
+          "noteJa": "go の母音 /oʊ/ の後ろに /w/ が挟まって out につながり、「ゴー アウト」ではなく「ゴウワウト」のように聞こえます。"
+        },
+        {
+          "span": "How about",
+          "type": "intrusion",
+          "ipa": "/haʊ‿w‿əˈbaʊt/",
+          "noteJa": "How の母音 /aʊ/ の後ろに /w/ が挟まって about につながり、「ハウ アバウト」ではなく「ハウワバウト」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "male",
+      "text": "You can pay all at once when you return. I'll put your name on the bag, and I'll see you in an hour.",
+      "chunks": [
+        "You can pay all at once when you return.",
+        "I'll put your name on the bag,",
+        "and I'll see you in an hour."
+      ],
+      "translationJa": "戻られたときに全部まとめてお支払いいただけます。袋にお名前を書いておきますね。1 時間後に お会いしましょう。",
+      "linking": [
+        {
+          "span": "put your",
+          "type": "palatalization",
+          "ipa": "/pʊtʃər/",
+          "noteJa": "put の語尾の /t/ が your の /j/ と融合して /tʃ/ になり、「プット ヨア」ではなく「プチャー」と聞こえます。"
+        },
+        {
+          "span": "see you",
+          "type": "palatalization",
+          "ipa": "/siːʒu/",
+          "noteJa": "see の母音 /iː/ の後ろに /j/ が入って you と融合し、「シー ユー」ではなく「シージュー」のように聞こえます。"
+        }
+      ]
+    }
+  ]
+}

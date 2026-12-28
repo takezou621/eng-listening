@@ -1,0 +1,220 @@
+{
+  "id": "at-the-post-office",
+  "title": "At the Post Office",
+  "titleJa": "郵便局で荷物を送る",
+  "type": "conversation",
+  "level": "beginner",
+  "category": "post-office",
+  "speakerNames": {
+    "female": "Customer",
+    "male": "Clerk"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "female",
+      "text": "Good morning. Could you check this package for me? I want to send it to my aunt in Osaka.",
+      "chunks": [
+        "Good morning.",
+        "Could you check this package for me?",
+        "I want to send it to my aunt in Osaka."
+      ],
+      "translationJa": "おはようございます。この荷物を見ていただけますか。大阪の叔母に送りたいのです。",
+      "linking": [
+        {
+          "span": "Could you",
+          "type": "palatalization",
+          "ipa": "/kʊdʒə/",
+          "noteJa": "Could の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「クドゥ ユー」ではなく「クジュ」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "male",
+      "text": "Of course. Did you fill out the form at the counter? You need your name and the address on the front.",
+      "chunks": [
+        "Of course.",
+        "Did you fill out the form at the counter?",
+        "You need your name and the address on the front."
+      ],
+      "translationJa": "もちろんです。カウンターで用紙に記入しましたか。表面にお名前と住所が必要です。",
+      "linking": [
+        {
+          "span": "Did you",
+          "type": "palatalization",
+          "ipa": "/dɪdʒə/",
+          "noteJa": "Did の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「ディドゥ ユー」ではなく「ディジャ」と聞こえます。"
+        },
+        {
+          "span": "need your",
+          "type": "palatalization",
+          "ipa": "/niːdʒər/",
+          "noteJa": "need の語尾の /d/ が your の /j/ と融合して /dʒ/ になり、「ニード ヨア」ではなく「ニージャー」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "female",
+      "text": "Not yet. Can I use this pen? I'll write my name and my aunt's address on the front lines.",
+      "chunks": [
+        "Not yet.",
+        "Can I use this pen?",
+        "I'll write my name and my aunt's address on the front lines."
+      ],
+      "translationJa": "まだです。このペンを使ってもいいですか。表面の欄に私の名前と叔母の住所を書きます。",
+      "linking": [
+        {
+          "span": "Can I",
+          "type": "intrusion",
+          "ipa": "/kæn‿j‿aɪ/",
+          "noteJa": "Can の母音 /æ/ の後ろに /j/ が挟まって I につながり、「キャン アイ」ではなく「キャニャイ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "male",
+      "text": "Here you go. And could you write your phone number too, in case we can't read the address?",
+      "chunks": [
+        "Here you go.",
+        "And could you write your phone number too,",
+        "in case we can't read the address?"
+      ],
+      "translationJa": "どうぞ。それと、住所が読めない場合に備えて、電話番号も書いていただけますか。",
+      "linking": [
+        {
+          "span": "could you",
+          "type": "palatalization",
+          "ipa": "/kʊdʒə/",
+          "noteJa": "could の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「クドゥ ユー」ではなく「クジュ」と聞こえます。"
+        },
+        {
+          "span": "write your",
+          "type": "palatalization",
+          "ipa": "/raɪtʃər/",
+          "noteJa": "write の語尾の /t/ が your の /j/ と融合して /tʃ/ になり、「ライト ヨア」ではなく「ライチャー」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "female",
+      "text": "Sure. I'll write both numbers on the back. Is this box okay? It's full of books, so it's a little heavy.",
+      "chunks": [
+        "Sure.",
+        "I'll write both numbers on the back.",
+        "Is this box okay?",
+        "It's full of books,",
+        "so it's a little heavy."
+      ],
+      "translationJa": "もちろんです。両方の番号を裏に書きます。この箱で大丈夫ですか。本がいっぱいで、少し重いのですが。",
+      "linking": [
+        {
+          "span": "so it's",
+          "type": "intrusion",
+          "ipa": "/soʊ‿w‿ɪts/",
+          "noteJa": "so の母音 /oʊ/ の後ろに /w/ が挟まって it's につながり、「ソー イツ」ではなく「ソウィツ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "male",
+      "text": "Yes, it's fine. But I need to check the weight first, so please put it on the scale for me.",
+      "chunks": [
+        "Yes, it's fine.",
+        "But I need to check the weight first,",
+        "so please put it on the scale for me."
+      ],
+      "translationJa": "ええ、大丈夫ですよ。ただ、まず重さを確認する必要があるので、量りに載せてください。",
+      "linking": [
+        {
+          "span": "put it",
+          "type": "flapping",
+          "ipa": "/pʊɾ‿ɪt/",
+          "noteJa": "put の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「プット イット」ではなく「プリット」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "female",
+      "text": "Okay. It's about two kilos, I think. How long does it take to get to Osaka? Will she get it this week?",
+      "chunks": [
+        "Okay.",
+        "It's about two kilos, I think.",
+        "How long does it take to get to Osaka?",
+        "Will she get it this week?"
+      ],
+      "translationJa": "わかりました。2 キロくらいだと思います。大阪までどのくらいかかりますか。今週中に届きますか。",
+      "linking": [
+        {
+          "span": "get it",
+          "type": "flapping",
+          "ipa": "/ɡɛɾ‿ɪt/",
+          "noteJa": "get の /t/ が母音にはさまれ、日本語の「ラ」に近い弾音になり、「ゲット イット」ではなく「ゲリット」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "male",
+      "text": "It usually takes two days. Can you close the box with this tape, and I'll put the stamps on top?",
+      "chunks": [
+        "It usually takes two days.",
+        "Can you close the box with this tape,",
+        "and I'll put the stamps on top?"
+      ],
+      "translationJa": "通常は 2 日かかります。このテープで箱を閉じていただけますか。私が上に切手を貼ります。",
+      "linking": [
+        {
+          "span": "Can you",
+          "type": "palatalization",
+          "ipa": "/kænju/",
+          "noteJa": "Can の語尾の /n/ が you の /j/ と融合して一つの音になり、「キャン ユー」ではなく「キャニュー」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "female",
+      "text": "Sure, no problem. Should I press the sides down too, or just the top? I want to make sure it stays closed.",
+      "chunks": [
+        "Sure, no problem.",
+        "Should I press the sides down too,",
+        "or just the top?",
+        "I want to make sure it stays closed."
+      ],
+      "translationJa": "ええ、問題ありません。横も押さえたほうがいいですか、それとも上だけですか。閉じたままになるか確認したいのです。",
+      "linking": [
+        {
+          "span": "Should I",
+          "type": "palatalization",
+          "ipa": "/ʃʊdʒaɪ/",
+          "noteJa": "should の語尾の /d/ が I の /j/ と融合して /dʒ/ になり、「シュドゥ アイ」ではなく「シュジャイ」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "male",
+      "text": "Just the top is fine. Here are your stamps and your receipt. Thank you, and have a nice day!",
+      "chunks": [
+        "Just the top is fine.",
+        "Here are your stamps and your receipt.",
+        "Thank you, and have a nice day!"
+      ],
+      "translationJa": "上だけで大丈夫ですよ。これが切手と領収書です。ありがとうございました。良い一日を！",
+      "linking": [
+        {
+          "span": "Thank you,",
+          "type": "palatalization",
+          "ipa": "/θæŋkju/",
+          "noteJa": "Thank の語尾の /k/ が you の /j/ と融合して /kj/ になり、「サンク ユー」ではなく「サンキュー」と聞こえます。"
+        }
+      ]
+    }
+  ]
+}

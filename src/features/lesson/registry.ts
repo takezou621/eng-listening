@@ -111,12 +111,16 @@ import cafeteriaJson from '@/assets/lessons/at-the-school-cafeteria/lesson.json'
 import babysittingJson from '@/assets/lessons/my-first-babysitting-job/lesson.json';
 import winterCoatJson from '@/assets/lessons/buying-a-winter-coat/lesson.json';
 import parkCleanUpJson from '@/assets/lessons/cleaning-up-the-park/lesson.json';
+import postOfficeJson from '@/assets/lessons/at-the-post-office/lesson.json';
+import firstFlightJson from '@/assets/lessons/my-first-flight/lesson.json';
+import cameraShopJson from '@/assets/lessons/at-the-camera-shop/lesson.json';
+import bakingCookiesJson from '@/assets/lessons/baking-cookies-for-the-first-time/lesson.json';
 import { assertValidLesson, type LessonData } from '@/features/lesson/types';
 
 /**
- * パイプライン生成レッスンの登録表 (v1.0 12 本 + v1.2 希少音変化特化 3 本 + v1.22 第 2 波 3 本 + v1.23 第 3 波 3 本 + v1.26 第 4 波 4 本 + v1.27 第 5 波 4 本 + v1.28 第 6 波 4 本 + v1.29 第 7 波 4 本 + v1.30 第 8 波 4 本 + v1.31 第 9 波 4 本 + v1.32 第 10 波 4 本 + v1.33 第 11 波 4 本 + v1.36 第 12 波 4 本 + v1.37 第 13 波 4 本 + v1.38 第 14 波 4 本 + v1.39 第 15 波 4 本 + v1.40 第 16 波 4 本 + v1.41 第 17 波 4 本 + v1.42 第 18 波 4 本 + v1.43 第 19 波 4 本 + v1.44 第 20 波 4 本 + v1.45 第 21 波 4 本 + v1.46 第 22 波 4 本 + v1.47 第 23 波 4 本 + v1.48 第 24 波 4 本 + v1.49 第 25 波 4 本 + v1.50 第 26 波 4 本 = 113 本)。
+ * パイプライン生成レッスンの登録表 (v1.0 12 本 + v1.2 希少音変化特化 3 本 + v1.22 第 2 波 3 本 + v1.23 第 3 波 3 本 + v1.26 第 4 波 4 本 + v1.27 第 5 波 4 本 + v1.28 第 6 波 4 本 + v1.29 第 7 波 4 本 + v1.30 第 8 波 4 本 + v1.31 第 9 波 4 本 + v1.32 第 10 波 4 本 + v1.33 第 11 波 4 本 + v1.36 第 12 波 4 本 + v1.37 第 13 波 4 本 + v1.38 第 14 波 4 本 + v1.39 第 15 波 4 本 + v1.40 第 16 波 4 本 + v1.41 第 17 波 4 本 + v1.42 第 18 波 4 本 + v1.43 第 19 波 4 本 + v1.44 第 20 波 4 本 + v1.45 第 21 波 4 本 + v1.46 第 22 波 4 本 + v1.47 第 23 波 4 本 + v1.48 第 24 波 4 本 + v1.49 第 25 波 4 本 + v1.50 第 26 波 4 本 + v1.51 第 27 波 4 本 = 117 本)。
  *
- * - CATALOG が計画の全 113 本。BUNDLES は音声付きで同梱済みのもの。
+ * - CATALOG が計画の全 117 本。BUNDLES は音声付きで同梱済みのもの。
  * - BUNDLES に無いレッスンは「準備中」表示になり、クラッシュしない
  *   (音声の生成は tools/content/ のパイプラインで行う。docs/content-pipeline.md)。
  * - Metro がアセットを静的に解決するため、require のパスはリテラルで書く。
@@ -245,6 +249,10 @@ export const LESSON_CATALOG: CatalogEntry[] = [
   { id: 'my-first-babysitting-job', title: 'My First Babysitting Job', titleJa: '初めてのベビーシッターの仕事', type: 'monologue', level: 'intermediate' },
   { id: 'buying-a-winter-coat', title: 'Buying a Winter Coat', titleJa: '冬用のコートを買いに行く', type: 'conversation', level: 'intermediate' },
   { id: 'cleaning-up-the-park', title: 'Cleaning Up the Park', titleJa: '公園の清掃活動に参加する', type: 'monologue', level: 'beginner' },
+  { id: 'at-the-post-office', title: 'At the Post Office', titleJa: '郵便局で荷物を送る', type: 'conversation', level: 'beginner' },
+  { id: 'my-first-flight', title: 'My First Flight', titleJa: '初めての飛行機に乗る', type: 'monologue', level: 'intermediate' },
+  { id: 'at-the-camera-shop', title: 'At the Camera Shop', titleJa: 'カメラ店で写真のプリントを頼む', type: 'conversation', level: 'beginner' },
+  { id: 'baking-cookies-for-the-first-time', title: 'Baking Cookies for the First Time', titleJa: '初めてクッキーを焼く', type: 'monologue', level: 'beginner' },
 ];
 
 function loadLesson(json: unknown, id: string): LessonData {
@@ -715,6 +723,22 @@ export const BUNDLES: Record<string, LessonBundle> = {
     data: loadLesson(parkCleanUpJson, 'cleaning-up-the-park'),
     audio: require('@/assets/lessons/cleaning-up-the-park/audio.m4a') as number,
   },
+  'at-the-post-office': {
+    data: loadLesson(postOfficeJson, 'at-the-post-office'),
+    audio: require('@/assets/lessons/at-the-post-office/audio.m4a') as number,
+  },
+  'my-first-flight': {
+    data: loadLesson(firstFlightJson, 'my-first-flight'),
+    audio: require('@/assets/lessons/my-first-flight/audio.m4a') as number,
+  },
+  'at-the-camera-shop': {
+    data: loadLesson(cameraShopJson, 'at-the-camera-shop'),
+    audio: require('@/assets/lessons/at-the-camera-shop/audio.m4a') as number,
+  },
+  'baking-cookies-for-the-first-time': {
+    data: loadLesson(bakingCookiesJson, 'baking-cookies-for-the-first-time'),
+    audio: require('@/assets/lessons/baking-cookies-for-the-first-time/audio.m4a') as number,
+  },
 };
 
 export const DEFAULT_LESSON_ID = 'cafe-ordering';
@@ -725,7 +749,7 @@ export interface LessonListItem {
   bundle: LessonBundle | null;
 }
 
-/** 計画 113 本の一覧。音声の有無を含めて返す */
+/** 計画 117 本の一覧。音声の有無を含めて返す */
 export function getLessonList(): LessonListItem[] {
   return LESSON_CATALOG.map((entry) => ({
     entry,
