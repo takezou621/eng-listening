@@ -11,7 +11,7 @@ Mimitore is an English listening practice app for Japanese speakers. Short
 English (linking, reduction, flapping, assimilation, palatalization, elision,
 intrusion, and weak forms) with karaoke-style word highlighting.
 
-- No account or sign-in is required. All 105 lessons are free, with no limit on
+- No account or sign-in is required. All 109 lessons are free, with no limit on
   the number of lessons per day.
 - The premium subscription unlocks only the detailed weakness analysis on the
   Progress tab. Billing goes through Apple in-app purchases managed with
@@ -42,16 +42,8 @@ New in version 1.6: post-lesson mini listening quiz (up to 2 fill-in-the-blank i
 
 New in version 1.7: on-device resume prompt ("文 N から再開" / "先頭から") when returning to an unfinished lesson.
 
-New in versions 1.22-1.23: six additional pre-generated AI lessons (total 21) expand practice for assimilation, intrusion, weak forms, elision, reduction, and palatalization on iPhone and Apple Watch.
+New in versions 1.22-1.48: additional pre-generated AI lessons (total 105) were added on iPhone and Apple Watch, expanding practice for all eight sound-change types. The Japanese description and promotional text were updated to match. A post-lesson mini listening quiz (1.6), an on-device resume prompt (1.7), and an optional daily study reminder scheduled with local notifications (1.25, permission requested only after an in-app explanation when the user opts in; no new Info.plist usage descriptions) were also added. No changes to permissions, billing, or analytics.
 
-New in version 1.25: an optional daily study reminder scheduled with local notifications on the device (no push server). Notification permission is requested only after an in-app explanation when the user opts in (no new Info.plist usage descriptions). Reminder usage events use existing Firebase Analytics with no changes to billing or App Privacy data categories.
-
-New in versions 1.26-1.33: 32 additional pre-generated AI lessons (total 53) were added on iPhone and Apple Watch. All lessons remain free, with no changes to permissions, billing, or analytics.
-
-New in version 1.35: the Japanese App Store description and promotional text were updated to match the current content (53 lessons, 8 types of sound changes).
-
-New in versions 1.36-1.47: 48 additional pre-generated AI lessons (total 101) expand practice for flapping, reduction, palatalization, weak forms, assimilation, elision, and intrusion; the Japanese description was updated to match.
-
-New in version 1.48: four additional pre-generated AI lessons (total 105) expand practice for palatalization and flapping on iPhone and Apple Watch. The Japanese description and promotional text were updated to match (105 lessons, 1,927 annotations). No changes to permissions, billing, or analytics.
+New in version 1.49: four additional pre-generated AI lessons (total 109) expand practice for weak forms and intrusion on iPhone and Apple Watch. The Japanese description and promotional text were updated to match (109 lessons, 2,007 annotations). No changes to permissions, billing, or analytics.
 
 ---

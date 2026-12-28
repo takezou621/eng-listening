@@ -1,0 +1,280 @@
+{
+  "id": "renting-a-kayak",
+  "title": "Renting a Kayak",
+  "titleJa": "湖でカヤックを借りる",
+  "type": "conversation",
+  "level": "intermediate",
+  "category": "kayak-rental",
+  "speakerNames": {
+    "female": "Priya",
+    "male": "Tom"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "male",
+      "text": "Hi. I'd like to rent a kayak for a couple of hours. Do I need to make a reservation?",
+      "chunks": [
+        "Hi.",
+        "I'd like to rent a kayak",
+        "for a couple of hours.",
+        "Do I need to make a reservation?"
+      ],
+      "translationJa": "こんにちは。カヤックを 2 時間ほど借りたいのですが。予約は必要ですか?",
+      "linking": [
+        {
+          "span": "Do I need",
+          "type": "intrusion",
+          "ipa": "/duː‿w‿aɪ‿niːd/",
+          "noteJa": "Do の母音 /uː/ の後ろに /w/ が挟まって I につながり、「ドゥー アイ」ではなく「ドゥワイ」のように聞こえます。"
+        },
+        {
+          "span": "need to make",
+          "type": "flapping",
+          "ipa": "/niː‿ɾə‿meɪk/",
+          "noteJa": "need の語尾の /d/ が次の to の弱い母音に挟まれて弾音 /ɾ/ に変わり、to の /t/ は抜けるため、「ニード トゥ メイク」ではなく「ニーダメイク」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "female",
+      "text": "No, you can just go out. There are plenty of boats today, and the water is calm.",
+      "chunks": [
+        "No, you can just go out.",
+        "There are plenty of boats today,",
+        "and the water is calm."
+      ],
+      "translationJa": "いいえ、そのまま出られますよ。今日はボートがたくさんありますし、水面も穏やかです。",
+      "linking": [
+        {
+          "span": "just go out.",
+          "type": "intrusion",
+          "ipa": "/dʒʌst‿ɡoʊ‿w‿aʊt/",
+          "noteJa": "go の母音 /oʊ/ の後ろに /w/ が挟まって out につながり、「ゴー アウト」ではなく「ゴウワウト」のように聞こえます。"
+        },
+        {
+          "span": "water is calm.",
+          "type": "linking",
+          "ipa": "/ˈwɔːtər‿ɪz‿kɑːm/",
+          "noteJa": "water の語尾の /r/ が次の is の母音とつながって、「ウォーター イズ」ではなく「ウォータリズ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "male",
+      "text": "Great. How far out can we go? This is my first time, so I'm a little nervous about it.",
+      "chunks": [
+        "Great.",
+        "How far out can we go?",
+        "This is my first time,",
+        "so I'm a little nervous about it."
+      ],
+      "translationJa": "よかった。どのくらい沖まで出られますか? 初めてなので、少し緊張しています。",
+      "linking": [
+        {
+          "span": "far out",
+          "type": "linking",
+          "ipa": "/fɑːr‿aʊt/",
+          "noteJa": "far の語尾の /r/ が次の out の母音とつながって、「ファー アウト」ではなく「ファーラウト」のように聞こえます。"
+        },
+        {
+          "span": "so I'm",
+          "type": "intrusion",
+          "ipa": "/soʊ‿w‿aɪm/",
+          "noteJa": "so の母音 /oʊ/ の後ろに /w/ が挟まって I'm につながり、「ソー アイム」ではなく「ソウワイム」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "female",
+      "text": "You can stay near the shore if you want. There's a no-go zone past the orange buoys.",
+      "chunks": [
+        "You can stay near the shore",
+        "if you want.",
+        "There's a no-go zone",
+        "past the orange buoys."
+      ],
+      "translationJa": "希望なら岸の近くにいてください。オレンジ色のブイの先は立入禁止区域です。",
+      "linking": [
+        {
+          "span": "shore if",
+          "type": "linking",
+          "ipa": "/ʃɔːr‿ɪf/",
+          "noteJa": "shore の語尾の /r/ が次の if の母音とつながって、「ショー イフ」ではなく「ショーリフ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "male",
+      "text": "Got it. What should I do if the boat tips over? Should I bring my phone?",
+      "chunks": [
+        "Got it.",
+        "What should I do",
+        "if the boat tips over?",
+        "Should I bring my phone?"
+      ],
+      "translationJa": "分かりました。ボートがひっくり返ったらどうすればいいですか? 携帯を持っていくべきですか?",
+      "linking": [
+        {
+          "span": "Got it.",
+          "type": "flapping",
+          "ipa": "/ˈɡɑː‿ɾɪt/",
+          "noteJa": "Got it の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、「ガット イット」ではなく「ガリット」のように聞こえます。"
+        },
+        {
+          "span": "do if",
+          "type": "intrusion",
+          "ipa": "/duː‿w‿ɪf/",
+          "noteJa": "do の母音 /uː/ の後ろに /w/ が挟まって if につながり、「ドゥー イフ」ではなく「ドゥウィフ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "female",
+      "text": "I'd leave it here if I were you. We have free lockers. You can dry off with a towel from the shop.",
+      "chunks": [
+        "I'd leave it here",
+        "if I were you.",
+        "We have free lockers.",
+        "You can dry off with a towel from the shop."
+      ],
+      "translationJa": "私ならここに置いておきますね。無料のロッカーがあります。お店のタオルで体を拭けますよ。",
+      "linking": [
+        {
+          "span": "here if",
+          "type": "linking",
+          "ipa": "/hɪr‿ɪf‿aɪ‿wɜːr/",
+          "noteJa": "here の語尾の /r/ が if につながり、「ヒア イフ」ではなく「ヒアリフ」のように聞こえます。"
+        },
+        {
+          "span": "dry off with",
+          "type": "intrusion",
+          "ipa": "/draɪ‿j‿ɔːf‿wɪθ/",
+          "noteJa": "dry の母音 /aɪ/ の後ろに /j/ が挟まって off につながり、「ドライ オフ」ではなく「ドライヨフ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "male",
+      "text": "That's a relief. How much is it for two hours, and do you take credit cards?",
+      "chunks": [
+        "That's a relief.",
+        "How much is it",
+        "for two hours,",
+        "and do you take credit cards?"
+      ],
+      "translationJa": "それは助かります。2 時間でいくらですか? クレジットカードは使えますか?",
+      "linking": [
+        {
+          "span": "two hours, and",
+          "type": "linking",
+          "ipa": "/tuː‿ˈaʊərz‿ən/",
+          "noteJa": "hours の語尾の /rz/ が弱った and (/ən/) につながって、「トゥー アワーズ アンド」ではなく「トゥーアワーザン」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "female",
+      "text": "It's twenty dollars for two hours, and yes, we take cards. You can also rent a dry bag for five.",
+      "chunks": [
+        "It's twenty dollars for two hours,",
+        "and yes, we take cards.",
+        "You can also rent a dry bag for five."
+      ],
+      "translationJa": "2 時間で 20 ドルです。カードも使えます。ドライバッグも 5 ドルで借りられますよ。",
+      "linking": [
+        {
+          "span": "hours, and yes,",
+          "type": "linking",
+          "ipa": "/ˈaʊərz‿ən‿jɛs/",
+          "noteJa": "hours の語尾の /rz/ が弱った and (/ən/) を通って yes まで一息でつながり、「アワーズ アンド イエス」ではなく「アワーザンイエス」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "male",
+      "text": "I'll take the dry bag too. Now I know why you said it stays dry, even if you fall in.",
+      "chunks": [
+        "I'll take the dry bag too.",
+        "Now I know why you said it stays dry,",
+        "even if you fall in."
+      ],
+      "translationJa": "ドライバッグも借ります。転んで水に落ちても中が濡れない理由が、今なら分かります。",
+      "linking": [
+        {
+          "span": "Now I",
+          "type": "intrusion",
+          "ipa": "/naʊ‿w‿aɪ/",
+          "noteJa": "Now の母音 /aʊ/ の後ろに /w/ が挟まって I につながり、「ナウ アイ」ではなく「ナウワイ」のように聞こえます。"
+        },
+        {
+          "span": "said it",
+          "type": "flapping",
+          "ipa": "/sɛ‿ɾɪt/",
+          "noteJa": "said の語尾の /d/ が次の it の母音に挟まれて弾音 /ɾ/ に変わり、「セッド イット」ではなく「セリット」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "female",
+      "text": "You'll be fine. Just go slow at first and wear the vest the whole time. The lake is shallow near the dock.",
+      "chunks": [
+        "You'll be fine.",
+        "Just go slow at first",
+        "and wear the vest the whole time.",
+        "The lake is shallow near the dock."
+      ],
+      "translationJa": "大丈夫ですよ。最初はゆっくり進んで、ずっとライフジャケットを着てください。桟橋の近くは湖が浅いです。",
+      "linking": [
+        {
+          "span": "slow at",
+          "type": "intrusion",
+          "ipa": "/sloʊ‿w‿æt/",
+          "noteJa": "slow の母音 /oʊ/ の後ろに /w/ が挟まって at につながり、「スロー アット」ではなく「スロウワット」のように聞こえます。"
+        },
+        {
+          "span": "vest the",
+          "type": "elision",
+          "ipa": "/ves‿ðə/",
+          "noteJa": "vest の語尾の /t/ が次の the の /ð/ の前で抜けて、「ベスト ザ」ではなく「ベスザ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "male",
+      "text": "Sounds good. I'll go out for an hour and see how it goes. Thanks for the tips.",
+      "chunks": [
+        "Sounds good.",
+        "I'll go out",
+        "for an hour",
+        "and see how it goes.",
+        "Thanks for the tips."
+      ],
+      "translationJa": "分かりました。1 時間ほど出て、様子を見てきます。アドバイスありがとうございます。",
+      "linking": [
+        {
+          "span": "hour and",
+          "type": "linking",
+          "ipa": "/ˈaʊər‿ən/",
+          "noteJa": "hour の語尾の /r/ が弱った and (/ən/) につながり、「アワー アンド」ではなく「アワランド」のように聞こえます。"
+        },
+        {
+          "span": "see how it",
+          "type": "intrusion",
+          "ipa": "/siː‿haʊ‿w‿ɪt/",
+          "noteJa": "how の語尾の /aʊ/ に /w/ が挟まって it につながり、「ハウ イット」ではなく「ハウウィット」のように聞こえます。"
+        }
+      ]
+    }
+  ]
+}

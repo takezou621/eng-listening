@@ -1,0 +1,279 @@
+{
+  "id": "a-day-at-the-lake",
+  "title": "A Day at the Lake",
+  "titleJa": "湖で過ごした一日",
+  "type": "monologue",
+  "level": "beginner",
+  "category": "lake",
+  "speakerNames": {
+    "narrator": "Narrator"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "narrator",
+      "text": "Last Sunday, my friends and I went to a lake near my town. We got up early and took a bus for an hour.",
+      "chunks": [
+        "Last Sunday, my friends and I",
+        "went to a lake near my town.",
+        "We got up early",
+        "and took a bus for an hour."
+      ],
+      "translationJa": "先週の日曜日、友達と私の町の近くの湖へ行きました。早く起きて、1 時間バスに乗りました。",
+      "linking": [
+        {
+          "span": "friends and I",
+          "type": "weak-form",
+          "ipa": "/frɛndz‿ən‿aɪ/",
+          "noteJa": "and は /ænd/ ではなく /ən/ に弱り、「フレンズ アンド アイ」ではなく「フレンズァナイ」のように聞こえます。"
+        },
+        {
+          "span": "got up early",
+          "type": "flapping",
+          "ipa": "/ɡɑː‿ɾ‿ʌp‿ˈɜːrli/",
+          "noteJa": "got up の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、「ガット アップ」ではなく「ガラップ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "narrator",
+      "text": "The lake was blue and still. We could see the other side of the water and a small boat far away.",
+      "chunks": [
+        "The lake was blue and still.",
+        "We could see the other side of the water",
+        "and a small boat far away."
+      ],
+      "translationJa": "湖は青くて静かでした。水の向こう側と、遠くの小さなボートが見えました。",
+      "linking": [
+        {
+          "span": "blue and still.",
+          "type": "intrusion",
+          "ipa": "/bluː‿w‿ən‿stɪl/",
+          "noteJa": "blue の母音 /uː/ の後ろに /w/ が挟まって and につながり、「ブルー アンド スティル」ではなく「ブルーワンドスティル」のように聞こえます。"
+        },
+        {
+          "span": "far away.",
+          "type": "linking",
+          "ipa": "/fɑːr‿əˈweɪ/",
+          "noteJa": "far の語尾の /r/ が次の away の母音とつながって、「ファー アウェイ」ではなく「ファーラウェイ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "narrator",
+      "text": "We spread a big blanket under a tree and put our bags down. Then we went to see the water up close.",
+      "chunks": [
+        "We spread a big blanket under a tree",
+        "and put our bags down.",
+        "Then we went to see the water up close."
+      ],
+      "translationJa": "木の下に大きな毛布を広げて、かばんを置きました。それから水を間近に見に行きました。",
+      "linking": [
+        {
+          "span": "tree and",
+          "type": "intrusion",
+          "ipa": "/triː‿j‿ən/",
+          "noteJa": "tree の母音 /iː/ の後ろに /j/ が挟まって弱った and (/ən/) につながり、「ツリー アンド」ではなく「ツリーヤン」のように聞こえます。"
+        },
+        {
+          "span": "water up",
+          "type": "linking",
+          "ipa": "/ˈwɔːɾər‿ʌp/",
+          "noteJa": "water の語尾の /r/ が次の up の母音とつながって、「ウォーター アップ」ではなく「ウォータラップ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "narrator",
+      "text": "My friend Yuki threw a stone into the lake. It went far, so we all tried to do it too.",
+      "chunks": [
+        "My friend Yuki threw a stone into the lake.",
+        "It went far,",
+        "so we all tried to do it too."
+      ],
+      "translationJa": "友達のユキが湖に石を投げました。遠くまで飛んだので、みんなでも真似をしました。",
+      "linking": [
+        {
+          "span": "threw a",
+          "type": "intrusion",
+          "ipa": "/θruː‿w‿ə/",
+          "noteJa": "threw の母音 /uː/ の後ろに /w/ が挟まって a につながり、「スルー ア」ではなく「スールワ」のように聞こえます。"
+        },
+        {
+          "span": "to do it too.",
+          "type": "intrusion",
+          "ipa": "/duː‿w‿ɪt/",
+          "noteJa": "do の母音 /uː/ の後ろに /w/ が挟まって it につながり、「ドゥー イット」ではなく「ドゥーウィット」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "narrator",
+      "text": "My stone only went a few meters, and everyone laughed. It was so easy for them, but not for me.",
+      "chunks": [
+        "My stone only went a few meters,",
+        "and everyone laughed.",
+        "It was so easy for them,",
+        "but not for me."
+      ],
+      "translationJa": "私の石は数メートルしか飛ばず、みんなが笑いました。彼らには簡単そうでしたが、私にはそうでもありませんでした。",
+      "linking": [
+        {
+          "span": "went a few",
+          "type": "flapping",
+          "ipa": "/wɛn‿ɾə‿fjuː/",
+          "noteJa": "went の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、「ウェント ア フュー」ではなく「ウェンラフュー」のように聞こえます。"
+        },
+        {
+          "span": "so easy",
+          "type": "intrusion",
+          "ipa": "/soʊ‿w‿ˈiːzi/",
+          "noteJa": "so の母音 /oʊ/ の後ろに /w/ が挟まって easy につながり、「ソー イージー」ではなく「ソウワィージー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "narrator",
+      "text": "At noon, we ate the sandwiches that Yuki made. They had egg and tomato in them.",
+      "chunks": [
+        "At noon, we ate the sandwiches",
+        "that Yuki made.",
+        "They had egg and tomato in them."
+      ],
+      "translationJa": "正午に、ユキが作ったサンドイッチを食べました。卵とトマトが入っていました。",
+      "linking": []
+    },
+    {
+      "index": 7,
+      "speaker": "narrator",
+      "text": "After lunch, Yuki said, \"The idea of a swim sounds great.\" None of us had a towel, but we went in anyway.",
+      "chunks": [
+        "After lunch, Yuki said,",
+        "\"The idea of a swim sounds great.\"",
+        "None of us had a towel,",
+        "but we went in anyway."
+      ],
+      "translationJa": "昼食のあと、ユキは「泳ぐのはいい考えだね」と言いました。タオルは誰も持っていませんでしたが、とにかく入りました。",
+      "linking": [
+        {
+          "span": "\"The idea of a swim",
+          "type": "intrusion",
+          "ipa": "/ði‿j‿aɪˈdiːə‿əv‿ə‿swɪm/",
+          "noteJa": "The の母音 /i/ の後ろに /j/ が挟まって idea につながり、「ジ アイディア」ではなく「ジィアイディア」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "narrator",
+      "text": "The water was cold at first, but after a few minutes it felt really good.",
+      "chunks": [
+        "The water was cold at first,",
+        "but after a few minutes",
+        "it felt really good."
+      ],
+      "translationJa": "水は最初は冷たかったですが、数分で本当に気持ちよくなりました。",
+      "linking": [
+        {
+          "span": "but after a few",
+          "type": "flapping",
+          "ipa": "/bət‿ˈæfɾər‿ə‿fjuː/",
+          "noteJa": "after の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、a は /ə/ に弱るため、「アフター ア フュー」ではなく「アフラフュー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "narrator",
+      "text": "On the way back, we saw a family of ducks. They went out of the water and stood in the sun.",
+      "chunks": [
+        "On the way back, we saw a family of ducks.",
+        "They went out of the water",
+        "and stood in the sun."
+      ],
+      "translationJa": "帰り道、アヒルの家族を見ました。アヒルたちは水から出て、日向に立っていました。",
+      "linking": []
+    },
+    {
+      "index": 10,
+      "speaker": "narrator",
+      "text": "The baby ducks followed their mother in a line. We said, \"How cute!\" and took many photos of them.",
+      "chunks": [
+        "The baby ducks followed their mother in a line.",
+        "We said, \"How cute!\"",
+        "and took many photos of them."
+      ],
+      "translationJa": "子アヒルたちは一列になって母アヒルの後をついていきました。私たちは「かわいい!」と言って、たくさん写真を撮りました。",
+      "linking": [
+        {
+          "span": "mother in",
+          "type": "linking",
+          "ipa": "/ˈmʌðər‿ɪn/",
+          "noteJa": "mother の語尾の /r/ が次の in の母音とつながって、「マザー イン」ではなく「マザリン」のように聞こえます。"
+        },
+        {
+          "span": "photos of them.",
+          "type": "weak-form",
+          "ipa": "/ˈfoʊtoʊz‿əv‿ðəm/",
+          "noteJa": "of は /ɑːv/ ではなく /əv/ に弱り、「フォトーズ オブ ザム」ではなく「フォトウズァヴザム」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "narrator",
+      "text": "The sky turned orange around six, so we packed up and went to the bus stop. I was tired, but very happy.",
+      "chunks": [
+        "The sky turned orange around six,",
+        "so we packed up",
+        "and went to the bus stop.",
+        "I was tired, but very happy."
+      ],
+      "translationJa": "6 時ごろに空がオレンジ色になったので、荷物をまとめてバス停へ行きました。疲れていましたが、とても幸せでした。",
+      "linking": [
+        {
+          "span": "orange around",
+          "type": "linking",
+          "ipa": "/ˈɔːrɪndʒ‿əˈraʊnd/",
+          "noteJa": "orange の /dʒ/ が次の around の /ə/ につながって、「オレンジ アラウンド」ではなく「オレンジァラウンド」のように一息で聞こえます。"
+        },
+        {
+          "span": "packed up and",
+          "type": "weak-form",
+          "ipa": "/pæk‿t‿ʌp‿ən/",
+          "noteJa": "and は /ən/ に弱り、「パックト アップ アンド」ではなく「パックタッパン」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "speaker": "narrator",
+      "text": "On the bus, we all said the same thing: \"We have to do it again.\" I hope we can go out there next month.",
+      "chunks": [
+        "On the bus, we all said the same thing:",
+        "\"We have to do it again.\"",
+        "I hope we can go out there next month."
+      ],
+      "translationJa": "バスの中で、みんな同じことを言いました。「またやろう」。来月またあそこへ行けるといいなと思います。",
+      "linking": [
+        {
+          "span": "do it",
+          "type": "intrusion",
+          "ipa": "/duː‿w‿ɪt/",
+          "noteJa": "do の母音 /uː/ の後ろに /w/ が挟まって it につながり、「ドゥー イット」ではなく「ドゥーウィット」のように聞こえます。"
+        },
+        {
+          "span": "go out",
+          "type": "intrusion",
+          "ipa": "/ɡoʊ‿w‿aʊt/",
+          "noteJa": "go の母音 /oʊ/ の後ろに /w/ が挟まって out につながり、「ゴー アウト」ではなく「ゴウワウト」のように聞こえます。"
+        }
+      ]
+    }
+  ]
+}

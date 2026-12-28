@@ -1,0 +1,1527 @@
+{
+ "id": "renting-a-kayak",
+ "title": "Renting a Kayak",
+ "titleJa": "湖でカヤックを借りる",
+ "type": "conversation",
+ "level": "intermediate",
+ "category": "kayak-rental",
+ "audio": "audio.m4a",
+ "durationSec": 65.107,
+ "speakerNames": {
+  "female": "Priya",
+  "male": "Tom"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-27T23:58:08Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "male",
+   "startSec": 0.0,
+   "endSec": 4.956,
+   "text": "Hi. I'd like to rent a kayak for a couple of hours. Do I need to make a reservation?",
+   "translationJa": "こんにちは。カヤックを 2 時間ほど借りたいのですが。予約は必要ですか?",
+   "chunks": [
+    {
+     "text": "Hi.",
+     "startSec": 0.0,
+     "endSec": 0.24
+    },
+    {
+     "text": "I'd like to rent a kayak",
+     "startSec": 0.54,
+     "endSec": 1.7
+    },
+    {
+     "text": "for a couple of hours.",
+     "startSec": 1.7,
+     "endSec": 2.62
+    },
+    {
+     "text": "Do I need to make a reservation?",
+     "startSec": 3.2,
+     "endSec": 4.16
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi.",
+     "startSec": 0.0,
+     "endSec": 0.24
+    },
+    {
+     "text": "I'd",
+     "startSec": 0.54,
+     "endSec": 0.7
+    },
+    {
+     "text": "like",
+     "startSec": 0.7,
+     "endSec": 0.8
+    },
+    {
+     "text": "to",
+     "startSec": 0.8,
+     "endSec": 0.92
+    },
+    {
+     "text": "rent",
+     "startSec": 0.92,
+     "endSec": 1.06
+    },
+    {
+     "text": "a",
+     "startSec": 1.06,
+     "endSec": 1.2
+    },
+    {
+     "text": "kayak",
+     "startSec": 1.2,
+     "endSec": 1.7
+    },
+    {
+     "text": "for",
+     "startSec": 1.7,
+     "endSec": 1.86
+    },
+    {
+     "text": "a",
+     "startSec": 1.86,
+     "endSec": 1.94
+    },
+    {
+     "text": "couple",
+     "startSec": 1.94,
+     "endSec": 2.14
+    },
+    {
+     "text": "of",
+     "startSec": 2.14,
+     "endSec": 2.34
+    },
+    {
+     "text": "hours.",
+     "startSec": 2.34,
+     "endSec": 2.62
+    },
+    {
+     "text": "Do",
+     "startSec": 3.2,
+     "endSec": 3.3
+    },
+    {
+     "text": "I",
+     "startSec": 3.3,
+     "endSec": 3.4
+    },
+    {
+     "text": "need",
+     "startSec": 3.4,
+     "endSec": 3.52
+    },
+    {
+     "text": "to",
+     "startSec": 3.52,
+     "endSec": 3.66
+    },
+    {
+     "text": "make",
+     "startSec": 3.66,
+     "endSec": 3.8
+    },
+    {
+     "text": "a",
+     "startSec": 3.8,
+     "endSec": 3.92
+    },
+    {
+     "text": "reservation?",
+     "startSec": 3.92,
+     "endSec": 4.16
+    }
+   ],
+   "linking": [
+    {
+     "span": "Do I need",
+     "type": "intrusion",
+     "ipa": "/duː‿w‿aɪ‿niːd/",
+     "noteJa": "Do の母音 /uː/ の後ろに /w/ が挟まって I につながり、「ドゥー アイ」ではなく「ドゥワイ」のように聞こえます。"
+    },
+    {
+     "span": "need to make",
+     "type": "flapping",
+     "ipa": "/niː‿ɾə‿meɪk/",
+     "noteJa": "need の語尾の /d/ が次の to の弱い母音に挟まれて弾音 /ɾ/ に変わり、to の /t/ は抜けるため、「ニード トゥ メイク」ではなく「ニーダメイク」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "female",
+   "startSec": 5.456,
+   "endSec": 11.175,
+   "text": "No, you can just go out. There are plenty of boats today, and the water is calm.",
+   "translationJa": "いいえ、そのまま出られますよ。今日はボートがたくさんありますし、水面も穏やかです。",
+   "chunks": [
+    {
+     "text": "No, you can just go out.",
+     "startSec": 5.456,
+     "endSec": 7.056
+    },
+    {
+     "text": "There are plenty of boats today,",
+     "startSec": 7.616,
+     "endSec": 8.956
+    },
+    {
+     "text": "and the water is calm.",
+     "startSec": 9.316,
+     "endSec": 10.256
+    }
+   ],
+   "words": [
+    {
+     "text": "No,",
+     "startSec": 5.456,
+     "endSec": 5.676
+    },
+    {
+     "text": "you",
+     "startSec": 6.036,
+     "endSec": 6.156
+    },
+    {
+     "text": "can",
+     "startSec": 6.156,
+     "endSec": 6.316
+    },
+    {
+     "text": "just",
+     "startSec": 6.316,
+     "endSec": 6.556
+    },
+    {
+     "text": "go",
+     "startSec": 6.556,
+     "endSec": 6.796
+    },
+    {
+     "text": "out.",
+     "startSec": 6.796,
+     "endSec": 7.056
+    },
+    {
+     "text": "There",
+     "startSec": 7.616,
+     "endSec": 7.716
+    },
+    {
+     "text": "are",
+     "startSec": 7.716,
+     "endSec": 7.856
+    },
+    {
+     "text": "plenty",
+     "startSec": 7.856,
+     "endSec": 8.076
+    },
+    {
+     "text": "of",
+     "startSec": 8.076,
+     "endSec": 8.356
+    },
+    {
+     "text": "boats",
+     "startSec": 8.356,
+     "endSec": 8.536
+    },
+    {
+     "text": "today,",
+     "startSec": 8.536,
+     "endSec": 8.956
+    },
+    {
+     "text": "and",
+     "startSec": 9.316,
+     "endSec": 9.416
+    },
+    {
+     "text": "the",
+     "startSec": 9.416,
+     "endSec": 9.496
+    },
+    {
+     "text": "water",
+     "startSec": 9.496,
+     "endSec": 9.736
+    },
+    {
+     "text": "is",
+     "startSec": 9.736,
+     "endSec": 9.996
+    },
+    {
+     "text": "calm.",
+     "startSec": 9.996,
+     "endSec": 10.256
+    }
+   ],
+   "linking": [
+    {
+     "span": "just go out.",
+     "type": "intrusion",
+     "ipa": "/dʒʌst‿ɡoʊ‿w‿aʊt/",
+     "noteJa": "go の母音 /oʊ/ の後ろに /w/ が挟まって out につながり、「ゴー アウト」ではなく「ゴウワウト」のように聞こえます。"
+    },
+    {
+     "span": "water is calm.",
+     "type": "linking",
+     "ipa": "/ˈwɔːtər‿ɪz‿kɑːm/",
+     "noteJa": "water の語尾の /r/ が次の is の母音とつながって、「ウォーター イズ」ではなく「ウォータリズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "startSec": 11.675,
+   "endSec": 17.317,
+   "text": "Great. How far out can we go? This is my first time, so I'm a little nervous about it.",
+   "translationJa": "よかった。どのくらい沖まで出られますか? 初めてなので、少し緊張しています。",
+   "chunks": [
+    {
+     "text": "Great.",
+     "startSec": 11.675,
+     "endSec": 11.915
+    },
+    {
+     "text": "How far out can we go?",
+     "startSec": 12.315,
+     "endSec": 13.355
+    },
+    {
+     "text": "This is my first time,",
+     "startSec": 13.915,
+     "endSec": 14.955
+    },
+    {
+     "text": "so I'm a little nervous about it.",
+     "startSec": 15.155,
+     "endSec": 16.555
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 11.675,
+     "endSec": 11.915
+    },
+    {
+     "text": "How",
+     "startSec": 12.315,
+     "endSec": 12.435
+    },
+    {
+     "text": "far",
+     "startSec": 12.435,
+     "endSec": 12.595
+    },
+    {
+     "text": "out",
+     "startSec": 12.595,
+     "endSec": 12.855
+    },
+    {
+     "text": "can",
+     "startSec": 12.855,
+     "endSec": 13.015
+    },
+    {
+     "text": "we",
+     "startSec": 13.015,
+     "endSec": 13.135
+    },
+    {
+     "text": "go?",
+     "startSec": 13.135,
+     "endSec": 13.355
+    },
+    {
+     "text": "This",
+     "startSec": 13.915,
+     "endSec": 14.055
+    },
+    {
+     "text": "is",
+     "startSec": 14.055,
+     "endSec": 14.155
+    },
+    {
+     "text": "my",
+     "startSec": 14.155,
+     "endSec": 14.315
+    },
+    {
+     "text": "first",
+     "startSec": 14.315,
+     "endSec": 14.555
+    },
+    {
+     "text": "time,",
+     "startSec": 14.555,
+     "endSec": 14.955
+    },
+    {
+     "text": "so",
+     "startSec": 15.155,
+     "endSec": 15.275
+    },
+    {
+     "text": "I'm",
+     "startSec": 15.275,
+     "endSec": 15.395
+    },
+    {
+     "text": "a",
+     "startSec": 15.395,
+     "endSec": 15.495
+    },
+    {
+     "text": "little",
+     "startSec": 15.495,
+     "endSec": 15.675
+    },
+    {
+     "text": "nervous",
+     "startSec": 15.675,
+     "endSec": 15.975
+    },
+    {
+     "text": "about",
+     "startSec": 15.975,
+     "endSec": 16.355
+    },
+    {
+     "text": "it.",
+     "startSec": 16.355,
+     "endSec": 16.555
+    }
+   ],
+   "linking": [
+    {
+     "span": "far out",
+     "type": "linking",
+     "ipa": "/fɑːr‿aʊt/",
+     "noteJa": "far の語尾の /r/ が次の out の母音とつながって、「ファー アウト」ではなく「ファーラウト」のように聞こえます。"
+    },
+    {
+     "span": "so I'm",
+     "type": "intrusion",
+     "ipa": "/soʊ‿w‿aɪm/",
+     "noteJa": "so の母音 /oʊ/ の後ろに /w/ が挟まって I'm につながり、「ソー アイム」ではなく「ソウワイム」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "startSec": 17.817,
+   "endSec": 22.932,
+   "text": "You can stay near the shore if you want. There's a no-go zone past the orange buoys.",
+   "translationJa": "希望なら岸の近くにいてください。オレンジ色のブイの先は立入禁止区域です。",
+   "chunks": [
+    {
+     "text": "You can stay near the shore",
+     "startSec": 17.817,
+     "endSec": 18.877
+    },
+    {
+     "text": "if you want.",
+     "startSec": 18.877,
+     "endSec": 19.497
+    },
+    {
+     "text": "There's a no-go zone",
+     "startSec": 20.017,
+     "endSec": 21.037
+    },
+    {
+     "text": "past the orange buoys.",
+     "startSec": 21.037,
+     "endSec": 22.357
+    }
+   ],
+   "words": [
+    {
+     "text": "You",
+     "startSec": 17.817,
+     "endSec": 17.937
+    },
+    {
+     "text": "can",
+     "startSec": 17.937,
+     "endSec": 18.077
+    },
+    {
+     "text": "stay",
+     "startSec": 18.077,
+     "endSec": 18.317
+    },
+    {
+     "text": "near",
+     "startSec": 18.317,
+     "endSec": 18.477
+    },
+    {
+     "text": "the",
+     "startSec": 18.477,
+     "endSec": 18.617
+    },
+    {
+     "text": "shore",
+     "startSec": 18.617,
+     "endSec": 18.877
+    },
+    {
+     "text": "if",
+     "startSec": 18.877,
+     "endSec": 19.137
+    },
+    {
+     "text": "you",
+     "startSec": 19.137,
+     "endSec": 19.237
+    },
+    {
+     "text": "want.",
+     "startSec": 19.237,
+     "endSec": 19.497
+    },
+    {
+     "text": "There's",
+     "startSec": 20.017,
+     "endSec": 20.297
+    },
+    {
+     "text": "a",
+     "startSec": 20.297,
+     "endSec": 20.397
+    },
+    {
+     "text": "no-go",
+     "startSec": 20.397,
+     "endSec": 20.777
+    },
+    {
+     "text": "zone",
+     "startSec": 20.777,
+     "endSec": 21.037
+    },
+    {
+     "text": "past",
+     "startSec": 21.037,
+     "endSec": 21.317
+    },
+    {
+     "text": "the",
+     "startSec": 21.317,
+     "endSec": 21.617
+    },
+    {
+     "text": "orange",
+     "startSec": 21.617,
+     "endSec": 21.837
+    },
+    {
+     "text": "buoys.",
+     "startSec": 21.837,
+     "endSec": 22.357
+    }
+   ],
+   "linking": [
+    {
+     "span": "shore if",
+     "type": "linking",
+     "ipa": "/ʃɔːr‿ɪf/",
+     "noteJa": "shore の語尾の /r/ が次の if の母音とつながって、「ショー イフ」ではなく「ショーリフ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "startSec": 23.432,
+   "endSec": 27.575,
+   "text": "Got it. What should I do if the boat tips over? Should I bring my phone?",
+   "translationJa": "分かりました。ボートがひっくり返ったらどうすればいいですか? 携帯を持っていくべきですか?",
+   "chunks": [
+    {
+     "text": "Got it.",
+     "startSec": 23.432,
+     "endSec": 23.772
+    },
+    {
+     "text": "What should I do",
+     "startSec": 24.032,
+     "endSec": 24.612
+    },
+    {
+     "text": "if the boat tips over?",
+     "startSec": 24.612,
+     "endSec": 25.672
+    },
+    {
+     "text": "Should I bring my phone?",
+     "startSec": 26.172,
+     "endSec": 27.032
+    }
+   ],
+   "words": [
+    {
+     "text": "Got",
+     "startSec": 23.432,
+     "endSec": 23.632
+    },
+    {
+     "text": "it.",
+     "startSec": 23.632,
+     "endSec": 23.772
+    },
+    {
+     "text": "What",
+     "startSec": 24.032,
+     "endSec": 24.172
+    },
+    {
+     "text": "should",
+     "startSec": 24.172,
+     "endSec": 24.332
+    },
+    {
+     "text": "I",
+     "startSec": 24.332,
+     "endSec": 24.452
+    },
+    {
+     "text": "do",
+     "startSec": 24.452,
+     "endSec": 24.612
+    },
+    {
+     "text": "if",
+     "startSec": 24.612,
+     "endSec": 24.792
+    },
+    {
+     "text": "the",
+     "startSec": 24.792,
+     "endSec": 24.892
+    },
+    {
+     "text": "boat",
+     "startSec": 24.892,
+     "endSec": 25.072
+    },
+    {
+     "text": "tips",
+     "startSec": 25.072,
+     "endSec": 25.312
+    },
+    {
+     "text": "over?",
+     "startSec": 25.312,
+     "endSec": 25.672
+    },
+    {
+     "text": "Should",
+     "startSec": 26.172,
+     "endSec": 26.352
+    },
+    {
+     "text": "I",
+     "startSec": 26.352,
+     "endSec": 26.472
+    },
+    {
+     "text": "bring",
+     "startSec": 26.472,
+     "endSec": 26.612
+    },
+    {
+     "text": "my",
+     "startSec": 26.612,
+     "endSec": 26.772
+    },
+    {
+     "text": "phone?",
+     "startSec": 26.772,
+     "endSec": 27.032
+    }
+   ],
+   "linking": [
+    {
+     "span": "Got it.",
+     "type": "flapping",
+     "ipa": "/ˈɡɑː‿ɾɪt/",
+     "noteJa": "Got it の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、「ガット イット」ではなく「ガリット」のように聞こえます。"
+    },
+    {
+     "span": "do if",
+     "type": "intrusion",
+     "ipa": "/duː‿w‿ɪf/",
+     "noteJa": "do の母音 /uː/ の後ろに /w/ が挟まって if につながり、「ドゥー イフ」ではなく「ドゥウィフ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "startSec": 28.075,
+   "endSec": 33.935,
+   "text": "I'd leave it here if I were you. We have free lockers. You can dry off with a towel from the shop.",
+   "translationJa": "私ならここに置いておきますね。無料のロッカーがあります。お店のタオルで体を拭けますよ。",
+   "chunks": [
+    {
+     "text": "I'd leave it here",
+     "startSec": 28.075,
+     "endSec": 28.755
+    },
+    {
+     "text": "if I were you.",
+     "startSec": 28.755,
+     "endSec": 29.455
+    },
+    {
+     "text": "We have free lockers.",
+     "startSec": 29.895,
+     "endSec": 31.075
+    },
+    {
+     "text": "You can dry off with a towel from the shop.",
+     "startSec": 31.395,
+     "endSec": 33.355
+    }
+   ],
+   "words": [
+    {
+     "text": "I'd",
+     "startSec": 28.075,
+     "endSec": 28.275
+    },
+    {
+     "text": "leave",
+     "startSec": 28.275,
+     "endSec": 28.415
+    },
+    {
+     "text": "it",
+     "startSec": 28.415,
+     "endSec": 28.575
+    },
+    {
+     "text": "here",
+     "startSec": 28.575,
+     "endSec": 28.755
+    },
+    {
+     "text": "if",
+     "startSec": 28.755,
+     "endSec": 28.955
+    },
+    {
+     "text": "I",
+     "startSec": 28.955,
+     "endSec": 29.075
+    },
+    {
+     "text": "were",
+     "startSec": 29.075,
+     "endSec": 29.235
+    },
+    {
+     "text": "you.",
+     "startSec": 29.235,
+     "endSec": 29.455
+    },
+    {
+     "text": "We",
+     "startSec": 29.895,
+     "endSec": 30.075
+    },
+    {
+     "text": "have",
+     "startSec": 30.075,
+     "endSec": 30.275
+    },
+    {
+     "text": "free",
+     "startSec": 30.275,
+     "endSec": 30.475
+    },
+    {
+     "text": "lockers.",
+     "startSec": 30.475,
+     "endSec": 31.075
+    },
+    {
+     "text": "You",
+     "startSec": 31.395,
+     "endSec": 31.575
+    },
+    {
+     "text": "can",
+     "startSec": 31.575,
+     "endSec": 31.715
+    },
+    {
+     "text": "dry",
+     "startSec": 31.715,
+     "endSec": 31.955
+    },
+    {
+     "text": "off",
+     "startSec": 31.955,
+     "endSec": 32.215
+    },
+    {
+     "text": "with",
+     "startSec": 32.215,
+     "endSec": 32.375
+    },
+    {
+     "text": "a",
+     "startSec": 32.375,
+     "endSec": 32.455
+    },
+    {
+     "text": "towel",
+     "startSec": 32.455,
+     "endSec": 32.695
+    },
+    {
+     "text": "from",
+     "startSec": 32.695,
+     "endSec": 33.015
+    },
+    {
+     "text": "the",
+     "startSec": 33.015,
+     "endSec": 33.095
+    },
+    {
+     "text": "shop.",
+     "startSec": 33.095,
+     "endSec": 33.355
+    }
+   ],
+   "linking": [
+    {
+     "span": "here if",
+     "type": "linking",
+     "ipa": "/hɪr‿ɪf‿aɪ‿wɜːr/",
+     "noteJa": "here の語尾の /r/ が if につながり、「ヒア イフ」ではなく「ヒアリフ」のように聞こえます。"
+    },
+    {
+     "span": "dry off with",
+     "type": "intrusion",
+     "ipa": "/draɪ‿j‿ɔːf‿wɪθ/",
+     "noteJa": "dry の母音 /aɪ/ の後ろに /j/ が挟まって off につながり、「ドライ オフ」ではなく「ドライヨフ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "startSec": 34.435,
+   "endSec": 39.03,
+   "text": "That's a relief. How much is it for two hours, and do you take credit cards?",
+   "translationJa": "それは助かります。2 時間でいくらですか? クレジットカードは使えますか?",
+   "chunks": [
+    {
+     "text": "That's a relief.",
+     "startSec": 34.435,
+     "endSec": 35.075
+    },
+    {
+     "text": "How much is it",
+     "startSec": 35.075,
+     "endSec": 36.115
+    },
+    {
+     "text": "for two hours,",
+     "startSec": 36.115,
+     "endSec": 36.815
+    },
+    {
+     "text": "and do you take credit cards?",
+     "startSec": 36.815,
+     "endSec": 38.095
+    }
+   ],
+   "words": [
+    {
+     "text": "That's",
+     "startSec": 34.435,
+     "endSec": 34.675
+    },
+    {
+     "text": "a",
+     "startSec": 34.675,
+     "endSec": 34.735
+    },
+    {
+     "text": "relief.",
+     "startSec": 34.735,
+     "endSec": 35.075
+    },
+    {
+     "text": "How",
+     "startSec": 35.075,
+     "endSec": 35.655
+    },
+    {
+     "text": "much",
+     "startSec": 35.655,
+     "endSec": 35.795
+    },
+    {
+     "text": "is",
+     "startSec": 35.795,
+     "endSec": 36.015
+    },
+    {
+     "text": "it",
+     "startSec": 36.015,
+     "endSec": 36.115
+    },
+    {
+     "text": "for",
+     "startSec": 36.115,
+     "endSec": 36.255
+    },
+    {
+     "text": "two",
+     "startSec": 36.255,
+     "endSec": 36.455
+    },
+    {
+     "text": "hours,",
+     "startSec": 36.455,
+     "endSec": 36.815
+    },
+    {
+     "text": "and",
+     "startSec": 36.815,
+     "endSec": 37.175
+    },
+    {
+     "text": "do",
+     "startSec": 37.175,
+     "endSec": 37.275
+    },
+    {
+     "text": "you",
+     "startSec": 37.275,
+     "endSec": 37.335
+    },
+    {
+     "text": "take",
+     "startSec": 37.335,
+     "endSec": 37.515
+    },
+    {
+     "text": "credit",
+     "startSec": 37.515,
+     "endSec": 37.775
+    },
+    {
+     "text": "cards?",
+     "startSec": 37.775,
+     "endSec": 38.095
+    }
+   ],
+   "linking": [
+    {
+     "span": "two hours, and",
+     "type": "linking",
+     "ipa": "/tuː‿ˈaʊərz‿ən/",
+     "noteJa": "hours の語尾の /rz/ が弱った and (/ən/) につながって、「トゥー アワーズ アンド」ではなく「トゥーアワーザン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "startSec": 39.53,
+   "endSec": 46.496,
+   "text": "It's twenty dollars for two hours, and yes, we take cards. You can also rent a dry bag for five.",
+   "translationJa": "2 時間で 20 ドルです。カードも使えます。ドライバッグも 5 ドルで借りられますよ。",
+   "chunks": [
+    {
+     "text": "It's twenty dollars for two hours,",
+     "startSec": 39.53,
+     "endSec": 41.17
+    },
+    {
+     "text": "and yes, we take cards.",
+     "startSec": 41.51,
+     "endSec": 42.99
+    },
+    {
+     "text": "You can also rent a dry bag for five.",
+     "startSec": 43.95,
+     "endSec": 45.97
+    }
+   ],
+   "words": [
+    {
+     "text": "It's",
+     "startSec": 39.53,
+     "endSec": 39.75
+    },
+    {
+     "text": "twenty",
+     "startSec": 39.75,
+     "endSec": 39.907
+    },
+    {
+     "text": "dollars",
+     "startSec": 39.907,
+     "endSec": 40.09
+    },
+    {
+     "text": "for",
+     "startSec": 40.09,
+     "endSec": 40.59
+    },
+    {
+     "text": "two",
+     "startSec": 40.59,
+     "endSec": 40.81
+    },
+    {
+     "text": "hours,",
+     "startSec": 40.81,
+     "endSec": 41.17
+    },
+    {
+     "text": "and",
+     "startSec": 41.51,
+     "endSec": 41.63
+    },
+    {
+     "text": "yes,",
+     "startSec": 41.63,
+     "endSec": 41.87
+    },
+    {
+     "text": "we",
+     "startSec": 42.29,
+     "endSec": 42.41
+    },
+    {
+     "text": "take",
+     "startSec": 42.41,
+     "endSec": 42.63
+    },
+    {
+     "text": "cards.",
+     "startSec": 42.63,
+     "endSec": 42.99
+    },
+    {
+     "text": "You",
+     "startSec": 43.95,
+     "endSec": 44.09
+    },
+    {
+     "text": "can",
+     "startSec": 44.09,
+     "endSec": 44.25
+    },
+    {
+     "text": "also",
+     "startSec": 44.25,
+     "endSec": 44.49
+    },
+    {
+     "text": "rent",
+     "startSec": 44.49,
+     "endSec": 44.79
+    },
+    {
+     "text": "a",
+     "startSec": 44.79,
+     "endSec": 44.95
+    },
+    {
+     "text": "dry",
+     "startSec": 44.95,
+     "endSec": 45.13
+    },
+    {
+     "text": "bag",
+     "startSec": 45.13,
+     "endSec": 45.43
+    },
+    {
+     "text": "for",
+     "startSec": 45.43,
+     "endSec": 45.67
+    },
+    {
+     "text": "five.",
+     "startSec": 45.67,
+     "endSec": 45.97
+    }
+   ],
+   "linking": [
+    {
+     "span": "hours, and yes,",
+     "type": "linking",
+     "ipa": "/ˈaʊərz‿ən‿jɛs/",
+     "noteJa": "hours の語尾の /rz/ が弱った and (/ən/) を通って yes まで一息でつながり、「アワーズ アンド イエス」ではなく「アワーザンイエス」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "startSec": 46.996,
+   "endSec": 52.502,
+   "text": "I'll take the dry bag too. Now I know why you said it stays dry, even if you fall in.",
+   "translationJa": "ドライバッグも借ります。転んで水に落ちても中が濡れない理由が、今なら分かります。",
+   "chunks": [
+    {
+     "text": "I'll take the dry bag too.",
+     "startSec": 46.996,
+     "endSec": 48.236
+    },
+    {
+     "text": "Now I know why you said it stays dry,",
+     "startSec": 48.796,
+     "endSec": 50.436
+    },
+    {
+     "text": "even if you fall in.",
+     "startSec": 50.836,
+     "endSec": 51.696
+    }
+   ],
+   "words": [
+    {
+     "text": "I'll",
+     "startSec": 46.996,
+     "endSec": 47.116
+    },
+    {
+     "text": "take",
+     "startSec": 47.116,
+     "endSec": 47.276
+    },
+    {
+     "text": "the",
+     "startSec": 47.276,
+     "endSec": 47.436
+    },
+    {
+     "text": "dry",
+     "startSec": 47.436,
+     "endSec": 47.656
+    },
+    {
+     "text": "bag",
+     "startSec": 47.656,
+     "endSec": 47.876
+    },
+    {
+     "text": "too.",
+     "startSec": 47.876,
+     "endSec": 48.236
+    },
+    {
+     "text": "Now",
+     "startSec": 48.796,
+     "endSec": 48.936
+    },
+    {
+     "text": "I",
+     "startSec": 48.936,
+     "endSec": 49.076
+    },
+    {
+     "text": "know",
+     "startSec": 49.076,
+     "endSec": 49.216
+    },
+    {
+     "text": "why",
+     "startSec": 49.216,
+     "endSec": 49.396
+    },
+    {
+     "text": "you",
+     "startSec": 49.396,
+     "endSec": 49.496
+    },
+    {
+     "text": "said",
+     "startSec": 49.496,
+     "endSec": 49.716
+    },
+    {
+     "text": "it",
+     "startSec": 49.716,
+     "endSec": 49.856
+    },
+    {
+     "text": "stays",
+     "startSec": 49.856,
+     "endSec": 50.096
+    },
+    {
+     "text": "dry,",
+     "startSec": 50.096,
+     "endSec": 50.436
+    },
+    {
+     "text": "even",
+     "startSec": 50.836,
+     "endSec": 50.996
+    },
+    {
+     "text": "if",
+     "startSec": 50.996,
+     "endSec": 51.136
+    },
+    {
+     "text": "you",
+     "startSec": 51.136,
+     "endSec": 51.236
+    },
+    {
+     "text": "fall",
+     "startSec": 51.236,
+     "endSec": 51.416
+    },
+    {
+     "text": "in.",
+     "startSec": 51.416,
+     "endSec": 51.696
+    }
+   ],
+   "linking": [
+    {
+     "span": "Now I",
+     "type": "intrusion",
+     "ipa": "/naʊ‿w‿aɪ/",
+     "noteJa": "Now の母音 /aʊ/ の後ろに /w/ が挟まって I につながり、「ナウ アイ」ではなく「ナウワイ」のように聞こえます。"
+    },
+    {
+     "span": "said it",
+     "type": "flapping",
+     "ipa": "/sɛ‿ɾɪt/",
+     "noteJa": "said の語尾の /d/ が次の it の母音に挟まれて弾音 /ɾ/ に変わり、「セッド イット」ではなく「セリット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "startSec": 53.002,
+   "endSec": 59.892,
+   "text": "You'll be fine. Just go slow at first and wear the vest the whole time. The lake is shallow near the dock.",
+   "translationJa": "大丈夫ですよ。最初はゆっくり進んで、ずっとライフジャケットを着てください。桟橋の近くは湖が浅いです。",
+   "chunks": [
+    {
+     "text": "You'll be fine.",
+     "startSec": 53.002,
+     "endSec": 53.662
+    },
+    {
+     "text": "Just go slow at first",
+     "startSec": 54.022,
+     "endSec": 55.262
+    },
+    {
+     "text": "and wear the vest the whole time.",
+     "startSec": 55.262,
+     "endSec": 56.922
+    },
+    {
+     "text": "The lake is shallow near the dock.",
+     "startSec": 57.742,
+     "endSec": 59.302
+    }
+   ],
+   "words": [
+    {
+     "text": "You'll",
+     "startSec": 53.002,
+     "endSec": 53.202
+    },
+    {
+     "text": "be",
+     "startSec": 53.202,
+     "endSec": 53.342
+    },
+    {
+     "text": "fine.",
+     "startSec": 53.342,
+     "endSec": 53.662
+    },
+    {
+     "text": "Just",
+     "startSec": 54.022,
+     "endSec": 54.282
+    },
+    {
+     "text": "go",
+     "startSec": 54.282,
+     "endSec": 54.542
+    },
+    {
+     "text": "slow",
+     "startSec": 54.542,
+     "endSec": 54.782
+    },
+    {
+     "text": "at",
+     "startSec": 54.782,
+     "endSec": 55.022
+    },
+    {
+     "text": "first",
+     "startSec": 55.022,
+     "endSec": 55.262
+    },
+    {
+     "text": "and",
+     "startSec": 55.262,
+     "endSec": 55.602
+    },
+    {
+     "text": "wear",
+     "startSec": 55.602,
+     "endSec": 55.742
+    },
+    {
+     "text": "the",
+     "startSec": 55.742,
+     "endSec": 55.882
+    },
+    {
+     "text": "vest",
+     "startSec": 55.882,
+     "endSec": 56.042
+    },
+    {
+     "text": "the",
+     "startSec": 56.042,
+     "endSec": 56.342
+    },
+    {
+     "text": "whole",
+     "startSec": 56.342,
+     "endSec": 56.482
+    },
+    {
+     "text": "time.",
+     "startSec": 56.482,
+     "endSec": 56.922
+    },
+    {
+     "text": "The",
+     "startSec": 57.742,
+     "endSec": 57.822
+    },
+    {
+     "text": "lake",
+     "startSec": 57.822,
+     "endSec": 58.042
+    },
+    {
+     "text": "is",
+     "startSec": 58.042,
+     "endSec": 58.242
+    },
+    {
+     "text": "shallow",
+     "startSec": 58.242,
+     "endSec": 58.542
+    },
+    {
+     "text": "near",
+     "startSec": 58.542,
+     "endSec": 58.922
+    },
+    {
+     "text": "the",
+     "startSec": 58.922,
+     "endSec": 59.062
+    },
+    {
+     "text": "dock.",
+     "startSec": 59.062,
+     "endSec": 59.302
+    }
+   ],
+   "linking": [
+    {
+     "span": "slow at",
+     "type": "intrusion",
+     "ipa": "/sloʊ‿w‿æt/",
+     "noteJa": "slow の母音 /oʊ/ の後ろに /w/ が挟まって at につながり、「スロー アット」ではなく「スロウワット」のように聞こえます。"
+    },
+    {
+     "span": "vest the",
+     "type": "elision",
+     "ipa": "/ves‿ðə/",
+     "noteJa": "vest の語尾の /t/ が次の the の /ð/ の前で抜けて、「ベスト ザ」ではなく「ベスザ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "male",
+   "startSec": 60.392,
+   "endSec": 65.107,
+   "text": "Sounds good. I'll go out for an hour and see how it goes. Thanks for the tips.",
+   "translationJa": "分かりました。1 時間ほど出て、様子を見てきます。アドバイスありがとうございます。",
+   "chunks": [
+    {
+     "text": "Sounds good.",
+     "startSec": 60.392,
+     "endSec": 61.032
+    },
+    {
+     "text": "I'll go out",
+     "startSec": 61.312,
+     "endSec": 61.792
+    },
+    {
+     "text": "for an hour",
+     "startSec": 61.792,
+     "endSec": 62.332
+    },
+    {
+     "text": "and see how it goes.",
+     "startSec": 62.332,
+     "endSec": 63.372
+    },
+    {
+     "text": "Thanks for the tips.",
+     "startSec": 63.892,
+     "endSec": 64.572
+    }
+   ],
+   "words": [
+    {
+     "text": "Sounds",
+     "startSec": 60.392,
+     "endSec": 60.632
+    },
+    {
+     "text": "good.",
+     "startSec": 60.632,
+     "endSec": 61.032
+    },
+    {
+     "text": "I'll",
+     "startSec": 61.312,
+     "endSec": 61.512
+    },
+    {
+     "text": "go",
+     "startSec": 61.512,
+     "endSec": 61.632
+    },
+    {
+     "text": "out",
+     "startSec": 61.632,
+     "endSec": 61.792
+    },
+    {
+     "text": "for",
+     "startSec": 61.792,
+     "endSec": 61.952
+    },
+    {
+     "text": "an",
+     "startSec": 61.952,
+     "endSec": 62.072
+    },
+    {
+     "text": "hour",
+     "startSec": 62.072,
+     "endSec": 62.332
+    },
+    {
+     "text": "and",
+     "startSec": 62.332,
+     "endSec": 62.552
+    },
+    {
+     "text": "see",
+     "startSec": 62.552,
+     "endSec": 62.732
+    },
+    {
+     "text": "how",
+     "startSec": 62.732,
+     "endSec": 62.912
+    },
+    {
+     "text": "it",
+     "startSec": 62.912,
+     "endSec": 62.992
+    },
+    {
+     "text": "goes.",
+     "startSec": 62.992,
+     "endSec": 63.372
+    },
+    {
+     "text": "Thanks",
+     "startSec": 63.892,
+     "endSec": 64.052
+    },
+    {
+     "text": "for",
+     "startSec": 64.052,
+     "endSec": 64.252
+    },
+    {
+     "text": "the",
+     "startSec": 64.252,
+     "endSec": 64.372
+    },
+    {
+     "text": "tips.",
+     "startSec": 64.372,
+     "endSec": 64.572
+    }
+   ],
+   "linking": [
+    {
+     "span": "hour and",
+     "type": "linking",
+     "ipa": "/ˈaʊər‿ən/",
+     "noteJa": "hour の語尾の /r/ が弱った and (/ən/) につながり、「アワー アンド」ではなく「アワランド」のように聞こえます。"
+    },
+    {
+     "span": "see how it",
+     "type": "intrusion",
+     "ipa": "/siː‿haʊ‿w‿ɪt/",
+     "noteJa": "how の語尾の /aʊ/ に /w/ が挟まって it につながり、「ハウ イット」ではなく「ハウウィット」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

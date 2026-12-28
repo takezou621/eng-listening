@@ -1,0 +1,1780 @@
+{
+ "id": "fixing-a-flat-tire",
+ "title": "Fixing a Flat Tire",
+ "titleJa": "初めて自転車のパンクを直す",
+ "type": "monologue",
+ "level": "intermediate",
+ "category": "flat-tire",
+ "audio": "audio.m4a",
+ "durationSec": 79.399,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-27T23:58:39Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 7.328,
+   "text": "Last Tuesday, I was riding to work when my bike suddenly felt heavy. I looked down and saw a flat tire.",
+   "translationJa": "先週の火曜日、仕事に向かって自転車に乗っていたら、急に重く感じました。下を見ると、パンクしていました。",
+   "chunks": [
+    {
+     "text": "Last Tuesday, I was riding to work",
+     "startSec": 0.0,
+     "endSec": 2.06
+    },
+    {
+     "text": "when my bike suddenly felt heavy.",
+     "startSec": 2.06,
+     "endSec": 3.92
+    },
+    {
+     "text": "I looked down and saw a flat tire.",
+     "startSec": 4.74,
+     "endSec": 6.74
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.2
+    },
+    {
+     "text": "Tuesday,",
+     "startSec": 0.2,
+     "endSec": 0.8
+    },
+    {
+     "text": "I",
+     "startSec": 1.02,
+     "endSec": 1.14
+    },
+    {
+     "text": "was",
+     "startSec": 1.14,
+     "endSec": 1.26
+    },
+    {
+     "text": "riding",
+     "startSec": 1.26,
+     "endSec": 1.56
+    },
+    {
+     "text": "to",
+     "startSec": 1.56,
+     "endSec": 1.8
+    },
+    {
+     "text": "work",
+     "startSec": 1.8,
+     "endSec": 2.06
+    },
+    {
+     "text": "when",
+     "startSec": 2.06,
+     "endSec": 2.34
+    },
+    {
+     "text": "my",
+     "startSec": 2.34,
+     "endSec": 2.5
+    },
+    {
+     "text": "bike",
+     "startSec": 2.5,
+     "endSec": 2.7
+    },
+    {
+     "text": "suddenly",
+     "startSec": 2.7,
+     "endSec": 3.16
+    },
+    {
+     "text": "felt",
+     "startSec": 3.16,
+     "endSec": 3.5
+    },
+    {
+     "text": "heavy.",
+     "startSec": 3.5,
+     "endSec": 3.92
+    },
+    {
+     "text": "I",
+     "startSec": 4.74,
+     "endSec": 4.86
+    },
+    {
+     "text": "looked",
+     "startSec": 4.86,
+     "endSec": 5.08
+    },
+    {
+     "text": "down",
+     "startSec": 5.08,
+     "endSec": 5.44
+    },
+    {
+     "text": "and",
+     "startSec": 5.44,
+     "endSec": 5.7
+    },
+    {
+     "text": "saw",
+     "startSec": 5.7,
+     "endSec": 5.94
+    },
+    {
+     "text": "a",
+     "startSec": 5.94,
+     "endSec": 6.12
+    },
+    {
+     "text": "flat",
+     "startSec": 6.12,
+     "endSec": 6.32
+    },
+    {
+     "text": "tire.",
+     "startSec": 6.32,
+     "endSec": 6.74
+    }
+   ],
+   "linking": [
+    {
+     "span": "riding to work",
+     "type": "weak-form",
+     "ipa": "/ˈraɪdɪŋ‿tə‿wɜːrk/",
+     "noteJa": "to は /tuː/ ではなく /tə/ に弱り、「ライディング トゥ ワーク」ではなく「ライディングタワーク」のように聞こえます。"
+    },
+    {
+     "span": "looked down and saw a flat tire.",
+     "type": "weak-form",
+     "ipa": "/lʊkt‿daʊn‿ən‿sɔ‿ə‿flæt‿ˈtaɪər/",
+     "noteJa": "and は /ən/、a は /ə/ に弱り、「ルックト ダウン アンド ソー ア フラット タイヤ」ではなく「ルックトダウナンソーラフラットタイヤ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 7.828,
+   "endSec": 12.944,
+   "text": "I had never fixed a tire before, but I'd watched a video about it the week before.",
+   "translationJa": "それまでにタイヤを直したことはありませんでしたが、前の週にやり方の動画を見ていたのです。",
+   "chunks": [
+    {
+     "text": "I had never fixed a tire before,",
+     "startSec": 7.828,
+     "endSec": 9.568
+    },
+    {
+     "text": "but I'd watched a video about it",
+     "startSec": 9.928,
+     "endSec": 11.328
+    },
+    {
+     "text": "the week before.",
+     "startSec": 11.328,
+     "endSec": 12.028
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 7.828,
+     "endSec": 7.908
+    },
+    {
+     "text": "had",
+     "startSec": 7.908,
+     "endSec": 8.088
+    },
+    {
+     "text": "never",
+     "startSec": 8.088,
+     "endSec": 8.348
+    },
+    {
+     "text": "fixed",
+     "startSec": 8.348,
+     "endSec": 8.748
+    },
+    {
+     "text": "a",
+     "startSec": 8.748,
+     "endSec": 8.908
+    },
+    {
+     "text": "tire",
+     "startSec": 8.908,
+     "endSec": 9.168
+    },
+    {
+     "text": "before,",
+     "startSec": 9.168,
+     "endSec": 9.568
+    },
+    {
+     "text": "but",
+     "startSec": 9.928,
+     "endSec": 10.028
+    },
+    {
+     "text": "I'd",
+     "startSec": 10.028,
+     "endSec": 10.208
+    },
+    {
+     "text": "watched",
+     "startSec": 10.208,
+     "endSec": 10.388
+    },
+    {
+     "text": "a",
+     "startSec": 10.388,
+     "endSec": 10.608
+    },
+    {
+     "text": "video",
+     "startSec": 10.608,
+     "endSec": 10.848
+    },
+    {
+     "text": "about",
+     "startSec": 10.848,
+     "endSec": 11.188
+    },
+    {
+     "text": "it",
+     "startSec": 11.188,
+     "endSec": 11.328
+    },
+    {
+     "text": "the",
+     "startSec": 11.328,
+     "endSec": 11.448
+    },
+    {
+     "text": "week",
+     "startSec": 11.448,
+     "endSec": 11.628
+    },
+    {
+     "text": "before.",
+     "startSec": 11.628,
+     "endSec": 12.028
+    }
+   ],
+   "linking": [
+    {
+     "span": "a video about it",
+     "type": "weak-form",
+     "ipa": "/ə‿ˈvɪdioʊ‿əˈbaʊt‿ɪt/",
+     "noteJa": "a は /ə/ に弱り、about の最初の音節も /ə/ にしか聞こえないため、「ア ビデオ アバウト イット」ではなく「アヴィディオウアバウティット」のように聞こえます。"
+    },
+    {
+     "span": "watched a",
+     "type": "weak-form",
+     "ipa": "/wɑːtʃt‿ə/",
+     "noteJa": "a は /eɪ/ ではなく /ə/ に弱り、「ウォッチト ア」ではなく「ウォッチタ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 13.444,
+   "endSec": 19.328,
+   "text": "First, I turned the bike over and took the wheel off. That was easier than I had expected.",
+   "translationJa": "まず自転車をひっくり返して、車輪を外しました。それは思ったより簡単でした。",
+   "chunks": [
+    {
+     "text": "First, I turned the bike over",
+     "startSec": 13.444,
+     "endSec": 15.104
+    },
+    {
+     "text": "and took the wheel off.",
+     "startSec": 15.104,
+     "endSec": 16.144
+    },
+    {
+     "text": "That was easier than I had expected.",
+     "startSec": 16.864,
+     "endSec": 18.704
+    }
+   ],
+   "words": [
+    {
+     "text": "First,",
+     "startSec": 13.444,
+     "endSec": 13.824
+    },
+    {
+     "text": "I",
+     "startSec": 14.044,
+     "endSec": 14.144
+    },
+    {
+     "text": "turned",
+     "startSec": 14.144,
+     "endSec": 14.384
+    },
+    {
+     "text": "the",
+     "startSec": 14.384,
+     "endSec": 14.564
+    },
+    {
+     "text": "bike",
+     "startSec": 14.564,
+     "endSec": 14.744
+    },
+    {
+     "text": "over",
+     "startSec": 14.744,
+     "endSec": 15.104
+    },
+    {
+     "text": "and",
+     "startSec": 15.104,
+     "endSec": 15.344
+    },
+    {
+     "text": "took",
+     "startSec": 15.344,
+     "endSec": 15.504
+    },
+    {
+     "text": "the",
+     "startSec": 15.504,
+     "endSec": 15.684
+    },
+    {
+     "text": "wheel",
+     "startSec": 15.684,
+     "endSec": 15.824
+    },
+    {
+     "text": "off.",
+     "startSec": 15.824,
+     "endSec": 16.144
+    },
+    {
+     "text": "That",
+     "startSec": 16.864,
+     "endSec": 17.184
+    },
+    {
+     "text": "was",
+     "startSec": 17.184,
+     "endSec": 17.364
+    },
+    {
+     "text": "easier",
+     "startSec": 17.364,
+     "endSec": 17.664
+    },
+    {
+     "text": "than",
+     "startSec": 17.664,
+     "endSec": 18.004
+    },
+    {
+     "text": "I",
+     "startSec": 18.004,
+     "endSec": 18.124
+    },
+    {
+     "text": "had",
+     "startSec": 18.124,
+     "endSec": 18.284
+    },
+    {
+     "text": "expected.",
+     "startSec": 18.284,
+     "endSec": 18.704
+    }
+   ],
+   "linking": [
+    {
+     "span": "bike over and took",
+     "type": "weak-form",
+     "ipa": "/baɪk‿ˈoʊvər‿ən‿tʊk/",
+     "noteJa": "and は /ænd/ ではなく /ən/ に弱り、「バイク オーバー アンド トゥック」ではなく「バイクオーバーアントゥック」のように聞こえます。"
+    },
+    {
+     "span": "That was easier",
+     "type": "weak-form",
+     "ipa": "/ðæt‿wəz‿ˈiːziər/",
+     "noteJa": "was は /wɑːz/ ではなく /wəz/ に弱り、「ザット ワズ イージアー」ではなく「ザットワズイージアー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 19.828,
+   "endSec": 26.585,
+   "text": "Then I pushed the tire off the rim with a spoon from my kitchen. It took a while, and my hands got dirty.",
+   "translationJa": "次に、台所のスプーンでタイヤをリムから外しました。時間がかかり、手が汚れました。",
+   "chunks": [
+    {
+     "text": "Then I pushed the tire off the rim",
+     "startSec": 19.828,
+     "endSec": 21.608
+    },
+    {
+     "text": "with a spoon from my kitchen.",
+     "startSec": 21.608,
+     "endSec": 22.968
+    },
+    {
+     "text": "It took a while, and my hands got dirty.",
+     "startSec": 23.848,
+     "endSec": 26.048
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 19.828,
+     "endSec": 19.988
+    },
+    {
+     "text": "I",
+     "startSec": 19.988,
+     "endSec": 20.168
+    },
+    {
+     "text": "pushed",
+     "startSec": 20.168,
+     "endSec": 20.408
+    },
+    {
+     "text": "the",
+     "startSec": 20.408,
+     "endSec": 20.648
+    },
+    {
+     "text": "tire",
+     "startSec": 20.648,
+     "endSec": 20.948
+    },
+    {
+     "text": "off",
+     "startSec": 20.948,
+     "endSec": 21.208
+    },
+    {
+     "text": "the",
+     "startSec": 21.208,
+     "endSec": 21.368
+    },
+    {
+     "text": "rim",
+     "startSec": 21.368,
+     "endSec": 21.608
+    },
+    {
+     "text": "with",
+     "startSec": 21.608,
+     "endSec": 21.828
+    },
+    {
+     "text": "a",
+     "startSec": 21.828,
+     "endSec": 21.928
+    },
+    {
+     "text": "spoon",
+     "startSec": 21.928,
+     "endSec": 22.208
+    },
+    {
+     "text": "from",
+     "startSec": 22.208,
+     "endSec": 22.448
+    },
+    {
+     "text": "my",
+     "startSec": 22.448,
+     "endSec": 22.668
+    },
+    {
+     "text": "kitchen.",
+     "startSec": 22.668,
+     "endSec": 22.968
+    },
+    {
+     "text": "It",
+     "startSec": 23.848,
+     "endSec": 23.928
+    },
+    {
+     "text": "took",
+     "startSec": 23.928,
+     "endSec": 24.128
+    },
+    {
+     "text": "a",
+     "startSec": 24.128,
+     "endSec": 24.288
+    },
+    {
+     "text": "while,",
+     "startSec": 24.288,
+     "endSec": 24.608
+    },
+    {
+     "text": "and",
+     "startSec": 24.868,
+     "endSec": 24.948
+    },
+    {
+     "text": "my",
+     "startSec": 24.948,
+     "endSec": 25.108
+    },
+    {
+     "text": "hands",
+     "startSec": 25.108,
+     "endSec": 25.428
+    },
+    {
+     "text": "got",
+     "startSec": 25.428,
+     "endSec": 25.688
+    },
+    {
+     "text": "dirty.",
+     "startSec": 25.688,
+     "endSec": 26.048
+    }
+   ],
+   "linking": [
+    {
+     "span": "with a spoon from my kitchen.",
+     "type": "weak-form",
+     "ipa": "/wɪð‿ə‿spuːn‿frəm‿maɪ‿ˈkɪtʃɪn/",
+     "noteJa": "a は /ə/、from は /frɑːm/ ではなく /frəm/ に弱り、「ウィズ ア スプーン フロム マイ キッチン」ではなく「ウィザスプーンフラムマイキッチン」のように聞こえます。"
+    },
+    {
+     "span": "took a while, and my",
+     "type": "weak-form",
+     "ipa": "/tʊk‿ə‿ˈwaɪl‿ən‿maɪ/",
+     "noteJa": "a は /ə/、and は /ən/ に弱り、「トゥーク ア ワイル アンド マイ」ではなく「トゥクァワイルアンマイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 27.085,
+   "endSec": 33.941,
+   "text": "Inside, I found a small piece of glass. It was stuck in the rubber, and air was leaking out around it.",
+   "translationJa": "中を見ると、小さなガラスのかけらが見つかりました。ゴムに刺さって、その周りから空気が漏れていたのです。",
+   "chunks": [
+    {
+     "text": "Inside, I found a small piece of glass.",
+     "startSec": 27.085,
+     "endSec": 29.385
+    },
+    {
+     "text": "It was stuck in the rubber,",
+     "startSec": 30.045,
+     "endSec": 31.185
+    },
+    {
+     "text": "and air was leaking out around it.",
+     "startSec": 31.185,
+     "endSec": 33.165
+    }
+   ],
+   "words": [
+    {
+     "text": "Inside,",
+     "startSec": 27.085,
+     "endSec": 27.525
+    },
+    {
+     "text": "I",
+     "startSec": 27.845,
+     "endSec": 27.925
+    },
+    {
+     "text": "found",
+     "startSec": 27.925,
+     "endSec": 28.165
+    },
+    {
+     "text": "a",
+     "startSec": 28.165,
+     "endSec": 28.325
+    },
+    {
+     "text": "small",
+     "startSec": 28.325,
+     "endSec": 28.585
+    },
+    {
+     "text": "piece",
+     "startSec": 28.585,
+     "endSec": 28.905
+    },
+    {
+     "text": "of",
+     "startSec": 28.905,
+     "endSec": 29.085
+    },
+    {
+     "text": "glass.",
+     "startSec": 29.085,
+     "endSec": 29.385
+    },
+    {
+     "text": "It",
+     "startSec": 30.045,
+     "endSec": 30.145
+    },
+    {
+     "text": "was",
+     "startSec": 30.145,
+     "endSec": 30.305
+    },
+    {
+     "text": "stuck",
+     "startSec": 30.305,
+     "endSec": 30.605
+    },
+    {
+     "text": "in",
+     "startSec": 30.605,
+     "endSec": 30.805
+    },
+    {
+     "text": "the",
+     "startSec": 30.805,
+     "endSec": 30.905
+    },
+    {
+     "text": "rubber,",
+     "startSec": 30.905,
+     "endSec": 31.185
+    },
+    {
+     "text": "and",
+     "startSec": 31.185,
+     "endSec": 31.645
+    },
+    {
+     "text": "air",
+     "startSec": 31.645,
+     "endSec": 31.845
+    },
+    {
+     "text": "was",
+     "startSec": 31.845,
+     "endSec": 32.065
+    },
+    {
+     "text": "leaking",
+     "startSec": 32.065,
+     "endSec": 32.325
+    },
+    {
+     "text": "out",
+     "startSec": 32.325,
+     "endSec": 32.645
+    },
+    {
+     "text": "around",
+     "startSec": 32.645,
+     "endSec": 32.925
+    },
+    {
+     "text": "it.",
+     "startSec": 32.925,
+     "endSec": 33.165
+    }
+   ],
+   "linking": [
+    {
+     "span": "a small piece of glass.",
+     "type": "weak-form",
+     "ipa": "/ə‿smɔːl‿piːs‿əv‿ɡlæs/",
+     "noteJa": "a は /ə/、of は /ɑːv/ ではなく /əv/ に弱り、「ア スモール ピース オブ グラス」ではなく「アスモールピーサヴグラス」のように聞こえます。"
+    },
+    {
+     "span": "and air",
+     "type": "intrusion",
+     "ipa": "/ən‿j‿er/",
+     "noteJa": "弱った and (/ən/) の母音の後ろに /j/ が挟まって air につながり、「アンド エア」ではなく「アンヤー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 34.441,
+   "endSec": 39.497,
+   "text": "I pulled it out with a pair of tweezers and checked the rest of the tire for more cuts.",
+   "translationJa": "ピンセットでそれを抜き、他の傷がないかタイヤの残りの部分も調べました。",
+   "chunks": [
+    {
+     "text": "I pulled it out with a pair of tweezers",
+     "startSec": 34.441,
+     "endSec": 36.361
+    },
+    {
+     "text": "and checked the rest of the tire",
+     "startSec": 36.361,
+     "endSec": 37.701
+    },
+    {
+     "text": "for more cuts.",
+     "startSec": 37.701,
+     "endSec": 38.501
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 34.441,
+     "endSec": 34.541
+    },
+    {
+     "text": "pulled",
+     "startSec": 34.541,
+     "endSec": 34.781
+    },
+    {
+     "text": "it",
+     "startSec": 34.781,
+     "endSec": 34.981
+    },
+    {
+     "text": "out",
+     "startSec": 34.981,
+     "endSec": 35.181
+    },
+    {
+     "text": "with",
+     "startSec": 35.181,
+     "endSec": 35.401
+    },
+    {
+     "text": "a",
+     "startSec": 35.401,
+     "endSec": 35.501
+    },
+    {
+     "text": "pair",
+     "startSec": 35.501,
+     "endSec": 35.741
+    },
+    {
+     "text": "of",
+     "startSec": 35.741,
+     "endSec": 35.901
+    },
+    {
+     "text": "tweezers",
+     "startSec": 35.901,
+     "endSec": 36.361
+    },
+    {
+     "text": "and",
+     "startSec": 36.361,
+     "endSec": 36.581
+    },
+    {
+     "text": "checked",
+     "startSec": 36.581,
+     "endSec": 36.781
+    },
+    {
+     "text": "the",
+     "startSec": 36.781,
+     "endSec": 37.001
+    },
+    {
+     "text": "rest",
+     "startSec": 37.001,
+     "endSec": 37.181
+    },
+    {
+     "text": "of",
+     "startSec": 37.181,
+     "endSec": 37.381
+    },
+    {
+     "text": "the",
+     "startSec": 37.381,
+     "endSec": 37.461
+    },
+    {
+     "text": "tire",
+     "startSec": 37.461,
+     "endSec": 37.701
+    },
+    {
+     "text": "for",
+     "startSec": 37.701,
+     "endSec": 38.041
+    },
+    {
+     "text": "more",
+     "startSec": 38.041,
+     "endSec": 38.221
+    },
+    {
+     "text": "cuts.",
+     "startSec": 38.221,
+     "endSec": 38.501
+    }
+   ],
+   "linking": [
+    {
+     "span": "with a pair of tweezers",
+     "type": "weak-form",
+     "ipa": "/wɪð‿ə‿peər‿əv‿ˈtwiːzərz/",
+     "noteJa": "a は /ə/、of は /əv/ に弱り、「ウィズ ア ペア オブ トゥイーザーズ」ではなく「ウィザペアラヴトゥイーザーズ」のように聞こえます。"
+    },
+    {
+     "span": "the rest of the tire",
+     "type": "weak-form",
+     "ipa": "/ðə‿rest‿əv‿ðə‿ˈtaɪər/",
+     "noteJa": "of は /əv/、the は /ðə/ に弱り、「ザ レスト オブ ザ タイヤ」ではなく「ザレスタヴザタイヤ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 39.997,
+   "endSec": 44.84,
+   "text": "The patch kit said to put a drop of glue on the tube and wait for it to dry.",
+   "translationJa": "パッチキットの説明には、チューブにのりを 1 滴落として、乾くのを待つと書いてありました。",
+   "chunks": [
+    {
+     "text": "The patch kit said",
+     "startSec": 39.997,
+     "endSec": 40.977
+    },
+    {
+     "text": "to put a drop of glue on the tube",
+     "startSec": 40.977,
+     "endSec": 42.677
+    },
+    {
+     "text": "and wait for it to dry.",
+     "startSec": 42.677,
+     "endSec": 43.957
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 39.997,
+     "endSec": 40.077
+    },
+    {
+     "text": "patch",
+     "startSec": 40.077,
+     "endSec": 40.317
+    },
+    {
+     "text": "kit",
+     "startSec": 40.317,
+     "endSec": 40.637
+    },
+    {
+     "text": "said",
+     "startSec": 40.637,
+     "endSec": 40.977
+    },
+    {
+     "text": "to",
+     "startSec": 40.977,
+     "endSec": 41.157
+    },
+    {
+     "text": "put",
+     "startSec": 41.157,
+     "endSec": 41.337
+    },
+    {
+     "text": "a",
+     "startSec": 41.337,
+     "endSec": 41.417
+    },
+    {
+     "text": "drop",
+     "startSec": 41.417,
+     "endSec": 41.657
+    },
+    {
+     "text": "of",
+     "startSec": 41.657,
+     "endSec": 41.837
+    },
+    {
+     "text": "glue",
+     "startSec": 41.837,
+     "endSec": 42.037
+    },
+    {
+     "text": "on",
+     "startSec": 42.037,
+     "endSec": 42.297
+    },
+    {
+     "text": "the",
+     "startSec": 42.297,
+     "endSec": 42.417
+    },
+    {
+     "text": "tube",
+     "startSec": 42.417,
+     "endSec": 42.677
+    },
+    {
+     "text": "and",
+     "startSec": 42.677,
+     "endSec": 42.997
+    },
+    {
+     "text": "wait",
+     "startSec": 42.997,
+     "endSec": 43.217
+    },
+    {
+     "text": "for",
+     "startSec": 43.217,
+     "endSec": 43.457
+    },
+    {
+     "text": "it",
+     "startSec": 43.457,
+     "endSec": 43.597
+    },
+    {
+     "text": "to",
+     "startSec": 43.597,
+     "endSec": 43.717
+    },
+    {
+     "text": "dry.",
+     "startSec": 43.717,
+     "endSec": 43.957
+    }
+   ],
+   "linking": [
+    {
+     "span": "a drop of glue",
+     "type": "weak-form",
+     "ipa": "/ə‿drɑːp‿əv‿ɡluː/",
+     "noteJa": "a は /ə/、of は /əv/ に弱り、「ア ドロップ オブ グルー」ではなく「アドロッパヴグルー」のように聞こえます。"
+    },
+    {
+     "span": "for it to dry.",
+     "type": "weak-form",
+     "ipa": "/fər‿ɪt‿tə‿draɪ/",
+     "noteJa": "for は /fər/、to は /tə/ に弱り、「フォー イット トゥ ドライ」ではなく「ファリッタドライ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 45.34,
+   "endSec": 50.25,
+   "text": "I did exactly that, but I was so nervous that I checked it every thirty seconds.",
+   "translationJa": "そのとおりにしましたが、とても緊張して 30 秒ごとに確認していました。",
+   "chunks": [
+    {
+     "text": "I did exactly that,",
+     "startSec": 45.34,
+     "endSec": 46.46
+    },
+    {
+     "text": "but I was so nervous",
+     "startSec": 46.64,
+     "endSec": 47.58
+    },
+    {
+     "text": "that I checked it every thirty seconds.",
+     "startSec": 47.58,
+     "endSec": 49.3
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 45.34,
+     "endSec": 45.42
+    },
+    {
+     "text": "did",
+     "startSec": 45.42,
+     "endSec": 45.58
+    },
+    {
+     "text": "exactly",
+     "startSec": 45.58,
+     "endSec": 45.86
+    },
+    {
+     "text": "that,",
+     "startSec": 45.86,
+     "endSec": 46.46
+    },
+    {
+     "text": "but",
+     "startSec": 46.64,
+     "endSec": 46.74
+    },
+    {
+     "text": "I",
+     "startSec": 46.74,
+     "endSec": 46.88
+    },
+    {
+     "text": "was",
+     "startSec": 46.88,
+     "endSec": 47.0
+    },
+    {
+     "text": "so",
+     "startSec": 47.0,
+     "endSec": 47.2
+    },
+    {
+     "text": "nervous",
+     "startSec": 47.2,
+     "endSec": 47.58
+    },
+    {
+     "text": "that",
+     "startSec": 47.58,
+     "endSec": 47.84
+    },
+    {
+     "text": "I",
+     "startSec": 47.84,
+     "endSec": 47.94
+    },
+    {
+     "text": "checked",
+     "startSec": 47.94,
+     "endSec": 48.18
+    },
+    {
+     "text": "it",
+     "startSec": 48.18,
+     "endSec": 48.4
+    },
+    {
+     "text": "every",
+     "startSec": 48.4,
+     "endSec": 48.62
+    },
+    {
+     "text": "thirty",
+     "startSec": 48.62,
+     "endSec": 48.9
+    },
+    {
+     "text": "seconds.",
+     "startSec": 48.9,
+     "endSec": 49.3
+    }
+   ],
+   "linking": [
+    {
+     "span": "but I was so nervous",
+     "type": "weak-form",
+     "ipa": "/bət‿aɪ‿wəz‿soʊ‿ˈnɜːrvəs/",
+     "noteJa": "but は /bʌt/ ではなく /bət/、was は /wəz/ に弱り、「バット アイ ワズ ソー ナーバス」ではなく「バタワズソーナーバス」のように聞こえます。"
+    },
+    {
+     "span": "checked it every",
+     "type": "linking",
+     "ipa": "/tʃɛkt‿ɪt‿ˈɛvri/",
+     "noteJa": "checked の語尾の /t/ が it につながり、「チェックト イット エブリー」ではなく「チェックティッテブリー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 50.75,
+   "endSec": 57.687,
+   "text": "While I waited, I looked up a video on how to put the wheel back on. The man in the video made it look so easy.",
+   "translationJa": "待っている間に、車輪を戻す方法の動画を探しました。動画の男性はとても簡単そうにやって見せました。",
+   "chunks": [
+    {
+     "text": "While I waited,",
+     "startSec": 50.75,
+     "endSec": 51.39
+    },
+    {
+     "text": "I looked up a video",
+     "startSec": 51.39,
+     "endSec": 52.55
+    },
+    {
+     "text": "on how to put the wheel back on.",
+     "startSec": 52.55,
+     "endSec": 54.13
+    },
+    {
+     "text": "The man in the video made it look so easy.",
+     "startSec": 54.83,
+     "endSec": 57.17
+    }
+   ],
+   "words": [
+    {
+     "text": "While",
+     "startSec": 50.75,
+     "endSec": 50.89
+    },
+    {
+     "text": "I",
+     "startSec": 50.89,
+     "endSec": 51.05
+    },
+    {
+     "text": "waited,",
+     "startSec": 51.05,
+     "endSec": 51.39
+    },
+    {
+     "text": "I",
+     "startSec": 51.39,
+     "endSec": 51.75
+    },
+    {
+     "text": "looked",
+     "startSec": 51.75,
+     "endSec": 51.93
+    },
+    {
+     "text": "up",
+     "startSec": 51.93,
+     "endSec": 52.13
+    },
+    {
+     "text": "a",
+     "startSec": 52.13,
+     "endSec": 52.25
+    },
+    {
+     "text": "video",
+     "startSec": 52.25,
+     "endSec": 52.55
+    },
+    {
+     "text": "on",
+     "startSec": 52.55,
+     "endSec": 52.81
+    },
+    {
+     "text": "how",
+     "startSec": 52.81,
+     "endSec": 52.97
+    },
+    {
+     "text": "to",
+     "startSec": 52.97,
+     "endSec": 53.07
+    },
+    {
+     "text": "put",
+     "startSec": 53.07,
+     "endSec": 53.23
+    },
+    {
+     "text": "the",
+     "startSec": 53.23,
+     "endSec": 53.37
+    },
+    {
+     "text": "wheel",
+     "startSec": 53.37,
+     "endSec": 53.53
+    },
+    {
+     "text": "back",
+     "startSec": 53.53,
+     "endSec": 53.87
+    },
+    {
+     "text": "on.",
+     "startSec": 53.87,
+     "endSec": 54.13
+    },
+    {
+     "text": "The",
+     "startSec": 54.83,
+     "endSec": 55.03
+    },
+    {
+     "text": "man",
+     "startSec": 55.03,
+     "endSec": 55.27
+    },
+    {
+     "text": "in",
+     "startSec": 55.27,
+     "endSec": 55.45
+    },
+    {
+     "text": "the",
+     "startSec": 55.45,
+     "endSec": 55.57
+    },
+    {
+     "text": "video",
+     "startSec": 55.57,
+     "endSec": 55.91
+    },
+    {
+     "text": "made",
+     "startSec": 55.91,
+     "endSec": 56.21
+    },
+    {
+     "text": "it",
+     "startSec": 56.21,
+     "endSec": 56.37
+    },
+    {
+     "text": "look",
+     "startSec": 56.37,
+     "endSec": 56.55
+    },
+    {
+     "text": "so",
+     "startSec": 56.55,
+     "endSec": 56.81
+    },
+    {
+     "text": "easy.",
+     "startSec": 56.81,
+     "endSec": 57.17
+    }
+   ],
+   "linking": [
+    {
+     "span": "on how to put",
+     "type": "weak-form",
+     "ipa": "/ɑːn‿haʊ‿tə‿pʊt/",
+     "noteJa": "to は /tuː/ ではなく /tə/ に弱り、「オン ハウ トゥ プット」ではなく「オンハウタプット」のように聞こえます。"
+    },
+    {
+     "span": "made it look so easy.",
+     "type": "flapping",
+     "ipa": "/meɪ‿ɾɪt‿lʊk/",
+     "noteJa": "made it の /d/ が母音に挟まれて弾音 /ɾ/ に変わり、「メイド イット」ではなく「メイリット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 58.187,
+   "endSec": 64.124,
+   "text": "Putting the wheel back was harder than taking it off. I had to pull it back and forth a few times.",
+   "translationJa": "車輪を戻すのは外すより大変でした。何度か前後に引っ張らなければなりませんでした。",
+   "chunks": [
+    {
+     "text": "Putting the wheel back was harder",
+     "startSec": 58.187,
+     "endSec": 59.647
+    },
+    {
+     "text": "than taking it off.",
+     "startSec": 59.647,
+     "endSec": 60.647
+    },
+    {
+     "text": "I had to pull it",
+     "startSec": 61.227,
+     "endSec": 61.987
+    },
+    {
+     "text": "back and forth a few times.",
+     "startSec": 61.987,
+     "endSec": 63.547
+    }
+   ],
+   "words": [
+    {
+     "text": "Putting",
+     "startSec": 58.187,
+     "endSec": 58.327
+    },
+    {
+     "text": "the",
+     "startSec": 58.327,
+     "endSec": 58.547
+    },
+    {
+     "text": "wheel",
+     "startSec": 58.547,
+     "endSec": 58.727
+    },
+    {
+     "text": "back",
+     "startSec": 58.727,
+     "endSec": 59.147
+    },
+    {
+     "text": "was",
+     "startSec": 59.147,
+     "endSec": 59.347
+    },
+    {
+     "text": "harder",
+     "startSec": 59.347,
+     "endSec": 59.647
+    },
+    {
+     "text": "than",
+     "startSec": 59.647,
+     "endSec": 59.967
+    },
+    {
+     "text": "taking",
+     "startSec": 59.967,
+     "endSec": 60.207
+    },
+    {
+     "text": "it",
+     "startSec": 60.207,
+     "endSec": 60.427
+    },
+    {
+     "text": "off.",
+     "startSec": 60.427,
+     "endSec": 60.647
+    },
+    {
+     "text": "I",
+     "startSec": 61.227,
+     "endSec": 61.307
+    },
+    {
+     "text": "had",
+     "startSec": 61.307,
+     "endSec": 61.487
+    },
+    {
+     "text": "to",
+     "startSec": 61.487,
+     "endSec": 61.647
+    },
+    {
+     "text": "pull",
+     "startSec": 61.647,
+     "endSec": 61.867
+    },
+    {
+     "text": "it",
+     "startSec": 61.867,
+     "endSec": 61.987
+    },
+    {
+     "text": "back",
+     "startSec": 61.987,
+     "endSec": 62.267
+    },
+    {
+     "text": "and",
+     "startSec": 62.267,
+     "endSec": 62.467
+    },
+    {
+     "text": "forth",
+     "startSec": 62.467,
+     "endSec": 62.727
+    },
+    {
+     "text": "a",
+     "startSec": 62.727,
+     "endSec": 62.987
+    },
+    {
+     "text": "few",
+     "startSec": 62.987,
+     "endSec": 63.147
+    },
+    {
+     "text": "times.",
+     "startSec": 63.147,
+     "endSec": 63.547
+    }
+   ],
+   "linking": [
+    {
+     "span": "I had to pull",
+     "type": "weak-form",
+     "ipa": "/aɪ‿hæd‿tə‿pʊl/",
+     "noteJa": "to は /tə/ に弱り、「アイ ハッド トゥ プル」ではなく「アイハッタプル」のように聞こえます。"
+    },
+    {
+     "span": "back and forth a few",
+     "type": "weak-form",
+     "ipa": "/bæk‿ən‿fɔːrθ‿ə‿fjuː/",
+     "noteJa": "and は /ən/、a は /ə/ に弱り、「バック アンド フォース ア フュー」ではなく「バッカンフォースァフュー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 64.624,
+   "endSec": 71.706,
+   "text": "Finally, the tire held air, and I rode around the block to test it. It felt a little bumpy, but it worked.",
+   "translationJa": "ついにタイヤは空気を保ち、確認のためにブロックの周りを走ってみました。少しガタガタしましたが、動きました。",
+   "chunks": [
+    {
+     "text": "Finally, the tire held air,",
+     "startSec": 64.624,
+     "endSec": 66.244
+    },
+    {
+     "text": "and I rode around the block to test it.",
+     "startSec": 66.564,
+     "endSec": 68.384
+    },
+    {
+     "text": "It felt a little bumpy,",
+     "startSec": 69.044,
+     "endSec": 70.504
+    },
+    {
+     "text": "but it worked.",
+     "startSec": 70.664,
+     "endSec": 71.124
+    }
+   ],
+   "words": [
+    {
+     "text": "Finally,",
+     "startSec": 64.624,
+     "endSec": 64.944
+    },
+    {
+     "text": "the",
+     "startSec": 64.944,
+     "endSec": 65.324
+    },
+    {
+     "text": "tire",
+     "startSec": 65.324,
+     "endSec": 65.564
+    },
+    {
+     "text": "held",
+     "startSec": 65.564,
+     "endSec": 65.964
+    },
+    {
+     "text": "air,",
+     "startSec": 65.964,
+     "endSec": 66.244
+    },
+    {
+     "text": "and",
+     "startSec": 66.564,
+     "endSec": 66.644
+    },
+    {
+     "text": "I",
+     "startSec": 66.644,
+     "endSec": 66.784
+    },
+    {
+     "text": "rode",
+     "startSec": 66.784,
+     "endSec": 66.964
+    },
+    {
+     "text": "around",
+     "startSec": 66.964,
+     "endSec": 67.244
+    },
+    {
+     "text": "the",
+     "startSec": 67.244,
+     "endSec": 67.444
+    },
+    {
+     "text": "block",
+     "startSec": 67.444,
+     "endSec": 67.664
+    },
+    {
+     "text": "to",
+     "startSec": 67.664,
+     "endSec": 67.924
+    },
+    {
+     "text": "test",
+     "startSec": 67.924,
+     "endSec": 68.144
+    },
+    {
+     "text": "it.",
+     "startSec": 68.144,
+     "endSec": 68.384
+    },
+    {
+     "text": "It",
+     "startSec": 69.044,
+     "endSec": 69.264
+    },
+    {
+     "text": "felt",
+     "startSec": 69.264,
+     "endSec": 69.464
+    },
+    {
+     "text": "a",
+     "startSec": 69.464,
+     "endSec": 69.704
+    },
+    {
+     "text": "little",
+     "startSec": 69.704,
+     "endSec": 69.884
+    },
+    {
+     "text": "bumpy,",
+     "startSec": 69.884,
+     "endSec": 70.504
+    },
+    {
+     "text": "but",
+     "startSec": 70.664,
+     "endSec": 70.764
+    },
+    {
+     "text": "it",
+     "startSec": 70.764,
+     "endSec": 70.864
+    },
+    {
+     "text": "worked.",
+     "startSec": 70.864,
+     "endSec": 71.124
+    }
+   ],
+   "linking": [
+    {
+     "span": "and I rode around",
+     "type": "weak-form",
+     "ipa": "/ən‿aɪ‿roʊd‿əˈraʊnd/",
+     "noteJa": "and は /ən/、around の最初の音節は /ə/ に弱り、「アンド アイ ロード アラウンド」ではなく「アナイロウダラウンド」のように聞こえます。"
+    },
+    {
+     "span": "felt a little",
+     "type": "flapping",
+     "ipa": "/fɛlt‿ə‿ˈlɪɾəl/",
+     "noteJa": "little の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、「リトル」ではなく「リル」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 72.206,
+   "endSec": 79.399,
+   "text": "The next morning, I bought a new tube and a real spoon at the bike shop. Now I carry them with me to work every day.",
+   "translationJa": "翌朝、自転車店で新しいチューブと本物のスプーンを買いました。今は毎日それらを持って仕事に行っています。",
+   "chunks": [
+    {
+     "text": "The next morning,",
+     "startSec": 72.206,
+     "endSec": 72.946
+    },
+    {
+     "text": "I bought a new tube and a real spoon",
+     "startSec": 73.226,
+     "endSec": 75.066
+    },
+    {
+     "text": "at the bike shop.",
+     "startSec": 75.066,
+     "endSec": 75.906
+    },
+    {
+     "text": "Now I carry them with me to work every day.",
+     "startSec": 76.666,
+     "endSec": 78.906
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 72.206,
+     "endSec": 72.306
+    },
+    {
+     "text": "next",
+     "startSec": 72.306,
+     "endSec": 72.466
+    },
+    {
+     "text": "morning,",
+     "startSec": 72.466,
+     "endSec": 72.946
+    },
+    {
+     "text": "I",
+     "startSec": 73.226,
+     "endSec": 73.326
+    },
+    {
+     "text": "bought",
+     "startSec": 73.326,
+     "endSec": 73.526
+    },
+    {
+     "text": "a",
+     "startSec": 73.526,
+     "endSec": 73.686
+    },
+    {
+     "text": "new",
+     "startSec": 73.686,
+     "endSec": 73.826
+    },
+    {
+     "text": "tube",
+     "startSec": 73.826,
+     "endSec": 74.106
+    },
+    {
+     "text": "and",
+     "startSec": 74.106,
+     "endSec": 74.406
+    },
+    {
+     "text": "a",
+     "startSec": 74.406,
+     "endSec": 74.546
+    },
+    {
+     "text": "real",
+     "startSec": 74.546,
+     "endSec": 74.706
+    },
+    {
+     "text": "spoon",
+     "startSec": 74.706,
+     "endSec": 75.066
+    },
+    {
+     "text": "at",
+     "startSec": 75.066,
+     "endSec": 75.326
+    },
+    {
+     "text": "the",
+     "startSec": 75.326,
+     "endSec": 75.386
+    },
+    {
+     "text": "bike",
+     "startSec": 75.386,
+     "endSec": 75.566
+    },
+    {
+     "text": "shop.",
+     "startSec": 75.566,
+     "endSec": 75.906
+    },
+    {
+     "text": "Now",
+     "startSec": 76.666,
+     "endSec": 76.866
+    },
+    {
+     "text": "I",
+     "startSec": 76.866,
+     "endSec": 77.126
+    },
+    {
+     "text": "carry",
+     "startSec": 77.126,
+     "endSec": 77.346
+    },
+    {
+     "text": "them",
+     "startSec": 77.346,
+     "endSec": 77.626
+    },
+    {
+     "text": "with",
+     "startSec": 77.626,
+     "endSec": 77.786
+    },
+    {
+     "text": "me",
+     "startSec": 77.786,
+     "endSec": 77.966
+    },
+    {
+     "text": "to",
+     "startSec": 77.966,
+     "endSec": 78.106
+    },
+    {
+     "text": "work",
+     "startSec": 78.106,
+     "endSec": 78.306
+    },
+    {
+     "text": "every",
+     "startSec": 78.306,
+     "endSec": 78.526
+    },
+    {
+     "text": "day.",
+     "startSec": 78.526,
+     "endSec": 78.906
+    }
+   ],
+   "linking": [
+    {
+     "span": "tube and a real spoon",
+     "type": "weak-form",
+     "ipa": "/tuːb‿ən‿ə‿riːl‿spuːn/",
+     "noteJa": "and は /ən/、a は /ə/ に弱り、「チューブ アンド ア リール スプーン」ではなく「チューバナリールスプーン」のように聞こえます。"
+    },
+    {
+     "span": "with me to work",
+     "type": "weak-form",
+     "ipa": "/wɪð‿mi‿tə‿wɜːrk/",
+     "noteJa": "to は /tə/ に弱り、「ウィズ ミー トゥ ワーク」ではなく「ウィズミータワーク」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}
