@@ -1,0 +1,1664 @@
+{
+ "id": "at-the-coffee-roaster",
+ "title": "At the Coffee Roaster",
+ "titleJa": "コーヒー店で豆を挽いてもらう",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "coffee-roaster",
+ "audio": "audio.m4a",
+ "durationSec": 79.55,
+ "speakerNames": {
+  "female": "Customer",
+  "male": "Staff"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-29T05:29:52Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "female",
+   "startSec": 0.0,
+   "endSec": 6.05,
+   "text": "Hello. I'd like to buy some coffee beans, but I don't know much about coffee. Could you help me?",
+   "translationJa": "こんにちは。コーヒー豆を買いたいのですが、コーヒーについてあまり詳しくないのです。手伝っていただけますか。",
+   "chunks": [
+    {
+     "text": "Hello.",
+     "startSec": 0.0,
+     "endSec": 0.26
+    },
+    {
+     "text": "I'd like to buy some coffee beans,",
+     "startSec": 0.7,
+     "endSec": 2.24
+    },
+    {
+     "text": "but I don't know much about coffee.",
+     "startSec": 2.58,
+     "endSec": 4.16
+    },
+    {
+     "text": "Could you help me?",
+     "startSec": 4.72,
+     "endSec": 5.72
+    }
+   ],
+   "words": [
+    {
+     "text": "Hello.",
+     "startSec": 0.0,
+     "endSec": 0.26
+    },
+    {
+     "text": "I'd",
+     "startSec": 0.7,
+     "endSec": 0.94
+    },
+    {
+     "text": "like",
+     "startSec": 0.94,
+     "endSec": 1.06
+    },
+    {
+     "text": "to",
+     "startSec": 1.06,
+     "endSec": 1.22
+    },
+    {
+     "text": "buy",
+     "startSec": 1.22,
+     "endSec": 1.34
+    },
+    {
+     "text": "some",
+     "startSec": 1.34,
+     "endSec": 1.6
+    },
+    {
+     "text": "coffee",
+     "startSec": 1.6,
+     "endSec": 1.8
+    },
+    {
+     "text": "beans,",
+     "startSec": 1.8,
+     "endSec": 2.24
+    },
+    {
+     "text": "but",
+     "startSec": 2.58,
+     "endSec": 2.72
+    },
+    {
+     "text": "I",
+     "startSec": 2.72,
+     "endSec": 2.86
+    },
+    {
+     "text": "don't",
+     "startSec": 2.86,
+     "endSec": 3.1
+    },
+    {
+     "text": "know",
+     "startSec": 3.1,
+     "endSec": 3.24
+    },
+    {
+     "text": "much",
+     "startSec": 3.24,
+     "endSec": 3.42
+    },
+    {
+     "text": "about",
+     "startSec": 3.42,
+     "endSec": 3.68
+    },
+    {
+     "text": "coffee.",
+     "startSec": 3.68,
+     "endSec": 4.16
+    },
+    {
+     "text": "Could",
+     "startSec": 4.72,
+     "endSec": 5.14
+    },
+    {
+     "text": "you",
+     "startSec": 5.14,
+     "endSec": 5.28
+    },
+    {
+     "text": "help",
+     "startSec": 5.28,
+     "endSec": 5.48
+    },
+    {
+     "text": "me?",
+     "startSec": 5.48,
+     "endSec": 5.72
+    }
+   ],
+   "linking": [
+    {
+     "span": "Could you",
+     "type": "palatalization",
+     "ipa": "/ˈkʊdʒu/",
+     "noteJa": "Could の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「クドゥ ユー」ではなく「クジュー」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "male",
+   "startSec": 6.55,
+   "endSec": 11.96,
+   "text": "Of course. Do you like your coffee more sour or more bitter? That will help me pick one for you.",
+   "translationJa": "もちろんです。酸味が強いのと苦味が強いの、どちらがお好みですか。それが分かれば選びやすいのです。",
+   "chunks": [
+    {
+     "text": "Of course.",
+     "startSec": 6.55,
+     "endSec": 6.87
+    },
+    {
+     "text": "Do you like your coffee more sour or more bitter?",
+     "startSec": 7.35,
+     "endSec": 9.49
+    },
+    {
+     "text": "That will help me pick one for you.",
+     "startSec": 10.05,
+     "endSec": 11.49
+    }
+   ],
+   "words": [
+    {
+     "text": "Of",
+     "startSec": 6.55,
+     "endSec": 6.65
+    },
+    {
+     "text": "course.",
+     "startSec": 6.65,
+     "endSec": 6.87
+    },
+    {
+     "text": "Do",
+     "startSec": 7.35,
+     "endSec": 7.53
+    },
+    {
+     "text": "you",
+     "startSec": 7.53,
+     "endSec": 7.61
+    },
+    {
+     "text": "like",
+     "startSec": 7.61,
+     "endSec": 7.75
+    },
+    {
+     "text": "your",
+     "startSec": 7.75,
+     "endSec": 7.89
+    },
+    {
+     "text": "coffee",
+     "startSec": 7.89,
+     "endSec": 8.15
+    },
+    {
+     "text": "more",
+     "startSec": 8.15,
+     "endSec": 8.47
+    },
+    {
+     "text": "sour",
+     "startSec": 8.47,
+     "endSec": 8.79
+    },
+    {
+     "text": "or",
+     "startSec": 8.79,
+     "endSec": 9.09
+    },
+    {
+     "text": "more",
+     "startSec": 9.09,
+     "endSec": 9.23
+    },
+    {
+     "text": "bitter?",
+     "startSec": 9.23,
+     "endSec": 9.49
+    },
+    {
+     "text": "That",
+     "startSec": 10.05,
+     "endSec": 10.19
+    },
+    {
+     "text": "will",
+     "startSec": 10.19,
+     "endSec": 10.33
+    },
+    {
+     "text": "help",
+     "startSec": 10.33,
+     "endSec": 10.51
+    },
+    {
+     "text": "me",
+     "startSec": 10.51,
+     "endSec": 10.67
+    },
+    {
+     "text": "pick",
+     "startSec": 10.67,
+     "endSec": 10.89
+    },
+    {
+     "text": "one",
+     "startSec": 10.89,
+     "endSec": 11.07
+    },
+    {
+     "text": "for",
+     "startSec": 11.07,
+     "endSec": 11.27
+    },
+    {
+     "text": "you.",
+     "startSec": 11.27,
+     "endSec": 11.49
+    }
+   ],
+   "linking": [
+    {
+     "span": "pick one",
+     "type": "linking",
+     "ipa": "/pɪk‿wʌn/",
+     "noteJa": "pick の語尾の /k/ が one の /w/ につながって、間に休止なく「ピックワン」と聞こえます。"
+    },
+    {
+     "span": "Do you",
+     "type": "reduction",
+     "ipa": "/dəjə/",
+     "noteJa": "Do が /də/、you が /jə/ に弱まって、「ドゥー ユー」ではなく「ダヤ」のように短く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "startSec": 12.46,
+   "endSec": 19.336,
+   "text": "I like it a little bitter, but not too strong. I usually add milk. This year I want to try something new.",
+   "translationJa": "少し苦いのが好きですが、濃すぎるのはだめです。たいていミルクを入れます。今年は新しいものに挑戦してみたいのです。",
+   "chunks": [
+    {
+     "text": "I like it a little bitter,",
+     "startSec": 12.46,
+     "endSec": 13.52
+    },
+    {
+     "text": "but not too strong.",
+     "startSec": 13.9,
+     "endSec": 14.88
+    },
+    {
+     "text": "I usually add milk.",
+     "startSec": 14.88,
+     "endSec": 16.66
+    },
+    {
+     "text": "This year I want to try something new.",
+     "startSec": 16.66,
+     "endSec": 18.8
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 12.46,
+     "endSec": 12.54
+    },
+    {
+     "text": "like",
+     "startSec": 12.54,
+     "endSec": 12.76
+    },
+    {
+     "text": "it",
+     "startSec": 12.76,
+     "endSec": 12.96
+    },
+    {
+     "text": "a",
+     "startSec": 12.96,
+     "endSec": 13.04
+    },
+    {
+     "text": "little",
+     "startSec": 13.04,
+     "endSec": 13.24
+    },
+    {
+     "text": "bitter,",
+     "startSec": 13.24,
+     "endSec": 13.52
+    },
+    {
+     "text": "but",
+     "startSec": 13.9,
+     "endSec": 14.02
+    },
+    {
+     "text": "not",
+     "startSec": 14.02,
+     "endSec": 14.2
+    },
+    {
+     "text": "too",
+     "startSec": 14.2,
+     "endSec": 14.48
+    },
+    {
+     "text": "strong.",
+     "startSec": 14.48,
+     "endSec": 14.88
+    },
+    {
+     "text": "I",
+     "startSec": 14.88,
+     "endSec": 15.52
+    },
+    {
+     "text": "usually",
+     "startSec": 15.52,
+     "endSec": 15.82
+    },
+    {
+     "text": "add",
+     "startSec": 15.82,
+     "endSec": 16.34
+    },
+    {
+     "text": "milk.",
+     "startSec": 16.34,
+     "endSec": 16.66
+    },
+    {
+     "text": "This",
+     "startSec": 16.66,
+     "endSec": 17.22
+    },
+    {
+     "text": "year",
+     "startSec": 17.22,
+     "endSec": 17.46
+    },
+    {
+     "text": "I",
+     "startSec": 17.46,
+     "endSec": 17.68
+    },
+    {
+     "text": "want",
+     "startSec": 17.68,
+     "endSec": 17.84
+    },
+    {
+     "text": "to",
+     "startSec": 17.84,
+     "endSec": 18.0
+    },
+    {
+     "text": "try",
+     "startSec": 18.0,
+     "endSec": 18.18
+    },
+    {
+     "text": "something",
+     "startSec": 18.18,
+     "endSec": 18.5
+    },
+    {
+     "text": "new.",
+     "startSec": 18.5,
+     "endSec": 18.8
+    }
+   ],
+   "linking": [
+    {
+     "span": "This year",
+     "type": "palatalization",
+     "ipa": "/ðɪʃ‿jɪr/",
+     "noteJa": "This の語尾の /s/ が year の /j/ と融合して /ʃ/ になり、「ディス イヤー」ではなく「ディシィヤー」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "startSec": 19.836,
+   "endSec": 28.319,
+   "text": "Then I'd suggest this bag from Guatemala. It's actually our most popular one. Next year it may be different, but right now everyone loves it.",
+   "translationJa": "では、このグアテマラの袋がおすすめです。実はいちばん人気の商品なんですよ。来年は変わるかもしれませんが、今はみんなに好まれています。",
+   "chunks": [
+    {
+     "text": "Then I'd suggest this bag from Guatemala.",
+     "startSec": 19.836,
+     "endSec": 21.616
+    },
+    {
+     "text": "It's actually our most popular one.",
+     "startSec": 22.416,
+     "endSec": 24.236
+    },
+    {
+     "text": "Next year it may be different,",
+     "startSec": 24.616,
+     "endSec": 25.916
+    },
+    {
+     "text": "but right now everyone loves it.",
+     "startSec": 26.196,
+     "endSec": 27.536
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 19.836,
+     "endSec": 20.016
+    },
+    {
+     "text": "I'd",
+     "startSec": 20.016,
+     "endSec": 20.196
+    },
+    {
+     "text": "suggest",
+     "startSec": 20.196,
+     "endSec": 20.476
+    },
+    {
+     "text": "this",
+     "startSec": 20.476,
+     "endSec": 20.816
+    },
+    {
+     "text": "bag",
+     "startSec": 20.816,
+     "endSec": 21.056
+    },
+    {
+     "text": "from",
+     "startSec": 21.056,
+     "endSec": 21.316
+    },
+    {
+     "text": "Guatemala.",
+     "startSec": 21.316,
+     "endSec": 21.616
+    },
+    {
+     "text": "It's",
+     "startSec": 22.416,
+     "endSec": 22.616
+    },
+    {
+     "text": "actually",
+     "startSec": 22.616,
+     "endSec": 22.876
+    },
+    {
+     "text": "our",
+     "startSec": 22.876,
+     "endSec": 23.136
+    },
+    {
+     "text": "most",
+     "startSec": 23.136,
+     "endSec": 23.356
+    },
+    {
+     "text": "popular",
+     "startSec": 23.356,
+     "endSec": 23.796
+    },
+    {
+     "text": "one.",
+     "startSec": 23.796,
+     "endSec": 24.236
+    },
+    {
+     "text": "Next",
+     "startSec": 24.616,
+     "endSec": 24.776
+    },
+    {
+     "text": "year",
+     "startSec": 24.776,
+     "endSec": 25.076
+    },
+    {
+     "text": "it",
+     "startSec": 25.076,
+     "endSec": 25.276
+    },
+    {
+     "text": "may",
+     "startSec": 25.276,
+     "endSec": 25.436
+    },
+    {
+     "text": "be",
+     "startSec": 25.436,
+     "endSec": 25.596
+    },
+    {
+     "text": "different,",
+     "startSec": 25.596,
+     "endSec": 25.916
+    },
+    {
+     "text": "but",
+     "startSec": 26.196,
+     "endSec": 26.296
+    },
+    {
+     "text": "right",
+     "startSec": 26.296,
+     "endSec": 26.456
+    },
+    {
+     "text": "now",
+     "startSec": 26.456,
+     "endSec": 26.636
+    },
+    {
+     "text": "everyone",
+     "startSec": 26.636,
+     "endSec": 26.916
+    },
+    {
+     "text": "loves",
+     "startSec": 26.916,
+     "endSec": 27.276
+    },
+    {
+     "text": "it.",
+     "startSec": 27.276,
+     "endSec": 27.536
+    }
+   ],
+   "linking": [
+    {
+     "span": "actually",
+     "type": "palatalization",
+     "ipa": "/ˈæktʃuəli/",
+     "noteJa": "actually の /t/ が /j/ と融合して /tʃ/ になり、「アクトゥアリー」ではなく「アクチュアリー」と聞こえます。"
+    },
+    {
+     "span": "Next year",
+     "type": "palatalization",
+     "ipa": "/nɛkʃ‿jɪr/",
+     "noteJa": "Next の語尾の /t/ が落ち、残った /s/ が year の /j/ と融合して /ʃ/ になり、「ネクスト イヤー」ではなく「ネクシィヤー」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "startSec": 28.819,
+   "endSec": 36.183,
+   "text": "Sounds good. I have a simple coffee maker at home, so could you grind the beans for me? I don't need them very fine.",
+   "translationJa": "よさそうですね。家のコーヒーメーカーは簡単なものなので、豆を挽いていただけますか。あまり細かく挽く必要はないのです。",
+   "chunks": [
+    {
+     "text": "Sounds good.",
+     "startSec": 28.819,
+     "endSec": 29.539
+    },
+    {
+     "text": "I have a simple coffee maker at home,",
+     "startSec": 29.839,
+     "endSec": 31.719
+    },
+    {
+     "text": "so could you grind the beans for me?",
+     "startSec": 32.079,
+     "endSec": 33.499
+    },
+    {
+     "text": "I don't need them very fine.",
+     "startSec": 34.219,
+     "endSec": 35.659
+    }
+   ],
+   "words": [
+    {
+     "text": "Sounds",
+     "startSec": 28.819,
+     "endSec": 29.079
+    },
+    {
+     "text": "good.",
+     "startSec": 29.079,
+     "endSec": 29.539
+    },
+    {
+     "text": "I",
+     "startSec": 29.839,
+     "endSec": 30.019
+    },
+    {
+     "text": "have",
+     "startSec": 30.019,
+     "endSec": 30.179
+    },
+    {
+     "text": "a",
+     "startSec": 30.179,
+     "endSec": 30.299
+    },
+    {
+     "text": "simple",
+     "startSec": 30.299,
+     "endSec": 30.539
+    },
+    {
+     "text": "coffee",
+     "startSec": 30.539,
+     "endSec": 30.859
+    },
+    {
+     "text": "maker",
+     "startSec": 30.859,
+     "endSec": 31.199
+    },
+    {
+     "text": "at",
+     "startSec": 31.199,
+     "endSec": 31.479
+    },
+    {
+     "text": "home,",
+     "startSec": 31.479,
+     "endSec": 31.719
+    },
+    {
+     "text": "so",
+     "startSec": 32.079,
+     "endSec": 32.259
+    },
+    {
+     "text": "could",
+     "startSec": 32.259,
+     "endSec": 32.419
+    },
+    {
+     "text": "you",
+     "startSec": 32.419,
+     "endSec": 32.519
+    },
+    {
+     "text": "grind",
+     "startSec": 32.519,
+     "endSec": 32.739
+    },
+    {
+     "text": "the",
+     "startSec": 32.739,
+     "endSec": 32.919
+    },
+    {
+     "text": "beans",
+     "startSec": 32.919,
+     "endSec": 33.079
+    },
+    {
+     "text": "for",
+     "startSec": 33.079,
+     "endSec": 33.339
+    },
+    {
+     "text": "me?",
+     "startSec": 33.339,
+     "endSec": 33.499
+    },
+    {
+     "text": "I",
+     "startSec": 34.219,
+     "endSec": 34.399
+    },
+    {
+     "text": "don't",
+     "startSec": 34.399,
+     "endSec": 34.679
+    },
+    {
+     "text": "need",
+     "startSec": 34.679,
+     "endSec": 34.799
+    },
+    {
+     "text": "them",
+     "startSec": 34.799,
+     "endSec": 34.979
+    },
+    {
+     "text": "very",
+     "startSec": 34.979,
+     "endSec": 35.199
+    },
+    {
+     "text": "fine.",
+     "startSec": 35.199,
+     "endSec": 35.659
+    }
+   ],
+   "linking": [
+    {
+     "span": "could you",
+     "type": "palatalization",
+     "ipa": "/ˈkʊdʒu/",
+     "noteJa": "could の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「クドゥ ユー」ではなく「クジュー」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "startSec": 36.683,
+   "endSec": 42.854,
+   "text": "Sure. I'll get your beans ground medium. Would you like to try a cup first? We have a fresh pot ready.",
+   "translationJa": "かしこまりました。豆は中挽きにしておきますね。まず一杯試してみますか。淹れたてのポットがございます。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 36.683,
+     "endSec": 36.923
+    },
+    {
+     "text": "I'll get your beans ground medium.",
+     "startSec": 37.243,
+     "endSec": 38.623
+    },
+    {
+     "text": "Would you like to try a cup first?",
+     "startSec": 38.623,
+     "endSec": 40.523
+    },
+    {
+     "text": "We have a fresh pot ready.",
+     "startSec": 41.003,
+     "endSec": 42.183
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 36.683,
+     "endSec": 36.923
+    },
+    {
+     "text": "I'll",
+     "startSec": 37.243,
+     "endSec": 37.403
+    },
+    {
+     "text": "get",
+     "startSec": 37.403,
+     "endSec": 37.523
+    },
+    {
+     "text": "your",
+     "startSec": 37.523,
+     "endSec": 37.663
+    },
+    {
+     "text": "beans",
+     "startSec": 37.663,
+     "endSec": 37.863
+    },
+    {
+     "text": "ground",
+     "startSec": 37.863,
+     "endSec": 38.243
+    },
+    {
+     "text": "medium.",
+     "startSec": 38.243,
+     "endSec": 38.623
+    },
+    {
+     "text": "Would",
+     "startSec": 38.623,
+     "endSec": 39.343
+    },
+    {
+     "text": "you",
+     "startSec": 39.343,
+     "endSec": 39.463
+    },
+    {
+     "text": "like",
+     "startSec": 39.463,
+     "endSec": 39.583
+    },
+    {
+     "text": "to",
+     "startSec": 39.583,
+     "endSec": 39.723
+    },
+    {
+     "text": "try",
+     "startSec": 39.723,
+     "endSec": 39.903
+    },
+    {
+     "text": "a",
+     "startSec": 39.903,
+     "endSec": 40.023
+    },
+    {
+     "text": "cup",
+     "startSec": 40.023,
+     "endSec": 40.183
+    },
+    {
+     "text": "first?",
+     "startSec": 40.183,
+     "endSec": 40.523
+    },
+    {
+     "text": "We",
+     "startSec": 41.003,
+     "endSec": 41.123
+    },
+    {
+     "text": "have",
+     "startSec": 41.123,
+     "endSec": 41.283
+    },
+    {
+     "text": "a",
+     "startSec": 41.283,
+     "endSec": 41.363
+    },
+    {
+     "text": "fresh",
+     "startSec": 41.363,
+     "endSec": 41.623
+    },
+    {
+     "text": "pot",
+     "startSec": 41.623,
+     "endSec": 41.923
+    },
+    {
+     "text": "ready.",
+     "startSec": 41.923,
+     "endSec": 42.183
+    }
+   ],
+   "linking": [
+    {
+     "span": "get your",
+     "type": "palatalization",
+     "ipa": "/ˈɡɛtʃər/",
+     "noteJa": "get の語尾の /t/ が your の /j/ と融合して /tʃ/ になり、「ゲット ヨア」ではなく「ゲチャー」と聞こえます。"
+    },
+    {
+     "span": "Would you",
+     "type": "palatalization",
+     "ipa": "/ˈwʊdʒu/",
+     "noteJa": "Would の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「ウドゥ ユー」ではなく「ウジュー」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "startSec": 43.354,
+   "endSec": 50.81,
+   "text": "Yes, please. Mmm, it's smooth and a little sweet. I'll take it. Does your shop also sell paper filters?",
+   "translationJa": "はい、お願いします。うーん、まろやかで少し甘いですね。これにします。お店では紙のフィルターも売っていますか。",
+   "chunks": [
+    {
+     "text": "Yes, please.",
+     "startSec": 43.354,
+     "endSec": 44.274
+    },
+    {
+     "text": "Mmm, it's smooth and a little sweet.",
+     "startSec": 44.274,
+     "endSec": 46.674
+    },
+    {
+     "text": "I'll take it.",
+     "startSec": 47.354,
+     "endSec": 47.974
+    },
+    {
+     "text": "Does your shop also sell paper filters?",
+     "startSec": 47.974,
+     "endSec": 50.114
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 43.354,
+     "endSec": 43.614
+    },
+    {
+     "text": "please.",
+     "startSec": 43.934,
+     "endSec": 44.274
+    },
+    {
+     "text": "Mmm,",
+     "startSec": 44.274,
+     "endSec": 44.934
+    },
+    {
+     "text": "it's",
+     "startSec": 45.214,
+     "endSec": 45.474
+    },
+    {
+     "text": "smooth",
+     "startSec": 45.474,
+     "endSec": 45.794
+    },
+    {
+     "text": "and",
+     "startSec": 45.794,
+     "endSec": 46.034
+    },
+    {
+     "text": "a",
+     "startSec": 46.034,
+     "endSec": 46.154
+    },
+    {
+     "text": "little",
+     "startSec": 46.154,
+     "endSec": 46.314
+    },
+    {
+     "text": "sweet.",
+     "startSec": 46.314,
+     "endSec": 46.674
+    },
+    {
+     "text": "I'll",
+     "startSec": 47.354,
+     "endSec": 47.514
+    },
+    {
+     "text": "take",
+     "startSec": 47.514,
+     "endSec": 47.754
+    },
+    {
+     "text": "it.",
+     "startSec": 47.754,
+     "endSec": 47.974
+    },
+    {
+     "text": "Does",
+     "startSec": 47.974,
+     "endSec": 48.434
+    },
+    {
+     "text": "your",
+     "startSec": 48.434,
+     "endSec": 48.594
+    },
+    {
+     "text": "shop",
+     "startSec": 48.594,
+     "endSec": 48.834
+    },
+    {
+     "text": "also",
+     "startSec": 48.834,
+     "endSec": 49.054
+    },
+    {
+     "text": "sell",
+     "startSec": 49.054,
+     "endSec": 49.494
+    },
+    {
+     "text": "paper",
+     "startSec": 49.494,
+     "endSec": 49.714
+    },
+    {
+     "text": "filters?",
+     "startSec": 49.714,
+     "endSec": 50.114
+    }
+   ],
+   "linking": [
+    {
+     "span": "Does your",
+     "type": "palatalization",
+     "ipa": "/ˈdʌʒər/",
+     "noteJa": "Does の語尾の /z/ が your の /j/ と融合して /ʒ/ になり、「ダズ ヨア」ではなく「ダジャー」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "startSec": 51.31,
+   "endSec": 57.778,
+   "text": "We do. I'll let you in on a tip: if you keep the beans in a closed bag, they stay fresh for about a month.",
+   "translationJa": "売っています。一つ教えておきますね。豆を閉じた袋に入れておけば、1 か月ほど新鮮なままです。",
+   "chunks": [
+    {
+     "text": "We do.",
+     "startSec": 51.31,
+     "endSec": 51.63
+    },
+    {
+     "text": "I'll let you in on a tip:",
+     "startSec": 52.05,
+     "endSec": 53.01
+    },
+    {
+     "text": "if you keep the beans in a closed bag,",
+     "startSec": 53.01,
+     "endSec": 55.27
+    },
+    {
+     "text": "they stay fresh for about a month.",
+     "startSec": 55.63,
+     "endSec": 56.93
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 51.31,
+     "endSec": 51.41
+    },
+    {
+     "text": "do.",
+     "startSec": 51.41,
+     "endSec": 51.63
+    },
+    {
+     "text": "I'll",
+     "startSec": 52.05,
+     "endSec": 52.17
+    },
+    {
+     "text": "let",
+     "startSec": 52.17,
+     "endSec": 52.31
+    },
+    {
+     "text": "you",
+     "startSec": 52.31,
+     "endSec": 52.43
+    },
+    {
+     "text": "in",
+     "startSec": 52.43,
+     "endSec": 52.59
+    },
+    {
+     "text": "on",
+     "startSec": 52.59,
+     "endSec": 52.71
+    },
+    {
+     "text": "a",
+     "startSec": 52.71,
+     "endSec": 52.81
+    },
+    {
+     "text": "tip:",
+     "startSec": 52.81,
+     "endSec": 53.01
+    },
+    {
+     "text": "if",
+     "startSec": 53.01,
+     "endSec": 53.69
+    },
+    {
+     "text": "you",
+     "startSec": 53.69,
+     "endSec": 53.77
+    },
+    {
+     "text": "keep",
+     "startSec": 53.77,
+     "endSec": 53.93
+    },
+    {
+     "text": "the",
+     "startSec": 53.93,
+     "endSec": 54.13
+    },
+    {
+     "text": "beans",
+     "startSec": 54.13,
+     "endSec": 54.33
+    },
+    {
+     "text": "in",
+     "startSec": 54.33,
+     "endSec": 54.55
+    },
+    {
+     "text": "a",
+     "startSec": 54.55,
+     "endSec": 54.63
+    },
+    {
+     "text": "closed",
+     "startSec": 54.63,
+     "endSec": 54.87
+    },
+    {
+     "text": "bag,",
+     "startSec": 54.87,
+     "endSec": 55.27
+    },
+    {
+     "text": "they",
+     "startSec": 55.63,
+     "endSec": 55.73
+    },
+    {
+     "text": "stay",
+     "startSec": 55.73,
+     "endSec": 55.89
+    },
+    {
+     "text": "fresh",
+     "startSec": 55.89,
+     "endSec": 56.19
+    },
+    {
+     "text": "for",
+     "startSec": 56.19,
+     "endSec": 56.43
+    },
+    {
+     "text": "about",
+     "startSec": 56.43,
+     "endSec": 56.61
+    },
+    {
+     "text": "a",
+     "startSec": 56.61,
+     "endSec": 56.73
+    },
+    {
+     "text": "month.",
+     "startSec": 56.73,
+     "endSec": 56.93
+    }
+   ],
+   "linking": [
+    {
+     "span": "let you",
+     "type": "palatalization",
+     "ipa": "/ˈlɛtʃu/",
+     "noteJa": "let の語尾の /t/ が you の /j/ と融合して /tʃ/ になり、「レット ユー」ではなく「レチュー」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "startSec": 58.278,
+   "endSec": 63.701,
+   "text": "Great. I'll take one bag and two packs of filters. How much is it altogether?",
+   "translationJa": "よかった。豆を一袋とフィルターを 2 包みください。全部でいくらですか。",
+   "chunks": [
+    {
+     "text": "Great.",
+     "startSec": 58.278,
+     "endSec": 58.558
+    },
+    {
+     "text": "I'll take one bag and two packs of filters.",
+     "startSec": 58.978,
+     "endSec": 61.158
+    },
+    {
+     "text": "How much is it altogether?",
+     "startSec": 61.858,
+     "endSec": 63.038
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 58.278,
+     "endSec": 58.558
+    },
+    {
+     "text": "I'll",
+     "startSec": 58.978,
+     "endSec": 59.198
+    },
+    {
+     "text": "take",
+     "startSec": 59.198,
+     "endSec": 59.378
+    },
+    {
+     "text": "one",
+     "startSec": 59.378,
+     "endSec": 59.658
+    },
+    {
+     "text": "bag",
+     "startSec": 59.658,
+     "endSec": 59.938
+    },
+    {
+     "text": "and",
+     "startSec": 59.938,
+     "endSec": 60.218
+    },
+    {
+     "text": "two",
+     "startSec": 60.218,
+     "endSec": 60.418
+    },
+    {
+     "text": "packs",
+     "startSec": 60.418,
+     "endSec": 60.658
+    },
+    {
+     "text": "of",
+     "startSec": 60.658,
+     "endSec": 60.898
+    },
+    {
+     "text": "filters.",
+     "startSec": 60.898,
+     "endSec": 61.158
+    },
+    {
+     "text": "How",
+     "startSec": 61.858,
+     "endSec": 62.018
+    },
+    {
+     "text": "much",
+     "startSec": 62.018,
+     "endSec": 62.238
+    },
+    {
+     "text": "is",
+     "startSec": 62.238,
+     "endSec": 62.458
+    },
+    {
+     "text": "it",
+     "startSec": 62.458,
+     "endSec": 62.598
+    },
+    {
+     "text": "altogether?",
+     "startSec": 62.598,
+     "endSec": 63.038
+    }
+   ],
+   "linking": [
+    {
+     "span": "take one",
+     "type": "linking",
+     "ipa": "/teɪk‿wʌn/",
+     "noteJa": "take の語尾の /k/ が one の /w/ につながって、間に休止なく「テイクワン」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "startSec": 64.201,
+   "endSec": 71.989,
+   "text": "It's twelve dollars. I'll put the beans in this brown bag. As you can see, the roast date is on the back. Enjoy your coffee!",
+   "translationJa": "12 ドルです。豆はこの茶色の袋にお入れしますね。ご覧のとおり、焙煎日は裏面にあります。コーヒーを楽しんでください。",
+   "chunks": [
+    {
+     "text": "It's twelve dollars.",
+     "startSec": 64.201,
+     "endSec": 64.701
+    },
+    {
+     "text": "I'll put the beans in this brown bag.",
+     "startSec": 65.401,
+     "endSec": 67.181
+    },
+    {
+     "text": "As you can see, the roast date is on the back.",
+     "startSec": 67.181,
+     "endSec": 69.921
+    },
+    {
+     "text": "Enjoy your coffee!",
+     "startSec": 70.741,
+     "endSec": 71.461
+    }
+   ],
+   "words": [
+    {
+     "text": "It's",
+     "startSec": 64.201,
+     "endSec": 64.381
+    },
+    {
+     "text": "twelve",
+     "startSec": 64.381,
+     "endSec": 64.518
+    },
+    {
+     "text": "dollars.",
+     "startSec": 64.518,
+     "endSec": 64.701
+    },
+    {
+     "text": "I'll",
+     "startSec": 65.401,
+     "endSec": 65.621
+    },
+    {
+     "text": "put",
+     "startSec": 65.621,
+     "endSec": 65.781
+    },
+    {
+     "text": "the",
+     "startSec": 65.781,
+     "endSec": 65.901
+    },
+    {
+     "text": "beans",
+     "startSec": 65.901,
+     "endSec": 66.141
+    },
+    {
+     "text": "in",
+     "startSec": 66.141,
+     "endSec": 66.381
+    },
+    {
+     "text": "this",
+     "startSec": 66.381,
+     "endSec": 66.521
+    },
+    {
+     "text": "brown",
+     "startSec": 66.521,
+     "endSec": 66.761
+    },
+    {
+     "text": "bag.",
+     "startSec": 66.761,
+     "endSec": 67.181
+    },
+    {
+     "text": "As",
+     "startSec": 67.181,
+     "endSec": 67.801
+    },
+    {
+     "text": "you",
+     "startSec": 67.801,
+     "endSec": 67.921
+    },
+    {
+     "text": "can",
+     "startSec": 67.921,
+     "endSec": 68.061
+    },
+    {
+     "text": "see,",
+     "startSec": 68.061,
+     "endSec": 68.361
+    },
+    {
+     "text": "the",
+     "startSec": 68.361,
+     "endSec": 68.761
+    },
+    {
+     "text": "roast",
+     "startSec": 68.761,
+     "endSec": 68.961
+    },
+    {
+     "text": "date",
+     "startSec": 68.961,
+     "endSec": 69.261
+    },
+    {
+     "text": "is",
+     "startSec": 69.261,
+     "endSec": 69.421
+    },
+    {
+     "text": "on",
+     "startSec": 69.421,
+     "endSec": 69.541
+    },
+    {
+     "text": "the",
+     "startSec": 69.541,
+     "endSec": 69.661
+    },
+    {
+     "text": "back.",
+     "startSec": 69.661,
+     "endSec": 69.921
+    },
+    {
+     "text": "Enjoy",
+     "startSec": 70.741,
+     "endSec": 71.001
+    },
+    {
+     "text": "your",
+     "startSec": 71.001,
+     "endSec": 71.201
+    },
+    {
+     "text": "coffee!",
+     "startSec": 71.201,
+     "endSec": 71.461
+    }
+   ],
+   "linking": [
+    {
+     "span": "brown bag.",
+     "type": "assimilation",
+     "ipa": "/braʊm‿bæɡ/",
+     "noteJa": "brown の語尾の /n/ が bag の /b/ に引き寄せられて /m/ になり、「ブラウン バッグ」ではなく「ブラウムバッグ」と聞こえます。"
+    },
+    {
+     "span": "As you",
+     "type": "palatalization",
+     "ipa": "/əʒu/",
+     "noteJa": "As の語尾の /z/ が you の /j/ と融合して /ʒ/ になり、「アズ ユー」ではなく「アジュー」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "male",
+   "startSec": 72.489,
+   "endSec": 79.55,
+   "text": "Wait, I almost forgot. Here's your free gift. It's a small picture card that shows how the beans grow. Come again!",
+   "translationJa": "あっ、言い忘れていました。これは無料のプレゼントです。豆の育ち方が写真で分かる小さなカードですよ。またお越しください。",
+   "chunks": [
+    {
+     "text": "Wait, I almost forgot.",
+     "startSec": 72.489,
+     "endSec": 73.609
+    },
+    {
+     "text": "Here's your free gift.",
+     "startSec": 74.309,
+     "endSec": 75.189
+    },
+    {
+     "text": "It's a small picture card that shows how the beans grow.",
+     "startSec": 75.589,
+     "endSec": 78.109
+    },
+    {
+     "text": "Come again!",
+     "startSec": 78.669,
+     "endSec": 79.109
+    }
+   ],
+   "words": [
+    {
+     "text": "Wait,",
+     "startSec": 72.489,
+     "endSec": 72.669
+    },
+    {
+     "text": "I",
+     "startSec": 72.669,
+     "endSec": 72.989
+    },
+    {
+     "text": "almost",
+     "startSec": 72.989,
+     "endSec": 73.229
+    },
+    {
+     "text": "forgot.",
+     "startSec": 73.229,
+     "endSec": 73.609
+    },
+    {
+     "text": "Here's",
+     "startSec": 74.309,
+     "endSec": 74.569
+    },
+    {
+     "text": "your",
+     "startSec": 74.569,
+     "endSec": 74.669
+    },
+    {
+     "text": "free",
+     "startSec": 74.669,
+     "endSec": 74.849
+    },
+    {
+     "text": "gift.",
+     "startSec": 74.849,
+     "endSec": 75.189
+    },
+    {
+     "text": "It's",
+     "startSec": 75.589,
+     "endSec": 75.729
+    },
+    {
+     "text": "a",
+     "startSec": 75.729,
+     "endSec": 75.809
+    },
+    {
+     "text": "small",
+     "startSec": 75.809,
+     "endSec": 76.069
+    },
+    {
+     "text": "picture",
+     "startSec": 76.069,
+     "endSec": 76.349
+    },
+    {
+     "text": "card",
+     "startSec": 76.349,
+     "endSec": 76.769
+    },
+    {
+     "text": "that",
+     "startSec": 76.769,
+     "endSec": 76.989
+    },
+    {
+     "text": "shows",
+     "startSec": 76.989,
+     "endSec": 77.169
+    },
+    {
+     "text": "how",
+     "startSec": 77.169,
+     "endSec": 77.429
+    },
+    {
+     "text": "the",
+     "startSec": 77.429,
+     "endSec": 77.529
+    },
+    {
+     "text": "beans",
+     "startSec": 77.529,
+     "endSec": 77.709
+    },
+    {
+     "text": "grow.",
+     "startSec": 77.709,
+     "endSec": 78.109
+    },
+    {
+     "text": "Come",
+     "startSec": 78.669,
+     "endSec": 78.849
+    },
+    {
+     "text": "again!",
+     "startSec": 78.849,
+     "endSec": 79.109
+    }
+   ],
+   "linking": [
+    {
+     "span": "Here's your",
+     "type": "palatalization",
+     "ipa": "/ˈhɪrʒər/",
+     "noteJa": "Here's の語尾の /z/ が your の /j/ と融合して /ʒ/ になり、「ヒアズ ヨア」ではなく「ヒアジャー」と聞こえます。"
+    },
+    {
+     "span": "picture",
+     "type": "palatalization",
+     "ipa": "/ˈpɪktʃər/",
+     "noteJa": "picture の /t/ が /j/ と融合して /tʃ/ になり、「ピクテュア」ではなく「ピクチャー」と聞こえます。"
+    }
+   ]
+  }
+ ]
+}

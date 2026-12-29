@@ -1,0 +1,118 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "at-the-cheese-shop",
+ "lines": {
+  "L01_female.wav": {
+   "index": 1,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Hi. This is my first time here. I want to buy some cheese for a small party, but I don't know which one to choose.",
+   "chars": 114,
+   "durationSec": 7.202,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_male.wav": {
+   "index": 2,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Welcome. Do you like soft cheese or hard cheese? That makes a big difference when you choose.",
+   "chars": 93,
+   "durationSec": 5.137,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_female.wav": {
+   "index": 3,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "I like hard cheese, but my friends like many kinds. Can you pick a few for me? Maybe ten pieces in total.",
+   "chars": 105,
+   "durationSec": 7.017,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_male.wav": {
+   "index": 4,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Sure. This gouda is a good place to start. It's mild and a little sweet. I can cut it into thin slices for you.",
+   "chars": 111,
+   "durationSec": 7.255,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_female.wav": {
+   "index": 5,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "That sounds nice. What is that white cheese next to it? It looks like a small cake.",
+   "chars": 83,
+   "durationSec": 5.481,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_male.wav": {
+   "index": 6,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "That's brie. It's very soft, so it's best at room temperature. Would you like to try a small piece before you buy?",
+   "chars": 114,
+   "durationSec": 6.354,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_female.wav": {
+   "index": 7,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Yes, please. Mmm, it's creamy. I'll take some brie. What kind is that yellow cheese in the corner?",
+   "chars": 98,
+   "durationSec": 6.73,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_male.wav": {
+   "index": 8,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "That kind is a two-year-old cheddar. It costs a bit more, but it's worth it. It's great on thin crackers.",
+   "chars": 105,
+   "durationSec": 6.392,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_female.wav": {
+   "index": 9,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Great. Should I keep it in the fridge? And how long will it stay fresh? I don't want to waste it.",
+   "chars": 97,
+   "durationSec": 6.111,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_male.wav": {
+   "index": 10,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Wrap it well and keep it in the back of the fridge. Hard cheese can keep for a month. If you see a little mold, just cut that part off.",
+   "chars": 135,
+   "durationSec": 8.172,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_female.wav": {
+   "index": 11,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Good to know. I'll take all three. And can I pay with my card? I'll bring some cheese and cake to the party on Monday.",
+   "chars": 118,
+   "durationSec": 6.986,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 321,
+  "lessonRequests": 3,
+  "monthChars": 125471,
+  "monthRequests": 1618,
+  "monthlyStopChars": 900000
+ }
+}

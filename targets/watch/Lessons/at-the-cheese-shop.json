@@ -1,0 +1,1663 @@
+{
+ "id": "at-the-cheese-shop",
+ "title": "At the Cheese Shop",
+ "titleJa": "チーズ店で好みのチーズを聞く",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "cheese-shop",
+ "audio": "audio.m4a",
+ "durationSec": 77.837,
+ "speakerNames": {
+  "female": "Customer",
+  "male": "Clerk"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-29T05:30:17Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "female",
+   "startSec": 0.0,
+   "endSec": 7.202,
+   "text": "Hi. This is my first time here. I want to buy some cheese for a small party, but I don't know which one to choose.",
+   "translationJa": "こんにちは。ここは初めてです。小さなパーティーのためにチーズを買いたいのですが、どれを選べばいいか分かりません。",
+   "chunks": [
+    {
+     "text": "Hi.",
+     "startSec": 0.0,
+     "endSec": 0.26
+    },
+    {
+     "text": "This is my first time here.",
+     "startSec": 0.6,
+     "endSec": 1.96
+    },
+    {
+     "text": "I want to buy some cheese for a small party,",
+     "startSec": 2.44,
+     "endSec": 4.44
+    },
+    {
+     "text": "but I don't know which one to choose.",
+     "startSec": 4.8,
+     "endSec": 6.22
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi.",
+     "startSec": 0.0,
+     "endSec": 0.26
+    },
+    {
+     "text": "This",
+     "startSec": 0.6,
+     "endSec": 0.8
+    },
+    {
+     "text": "is",
+     "startSec": 0.8,
+     "endSec": 0.94
+    },
+    {
+     "text": "my",
+     "startSec": 0.94,
+     "endSec": 1.1
+    },
+    {
+     "text": "first",
+     "startSec": 1.1,
+     "endSec": 1.38
+    },
+    {
+     "text": "time",
+     "startSec": 1.38,
+     "endSec": 1.7
+    },
+    {
+     "text": "here.",
+     "startSec": 1.7,
+     "endSec": 1.96
+    },
+    {
+     "text": "I",
+     "startSec": 2.44,
+     "endSec": 2.54
+    },
+    {
+     "text": "want",
+     "startSec": 2.54,
+     "endSec": 2.74
+    },
+    {
+     "text": "to",
+     "startSec": 2.74,
+     "endSec": 2.88
+    },
+    {
+     "text": "buy",
+     "startSec": 2.88,
+     "endSec": 3.02
+    },
+    {
+     "text": "some",
+     "startSec": 3.02,
+     "endSec": 3.26
+    },
+    {
+     "text": "cheese",
+     "startSec": 3.26,
+     "endSec": 3.5
+    },
+    {
+     "text": "for",
+     "startSec": 3.5,
+     "endSec": 3.76
+    },
+    {
+     "text": "a",
+     "startSec": 3.76,
+     "endSec": 3.84
+    },
+    {
+     "text": "small",
+     "startSec": 3.84,
+     "endSec": 4.06
+    },
+    {
+     "text": "party,",
+     "startSec": 4.06,
+     "endSec": 4.44
+    },
+    {
+     "text": "but",
+     "startSec": 4.8,
+     "endSec": 4.9
+    },
+    {
+     "text": "I",
+     "startSec": 4.9,
+     "endSec": 5.0
+    },
+    {
+     "text": "don't",
+     "startSec": 5.0,
+     "endSec": 5.26
+    },
+    {
+     "text": "know",
+     "startSec": 5.26,
+     "endSec": 5.4
+    },
+    {
+     "text": "which",
+     "startSec": 5.4,
+     "endSec": 5.58
+    },
+    {
+     "text": "one",
+     "startSec": 5.58,
+     "endSec": 5.84
+    },
+    {
+     "text": "to",
+     "startSec": 5.84,
+     "endSec": 6.0
+    },
+    {
+     "text": "choose.",
+     "startSec": 6.0,
+     "endSec": 6.22
+    }
+   ],
+   "linking": [
+    {
+     "span": "which one",
+     "type": "linking",
+     "ipa": "/wɪtʃ‿wʌn/",
+     "noteJa": "which の語尾の /tʃ/ が one の /w/ につながって、間に休止なく「ウィッチワン」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "male",
+   "startSec": 7.702,
+   "endSec": 12.839,
+   "text": "Welcome. Do you like soft cheese or hard cheese? That makes a big difference when you choose.",
+   "translationJa": "いらっしゃいませ。柔らかいチーズと硬いチーズ、どちらがお好きですか。選ぶときはそこが大きなポイントになりますよ。",
+   "chunks": [
+    {
+     "text": "Welcome.",
+     "startSec": 7.702,
+     "endSec": 8.022
+    },
+    {
+     "text": "Do you like soft cheese or hard cheese?",
+     "startSec": 8.342,
+     "endSec": 9.862
+    },
+    {
+     "text": "That makes a big difference when you choose.",
+     "startSec": 10.502,
+     "endSec": 12.142
+    }
+   ],
+   "words": [
+    {
+     "text": "Welcome.",
+     "startSec": 7.702,
+     "endSec": 8.022
+    },
+    {
+     "text": "Do",
+     "startSec": 8.342,
+     "endSec": 8.422
+    },
+    {
+     "text": "you",
+     "startSec": 8.422,
+     "endSec": 8.522
+    },
+    {
+     "text": "like",
+     "startSec": 8.522,
+     "endSec": 8.642
+    },
+    {
+     "text": "soft",
+     "startSec": 8.642,
+     "endSec": 8.902
+    },
+    {
+     "text": "cheese",
+     "startSec": 8.902,
+     "endSec": 9.242
+    },
+    {
+     "text": "or",
+     "startSec": 9.242,
+     "endSec": 9.442
+    },
+    {
+     "text": "hard",
+     "startSec": 9.442,
+     "endSec": 9.642
+    },
+    {
+     "text": "cheese?",
+     "startSec": 9.642,
+     "endSec": 9.862
+    },
+    {
+     "text": "That",
+     "startSec": 10.502,
+     "endSec": 10.642
+    },
+    {
+     "text": "makes",
+     "startSec": 10.642,
+     "endSec": 10.782
+    },
+    {
+     "text": "a",
+     "startSec": 10.782,
+     "endSec": 10.982
+    },
+    {
+     "text": "big",
+     "startSec": 10.982,
+     "endSec": 11.162
+    },
+    {
+     "text": "difference",
+     "startSec": 11.162,
+     "endSec": 11.542
+    },
+    {
+     "text": "when",
+     "startSec": 11.542,
+     "endSec": 11.802
+    },
+    {
+     "text": "you",
+     "startSec": 11.802,
+     "endSec": 11.942
+    },
+    {
+     "text": "choose.",
+     "startSec": 11.942,
+     "endSec": 12.142
+    }
+   ],
+   "linking": [
+    {
+     "span": "That makes",
+     "type": "assimilation",
+     "ipa": "/ðæp‿meɪks/",
+     "noteJa": "That の語尾の /t/ が makes の /m/ に引き寄せられて /p/ になり、「ザット メイクス」ではなく「ザップメイクス」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "startSec": 13.339,
+   "endSec": 20.356,
+   "text": "I like hard cheese, but my friends like many kinds. Can you pick a few for me? Maybe ten pieces in total.",
+   "translationJa": "私は硬いチーズが好きですが、友達はいろいろな種類が好きです。いくつか選んでいただけますか。全部で 10 切れくらいでお願いします。",
+   "chunks": [
+    {
+     "text": "I like hard cheese, but my friends like many kinds.",
+     "startSec": 13.339,
+     "endSec": 16.039
+    },
+    {
+     "text": "Can you pick a few for me?",
+     "startSec": 16.779,
+     "endSec": 17.859
+    },
+    {
+     "text": "Maybe ten pieces in total.",
+     "startSec": 18.239,
+     "endSec": 19.779
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 13.339,
+     "endSec": 13.419
+    },
+    {
+     "text": "like",
+     "startSec": 13.419,
+     "endSec": 13.599
+    },
+    {
+     "text": "hard",
+     "startSec": 13.599,
+     "endSec": 13.879
+    },
+    {
+     "text": "cheese,",
+     "startSec": 13.879,
+     "endSec": 14.199
+    },
+    {
+     "text": "but",
+     "startSec": 14.619,
+     "endSec": 14.739
+    },
+    {
+     "text": "my",
+     "startSec": 14.739,
+     "endSec": 14.879
+    },
+    {
+     "text": "friends",
+     "startSec": 14.879,
+     "endSec": 15.179
+    },
+    {
+     "text": "like",
+     "startSec": 15.179,
+     "endSec": 15.419
+    },
+    {
+     "text": "many",
+     "startSec": 15.419,
+     "endSec": 15.659
+    },
+    {
+     "text": "kinds.",
+     "startSec": 15.659,
+     "endSec": 16.039
+    },
+    {
+     "text": "Can",
+     "startSec": 16.779,
+     "endSec": 16.859
+    },
+    {
+     "text": "you",
+     "startSec": 16.859,
+     "endSec": 16.999
+    },
+    {
+     "text": "pick",
+     "startSec": 16.999,
+     "endSec": 17.179
+    },
+    {
+     "text": "a",
+     "startSec": 17.179,
+     "endSec": 17.319
+    },
+    {
+     "text": "few",
+     "startSec": 17.319,
+     "endSec": 17.459
+    },
+    {
+     "text": "for",
+     "startSec": 17.459,
+     "endSec": 17.699
+    },
+    {
+     "text": "me?",
+     "startSec": 17.699,
+     "endSec": 17.859
+    },
+    {
+     "text": "Maybe",
+     "startSec": 18.239,
+     "endSec": 18.459
+    },
+    {
+     "text": "ten",
+     "startSec": 18.459,
+     "endSec": 18.859
+    },
+    {
+     "text": "pieces",
+     "startSec": 18.859,
+     "endSec": 19.159
+    },
+    {
+     "text": "in",
+     "startSec": 19.159,
+     "endSec": 19.479
+    },
+    {
+     "text": "total.",
+     "startSec": 19.479,
+     "endSec": 19.779
+    }
+   ],
+   "linking": [
+    {
+     "span": "ten pieces",
+     "type": "assimilation",
+     "ipa": "/tɛm‿ˈpiːsɪz/",
+     "noteJa": "ten の語尾の /n/ が pieces の /p/ に引き寄せられて /m/ になり、「テン ピーシズ」ではなく「テムピーシズ」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "startSec": 20.856,
+   "endSec": 28.111,
+   "text": "Sure. This gouda is a good place to start. It's mild and a little sweet. I can cut it into thin slices for you.",
+   "translationJa": "かしこまりました。このゴーダから始めるのがよいでしょう。マイルドで少し甘いですよ。薄くスライスすることもできますよ。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 20.856,
+     "endSec": 21.116
+    },
+    {
+     "text": "This gouda is a good place to start.",
+     "startSec": 21.476,
+     "endSec": 23.216
+    },
+    {
+     "text": "It's mild and a little sweet.",
+     "startSec": 23.736,
+     "endSec": 25.096
+    },
+    {
+     "text": "I can cut it into thin slices for you.",
+     "startSec": 25.636,
+     "endSec": 27.616
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 20.856,
+     "endSec": 21.116
+    },
+    {
+     "text": "This",
+     "startSec": 21.476,
+     "endSec": 21.576
+    },
+    {
+     "text": "gouda",
+     "startSec": 21.576,
+     "endSec": 22.036
+    },
+    {
+     "text": "is",
+     "startSec": 22.036,
+     "endSec": 22.156
+    },
+    {
+     "text": "a",
+     "startSec": 22.156,
+     "endSec": 22.236
+    },
+    {
+     "text": "good",
+     "startSec": 22.236,
+     "endSec": 22.416
+    },
+    {
+     "text": "place",
+     "startSec": 22.416,
+     "endSec": 22.656
+    },
+    {
+     "text": "to",
+     "startSec": 22.656,
+     "endSec": 22.896
+    },
+    {
+     "text": "start.",
+     "startSec": 22.896,
+     "endSec": 23.216
+    },
+    {
+     "text": "It's",
+     "startSec": 23.736,
+     "endSec": 23.896
+    },
+    {
+     "text": "mild",
+     "startSec": 23.896,
+     "endSec": 24.176
+    },
+    {
+     "text": "and",
+     "startSec": 24.176,
+     "endSec": 24.456
+    },
+    {
+     "text": "a",
+     "startSec": 24.456,
+     "endSec": 24.556
+    },
+    {
+     "text": "little",
+     "startSec": 24.556,
+     "endSec": 24.736
+    },
+    {
+     "text": "sweet.",
+     "startSec": 24.736,
+     "endSec": 25.096
+    },
+    {
+     "text": "I",
+     "startSec": 25.636,
+     "endSec": 25.736
+    },
+    {
+     "text": "can",
+     "startSec": 25.736,
+     "endSec": 25.876
+    },
+    {
+     "text": "cut",
+     "startSec": 25.876,
+     "endSec": 26.116
+    },
+    {
+     "text": "it",
+     "startSec": 26.116,
+     "endSec": 26.196
+    },
+    {
+     "text": "into",
+     "startSec": 26.196,
+     "endSec": 26.336
+    },
+    {
+     "text": "thin",
+     "startSec": 26.336,
+     "endSec": 26.616
+    },
+    {
+     "text": "slices",
+     "startSec": 26.616,
+     "endSec": 27.076
+    },
+    {
+     "text": "for",
+     "startSec": 27.076,
+     "endSec": 27.416
+    },
+    {
+     "text": "you.",
+     "startSec": 27.416,
+     "endSec": 27.616
+    }
+   ],
+   "linking": [
+    {
+     "span": "good place",
+     "type": "assimilation",
+     "ipa": "/ɡʊb‿pleɪs/",
+     "noteJa": "good の語尾の /d/ が place の /p/ に引き寄せられて /b/ になり、「グッド プレイス」ではなく「グブプレイス」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "startSec": 28.611,
+   "endSec": 34.092,
+   "text": "That sounds nice. What is that white cheese next to it? It looks like a small cake.",
+   "translationJa": "よさそうですね。隣の白いチーズは何ですか。小さなケーキみたいに見えます。",
+   "chunks": [
+    {
+     "text": "That sounds nice.",
+     "startSec": 28.611,
+     "endSec": 29.431
+    },
+    {
+     "text": "What is that white cheese next to it?",
+     "startSec": 29.431,
+     "endSec": 31.811
+    },
+    {
+     "text": "It looks like a small cake.",
+     "startSec": 32.171,
+     "endSec": 33.511
+    }
+   ],
+   "words": [
+    {
+     "text": "That",
+     "startSec": 28.611,
+     "endSec": 28.811
+    },
+    {
+     "text": "sounds",
+     "startSec": 28.811,
+     "endSec": 29.031
+    },
+    {
+     "text": "nice.",
+     "startSec": 29.031,
+     "endSec": 29.431
+    },
+    {
+     "text": "What",
+     "startSec": 29.431,
+     "endSec": 30.151
+    },
+    {
+     "text": "is",
+     "startSec": 30.151,
+     "endSec": 30.291
+    },
+    {
+     "text": "that",
+     "startSec": 30.291,
+     "endSec": 30.451
+    },
+    {
+     "text": "white",
+     "startSec": 30.451,
+     "endSec": 30.651
+    },
+    {
+     "text": "cheese",
+     "startSec": 30.651,
+     "endSec": 31.031
+    },
+    {
+     "text": "next",
+     "startSec": 31.031,
+     "endSec": 31.291
+    },
+    {
+     "text": "to",
+     "startSec": 31.291,
+     "endSec": 31.611
+    },
+    {
+     "text": "it?",
+     "startSec": 31.611,
+     "endSec": 31.811
+    },
+    {
+     "text": "It",
+     "startSec": 32.171,
+     "endSec": 32.311
+    },
+    {
+     "text": "looks",
+     "startSec": 32.311,
+     "endSec": 32.471
+    },
+    {
+     "text": "like",
+     "startSec": 32.471,
+     "endSec": 32.771
+    },
+    {
+     "text": "a",
+     "startSec": 32.771,
+     "endSec": 32.911
+    },
+    {
+     "text": "small",
+     "startSec": 32.911,
+     "endSec": 33.091
+    },
+    {
+     "text": "cake.",
+     "startSec": 33.091,
+     "endSec": 33.511
+    }
+   ],
+   "linking": [
+    {
+     "span": "next to",
+     "type": "elision",
+     "ipa": "/nɛks‿tə/",
+     "noteJa": "next の語尾の /t/ が落ちて to の /t/ と一つになり、「ネクスト トゥ」ではなく「ネクストゥ」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "startSec": 34.592,
+   "endSec": 40.946,
+   "text": "That's brie. It's very soft, so it's best at room temperature. Would you like to try a small piece before you buy?",
+   "translationJa": "それはブリーです。とても柔らかいので、常温がいちばんおいしいですよ。買う前に少し試してみますか。",
+   "chunks": [
+    {
+     "text": "That's brie.",
+     "startSec": 34.592,
+     "endSec": 35.092
+    },
+    {
+     "text": "It's very soft, so it's best at room temperature.",
+     "startSec": 35.412,
+     "endSec": 37.792
+    },
+    {
+     "text": "Would you like to try a small piece before you buy?",
+     "startSec": 38.492,
+     "endSec": 40.432
+    }
+   ],
+   "words": [
+    {
+     "text": "That's",
+     "startSec": 34.592,
+     "endSec": 34.832
+    },
+    {
+     "text": "brie.",
+     "startSec": 34.832,
+     "endSec": 35.092
+    },
+    {
+     "text": "It's",
+     "startSec": 35.412,
+     "endSec": 35.652
+    },
+    {
+     "text": "very",
+     "startSec": 35.652,
+     "endSec": 35.772
+    },
+    {
+     "text": "soft,",
+     "startSec": 35.772,
+     "endSec": 36.232
+    },
+    {
+     "text": "so",
+     "startSec": 36.552,
+     "endSec": 36.652
+    },
+    {
+     "text": "it's",
+     "startSec": 36.652,
+     "endSec": 36.852
+    },
+    {
+     "text": "best",
+     "startSec": 36.852,
+     "endSec": 37.012
+    },
+    {
+     "text": "at",
+     "startSec": 37.012,
+     "endSec": 37.232
+    },
+    {
+     "text": "room",
+     "startSec": 37.232,
+     "endSec": 37.392
+    },
+    {
+     "text": "temperature.",
+     "startSec": 37.392,
+     "endSec": 37.792
+    },
+    {
+     "text": "Would",
+     "startSec": 38.492,
+     "endSec": 38.572
+    },
+    {
+     "text": "you",
+     "startSec": 38.572,
+     "endSec": 38.692
+    },
+    {
+     "text": "like",
+     "startSec": 38.692,
+     "endSec": 38.812
+    },
+    {
+     "text": "to",
+     "startSec": 38.812,
+     "endSec": 38.952
+    },
+    {
+     "text": "try",
+     "startSec": 38.952,
+     "endSec": 39.112
+    },
+    {
+     "text": "a",
+     "startSec": 39.112,
+     "endSec": 39.252
+    },
+    {
+     "text": "small",
+     "startSec": 39.252,
+     "endSec": 39.432
+    },
+    {
+     "text": "piece",
+     "startSec": 39.432,
+     "endSec": 39.732
+    },
+    {
+     "text": "before",
+     "startSec": 39.732,
+     "endSec": 40.072
+    },
+    {
+     "text": "you",
+     "startSec": 40.072,
+     "endSec": 40.252
+    },
+    {
+     "text": "buy?",
+     "startSec": 40.252,
+     "endSec": 40.432
+    }
+   ],
+   "linking": [
+    {
+     "span": "Would you",
+     "type": "palatalization",
+     "ipa": "/ˈwʊdʒu/",
+     "noteJa": "Would の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「ウドゥ ユー」ではなく「ウジュー」と聞こえます。"
+    },
+    {
+     "span": "best at",
+     "type": "linking",
+     "ipa": "/bɛst‿ət/",
+     "noteJa": "best の語尾の /t/ が at の母音につながって、「ベスト アット」ではなく「ベスタット」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "startSec": 41.446,
+   "endSec": 48.176,
+   "text": "Yes, please. Mmm, it's creamy. I'll take some brie. What kind is that yellow cheese in the corner?",
+   "translationJa": "はい、お願いします。うーん、クリーミーですね。ブリーをください。隅の黄色いチーズは何という種類ですか。",
+   "chunks": [
+    {
+     "text": "Yes, please.",
+     "startSec": 41.446,
+     "endSec": 42.326
+    },
+    {
+     "text": "Mmm, it's creamy.",
+     "startSec": 42.926,
+     "endSec": 43.806
+    },
+    {
+     "text": "I'll take some brie.",
+     "startSec": 44.386,
+     "endSec": 45.246
+    },
+    {
+     "text": "What kind is that yellow cheese in the corner?",
+     "startSec": 45.246,
+     "endSec": 47.586
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 41.446,
+     "endSec": 41.706
+    },
+    {
+     "text": "please.",
+     "startSec": 42.046,
+     "endSec": 42.326
+    },
+    {
+     "text": "Mmm,",
+     "startSec": 42.926,
+     "endSec": 43.026
+    },
+    {
+     "text": "it's",
+     "startSec": 43.326,
+     "endSec": 43.586
+    },
+    {
+     "text": "creamy.",
+     "startSec": 43.586,
+     "endSec": 43.806
+    },
+    {
+     "text": "I'll",
+     "startSec": 44.386,
+     "endSec": 44.546
+    },
+    {
+     "text": "take",
+     "startSec": 44.546,
+     "endSec": 44.746
+    },
+    {
+     "text": "some",
+     "startSec": 44.746,
+     "endSec": 44.966
+    },
+    {
+     "text": "brie.",
+     "startSec": 44.966,
+     "endSec": 45.246
+    },
+    {
+     "text": "What",
+     "startSec": 45.246,
+     "endSec": 45.786
+    },
+    {
+     "text": "kind",
+     "startSec": 45.786,
+     "endSec": 46.006
+    },
+    {
+     "text": "is",
+     "startSec": 46.006,
+     "endSec": 46.246
+    },
+    {
+     "text": "that",
+     "startSec": 46.246,
+     "endSec": 46.386
+    },
+    {
+     "text": "yellow",
+     "startSec": 46.386,
+     "endSec": 46.606
+    },
+    {
+     "text": "cheese",
+     "startSec": 46.606,
+     "endSec": 47.006
+    },
+    {
+     "text": "in",
+     "startSec": 47.006,
+     "endSec": 47.226
+    },
+    {
+     "text": "the",
+     "startSec": 47.226,
+     "endSec": 47.306
+    },
+    {
+     "text": "corner?",
+     "startSec": 47.306,
+     "endSec": 47.586
+    }
+   ],
+   "linking": [
+    {
+     "span": "in the corner?",
+     "type": "assimilation",
+     "ipa": "/ɪn‿nə‿ˈkɔrnər/",
+     "noteJa": "the の /ð/ が直前の in の /n/ に引き寄せられて /n/ になり、「イン ザ コーナー」ではなく「インナコーナー」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "startSec": 48.676,
+   "endSec": 55.068,
+   "text": "That kind is a two-year-old cheddar. It costs a bit more, but it's worth it. It's great on thin crackers.",
+   "translationJa": "それは 2 年物のチェダーです。少し高いですが、その価値はありますよ。薄いクラッカーにのせるとおいしいですよ。",
+   "chunks": [
+    {
+     "text": "That kind is a two-year-old cheddar.",
+     "startSec": 48.676,
+     "endSec": 50.216
+    },
+    {
+     "text": "It costs a bit more, but it's worth it.",
+     "startSec": 50.756,
+     "endSec": 52.756
+    },
+    {
+     "text": "It's great on thin crackers.",
+     "startSec": 53.136,
+     "endSec": 54.496
+    }
+   ],
+   "words": [
+    {
+     "text": "That",
+     "startSec": 48.676,
+     "endSec": 48.816
+    },
+    {
+     "text": "kind",
+     "startSec": 48.816,
+     "endSec": 49.016
+    },
+    {
+     "text": "is",
+     "startSec": 49.016,
+     "endSec": 49.256
+    },
+    {
+     "text": "a",
+     "startSec": 49.256,
+     "endSec": 49.356
+    },
+    {
+     "text": "two-year-old",
+     "startSec": 49.356,
+     "endSec": 49.896
+    },
+    {
+     "text": "cheddar.",
+     "startSec": 49.896,
+     "endSec": 50.216
+    },
+    {
+     "text": "It",
+     "startSec": 50.756,
+     "endSec": 50.876
+    },
+    {
+     "text": "costs",
+     "startSec": 50.876,
+     "endSec": 51.076
+    },
+    {
+     "text": "a",
+     "startSec": 51.076,
+     "endSec": 51.336
+    },
+    {
+     "text": "bit",
+     "startSec": 51.336,
+     "endSec": 51.496
+    },
+    {
+     "text": "more,",
+     "startSec": 51.496,
+     "endSec": 51.796
+    },
+    {
+     "text": "but",
+     "startSec": 52.076,
+     "endSec": 52.176
+    },
+    {
+     "text": "it's",
+     "startSec": 52.176,
+     "endSec": 52.336
+    },
+    {
+     "text": "worth",
+     "startSec": 52.336,
+     "endSec": 52.516
+    },
+    {
+     "text": "it.",
+     "startSec": 52.516,
+     "endSec": 52.756
+    },
+    {
+     "text": "It's",
+     "startSec": 53.136,
+     "endSec": 53.336
+    },
+    {
+     "text": "great",
+     "startSec": 53.336,
+     "endSec": 53.536
+    },
+    {
+     "text": "on",
+     "startSec": 53.536,
+     "endSec": 53.736
+    },
+    {
+     "text": "thin",
+     "startSec": 53.736,
+     "endSec": 53.936
+    },
+    {
+     "text": "crackers.",
+     "startSec": 53.936,
+     "endSec": 54.496
+    }
+   ],
+   "linking": [
+    {
+     "span": "That kind",
+     "type": "assimilation",
+     "ipa": "/ðæk‿kaɪnd/",
+     "noteJa": "That の語尾の /t/ が kind の /k/ に引き寄せられて /k/ になり、「ザット カインド」ではなく「ザッカインド」と聞こえます。"
+    },
+    {
+     "span": "thin crackers.",
+     "type": "assimilation",
+     "ipa": "/θɪŋ‿ˈkrækərz/",
+     "noteJa": "thin の語尾の /n/ が crackers の /k/ に引き寄せられて /ŋ/ になり、「シン クラッカーズ」ではなく「シングクラッカーズ」(ンは舌の奥) と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "startSec": 55.568,
+   "endSec": 61.679,
+   "text": "Great. Should I keep it in the fridge? And how long will it stay fresh? I don't want to waste it.",
+   "translationJa": "よかった。冷蔵庫に入れておいたほうがいいですか。どのくらい新鮮なままですか。無駄にしたくないのです。",
+   "chunks": [
+    {
+     "text": "Great.",
+     "startSec": 55.568,
+     "endSec": 55.868
+    },
+    {
+     "text": "Should I keep it in the fridge?",
+     "startSec": 56.328,
+     "endSec": 57.368
+    },
+    {
+     "text": "And how long will it stay fresh?",
+     "startSec": 58.028,
+     "endSec": 59.368
+    },
+    {
+     "text": "I don't want to waste it.",
+     "startSec": 59.968,
+     "endSec": 61.208
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 55.568,
+     "endSec": 55.868
+    },
+    {
+     "text": "Should",
+     "startSec": 56.328,
+     "endSec": 56.468
+    },
+    {
+     "text": "I",
+     "startSec": 56.468,
+     "endSec": 56.608
+    },
+    {
+     "text": "keep",
+     "startSec": 56.608,
+     "endSec": 56.788
+    },
+    {
+     "text": "it",
+     "startSec": 56.788,
+     "endSec": 56.948
+    },
+    {
+     "text": "in",
+     "startSec": 56.948,
+     "endSec": 57.068
+    },
+    {
+     "text": "the",
+     "startSec": 57.068,
+     "endSec": 57.148
+    },
+    {
+     "text": "fridge?",
+     "startSec": 57.148,
+     "endSec": 57.368
+    },
+    {
+     "text": "And",
+     "startSec": 58.028,
+     "endSec": 58.128
+    },
+    {
+     "text": "how",
+     "startSec": 58.128,
+     "endSec": 58.328
+    },
+    {
+     "text": "long",
+     "startSec": 58.328,
+     "endSec": 58.508
+    },
+    {
+     "text": "will",
+     "startSec": 58.508,
+     "endSec": 58.728
+    },
+    {
+     "text": "it",
+     "startSec": 58.728,
+     "endSec": 58.828
+    },
+    {
+     "text": "stay",
+     "startSec": 58.828,
+     "endSec": 59.028
+    },
+    {
+     "text": "fresh?",
+     "startSec": 59.028,
+     "endSec": 59.368
+    },
+    {
+     "text": "I",
+     "startSec": 59.968,
+     "endSec": 60.088
+    },
+    {
+     "text": "don't",
+     "startSec": 60.088,
+     "endSec": 60.368
+    },
+    {
+     "text": "want",
+     "startSec": 60.368,
+     "endSec": 60.488
+    },
+    {
+     "text": "to",
+     "startSec": 60.488,
+     "endSec": 60.668
+    },
+    {
+     "text": "waste",
+     "startSec": 60.668,
+     "endSec": 60.888
+    },
+    {
+     "text": "it.",
+     "startSec": 60.888,
+     "endSec": 61.208
+    }
+   ],
+   "linking": [
+    {
+     "span": "keep it",
+     "type": "linking",
+     "ipa": "/kiːp‿ɪt/",
+     "noteJa": "keep の語尾の /p/ が it の母音につながって、間に休止なく「キーピット」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "startSec": 62.179,
+   "endSec": 70.352,
+   "text": "Wrap it well and keep it in the back of the fridge. Hard cheese can keep for a month. If you see a little mold, just cut that part off.",
+   "translationJa": "しっかり包んで冷蔵庫の奥に置いてください。硬いチーズは 1 か月持ちます。少しカビが出たら、その部分だけ切り取れば大丈夫です。",
+   "chunks": [
+    {
+     "text": "Wrap it well and keep it in the back of the fridge.",
+     "startSec": 62.179,
+     "endSec": 64.219
+    },
+    {
+     "text": "Hard cheese can keep for a month.",
+     "startSec": 65.119,
+     "endSec": 66.579
+    },
+    {
+     "text": "If you see a little mold, just cut that part off.",
+     "startSec": 66.579,
+     "endSec": 69.459
+    }
+   ],
+   "words": [
+    {
+     "text": "Wrap",
+     "startSec": 62.179,
+     "endSec": 62.339
+    },
+    {
+     "text": "it",
+     "startSec": 62.339,
+     "endSec": 62.479
+    },
+    {
+     "text": "well",
+     "startSec": 62.479,
+     "endSec": 62.699
+    },
+    {
+     "text": "and",
+     "startSec": 62.699,
+     "endSec": 62.959
+    },
+    {
+     "text": "keep",
+     "startSec": 62.959,
+     "endSec": 63.139
+    },
+    {
+     "text": "it",
+     "startSec": 63.139,
+     "endSec": 63.299
+    },
+    {
+     "text": "in",
+     "startSec": 63.299,
+     "endSec": 63.399
+    },
+    {
+     "text": "the",
+     "startSec": 63.399,
+     "endSec": 63.479
+    },
+    {
+     "text": "back",
+     "startSec": 63.479,
+     "endSec": 63.679
+    },
+    {
+     "text": "of",
+     "startSec": 63.679,
+     "endSec": 63.819
+    },
+    {
+     "text": "the",
+     "startSec": 63.819,
+     "endSec": 63.919
+    },
+    {
+     "text": "fridge.",
+     "startSec": 63.919,
+     "endSec": 64.219
+    },
+    {
+     "text": "Hard",
+     "startSec": 65.119,
+     "endSec": 65.339
+    },
+    {
+     "text": "cheese",
+     "startSec": 65.339,
+     "endSec": 65.559
+    },
+    {
+     "text": "can",
+     "startSec": 65.559,
+     "endSec": 65.879
+    },
+    {
+     "text": "keep",
+     "startSec": 65.879,
+     "endSec": 66.059
+    },
+    {
+     "text": "for",
+     "startSec": 66.059,
+     "endSec": 66.259
+    },
+    {
+     "text": "a",
+     "startSec": 66.259,
+     "endSec": 66.359
+    },
+    {
+     "text": "month.",
+     "startSec": 66.359,
+     "endSec": 66.579
+    },
+    {
+     "text": "If",
+     "startSec": 66.579,
+     "endSec": 67.179
+    },
+    {
+     "text": "you",
+     "startSec": 67.179,
+     "endSec": 67.299
+    },
+    {
+     "text": "see",
+     "startSec": 67.299,
+     "endSec": 67.459
+    },
+    {
+     "text": "a",
+     "startSec": 67.459,
+     "endSec": 67.599
+    },
+    {
+     "text": "little",
+     "startSec": 67.599,
+     "endSec": 67.779
+    },
+    {
+     "text": "mold,",
+     "startSec": 67.779,
+     "endSec": 68.059
+    },
+    {
+     "text": "just",
+     "startSec": 68.479,
+     "endSec": 68.599
+    },
+    {
+     "text": "cut",
+     "startSec": 68.599,
+     "endSec": 68.819
+    },
+    {
+     "text": "that",
+     "startSec": 68.819,
+     "endSec": 68.979
+    },
+    {
+     "text": "part",
+     "startSec": 68.979,
+     "endSec": 69.179
+    },
+    {
+     "text": "off.",
+     "startSec": 69.179,
+     "endSec": 69.459
+    }
+   ],
+   "linking": [
+    {
+     "span": "can keep",
+     "type": "assimilation",
+     "ipa": "/kəŋ‿kiːp/",
+     "noteJa": "can の語尾の /n/ が keep の /k/ に引き寄せられて /ŋ/ になり、「キャン キープ」ではなく「キャンキープ」(ンは舌の奥で鳴る音) と聞こえます。"
+    },
+    {
+     "span": "that part",
+     "type": "assimilation",
+     "ipa": "/ðæp‿pɑrt/",
+     "noteJa": "that の語尾の /t/ が part の /p/ に引き寄せられて /p/ になり、「ザット パート」ではなく「ザップパート」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "startSec": 70.852,
+   "endSec": 77.837,
+   "text": "Good to know. I'll take all three. And can I pay with my card? I'll bring some cheese and cake to the party on Monday.",
+   "translationJa": "参考になります。3 つともください。カードで払えますか。月曜日のパーティーにはチーズとケーキを持っていきます。",
+   "chunks": [
+    {
+     "text": "Good to know.",
+     "startSec": 70.852,
+     "endSec": 71.392
+    },
+    {
+     "text": "I'll take all three.",
+     "startSec": 71.752,
+     "endSec": 72.732
+    },
+    {
+     "text": "And can I pay with my card?",
+     "startSec": 73.112,
+     "endSec": 74.332
+    },
+    {
+     "text": "I'll bring some cheese and cake to the party on Monday.",
+     "startSec": 74.832,
+     "endSec": 77.212
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 70.852,
+     "endSec": 71.032
+    },
+    {
+     "text": "to",
+     "startSec": 71.032,
+     "endSec": 71.192
+    },
+    {
+     "text": "know.",
+     "startSec": 71.192,
+     "endSec": 71.392
+    },
+    {
+     "text": "I'll",
+     "startSec": 71.752,
+     "endSec": 71.972
+    },
+    {
+     "text": "take",
+     "startSec": 71.972,
+     "endSec": 72.152
+    },
+    {
+     "text": "all",
+     "startSec": 72.152,
+     "endSec": 72.412
+    },
+    {
+     "text": "three.",
+     "startSec": 72.412,
+     "endSec": 72.732
+    },
+    {
+     "text": "And",
+     "startSec": 73.112,
+     "endSec": 73.252
+    },
+    {
+     "text": "can",
+     "startSec": 73.252,
+     "endSec": 73.392
+    },
+    {
+     "text": "I",
+     "startSec": 73.392,
+     "endSec": 73.532
+    },
+    {
+     "text": "pay",
+     "startSec": 73.532,
+     "endSec": 73.712
+    },
+    {
+     "text": "with",
+     "startSec": 73.712,
+     "endSec": 73.892
+    },
+    {
+     "text": "my",
+     "startSec": 73.892,
+     "endSec": 74.032
+    },
+    {
+     "text": "card?",
+     "startSec": 74.032,
+     "endSec": 74.332
+    },
+    {
+     "text": "I'll",
+     "startSec": 74.832,
+     "endSec": 75.012
+    },
+    {
+     "text": "bring",
+     "startSec": 75.012,
+     "endSec": 75.172
+    },
+    {
+     "text": "some",
+     "startSec": 75.172,
+     "endSec": 75.392
+    },
+    {
+     "text": "cheese",
+     "startSec": 75.392,
+     "endSec": 75.652
+    },
+    {
+     "text": "and",
+     "startSec": 75.652,
+     "endSec": 75.912
+    },
+    {
+     "text": "cake",
+     "startSec": 75.912,
+     "endSec": 76.092
+    },
+    {
+     "text": "to",
+     "startSec": 76.092,
+     "endSec": 76.352
+    },
+    {
+     "text": "the",
+     "startSec": 76.352,
+     "endSec": 76.432
+    },
+    {
+     "text": "party",
+     "startSec": 76.432,
+     "endSec": 76.652
+    },
+    {
+     "text": "on",
+     "startSec": 76.652,
+     "endSec": 76.952
+    },
+    {
+     "text": "Monday.",
+     "startSec": 76.952,
+     "endSec": 77.212
+    }
+   ],
+   "linking": [
+    {
+     "span": "and cake",
+     "type": "assimilation",
+     "ipa": "/əŋ‿keɪk/",
+     "noteJa": "and の /d/ が落ち、残った /n/ が cake の /k/ に引き寄せられて /ŋ/ になり、「アンド ケイク」ではなく「アンケイク」(ンは舌の奥) と聞こえます。"
+    },
+    {
+     "span": "on Monday.",
+     "type": "assimilation",
+     "ipa": "/ɑm‿ˈmʌndeɪ/",
+     "noteJa": "on の語尾の /n/ が Monday の /m/ に引き寄せられて /m/ になり、「オン マンデイ」ではなく「オムマンデイ」と聞こえます。"
+    }
+   ]
+  }
+ ]
+}

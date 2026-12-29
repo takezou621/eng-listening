@@ -1,0 +1,262 @@
+{
+  "id": "at-the-coffee-roaster",
+  "title": "At the Coffee Roaster",
+  "titleJa": "コーヒー店で豆を挽いてもらう",
+  "type": "conversation",
+  "level": "beginner",
+  "category": "coffee-roaster",
+  "speakerNames": {
+    "female": "Customer",
+    "male": "Staff"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "female",
+      "text": "Hello. I'd like to buy some coffee beans, but I don't know much about coffee. Could you help me?",
+      "chunks": [
+        "Hello.",
+        "I'd like to buy some coffee beans,",
+        "but I don't know much about coffee.",
+        "Could you help me?"
+      ],
+      "translationJa": "こんにちは。コーヒー豆を買いたいのですが、コーヒーについてあまり詳しくないのです。手伝っていただけますか。",
+      "linking": [
+        {
+          "span": "Could you",
+          "type": "palatalization",
+          "ipa": "/ˈkʊdʒu/",
+          "noteJa": "Could の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「クドゥ ユー」ではなく「クジュー」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "male",
+      "text": "Of course. Do you like your coffee more sour or more bitter? That will help me pick one for you.",
+      "chunks": [
+        "Of course.",
+        "Do you like your coffee more sour or more bitter?",
+        "That will help me pick one for you."
+      ],
+      "translationJa": "もちろんです。酸味が強いのと苦味が強いの、どちらがお好みですか。それが分かれば選びやすいのです。",
+      "linking": [
+        {
+          "span": "pick one",
+          "type": "linking",
+          "ipa": "/pɪk‿wʌn/",
+          "noteJa": "pick の語尾の /k/ が one の /w/ につながって、間に休止なく「ピックワン」と聞こえます。"
+        },
+        {
+          "span": "Do you",
+          "type": "reduction",
+          "ipa": "/dəjə/",
+          "noteJa": "Do が /də/、you が /jə/ に弱まって、「ドゥー ユー」ではなく「ダヤ」のように短く聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "female",
+      "text": "I like it a little bitter, but not too strong. I usually add milk. This year I want to try something new.",
+      "chunks": [
+        "I like it a little bitter,",
+        "but not too strong.",
+        "I usually add milk.",
+        "This year I want to try something new."
+      ],
+      "translationJa": "少し苦いのが好きですが、濃すぎるのはだめです。たいていミルクを入れます。今年は新しいものに挑戦してみたいのです。",
+      "linking": [
+        {
+          "span": "This year",
+          "type": "palatalization",
+          "ipa": "/ðɪʃ‿jɪr/",
+          "noteJa": "This の語尾の /s/ が year の /j/ と融合して /ʃ/ になり、「ディス イヤー」ではなく「ディシィヤー」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "male",
+      "text": "Then I'd suggest this bag from Guatemala. It's actually our most popular one. Next year it may be different, but right now everyone loves it.",
+      "chunks": [
+        "Then I'd suggest this bag from Guatemala.",
+        "It's actually our most popular one.",
+        "Next year it may be different,",
+        "but right now everyone loves it."
+      ],
+      "translationJa": "では、このグアテマラの袋がおすすめです。実はいちばん人気の商品なんですよ。来年は変わるかもしれませんが、今はみんなに好まれています。",
+      "linking": [
+        {
+          "span": "actually",
+          "type": "palatalization",
+          "ipa": "/ˈæktʃuəli/",
+          "noteJa": "actually の /t/ が /j/ と融合して /tʃ/ になり、「アクトゥアリー」ではなく「アクチュアリー」と聞こえます。"
+        },
+        {
+          "span": "Next year",
+          "type": "palatalization",
+          "ipa": "/nɛkʃ‿jɪr/",
+          "noteJa": "Next の語尾の /t/ が落ち、残った /s/ が year の /j/ と融合して /ʃ/ になり、「ネクスト イヤー」ではなく「ネクシィヤー」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "female",
+      "text": "Sounds good. I have a simple coffee maker at home, so could you grind the beans for me? I don't need them very fine.",
+      "chunks": [
+        "Sounds good.",
+        "I have a simple coffee maker at home,",
+        "so could you grind the beans for me?",
+        "I don't need them very fine."
+      ],
+      "translationJa": "よさそうですね。家のコーヒーメーカーは簡単なものなので、豆を挽いていただけますか。あまり細かく挽く必要はないのです。",
+      "linking": [
+        {
+          "span": "could you",
+          "type": "palatalization",
+          "ipa": "/ˈkʊdʒu/",
+          "noteJa": "could の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「クドゥ ユー」ではなく「クジュー」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "male",
+      "text": "Sure. I'll get your beans ground medium. Would you like to try a cup first? We have a fresh pot ready.",
+      "chunks": [
+        "Sure.",
+        "I'll get your beans ground medium.",
+        "Would you like to try a cup first?",
+        "We have a fresh pot ready."
+      ],
+      "translationJa": "かしこまりました。豆は中挽きにしておきますね。まず一杯試してみますか。淹れたてのポットがございます。",
+      "linking": [
+        {
+          "span": "get your",
+          "type": "palatalization",
+          "ipa": "/ˈɡɛtʃər/",
+          "noteJa": "get の語尾の /t/ が your の /j/ と融合して /tʃ/ になり、「ゲット ヨア」ではなく「ゲチャー」と聞こえます。"
+        },
+        {
+          "span": "Would you",
+          "type": "palatalization",
+          "ipa": "/ˈwʊdʒu/",
+          "noteJa": "Would の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「ウドゥ ユー」ではなく「ウジュー」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "female",
+      "text": "Yes, please. Mmm, it's smooth and a little sweet. I'll take it. Does your shop also sell paper filters?",
+      "chunks": [
+        "Yes, please.",
+        "Mmm, it's smooth and a little sweet.",
+        "I'll take it.",
+        "Does your shop also sell paper filters?"
+      ],
+      "translationJa": "はい、お願いします。うーん、まろやかで少し甘いですね。これにします。お店では紙のフィルターも売っていますか。",
+      "linking": [
+        {
+          "span": "Does your",
+          "type": "palatalization",
+          "ipa": "/ˈdʌʒər/",
+          "noteJa": "Does の語尾の /z/ が your の /j/ と融合して /ʒ/ になり、「ダズ ヨア」ではなく「ダジャー」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "male",
+      "text": "We do. I'll let you in on a tip: if you keep the beans in a closed bag, they stay fresh for about a month.",
+      "chunks": [
+        "We do.",
+        "I'll let you in on a tip:",
+        "if you keep the beans in a closed bag,",
+        "they stay fresh for about a month."
+      ],
+      "translationJa": "売っています。一つ教えておきますね。豆を閉じた袋に入れておけば、1 か月ほど新鮮なままです。",
+      "linking": [
+        {
+          "span": "let you",
+          "type": "palatalization",
+          "ipa": "/ˈlɛtʃu/",
+          "noteJa": "let の語尾の /t/ が you の /j/ と融合して /tʃ/ になり、「レット ユー」ではなく「レチュー」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "female",
+      "text": "Great. I'll take one bag and two packs of filters. How much is it altogether?",
+      "chunks": [
+        "Great.",
+        "I'll take one bag and two packs of filters.",
+        "How much is it altogether?"
+      ],
+      "translationJa": "よかった。豆を一袋とフィルターを 2 包みください。全部でいくらですか。",
+      "linking": [
+        {
+          "span": "take one",
+          "type": "linking",
+          "ipa": "/teɪk‿wʌn/",
+          "noteJa": "take の語尾の /k/ が one の /w/ につながって、間に休止なく「テイクワン」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "male",
+      "text": "It's twelve dollars. I'll put the beans in this brown bag. As you can see, the roast date is on the back. Enjoy your coffee!",
+      "chunks": [
+        "It's twelve dollars.",
+        "I'll put the beans in this brown bag.",
+        "As you can see, the roast date is on the back.",
+        "Enjoy your coffee!"
+      ],
+      "translationJa": "12 ドルです。豆はこの茶色の袋にお入れしますね。ご覧のとおり、焙煎日は裏面にあります。コーヒーを楽しんでください。",
+      "linking": [
+        {
+          "span": "brown bag.",
+          "type": "assimilation",
+          "ipa": "/braʊm‿bæɡ/",
+          "noteJa": "brown の語尾の /n/ が bag の /b/ に引き寄せられて /m/ になり、「ブラウン バッグ」ではなく「ブラウムバッグ」と聞こえます。"
+        },
+        {
+          "span": "As you",
+          "type": "palatalization",
+          "ipa": "/əʒu/",
+          "noteJa": "As の語尾の /z/ が you の /j/ と融合して /ʒ/ になり、「アズ ユー」ではなく「アジュー」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "male",
+      "text": "Wait, I almost forgot. Here's your free gift. It's a small picture card that shows how the beans grow. Come again!",
+      "chunks": [
+        "Wait, I almost forgot.",
+        "Here's your free gift.",
+        "It's a small picture card that shows how the beans grow.",
+        "Come again!"
+      ],
+      "translationJa": "あっ、言い忘れていました。これは無料のプレゼントです。豆の育ち方が写真で分かる小さなカードですよ。またお越しください。",
+      "linking": [
+        {
+          "span": "Here's your",
+          "type": "palatalization",
+          "ipa": "/ˈhɪrʒər/",
+          "noteJa": "Here's の語尾の /z/ が your の /j/ と融合して /ʒ/ になり、「ヒアズ ヨア」ではなく「ヒアジャー」と聞こえます。"
+        },
+        {
+          "span": "picture",
+          "type": "palatalization",
+          "ipa": "/ˈpɪktʃər/",
+          "noteJa": "picture の /t/ が /j/ と融合して /tʃ/ になり、「ピクテュア」ではなく「ピクチャー」と聞こえます。"
+        }
+      ]
+    }
+  ]
+}
