@@ -1,0 +1,109 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "at-the-tourist-information-center",
+ "lines": {
+  "L01_male.wav": {
+   "index": 1,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Good morning. Is this the right place to ask about bus tours?",
+   "chars": 61,
+   "durationSec": 3.516,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_female.wav": {
+   "index": 2,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Yes, it is. We have three tours. The most popular one goes to the old temple in the morning.",
+   "chars": 92,
+   "durationSec": 6.645,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_male.wav": {
+   "index": 3,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "That sounds good. How long does it take? I only have today and tomorrow.",
+   "chars": 72,
+   "durationSec": 4.641,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_female.wav": {
+   "index": 4,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "It takes about three hours. The bus is air-conditioned, and it goes along the coast, so you can see the ocean.",
+   "chars": 110,
+   "durationSec": 6.998,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_male.wav": {
+   "index": 5,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Three hours is fine. Do we also get some free time to walk around?",
+   "chars": 66,
+   "durationSec": 3.936,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_female.wav": {
+   "index": 6,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Yes, you get forty minutes at the temple. You can buy a lucky charm or try a local snack there.",
+   "chars": 95,
+   "durationSec": 6.423,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_male.wav": {
+   "index": 7,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Great. My wife wants to take photos. Is the area open to everyone?",
+   "chars": 66,
+   "durationSec": 4.533,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_female.wav": {
+   "index": 8,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Yes, it is. The garden is open, so you can go in and enjoy the view.",
+   "chars": 68,
+   "durationSec": 5.197,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_male.wav": {
+   "index": 9,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Perfect. I'd like two tickets, please. How much are they altogether?",
+   "chars": 68,
+   "durationSec": 4.246,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_female.wav": {
+   "index": 10,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "It's four thousand yen for two. The bus goes out at nine, so please be here a little early.",
+   "chars": 91,
+   "durationSec": 5.996,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 0,
+  "lessonRequests": 0,
+  "monthChars": 131538,
+  "monthRequests": 1682,
+  "monthlyStopChars": 900000
+ }
+}

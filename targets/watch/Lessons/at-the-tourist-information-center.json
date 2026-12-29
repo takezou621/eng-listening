@@ -1,0 +1,1219 @@
+{
+ "id": "at-the-tourist-information-center",
+ "title": "At the Tourist Information Center",
+ "titleJa": "観光案内所でバスツアーを聞く",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "tourist-information-center",
+ "audio": "audio.m4a",
+ "durationSec": 56.63,
+ "speakerNames": {
+  "female": "Staff",
+  "male": "Tourist"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-29T19:13:32Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "male",
+   "startSec": 0.0,
+   "endSec": 3.516,
+   "text": "Good morning. Is this the right place to ask about bus tours?",
+   "translationJa": "おはようございます。バスツアーについて聞くのはここで合っていますか。",
+   "chunks": [
+    {
+     "text": "Good morning.",
+     "startSec": 0.0,
+     "endSec": 0.46
+    },
+    {
+     "text": "Is this the right place to ask about bus tours?",
+     "startSec": 0.82,
+     "endSec": 2.88
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 0.0,
+     "endSec": 0.14
+    },
+    {
+     "text": "morning.",
+     "startSec": 0.14,
+     "endSec": 0.46
+    },
+    {
+     "text": "Is",
+     "startSec": 0.82,
+     "endSec": 0.92
+    },
+    {
+     "text": "this",
+     "startSec": 0.92,
+     "endSec": 1.06
+    },
+    {
+     "text": "the",
+     "startSec": 1.06,
+     "endSec": 1.24
+    },
+    {
+     "text": "right",
+     "startSec": 1.24,
+     "endSec": 1.4
+    },
+    {
+     "text": "place",
+     "startSec": 1.4,
+     "endSec": 1.68
+    },
+    {
+     "text": "to",
+     "startSec": 1.68,
+     "endSec": 1.94
+    },
+    {
+     "text": "ask",
+     "startSec": 1.94,
+     "endSec": 2.12
+    },
+    {
+     "text": "about",
+     "startSec": 2.12,
+     "endSec": 2.38
+    },
+    {
+     "text": "bus",
+     "startSec": 2.38,
+     "endSec": 2.62
+    },
+    {
+     "text": "tours?",
+     "startSec": 2.62,
+     "endSec": 2.88
+    }
+   ],
+   "linking": [
+    {
+     "span": "to ask",
+     "type": "intrusion",
+     "ipa": "/tu‿w‿ˈæsk/",
+     "noteJa": "to の母音の後に ask の母音が続く間に /w/ が挟まり、「トゥ アスク」ではなく「トゥワスク」に聞こえます。"
+    },
+    {
+     "span": "Good morning.",
+     "type": "elision",
+     "ipa": "/ɡʊ‿ˈmɔrnɪŋ/",
+     "noteJa": "Good の語尾の /d/ が morning の /m/ の前で脱落し、「グッド モーニング」ではなく「グッモーニング」に聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "female",
+   "startSec": 4.016,
+   "endSec": 10.661,
+   "text": "Yes, it is. We have three tours. The most popular one goes to the old temple in the morning.",
+   "translationJa": "はい、そうです。ツアーは 3 つあります。一番人気なのは、午前に古いお寺へ行くコースです。",
+   "chunks": [
+    {
+     "text": "Yes, it is.",
+     "startSec": 4.016,
+     "endSec": 4.996
+    },
+    {
+     "text": "We have three tours.",
+     "startSec": 5.416,
+     "endSec": 6.396
+    },
+    {
+     "text": "The most popular one goes to the old temple in the morning.",
+     "startSec": 6.396,
+     "endSec": 9.776
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 4.016,
+     "endSec": 4.296
+    },
+    {
+     "text": "it",
+     "startSec": 4.636,
+     "endSec": 4.776
+    },
+    {
+     "text": "is.",
+     "startSec": 4.776,
+     "endSec": 4.996
+    },
+    {
+     "text": "We",
+     "startSec": 5.416,
+     "endSec": 5.576
+    },
+    {
+     "text": "have",
+     "startSec": 5.576,
+     "endSec": 5.776
+    },
+    {
+     "text": "three",
+     "startSec": 5.776,
+     "endSec": 6.076
+    },
+    {
+     "text": "tours.",
+     "startSec": 6.076,
+     "endSec": 6.396
+    },
+    {
+     "text": "The",
+     "startSec": 6.396,
+     "endSec": 7.036
+    },
+    {
+     "text": "most",
+     "startSec": 7.036,
+     "endSec": 7.236
+    },
+    {
+     "text": "popular",
+     "startSec": 7.236,
+     "endSec": 7.736
+    },
+    {
+     "text": "one",
+     "startSec": 7.736,
+     "endSec": 8.056
+    },
+    {
+     "text": "goes",
+     "startSec": 8.056,
+     "endSec": 8.256
+    },
+    {
+     "text": "to",
+     "startSec": 8.256,
+     "endSec": 8.476
+    },
+    {
+     "text": "the",
+     "startSec": 8.476,
+     "endSec": 8.576
+    },
+    {
+     "text": "old",
+     "startSec": 8.576,
+     "endSec": 8.756
+    },
+    {
+     "text": "temple",
+     "startSec": 8.756,
+     "endSec": 9.056
+    },
+    {
+     "text": "in",
+     "startSec": 9.056,
+     "endSec": 9.376
+    },
+    {
+     "text": "the",
+     "startSec": 9.376,
+     "endSec": 9.456
+    },
+    {
+     "text": "morning.",
+     "startSec": 9.456,
+     "endSec": 9.776
+    }
+   ],
+   "linking": [
+    {
+     "span": "the old",
+     "type": "intrusion",
+     "ipa": "/ði‿j‿oʊld/",
+     "noteJa": "the の母音の後に old の母音が続く間に /j/ が挟まり、「ジ オールド」ではなく「ジヨールド」に聞こえます。"
+    },
+    {
+     "span": "it is.",
+     "type": "linking",
+     "ipa": "/ɪt‿ɪz/",
+     "noteJa": "it の語尾の /t/ が is の母音に続けて発音され、「イト イズ」が「ィティズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "startSec": 11.161,
+   "endSec": 15.802,
+   "text": "That sounds good. How long does it take? I only have today and tomorrow.",
+   "translationJa": "それは良さそうですね。どのくらいかかりますか。今日と明日しか時間がないんです。",
+   "chunks": [
+    {
+     "text": "That sounds good.",
+     "startSec": 11.161,
+     "endSec": 11.961
+    },
+    {
+     "text": "How long does it take?",
+     "startSec": 12.301,
+     "endSec": 13.241
+    },
+    {
+     "text": "I only have today and tomorrow.",
+     "startSec": 13.721,
+     "endSec": 15.021
+    }
+   ],
+   "words": [
+    {
+     "text": "That",
+     "startSec": 11.161,
+     "endSec": 11.301
+    },
+    {
+     "text": "sounds",
+     "startSec": 11.301,
+     "endSec": 11.561
+    },
+    {
+     "text": "good.",
+     "startSec": 11.561,
+     "endSec": 11.961
+    },
+    {
+     "text": "How",
+     "startSec": 12.301,
+     "endSec": 12.441
+    },
+    {
+     "text": "long",
+     "startSec": 12.441,
+     "endSec": 12.641
+    },
+    {
+     "text": "does",
+     "startSec": 12.641,
+     "endSec": 12.861
+    },
+    {
+     "text": "it",
+     "startSec": 12.861,
+     "endSec": 12.981
+    },
+    {
+     "text": "take?",
+     "startSec": 12.981,
+     "endSec": 13.241
+    },
+    {
+     "text": "I",
+     "startSec": 13.721,
+     "endSec": 13.801
+    },
+    {
+     "text": "only",
+     "startSec": 13.801,
+     "endSec": 13.961
+    },
+    {
+     "text": "have",
+     "startSec": 13.961,
+     "endSec": 14.241
+    },
+    {
+     "text": "today",
+     "startSec": 14.241,
+     "endSec": 14.481
+    },
+    {
+     "text": "and",
+     "startSec": 14.481,
+     "endSec": 14.781
+    },
+    {
+     "text": "tomorrow.",
+     "startSec": 14.781,
+     "endSec": 15.021
+    }
+   ],
+   "linking": [
+    {
+     "span": "today and",
+     "type": "intrusion",
+     "ipa": "/təˈdeɪ‿j‿ənd/",
+     "noteJa": "today の母音の後に and の母音が続く間に /j/ が挟まり、「トゥデイ アンド」ではなく「トゥデイャンド」に聞こえます。"
+    },
+    {
+     "span": "does it",
+     "type": "linking",
+     "ipa": "/dʌz‿ɪt/",
+     "noteJa": "does の語尾の /z/ が it の母音に続けて発音され、「ダズ イット」が「ダズィット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "startSec": 16.302,
+   "endSec": 23.299,
+   "text": "It takes about three hours. The bus is air-conditioned, and it goes along the coast, so you can see the ocean.",
+   "translationJa": "3 時間ほどかかります。バスは冷房付きで、海岸沿いを走るので海が見えますよ。",
+   "chunks": [
+    {
+     "text": "It takes about three hours.",
+     "startSec": 16.302,
+     "endSec": 17.682
+    },
+    {
+     "text": "The bus is air-conditioned,",
+     "startSec": 18.302,
+     "endSec": 19.222
+    },
+    {
+     "text": "and it goes along the coast, so you can see the ocean.",
+     "startSec": 19.222,
+     "endSec": 22.362
+    }
+   ],
+   "words": [
+    {
+     "text": "It",
+     "startSec": 16.302,
+     "endSec": 16.422
+    },
+    {
+     "text": "takes",
+     "startSec": 16.422,
+     "endSec": 16.622
+    },
+    {
+     "text": "about",
+     "startSec": 16.622,
+     "endSec": 16.942
+    },
+    {
+     "text": "three",
+     "startSec": 16.942,
+     "endSec": 17.262
+    },
+    {
+     "text": "hours.",
+     "startSec": 17.262,
+     "endSec": 17.682
+    },
+    {
+     "text": "The",
+     "startSec": 18.302,
+     "endSec": 18.382
+    },
+    {
+     "text": "bus",
+     "startSec": 18.382,
+     "endSec": 18.582
+    },
+    {
+     "text": "is",
+     "startSec": 18.582,
+     "endSec": 18.802
+    },
+    {
+     "text": "air-conditioned,",
+     "startSec": 18.802,
+     "endSec": 19.222
+    },
+    {
+     "text": "and",
+     "startSec": 19.222,
+     "endSec": 19.722
+    },
+    {
+     "text": "it",
+     "startSec": 19.722,
+     "endSec": 19.862
+    },
+    {
+     "text": "goes",
+     "startSec": 19.862,
+     "endSec": 20.042
+    },
+    {
+     "text": "along",
+     "startSec": 20.042,
+     "endSec": 20.302
+    },
+    {
+     "text": "the",
+     "startSec": 20.302,
+     "endSec": 20.502
+    },
+    {
+     "text": "coast,",
+     "startSec": 20.502,
+     "endSec": 20.782
+    },
+    {
+     "text": "so",
+     "startSec": 21.262,
+     "endSec": 21.422
+    },
+    {
+     "text": "you",
+     "startSec": 21.422,
+     "endSec": 21.542
+    },
+    {
+     "text": "can",
+     "startSec": 21.542,
+     "endSec": 21.682
+    },
+    {
+     "text": "see",
+     "startSec": 21.682,
+     "endSec": 21.902
+    },
+    {
+     "text": "the",
+     "startSec": 21.902,
+     "endSec": 22.042
+    },
+    {
+     "text": "ocean.",
+     "startSec": 22.042,
+     "endSec": 22.362
+    }
+   ],
+   "linking": [
+    {
+     "span": "goes along",
+     "type": "linking",
+     "ipa": "/ɡoʊz‿əˈlɔŋ/",
+     "noteJa": "goes の語尾の /z/ が along の母音に続けて発音され、「ゴーズ アロング」が「ゴーザロング」のように聞こえます。"
+    },
+    {
+     "span": "takes about",
+     "type": "linking",
+     "ipa": "/teɪks‿əˈbaʊt/",
+     "noteJa": "takes の語尾の /s/ が about の母音に続けて発音され、「テイクス アバウト」が「テイクサバウト」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "startSec": 23.799,
+   "endSec": 27.736,
+   "text": "Three hours is fine. Do we also get some free time to walk around?",
+   "translationJa": "3 時間で大丈夫です。自由に散歩できる時間もありますか。",
+   "chunks": [
+    {
+     "text": "Three hours is fine.",
+     "startSec": 23.799,
+     "endSec": 24.859
+    },
+    {
+     "text": "Do we also get some free time to walk around?",
+     "startSec": 25.159,
+     "endSec": 27.159
+    }
+   ],
+   "words": [
+    {
+     "text": "Three",
+     "startSec": 23.799,
+     "endSec": 23.979
+    },
+    {
+     "text": "hours",
+     "startSec": 23.979,
+     "endSec": 24.279
+    },
+    {
+     "text": "is",
+     "startSec": 24.279,
+     "endSec": 24.499
+    },
+    {
+     "text": "fine.",
+     "startSec": 24.499,
+     "endSec": 24.859
+    },
+    {
+     "text": "Do",
+     "startSec": 25.159,
+     "endSec": 25.299
+    },
+    {
+     "text": "we",
+     "startSec": 25.299,
+     "endSec": 25.419
+    },
+    {
+     "text": "also",
+     "startSec": 25.419,
+     "endSec": 25.639
+    },
+    {
+     "text": "get",
+     "startSec": 25.639,
+     "endSec": 25.919
+    },
+    {
+     "text": "some",
+     "startSec": 25.919,
+     "endSec": 26.099
+    },
+    {
+     "text": "free",
+     "startSec": 26.099,
+     "endSec": 26.319
+    },
+    {
+     "text": "time",
+     "startSec": 26.319,
+     "endSec": 26.599
+    },
+    {
+     "text": "to",
+     "startSec": 26.599,
+     "endSec": 26.739
+    },
+    {
+     "text": "walk",
+     "startSec": 26.739,
+     "endSec": 26.899
+    },
+    {
+     "text": "around?",
+     "startSec": 26.899,
+     "endSec": 27.159
+    }
+   ],
+   "linking": [
+    {
+     "span": "Three hours",
+     "type": "intrusion",
+     "ipa": "/θri‿j‿ˈaʊərz/",
+     "noteJa": "Three の母音の後に hours の母音が続く間に /j/ が挟まり、「スリー アワーズ」ではなく「スリーヤワーズ」に聞こえます。"
+    },
+    {
+     "span": "we also",
+     "type": "intrusion",
+     "ipa": "/wi‿j‿ˈɔlsoʊ/",
+     "noteJa": "we の母音の後に also の母音が続く間に /j/ が挟まり、「ウィ オールソー」ではなく「ウィヨールソー」に聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "startSec": 28.236,
+   "endSec": 34.658,
+   "text": "Yes, you get forty minutes at the temple. You can buy a lucky charm or try a local snack there.",
+   "translationJa": "はい、お寺では 40 分の自由時間があります。お守りを買ったり、地元の軽食を試したりできますよ。",
+   "chunks": [
+    {
+     "text": "Yes, you get forty minutes at the temple.",
+     "startSec": 28.236,
+     "endSec": 30.576
+    },
+    {
+     "text": "You can buy a lucky charm",
+     "startSec": 31.136,
+     "endSec": 32.256
+    },
+    {
+     "text": "or try a local snack there.",
+     "startSec": 32.256,
+     "endSec": 33.836
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 28.236,
+     "endSec": 28.496
+    },
+    {
+     "text": "you",
+     "startSec": 28.876,
+     "endSec": 29.096
+    },
+    {
+     "text": "get",
+     "startSec": 29.096,
+     "endSec": 29.256
+    },
+    {
+     "text": "forty",
+     "startSec": 29.256,
+     "endSec": 29.576
+    },
+    {
+     "text": "minutes",
+     "startSec": 29.576,
+     "endSec": 29.896
+    },
+    {
+     "text": "at",
+     "startSec": 29.896,
+     "endSec": 30.136
+    },
+    {
+     "text": "the",
+     "startSec": 30.136,
+     "endSec": 30.256
+    },
+    {
+     "text": "temple.",
+     "startSec": 30.256,
+     "endSec": 30.576
+    },
+    {
+     "text": "You",
+     "startSec": 31.136,
+     "endSec": 31.236
+    },
+    {
+     "text": "can",
+     "startSec": 31.236,
+     "endSec": 31.396
+    },
+    {
+     "text": "buy",
+     "startSec": 31.396,
+     "endSec": 31.556
+    },
+    {
+     "text": "a",
+     "startSec": 31.556,
+     "endSec": 31.696
+    },
+    {
+     "text": "lucky",
+     "startSec": 31.696,
+     "endSec": 31.936
+    },
+    {
+     "text": "charm",
+     "startSec": 31.936,
+     "endSec": 32.256
+    },
+    {
+     "text": "or",
+     "startSec": 32.256,
+     "endSec": 32.576
+    },
+    {
+     "text": "try",
+     "startSec": 32.576,
+     "endSec": 32.756
+    },
+    {
+     "text": "a",
+     "startSec": 32.756,
+     "endSec": 32.936
+    },
+    {
+     "text": "local",
+     "startSec": 32.936,
+     "endSec": 33.116
+    },
+    {
+     "text": "snack",
+     "startSec": 33.116,
+     "endSec": 33.496
+    },
+    {
+     "text": "there.",
+     "startSec": 33.496,
+     "endSec": 33.836
+    }
+   ],
+   "linking": [
+    {
+     "span": "buy a",
+     "type": "intrusion",
+     "ipa": "/baɪ‿j‿ə/",
+     "noteJa": "buy の母音の後に a の母音が続く間に /j/ が挟まり、「バイ ア」ではなく「バイヤ」に聞こえます。"
+    },
+    {
+     "span": "try a",
+     "type": "intrusion",
+     "ipa": "/traɪ‿j‿ə/",
+     "noteJa": "try の母音の後に a の母音が続く間に /j/ が挟まり、「トライ ア」ではなく「トライヤ」に聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "startSec": 35.158,
+   "endSec": 39.691,
+   "text": "Great. My wife wants to take photos. Is the area open to everyone?",
+   "translationJa": "いいですね。妻が写真を撮りたがっているんです。その一帯は誰でも入れますか。",
+   "chunks": [
+    {
+     "text": "Great.",
+     "startSec": 35.158,
+     "endSec": 35.378
+    },
+    {
+     "text": "My wife wants to take photos.",
+     "startSec": 35.758,
+     "endSec": 37.058
+    },
+    {
+     "text": "Is the area open to everyone?",
+     "startSec": 37.058,
+     "endSec": 39.118
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 35.158,
+     "endSec": 35.378
+    },
+    {
+     "text": "My",
+     "startSec": 35.758,
+     "endSec": 35.898
+    },
+    {
+     "text": "wife",
+     "startSec": 35.898,
+     "endSec": 36.158
+    },
+    {
+     "text": "wants",
+     "startSec": 36.158,
+     "endSec": 36.398
+    },
+    {
+     "text": "to",
+     "startSec": 36.398,
+     "endSec": 36.578
+    },
+    {
+     "text": "take",
+     "startSec": 36.578,
+     "endSec": 36.738
+    },
+    {
+     "text": "photos.",
+     "startSec": 36.738,
+     "endSec": 37.058
+    },
+    {
+     "text": "Is",
+     "startSec": 37.058,
+     "endSec": 37.878
+    },
+    {
+     "text": "the",
+     "startSec": 37.878,
+     "endSec": 37.998
+    },
+    {
+     "text": "area",
+     "startSec": 37.998,
+     "endSec": 38.198
+    },
+    {
+     "text": "open",
+     "startSec": 38.198,
+     "endSec": 38.618
+    },
+    {
+     "text": "to",
+     "startSec": 38.618,
+     "endSec": 38.818
+    },
+    {
+     "text": "everyone?",
+     "startSec": 38.818,
+     "endSec": 39.118
+    }
+   ],
+   "linking": [
+    {
+     "span": "wants to",
+     "type": "linking",
+     "ipa": "/ˈwɑnts‿tə/",
+     "noteJa": "wants の語尾は /ts/ なので「ウォナ」には縮まりません。/s/ が to の母音に続き、「ウォンツ トゥ」が「ウォンツタ」のようにつながって聞こえます。"
+    },
+    {
+     "span": "the area",
+     "type": "intrusion",
+     "ipa": "/ði‿j‿ˈɛriə/",
+     "noteJa": "the の母音の後に area の母音が続く間に /j/ が挟まり、「ジ エリア」ではなく「ジイェリア」に聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "startSec": 40.191,
+   "endSec": 45.388,
+   "text": "Yes, it is. The garden is open, so you can go in and enjoy the view.",
+   "translationJa": "はい、公開しています。庭園に入って景色を楽しめますよ。",
+   "chunks": [
+    {
+     "text": "Yes, it is.",
+     "startSec": 40.191,
+     "endSec": 41.191
+    },
+    {
+     "text": "The garden is open,",
+     "startSec": 41.591,
+     "endSec": 42.551
+    },
+    {
+     "text": "so you can go in and enjoy the view.",
+     "startSec": 42.851,
+     "endSec": 44.491
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 40.191,
+     "endSec": 40.431
+    },
+    {
+     "text": "it",
+     "startSec": 40.831,
+     "endSec": 40.931
+    },
+    {
+     "text": "is.",
+     "startSec": 40.931,
+     "endSec": 41.191
+    },
+    {
+     "text": "The",
+     "startSec": 41.591,
+     "endSec": 41.711
+    },
+    {
+     "text": "garden",
+     "startSec": 41.711,
+     "endSec": 41.971
+    },
+    {
+     "text": "is",
+     "startSec": 41.971,
+     "endSec": 42.211
+    },
+    {
+     "text": "open,",
+     "startSec": 42.211,
+     "endSec": 42.551
+    },
+    {
+     "text": "so",
+     "startSec": 42.851,
+     "endSec": 43.051
+    },
+    {
+     "text": "you",
+     "startSec": 43.051,
+     "endSec": 43.171
+    },
+    {
+     "text": "can",
+     "startSec": 43.171,
+     "endSec": 43.311
+    },
+    {
+     "text": "go",
+     "startSec": 43.311,
+     "endSec": 43.511
+    },
+    {
+     "text": "in",
+     "startSec": 43.511,
+     "endSec": 43.691
+    },
+    {
+     "text": "and",
+     "startSec": 43.691,
+     "endSec": 43.831
+    },
+    {
+     "text": "enjoy",
+     "startSec": 43.831,
+     "endSec": 44.091
+    },
+    {
+     "text": "the",
+     "startSec": 44.091,
+     "endSec": 44.331
+    },
+    {
+     "text": "view.",
+     "startSec": 44.331,
+     "endSec": 44.491
+    }
+   ],
+   "linking": [
+    {
+     "span": "go in",
+     "type": "intrusion",
+     "ipa": "/ɡoʊ‿w‿ɪn/",
+     "noteJa": "go の母音の後に in の母音が続く間に /w/ が挟まり、「ゴー イン」ではなく「ゴーウィン」に聞こえます。"
+    },
+    {
+     "span": "and enjoy",
+     "type": "weak-form",
+     "ipa": "/ən‿ɪnˈdʒɔɪ/",
+     "noteJa": "and が弱形になって /ən/ になり、次の enjoy とつながって、「アンド エンジョイ」ではなく「アネンジョイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "startSec": 45.888,
+   "endSec": 50.134,
+   "text": "Perfect. I'd like two tickets, please. How much are they altogether?",
+   "translationJa": "それでは、チケットを 2 枚お願いします。全部でいくらですか。",
+   "chunks": [
+    {
+     "text": "Perfect.",
+     "startSec": 45.888,
+     "endSec": 46.208
+    },
+    {
+     "text": "I'd like two tickets, please.",
+     "startSec": 46.608,
+     "endSec": 47.828
+    },
+    {
+     "text": "How much are they altogether?",
+     "startSec": 48.488,
+     "endSec": 49.468
+    }
+   ],
+   "words": [
+    {
+     "text": "Perfect.",
+     "startSec": 45.888,
+     "endSec": 46.208
+    },
+    {
+     "text": "I'd",
+     "startSec": 46.608,
+     "endSec": 46.748
+    },
+    {
+     "text": "like",
+     "startSec": 46.748,
+     "endSec": 46.828
+    },
+    {
+     "text": "two",
+     "startSec": 46.828,
+     "endSec": 47.028
+    },
+    {
+     "text": "tickets,",
+     "startSec": 47.028,
+     "endSec": 47.368
+    },
+    {
+     "text": "please.",
+     "startSec": 47.648,
+     "endSec": 47.828
+    },
+    {
+     "text": "How",
+     "startSec": 48.488,
+     "endSec": 48.608
+    },
+    {
+     "text": "much",
+     "startSec": 48.608,
+     "endSec": 48.748
+    },
+    {
+     "text": "are",
+     "startSec": 48.748,
+     "endSec": 48.928
+    },
+    {
+     "text": "they",
+     "startSec": 48.928,
+     "endSec": 49.048
+    },
+    {
+     "text": "altogether?",
+     "startSec": 49.048,
+     "endSec": 49.468
+    }
+   ],
+   "linking": [
+    {
+     "span": "much are",
+     "type": "linking",
+     "ipa": "/mʌtʃ‿ɑr/",
+     "noteJa": "much の語尾の /tʃ/ が are の母音に続けて発音され、「マチ アー」が「マチャー」のように聞こえます。"
+    },
+    {
+     "span": "they altogether?",
+     "type": "intrusion",
+     "ipa": "/ðeɪ‿j‿ˌɔltəˈɡɛðər/",
+     "noteJa": "they の母音の後に altogether の母音が続く間に /j/ が挟まり、「ゼイ オールトゥゲザー」ではなく「ゼイヨールトゥゲザー」に聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "startSec": 50.634,
+   "endSec": 56.63,
+   "text": "It's four thousand yen for two. The bus goes out at nine, so please be here a little early.",
+   "translationJa": "2 枚で 4,000 円です。バスは 9 時に出ますので、少し早めにお越しください。",
+   "chunks": [
+    {
+     "text": "It's four thousand yen for two.",
+     "startSec": 50.634,
+     "endSec": 52.194
+    },
+    {
+     "text": "The bus goes out at nine,",
+     "startSec": 52.614,
+     "endSec": 53.874
+    },
+    {
+     "text": "so please be here a little early.",
+     "startSec": 54.194,
+     "endSec": 55.694
+    }
+   ],
+   "words": [
+    {
+     "text": "It's",
+     "startSec": 50.634,
+     "endSec": 50.834
+    },
+    {
+     "text": "four",
+     "startSec": 50.834,
+     "endSec": 51.041
+    },
+    {
+     "text": "thousand",
+     "startSec": 51.041,
+     "endSec": 51.454
+    },
+    {
+     "text": "yen",
+     "startSec": 51.454,
+     "endSec": 51.654
+    },
+    {
+     "text": "for",
+     "startSec": 51.654,
+     "endSec": 51.894
+    },
+    {
+     "text": "two.",
+     "startSec": 51.894,
+     "endSec": 52.194
+    },
+    {
+     "text": "The",
+     "startSec": 52.614,
+     "endSec": 52.774
+    },
+    {
+     "text": "bus",
+     "startSec": 52.774,
+     "endSec": 52.954
+    },
+    {
+     "text": "goes",
+     "startSec": 52.954,
+     "endSec": 53.254
+    },
+    {
+     "text": "out",
+     "startSec": 53.254,
+     "endSec": 53.474
+    },
+    {
+     "text": "at",
+     "startSec": 53.474,
+     "endSec": 53.594
+    },
+    {
+     "text": "nine,",
+     "startSec": 53.594,
+     "endSec": 53.874
+    },
+    {
+     "text": "so",
+     "startSec": 54.194,
+     "endSec": 54.434
+    },
+    {
+     "text": "please",
+     "startSec": 54.434,
+     "endSec": 54.714
+    },
+    {
+     "text": "be",
+     "startSec": 54.714,
+     "endSec": 54.914
+    },
+    {
+     "text": "here",
+     "startSec": 54.914,
+     "endSec": 55.114
+    },
+    {
+     "text": "a",
+     "startSec": 55.114,
+     "endSec": 55.234
+    },
+    {
+     "text": "little",
+     "startSec": 55.234,
+     "endSec": 55.394
+    },
+    {
+     "text": "early.",
+     "startSec": 55.394,
+     "endSec": 55.694
+    }
+   ],
+   "linking": [
+    {
+     "span": "goes out",
+     "type": "linking",
+     "ipa": "/ɡoʊz‿aʊt/",
+     "noteJa": "goes の語尾の /z/ が out の母音に続けて発音され、「ゴーズ アウト」が「ゴーザウト」のように聞こえます。"
+    },
+    {
+     "span": "for two.",
+     "type": "weak-form",
+     "ipa": "/fər‿ˈtu/",
+     "noteJa": "for が弱形になって /fɔr/ から /fər/ に弱り、「フォー トゥー」ではなく「ファートゥー」のように軽く聞こえます。"
+    }
+   ]
+  }
+ ]
+}

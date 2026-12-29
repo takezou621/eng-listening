@@ -119,12 +119,16 @@ import coffeeRoasterJson from '@/assets/lessons/at-the-coffee-roaster/lesson.jso
 import volleyballGameJson from '@/assets/lessons/my-first-volleyball-game/lesson.json';
 import cheeseShopJson from '@/assets/lessons/at-the-cheese-shop/lesson.json';
 import houseplantsJson from '@/assets/lessons/replanting-my-houseplants/lesson.json';
+import touristCenterJson from '@/assets/lessons/at-the-tourist-information-center/lesson.json';
+import kiteJson from '@/assets/lessons/flying-a-kite-for-the-first-time/lesson.json';
+import smoothieBarJson from '@/assets/lessons/ordering-at-a-smoothie-bar/lesson.json';
+import barbecueJson from '@/assets/lessons/my-first-barbecue-with-friends/lesson.json';
 import { assertValidLesson, type LessonData } from '@/features/lesson/types';
 
 /**
- * パイプライン生成レッスンの登録表 (v1.0 12 本 + v1.2 希少音変化特化 3 本 + v1.22 第 2 波 3 本 + v1.23 第 3 波 3 本 + v1.26 第 4 波 4 本 + v1.27 第 5 波 4 本 + v1.28 第 6 波 4 本 + v1.29 第 7 波 4 本 + v1.30 第 8 波 4 本 + v1.31 第 9 波 4 本 + v1.32 第 10 波 4 本 + v1.33 第 11 波 4 本 + v1.36 第 12 波 4 本 + v1.37 第 13 波 4 本 + v1.38 第 14 波 4 本 + v1.39 第 15 波 4 本 + v1.40 第 16 波 4 本 + v1.41 第 17 波 4 本 + v1.42 第 18 波 4 本 + v1.43 第 19 波 4 本 + v1.44 第 20 波 4 本 + v1.45 第 21 波 4 本 + v1.46 第 22 波 4 本 + v1.47 第 23 波 4 本 + v1.48 第 24 波 4 本 + v1.49 第 25 波 4 本 + v1.50 第 26 波 4 本 + v1.51 第 27 波 4 本 + v1.52 第 28 波 4 本 = 121 本)。
+ * パイプライン生成レッスンの登録表 (v1.0 12 本 + v1.2 希少音変化特化 3 本 + v1.22 第 2 波 3 本 + v1.23 第 3 波 3 本 + v1.26 第 4 波 4 本 + v1.27 第 5 波 4 本 + v1.28 第 6 波 4 本 + v1.29 第 7 波 4 本 + v1.30 第 8 波 4 本 + v1.31 第 9 波 4 本 + v1.32 第 10 波 4 本 + v1.33 第 11 波 4 本 + v1.36 第 12 波 4 本 + v1.37 第 13 波 4 本 + v1.38 第 14 波 4 本 + v1.39 第 15 波 4 本 + v1.40 第 16 波 4 本 + v1.41 第 17 波 4 本 + v1.42 第 18 波 4 本 + v1.43 第 19 波 4 本 + v1.44 第 20 波 4 本 + v1.45 第 21 波 4 本 + v1.46 第 22 波 4 本 + v1.47 第 23 波 4 本 + v1.48 第 24 波 4 本 + v1.49 第 25 波 4 本 + v1.50 第 26 波 4 本 + v1.51 第 27 波 4 本 + v1.52 第 28 波 4 本 + v1.53 第 29 波 4 本 = 125 本)。
  *
- * - CATALOG が計画の全 121 本。BUNDLES は音声付きで同梱済みのもの。
+ * - CATALOG が計画の全 125 本。BUNDLES は音声付きで同梱済みのもの。
  * - BUNDLES に無いレッスンは「準備中」表示になり、クラッシュしない
  *   (音声の生成は tools/content/ のパイプラインで行う。docs/content-pipeline.md)。
  * - Metro がアセットを静的に解決するため、require のパスはリテラルで書く。
@@ -261,6 +265,10 @@ export const LESSON_CATALOG: CatalogEntry[] = [
   { id: 'my-first-volleyball-game', title: 'My First Volleyball Game', titleJa: '初めてバレーボールの試合に出た', type: 'monologue', level: 'intermediate' },
   { id: 'at-the-cheese-shop', title: 'At the Cheese Shop', titleJa: 'チーズ店で好みのチーズを聞く', type: 'conversation', level: 'beginner' },
   { id: 'replanting-my-houseplants', title: 'Replanting My Houseplants', titleJa: '観葉植物の植え替えをした', type: 'monologue', level: 'beginner' },
+  { id: 'at-the-tourist-information-center', title: 'At the Tourist Information Center', titleJa: '観光案内所でバスツアーを聞く', type: 'conversation', level: 'beginner' },
+  { id: 'flying-a-kite-for-the-first-time', title: 'Flying a Kite for the First Time', titleJa: '初めて凧を揚げた', type: 'monologue', level: 'intermediate' },
+  { id: 'ordering-at-a-smoothie-bar', title: 'Ordering at a Smoothie Bar', titleJa: 'スムージー店で初めてオーダーする', type: 'conversation', level: 'beginner' },
+  { id: 'my-first-barbecue-with-friends', title: 'My First Barbecue with Friends', titleJa: '初めて友達をバーベキューに招いた', type: 'monologue', level: 'intermediate' },
 ];
 
 function loadLesson(json: unknown, id: string): LessonData {
@@ -763,6 +771,22 @@ export const BUNDLES: Record<string, LessonBundle> = {
     data: loadLesson(houseplantsJson, 'replanting-my-houseplants'),
     audio: require('@/assets/lessons/replanting-my-houseplants/audio.m4a') as number,
   },
+  'at-the-tourist-information-center': {
+    data: loadLesson(touristCenterJson, 'at-the-tourist-information-center'),
+    audio: require('@/assets/lessons/at-the-tourist-information-center/audio.m4a') as number,
+  },
+  'flying-a-kite-for-the-first-time': {
+    data: loadLesson(kiteJson, 'flying-a-kite-for-the-first-time'),
+    audio: require('@/assets/lessons/flying-a-kite-for-the-first-time/audio.m4a') as number,
+  },
+  'ordering-at-a-smoothie-bar': {
+    data: loadLesson(smoothieBarJson, 'ordering-at-a-smoothie-bar'),
+    audio: require('@/assets/lessons/ordering-at-a-smoothie-bar/audio.m4a') as number,
+  },
+  'my-first-barbecue-with-friends': {
+    data: loadLesson(barbecueJson, 'my-first-barbecue-with-friends'),
+    audio: require('@/assets/lessons/my-first-barbecue-with-friends/audio.m4a') as number,
+  },
 };
 
 export const DEFAULT_LESSON_ID = 'cafe-ordering';
@@ -773,7 +797,7 @@ export interface LessonListItem {
   bundle: LessonBundle | null;
 }
 
-/** 計画 121 本の一覧。音声の有無を含めて返す */
+/** 計画 125 本の一覧。音声の有無を含めて返す */
 export function getLessonList(): LessonListItem[] {
   return LESSON_CATALOG.map((entry) => ({
     entry,

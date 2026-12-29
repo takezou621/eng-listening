@@ -1,0 +1,1800 @@
+{
+ "id": "flying-a-kite-for-the-first-time",
+ "title": "Flying a Kite for the First Time",
+ "titleJa": "初めて凧を揚げた",
+ "type": "monologue",
+ "level": "intermediate",
+ "category": "kite",
+ "audio": "audio.m4a",
+ "durationSec": 87.568,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-29T19:13:40Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 9.26,
+   "text": "Last weekend, I finally tried flying a kite for the first time. My uncle gave me an old one, and it had been sitting in my closet for a year.",
+   "translationJa": "先週末、ついに初めて凧揚げに挑戦しました。叔父が古い凧をくれたのですが、1 年間クローゼットに眠っていたものでした。",
+   "chunks": [
+    {
+     "text": "Last weekend, I finally tried flying a kite for the first time.",
+     "startSec": 0.0,
+     "endSec": 3.58
+    },
+    {
+     "text": "My uncle gave me an old one,",
+     "startSec": 4.36,
+     "endSec": 5.98
+    },
+    {
+     "text": "and it had been sitting in my closet for a year.",
+     "startSec": 6.24,
+     "endSec": 8.44
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.18
+    },
+    {
+     "text": "weekend,",
+     "startSec": 0.18,
+     "endSec": 0.64
+    },
+    {
+     "text": "I",
+     "startSec": 0.94,
+     "endSec": 1.04
+    },
+    {
+     "text": "finally",
+     "startSec": 1.04,
+     "endSec": 1.4
+    },
+    {
+     "text": "tried",
+     "startSec": 1.4,
+     "endSec": 1.74
+    },
+    {
+     "text": "flying",
+     "startSec": 1.74,
+     "endSec": 2.16
+    },
+    {
+     "text": "a",
+     "startSec": 2.16,
+     "endSec": 2.36
+    },
+    {
+     "text": "kite",
+     "startSec": 2.36,
+     "endSec": 2.6
+    },
+    {
+     "text": "for",
+     "startSec": 2.6,
+     "endSec": 2.82
+    },
+    {
+     "text": "the",
+     "startSec": 2.82,
+     "endSec": 2.94
+    },
+    {
+     "text": "first",
+     "startSec": 2.94,
+     "endSec": 3.16
+    },
+    {
+     "text": "time.",
+     "startSec": 3.16,
+     "endSec": 3.58
+    },
+    {
+     "text": "My",
+     "startSec": 4.36,
+     "endSec": 4.5
+    },
+    {
+     "text": "uncle",
+     "startSec": 4.5,
+     "endSec": 4.74
+    },
+    {
+     "text": "gave",
+     "startSec": 4.74,
+     "endSec": 5.12
+    },
+    {
+     "text": "me",
+     "startSec": 5.12,
+     "endSec": 5.34
+    },
+    {
+     "text": "an",
+     "startSec": 5.34,
+     "endSec": 5.46
+    },
+    {
+     "text": "old",
+     "startSec": 5.46,
+     "endSec": 5.6
+    },
+    {
+     "text": "one,",
+     "startSec": 5.6,
+     "endSec": 5.98
+    },
+    {
+     "text": "and",
+     "startSec": 6.24,
+     "endSec": 6.36
+    },
+    {
+     "text": "it",
+     "startSec": 6.36,
+     "endSec": 6.48
+    },
+    {
+     "text": "had",
+     "startSec": 6.48,
+     "endSec": 6.62
+    },
+    {
+     "text": "been",
+     "startSec": 6.62,
+     "endSec": 6.82
+    },
+    {
+     "text": "sitting",
+     "startSec": 6.82,
+     "endSec": 7.06
+    },
+    {
+     "text": "in",
+     "startSec": 7.06,
+     "endSec": 7.28
+    },
+    {
+     "text": "my",
+     "startSec": 7.28,
+     "endSec": 7.42
+    },
+    {
+     "text": "closet",
+     "startSec": 7.42,
+     "endSec": 7.7
+    },
+    {
+     "text": "for",
+     "startSec": 7.7,
+     "endSec": 8.08
+    },
+    {
+     "text": "a",
+     "startSec": 8.08,
+     "endSec": 8.2
+    },
+    {
+     "text": "year.",
+     "startSec": 8.2,
+     "endSec": 8.44
+    }
+   ],
+   "linking": [
+    {
+     "span": "me an",
+     "type": "intrusion",
+     "ipa": "/mi‿j‿ən/",
+     "noteJa": "me の母音の後に an の母音が続く間に /j/ が挟まり、「ミー アン」ではなく「ミーヤン」に聞こえます。"
+    },
+    {
+     "span": "one, and",
+     "type": "linking",
+     "ipa": "/wʌn‿ənd/",
+     "noteJa": "one の語尾の /n/ が and の母音に続けて発音され、「ワン アンド」が「ワナンド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 9.76,
+   "endSec": 15.954,
+   "text": "I read the instructions twice, but honestly, I did not really understand them until I went outside.",
+   "translationJa": "説明書を 2 回読みましたが、正直なところ外に出るまではよく分かりませんでした。",
+   "chunks": [
+    {
+     "text": "I read the instructions twice,",
+     "startSec": 9.76,
+     "endSec": 11.24
+    },
+    {
+     "text": "but honestly, I did not really understand them",
+     "startSec": 11.6,
+     "endSec": 13.98
+    },
+    {
+     "text": "until I went outside.",
+     "startSec": 13.98,
+     "endSec": 14.92
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 9.76,
+     "endSec": 9.84
+    },
+    {
+     "text": "read",
+     "startSec": 9.84,
+     "endSec": 10.08
+    },
+    {
+     "text": "the",
+     "startSec": 10.08,
+     "endSec": 10.24
+    },
+    {
+     "text": "instructions",
+     "startSec": 10.24,
+     "endSec": 10.62
+    },
+    {
+     "text": "twice,",
+     "startSec": 10.62,
+     "endSec": 11.24
+    },
+    {
+     "text": "but",
+     "startSec": 11.6,
+     "endSec": 11.68
+    },
+    {
+     "text": "honestly,",
+     "startSec": 11.68,
+     "endSec": 12.0
+    },
+    {
+     "text": "I",
+     "startSec": 12.5,
+     "endSec": 12.6
+    },
+    {
+     "text": "did",
+     "startSec": 12.6,
+     "endSec": 12.74
+    },
+    {
+     "text": "not",
+     "startSec": 12.74,
+     "endSec": 12.92
+    },
+    {
+     "text": "really",
+     "startSec": 12.92,
+     "endSec": 13.16
+    },
+    {
+     "text": "understand",
+     "startSec": 13.16,
+     "endSec": 13.6
+    },
+    {
+     "text": "them",
+     "startSec": 13.6,
+     "endSec": 13.98
+    },
+    {
+     "text": "until",
+     "startSec": 13.98,
+     "endSec": 14.22
+    },
+    {
+     "text": "I",
+     "startSec": 14.22,
+     "endSec": 14.42
+    },
+    {
+     "text": "went",
+     "startSec": 14.42,
+     "endSec": 14.58
+    },
+    {
+     "text": "outside.",
+     "startSec": 14.58,
+     "endSec": 14.92
+    }
+   ],
+   "linking": [
+    {
+     "span": "until I",
+     "type": "intrusion",
+     "ipa": "/ənˈtɪl‿j‿aɪ/",
+     "noteJa": "until の母音の後に I の母音が続く間に /j/ が挟まり、「アンティル アイ」ではなく「アンティリャイ」に聞こえます。"
+    },
+    {
+     "span": "honestly, I",
+     "type": "intrusion",
+     "ipa": "/ˈɑnɪstli‿j‿aɪ/",
+     "noteJa": "honestly の母音の後に I の母音が続く間に /j/ が挟まり、「アナストリー アイ」ではなく「アナストリーヤイ」に聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 16.454,
+   "endSec": 23.169,
+   "text": "The wind was just right that afternoon. My neighbor was out in her garden, and she smiled when she saw me.",
+   "translationJa": "その日の午後は風がちょうど良かったです。隣の女性が庭に出ていて、私を見て微笑みました。",
+   "chunks": [
+    {
+     "text": "The wind was just right that afternoon.",
+     "startSec": 16.454,
+     "endSec": 18.314
+    },
+    {
+     "text": "My neighbor was out in her garden,",
+     "startSec": 18.894,
+     "endSec": 20.414
+    },
+    {
+     "text": "and she smiled when she saw me.",
+     "startSec": 20.414,
+     "endSec": 22.374
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 16.454,
+     "endSec": 16.534
+    },
+    {
+     "text": "wind",
+     "startSec": 16.534,
+     "endSec": 16.774
+    },
+    {
+     "text": "was",
+     "startSec": 16.774,
+     "endSec": 17.014
+    },
+    {
+     "text": "just",
+     "startSec": 17.014,
+     "endSec": 17.294
+    },
+    {
+     "text": "right",
+     "startSec": 17.294,
+     "endSec": 17.594
+    },
+    {
+     "text": "that",
+     "startSec": 17.594,
+     "endSec": 17.814
+    },
+    {
+     "text": "afternoon.",
+     "startSec": 17.814,
+     "endSec": 18.314
+    },
+    {
+     "text": "My",
+     "startSec": 18.894,
+     "endSec": 19.034
+    },
+    {
+     "text": "neighbor",
+     "startSec": 19.034,
+     "endSec": 19.314
+    },
+    {
+     "text": "was",
+     "startSec": 19.314,
+     "endSec": 19.594
+    },
+    {
+     "text": "out",
+     "startSec": 19.594,
+     "endSec": 19.814
+    },
+    {
+     "text": "in",
+     "startSec": 19.814,
+     "endSec": 19.954
+    },
+    {
+     "text": "her",
+     "startSec": 19.954,
+     "endSec": 20.074
+    },
+    {
+     "text": "garden,",
+     "startSec": 20.074,
+     "endSec": 20.414
+    },
+    {
+     "text": "and",
+     "startSec": 20.414,
+     "endSec": 20.854
+    },
+    {
+     "text": "she",
+     "startSec": 20.854,
+     "endSec": 21.034
+    },
+    {
+     "text": "smiled",
+     "startSec": 21.034,
+     "endSec": 21.374
+    },
+    {
+     "text": "when",
+     "startSec": 21.374,
+     "endSec": 21.794
+    },
+    {
+     "text": "she",
+     "startSec": 21.794,
+     "endSec": 21.974
+    },
+    {
+     "text": "saw",
+     "startSec": 21.974,
+     "endSec": 22.174
+    },
+    {
+     "text": "me.",
+     "startSec": 22.174,
+     "endSec": 22.374
+    }
+   ],
+   "linking": [
+    {
+     "span": "was out",
+     "type": "linking",
+     "ipa": "/wəz‿aʊt/",
+     "noteJa": "was の語尾の /z/ が out の母音に続けて発音され、「ワズ アウト」が「ワザウト」のように聞こえます。"
+    },
+    {
+     "span": "garden, and",
+     "type": "linking",
+     "ipa": "/ˈɡɑrdən‿ənd/",
+     "noteJa": "garden の語尾の /n/ が and の母音に続けて発音され、「ガーデン アンド」が「ガーデンナンド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 23.669,
+   "endSec": 30.348,
+   "text": "First, I held the string too tightly, so the kite just stayed on the ground. It would not go up at all.",
+   "translationJa": "最初は糸を強く引きすぎて、凧は地面に留まったままでした。まったく上がろうとしませんでした。",
+   "chunks": [
+    {
+     "text": "First, I held the string too tightly,",
+     "startSec": 23.669,
+     "endSec": 25.609
+    },
+    {
+     "text": "so the kite just stayed on the ground.",
+     "startSec": 25.609,
+     "endSec": 27.709
+    },
+    {
+     "text": "It would not go up at all.",
+     "startSec": 28.509,
+     "endSec": 29.849
+    }
+   ],
+   "words": [
+    {
+     "text": "First,",
+     "startSec": 23.669,
+     "endSec": 24.049
+    },
+    {
+     "text": "I",
+     "startSec": 24.049,
+     "endSec": 24.329
+    },
+    {
+     "text": "held",
+     "startSec": 24.329,
+     "endSec": 24.529
+    },
+    {
+     "text": "the",
+     "startSec": 24.529,
+     "endSec": 24.689
+    },
+    {
+     "text": "string",
+     "startSec": 24.689,
+     "endSec": 24.949
+    },
+    {
+     "text": "too",
+     "startSec": 24.949,
+     "endSec": 25.229
+    },
+    {
+     "text": "tightly,",
+     "startSec": 25.229,
+     "endSec": 25.609
+    },
+    {
+     "text": "so",
+     "startSec": 25.609,
+     "endSec": 26.149
+    },
+    {
+     "text": "the",
+     "startSec": 26.149,
+     "endSec": 26.249
+    },
+    {
+     "text": "kite",
+     "startSec": 26.249,
+     "endSec": 26.529
+    },
+    {
+     "text": "just",
+     "startSec": 26.529,
+     "endSec": 26.849
+    },
+    {
+     "text": "stayed",
+     "startSec": 26.849,
+     "endSec": 27.149
+    },
+    {
+     "text": "on",
+     "startSec": 27.149,
+     "endSec": 27.329
+    },
+    {
+     "text": "the",
+     "startSec": 27.329,
+     "endSec": 27.409
+    },
+    {
+     "text": "ground.",
+     "startSec": 27.409,
+     "endSec": 27.709
+    },
+    {
+     "text": "It",
+     "startSec": 28.509,
+     "endSec": 28.649
+    },
+    {
+     "text": "would",
+     "startSec": 28.649,
+     "endSec": 28.809
+    },
+    {
+     "text": "not",
+     "startSec": 28.809,
+     "endSec": 29.049
+    },
+    {
+     "text": "go",
+     "startSec": 29.049,
+     "endSec": 29.309
+    },
+    {
+     "text": "up",
+     "startSec": 29.309,
+     "endSec": 29.469
+    },
+    {
+     "text": "at",
+     "startSec": 29.469,
+     "endSec": 29.629
+    },
+    {
+     "text": "all.",
+     "startSec": 29.629,
+     "endSec": 29.849
+    }
+   ],
+   "linking": [
+    {
+     "span": "go up",
+     "type": "intrusion",
+     "ipa": "/ɡoʊ‿w‿ʌp/",
+     "noteJa": "go の母音の後に up の母音が続く間に /w/ が挟まり、「ゴー アップ」ではなく「ゴーウアップ」に聞こえます。"
+    },
+    {
+     "span": "It would",
+     "type": "elision",
+     "ipa": "/ɪ‿wʊd/",
+     "noteJa": "It の語尾の /t/ が would の /w/ の前で脱落し、「イット ウッド」ではなく「イウッド」に聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 30.848,
+   "endSec": 37.69,
+   "text": "Then I remembered a tip from my uncle. He said you should let out a little string at a time, never all at once.",
+   "translationJa": "その時、叔父のコツを思い出しました。糸は一度に全部ではなく、少しずつ出すべきだと言っていたのです。",
+   "chunks": [
+    {
+     "text": "Then I remembered a tip from my uncle.",
+     "startSec": 30.848,
+     "endSec": 32.748
+    },
+    {
+     "text": "He said you should let out a little string at a time,",
+     "startSec": 33.248,
+     "endSec": 35.568
+    },
+    {
+     "text": "never all at once.",
+     "startSec": 35.848,
+     "endSec": 36.728
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 30.848,
+     "endSec": 31.048
+    },
+    {
+     "text": "I",
+     "startSec": 31.048,
+     "endSec": 31.188
+    },
+    {
+     "text": "remembered",
+     "startSec": 31.188,
+     "endSec": 31.508
+    },
+    {
+     "text": "a",
+     "startSec": 31.508,
+     "endSec": 31.788
+    },
+    {
+     "text": "tip",
+     "startSec": 31.788,
+     "endSec": 32.008
+    },
+    {
+     "text": "from",
+     "startSec": 32.008,
+     "endSec": 32.268
+    },
+    {
+     "text": "my",
+     "startSec": 32.268,
+     "endSec": 32.448
+    },
+    {
+     "text": "uncle.",
+     "startSec": 32.448,
+     "endSec": 32.748
+    },
+    {
+     "text": "He",
+     "startSec": 33.248,
+     "endSec": 33.348
+    },
+    {
+     "text": "said",
+     "startSec": 33.348,
+     "endSec": 33.588
+    },
+    {
+     "text": "you",
+     "startSec": 33.588,
+     "endSec": 33.768
+    },
+    {
+     "text": "should",
+     "startSec": 33.768,
+     "endSec": 33.948
+    },
+    {
+     "text": "let",
+     "startSec": 33.948,
+     "endSec": 34.128
+    },
+    {
+     "text": "out",
+     "startSec": 34.128,
+     "endSec": 34.288
+    },
+    {
+     "text": "a",
+     "startSec": 34.288,
+     "endSec": 34.428
+    },
+    {
+     "text": "little",
+     "startSec": 34.428,
+     "endSec": 34.588
+    },
+    {
+     "text": "string",
+     "startSec": 34.588,
+     "endSec": 34.908
+    },
+    {
+     "text": "at",
+     "startSec": 34.908,
+     "endSec": 35.148
+    },
+    {
+     "text": "a",
+     "startSec": 35.148,
+     "endSec": 35.228
+    },
+    {
+     "text": "time,",
+     "startSec": 35.228,
+     "endSec": 35.568
+    },
+    {
+     "text": "never",
+     "startSec": 35.848,
+     "endSec": 36.108
+    },
+    {
+     "text": "all",
+     "startSec": 36.108,
+     "endSec": 36.328
+    },
+    {
+     "text": "at",
+     "startSec": 36.328,
+     "endSec": 36.468
+    },
+    {
+     "text": "once.",
+     "startSec": 36.468,
+     "endSec": 36.728
+    }
+   ],
+   "linking": [
+    {
+     "span": "said you",
+     "type": "palatalization",
+     "ipa": "/sɛdʒu/",
+     "noteJa": "said の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「セッド ユー」ではなく「セッジュー」と聞こえます。"
+    },
+    {
+     "span": "at a",
+     "type": "flapping",
+     "ipa": "/æɾ‿ə/",
+     "noteJa": "at の /t/ が母音に挟まれて弾音の /ɾ/ になり、「アット ア」ではなく「アラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 38.19,
+   "endSec": 44.371,
+   "text": "I tried it his way, and the kite slowly went up into the sky. I actually shouted with joy.",
+   "translationJa": "その方法で試すと、凧はゆっくりと空へ上がっていきました。思わず声を上げて喜びました。",
+   "chunks": [
+    {
+     "text": "I tried it his way,",
+     "startSec": 38.19,
+     "endSec": 39.17
+    },
+    {
+     "text": "and the kite slowly went up into the sky.",
+     "startSec": 39.47,
+     "endSec": 41.43
+    },
+    {
+     "text": "I actually shouted with joy.",
+     "startSec": 42.27,
+     "endSec": 43.73
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 38.19,
+     "endSec": 38.27
+    },
+    {
+     "text": "tried",
+     "startSec": 38.27,
+     "endSec": 38.55
+    },
+    {
+     "text": "it",
+     "startSec": 38.55,
+     "endSec": 38.73
+    },
+    {
+     "text": "his",
+     "startSec": 38.73,
+     "endSec": 38.89
+    },
+    {
+     "text": "way,",
+     "startSec": 38.89,
+     "endSec": 39.17
+    },
+    {
+     "text": "and",
+     "startSec": 39.47,
+     "endSec": 39.57
+    },
+    {
+     "text": "the",
+     "startSec": 39.57,
+     "endSec": 39.65
+    },
+    {
+     "text": "kite",
+     "startSec": 39.65,
+     "endSec": 39.91
+    },
+    {
+     "text": "slowly",
+     "startSec": 39.91,
+     "endSec": 40.31
+    },
+    {
+     "text": "went",
+     "startSec": 40.31,
+     "endSec": 40.65
+    },
+    {
+     "text": "up",
+     "startSec": 40.65,
+     "endSec": 40.81
+    },
+    {
+     "text": "into",
+     "startSec": 40.81,
+     "endSec": 41.03
+    },
+    {
+     "text": "the",
+     "startSec": 41.03,
+     "endSec": 41.15
+    },
+    {
+     "text": "sky.",
+     "startSec": 41.15,
+     "endSec": 41.43
+    },
+    {
+     "text": "I",
+     "startSec": 42.27,
+     "endSec": 42.39
+    },
+    {
+     "text": "actually",
+     "startSec": 42.39,
+     "endSec": 42.79
+    },
+    {
+     "text": "shouted",
+     "startSec": 42.79,
+     "endSec": 43.19
+    },
+    {
+     "text": "with",
+     "startSec": 43.19,
+     "endSec": 43.49
+    },
+    {
+     "text": "joy.",
+     "startSec": 43.49,
+     "endSec": 43.73
+    }
+   ],
+   "linking": [
+    {
+     "span": "I actually",
+     "type": "intrusion",
+     "ipa": "/aɪ‿j‿ˈækʃəli/",
+     "noteJa": "I の母音の後に actually の母音が続く間に /j/ が挟まり、「アイ アクチュアリー」ではなく「アイヤクチュアリー」に聞こえます。"
+    },
+    {
+     "span": "tried it",
+     "type": "flapping",
+     "ipa": "/traɪɾ‿ɪt/",
+     "noteJa": "tried の /d/ が母音に挟まれて弾音の /ɾ/ になり、「トライド イット」ではなく「トライリット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 44.871,
+   "endSec": 52.191,
+   "text": "For a few minutes, everything went well. Then the wind suddenly dropped, and the kite fell onto the roof of our house.",
+   "translationJa": "数分間はすべて順調でした。ところが風が急に弱まり、凧は家の屋根に落ちてしまったのです。",
+   "chunks": [
+    {
+     "text": "For a few minutes, everything went well.",
+     "startSec": 44.871,
+     "endSec": 46.891
+    },
+    {
+     "text": "Then the wind suddenly dropped,",
+     "startSec": 47.391,
+     "endSec": 48.851
+    },
+    {
+     "text": "and the kite fell onto the roof of our house.",
+     "startSec": 48.851,
+     "endSec": 51.191
+    }
+   ],
+   "words": [
+    {
+     "text": "For",
+     "startSec": 44.871,
+     "endSec": 44.971
+    },
+    {
+     "text": "a",
+     "startSec": 44.971,
+     "endSec": 45.111
+    },
+    {
+     "text": "few",
+     "startSec": 45.111,
+     "endSec": 45.311
+    },
+    {
+     "text": "minutes,",
+     "startSec": 45.311,
+     "endSec": 45.651
+    },
+    {
+     "text": "everything",
+     "startSec": 45.951,
+     "endSec": 46.331
+    },
+    {
+     "text": "went",
+     "startSec": 46.331,
+     "endSec": 46.551
+    },
+    {
+     "text": "well.",
+     "startSec": 46.551,
+     "endSec": 46.891
+    },
+    {
+     "text": "Then",
+     "startSec": 47.391,
+     "endSec": 47.551
+    },
+    {
+     "text": "the",
+     "startSec": 47.551,
+     "endSec": 47.771
+    },
+    {
+     "text": "wind",
+     "startSec": 47.771,
+     "endSec": 47.971
+    },
+    {
+     "text": "suddenly",
+     "startSec": 47.971,
+     "endSec": 48.331
+    },
+    {
+     "text": "dropped,",
+     "startSec": 48.331,
+     "endSec": 48.851
+    },
+    {
+     "text": "and",
+     "startSec": 48.851,
+     "endSec": 49.351
+    },
+    {
+     "text": "the",
+     "startSec": 49.351,
+     "endSec": 49.451
+    },
+    {
+     "text": "kite",
+     "startSec": 49.451,
+     "endSec": 49.711
+    },
+    {
+     "text": "fell",
+     "startSec": 49.711,
+     "endSec": 49.991
+    },
+    {
+     "text": "onto",
+     "startSec": 49.991,
+     "endSec": 50.251
+    },
+    {
+     "text": "the",
+     "startSec": 50.251,
+     "endSec": 50.411
+    },
+    {
+     "text": "roof",
+     "startSec": 50.411,
+     "endSec": 50.611
+    },
+    {
+     "text": "of",
+     "startSec": 50.611,
+     "endSec": 50.791
+    },
+    {
+     "text": "our",
+     "startSec": 50.791,
+     "endSec": 50.931
+    },
+    {
+     "text": "house.",
+     "startSec": 50.931,
+     "endSec": 51.191
+    }
+   ],
+   "linking": [
+    {
+     "span": "went well.",
+     "type": "elision",
+     "ipa": "/wɛn‿wɛl/",
+     "noteJa": "went の語尾の /t/ が well の /w/ の前で脱落し、「ウェント ウェル」ではなく「ウェンウェル」に聞こえます。"
+    },
+    {
+     "span": "roof of",
+     "type": "linking",
+     "ipa": "/ruf‿əv/",
+     "noteJa": "roof の語尾の /f/ が of の母音に続けて発音され、「ルーフ オブ」が「ルーフォブ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 52.691,
+   "endSec": 58.913,
+   "text": "I pulled the string gently, but the kite would not move at all. I stood there feeling like a fool.",
+   "translationJa": "糸をそっと引きましたが、凧はまったく動きませんでした。情けない気持ちで突っ立っていました。",
+   "chunks": [
+    {
+     "text": "I pulled the string gently,",
+     "startSec": 52.691,
+     "endSec": 54.111
+    },
+    {
+     "text": "but the kite would not move at all.",
+     "startSec": 54.111,
+     "endSec": 55.971
+    },
+    {
+     "text": "I stood there feeling like a fool.",
+     "startSec": 56.731,
+     "endSec": 58.331
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 52.691,
+     "endSec": 52.791
+    },
+    {
+     "text": "pulled",
+     "startSec": 52.791,
+     "endSec": 53.031
+    },
+    {
+     "text": "the",
+     "startSec": 53.031,
+     "endSec": 53.251
+    },
+    {
+     "text": "string",
+     "startSec": 53.251,
+     "endSec": 53.531
+    },
+    {
+     "text": "gently,",
+     "startSec": 53.531,
+     "endSec": 54.111
+    },
+    {
+     "text": "but",
+     "startSec": 54.111,
+     "endSec": 54.451
+    },
+    {
+     "text": "the",
+     "startSec": 54.451,
+     "endSec": 54.571
+    },
+    {
+     "text": "kite",
+     "startSec": 54.571,
+     "endSec": 54.871
+    },
+    {
+     "text": "would",
+     "startSec": 54.871,
+     "endSec": 55.071
+    },
+    {
+     "text": "not",
+     "startSec": 55.071,
+     "endSec": 55.271
+    },
+    {
+     "text": "move",
+     "startSec": 55.271,
+     "endSec": 55.551
+    },
+    {
+     "text": "at",
+     "startSec": 55.551,
+     "endSec": 55.711
+    },
+    {
+     "text": "all.",
+     "startSec": 55.711,
+     "endSec": 55.971
+    },
+    {
+     "text": "I",
+     "startSec": 56.731,
+     "endSec": 56.851
+    },
+    {
+     "text": "stood",
+     "startSec": 56.851,
+     "endSec": 57.111
+    },
+    {
+     "text": "there",
+     "startSec": 57.111,
+     "endSec": 57.371
+    },
+    {
+     "text": "feeling",
+     "startSec": 57.371,
+     "endSec": 57.631
+    },
+    {
+     "text": "like",
+     "startSec": 57.631,
+     "endSec": 57.991
+    },
+    {
+     "text": "a",
+     "startSec": 57.991,
+     "endSec": 58.111
+    },
+    {
+     "text": "fool.",
+     "startSec": 58.111,
+     "endSec": 58.331
+    }
+   ],
+   "linking": [
+    {
+     "span": "like a",
+     "type": "linking",
+     "ipa": "/laɪk‿ə/",
+     "noteJa": "like の語尾の /k/ が a の母音に続けて発音され、「ライク ア」が「ライカ」のように聞こえます。"
+    },
+    {
+     "span": "at all.",
+     "type": "flapping",
+     "ipa": "/ə‿ˈɾɔl/",
+     "noteJa": "all の /t/ が母音に挟まれて弾音の /ɾ/ になり、「アット オール」ではなく「アロール」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 59.413,
+   "endSec": 65.428,
+   "text": "Then my neighbor came over with a long pole. She said the same thing happened to her son last year.",
+   "translationJa": "すると隣の女性が長い棒を持ってやって来ました。去年息子にも同じことが起きたと言いました。",
+   "chunks": [
+    {
+     "text": "Then my neighbor came over with a long pole.",
+     "startSec": 59.413,
+     "endSec": 61.653
+    },
+    {
+     "text": "She said the same thing happened to her son last year.",
+     "startSec": 62.193,
+     "endSec": 64.933
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 59.413,
+     "endSec": 59.613
+    },
+    {
+     "text": "my",
+     "startSec": 59.613,
+     "endSec": 59.813
+    },
+    {
+     "text": "neighbor",
+     "startSec": 59.813,
+     "endSec": 60.153
+    },
+    {
+     "text": "came",
+     "startSec": 60.153,
+     "endSec": 60.413
+    },
+    {
+     "text": "over",
+     "startSec": 60.413,
+     "endSec": 60.753
+    },
+    {
+     "text": "with",
+     "startSec": 60.753,
+     "endSec": 60.993
+    },
+    {
+     "text": "a",
+     "startSec": 60.993,
+     "endSec": 61.073
+    },
+    {
+     "text": "long",
+     "startSec": 61.073,
+     "endSec": 61.293
+    },
+    {
+     "text": "pole.",
+     "startSec": 61.293,
+     "endSec": 61.653
+    },
+    {
+     "text": "She",
+     "startSec": 62.193,
+     "endSec": 62.333
+    },
+    {
+     "text": "said",
+     "startSec": 62.333,
+     "endSec": 62.573
+    },
+    {
+     "text": "the",
+     "startSec": 62.573,
+     "endSec": 62.753
+    },
+    {
+     "text": "same",
+     "startSec": 62.753,
+     "endSec": 63.013
+    },
+    {
+     "text": "thing",
+     "startSec": 63.013,
+     "endSec": 63.313
+    },
+    {
+     "text": "happened",
+     "startSec": 63.313,
+     "endSec": 63.713
+    },
+    {
+     "text": "to",
+     "startSec": 63.713,
+     "endSec": 63.973
+    },
+    {
+     "text": "her",
+     "startSec": 63.973,
+     "endSec": 64.073
+    },
+    {
+     "text": "son",
+     "startSec": 64.073,
+     "endSec": 64.313
+    },
+    {
+     "text": "last",
+     "startSec": 64.313,
+     "endSec": 64.613
+    },
+    {
+     "text": "year.",
+     "startSec": 64.613,
+     "endSec": 64.933
+    }
+   ],
+   "linking": [
+    {
+     "span": "came over",
+     "type": "linking",
+     "ipa": "/keɪm‿ˈoʊvər/",
+     "noteJa": "came の語尾の /m/ が over の母音に続けて発音され、「ケイム オーバー」が「ケイモーバー」のように聞こえます。"
+    },
+    {
+     "span": "last year.",
+     "type": "palatalization",
+     "ipa": "/læstʃɪr/",
+     "noteJa": "last の /t/ が year の /j/ と融合して /tʃ/ になり、「ラスト イヤー」ではなく「ラスチアー」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 65.928,
+   "endSec": 72.393,
+   "text": "Together, we got it down after only a few minutes. I was so happy that I offered her a cup of tea.",
+   "translationJa": "二人でほんの数分で屋根から取り下ろしました。とても嬉しくて、お茶をごちそうしました。",
+   "chunks": [
+    {
+     "text": "Together, we got it down",
+     "startSec": 65.928,
+     "endSec": 67.248
+    },
+    {
+     "text": "after only a few minutes.",
+     "startSec": 67.248,
+     "endSec": 68.588
+    },
+    {
+     "text": "I was so happy that I offered her a cup of tea.",
+     "startSec": 69.148,
+     "endSec": 71.508
+    }
+   ],
+   "words": [
+    {
+     "text": "Together,",
+     "startSec": 65.928,
+     "endSec": 66.308
+    },
+    {
+     "text": "we",
+     "startSec": 66.588,
+     "endSec": 66.688
+    },
+    {
+     "text": "got",
+     "startSec": 66.688,
+     "endSec": 66.868
+    },
+    {
+     "text": "it",
+     "startSec": 66.868,
+     "endSec": 67.008
+    },
+    {
+     "text": "down",
+     "startSec": 67.008,
+     "endSec": 67.248
+    },
+    {
+     "text": "after",
+     "startSec": 67.248,
+     "endSec": 67.628
+    },
+    {
+     "text": "only",
+     "startSec": 67.628,
+     "endSec": 67.928
+    },
+    {
+     "text": "a",
+     "startSec": 67.928,
+     "endSec": 68.108
+    },
+    {
+     "text": "few",
+     "startSec": 68.108,
+     "endSec": 68.268
+    },
+    {
+     "text": "minutes.",
+     "startSec": 68.268,
+     "endSec": 68.588
+    },
+    {
+     "text": "I",
+     "startSec": 69.148,
+     "endSec": 69.268
+    },
+    {
+     "text": "was",
+     "startSec": 69.268,
+     "endSec": 69.408
+    },
+    {
+     "text": "so",
+     "startSec": 69.408,
+     "endSec": 69.648
+    },
+    {
+     "text": "happy",
+     "startSec": 69.648,
+     "endSec": 69.948
+    },
+    {
+     "text": "that",
+     "startSec": 69.948,
+     "endSec": 70.248
+    },
+    {
+     "text": "I",
+     "startSec": 70.248,
+     "endSec": 70.368
+    },
+    {
+     "text": "offered",
+     "startSec": 70.368,
+     "endSec": 70.608
+    },
+    {
+     "text": "her",
+     "startSec": 70.608,
+     "endSec": 70.848
+    },
+    {
+     "text": "a",
+     "startSec": 70.848,
+     "endSec": 70.948
+    },
+    {
+     "text": "cup",
+     "startSec": 70.948,
+     "endSec": 71.148
+    },
+    {
+     "text": "of",
+     "startSec": 71.148,
+     "endSec": 71.308
+    },
+    {
+     "text": "tea.",
+     "startSec": 71.308,
+     "endSec": 71.508
+    }
+   ],
+   "linking": [
+    {
+     "span": "got it",
+     "type": "flapping",
+     "ipa": "/ɡɑɾ‿ɪt/",
+     "noteJa": "got の /t/ が母音に挟まれて弾音の /ɾ/ になり、「ゴット イット」ではなく「ガリット」のように聞こえます。"
+    },
+    {
+     "span": "I offered",
+     "type": "intrusion",
+     "ipa": "/aɪ‿j‿ˈɔfərd/",
+     "noteJa": "I の母音の後に offered の母音が続く間に /j/ が挟まり、「アイ オファード」ではなく「アイヨファード」に聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 72.893,
+   "endSec": 80.146,
+   "text": "We sat in her garden, drinking tea and watching the sky. She told me her son still flies kites every weekend.",
+   "translationJa": "私たちは彼女の庭に座って、お茶を飲みながら空を眺めました。息子さんは今も毎週末凧を揚げていると教えてくれました。",
+   "chunks": [
+    {
+     "text": "We sat in her garden,",
+     "startSec": 72.893,
+     "endSec": 73.933
+    },
+    {
+     "text": "drinking tea and watching the sky.",
+     "startSec": 74.213,
+     "endSec": 75.913
+    },
+    {
+     "text": "She told me her son still flies kites every weekend.",
+     "startSec": 76.793,
+     "endSec": 79.633
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 72.893,
+     "endSec": 72.993
+    },
+    {
+     "text": "sat",
+     "startSec": 72.993,
+     "endSec": 73.213
+    },
+    {
+     "text": "in",
+     "startSec": 73.213,
+     "endSec": 73.433
+    },
+    {
+     "text": "her",
+     "startSec": 73.433,
+     "endSec": 73.553
+    },
+    {
+     "text": "garden,",
+     "startSec": 73.553,
+     "endSec": 73.933
+    },
+    {
+     "text": "drinking",
+     "startSec": 74.213,
+     "endSec": 74.453
+    },
+    {
+     "text": "tea",
+     "startSec": 74.453,
+     "endSec": 74.813
+    },
+    {
+     "text": "and",
+     "startSec": 74.813,
+     "endSec": 75.093
+    },
+    {
+     "text": "watching",
+     "startSec": 75.093,
+     "endSec": 75.333
+    },
+    {
+     "text": "the",
+     "startSec": 75.333,
+     "endSec": 75.633
+    },
+    {
+     "text": "sky.",
+     "startSec": 75.633,
+     "endSec": 75.913
+    },
+    {
+     "text": "She",
+     "startSec": 76.793,
+     "endSec": 76.933
+    },
+    {
+     "text": "told",
+     "startSec": 76.933,
+     "endSec": 77.113
+    },
+    {
+     "text": "me",
+     "startSec": 77.113,
+     "endSec": 77.373
+    },
+    {
+     "text": "her",
+     "startSec": 77.373,
+     "endSec": 77.513
+    },
+    {
+     "text": "son",
+     "startSec": 77.513,
+     "endSec": 77.833
+    },
+    {
+     "text": "still",
+     "startSec": 77.833,
+     "endSec": 78.173
+    },
+    {
+     "text": "flies",
+     "startSec": 78.173,
+     "endSec": 78.513
+    },
+    {
+     "text": "kites",
+     "startSec": 78.513,
+     "endSec": 78.893
+    },
+    {
+     "text": "every",
+     "startSec": 78.893,
+     "endSec": 79.233
+    },
+    {
+     "text": "weekend.",
+     "startSec": 79.233,
+     "endSec": 79.633
+    }
+   ],
+   "linking": [
+    {
+     "span": "tea and",
+     "type": "intrusion",
+     "ipa": "/tiː‿j‿ənd/",
+     "noteJa": "tea の母音の後に and の母音が続く間に /j/ が挟まり、「ティー アンド」ではなく「ティーヤンド」に聞こえます。"
+    },
+    {
+     "span": "told me",
+     "type": "elision",
+     "ipa": "/toʊl‿mi/",
+     "noteJa": "told の語尾の /d/ が me の /m/ の前で脱落し、「トールド ミー」ではなく「トールミー」に聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 80.646,
+   "endSec": 87.568,
+   "text": "Next time, I will try a bigger kite. I have already ordered one online, and it should arrive on Tuesday.",
+   "translationJa": "次回はもっと大きな凧に挑戦します。すでにオンラインで注文してあり、火曜日に届く予定です。",
+   "chunks": [
+    {
+     "text": "Next time, I will try a bigger kite.",
+     "startSec": 80.646,
+     "endSec": 82.746
+    },
+    {
+     "text": "I have already ordered one online,",
+     "startSec": 82.746,
+     "endSec": 84.866
+    },
+    {
+     "text": "and it should arrive on Tuesday.",
+     "startSec": 84.866,
+     "endSec": 86.566
+    }
+   ],
+   "words": [
+    {
+     "text": "Next",
+     "startSec": 80.646,
+     "endSec": 80.806
+    },
+    {
+     "text": "time,",
+     "startSec": 80.806,
+     "endSec": 81.266
+    },
+    {
+     "text": "I",
+     "startSec": 81.466,
+     "endSec": 81.586
+    },
+    {
+     "text": "will",
+     "startSec": 81.586,
+     "endSec": 81.726
+    },
+    {
+     "text": "try",
+     "startSec": 81.726,
+     "endSec": 81.966
+    },
+    {
+     "text": "a",
+     "startSec": 81.966,
+     "endSec": 82.146
+    },
+    {
+     "text": "bigger",
+     "startSec": 82.146,
+     "endSec": 82.406
+    },
+    {
+     "text": "kite.",
+     "startSec": 82.406,
+     "endSec": 82.746
+    },
+    {
+     "text": "I",
+     "startSec": 82.746,
+     "endSec": 83.346
+    },
+    {
+     "text": "have",
+     "startSec": 83.346,
+     "endSec": 83.486
+    },
+    {
+     "text": "already",
+     "startSec": 83.486,
+     "endSec": 83.826
+    },
+    {
+     "text": "ordered",
+     "startSec": 83.826,
+     "endSec": 84.206
+    },
+    {
+     "text": "one",
+     "startSec": 84.206,
+     "endSec": 84.506
+    },
+    {
+     "text": "online,",
+     "startSec": 84.506,
+     "endSec": 84.866
+    },
+    {
+     "text": "and",
+     "startSec": 84.866,
+     "endSec": 85.406
+    },
+    {
+     "text": "it",
+     "startSec": 85.406,
+     "endSec": 85.546
+    },
+    {
+     "text": "should",
+     "startSec": 85.546,
+     "endSec": 85.706
+    },
+    {
+     "text": "arrive",
+     "startSec": 85.706,
+     "endSec": 85.986
+    },
+    {
+     "text": "on",
+     "startSec": 85.986,
+     "endSec": 86.266
+    },
+    {
+     "text": "Tuesday.",
+     "startSec": 86.266,
+     "endSec": 86.566
+    }
+   ],
+   "linking": [
+    {
+     "span": "try a",
+     "type": "intrusion",
+     "ipa": "/traɪ‿j‿ə/",
+     "noteJa": "try の母音の後に a の母音が続く間に /j/ が挟まり、「トライ ア」ではなく「トライヤ」に聞こえます。"
+    },
+    {
+     "span": "one online,",
+     "type": "linking",
+     "ipa": "/wʌn‿ˌɑnˈlaɪn/",
+     "noteJa": "one の語尾の /n/ が online の母音に続けて発音され、「ワン オンライン」が「ワノンライン」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}
