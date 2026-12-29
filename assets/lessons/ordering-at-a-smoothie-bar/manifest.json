@@ -1,0 +1,127 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "ordering-at-a-smoothie-bar",
+ "lines": {
+  "L01_male.wav": {
+   "index": 1,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Hi there! What can I get for you today?",
+   "chars": 39,
+   "durationSec": 2.295,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_female.wav": {
+   "index": 2,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "I want to try something fruity. What's in the Summer Splash?",
+   "chars": 60,
+   "durationSec": 3.807,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_male.wav": {
+   "index": 3,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "It's got mango, banana, and a little orange juice. It's kind of sweet, so lots of people love it.",
+   "chars": 97,
+   "durationSec": 6.043,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_female.wav": {
+   "index": 4,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "That sounds great. I'll take a medium. Can I also get a sandwich? I didn't have breakfast.",
+   "chars": 90,
+   "durationSec": 6.243,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_male.wav": {
+   "index": 5,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Sure. We've got a chicken wrap or cheese toast today. Which one would you like?",
+   "chars": 79,
+   "durationSec": 4.538,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_female.wav": {
+   "index": 6,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "The chicken wrap, please. Does it have to be heated, or is it fine cold?",
+   "chars": 72,
+   "durationSec": 5.175,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_male.wav": {
+   "index": 7,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "We can heat it up in two minutes. It kind of tastes better that way, I think.",
+   "chars": 77,
+   "durationSec": 4.426,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_female.wav": {
+   "index": 8,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Then please heat it up. And could I get a large smoothie instead of a medium one? I'm pretty thirsty today.",
+   "chars": 107,
+   "durationSec": 6.543,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_male.wav": {
+   "index": 9,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Of course. A large is three hundred yen more, but you get a lot of extra smoothie. For a hundred yen, would you like to add a cookie too?",
+   "chars": 137,
+   "durationSec": 8.423,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_female.wav": {
+   "index": 10,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Why not? I'm going to take the cookie too. You only live once, right?",
+   "chars": 69,
+   "durationSec": 4.997,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_male.wav": {
+   "index": 11,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Great choice! I'll bring everything to your table in about five minutes. Please have a seat.",
+   "chars": 92,
+   "durationSec": 5.006,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L12_female.wav": {
+   "index": 12,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Thanks. And a cup of water would be nice. I sort of have a sore throat today.",
+   "chars": 77,
+   "durationSec": 5.358,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 768,
+  "lessonRequests": 9,
+  "monthChars": 131060,
+  "monthRequests": 1678,
+  "monthlyStopChars": 900000
+ }
+}

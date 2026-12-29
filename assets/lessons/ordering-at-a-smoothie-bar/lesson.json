@@ -1,0 +1,1498 @@
+{
+ "id": "ordering-at-a-smoothie-bar",
+ "title": "Ordering at a Smoothie Bar",
+ "titleJa": "スムージー店で初めてオーダーする",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "smoothie-bar",
+ "audio": "audio.m4a",
+ "durationSec": 68.354,
+ "speakerNames": {
+  "female": "Customer",
+  "male": "Staff"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-29T19:13:46Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "male",
+   "startSec": 0.0,
+   "endSec": 2.295,
+   "text": "Hi there! What can I get for you today?",
+   "translationJa": "いらっしゃいませ。本日は何になさいますか。",
+   "chunks": [
+    {
+     "text": "Hi there!",
+     "startSec": 0.0,
+     "endSec": 0.38
+    },
+    {
+     "text": "What can I get for you today?",
+     "startSec": 0.66,
+     "endSec": 1.78
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi",
+     "startSec": 0.0,
+     "endSec": 0.16
+    },
+    {
+     "text": "there!",
+     "startSec": 0.16,
+     "endSec": 0.38
+    },
+    {
+     "text": "What",
+     "startSec": 0.66,
+     "endSec": 0.84
+    },
+    {
+     "text": "can",
+     "startSec": 0.84,
+     "endSec": 0.98
+    },
+    {
+     "text": "I",
+     "startSec": 0.98,
+     "endSec": 1.08
+    },
+    {
+     "text": "get",
+     "startSec": 1.08,
+     "endSec": 1.22
+    },
+    {
+     "text": "for",
+     "startSec": 1.22,
+     "endSec": 1.38
+    },
+    {
+     "text": "you",
+     "startSec": 1.38,
+     "endSec": 1.52
+    },
+    {
+     "text": "today?",
+     "startSec": 1.52,
+     "endSec": 1.78
+    }
+   ],
+   "linking": [
+    {
+     "span": "can I",
+     "type": "linking",
+     "ipa": "/kən‿aɪ/",
+     "noteJa": "can の語尾の /n/ が I の母音に続けて発音され、「キャン アイ」が「キャナイ」のように聞こえます。"
+    },
+    {
+     "span": "get for",
+     "type": "elision",
+     "ipa": "/ɡɛ‿fər/",
+     "noteJa": "get の語尾の /t/ が for の /f/ の前で脱落し、「ゲット フォー」ではなく「ゲファー」に聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "female",
+   "startSec": 2.795,
+   "endSec": 6.602,
+   "text": "I want to try something fruity. What's in the Summer Splash?",
+   "translationJa": "フルーティーなものを試したいです。サマースプラッシュには何が入っていますか。",
+   "chunks": [
+    {
+     "text": "I want to try something fruity.",
+     "startSec": 2.795,
+     "endSec": 4.315
+    },
+    {
+     "text": "What's in the Summer Splash?",
+     "startSec": 4.775,
+     "endSec": 5.875
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 2.795,
+     "endSec": 2.875
+    },
+    {
+     "text": "want",
+     "startSec": 2.875,
+     "endSec": 3.055
+    },
+    {
+     "text": "to",
+     "startSec": 3.055,
+     "endSec": 3.235
+    },
+    {
+     "text": "try",
+     "startSec": 3.235,
+     "endSec": 3.415
+    },
+    {
+     "text": "something",
+     "startSec": 3.415,
+     "endSec": 3.735
+    },
+    {
+     "text": "fruity.",
+     "startSec": 3.735,
+     "endSec": 4.315
+    },
+    {
+     "text": "What's",
+     "startSec": 4.775,
+     "endSec": 5.055
+    },
+    {
+     "text": "in",
+     "startSec": 5.055,
+     "endSec": 5.155
+    },
+    {
+     "text": "the",
+     "startSec": 5.155,
+     "endSec": 5.275
+    },
+    {
+     "text": "Summer",
+     "startSec": 5.275,
+     "endSec": 5.495
+    },
+    {
+     "text": "Splash?",
+     "startSec": 5.495,
+     "endSec": 5.875
+    }
+   ],
+   "linking": [
+    {
+     "span": "want to",
+     "type": "reduction",
+     "ipa": "/ˈwɑnə/",
+     "noteJa": "want to が縮約されて「ウォント トゥ」ではなく「ウォナ」のように聞こえます。"
+    },
+    {
+     "span": "What's in",
+     "type": "linking",
+     "ipa": "/wʌts‿ɪn/",
+     "noteJa": "What's の語尾の /ts/ が in の母音に続けて発音され、「ホワッツ イン」が「ホワッツィン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "startSec": 7.102,
+   "endSec": 13.145,
+   "text": "It's got mango, banana, and a little orange juice. It's kind of sweet, so lots of people love it.",
+   "translationJa": "マンゴー、バナナ、オレンジジュースも少し入っています。やや甘めなので、たくさんの人が気に入っていますよ。",
+   "chunks": [
+    {
+     "text": "It's got mango, banana, and a little orange juice.",
+     "startSec": 7.102,
+     "endSec": 9.742
+    },
+    {
+     "text": "It's kind of sweet,",
+     "startSec": 10.322,
+     "endSec": 11.122
+    },
+    {
+     "text": "so lots of people love it.",
+     "startSec": 11.462,
+     "endSec": 12.702
+    }
+   ],
+   "words": [
+    {
+     "text": "It's",
+     "startSec": 7.102,
+     "endSec": 7.282
+    },
+    {
+     "text": "got",
+     "startSec": 7.282,
+     "endSec": 7.382
+    },
+    {
+     "text": "mango,",
+     "startSec": 7.382,
+     "endSec": 7.642
+    },
+    {
+     "text": "banana,",
+     "startSec": 8.122,
+     "endSec": 8.422
+    },
+    {
+     "text": "and",
+     "startSec": 8.762,
+     "endSec": 8.842
+    },
+    {
+     "text": "a",
+     "startSec": 8.842,
+     "endSec": 8.922
+    },
+    {
+     "text": "little",
+     "startSec": 8.922,
+     "endSec": 9.102
+    },
+    {
+     "text": "orange",
+     "startSec": 9.102,
+     "endSec": 9.402
+    },
+    {
+     "text": "juice.",
+     "startSec": 9.402,
+     "endSec": 9.742
+    },
+    {
+     "text": "It's",
+     "startSec": 10.322,
+     "endSec": 10.502
+    },
+    {
+     "text": "kind",
+     "startSec": 10.502,
+     "endSec": 10.642
+    },
+    {
+     "text": "of",
+     "startSec": 10.642,
+     "endSec": 10.822
+    },
+    {
+     "text": "sweet,",
+     "startSec": 10.822,
+     "endSec": 11.122
+    },
+    {
+     "text": "so",
+     "startSec": 11.462,
+     "endSec": 11.562
+    },
+    {
+     "text": "lots",
+     "startSec": 11.562,
+     "endSec": 11.802
+    },
+    {
+     "text": "of",
+     "startSec": 11.802,
+     "endSec": 12.002
+    },
+    {
+     "text": "people",
+     "startSec": 12.002,
+     "endSec": 12.142
+    },
+    {
+     "text": "love",
+     "startSec": 12.142,
+     "endSec": 12.522
+    },
+    {
+     "text": "it.",
+     "startSec": 12.522,
+     "endSec": 12.702
+    }
+   ],
+   "linking": [
+    {
+     "span": "kind of",
+     "type": "reduction",
+     "ipa": "/ˈkaɪndə/",
+     "noteJa": "kind of が縮約されて「カインド オブ」ではなく「カインダ」のように聞こえます。"
+    },
+    {
+     "span": "lots of",
+     "type": "reduction",
+     "ipa": "/ˈlɑtsə/",
+     "noteJa": "lots of の of が弱く縮約されて「ロッツ オブ」ではなく「ロッツァ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "startSec": 13.645,
+   "endSec": 19.888,
+   "text": "That sounds great. I'll take a medium. Can I also get a sandwich? I didn't have breakfast.",
+   "translationJa": "それはいいですね。M でいただきます。サンドイッチも注文できますか。朝食を食べていなかったんです。",
+   "chunks": [
+    {
+     "text": "That sounds great.",
+     "startSec": 13.645,
+     "endSec": 14.565
+    },
+    {
+     "text": "I'll take a medium.",
+     "startSec": 14.985,
+     "endSec": 15.825
+    },
+    {
+     "text": "Can I also get a sandwich?",
+     "startSec": 15.825,
+     "endSec": 17.585
+    },
+    {
+     "text": "I didn't have breakfast.",
+     "startSec": 18.305,
+     "endSec": 19.105
+    }
+   ],
+   "words": [
+    {
+     "text": "That",
+     "startSec": 13.645,
+     "endSec": 13.805
+    },
+    {
+     "text": "sounds",
+     "startSec": 13.805,
+     "endSec": 14.065
+    },
+    {
+     "text": "great.",
+     "startSec": 14.065,
+     "endSec": 14.565
+    },
+    {
+     "text": "I'll",
+     "startSec": 14.985,
+     "endSec": 15.225
+    },
+    {
+     "text": "take",
+     "startSec": 15.225,
+     "endSec": 15.425
+    },
+    {
+     "text": "a",
+     "startSec": 15.425,
+     "endSec": 15.585
+    },
+    {
+     "text": "medium.",
+     "startSec": 15.585,
+     "endSec": 15.825
+    },
+    {
+     "text": "Can",
+     "startSec": 15.825,
+     "endSec": 16.465
+    },
+    {
+     "text": "I",
+     "startSec": 16.465,
+     "endSec": 16.605
+    },
+    {
+     "text": "also",
+     "startSec": 16.605,
+     "endSec": 16.925
+    },
+    {
+     "text": "get",
+     "startSec": 16.925,
+     "endSec": 17.125
+    },
+    {
+     "text": "a",
+     "startSec": 17.125,
+     "endSec": 17.205
+    },
+    {
+     "text": "sandwich?",
+     "startSec": 17.205,
+     "endSec": 17.585
+    },
+    {
+     "text": "I",
+     "startSec": 18.305,
+     "endSec": 18.385
+    },
+    {
+     "text": "didn't",
+     "startSec": 18.385,
+     "endSec": 18.685
+    },
+    {
+     "text": "have",
+     "startSec": 18.685,
+     "endSec": 18.865
+    },
+    {
+     "text": "breakfast.",
+     "startSec": 18.865,
+     "endSec": 19.105
+    }
+   ],
+   "linking": [
+    {
+     "span": "get a",
+     "type": "flapping",
+     "ipa": "/ɡɛɾ‿ə/",
+     "noteJa": "get の /t/ が母音に挟まれて弾音の /ɾ/ になり、「ゲット ア」ではなく「ゲラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "startSec": 20.388,
+   "endSec": 24.926,
+   "text": "Sure. We've got a chicken wrap or cheese toast today. Which one would you like?",
+   "translationJa": "もちろんです。本日はチキンラップかチーズトーストがあります。どちらになさいますか。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 20.388,
+     "endSec": 20.628
+    },
+    {
+     "text": "We've got a chicken wrap or cheese toast today.",
+     "startSec": 20.968,
+     "endSec": 23.108
+    },
+    {
+     "text": "Which one would you like?",
+     "startSec": 23.608,
+     "endSec": 24.468
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 20.388,
+     "endSec": 20.628
+    },
+    {
+     "text": "We've",
+     "startSec": 20.968,
+     "endSec": 21.168
+    },
+    {
+     "text": "got",
+     "startSec": 21.168,
+     "endSec": 21.288
+    },
+    {
+     "text": "a",
+     "startSec": 21.288,
+     "endSec": 21.368
+    },
+    {
+     "text": "chicken",
+     "startSec": 21.368,
+     "endSec": 21.628
+    },
+    {
+     "text": "wrap",
+     "startSec": 21.628,
+     "endSec": 21.828
+    },
+    {
+     "text": "or",
+     "startSec": 21.828,
+     "endSec": 21.928
+    },
+    {
+     "text": "cheese",
+     "startSec": 21.928,
+     "endSec": 22.348
+    },
+    {
+     "text": "toast",
+     "startSec": 22.348,
+     "endSec": 22.668
+    },
+    {
+     "text": "today.",
+     "startSec": 22.668,
+     "endSec": 23.108
+    },
+    {
+     "text": "Which",
+     "startSec": 23.608,
+     "endSec": 23.768
+    },
+    {
+     "text": "one",
+     "startSec": 23.768,
+     "endSec": 23.948
+    },
+    {
+     "text": "would",
+     "startSec": 23.948,
+     "endSec": 24.088
+    },
+    {
+     "text": "you",
+     "startSec": 24.088,
+     "endSec": 24.228
+    },
+    {
+     "text": "like?",
+     "startSec": 24.228,
+     "endSec": 24.468
+    }
+   ],
+   "linking": [
+    {
+     "span": "got a",
+     "type": "flapping",
+     "ipa": "/ˈɡɑɾ‿ə/",
+     "noteJa": "got の /t/ が母音に挟まれて弾音の /ɾ/ になり、「ガット ア」ではなく「ガラ」のように聞こえます。"
+    },
+    {
+     "span": "would you",
+     "type": "palatalization",
+     "ipa": "/wʊdʒə/",
+     "noteJa": "would の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「ウッド ユー」ではなく「ウジャ」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "startSec": 25.426,
+   "endSec": 30.601,
+   "text": "The chicken wrap, please. Does it have to be heated, or is it fine cold?",
+   "translationJa": "チキンラップをお願いします。温める必要がありますか、それとも冷たいままでも大丈夫ですか。",
+   "chunks": [
+    {
+     "text": "The chicken wrap, please.",
+     "startSec": 25.426,
+     "endSec": 26.706
+    },
+    {
+     "text": "Does it have to be heated, or is it fine cold?",
+     "startSec": 27.386,
+     "endSec": 29.626
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 25.426,
+     "endSec": 25.526
+    },
+    {
+     "text": "chicken",
+     "startSec": 25.526,
+     "endSec": 25.786
+    },
+    {
+     "text": "wrap,",
+     "startSec": 25.786,
+     "endSec": 26.106
+    },
+    {
+     "text": "please.",
+     "startSec": 26.486,
+     "endSec": 26.706
+    },
+    {
+     "text": "Does",
+     "startSec": 27.386,
+     "endSec": 27.486
+    },
+    {
+     "text": "it",
+     "startSec": 27.486,
+     "endSec": 27.626
+    },
+    {
+     "text": "have",
+     "startSec": 27.626,
+     "endSec": 27.766
+    },
+    {
+     "text": "to",
+     "startSec": 27.766,
+     "endSec": 27.906
+    },
+    {
+     "text": "be",
+     "startSec": 27.906,
+     "endSec": 28.006
+    },
+    {
+     "text": "heated,",
+     "startSec": 28.006,
+     "endSec": 28.326
+    },
+    {
+     "text": "or",
+     "startSec": 28.646,
+     "endSec": 28.786
+    },
+    {
+     "text": "is",
+     "startSec": 28.786,
+     "endSec": 28.926
+    },
+    {
+     "text": "it",
+     "startSec": 28.926,
+     "endSec": 29.046
+    },
+    {
+     "text": "fine",
+     "startSec": 29.046,
+     "endSec": 29.246
+    },
+    {
+     "text": "cold?",
+     "startSec": 29.246,
+     "endSec": 29.626
+    }
+   ],
+   "linking": [
+    {
+     "span": "have to",
+     "type": "reduction",
+     "ipa": "/ˈhæftə/",
+     "noteJa": "have to が縮約されて「ハヴ トゥ」ではなく「ハフタ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "startSec": 31.101,
+   "endSec": 35.527,
+   "text": "We can heat it up in two minutes. It kind of tastes better that way, I think.",
+   "translationJa": "2 分で温められますよ。その方が少し美味しいと思います。",
+   "chunks": [
+    {
+     "text": "We can heat it up in two minutes.",
+     "startSec": 31.101,
+     "endSec": 32.401
+    },
+    {
+     "text": "It kind of tastes better that way, I think.",
+     "startSec": 32.401,
+     "endSec": 35.041
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 31.101,
+     "endSec": 31.201
+    },
+    {
+     "text": "can",
+     "startSec": 31.201,
+     "endSec": 31.321
+    },
+    {
+     "text": "heat",
+     "startSec": 31.321,
+     "endSec": 31.521
+    },
+    {
+     "text": "it",
+     "startSec": 31.521,
+     "endSec": 31.641
+    },
+    {
+     "text": "up",
+     "startSec": 31.641,
+     "endSec": 31.781
+    },
+    {
+     "text": "in",
+     "startSec": 31.781,
+     "endSec": 31.941
+    },
+    {
+     "text": "two",
+     "startSec": 31.941,
+     "endSec": 32.101
+    },
+    {
+     "text": "minutes.",
+     "startSec": 32.101,
+     "endSec": 32.401
+    },
+    {
+     "text": "It",
+     "startSec": 32.401,
+     "endSec": 33.101
+    },
+    {
+     "text": "kind",
+     "startSec": 33.101,
+     "endSec": 33.301
+    },
+    {
+     "text": "of",
+     "startSec": 33.301,
+     "endSec": 33.461
+    },
+    {
+     "text": "tastes",
+     "startSec": 33.461,
+     "endSec": 33.661
+    },
+    {
+     "text": "better",
+     "startSec": 33.661,
+     "endSec": 34.001
+    },
+    {
+     "text": "that",
+     "startSec": 34.001,
+     "endSec": 34.241
+    },
+    {
+     "text": "way,",
+     "startSec": 34.241,
+     "endSec": 34.461
+    },
+    {
+     "text": "I",
+     "startSec": 34.701,
+     "endSec": 34.801
+    },
+    {
+     "text": "think.",
+     "startSec": 34.801,
+     "endSec": 35.041
+    }
+   ],
+   "linking": [
+    {
+     "span": "heat it",
+     "type": "flapping",
+     "ipa": "/hiːɾ‿ɪt/",
+     "noteJa": "heat の /t/ が母音に挟まれて弾音の /ɾ/ になり、「ヒート イット」ではなく「ヒーリット」のように聞こえます。"
+    },
+    {
+     "span": "kind of",
+     "type": "reduction",
+     "ipa": "/ˈkaɪndə/",
+     "noteJa": "kind of が縮約されて「カインド オブ」ではなく「カインダ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "startSec": 36.027,
+   "endSec": 42.57,
+   "text": "Then please heat it up. And could I get a large smoothie instead of a medium one? I'm pretty thirsty today.",
+   "translationJa": "では温めてください。それと、スムージーを M ではなく L にできますか。今日はかなり喉が渇いているんです。",
+   "chunks": [
+    {
+     "text": "Then please heat it up.",
+     "startSec": 36.027,
+     "endSec": 37.107
+    },
+    {
+     "text": "And could I get a large smoothie",
+     "startSec": 37.107,
+     "endSec": 39.047
+    },
+    {
+     "text": "instead of a medium one?",
+     "startSec": 39.047,
+     "endSec": 40.107
+    },
+    {
+     "text": "I'm pretty thirsty today.",
+     "startSec": 40.887,
+     "endSec": 42.207
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 36.027,
+     "endSec": 36.207
+    },
+    {
+     "text": "please",
+     "startSec": 36.207,
+     "endSec": 36.487
+    },
+    {
+     "text": "heat",
+     "startSec": 36.487,
+     "endSec": 36.747
+    },
+    {
+     "text": "it",
+     "startSec": 36.747,
+     "endSec": 36.887
+    },
+    {
+     "text": "up.",
+     "startSec": 36.887,
+     "endSec": 37.107
+    },
+    {
+     "text": "And",
+     "startSec": 37.107,
+     "endSec": 37.747
+    },
+    {
+     "text": "could",
+     "startSec": 37.747,
+     "endSec": 37.907
+    },
+    {
+     "text": "I",
+     "startSec": 37.907,
+     "endSec": 38.027
+    },
+    {
+     "text": "get",
+     "startSec": 38.027,
+     "endSec": 38.167
+    },
+    {
+     "text": "a",
+     "startSec": 38.167,
+     "endSec": 38.247
+    },
+    {
+     "text": "large",
+     "startSec": 38.247,
+     "endSec": 38.507
+    },
+    {
+     "text": "smoothie",
+     "startSec": 38.507,
+     "endSec": 39.047
+    },
+    {
+     "text": "instead",
+     "startSec": 39.047,
+     "endSec": 39.307
+    },
+    {
+     "text": "of",
+     "startSec": 39.307,
+     "endSec": 39.487
+    },
+    {
+     "text": "a",
+     "startSec": 39.487,
+     "endSec": 39.567
+    },
+    {
+     "text": "medium",
+     "startSec": 39.567,
+     "endSec": 39.807
+    },
+    {
+     "text": "one?",
+     "startSec": 39.807,
+     "endSec": 40.107
+    },
+    {
+     "text": "I'm",
+     "startSec": 40.887,
+     "endSec": 41.167
+    },
+    {
+     "text": "pretty",
+     "startSec": 41.167,
+     "endSec": 41.367
+    },
+    {
+     "text": "thirsty",
+     "startSec": 41.367,
+     "endSec": 41.647
+    },
+    {
+     "text": "today.",
+     "startSec": 41.647,
+     "endSec": 42.207
+    }
+   ],
+   "linking": [
+    {
+     "span": "heat it",
+     "type": "flapping",
+     "ipa": "/hiːɾ‿ɪt/",
+     "noteJa": "heat の /t/ が母音に挟まれて弾音の /ɾ/ になり、「ヒート イット」ではなく「ヒーリット」のように聞こえます。"
+    },
+    {
+     "span": "could I",
+     "type": "linking",
+     "ipa": "/kəd‿aɪ/",
+     "noteJa": "could の語尾の /d/ が I の母音に続けて発音され、「クッド アイ」が「クダイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "startSec": 43.07,
+   "endSec": 51.493,
+   "text": "Of course. A large is three hundred yen more, but you get a lot of extra smoothie. For a hundred yen, would you like to add a cookie too?",
+   "translationJa": "もちろんです。L は 300 円増しですが、その分スムージーがたくさん入ります。100 円でクッキーも追加しませんか。",
+   "chunks": [
+    {
+     "text": "Of course.",
+     "startSec": 43.07,
+     "endSec": 43.39
+    },
+    {
+     "text": "A large is three hundred yen more,",
+     "startSec": 43.91,
+     "endSec": 45.63
+    },
+    {
+     "text": "but you get a lot of extra smoothie.",
+     "startSec": 45.91,
+     "endSec": 47.55
+    },
+    {
+     "text": "For a hundred yen, would you like to add a cookie too?",
+     "startSec": 48.29,
+     "endSec": 50.63
+    }
+   ],
+   "words": [
+    {
+     "text": "Of",
+     "startSec": 43.07,
+     "endSec": 43.19
+    },
+    {
+     "text": "course.",
+     "startSec": 43.19,
+     "endSec": 43.39
+    },
+    {
+     "text": "A",
+     "startSec": 43.91,
+     "endSec": 44.03
+    },
+    {
+     "text": "large",
+     "startSec": 44.03,
+     "endSec": 44.31
+    },
+    {
+     "text": "is",
+     "startSec": 44.31,
+     "endSec": 44.51
+    },
+    {
+     "text": "three",
+     "startSec": 44.51,
+     "endSec": 44.652
+    },
+    {
+     "text": "hundred",
+     "startSec": 44.652,
+     "endSec": 44.85
+    },
+    {
+     "text": "yen",
+     "startSec": 44.85,
+     "endSec": 45.27
+    },
+    {
+     "text": "more,",
+     "startSec": 45.27,
+     "endSec": 45.63
+    },
+    {
+     "text": "but",
+     "startSec": 45.91,
+     "endSec": 45.99
+    },
+    {
+     "text": "you",
+     "startSec": 45.99,
+     "endSec": 46.11
+    },
+    {
+     "text": "get",
+     "startSec": 46.11,
+     "endSec": 46.23
+    },
+    {
+     "text": "a",
+     "startSec": 46.23,
+     "endSec": 46.35
+    },
+    {
+     "text": "lot",
+     "startSec": 46.35,
+     "endSec": 46.53
+    },
+    {
+     "text": "of",
+     "startSec": 46.53,
+     "endSec": 46.65
+    },
+    {
+     "text": "extra",
+     "startSec": 46.65,
+     "endSec": 46.79
+    },
+    {
+     "text": "smoothie.",
+     "startSec": 46.79,
+     "endSec": 47.55
+    },
+    {
+     "text": "For",
+     "startSec": 48.29,
+     "endSec": 48.41
+    },
+    {
+     "text": "a",
+     "startSec": 48.41,
+     "endSec": 48.438
+    },
+    {
+     "text": "hundred",
+     "startSec": 48.438,
+     "endSec": 48.63
+    },
+    {
+     "text": "yen,",
+     "startSec": 48.63,
+     "endSec": 49.01
+    },
+    {
+     "text": "would",
+     "startSec": 49.01,
+     "endSec": 49.51
+    },
+    {
+     "text": "you",
+     "startSec": 49.51,
+     "endSec": 49.61
+    },
+    {
+     "text": "like",
+     "startSec": 49.61,
+     "endSec": 49.75
+    },
+    {
+     "text": "to",
+     "startSec": 49.75,
+     "endSec": 49.87
+    },
+    {
+     "text": "add",
+     "startSec": 49.87,
+     "endSec": 49.99
+    },
+    {
+     "text": "a",
+     "startSec": 49.99,
+     "endSec": 50.09
+    },
+    {
+     "text": "cookie",
+     "startSec": 50.09,
+     "endSec": 50.31
+    },
+    {
+     "text": "too?",
+     "startSec": 50.31,
+     "endSec": 50.63
+    }
+   ],
+   "linking": [
+    {
+     "span": "a lot of",
+     "type": "reduction",
+     "ipa": "/ə‿ˈlɑɾə/",
+     "noteJa": "a lot of が縮約されて「ア ロット オブ」ではなく「アララ」のように聞こえます。"
+    },
+    {
+     "span": "would you",
+     "type": "palatalization",
+     "ipa": "/wʊdʒə/",
+     "noteJa": "would の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「ウッド ユー」ではなく「ウジャ」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "startSec": 51.993,
+   "endSec": 56.99,
+   "text": "Why not? I'm going to take the cookie too. You only live once, right?",
+   "translationJa": "いいですね。クッキーもいただきます。人生一度きりですからね。",
+   "chunks": [
+    {
+     "text": "Why not?",
+     "startSec": 51.993,
+     "endSec": 52.433
+    },
+    {
+     "text": "I'm going to take the cookie too.",
+     "startSec": 52.873,
+     "endSec": 54.453
+    },
+    {
+     "text": "You only live once, right?",
+     "startSec": 54.873,
+     "endSec": 56.353
+    }
+   ],
+   "words": [
+    {
+     "text": "Why",
+     "startSec": 51.993,
+     "endSec": 52.193
+    },
+    {
+     "text": "not?",
+     "startSec": 52.193,
+     "endSec": 52.433
+    },
+    {
+     "text": "I'm",
+     "startSec": 52.873,
+     "endSec": 53.113
+    },
+    {
+     "text": "going",
+     "startSec": 53.113,
+     "endSec": 53.273
+    },
+    {
+     "text": "to",
+     "startSec": 53.273,
+     "endSec": 53.433
+    },
+    {
+     "text": "take",
+     "startSec": 53.433,
+     "endSec": 53.633
+    },
+    {
+     "text": "the",
+     "startSec": 53.633,
+     "endSec": 53.793
+    },
+    {
+     "text": "cookie",
+     "startSec": 53.793,
+     "endSec": 54.053
+    },
+    {
+     "text": "too.",
+     "startSec": 54.053,
+     "endSec": 54.453
+    },
+    {
+     "text": "You",
+     "startSec": 54.873,
+     "endSec": 55.053
+    },
+    {
+     "text": "only",
+     "startSec": 55.053,
+     "endSec": 55.233
+    },
+    {
+     "text": "live",
+     "startSec": 55.233,
+     "endSec": 55.553
+    },
+    {
+     "text": "once,",
+     "startSec": 55.553,
+     "endSec": 55.893
+    },
+    {
+     "text": "right?",
+     "startSec": 56.173,
+     "endSec": 56.353
+    }
+   ],
+   "linking": [
+    {
+     "span": "going to",
+     "type": "reduction",
+     "ipa": "/ˈɡənə/",
+     "noteJa": "going to が縮約されて「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+    },
+    {
+     "span": "You only",
+     "type": "intrusion",
+     "ipa": "/ju‿w‿ˈoʊnli/",
+     "noteJa": "You の母音の後に only の母音が続く間に /w/ が挟まり、「ユー オンリー」ではなく「ユーウォンリー」に聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "male",
+   "startSec": 57.49,
+   "endSec": 62.496,
+   "text": "Great choice! I'll bring everything to your table in about five minutes. Please have a seat.",
+   "translationJa": "良い選択です。5 分ほどでお席にお持ちします。どうぞお掛けになってお待ちください。",
+   "chunks": [
+    {
+     "text": "Great choice!",
+     "startSec": 57.49,
+     "endSec": 58.09
+    },
+    {
+     "text": "I'll bring everything to your table",
+     "startSec": 58.57,
+     "endSec": 59.77
+    },
+    {
+     "text": "in about five minutes.",
+     "startSec": 59.77,
+     "endSec": 60.83
+    },
+    {
+     "text": "Please have a seat.",
+     "startSec": 61.41,
+     "endSec": 62.09
+    }
+   ],
+   "words": [
+    {
+     "text": "Great",
+     "startSec": 57.49,
+     "endSec": 57.71
+    },
+    {
+     "text": "choice!",
+     "startSec": 57.71,
+     "endSec": 58.09
+    },
+    {
+     "text": "I'll",
+     "startSec": 58.57,
+     "endSec": 58.67
+    },
+    {
+     "text": "bring",
+     "startSec": 58.67,
+     "endSec": 58.81
+    },
+    {
+     "text": "everything",
+     "startSec": 58.81,
+     "endSec": 59.15
+    },
+    {
+     "text": "to",
+     "startSec": 59.15,
+     "endSec": 59.41
+    },
+    {
+     "text": "your",
+     "startSec": 59.41,
+     "endSec": 59.51
+    },
+    {
+     "text": "table",
+     "startSec": 59.51,
+     "endSec": 59.77
+    },
+    {
+     "text": "in",
+     "startSec": 59.77,
+     "endSec": 60.07
+    },
+    {
+     "text": "about",
+     "startSec": 60.07,
+     "endSec": 60.19
+    },
+    {
+     "text": "five",
+     "startSec": 60.19,
+     "endSec": 60.53
+    },
+    {
+     "text": "minutes.",
+     "startSec": 60.53,
+     "endSec": 60.83
+    },
+    {
+     "text": "Please",
+     "startSec": 61.41,
+     "endSec": 61.57
+    },
+    {
+     "text": "have",
+     "startSec": 61.57,
+     "endSec": 61.77
+    },
+    {
+     "text": "a",
+     "startSec": 61.77,
+     "endSec": 61.87
+    },
+    {
+     "text": "seat.",
+     "startSec": 61.87,
+     "endSec": 62.09
+    }
+   ],
+   "linking": [
+    {
+     "span": "bring everything",
+     "type": "linking",
+     "ipa": "/brɪŋ‿ˈɛvriθɪŋ/",
+     "noteJa": "bring の語尾の /ŋ/ が everything の母音に続けて発音され、「ブリング エブリシング」が「ブリンエブリシング」のように聞こえます。"
+    },
+    {
+     "span": "table in",
+     "type": "linking",
+     "ipa": "/ˈteɪbəl‿ɪn/",
+     "noteJa": "table の語尾の /l/ が in の母音に続けて発音され、「テーブル イン」が「テーブルイン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "female",
+   "startSec": 62.996,
+   "endSec": 68.354,
+   "text": "Thanks. And a cup of water would be nice. I sort of have a sore throat today.",
+   "translationJa": "ありがとうございます。それと水のカップもあると嬉しいです。今日は少し喉が痛いんです。",
+   "chunks": [
+    {
+     "text": "Thanks.",
+     "startSec": 62.996,
+     "endSec": 63.276
+    },
+    {
+     "text": "And a cup of water would be nice.",
+     "startSec": 63.776,
+     "endSec": 65.376
+    },
+    {
+     "text": "I sort of have a sore throat today.",
+     "startSec": 65.376,
+     "endSec": 67.816
+    }
+   ],
+   "words": [
+    {
+     "text": "Thanks.",
+     "startSec": 62.996,
+     "endSec": 63.276
+    },
+    {
+     "text": "And",
+     "startSec": 63.776,
+     "endSec": 63.996
+    },
+    {
+     "text": "a",
+     "startSec": 63.996,
+     "endSec": 64.096
+    },
+    {
+     "text": "cup",
+     "startSec": 64.096,
+     "endSec": 64.316
+    },
+    {
+     "text": "of",
+     "startSec": 64.316,
+     "endSec": 64.476
+    },
+    {
+     "text": "water",
+     "startSec": 64.476,
+     "endSec": 64.776
+    },
+    {
+     "text": "would",
+     "startSec": 64.776,
+     "endSec": 64.996
+    },
+    {
+     "text": "be",
+     "startSec": 64.996,
+     "endSec": 65.116
+    },
+    {
+     "text": "nice.",
+     "startSec": 65.116,
+     "endSec": 65.376
+    },
+    {
+     "text": "I",
+     "startSec": 65.376,
+     "endSec": 66.156
+    },
+    {
+     "text": "sort",
+     "startSec": 66.156,
+     "endSec": 66.416
+    },
+    {
+     "text": "of",
+     "startSec": 66.416,
+     "endSec": 66.556
+    },
+    {
+     "text": "have",
+     "startSec": 66.556,
+     "endSec": 66.696
+    },
+    {
+     "text": "a",
+     "startSec": 66.696,
+     "endSec": 66.836
+    },
+    {
+     "text": "sore",
+     "startSec": 66.836,
+     "endSec": 67.036
+    },
+    {
+     "text": "throat",
+     "startSec": 67.036,
+     "endSec": 67.476
+    },
+    {
+     "text": "today.",
+     "startSec": 67.476,
+     "endSec": 67.816
+    }
+   ],
+   "linking": [
+    {
+     "span": "sort of",
+     "type": "reduction",
+     "ipa": "/ˈsɔrɾə/",
+     "noteJa": "sort of が縮約されて「ソート オブ」ではなく「ソラ」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

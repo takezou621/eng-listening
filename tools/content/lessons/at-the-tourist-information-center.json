@@ -1,0 +1,262 @@
+{
+  "id": "at-the-tourist-information-center",
+  "title": "At the Tourist Information Center",
+  "titleJa": "観光案内所でバスツアーを聞く",
+  "type": "conversation",
+  "level": "beginner",
+  "category": "tourist-information-center",
+  "speakerNames": {
+    "female": "Staff",
+    "male": "Tourist"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "male",
+      "text": "Good morning. Is this the right place to ask about bus tours?",
+      "chunks": [
+        "Good morning.",
+        "Is this the right place to ask about bus tours?"
+      ],
+      "translationJa": "おはようございます。バスツアーについて聞くのはここで合っていますか。",
+      "linking": [
+        {
+          "span": "to ask",
+          "type": "intrusion",
+          "ipa": "/tu‿w‿ˈæsk/",
+          "noteJa": "to の母音の後に ask の母音が続く間に /w/ が挟まり、「トゥ アスク」ではなく「トゥワスク」に聞こえます。"
+        },
+        {
+          "span": "Good morning.",
+          "type": "elision",
+          "ipa": "/ɡʊ‿ˈmɔrnɪŋ/",
+          "noteJa": "Good の語尾の /d/ が morning の /m/ の前で脱落し、「グッド モーニング」ではなく「グッモーニング」に聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "female",
+      "text": "Yes, it is. We have three tours. The most popular one goes to the old temple in the morning.",
+      "chunks": [
+        "Yes, it is.",
+        "We have three tours.",
+        "The most popular one goes to the old temple in the morning."
+      ],
+      "translationJa": "はい、そうです。ツアーは 3 つあります。一番人気なのは、午前に古いお寺へ行くコースです。",
+      "linking": [
+        {
+          "span": "the old",
+          "type": "intrusion",
+          "ipa": "/ði‿j‿oʊld/",
+          "noteJa": "the の母音の後に old の母音が続く間に /j/ が挟まり、「ジ オールド」ではなく「ジヨールド」に聞こえます。"
+        },
+        {
+          "span": "it is.",
+          "type": "linking",
+          "ipa": "/ɪt‿ɪz/",
+          "noteJa": "it の語尾の /t/ が is の母音に続けて発音され、「イト イズ」が「ィティズ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "male",
+      "text": "That sounds good. How long does it take? I only have today and tomorrow.",
+      "chunks": [
+        "That sounds good.",
+        "How long does it take?",
+        "I only have today and tomorrow."
+      ],
+      "translationJa": "それは良さそうですね。どのくらいかかりますか。今日と明日しか時間がないんです。",
+      "linking": [
+        {
+          "span": "today and",
+          "type": "intrusion",
+          "ipa": "/təˈdeɪ‿j‿ənd/",
+          "noteJa": "today の母音の後に and の母音が続く間に /j/ が挟まり、「トゥデイ アンド」ではなく「トゥデイャンド」に聞こえます。"
+        },
+        {
+          "span": "does it",
+          "type": "linking",
+          "ipa": "/dʌz‿ɪt/",
+          "noteJa": "does の語尾の /z/ が it の母音に続けて発音され、「ダズ イット」が「ダズィット」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "female",
+      "text": "It takes about three hours. The bus is air-conditioned, and it goes along the coast, so you can see the ocean.",
+      "chunks": [
+        "It takes about three hours.",
+        "The bus is air-conditioned,",
+        "and it goes along the coast, so you can see the ocean."
+      ],
+      "translationJa": "3 時間ほどかかります。バスは冷房付きで、海岸沿いを走るので海が見えますよ。",
+      "linking": [
+        {
+          "span": "goes along",
+          "type": "linking",
+          "ipa": "/ɡoʊz‿əˈlɔŋ/",
+          "noteJa": "goes の語尾の /z/ が along の母音に続けて発音され、「ゴーズ アロング」が「ゴーザロング」のように聞こえます。"
+        },
+        {
+          "span": "takes about",
+          "type": "linking",
+          "ipa": "/teɪks‿əˈbaʊt/",
+          "noteJa": "takes の語尾の /s/ が about の母音に続けて発音され、「テイクス アバウト」が「テイクサバウト」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "male",
+      "text": "Three hours is fine. Do we also get some free time to walk around?",
+      "chunks": [
+        "Three hours is fine.",
+        "Do we also get some free time to walk around?"
+      ],
+      "translationJa": "3 時間で大丈夫です。自由に散歩できる時間もありますか。",
+      "linking": [
+        {
+          "span": "Three hours",
+          "type": "intrusion",
+          "ipa": "/θri‿j‿ˈaʊərz/",
+          "noteJa": "Three の母音の後に hours の母音が続く間に /j/ が挟まり、「スリー アワーズ」ではなく「スリーヤワーズ」に聞こえます。"
+        },
+        {
+          "span": "we also",
+          "type": "intrusion",
+          "ipa": "/wi‿j‿ˈɔlsoʊ/",
+          "noteJa": "we の母音の後に also の母音が続く間に /j/ が挟まり、「ウィ オールソー」ではなく「ウィヨールソー」に聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "female",
+      "text": "Yes, you get forty minutes at the temple. You can buy a lucky charm or try a local snack there.",
+      "chunks": [
+        "Yes, you get forty minutes at the temple.",
+        "You can buy a lucky charm",
+        "or try a local snack there."
+      ],
+      "translationJa": "はい、お寺では 40 分の自由時間があります。お守りを買ったり、地元の軽食を試したりできますよ。",
+      "linking": [
+        {
+          "span": "buy a",
+          "type": "intrusion",
+          "ipa": "/baɪ‿j‿ə/",
+          "noteJa": "buy の母音の後に a の母音が続く間に /j/ が挟まり、「バイ ア」ではなく「バイヤ」に聞こえます。"
+        },
+        {
+          "span": "try a",
+          "type": "intrusion",
+          "ipa": "/traɪ‿j‿ə/",
+          "noteJa": "try の母音の後に a の母音が続く間に /j/ が挟まり、「トライ ア」ではなく「トライヤ」に聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "male",
+      "text": "Great. My wife wants to take photos. Is the area open to everyone?",
+      "chunks": [
+        "Great.",
+        "My wife wants to take photos.",
+        "Is the area open to everyone?"
+      ],
+      "translationJa": "いいですね。妻が写真を撮りたがっているんです。その一帯は誰でも入れますか。",
+      "linking": [
+        {
+          "span": "wants to",
+          "type": "weak-form",
+          "ipa": "/ˈwɑnts‿tə/",
+          "noteJa": "to が弱形になって /tu/ から /tə/ に弱まり、wants の /ts/ に続けて「ウォンツ トゥ」が「ウォンツタ」のように聞こえます。"
+        },
+        {
+          "span": "the area",
+          "type": "intrusion",
+          "ipa": "/ði‿j‿ˈɛriə/",
+          "noteJa": "the の母音の後に area の母音が続く間に /j/ が挟まり、「ジ エリア」ではなく「ジイェリア」に聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "female",
+      "text": "Yes, it is. The garden is open, so you can go in and enjoy the view.",
+      "chunks": [
+        "Yes, it is.",
+        "The garden is open,",
+        "so you can go in and enjoy the view."
+      ],
+      "translationJa": "はい、公開しています。庭園に入って景色を楽しめますよ。",
+      "linking": [
+        {
+          "span": "go in",
+          "type": "intrusion",
+          "ipa": "/ɡoʊ‿w‿ɪn/",
+          "noteJa": "go の母音の後に in の母音が続く間に /w/ が挟まり、「ゴー イン」ではなく「ゴーウィン」に聞こえます。"
+        },
+        {
+          "span": "and enjoy",
+          "type": "weak-form",
+          "ipa": "/ən‿ɪnˈdʒɔɪ/",
+          "noteJa": "and が弱形になって /ən/ になり、次の enjoy とつながって、「アンド エンジョイ」ではなく「アネンジョイ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "male",
+      "text": "Perfect. I'd like two tickets, please. How much are they altogether?",
+      "chunks": [
+        "Perfect.",
+        "I'd like two tickets, please.",
+        "How much are they altogether?"
+      ],
+      "translationJa": "それでは、チケットを 2 枚お願いします。全部でいくらですか。",
+      "linking": [
+        {
+          "span": "much are",
+          "type": "linking",
+          "ipa": "/mʌtʃ‿ɑr/",
+          "noteJa": "much の語尾の /tʃ/ が are の母音に続けて発音され、「マチ アー」が「マチャー」のように聞こえます。"
+        },
+        {
+          "span": "they altogether?",
+          "type": "intrusion",
+          "ipa": "/ðeɪ‿j‿ˌɔltəˈɡɛðər/",
+          "noteJa": "they の母音の後に altogether の母音が続く間に /j/ が挟まり、「ゼイ オールトゥゲザー」ではなく「ゼイヨールトゥゲザー」に聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "female",
+      "text": "It's four thousand yen for two. The bus goes out at nine, so please be here a little early.",
+      "chunks": [
+        "It's four thousand yen for two.",
+        "The bus goes out at nine,",
+        "so please be here a little early."
+      ],
+      "translationJa": "2 枚で 4,000 円です。バスは 9 時に出ますので、少し早めにお越しください。",
+      "linking": [
+        {
+          "span": "goes out",
+          "type": "linking",
+          "ipa": "/ɡoʊz‿aʊt/",
+          "noteJa": "goes の語尾の /z/ が out の母音に続けて発音され、「ゴーズ アウト」が「ゴーザウト」のように聞こえます。"
+        },
+        {
+          "span": "for two.",
+          "type": "weak-form",
+          "ipa": "/fər‿ˈtu/",
+          "noteJa": "for が弱形になって /fɔr/ から /fər/ に弱り、「フォー トゥー」ではなく「ファートゥー」のように軽く聞こえます。"
+        }
+      ]
+    }
+  ]
+}
