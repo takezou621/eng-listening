@@ -1,0 +1,1982 @@
+{
+ "id": "my-first-volleyball-game",
+ "title": "My First Volleyball Game",
+ "titleJa": "初めてバレーボールの試合に出た",
+ "type": "monologue",
+ "level": "intermediate",
+ "category": "volleyball-game",
+ "audio": "audio.m4a",
+ "durationSec": 106.563,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-29T05:48:59Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 8.634,
+   "text": "Last spring, I played in my first volleyball game with a local team. I was so nervous that I almost forgot to put on my shoes.",
+   "translationJa": "昨年の春、地域のチームで初めてバレーボールの試合に出ました。緊張しすぎて、靴を履くのを忘れそうになったほどです。",
+   "chunks": [
+    {
+     "text": "Last spring, I played in my first volleyball game with a local team.",
+     "startSec": 0.0,
+     "endSec": 3.72
+    },
+    {
+     "text": "I was so nervous that I almost forgot to put on my shoes.",
+     "startSec": 4.54,
+     "endSec": 7.66
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.22
+    },
+    {
+     "text": "spring,",
+     "startSec": 0.22,
+     "endSec": 0.64
+    },
+    {
+     "text": "I",
+     "startSec": 1.0,
+     "endSec": 1.14
+    },
+    {
+     "text": "played",
+     "startSec": 1.14,
+     "endSec": 1.38
+    },
+    {
+     "text": "in",
+     "startSec": 1.38,
+     "endSec": 1.58
+    },
+    {
+     "text": "my",
+     "startSec": 1.58,
+     "endSec": 1.7
+    },
+    {
+     "text": "first",
+     "startSec": 1.7,
+     "endSec": 2.0
+    },
+    {
+     "text": "volleyball",
+     "startSec": 2.0,
+     "endSec": 2.26
+    },
+    {
+     "text": "game",
+     "startSec": 2.26,
+     "endSec": 2.84
+    },
+    {
+     "text": "with",
+     "startSec": 2.84,
+     "endSec": 3.02
+    },
+    {
+     "text": "a",
+     "startSec": 3.02,
+     "endSec": 3.12
+    },
+    {
+     "text": "local",
+     "startSec": 3.12,
+     "endSec": 3.28
+    },
+    {
+     "text": "team.",
+     "startSec": 3.28,
+     "endSec": 3.72
+    },
+    {
+     "text": "I",
+     "startSec": 4.54,
+     "endSec": 4.66
+    },
+    {
+     "text": "was",
+     "startSec": 4.66,
+     "endSec": 4.82
+    },
+    {
+     "text": "so",
+     "startSec": 4.82,
+     "endSec": 5.06
+    },
+    {
+     "text": "nervous",
+     "startSec": 5.06,
+     "endSec": 5.46
+    },
+    {
+     "text": "that",
+     "startSec": 5.46,
+     "endSec": 5.76
+    },
+    {
+     "text": "I",
+     "startSec": 5.76,
+     "endSec": 5.88
+    },
+    {
+     "text": "almost",
+     "startSec": 5.88,
+     "endSec": 6.14
+    },
+    {
+     "text": "forgot",
+     "startSec": 6.14,
+     "endSec": 6.5
+    },
+    {
+     "text": "to",
+     "startSec": 6.5,
+     "endSec": 6.9
+    },
+    {
+     "text": "put",
+     "startSec": 6.9,
+     "endSec": 7.04
+    },
+    {
+     "text": "on",
+     "startSec": 7.04,
+     "endSec": 7.18
+    },
+    {
+     "text": "my",
+     "startSec": 7.18,
+     "endSec": 7.32
+    },
+    {
+     "text": "shoes.",
+     "startSec": 7.32,
+     "endSec": 7.66
+    }
+   ],
+   "linking": [
+    {
+     "span": "put on",
+     "type": "linking",
+     "ipa": "/pʊt‿ɑn/",
+     "noteJa": "put の語尾の /t/ が on の母音につながって、間に休止なく「プットン」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 9.134,
+   "endSec": 16.877,
+   "text": "Before the game, a teammate looked at me and asked, \"Did you sleep well last night?\" I told her that I barely slept at all.",
+   "translationJa": "試合の前、チームメートが私を見て「昨夜はよく眠れた？」と聞いてきました。ほとんど眠れなかったと答えました。",
+   "chunks": [
+    {
+     "text": "Before the game,",
+     "startSec": 9.134,
+     "endSec": 9.994
+    },
+    {
+     "text": "a teammate looked at me and asked,",
+     "startSec": 9.994,
+     "endSec": 11.734
+    },
+    {
+     "text": "\"Did you sleep well last night?\"",
+     "startSec": 12.134,
+     "endSec": 13.574
+    },
+    {
+     "text": "I told her that I barely slept at all.",
+     "startSec": 14.214,
+     "endSec": 16.394
+    }
+   ],
+   "words": [
+    {
+     "text": "Before",
+     "startSec": 9.134,
+     "endSec": 9.374
+    },
+    {
+     "text": "the",
+     "startSec": 9.374,
+     "endSec": 9.614
+    },
+    {
+     "text": "game,",
+     "startSec": 9.614,
+     "endSec": 9.994
+    },
+    {
+     "text": "a",
+     "startSec": 9.994,
+     "endSec": 10.274
+    },
+    {
+     "text": "teammate",
+     "startSec": 10.274,
+     "endSec": 10.474
+    },
+    {
+     "text": "looked",
+     "startSec": 10.474,
+     "endSec": 10.934
+    },
+    {
+     "text": "at",
+     "startSec": 10.934,
+     "endSec": 11.114
+    },
+    {
+     "text": "me",
+     "startSec": 11.114,
+     "endSec": 11.234
+    },
+    {
+     "text": "and",
+     "startSec": 11.234,
+     "endSec": 11.374
+    },
+    {
+     "text": "asked,",
+     "startSec": 11.374,
+     "endSec": 11.734
+    },
+    {
+     "text": "\"Did",
+     "startSec": 12.134,
+     "endSec": 12.254
+    },
+    {
+     "text": "you",
+     "startSec": 12.254,
+     "endSec": 12.374
+    },
+    {
+     "text": "sleep",
+     "startSec": 12.374,
+     "endSec": 12.634
+    },
+    {
+     "text": "well",
+     "startSec": 12.634,
+     "endSec": 12.974
+    },
+    {
+     "text": "last",
+     "startSec": 12.974,
+     "endSec": 13.274
+    },
+    {
+     "text": "night?\"",
+     "startSec": 13.274,
+     "endSec": 13.574
+    },
+    {
+     "text": "I",
+     "startSec": 14.214,
+     "endSec": 14.454
+    },
+    {
+     "text": "told",
+     "startSec": 14.454,
+     "endSec": 14.694
+    },
+    {
+     "text": "her",
+     "startSec": 14.694,
+     "endSec": 14.954
+    },
+    {
+     "text": "that",
+     "startSec": 14.954,
+     "endSec": 15.134
+    },
+    {
+     "text": "I",
+     "startSec": 15.134,
+     "endSec": 15.254
+    },
+    {
+     "text": "barely",
+     "startSec": 15.254,
+     "endSec": 15.434
+    },
+    {
+     "text": "slept",
+     "startSec": 15.434,
+     "endSec": 15.854
+    },
+    {
+     "text": "at",
+     "startSec": 15.854,
+     "endSec": 16.154
+    },
+    {
+     "text": "all.",
+     "startSec": 16.154,
+     "endSec": 16.394
+    }
+   ],
+   "linking": [
+    {
+     "span": "\"Did you",
+     "type": "palatalization",
+     "ipa": "/ˈdɪdʒu/",
+     "noteJa": "Did の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「ディドゥ ユー」ではなく「ディジュー」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 17.377,
+   "endSec": 25.012,
+   "text": "She laughed and said, \"Would you believe I still get nervous before every game? Even after six years, my hands shake.\"",
+   "translationJa": "彼女は笑って「私も試合の前はいつも緊張するって信じられる？ 6 年たっても手が震えるの」と言いました。",
+   "chunks": [
+    {
+     "text": "She laughed and said,",
+     "startSec": 17.377,
+     "endSec": 18.397
+    },
+    {
+     "text": "\"Would you believe I still get nervous before every game?",
+     "startSec": 18.677,
+     "endSec": 21.337
+    },
+    {
+     "text": "Even after six years, my hands shake.\"",
+     "startSec": 22.177,
+     "endSec": 24.417
+    }
+   ],
+   "words": [
+    {
+     "text": "She",
+     "startSec": 17.377,
+     "endSec": 17.537
+    },
+    {
+     "text": "laughed",
+     "startSec": 17.537,
+     "endSec": 17.817
+    },
+    {
+     "text": "and",
+     "startSec": 17.817,
+     "endSec": 18.097
+    },
+    {
+     "text": "said,",
+     "startSec": 18.097,
+     "endSec": 18.397
+    },
+    {
+     "text": "\"Would",
+     "startSec": 18.677,
+     "endSec": 18.777
+    },
+    {
+     "text": "you",
+     "startSec": 18.777,
+     "endSec": 18.897
+    },
+    {
+     "text": "believe",
+     "startSec": 18.897,
+     "endSec": 19.157
+    },
+    {
+     "text": "I",
+     "startSec": 19.157,
+     "endSec": 19.417
+    },
+    {
+     "text": "still",
+     "startSec": 19.417,
+     "endSec": 19.677
+    },
+    {
+     "text": "get",
+     "startSec": 19.677,
+     "endSec": 19.937
+    },
+    {
+     "text": "nervous",
+     "startSec": 19.937,
+     "endSec": 20.277
+    },
+    {
+     "text": "before",
+     "startSec": 20.277,
+     "endSec": 20.697
+    },
+    {
+     "text": "every",
+     "startSec": 20.697,
+     "endSec": 20.977
+    },
+    {
+     "text": "game?",
+     "startSec": 20.977,
+     "endSec": 21.337
+    },
+    {
+     "text": "Even",
+     "startSec": 22.177,
+     "endSec": 22.297
+    },
+    {
+     "text": "after",
+     "startSec": 22.297,
+     "endSec": 22.697
+    },
+    {
+     "text": "six",
+     "startSec": 22.697,
+     "endSec": 23.017
+    },
+    {
+     "text": "years,",
+     "startSec": 23.017,
+     "endSec": 23.397
+    },
+    {
+     "text": "my",
+     "startSec": 23.737,
+     "endSec": 23.837
+    },
+    {
+     "text": "hands",
+     "startSec": 23.837,
+     "endSec": 24.097
+    },
+    {
+     "text": "shake.\"",
+     "startSec": 24.097,
+     "endSec": 24.417
+    }
+   ],
+   "linking": [
+    {
+     "span": "\"Would you",
+     "type": "palatalization",
+     "ipa": "/ˈwʊdʒu/",
+     "noteJa": "Would の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「ウドゥ ユー」ではなく「ウジュー」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 25.512,
+   "endSec": 34.045,
+   "text": "Her words helped. When the referee blew the whistle, I actually felt ready. The first ball came right to me, and I passed it well.",
+   "translationJa": "彼女の言葉で楽になりました。審判が笛を吹いたとき、実際に準備ができていると感じました。最初のボールは真っすぐ私に来て、うまくパスできました。",
+   "chunks": [
+    {
+     "text": "Her words helped.",
+     "startSec": 25.512,
+     "endSec": 26.372
+    },
+    {
+     "text": "When the referee blew the whistle,",
+     "startSec": 26.712,
+     "endSec": 28.312
+    },
+    {
+     "text": "I actually felt ready.",
+     "startSec": 28.312,
+     "endSec": 29.792
+    },
+    {
+     "text": "The first ball came right to me, and I passed it well.",
+     "startSec": 29.792,
+     "endSec": 33.192
+    }
+   ],
+   "words": [
+    {
+     "text": "Her",
+     "startSec": 25.512,
+     "endSec": 25.612
+    },
+    {
+     "text": "words",
+     "startSec": 25.612,
+     "endSec": 25.912
+    },
+    {
+     "text": "helped.",
+     "startSec": 25.912,
+     "endSec": 26.372
+    },
+    {
+     "text": "When",
+     "startSec": 26.712,
+     "endSec": 26.892
+    },
+    {
+     "text": "the",
+     "startSec": 26.892,
+     "endSec": 27.052
+    },
+    {
+     "text": "referee",
+     "startSec": 27.052,
+     "endSec": 27.332
+    },
+    {
+     "text": "blew",
+     "startSec": 27.332,
+     "endSec": 27.792
+    },
+    {
+     "text": "the",
+     "startSec": 27.792,
+     "endSec": 27.992
+    },
+    {
+     "text": "whistle,",
+     "startSec": 27.992,
+     "endSec": 28.312
+    },
+    {
+     "text": "I",
+     "startSec": 28.312,
+     "endSec": 28.772
+    },
+    {
+     "text": "actually",
+     "startSec": 28.772,
+     "endSec": 29.072
+    },
+    {
+     "text": "felt",
+     "startSec": 29.072,
+     "endSec": 29.452
+    },
+    {
+     "text": "ready.",
+     "startSec": 29.452,
+     "endSec": 29.792
+    },
+    {
+     "text": "The",
+     "startSec": 29.792,
+     "endSec": 30.432
+    },
+    {
+     "text": "first",
+     "startSec": 30.432,
+     "endSec": 30.692
+    },
+    {
+     "text": "ball",
+     "startSec": 30.692,
+     "endSec": 31.032
+    },
+    {
+     "text": "came",
+     "startSec": 31.032,
+     "endSec": 31.312
+    },
+    {
+     "text": "right",
+     "startSec": 31.312,
+     "endSec": 31.552
+    },
+    {
+     "text": "to",
+     "startSec": 31.552,
+     "endSec": 31.752
+    },
+    {
+     "text": "me,",
+     "startSec": 31.752,
+     "endSec": 31.932
+    },
+    {
+     "text": "and",
+     "startSec": 32.212,
+     "endSec": 32.332
+    },
+    {
+     "text": "I",
+     "startSec": 32.332,
+     "endSec": 32.472
+    },
+    {
+     "text": "passed",
+     "startSec": 32.472,
+     "endSec": 32.672
+    },
+    {
+     "text": "it",
+     "startSec": 32.672,
+     "endSec": 32.952
+    },
+    {
+     "text": "well.",
+     "startSec": 32.952,
+     "endSec": 33.192
+    }
+   ],
+   "linking": [
+    {
+     "span": "actually",
+     "type": "palatalization",
+     "ipa": "/ˈæktʃuəli/",
+     "noteJa": "actually の /t/ が /j/ と融合して /tʃ/ になり、「アクトゥアリー」ではなく「アクチュアリー」と聞こえます。"
+    },
+    {
+     "span": "passed it",
+     "type": "linking",
+     "ipa": "/pæst‿ɪt/",
+     "noteJa": "passed の語尾の /t/ が it の母音につながって、「パスト イット」ではなく「パスティット」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 34.545,
+   "endSec": 42.2,
+   "text": "Then our best player set the ball high for me. I jumped and hit it as hard as I could. It went over the net and landed in.",
+   "translationJa": "そして一番上手な選手が私に高くトスを上げてくれました。ジャンプして全力で打ちました。ボールはネットを越えて、コートに落ちました。",
+   "chunks": [
+    {
+     "text": "Then our best player set the ball high for me.",
+     "startSec": 34.545,
+     "endSec": 36.945
+    },
+    {
+     "text": "I jumped and hit it as hard as I could.",
+     "startSec": 36.945,
+     "endSec": 39.425
+    },
+    {
+     "text": "It went over the net and landed in.",
+     "startSec": 39.885,
+     "endSec": 41.685
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 34.545,
+     "endSec": 34.725
+    },
+    {
+     "text": "our",
+     "startSec": 34.725,
+     "endSec": 34.945
+    },
+    {
+     "text": "best",
+     "startSec": 34.945,
+     "endSec": 35.185
+    },
+    {
+     "text": "player",
+     "startSec": 35.185,
+     "endSec": 35.645
+    },
+    {
+     "text": "set",
+     "startSec": 35.645,
+     "endSec": 35.965
+    },
+    {
+     "text": "the",
+     "startSec": 35.965,
+     "endSec": 36.105
+    },
+    {
+     "text": "ball",
+     "startSec": 36.105,
+     "endSec": 36.285
+    },
+    {
+     "text": "high",
+     "startSec": 36.285,
+     "endSec": 36.585
+    },
+    {
+     "text": "for",
+     "startSec": 36.585,
+     "endSec": 36.805
+    },
+    {
+     "text": "me.",
+     "startSec": 36.805,
+     "endSec": 36.945
+    },
+    {
+     "text": "I",
+     "startSec": 36.945,
+     "endSec": 37.525
+    },
+    {
+     "text": "jumped",
+     "startSec": 37.525,
+     "endSec": 37.825
+    },
+    {
+     "text": "and",
+     "startSec": 37.825,
+     "endSec": 38.125
+    },
+    {
+     "text": "hit",
+     "startSec": 38.125,
+     "endSec": 38.325
+    },
+    {
+     "text": "it",
+     "startSec": 38.325,
+     "endSec": 38.445
+    },
+    {
+     "text": "as",
+     "startSec": 38.445,
+     "endSec": 38.605
+    },
+    {
+     "text": "hard",
+     "startSec": 38.605,
+     "endSec": 38.825
+    },
+    {
+     "text": "as",
+     "startSec": 38.825,
+     "endSec": 39.025
+    },
+    {
+     "text": "I",
+     "startSec": 39.025,
+     "endSec": 39.165
+    },
+    {
+     "text": "could.",
+     "startSec": 39.165,
+     "endSec": 39.425
+    },
+    {
+     "text": "It",
+     "startSec": 39.885,
+     "endSec": 39.985
+    },
+    {
+     "text": "went",
+     "startSec": 39.985,
+     "endSec": 40.145
+    },
+    {
+     "text": "over",
+     "startSec": 40.145,
+     "endSec": 40.445
+    },
+    {
+     "text": "the",
+     "startSec": 40.445,
+     "endSec": 40.605
+    },
+    {
+     "text": "net",
+     "startSec": 40.605,
+     "endSec": 40.825
+    },
+    {
+     "text": "and",
+     "startSec": 40.825,
+     "endSec": 41.105
+    },
+    {
+     "text": "landed",
+     "startSec": 41.105,
+     "endSec": 41.325
+    },
+    {
+     "text": "in.",
+     "startSec": 41.325,
+     "endSec": 41.685
+    }
+   ],
+   "linking": [
+    {
+     "span": "set the",
+     "type": "elision",
+     "ipa": "/sɛ‿ðə/",
+     "noteJa": "set の語尾の /t/ が the の /ð/ の前で落ち、「セット ザ」ではなく「セザ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 42.7,
+   "endSec": 53.583,
+   "text": "My teammates shouted, \"Congratulations!\" I was so happy that I forgot the score. This year, our team has six new players, so we are still learning each other's names.",
+   "translationJa": "チームメートが「おめでとう！」と叫びました。嬉しすぎて点数を忘れてしまいました。今年はチームに新しい選手が 6 人いるので、まだお互いの名前を覚えているところです。",
+   "chunks": [
+    {
+     "text": "My teammates shouted, \"Congratulations!\"",
+     "startSec": 42.7,
+     "endSec": 44.54
+    },
+    {
+     "text": "I was so happy that I forgot the score.",
+     "startSec": 44.54,
+     "endSec": 47.48
+    },
+    {
+     "text": "This year, our team has six new players,",
+     "startSec": 48.0,
+     "endSec": 50.3
+    },
+    {
+     "text": "so we are still learning each other's names.",
+     "startSec": 50.78,
+     "endSec": 52.6
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 42.7,
+     "endSec": 42.84
+    },
+    {
+     "text": "teammates",
+     "startSec": 42.84,
+     "endSec": 43.16
+    },
+    {
+     "text": "shouted,",
+     "startSec": 43.16,
+     "endSec": 43.66
+    },
+    {
+     "text": "\"Congratulations!\"",
+     "startSec": 44.06,
+     "endSec": 44.54
+    },
+    {
+     "text": "I",
+     "startSec": 44.54,
+     "endSec": 45.58
+    },
+    {
+     "text": "was",
+     "startSec": 45.58,
+     "endSec": 45.72
+    },
+    {
+     "text": "so",
+     "startSec": 45.72,
+     "endSec": 45.96
+    },
+    {
+     "text": "happy",
+     "startSec": 45.96,
+     "endSec": 46.3
+    },
+    {
+     "text": "that",
+     "startSec": 46.3,
+     "endSec": 46.52
+    },
+    {
+     "text": "I",
+     "startSec": 46.52,
+     "endSec": 46.64
+    },
+    {
+     "text": "forgot",
+     "startSec": 46.64,
+     "endSec": 46.88
+    },
+    {
+     "text": "the",
+     "startSec": 46.88,
+     "endSec": 47.2
+    },
+    {
+     "text": "score.",
+     "startSec": 47.2,
+     "endSec": 47.48
+    },
+    {
+     "text": "This",
+     "startSec": 48.0,
+     "endSec": 48.16
+    },
+    {
+     "text": "year,",
+     "startSec": 48.16,
+     "endSec": 48.48
+    },
+    {
+     "text": "our",
+     "startSec": 48.72,
+     "endSec": 48.82
+    },
+    {
+     "text": "team",
+     "startSec": 48.82,
+     "endSec": 49.1
+    },
+    {
+     "text": "has",
+     "startSec": 49.1,
+     "endSec": 49.42
+    },
+    {
+     "text": "six",
+     "startSec": 49.42,
+     "endSec": 49.7
+    },
+    {
+     "text": "new",
+     "startSec": 49.7,
+     "endSec": 49.96
+    },
+    {
+     "text": "players,",
+     "startSec": 49.96,
+     "endSec": 50.3
+    },
+    {
+     "text": "so",
+     "startSec": 50.78,
+     "endSec": 50.94
+    },
+    {
+     "text": "we",
+     "startSec": 50.94,
+     "endSec": 51.06
+    },
+    {
+     "text": "are",
+     "startSec": 51.06,
+     "endSec": 51.18
+    },
+    {
+     "text": "still",
+     "startSec": 51.18,
+     "endSec": 51.42
+    },
+    {
+     "text": "learning",
+     "startSec": 51.42,
+     "endSec": 51.76
+    },
+    {
+     "text": "each",
+     "startSec": 51.76,
+     "endSec": 51.98
+    },
+    {
+     "text": "other's",
+     "startSec": 51.98,
+     "endSec": 52.34
+    },
+    {
+     "text": "names.",
+     "startSec": 52.34,
+     "endSec": 52.6
+    }
+   ],
+   "linking": [
+    {
+     "span": "\"Congratulations!\"",
+     "type": "palatalization",
+     "ipa": "/kənˌɡrætʃəˈleɪʃənz/",
+     "noteJa": "Congratulations の /t/ が /j/ と融合して /tʃ/ になり、「コングラトゥレーションズ」ではなく「コングラチュレーションズ」と聞こえます。"
+    },
+    {
+     "span": "This year,",
+     "type": "palatalization",
+     "ipa": "/ðɪʃ‿jɪr/",
+     "noteJa": "This の語尾の /s/ が year の /j/ と融合して /ʃ/ になり、「ディス イヤー」ではなく「ディシィヤー」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 54.083,
+   "endSec": 62.479,
+   "text": "We lost the first set, but we won the second. During the break, the coach told us, \"Get your heads up. You can still win this.\"",
+   "translationJa": "第 1 セットは落としましたが、第 2 セットは取りました。休憩中にコーチが「顔を上げろ。まだ勝てる」と言いました。",
+   "chunks": [
+    {
+     "text": "We lost the first set, but we won the second.",
+     "startSec": 54.083,
+     "endSec": 56.463
+    },
+    {
+     "text": "During the break, the coach told us,",
+     "startSec": 56.463,
+     "endSec": 58.903
+    },
+    {
+     "text": "\"Get your heads up.",
+     "startSec": 59.103,
+     "endSec": 59.883
+    },
+    {
+     "text": "You can still win this.\"",
+     "startSec": 60.583,
+     "endSec": 61.883
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 54.083,
+     "endSec": 54.183
+    },
+    {
+     "text": "lost",
+     "startSec": 54.183,
+     "endSec": 54.443
+    },
+    {
+     "text": "the",
+     "startSec": 54.443,
+     "endSec": 54.703
+    },
+    {
+     "text": "first",
+     "startSec": 54.703,
+     "endSec": 54.943
+    },
+    {
+     "text": "set,",
+     "startSec": 54.943,
+     "endSec": 55.303
+    },
+    {
+     "text": "but",
+     "startSec": 55.303,
+     "endSec": 55.623
+    },
+    {
+     "text": "we",
+     "startSec": 55.623,
+     "endSec": 55.763
+    },
+    {
+     "text": "won",
+     "startSec": 55.763,
+     "endSec": 55.963
+    },
+    {
+     "text": "the",
+     "startSec": 55.963,
+     "endSec": 56.143
+    },
+    {
+     "text": "second.",
+     "startSec": 56.143,
+     "endSec": 56.463
+    },
+    {
+     "text": "During",
+     "startSec": 56.463,
+     "endSec": 57.143
+    },
+    {
+     "text": "the",
+     "startSec": 57.143,
+     "endSec": 57.363
+    },
+    {
+     "text": "break,",
+     "startSec": 57.363,
+     "endSec": 57.683
+    },
+    {
+     "text": "the",
+     "startSec": 57.683,
+     "endSec": 58.043
+    },
+    {
+     "text": "coach",
+     "startSec": 58.043,
+     "endSec": 58.263
+    },
+    {
+     "text": "told",
+     "startSec": 58.263,
+     "endSec": 58.583
+    },
+    {
+     "text": "us,",
+     "startSec": 58.583,
+     "endSec": 58.903
+    },
+    {
+     "text": "\"Get",
+     "startSec": 59.103,
+     "endSec": 59.223
+    },
+    {
+     "text": "your",
+     "startSec": 59.223,
+     "endSec": 59.403
+    },
+    {
+     "text": "heads",
+     "startSec": 59.403,
+     "endSec": 59.583
+    },
+    {
+     "text": "up.",
+     "startSec": 59.583,
+     "endSec": 59.883
+    },
+    {
+     "text": "You",
+     "startSec": 60.583,
+     "endSec": 60.783
+    },
+    {
+     "text": "can",
+     "startSec": 60.783,
+     "endSec": 60.963
+    },
+    {
+     "text": "still",
+     "startSec": 60.963,
+     "endSec": 61.323
+    },
+    {
+     "text": "win",
+     "startSec": 61.323,
+     "endSec": 61.583
+    },
+    {
+     "text": "this.\"",
+     "startSec": 61.583,
+     "endSec": 61.883
+    }
+   ],
+   "linking": [
+    {
+     "span": "\"Get your",
+     "type": "palatalization",
+     "ipa": "/ɡɛtʃər/",
+     "noteJa": "Get の語尾の /t/ が your の /j/ と融合して /tʃ/ になり、「ゲット ヨア」ではなく「ゲチャー」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 62.979,
+   "endSec": 71.188,
+   "text": "The last set was close. At twenty-three to twenty-two, the other team served, and the ball went out. Match point for us.",
+   "translationJa": "最終セットは接戦でした。23 対 22 の場面で相手のサーブが外に出ました。私たちにマッチポイントです。",
+   "chunks": [
+    {
+     "text": "The last set was close.",
+     "startSec": 62.979,
+     "endSec": 64.259
+    },
+    {
+     "text": "At twenty-three to twenty-two,",
+     "startSec": 64.259,
+     "endSec": 66.319
+    },
+    {
+     "text": "the other team served, and the ball went out.",
+     "startSec": 66.619,
+     "endSec": 68.919
+    },
+    {
+     "text": "Match point for us.",
+     "startSec": 68.919,
+     "endSec": 70.739
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 62.979,
+     "endSec": 63.079
+    },
+    {
+     "text": "last",
+     "startSec": 63.079,
+     "endSec": 63.279
+    },
+    {
+     "text": "set",
+     "startSec": 63.279,
+     "endSec": 63.679
+    },
+    {
+     "text": "was",
+     "startSec": 63.679,
+     "endSec": 63.899
+    },
+    {
+     "text": "close.",
+     "startSec": 63.899,
+     "endSec": 64.259
+    },
+    {
+     "text": "At",
+     "startSec": 64.259,
+     "endSec": 64.999
+    },
+    {
+     "text": "twenty-three",
+     "startSec": 64.999,
+     "endSec": 65.633
+    },
+    {
+     "text": "to",
+     "startSec": 65.633,
+     "endSec": 65.738
+    },
+    {
+     "text": "twenty-two,",
+     "startSec": 65.738,
+     "endSec": 66.319
+    },
+    {
+     "text": "the",
+     "startSec": 66.619,
+     "endSec": 66.719
+    },
+    {
+     "text": "other",
+     "startSec": 66.719,
+     "endSec": 66.859
+    },
+    {
+     "text": "team",
+     "startSec": 66.859,
+     "endSec": 67.159
+    },
+    {
+     "text": "served,",
+     "startSec": 67.159,
+     "endSec": 67.579
+    },
+    {
+     "text": "and",
+     "startSec": 67.579,
+     "endSec": 67.999
+    },
+    {
+     "text": "the",
+     "startSec": 67.999,
+     "endSec": 68.099
+    },
+    {
+     "text": "ball",
+     "startSec": 68.099,
+     "endSec": 68.359
+    },
+    {
+     "text": "went",
+     "startSec": 68.359,
+     "endSec": 68.579
+    },
+    {
+     "text": "out.",
+     "startSec": 68.579,
+     "endSec": 68.919
+    },
+    {
+     "text": "Match",
+     "startSec": 68.919,
+     "endSec": 69.959
+    },
+    {
+     "text": "point",
+     "startSec": 69.959,
+     "endSec": 70.179
+    },
+    {
+     "text": "for",
+     "startSec": 70.179,
+     "endSec": 70.499
+    },
+    {
+     "text": "us.",
+     "startSec": 70.499,
+     "endSec": 70.739
+    }
+   ],
+   "linking": [
+    {
+     "span": "went out.",
+     "type": "linking",
+     "ipa": "/wɛnt‿aʊt/",
+     "noteJa": "went の語尾の /t/ が out の母音につながって、間に休止なく「ウェンタウト」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 71.688,
+   "endSec": 80.084,
+   "text": "Then our captain served. Has your heart ever beaten that fast? The ball flew over the net, and nobody on the other side touched it.",
+   "translationJa": "そしてキャプテンがサーブを打ちました。あなたの心臓もこんなに速く打ったことがありますか。ボールはネットを越え、誰も触れられませんでした。",
+   "chunks": [
+    {
+     "text": "Then our captain served.",
+     "startSec": 71.688,
+     "endSec": 72.988
+    },
+    {
+     "text": "Has your heart ever beaten that fast?",
+     "startSec": 73.408,
+     "endSec": 75.208
+    },
+    {
+     "text": "The ball flew over the net,",
+     "startSec": 75.828,
+     "endSec": 77.148
+    },
+    {
+     "text": "and nobody on the other side touched it.",
+     "startSec": 77.148,
+     "endSec": 79.308
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 71.688,
+     "endSec": 71.888
+    },
+    {
+     "text": "our",
+     "startSec": 71.888,
+     "endSec": 72.108
+    },
+    {
+     "text": "captain",
+     "startSec": 72.108,
+     "endSec": 72.528
+    },
+    {
+     "text": "served.",
+     "startSec": 72.528,
+     "endSec": 72.988
+    },
+    {
+     "text": "Has",
+     "startSec": 73.408,
+     "endSec": 73.548
+    },
+    {
+     "text": "your",
+     "startSec": 73.548,
+     "endSec": 73.748
+    },
+    {
+     "text": "heart",
+     "startSec": 73.748,
+     "endSec": 74.068
+    },
+    {
+     "text": "ever",
+     "startSec": 74.068,
+     "endSec": 74.348
+    },
+    {
+     "text": "beaten",
+     "startSec": 74.348,
+     "endSec": 74.628
+    },
+    {
+     "text": "that",
+     "startSec": 74.628,
+     "endSec": 74.928
+    },
+    {
+     "text": "fast?",
+     "startSec": 74.928,
+     "endSec": 75.208
+    },
+    {
+     "text": "The",
+     "startSec": 75.828,
+     "endSec": 75.928
+    },
+    {
+     "text": "ball",
+     "startSec": 75.928,
+     "endSec": 76.168
+    },
+    {
+     "text": "flew",
+     "startSec": 76.168,
+     "endSec": 76.488
+    },
+    {
+     "text": "over",
+     "startSec": 76.488,
+     "endSec": 76.768
+    },
+    {
+     "text": "the",
+     "startSec": 76.768,
+     "endSec": 76.888
+    },
+    {
+     "text": "net,",
+     "startSec": 76.888,
+     "endSec": 77.148
+    },
+    {
+     "text": "and",
+     "startSec": 77.148,
+     "endSec": 77.528
+    },
+    {
+     "text": "nobody",
+     "startSec": 77.528,
+     "endSec": 77.788
+    },
+    {
+     "text": "on",
+     "startSec": 77.788,
+     "endSec": 78.148
+    },
+    {
+     "text": "the",
+     "startSec": 78.148,
+     "endSec": 78.268
+    },
+    {
+     "text": "other",
+     "startSec": 78.268,
+     "endSec": 78.428
+    },
+    {
+     "text": "side",
+     "startSec": 78.428,
+     "endSec": 78.768
+    },
+    {
+     "text": "touched",
+     "startSec": 78.768,
+     "endSec": 79.028
+    },
+    {
+     "text": "it.",
+     "startSec": 79.028,
+     "endSec": 79.308
+    }
+   ],
+   "linking": [
+    {
+     "span": "Has your",
+     "type": "palatalization",
+     "ipa": "/həʒər/",
+     "noteJa": "Has の語尾の /z/ が your の /j/ と融合して /ʒ/ になり、「ハズ ヨア」ではなく「ハジャー」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 80.584,
+   "endSec": 92.668,
+   "text": "We won the game. Everybody shouted, \"Congratulations!\" and hugged me because it was my first game. This year, our team has six new players, so we are still learning each other's names.",
+   "translationJa": "試合に勝ちました。初めての試合だったので、みんなが「おめでとう！」と叫んで抱きついてくれました。今年はチームに新しい選手が 6 人いるので、まだお互いの名前を覚えているところです。",
+   "chunks": [
+    {
+     "text": "We won the game.",
+     "startSec": 80.584,
+     "endSec": 81.444
+    },
+    {
+     "text": "Everybody shouted, \"Congratulations!\" and hugged me",
+     "startSec": 81.844,
+     "endSec": 84.704
+    },
+    {
+     "text": "because it was my first game.",
+     "startSec": 84.704,
+     "endSec": 86.284
+    },
+    {
+     "text": "This year, our team has six new players,",
+     "startSec": 87.044,
+     "endSec": 89.364
+    },
+    {
+     "text": "so we are still learning each other's names.",
+     "startSec": 89.864,
+     "endSec": 91.684
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 80.584,
+     "endSec": 80.704
+    },
+    {
+     "text": "won",
+     "startSec": 80.704,
+     "endSec": 80.944
+    },
+    {
+     "text": "the",
+     "startSec": 80.944,
+     "endSec": 81.144
+    },
+    {
+     "text": "game.",
+     "startSec": 81.144,
+     "endSec": 81.444
+    },
+    {
+     "text": "Everybody",
+     "startSec": 81.844,
+     "endSec": 82.044
+    },
+    {
+     "text": "shouted,",
+     "startSec": 82.044,
+     "endSec": 82.504
+    },
+    {
+     "text": "\"Congratulations!\"",
+     "startSec": 82.924,
+     "endSec": 83.504
+    },
+    {
+     "text": "and",
+     "startSec": 84.104,
+     "endSec": 84.204
+    },
+    {
+     "text": "hugged",
+     "startSec": 84.204,
+     "endSec": 84.444
+    },
+    {
+     "text": "me",
+     "startSec": 84.444,
+     "endSec": 84.704
+    },
+    {
+     "text": "because",
+     "startSec": 84.704,
+     "endSec": 85.084
+    },
+    {
+     "text": "it",
+     "startSec": 85.084,
+     "endSec": 85.264
+    },
+    {
+     "text": "was",
+     "startSec": 85.264,
+     "endSec": 85.384
+    },
+    {
+     "text": "my",
+     "startSec": 85.384,
+     "endSec": 85.584
+    },
+    {
+     "text": "first",
+     "startSec": 85.584,
+     "endSec": 85.844
+    },
+    {
+     "text": "game.",
+     "startSec": 85.844,
+     "endSec": 86.284
+    },
+    {
+     "text": "This",
+     "startSec": 87.044,
+     "endSec": 87.244
+    },
+    {
+     "text": "year,",
+     "startSec": 87.244,
+     "endSec": 87.584
+    },
+    {
+     "text": "our",
+     "startSec": 87.804,
+     "endSec": 87.924
+    },
+    {
+     "text": "team",
+     "startSec": 87.924,
+     "endSec": 88.204
+    },
+    {
+     "text": "has",
+     "startSec": 88.204,
+     "endSec": 88.504
+    },
+    {
+     "text": "six",
+     "startSec": 88.504,
+     "endSec": 88.784
+    },
+    {
+     "text": "new",
+     "startSec": 88.784,
+     "endSec": 89.064
+    },
+    {
+     "text": "players,",
+     "startSec": 89.064,
+     "endSec": 89.364
+    },
+    {
+     "text": "so",
+     "startSec": 89.864,
+     "endSec": 90.024
+    },
+    {
+     "text": "we",
+     "startSec": 90.024,
+     "endSec": 90.164
+    },
+    {
+     "text": "are",
+     "startSec": 90.164,
+     "endSec": 90.264
+    },
+    {
+     "text": "still",
+     "startSec": 90.264,
+     "endSec": 90.504
+    },
+    {
+     "text": "learning",
+     "startSec": 90.504,
+     "endSec": 90.864
+    },
+    {
+     "text": "each",
+     "startSec": 90.864,
+     "endSec": 91.064
+    },
+    {
+     "text": "other's",
+     "startSec": 91.064,
+     "endSec": 91.424
+    },
+    {
+     "text": "names.",
+     "startSec": 91.424,
+     "endSec": 91.684
+    }
+   ],
+   "linking": [
+    {
+     "span": "\"Congratulations!\"",
+     "type": "palatalization",
+     "ipa": "/kənˌɡrætʃəˈleɪʃənz/",
+     "noteJa": "Congratulations の /t/ が /j/ と融合して /tʃ/ になり、「コングラトゥレーションズ」ではなく「コングラチュレーションズ」と聞こえます。"
+    },
+    {
+     "span": "This year,",
+     "type": "palatalization",
+     "ipa": "/ðɪʃ‿jɪr/",
+     "noteJa": "This の語尾の /s/ が year の /j/ と融合して /ʃ/ になり、「ディス イヤー」ではなく「ディシィヤー」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 93.168,
+   "endSec": 106.563,
+   "text": "Next year I want to be the one who encourages a nervous beginner. On the way home, I got a text from my teammate. It said, \"I'll meet you at practice next week. Don't be late!\" I smiled the whole way.",
+   "translationJa": "来年は緊張している初心者を励ます側になりたいです。帰り道、チームメートからメッセージが届きました。「来週の練習で会おう。遅れないで！」と書いてあり、帰り道ずっと笑顔でした。",
+   "chunks": [
+    {
+     "text": "Next year I want to be the one",
+     "startSec": 93.168,
+     "endSec": 94.708
+    },
+    {
+     "text": "who encourages a nervous beginner.",
+     "startSec": 94.708,
+     "endSec": 96.308
+    },
+    {
+     "text": "On the way home, I got a text from my teammate.",
+     "startSec": 96.308,
+     "endSec": 99.648
+    },
+    {
+     "text": "It said, \"I'll meet you at practice next week.",
+     "startSec": 100.748,
+     "endSec": 103.068
+    },
+    {
+     "text": "Don't be late!\"",
+     "startSec": 103.688,
+     "endSec": 104.288
+    },
+    {
+     "text": "I smiled the whole way.",
+     "startSec": 104.728,
+     "endSec": 106.068
+    }
+   ],
+   "words": [
+    {
+     "text": "Next",
+     "startSec": 93.168,
+     "endSec": 93.388
+    },
+    {
+     "text": "year",
+     "startSec": 93.388,
+     "endSec": 93.708
+    },
+    {
+     "text": "I",
+     "startSec": 93.708,
+     "endSec": 93.928
+    },
+    {
+     "text": "want",
+     "startSec": 93.928,
+     "endSec": 94.108
+    },
+    {
+     "text": "to",
+     "startSec": 94.108,
+     "endSec": 94.248
+    },
+    {
+     "text": "be",
+     "startSec": 94.248,
+     "endSec": 94.348
+    },
+    {
+     "text": "the",
+     "startSec": 94.348,
+     "endSec": 94.488
+    },
+    {
+     "text": "one",
+     "startSec": 94.488,
+     "endSec": 94.708
+    },
+    {
+     "text": "who",
+     "startSec": 94.708,
+     "endSec": 94.888
+    },
+    {
+     "text": "encourages",
+     "startSec": 94.888,
+     "endSec": 95.348
+    },
+    {
+     "text": "a",
+     "startSec": 95.348,
+     "endSec": 95.548
+    },
+    {
+     "text": "nervous",
+     "startSec": 95.548,
+     "endSec": 95.768
+    },
+    {
+     "text": "beginner.",
+     "startSec": 95.768,
+     "endSec": 96.308
+    },
+    {
+     "text": "On",
+     "startSec": 96.308,
+     "endSec": 97.368
+    },
+    {
+     "text": "the",
+     "startSec": 97.368,
+     "endSec": 97.528
+    },
+    {
+     "text": "way",
+     "startSec": 97.528,
+     "endSec": 97.688
+    },
+    {
+     "text": "home,",
+     "startSec": 97.688,
+     "endSec": 98.028
+    },
+    {
+     "text": "I",
+     "startSec": 98.028,
+     "endSec": 98.448
+    },
+    {
+     "text": "got",
+     "startSec": 98.448,
+     "endSec": 98.608
+    },
+    {
+     "text": "a",
+     "startSec": 98.608,
+     "endSec": 98.728
+    },
+    {
+     "text": "text",
+     "startSec": 98.728,
+     "endSec": 98.988
+    },
+    {
+     "text": "from",
+     "startSec": 98.988,
+     "endSec": 99.288
+    },
+    {
+     "text": "my",
+     "startSec": 99.288,
+     "endSec": 99.468
+    },
+    {
+     "text": "teammate.",
+     "startSec": 99.468,
+     "endSec": 99.648
+    },
+    {
+     "text": "It",
+     "startSec": 100.748,
+     "endSec": 100.848
+    },
+    {
+     "text": "said,",
+     "startSec": 100.848,
+     "endSec": 101.108
+    },
+    {
+     "text": "\"I'll",
+     "startSec": 101.408,
+     "endSec": 101.548
+    },
+    {
+     "text": "meet",
+     "startSec": 101.548,
+     "endSec": 101.728
+    },
+    {
+     "text": "you",
+     "startSec": 101.728,
+     "endSec": 101.928
+    },
+    {
+     "text": "at",
+     "startSec": 101.928,
+     "endSec": 102.068
+    },
+    {
+     "text": "practice",
+     "startSec": 102.068,
+     "endSec": 102.308
+    },
+    {
+     "text": "next",
+     "startSec": 102.308,
+     "endSec": 102.688
+    },
+    {
+     "text": "week.",
+     "startSec": 102.688,
+     "endSec": 103.068
+    },
+    {
+     "text": "Don't",
+     "startSec": 103.688,
+     "endSec": 103.928
+    },
+    {
+     "text": "be",
+     "startSec": 103.928,
+     "endSec": 104.048
+    },
+    {
+     "text": "late!\"",
+     "startSec": 104.048,
+     "endSec": 104.288
+    },
+    {
+     "text": "I",
+     "startSec": 104.728,
+     "endSec": 104.828
+    },
+    {
+     "text": "smiled",
+     "startSec": 104.828,
+     "endSec": 105.088
+    },
+    {
+     "text": "the",
+     "startSec": 105.088,
+     "endSec": 105.528
+    },
+    {
+     "text": "whole",
+     "startSec": 105.528,
+     "endSec": 105.708
+    },
+    {
+     "text": "way.",
+     "startSec": 105.708,
+     "endSec": 106.068
+    }
+   ],
+   "linking": [
+    {
+     "span": "Next year",
+     "type": "palatalization",
+     "ipa": "/nɛkʃ‿jɪr/",
+     "noteJa": "Next の語尾の /t/ が落ち、残った /s/ が year の /j/ と融合して /ʃ/ になり、「ネクスト イヤー」ではなく「ネクシィヤー」と聞こえます。"
+    },
+    {
+     "span": "meet you",
+     "type": "palatalization",
+     "ipa": "/miːtʃu/",
+     "noteJa": "meet の語尾の /t/ が you の /j/ と融合して /tʃ/ になり、「ミート ユー」ではなく「ミーチュー」と聞こえます。"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,252 @@
+{
+  "id": "at-the-cheese-shop",
+  "title": "At the Cheese Shop",
+  "titleJa": "チーズ店で好みのチーズを聞く",
+  "type": "conversation",
+  "level": "beginner",
+  "category": "cheese-shop",
+  "speakerNames": {
+    "female": "Customer",
+    "male": "Clerk"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "female",
+      "text": "Hi. This is my first time here. I want to buy some cheese for a small party, but I don't know which one to choose.",
+      "chunks": [
+        "Hi.",
+        "This is my first time here.",
+        "I want to buy some cheese for a small party,",
+        "but I don't know which one to choose."
+      ],
+      "translationJa": "こんにちは。ここは初めてです。小さなパーティーのためにチーズを買いたいのですが、どれを選べばいいか分かりません。",
+      "linking": [
+        {
+          "span": "which one",
+          "type": "linking",
+          "ipa": "/wɪtʃ‿wʌn/",
+          "noteJa": "which の語尾の /tʃ/ が one の /w/ につながって、間に休止なく「ウィッチワン」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "male",
+      "text": "Welcome. Do you like soft cheese or hard cheese? That makes a big difference when you choose.",
+      "chunks": [
+        "Welcome.",
+        "Do you like soft cheese or hard cheese?",
+        "That makes a big difference when you choose."
+      ],
+      "translationJa": "いらっしゃいませ。柔らかいチーズと硬いチーズ、どちらがお好きですか。選ぶときはそこが大きなポイントになりますよ。",
+      "linking": [
+        {
+          "span": "That makes",
+          "type": "assimilation",
+          "ipa": "/ðæp‿meɪks/",
+          "noteJa": "That の語尾の /t/ が makes の /m/ に引き寄せられて /p/ になり、「ザット メイクス」ではなく「ザップメイクス」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "female",
+      "text": "I like hard cheese, but my friends like many kinds. Can you pick a few for me? Maybe ten pieces in total.",
+      "chunks": [
+        "I like hard cheese, but my friends like many kinds.",
+        "Can you pick a few for me?",
+        "Maybe ten pieces in total."
+      ],
+      "translationJa": "私は硬いチーズが好きですが、友達はいろいろな種類が好きです。いくつか選んでいただけますか。全部で 10 切れくらいでお願いします。",
+      "linking": [
+        {
+          "span": "ten pieces",
+          "type": "assimilation",
+          "ipa": "/tɛm‿ˈpiːsɪz/",
+          "noteJa": "ten の語尾の /n/ が pieces の /p/ に引き寄せられて /m/ になり、「テン ピーシズ」ではなく「テムピーシズ」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "male",
+      "text": "Sure. This gouda is a good place to start. It's mild and a little sweet. I can cut it into thin slices for you.",
+      "chunks": [
+        "Sure.",
+        "This gouda is a good place to start.",
+        "It's mild and a little sweet.",
+        "I can cut it into thin slices for you."
+      ],
+      "translationJa": "かしこまりました。このゴーダから始めるのがよいでしょう。マイルドで少し甘いですよ。薄くスライスすることもできますよ。",
+      "linking": [
+        {
+          "span": "good place",
+          "type": "assimilation",
+          "ipa": "/ɡʊb‿pleɪs/",
+          "noteJa": "good の語尾の /d/ が place の /p/ に引き寄せられて /b/ になり、「グッド プレイス」ではなく「グブプレイス」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "female",
+      "text": "That sounds nice. What is that white cheese next to it? It looks like a small cake.",
+      "chunks": [
+        "That sounds nice.",
+        "What is that white cheese next to it?",
+        "It looks like a small cake."
+      ],
+      "translationJa": "よさそうですね。隣の白いチーズは何ですか。小さなケーキみたいに見えます。",
+      "linking": [
+        {
+          "span": "next to",
+          "type": "elision",
+          "ipa": "/nɛks‿tə/",
+          "noteJa": "next の語尾の /t/ が落ちて to の /t/ と一つになり、「ネクスト トゥ」ではなく「ネクストゥ」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "male",
+      "text": "That's brie. It's very soft, so it's best at room temperature. Would you like to try a small piece before you buy?",
+      "chunks": [
+        "That's brie.",
+        "It's very soft, so it's best at room temperature.",
+        "Would you like to try a small piece before you buy?"
+      ],
+      "translationJa": "それはブリーです。とても柔らかいので、常温がいちばんおいしいですよ。買う前に少し試してみますか。",
+      "linking": [
+        {
+          "span": "Would you",
+          "type": "palatalization",
+          "ipa": "/ˈwʊdʒu/",
+          "noteJa": "Would の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「ウドゥ ユー」ではなく「ウジュー」と聞こえます。"
+        },
+        {
+          "span": "best at",
+          "type": "linking",
+          "ipa": "/bɛst‿ət/",
+          "noteJa": "best の語尾の /t/ が at の母音につながって、「ベスト アット」ではなく「ベスタット」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "female",
+      "text": "Yes, please. Mmm, it's creamy. I'll take some brie. What kind is that yellow cheese in the corner?",
+      "chunks": [
+        "Yes, please.",
+        "Mmm, it's creamy.",
+        "I'll take some brie.",
+        "What kind is that yellow cheese in the corner?"
+      ],
+      "translationJa": "はい、お願いします。うーん、クリーミーですね。ブリーをください。隅の黄色いチーズは何という種類ですか。",
+      "linking": [
+        {
+          "span": "in the corner?",
+          "type": "assimilation",
+          "ipa": "/ɪn‿nə‿ˈkɔrnər/",
+          "noteJa": "the の /ð/ が直前の in の /n/ に引き寄せられて /n/ になり、「イン ザ コーナー」ではなく「インナコーナー」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "male",
+      "text": "That kind is a two-year-old cheddar. It costs a bit more, but it's worth it. It's great on thin crackers.",
+      "chunks": [
+        "That kind is a two-year-old cheddar.",
+        "It costs a bit more, but it's worth it.",
+        "It's great on thin crackers."
+      ],
+      "translationJa": "それは 2 年物のチェダーです。少し高いですが、その価値はありますよ。薄いクラッカーにのせるとおいしいですよ。",
+      "linking": [
+        {
+          "span": "That kind",
+          "type": "assimilation",
+          "ipa": "/ðæk‿kaɪnd/",
+          "noteJa": "That の語尾の /t/ が kind の /k/ に引き寄せられて /k/ になり、「ザット カインド」ではなく「ザッカインド」と聞こえます。"
+        },
+        {
+          "span": "thin crackers.",
+          "type": "assimilation",
+          "ipa": "/θɪŋ‿ˈkrækərz/",
+          "noteJa": "thin の語尾の /n/ が crackers の /k/ に引き寄せられて /ŋ/ になり、「シン クラッカーズ」ではなく「シングクラッカーズ」(ンは舌の奥) と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "female",
+      "text": "Great. Should I keep it in the fridge? And how long will it stay fresh? I don't want to waste it.",
+      "chunks": [
+        "Great.",
+        "Should I keep it in the fridge?",
+        "And how long will it stay fresh?",
+        "I don't want to waste it."
+      ],
+      "translationJa": "よかった。冷蔵庫に入れておいたほうがいいですか。どのくらい新鮮なままですか。無駄にしたくないのです。",
+      "linking": [
+        {
+          "span": "keep it",
+          "type": "linking",
+          "ipa": "/kiːp‿ɪt/",
+          "noteJa": "keep の語尾の /p/ が it の母音につながって、間に休止なく「キーピット」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "male",
+      "text": "Wrap it well and keep it in the back of the fridge. Hard cheese can keep for a month. If you see a little mold, just cut that part off.",
+      "chunks": [
+        "Wrap it well and keep it in the back of the fridge.",
+        "Hard cheese can keep for a month.",
+        "If you see a little mold, just cut that part off."
+      ],
+      "translationJa": "しっかり包んで冷蔵庫の奥に置いてください。硬いチーズは 1 か月持ちます。少しカビが出たら、その部分だけ切り取れば大丈夫です。",
+      "linking": [
+        {
+          "span": "can keep",
+          "type": "assimilation",
+          "ipa": "/kəŋ‿kiːp/",
+          "noteJa": "can の語尾の /n/ が keep の /k/ に引き寄せられて /ŋ/ になり、「キャン キープ」ではなく「キャンキープ」(ンは舌の奥で鳴る音) と聞こえます。"
+        },
+        {
+          "span": "that part",
+          "type": "assimilation",
+          "ipa": "/ðæp‿pɑrt/",
+          "noteJa": "that の語尾の /t/ が part の /p/ に引き寄せられて /p/ になり、「ザット パート」ではなく「ザップパート」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "female",
+      "text": "Good to know. I'll take all three. And can I pay with my card? I'll bring some cheese and cake to the party on Monday.",
+      "chunks": [
+        "Good to know.",
+        "I'll take all three.",
+        "And can I pay with my card?",
+        "I'll bring some cheese and cake to the party on Monday."
+      ],
+      "translationJa": "参考になります。3 つともください。カードで払えますか。月曜日のパーティーにはチーズとケーキを持っていきます。",
+      "linking": [
+        {
+          "span": "and cake",
+          "type": "assimilation",
+          "ipa": "/əŋ‿keɪk/",
+          "noteJa": "and の /d/ が落ち、残った /n/ が cake の /k/ に引き寄せられて /ŋ/ になり、「アンド ケイク」ではなく「アンケイク」(ンは舌の奥) と聞こえます。"
+        },
+        {
+          "span": "on Monday.",
+          "type": "assimilation",
+          "ipa": "/ɑm‿ˈmʌndeɪ/",
+          "noteJa": "on の語尾の /n/ が Monday の /m/ に引き寄せられて /m/ になり、「オン マンデイ」ではなく「オムマンデイ」と聞こえます。"
+        }
+      ]
+    }
+  ]
+}
