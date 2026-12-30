@@ -46,7 +46,7 @@ New in versions 1.22-1.48: additional pre-generated AI lessons (total 105) were 
 
 New in versions 1.49-1.50: eight additional pre-generated AI lessons (total 113) expand practice for weak forms, intrusion, reduction, and assimilation on iPhone and Apple Watch. The Japanese description and promotional text were updated to match (113 lessons, 2,060 annotations). No changes to permissions, billing, or analytics.
 
-New in version 1.54: four additional pre-generated AI lessons (total 129) expand practice for weak forms (reduced function words) and elision (dropped consonants) on iPhone and Apple Watch. The Japanese description and promotional text were updated to match (129 lessons, 2,325 annotations). No changes to permissions, billing, or analytics.
+New in version 1.54: four additional pre-generated AI lessons (total 129) expand practice for weak forms (reduced function words) and elision (dropped consonants) on iPhone and Apple Watch. The Japanese description and promotional text were updated to match (129 lessons, 2,323 annotations). No changes to permissions, billing, or analytics.
 
 New in version 1.53: four additional pre-generated AI lessons (total 125) expand practice for intrusion (glide sounds between vowels) and reduction on iPhone and Apple Watch. The Japanese description and promotional text were updated to match (125 lessons, 2,261 annotations). No changes to permissions, billing, or analytics.
 

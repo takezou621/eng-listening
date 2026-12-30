@@ -43,19 +43,19 @@
     {
       "index": 3,
       "speaker": "male",
-      "text": "It costs 450 yen for an adult, and children under six can travel for free with you.",
+      "text": "You must buy a ticket, and it's 450 yen. Children under six travel for free.",
       "chunks": [
-        "It costs 450 yen for an adult,",
-        "and children under six",
-        "can travel for free with you."
+        "You must buy a ticket,",
+        "and it's 450 yen.",
+        "Children under six travel for free."
       ],
-      "translationJa": "450 円です。6 歳未満のお子さんは無料です。",
+      "translationJa": "チケットが必要で、450 円です。6 歳未満のお子さんは無料です。",
       "linking": [
         {
-          "span": "It costs 450 yen for",
+          "span": "You must buy",
           "type": "elision",
-          "ipa": "/ɪt‿kɑs‿ˈfɔrˈfɪfti‿jɛn/",
-          "noteJa": "costs の語尾の /ts/ が数字の /f/ の前で落ち、「イット コースツ フォーフィフティ」ではなく「イッコースフォーフィフティ」のように聞こえます。"
+          "ipa": "/ju‿mʌs‿ˈbaɪ/",
+          "noteJa": "must の語尾の /t/ が /b/ の前で落ち、「ユー マスト バイ」ではなく「ユーマスバイ」のように聞こえます。"
         }
       ]
     },
@@ -80,13 +80,13 @@
     {
       "index": 5,
       "speaker": "male",
-      "text": "No, the last one is at eight. But this is the first ferry to the island today.",
+      "text": "No, the last one is at eight. The first ferry of the day left at nine, so this is the next one.",
       "chunks": [
         "No, the last one is at eight.",
-        "But this is the first ferry",
-        "to the island today."
+        "The first ferry of the day left at nine,",
+        "so this is the next one."
       ],
-      "translationJa": "いいえ、最終便は 20 時です。ただ、これが今日の島行きの最初の便です。",
+      "translationJa": "いいえ、最終便は 20 時です。今日の最初の便は 9 時に出たので、これが次の便です。",
       "linking": [
         {
           "span": "the last one",
@@ -95,9 +95,9 @@
           "noteJa": "last の /t/ が /w/ の前で落ち、「ザ ラスト ワン」ではなく「ザラスワン」のように聞こえます。"
         },
         {
-          "span": "the first ferry",
+          "span": "The first ferry of",
           "type": "elision",
-          "ipa": "/ðə‿fɜrs‿ˈfɛri/",
+          "ipa": "/ðə‿fɜrs‿ˈfɛri‿əv/",
           "noteJa": "first の語尾の /t/ が /f/ の前で落ち、「ファースト フェリー」ではなく「ファースフェリー」のように聞こえます。"
         }
       ]
@@ -105,12 +105,12 @@
     {
       "index": 6,
       "speaker": "female",
-      "text": "We just missed the nine o'clock boat, so we had to wait.",
+      "text": "We just missed the nine o'clock boat, so we have to wait.",
       "chunks": [
         "We just missed the nine o'clock boat,",
-        "so we had to wait."
+        "so we have to wait."
       ],
-      "translationJa": "9 時の船にぎりぎり間に合わなかったので、待つしかありませんでした。",
+      "translationJa": "9 時の船にぎりぎり間に合わなかったので、待たなければなりません。",
       "linking": [
         {
           "span": "We just missed",
@@ -158,7 +158,7 @@
         {
           "span": "sell sandwiches or",
           "type": "elision",
-          "ipa": "/sɛl‿ˈsænwɪtʃɪz/",
+          "ipa": "/sɛl‿ˈsænwɪtʃɪz‿ər/",
           "noteJa": "sandwiches の /d/ が落ち、「サンドウィッチズ」ではなく「サンウィッチズ」のように聞こえます。"
         }
       ]
@@ -166,14 +166,15 @@
     {
       "index": 9,
       "speaker": "male",
-      "text": "Yes, and the egg sandwiches are the most popular item. They cost 300 yen each.",
+      "text": "Yes, and the egg sandwiches are the most popular item. They cost 300 yen each, and they usually sell out just before noon.",
       "chunks": [
         "Yes,",
-        "and the egg sandwiches are",
-        "the most popular item.",
-        "They cost 300 yen each."
+        "and the egg sandwiches",
+        "are the most popular item.",
+        "They cost 300 yen each,",
+        "and they usually sell out just before noon."
       ],
-      "translationJa": "はい。たまごサンドが一番人気で、1 つ 300 円です。",
+      "translationJa": "はい。たまごサンドが一番人気で、1 つ 300 円です。お昼前にはたいてい売り切れてしまいます。",
       "linking": [
         {
           "span": "the most popular item.",
@@ -182,29 +183,29 @@
           "noteJa": "most の /t/ が /p/ の前で落ち、「ザ モースト ポピュラー」ではなく「ザモースポピュラー」のように聞こえます。"
         },
         {
-          "span": "They cost 300 yen",
+          "span": "just before noon.",
           "type": "elision",
-          "ipa": "/ðeɪ‿kɑs‿ˈθriːˈhʌndrəd‿jɛn/",
-          "noteJa": "cost の語尾の /t/ が数字の /θ/ の前で落ち、「ゼイ コースト スリーハンドレッド」ではなく「ゼイコーススリーハンドレッド」のように聞こえます。"
+          "ipa": "/dʒʌs‿bɪˈfɔr‿ˈnun/",
+          "noteJa": "just の /t/ が /b/ の前で落ち、「ジャスト ビフォア ヌーン」ではなく「ジャスビフォアヌーン」のように聞こえます。"
         }
       ]
     },
     {
       "index": 10,
       "speaker": "female",
-      "text": "We'll grab some and come back here before ten. Thank you.",
+      "text": "We'll grab a few and come back here just before ten. Thank you.",
       "chunks": [
-        "We'll grab some and come back here",
-        "before ten.",
+        "We'll grab a few",
+        "and come back here just before ten.",
         "Thank you."
       ],
-      "translationJa": "いくつか買って、10 時前にここへ戻ってきます。ありがとうございます。",
+      "translationJa": "いくつか買って、10 時のすぐ前にここへ戻ってきます。ありがとうございます。",
       "linking": [
         {
-          "span": "some and come back",
+          "span": "just before ten.",
           "type": "elision",
-          "ipa": "/səm‿ən‿kʌm‿bæk/",
-          "noteJa": "and の /d/ が /k/ の前で落ち、「サム アンド カム」ではなく「サマンカム」のように聞こえます。"
+          "ipa": "/dʒʌs‿bɪˈfɔr‿ˈtɛn/",
+          "noteJa": "just の /t/ が /b/ の前で落ち、「ジャスト ビフォア テン」ではなく「ジャスビフォアテン」のように聞こえます。"
         }
       ]
     }

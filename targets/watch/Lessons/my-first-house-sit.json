@@ -6,7 +6,7 @@
  "level": "intermediate",
  "category": "house-sit",
  "audio": "audio.m4a",
- "durationSec": 75.176,
+ "durationSec": 73.57,
  "speakerNames": {
   "narrator": "Narrator"
  },
@@ -17,7 +17,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-30T02:13:16Z",
+ "generatedAtUtc": "2026-12-30T02:30:29Z",
  "sentences": [
   {
    "index": 0,
@@ -25,7 +25,7 @@
    "startSec": 0.0,
    "endSec": 5.354,
    "text": "Last month, my friend Ken asked me to look after his cat for a week while he was away.",
-   "translationJa": "先月、友人のケンが旅行中の 1 週間、猫の世話を頼んで来ました。",
+   "translationJa": "先月、友人のケンが旅行中の 1 週間、猫の世話を頼んできました。",
    "chunks": [
     {
      "text": "Last month,",
@@ -151,7 +151,7 @@
      "span": "asked me to look",
      "type": "elision",
      "ipa": "/æsk‿mi‿tə‿lʊk/",
-     "noteJa": "asked の /kt/ が /m/ の前で /k/ になり、「アスクト ミー」ではなく「アスコミー」のように聞こえます。"
+     "noteJa": "asked の /kt/ が /m/ の前で /k/ になり、「アスクト ミー」ではなく「アスクミー」のように聞こえます。"
     }
    ]
   },
@@ -635,8 +635,8 @@
    "index": 5,
    "speaker": "narrator",
    "startSec": 29.98,
-   "endSec": 34.574,
-   "text": "On the second day, I just could not find him anywhere, and I panicked.",
+   "endSec": 34.393,
+   "text": "On the second day, I just couldn't find him anywhere, and I panicked.",
    "translationJa": "2 日目、どこにも見つからず、パニックになりました。",
    "chunks": [
     {
@@ -645,14 +645,14 @@
      "endSec": 30.86
     },
     {
-     "text": "I just could not find him anywhere,",
-     "startSec": 31.1,
-     "endSec": 32.74
+     "text": "I just couldn't find him anywhere,",
+     "startSec": 30.86,
+     "endSec": 32.56
     },
     {
      "text": "and I panicked.",
-     "startSec": 33.04,
-     "endSec": 33.6
+     "startSec": 32.88,
+     "endSec": 33.42
     }
    ],
    "words": [
@@ -678,363 +678,343 @@
     },
     {
      "text": "I",
-     "startSec": 31.1,
-     "endSec": 31.2
+     "startSec": 30.86,
+     "endSec": 31.18
     },
     {
      "text": "just",
-     "startSec": 31.2,
-     "endSec": 31.38
+     "startSec": 31.18,
+     "endSec": 31.36
     },
     {
-     "text": "could",
-     "startSec": 31.38,
-     "endSec": 31.64
-    },
-    {
-     "text": "not",
-     "startSec": 31.64,
-     "endSec": 31.82
+     "text": "couldn't",
+     "startSec": 31.36,
+     "endSec": 31.74
     },
     {
      "text": "find",
-     "startSec": 31.82,
-     "endSec": 32.08
+     "startSec": 31.74,
+     "endSec": 31.94
     },
     {
      "text": "him",
-     "startSec": 32.08,
-     "endSec": 32.28
+     "startSec": 31.94,
+     "endSec": 32.14
     },
     {
      "text": "anywhere,",
-     "startSec": 32.28,
-     "endSec": 32.74
+     "startSec": 32.14,
+     "endSec": 32.56
     },
     {
      "text": "and",
-     "startSec": 33.04,
-     "endSec": 33.18
+     "startSec": 32.88,
+     "endSec": 33.02
     },
     {
      "text": "I",
-     "startSec": 33.18,
-     "endSec": 33.3
+     "startSec": 33.02,
+     "endSec": 33.12
     },
     {
      "text": "panicked.",
-     "startSec": 33.3,
-     "endSec": 33.6
+     "startSec": 33.12,
+     "endSec": 33.42
     }
    ],
    "linking": [
     {
-     "span": "I just could not",
+     "span": "just couldn't find",
      "type": "elision",
-     "ipa": "/aɪ‿dʒʌs‿kʊd‿nɑt/",
-     "noteJa": "just の語尾の /t/ が /k/ の前で落ち、「アイ ジャスト クッド」ではなく「アイジャスクッド」のように聞こえます。"
+     "ipa": "/dʒʌs‿ˈkʊdənt‿faɪnd/",
+     "noteJa": "just の語尾の /t/ が /k/ の前で落ち、「ジャスト クドゥント」ではなく「ジャスクドゥント」のように聞こえます。"
     }
    ]
   },
   {
    "index": 6,
    "speaker": "narrator",
-   "startSec": 35.074,
-   "endSec": 42.843,
-   "text": "I checked under the bed and behind the curtains before I found him in the back of a closet. It was the first time he had hidden from me.",
-   "translationJa": "ベッドの下やカーテンの裏を探して、ようやくクローゼットの奥で見つけました。私から隠れたのは初めてのことでした。",
+   "startSec": 34.893,
+   "endSec": 42.029,
+   "text": "I checked under the bed and behind the curtains before I found him in the back of a closet, and I must say I felt relieved.",
+   "translationJa": "ベッドの下やカーテンの裏を探して、ようやくクローゼットの奥で見つけました。正直ほっとしました。",
    "chunks": [
     {
      "text": "I checked under the bed and behind the curtains",
-     "startSec": 35.074,
-     "endSec": 37.134
+     "startSec": 34.893,
+     "endSec": 36.953
     },
     {
-     "text": "before I found him in the back of a closet.",
-     "startSec": 37.134,
-     "endSec": 39.314
+     "text": "before I found him in the back of a closet,",
+     "startSec": 36.953,
+     "endSec": 39.133
     },
     {
-     "text": "It was the first time he had hidden from me.",
-     "startSec": 40.234,
-     "endSec": 42.374
+     "text": "and I must say I felt relieved.",
+     "startSec": 39.613,
+     "endSec": 41.113
     }
    ],
    "words": [
     {
      "text": "I",
-     "startSec": 35.074,
-     "endSec": 35.154
+     "startSec": 34.893,
+     "endSec": 34.973
     },
     {
      "text": "checked",
-     "startSec": 35.154,
-     "endSec": 35.434
+     "startSec": 34.973,
+     "endSec": 35.233
     },
     {
      "text": "under",
-     "startSec": 35.434,
-     "endSec": 35.714
+     "startSec": 35.233,
+     "endSec": 35.533
     },
     {
      "text": "the",
-     "startSec": 35.714,
-     "endSec": 35.894
+     "startSec": 35.533,
+     "endSec": 35.733
     },
     {
      "text": "bed",
-     "startSec": 35.894,
-     "endSec": 36.174
+     "startSec": 35.733,
+     "endSec": 35.993
     },
     {
      "text": "and",
-     "startSec": 36.174,
-     "endSec": 36.354
+     "startSec": 35.993,
+     "endSec": 36.193
     },
     {
      "text": "behind",
-     "startSec": 36.354,
-     "endSec": 36.674
+     "startSec": 36.193,
+     "endSec": 36.493
     },
     {
      "text": "the",
-     "startSec": 36.674,
-     "endSec": 36.874
+     "startSec": 36.493,
+     "endSec": 36.713
     },
     {
      "text": "curtains",
-     "startSec": 36.874,
-     "endSec": 37.134
+     "startSec": 36.713,
+     "endSec": 36.953
     },
     {
      "text": "before",
-     "startSec": 37.134,
-     "endSec": 37.594
+     "startSec": 36.953,
+     "endSec": 37.413
     },
     {
      "text": "I",
-     "startSec": 37.594,
-     "endSec": 37.854
+     "startSec": 37.413,
+     "endSec": 37.673
     },
     {
      "text": "found",
-     "startSec": 37.854,
-     "endSec": 38.094
+     "startSec": 37.673,
+     "endSec": 37.933
     },
     {
      "text": "him",
-     "startSec": 38.094,
-     "endSec": 38.294
+     "startSec": 37.933,
+     "endSec": 38.113
     },
     {
      "text": "in",
-     "startSec": 38.294,
-     "endSec": 38.434
+     "startSec": 38.113,
+     "endSec": 38.253
     },
     {
      "text": "the",
-     "startSec": 38.434,
-     "endSec": 38.554
+     "startSec": 38.253,
+     "endSec": 38.353
     },
     {
      "text": "back",
-     "startSec": 38.554,
-     "endSec": 38.774
+     "startSec": 38.353,
+     "endSec": 38.573
     },
     {
      "text": "of",
-     "startSec": 38.774,
-     "endSec": 38.934
+     "startSec": 38.573,
+     "endSec": 38.733
     },
     {
      "text": "a",
-     "startSec": 38.934,
-     "endSec": 39.014
+     "startSec": 38.733,
+     "endSec": 38.813
     },
     {
-     "text": "closet.",
-     "startSec": 39.014,
-     "endSec": 39.314
+     "text": "closet,",
+     "startSec": 38.813,
+     "endSec": 39.133
     },
     {
-     "text": "It",
-     "startSec": 40.234,
-     "endSec": 40.354
+     "text": "and",
+     "startSec": 39.613,
+     "endSec": 39.753
     },
     {
-     "text": "was",
-     "startSec": 40.354,
-     "endSec": 40.514
+     "text": "I",
+     "startSec": 39.753,
+     "endSec": 39.853
     },
     {
-     "text": "the",
-     "startSec": 40.514,
-     "endSec": 40.674
+     "text": "must",
+     "startSec": 39.853,
+     "endSec": 40.053
     },
     {
-     "text": "first",
-     "startSec": 40.674,
-     "endSec": 40.934
+     "text": "say",
+     "startSec": 40.053,
+     "endSec": 40.333
     },
     {
-     "text": "time",
-     "startSec": 40.934,
-     "endSec": 41.314
+     "text": "I",
+     "startSec": 40.333,
+     "endSec": 40.493
     },
     {
-     "text": "he",
-     "startSec": 41.314,
-     "endSec": 41.494
+     "text": "felt",
+     "startSec": 40.493,
+     "endSec": 40.693
     },
     {
-     "text": "had",
-     "startSec": 41.494,
-     "endSec": 41.634
-    },
-    {
-     "text": "hidden",
-     "startSec": 41.634,
-     "endSec": 41.874
-    },
-    {
-     "text": "from",
-     "startSec": 41.874,
-     "endSec": 42.134
-    },
-    {
-     "text": "me.",
-     "startSec": 42.134,
-     "endSec": 42.374
+     "text": "relieved.",
+     "startSec": 40.693,
+     "endSec": 41.113
     }
    ],
    "linking": [
     {
-     "span": "the first time he",
+     "span": "and I must say",
      "type": "elision",
-     "ipa": "/ðə‿fɜrs‿taɪm/",
-     "noteJa": "first の /t/ が /t/ の前で落ち、「ファースト タイム」ではなく「ファースタイム」のように聞こえます。"
+     "ipa": "/ən‿aɪ‿mʌs‿seɪ/",
+     "noteJa": "must の語尾の /t/ が /s/ の前で落ち、「アンド アイ マスト セイ」ではなく「アナイマスセイ」のように聞こえます。"
     }
    ]
   },
   {
    "index": 7,
    "speaker": "narrator",
-   "startSec": 43.343,
-   "endSec": 48.803,
+   "startSec": 42.529,
+   "endSec": 47.99,
    "text": "He came out the moment I shook the bag of treats, and we were best friends again by dinner.",
    "translationJa": "おやつの袋を振った瞬間に出てきて、夕食までにはまた仲良しになりました。",
    "chunks": [
     {
      "text": "He came out the moment I shook the bag of treats,",
-     "startSec": 43.343,
-     "endSec": 45.563
+     "startSec": 42.529,
+     "endSec": 44.749
     },
     {
      "text": "and we were best friends again",
-     "startSec": 46.043,
-     "endSec": 47.303
+     "startSec": 45.229,
+     "endSec": 46.489
     },
     {
      "text": "by dinner.",
-     "startSec": 47.303,
-     "endSec": 47.883
+     "startSec": 46.489,
+     "endSec": 47.069
     }
    ],
    "words": [
     {
      "text": "He",
-     "startSec": 43.343,
-     "endSec": 43.443
+     "startSec": 42.529,
+     "endSec": 42.629
     },
     {
      "text": "came",
-     "startSec": 43.443,
-     "endSec": 43.643
+     "startSec": 42.629,
+     "endSec": 42.829
     },
     {
      "text": "out",
-     "startSec": 43.643,
-     "endSec": 43.863
+     "startSec": 42.829,
+     "endSec": 43.049
     },
     {
      "text": "the",
-     "startSec": 43.863,
-     "endSec": 44.003
+     "startSec": 43.049,
+     "endSec": 43.189
     },
     {
      "text": "moment",
-     "startSec": 44.003,
-     "endSec": 44.303
+     "startSec": 43.189,
+     "endSec": 43.489
     },
     {
      "text": "I",
-     "startSec": 44.303,
-     "endSec": 44.523
+     "startSec": 43.489,
+     "endSec": 43.709
     },
     {
      "text": "shook",
-     "startSec": 44.523,
-     "endSec": 44.743
+     "startSec": 43.709,
+     "endSec": 43.929
     },
     {
      "text": "the",
-     "startSec": 44.743,
-     "endSec": 44.943
+     "startSec": 43.929,
+     "endSec": 44.129
     },
     {
      "text": "bag",
-     "startSec": 44.943,
-     "endSec": 45.123
+     "startSec": 44.129,
+     "endSec": 44.309
     },
     {
      "text": "of",
-     "startSec": 45.123,
-     "endSec": 45.303
+     "startSec": 44.309,
+     "endSec": 44.489
     },
     {
      "text": "treats,",
-     "startSec": 45.303,
-     "endSec": 45.563
+     "startSec": 44.489,
+     "endSec": 44.749
     },
     {
      "text": "and",
-     "startSec": 46.043,
-     "endSec": 46.163
+     "startSec": 45.229,
+     "endSec": 45.349
     },
     {
      "text": "we",
-     "startSec": 46.163,
-     "endSec": 46.303
+     "startSec": 45.349,
+     "endSec": 45.489
     },
     {
      "text": "were",
-     "startSec": 46.303,
-     "endSec": 46.463
+     "startSec": 45.489,
+     "endSec": 45.649
     },
     {
      "text": "best",
-     "startSec": 46.463,
-     "endSec": 46.683
+     "startSec": 45.649,
+     "endSec": 45.869
     },
     {
      "text": "friends",
-     "startSec": 46.683,
-     "endSec": 47.043
+     "startSec": 45.869,
+     "endSec": 46.229
     },
     {
      "text": "again",
-     "startSec": 47.043,
-     "endSec": 47.303
+     "startSec": 46.229,
+     "endSec": 46.489
     },
     {
      "text": "by",
-     "startSec": 47.303,
-     "endSec": 47.623
+     "startSec": 46.489,
+     "endSec": 46.809
     },
     {
      "text": "dinner.",
-     "startSec": 47.623,
-     "endSec": 47.883
+     "startSec": 46.809,
+     "endSec": 47.069
     }
    ],
    "linking": [
@@ -1049,112 +1029,112 @@
   {
    "index": 8,
    "speaker": "narrator",
-   "startSec": 49.303,
-   "endSec": 54.715,
+   "startSec": 48.49,
+   "endSec": 53.901,
    "text": "By the fifth day, I had learned his habits, and the last two days went by quickly.",
    "translationJa": "5 日目までには癖もわかってきて、残り 2 日はあっという間に過ぎました。",
    "chunks": [
     {
      "text": "By the fifth day,",
-     "startSec": 49.303,
-     "endSec": 50.183
+     "startSec": 48.49,
+     "endSec": 49.37
     },
     {
      "text": "I had learned his habits,",
-     "startSec": 50.403,
-     "endSec": 51.543
+     "startSec": 49.59,
+     "endSec": 50.73
     },
     {
      "text": "and the last two days went by quickly.",
-     "startSec": 51.923,
-     "endSec": 53.823
+     "startSec": 51.11,
+     "endSec": 53.01
     }
    ],
    "words": [
     {
      "text": "By",
-     "startSec": 49.303,
-     "endSec": 49.443
+     "startSec": 48.49,
+     "endSec": 48.63
     },
     {
      "text": "the",
-     "startSec": 49.443,
-     "endSec": 49.563
+     "startSec": 48.63,
+     "endSec": 48.75
     },
     {
      "text": "fifth",
-     "startSec": 49.563,
-     "endSec": 49.803
+     "startSec": 48.75,
+     "endSec": 48.99
     },
     {
      "text": "day,",
-     "startSec": 49.803,
-     "endSec": 50.183
+     "startSec": 48.99,
+     "endSec": 49.37
     },
     {
      "text": "I",
-     "startSec": 50.403,
-     "endSec": 50.523
+     "startSec": 49.59,
+     "endSec": 49.71
     },
     {
      "text": "had",
-     "startSec": 50.523,
-     "endSec": 50.663
+     "startSec": 49.71,
+     "endSec": 49.85
     },
     {
      "text": "learned",
-     "startSec": 50.663,
-     "endSec": 50.923
+     "startSec": 49.85,
+     "endSec": 50.11
     },
     {
      "text": "his",
-     "startSec": 50.923,
-     "endSec": 51.123
+     "startSec": 50.11,
+     "endSec": 50.31
     },
     {
      "text": "habits,",
-     "startSec": 51.123,
-     "endSec": 51.543
+     "startSec": 50.31,
+     "endSec": 50.73
     },
     {
      "text": "and",
-     "startSec": 51.923,
-     "endSec": 52.043
+     "startSec": 51.11,
+     "endSec": 51.23
     },
     {
      "text": "the",
-     "startSec": 52.043,
-     "endSec": 52.143
+     "startSec": 51.23,
+     "endSec": 51.33
     },
     {
      "text": "last",
-     "startSec": 52.143,
-     "endSec": 52.343
+     "startSec": 51.33,
+     "endSec": 51.53
     },
     {
      "text": "two",
-     "startSec": 52.343,
-     "endSec": 52.683
+     "startSec": 51.53,
+     "endSec": 51.87
     },
     {
      "text": "days",
-     "startSec": 52.683,
-     "endSec": 52.903
+     "startSec": 51.87,
+     "endSec": 52.09
     },
     {
      "text": "went",
-     "startSec": 52.903,
-     "endSec": 53.223
+     "startSec": 52.09,
+     "endSec": 52.41
     },
     {
      "text": "by",
-     "startSec": 53.223,
-     "endSec": 53.443
+     "startSec": 52.41,
+     "endSec": 52.63
     },
     {
      "text": "quickly.",
-     "startSec": 53.443,
-     "endSec": 53.823
+     "startSec": 52.63,
+     "endSec": 53.01
     }
    ],
    "linking": [
@@ -1169,117 +1149,117 @@
   {
    "index": 9,
    "speaker": "narrator",
-   "startSec": 55.215,
-   "endSec": 60.954,
+   "startSec": 54.401,
+   "endSec": 60.14,
    "text": "When Ken came back, he asked me a dozen questions, and I answered them with a long report.",
    "translationJa": "ケンが戻ると、次々と質問されて、私は長い報告で答えました。",
    "chunks": [
     {
      "text": "When Ken came back,",
-     "startSec": 55.215,
-     "endSec": 56.295
+     "startSec": 54.401,
+     "endSec": 55.481
     },
     {
      "text": "he asked me a dozen questions,",
-     "startSec": 56.535,
-     "endSec": 58.135
+     "startSec": 55.721,
+     "endSec": 57.321
     },
     {
      "text": "and I answered them with a long report.",
-     "startSec": 58.395,
-     "endSec": 60.015
+     "startSec": 57.581,
+     "endSec": 59.201
     }
    ],
    "words": [
     {
      "text": "When",
-     "startSec": 55.215,
-     "endSec": 55.375
+     "startSec": 54.401,
+     "endSec": 54.561
     },
     {
      "text": "Ken",
-     "startSec": 55.375,
-     "endSec": 55.595
+     "startSec": 54.561,
+     "endSec": 54.781
     },
     {
      "text": "came",
-     "startSec": 55.595,
-     "endSec": 55.895
+     "startSec": 54.781,
+     "endSec": 55.081
     },
     {
      "text": "back,",
-     "startSec": 55.895,
-     "endSec": 56.295
+     "startSec": 55.081,
+     "endSec": 55.481
     },
     {
      "text": "he",
-     "startSec": 56.535,
-     "endSec": 56.635
+     "startSec": 55.721,
+     "endSec": 55.821
     },
     {
      "text": "asked",
-     "startSec": 56.635,
-     "endSec": 56.855
+     "startSec": 55.821,
+     "endSec": 56.041
     },
     {
      "text": "me",
-     "startSec": 56.855,
-     "endSec": 57.115
+     "startSec": 56.041,
+     "endSec": 56.301
     },
     {
      "text": "a",
-     "startSec": 57.115,
-     "endSec": 57.215
+     "startSec": 56.301,
+     "endSec": 56.401
     },
     {
      "text": "dozen",
-     "startSec": 57.215,
-     "endSec": 57.435
+     "startSec": 56.401,
+     "endSec": 56.621
     },
     {
      "text": "questions,",
-     "startSec": 57.435,
-     "endSec": 58.135
+     "startSec": 56.621,
+     "endSec": 57.321
     },
     {
      "text": "and",
-     "startSec": 58.395,
-     "endSec": 58.495
+     "startSec": 57.581,
+     "endSec": 57.681
     },
     {
      "text": "I",
-     "startSec": 58.495,
-     "endSec": 58.615
+     "startSec": 57.681,
+     "endSec": 57.801
     },
     {
      "text": "answered",
-     "startSec": 58.615,
-     "endSec": 58.915
+     "startSec": 57.801,
+     "endSec": 58.101
     },
     {
      "text": "them",
-     "startSec": 58.915,
-     "endSec": 59.175
+     "startSec": 58.101,
+     "endSec": 58.361
     },
     {
      "text": "with",
-     "startSec": 59.175,
-     "endSec": 59.335
+     "startSec": 58.361,
+     "endSec": 58.521
     },
     {
      "text": "a",
-     "startSec": 59.335,
-     "endSec": 59.415
+     "startSec": 58.521,
+     "endSec": 58.601
     },
     {
      "text": "long",
-     "startSec": 59.415,
-     "endSec": 59.635
+     "startSec": 58.601,
+     "endSec": 58.821
     },
     {
      "text": "report.",
-     "startSec": 59.635,
-     "endSec": 60.015
+     "startSec": 58.821,
+     "endSec": 59.201
     }
    ],
    "linking": [
@@ -1287,154 +1267,154 @@
      "span": "he asked me a",
      "type": "elision",
      "ipa": "/hi‿æsk‿mi‿ə/",
-     "noteJa": "asked の /kt/ が /m/ の前で /k/ になり、「ヒー アスクト ミー」ではなく「ヒーアスコミー」のように聞こえます。"
+     "noteJa": "asked の /kt/ が /m/ の前で /k/ になり、「ヒー アスクト ミー」ではなく「ヒーアスクミー」のように聞こえます。"
     }
    ]
   },
   {
    "index": 10,
    "speaker": "narrator",
-   "startSec": 61.454,
-   "endSec": 68.241,
-   "text": "He laughed when I told him about the closet and said that Mochi had done exactly the same thing to his sister last year.",
-   "translationJa": "クローゼットの話をすると彼は笑って、モチが昨年妹にもまったく同じことをしたと言いました。",
+   "startSec": 60.64,
+   "endSec": 67.25,
+   "text": "He laughed when I told him about the closet and said that Mochi had done exactly the same thing to him the year before.",
+   "translationJa": "クローゼットの話をすると彼は笑って、モチが前年に彼自身にもまったく同じことをしたと言いました。",
    "chunks": [
     {
      "text": "He laughed when I told him about the closet",
-     "startSec": 61.454,
-     "endSec": 63.254
+     "startSec": 60.64,
+     "endSec": 62.44
     },
     {
      "text": "and said that Mochi had done",
-     "startSec": 63.254,
-     "endSec": 64.934
+     "startSec": 62.44,
+     "endSec": 64.12
     },
     {
-     "text": "exactly the same thing to his sister last year.",
-     "startSec": 64.934,
-     "endSec": 67.414
+     "text": "exactly the same thing to him the year before.",
+     "startSec": 64.12,
+     "endSec": 66.34
     }
    ],
    "words": [
     {
      "text": "He",
-     "startSec": 61.454,
-     "endSec": 61.554
+     "startSec": 60.64,
+     "endSec": 60.74
     },
     {
      "text": "laughed",
-     "startSec": 61.554,
-     "endSec": 61.834
+     "startSec": 60.74,
+     "endSec": 61.02
     },
     {
      "text": "when",
-     "startSec": 61.834,
-     "endSec": 62.134
+     "startSec": 61.02,
+     "endSec": 61.32
     },
     {
      "text": "I",
-     "startSec": 62.134,
-     "endSec": 62.274
+     "startSec": 61.32,
+     "endSec": 61.46
     },
     {
      "text": "told",
-     "startSec": 62.274,
-     "endSec": 62.494
+     "startSec": 61.46,
+     "endSec": 61.68
     },
     {
      "text": "him",
-     "startSec": 62.494,
-     "endSec": 62.694
+     "startSec": 61.68,
+     "endSec": 61.88
     },
     {
      "text": "about",
-     "startSec": 62.694,
-     "endSec": 62.894
+     "startSec": 61.88,
+     "endSec": 62.08
     },
     {
      "text": "the",
-     "startSec": 62.894,
-     "endSec": 63.054
+     "startSec": 62.08,
+     "endSec": 62.26
     },
     {
      "text": "closet",
-     "startSec": 63.054,
-     "endSec": 63.254
+     "startSec": 62.26,
+     "endSec": 62.44
     },
     {
      "text": "and",
-     "startSec": 63.254,
-     "endSec": 63.714
+     "startSec": 62.44,
+     "endSec": 62.9
     },
     {
      "text": "said",
-     "startSec": 63.714,
-     "endSec": 63.934
+     "startSec": 62.9,
+     "endSec": 63.12
     },
     {
      "text": "that",
-     "startSec": 63.934,
-     "endSec": 64.134
+     "startSec": 63.12,
+     "endSec": 63.32
     },
     {
      "text": "Mochi",
-     "startSec": 64.134,
-     "endSec": 64.534
+     "startSec": 63.32,
+     "endSec": 63.72
     },
     {
      "text": "had",
-     "startSec": 64.534,
-     "endSec": 64.734
+     "startSec": 63.72,
+     "endSec": 63.94
     },
     {
      "text": "done",
-     "startSec": 64.734,
-     "endSec": 64.934
+     "startSec": 63.94,
+     "endSec": 64.12
     },
     {
      "text": "exactly",
-     "startSec": 64.934,
-     "endSec": 65.234
+     "startSec": 64.12,
+     "endSec": 64.36
     },
     {
      "text": "the",
-     "startSec": 65.234,
-     "endSec": 65.634
+     "startSec": 64.36,
+     "endSec": 64.82
     },
     {
      "text": "same",
-     "startSec": 65.634,
-     "endSec": 65.874
+     "startSec": 64.82,
+     "endSec": 65.06
     },
     {
      "text": "thing",
-     "startSec": 65.874,
-     "endSec": 66.134
+     "startSec": 65.06,
+     "endSec": 65.32
     },
     {
      "text": "to",
-     "startSec": 66.134,
-     "endSec": 66.374
+     "startSec": 65.32,
+     "endSec": 65.56
     },
     {
-     "text": "his",
-     "startSec": 66.374,
-     "endSec": 66.514
+     "text": "him",
+     "startSec": 65.56,
+     "endSec": 65.7
     },
     {
-     "text": "sister",
-     "startSec": 66.514,
-     "endSec": 66.834
+     "text": "the",
+     "startSec": 65.7,
+     "endSec": 65.84
     },
     {
-     "text": "last",
-     "startSec": 66.834,
-     "endSec": 67.074
+     "text": "year",
+     "startSec": 65.84,
+     "endSec": 66.0
     },
     {
-     "text": "year.",
-     "startSec": 67.074,
-     "endSec": 67.414
+     "text": "before.",
+     "startSec": 66.0,
+     "endSec": 66.34
     }
    ],
    "linking": [
@@ -1449,142 +1429,132 @@
   {
    "index": 11,
    "speaker": "narrator",
-   "startSec": 68.741,
-   "endSec": 75.176,
-   "text": "He paid me a little and left a thank-you note next to my keys, and I would gladly do it again next month.",
-   "translationJa": "少しお礼をくれて、私の鍵のそばに感謝のメモを残していました。来月でもまた喜んで引き受けます。",
+   "startSec": 67.75,
+   "endSec": 73.57,
+   "text": "He paid me a little and left a thank-you note next to my keys, and I would gladly do it again.",
+   "translationJa": "少しお礼をくれて、私の鍵のそばに感謝のメモを残していました。また喜んで引き受けたいと思います。",
    "chunks": [
     {
      "text": "He paid me a little",
-     "startSec": 68.741,
-     "endSec": 69.621
+     "startSec": 67.75,
+     "endSec": 68.63
     },
     {
      "text": "and left a thank-you note next to my keys,",
-     "startSec": 69.621,
-     "endSec": 71.721
+     "startSec": 68.63,
+     "endSec": 70.77
     },
     {
-     "text": "and I would gladly do it again next month.",
-     "startSec": 72.261,
-     "endSec": 74.301
+     "text": "and I would gladly do it again.",
+     "startSec": 71.23,
+     "endSec": 72.65
     }
    ],
    "words": [
     {
      "text": "He",
-     "startSec": 68.741,
-     "endSec": 68.841
+     "startSec": 67.75,
+     "endSec": 67.85
     },
     {
      "text": "paid",
-     "startSec": 68.841,
-     "endSec": 69.041
+     "startSec": 67.85,
+     "endSec": 68.07
     },
     {
      "text": "me",
-     "startSec": 69.041,
-     "endSec": 69.281
+     "startSec": 68.07,
+     "endSec": 68.29
     },
     {
      "text": "a",
-     "startSec": 69.281,
-     "endSec": 69.421
+     "startSec": 68.29,
+     "endSec": 68.41
     },
     {
      "text": "little",
-     "startSec": 69.421,
-     "endSec": 69.621
+     "startSec": 68.41,
+     "endSec": 68.63
     },
     {
      "text": "and",
-     "startSec": 69.621,
-     "endSec": 69.881
+     "startSec": 68.63,
+     "endSec": 68.89
     },
     {
      "text": "left",
-     "startSec": 69.881,
-     "endSec": 70.081
+     "startSec": 68.89,
+     "endSec": 69.09
     },
     {
      "text": "a",
-     "startSec": 70.081,
-     "endSec": 70.281
+     "startSec": 69.09,
+     "endSec": 69.29
     },
     {
      "text": "thank-you",
-     "startSec": 70.281,
-     "endSec": 70.681
+     "startSec": 69.29,
+     "endSec": 69.69
     },
     {
      "text": "note",
-     "startSec": 70.681,
-     "endSec": 70.881
+     "startSec": 69.69,
+     "endSec": 69.89
     },
     {
      "text": "next",
-     "startSec": 70.881,
-     "endSec": 71.101
+     "startSec": 69.89,
+     "endSec": 70.11
     },
     {
      "text": "to",
-     "startSec": 71.101,
-     "endSec": 71.341
+     "startSec": 70.11,
+     "endSec": 70.35
     },
     {
      "text": "my",
-     "startSec": 71.341,
-     "endSec": 71.461
+     "startSec": 70.35,
+     "endSec": 70.47
     },
     {
      "text": "keys,",
-     "startSec": 71.461,
-     "endSec": 71.721
+     "startSec": 70.47,
+     "endSec": 70.77
     },
     {
      "text": "and",
-     "startSec": 72.261,
-     "endSec": 72.381
+     "startSec": 71.23,
+     "endSec": 71.35
     },
     {
      "text": "I",
-     "startSec": 72.381,
-     "endSec": 72.501
+     "startSec": 71.35,
+     "endSec": 71.47
     },
     {
      "text": "would",
-     "startSec": 72.501,
-     "endSec": 72.641
+     "startSec": 71.47,
+     "endSec": 71.61
     },
     {
      "text": "gladly",
-     "startSec": 72.641,
-     "endSec": 72.921
+     "startSec": 71.61,
+     "endSec": 71.89
     },
     {
      "text": "do",
-     "startSec": 72.921,
-     "endSec": 73.261
+     "startSec": 71.89,
+     "endSec": 72.25
     },
     {
      "text": "it",
-     "startSec": 73.261,
-     "endSec": 73.401
+     "startSec": 72.25,
+     "endSec": 72.39
     },
     {
-     "text": "again",
-     "startSec": 73.401,
-     "endSec": 73.601
-    },
-    {
-     "text": "next",
-     "startSec": 73.601,
-     "endSec": 73.961
-    },
-    {
-     "text": "month.",
-     "startSec": 73.961,
-     "endSec": 74.301
+     "text": "again.",
+     "startSec": 72.39,
+     "endSec": 72.65
     }
    ],
    "linking": [
@@ -1593,12 +1563,6 @@
      "type": "elision",
      "ipa": "/noʊt‿nɛks‿tə‿maɪ‿kiz/",
      "noteJa": "next の語尾の /t/ が /t/ の前で落ち、「ノート ネクスト トゥ」ではなく「ノートネクストゥ」のように聞こえます。"
-    },
-    {
-     "span": "again next month.",
-     "type": "elision",
-     "ipa": "/əˈɡɛn‿nɛks‿mʌnθ/",
-     "noteJa": "next の /t/ が /m/ の前で落ち、「ネクスト マンス」ではなく「ネクスマンス」のように聞こえます。"
     }
    ]
   }

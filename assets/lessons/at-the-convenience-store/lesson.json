@@ -6,7 +6,7 @@
  "level": "beginner",
  "category": "convenience-store",
  "audio": "audio.m4a",
- "durationSec": 43.907,
+ "durationSec": 46.296,
  "speakerNames": {
   "female": "Customer",
   "male": "Clerk"
@@ -18,7 +18,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-30T02:12:59Z",
+ "generatedAtUtc": "2026-12-30T02:30:13Z",
  "sentences": [
   {
    "index": 0,
@@ -297,7 +297,7 @@
      "span": "are at the back,",
      "type": "weak-form",
      "ipa": "/ər‿ət‿ðə‿bæk/",
-     "noteJa": "are は /ɑːr/ ではなく /ər/、at は /æt/ ではなく /ət/、the は /ðiː/ ではなく /ðə/ に弱り、「アー アット ザ バック」ではなく「アラダバック」のように聞こえます。"
+     "noteJa": "are は /ɑːr/ ではなく /ər/、at は /æt/ ではなく /ət/ に弱り、the も /ðə/ に弱ります。at の /t/ は the の前でほとんど聞こえず、「アー アット ザ バック」ではなく「アラッザバック」のように聞こえます。"
     },
     {
      "span": "and batteries are to",
@@ -400,10 +400,10 @@
    ],
    "linking": [
     {
-     "span": "like some instant noodles",
+     "span": "like some",
      "type": "weak-form",
-     "ipa": "/laɪk‿səm‿ˈɪnstənt‿ˈnuːdəlz/",
-     "noteJa": "some は /sʌm/ ではなく /səm/ に弱り、「ライク サム インスタント ヌードルズ」ではなく「ライクサムインスタントヌードルズ」のように聞こえます。"
+     "ipa": "/laɪk‿səm/",
+     "noteJa": "some は /sʌm/ ではなく /səm/ に弱り、「ライク サム」ではなく「ライクサム」のように聞こえます。"
     },
     {
      "span": "and a cup of coffee.",
@@ -506,10 +506,10 @@
    ],
    "linking": [
     {
-     "span": "there, and the",
+     "span": "and the microwave",
      "type": "weak-form",
-     "ipa": "/ðər‿ən‿ðə/",
-     "noteJa": "there は /ðɛr/ ではなく /ðər/、and は /ən/、the は /ðə/ に弱り、「ゼア アンド ザ」ではなく「ゼランザ」のように聞こえます。"
+     "ipa": "/ən‿ðə‿ˈmaɪkrəweɪv/",
+     "noteJa": "and は /ænd/ ではなく /ən/、the は /ðə/ に弱り、「アンド ザ マイクロウェイヴ」ではなく「アンザマイクロウェイヴ」のように聞こえます。"
     }
    ]
   },
@@ -517,166 +517,196 @@
    "index": 5,
    "speaker": "female",
    "startSec": 21.911,
-   "endSec": 23.51,
-   "text": "How much are the noodles?",
-   "translationJa": "ラーメンはいくらですか。",
+   "endSec": 25.732,
+   "text": "Thanks, I'll take those. And how much are the noodles?",
+   "translationJa": "ありがとう、それをください。ラーメンはいくらですか。",
    "chunks": [
     {
-     "text": "How much are the noodles?",
+     "text": "Thanks, I'll take those.",
      "startSec": 21.911,
-     "endSec": 22.791
+     "endSec": 23.451
+    },
+    {
+     "text": "And how much are the noodles?",
+     "startSec": 24.051,
+     "endSec": 25.011
     }
    ],
    "words": [
     {
-     "text": "How",
+     "text": "Thanks,",
      "startSec": 21.911,
-     "endSec": 22.091
+     "endSec": 22.191
+    },
+    {
+     "text": "I'll",
+     "startSec": 22.651,
+     "endSec": 22.871
+    },
+    {
+     "text": "take",
+     "startSec": 22.871,
+     "endSec": 23.091
+    },
+    {
+     "text": "those.",
+     "startSec": 23.091,
+     "endSec": 23.451
+    },
+    {
+     "text": "And",
+     "startSec": 24.051,
+     "endSec": 24.131
+    },
+    {
+     "text": "how",
+     "startSec": 24.131,
+     "endSec": 24.311
     },
     {
      "text": "much",
-     "startSec": 22.091,
-     "endSec": 22.251
+     "startSec": 24.311,
+     "endSec": 24.491
     },
     {
      "text": "are",
-     "startSec": 22.251,
-     "endSec": 22.451
+     "startSec": 24.491,
+     "endSec": 24.671
     },
     {
      "text": "the",
-     "startSec": 22.451,
-     "endSec": 22.551
+     "startSec": 24.671,
+     "endSec": 24.771
     },
     {
      "text": "noodles?",
-     "startSec": 22.551,
-     "endSec": 22.791
+     "startSec": 24.771,
+     "endSec": 25.011
     }
    ],
    "linking": [
     {
-     "span": "are the noodles?",
+     "span": "much are the noodles?",
      "type": "weak-form",
-     "ipa": "/ər‿ðə‿ˈnuːdəlz/",
-     "noteJa": "are は /ɑːr/ ではなく /ər/、the は /ðə/ に弱り、「アー ザ ヌードルズ」ではなく「アザヌードルズ」のように聞こえます。"
+     "ipa": "/mʌtʃ‿ər‿ðə‿ˈnuːdəlz/",
+     "noteJa": "are は /ɑːr/ ではなく /ər/、the は /ðə/ に弱り、「マッチ アー ザ ヌードルズ」ではなく「マッチャザヌードルズ」のように聞こえます。"
     }
    ]
   },
   {
    "index": 6,
    "speaker": "male",
-   "startSec": 24.01,
-   "endSec": 31.126,
-   "text": "They're 180 yen, and the coffee is 120 yen. So that comes to 300 yen in total, please.",
-   "translationJa": "ラーメンは 180 円、コーヒーは 120 円です。ですので合計は 300 円になります。",
+   "startSec": 26.232,
+   "endSec": 33.332,
+   "text": "They're 180 yen, and the coffee is 120 yen. So those come to 300 yen in total, please.",
+   "translationJa": "ラーメンは 180 円、コーヒーは 120 円です。ですのでこの 2 点で合計 300 円になります。",
    "chunks": [
     {
      "text": "They're 180 yen,",
-     "startSec": 24.01,
-     "endSec": 25.17
+     "startSec": 26.232,
+     "endSec": 27.392
     },
     {
      "text": "and the coffee is 120 yen.",
-     "startSec": 25.47,
-     "endSec": 27.21
+     "startSec": 27.392,
+     "endSec": 29.432
     },
     {
-     "text": "So that comes to 300 yen in total, please.",
-     "startSec": 27.91,
-     "endSec": 30.45
+     "text": "So those come to 300 yen in total, please.",
+     "startSec": 30.132,
+     "endSec": 32.652
     }
    ],
    "words": [
     {
      "text": "They're",
-     "startSec": 24.01,
-     "endSec": 24.17
+     "startSec": 26.232,
+     "endSec": 26.392
     },
     {
      "text": "180",
-     "startSec": 24.17,
-     "endSec": 24.59
+     "startSec": 26.392,
+     "endSec": 26.812
     },
     {
      "text": "yen,",
-     "startSec": 24.59,
-     "endSec": 25.17
+     "startSec": 26.812,
+     "endSec": 27.392
     },
     {
      "text": "and",
-     "startSec": 25.47,
-     "endSec": 25.55
+     "startSec": 27.392,
+     "endSec": 27.772
     },
     {
      "text": "the",
-     "startSec": 25.55,
-     "endSec": 25.63
+     "startSec": 27.772,
+     "endSec": 27.852
     },
     {
      "text": "coffee",
-     "startSec": 25.63,
-     "endSec": 25.89
+     "startSec": 27.852,
+     "endSec": 28.132
     },
     {
      "text": "is",
-     "startSec": 25.89,
-     "endSec": 26.17
+     "startSec": 28.132,
+     "endSec": 28.392
     },
     {
      "text": "120",
-     "startSec": 26.17,
-     "endSec": 26.51
+     "startSec": 28.392,
+     "endSec": 28.752
     },
     {
      "text": "yen.",
-     "startSec": 26.51,
-     "endSec": 27.21
+     "startSec": 28.752,
+     "endSec": 29.432
     },
     {
      "text": "So",
-     "startSec": 27.91,
-     "endSec": 28.17
+     "startSec": 30.132,
+     "endSec": 30.412
     },
     {
-     "text": "that",
-     "startSec": 28.17,
-     "endSec": 28.35
+     "text": "those",
+     "startSec": 30.412,
+     "endSec": 30.572
     },
     {
-     "text": "comes",
-     "startSec": 28.35,
-     "endSec": 28.55
+     "text": "come",
+     "startSec": 30.572,
+     "endSec": 30.812
     },
     {
      "text": "to",
-     "startSec": 28.55,
-     "endSec": 28.77
+     "startSec": 30.812,
+     "endSec": 30.972
     },
     {
      "text": "300",
-     "startSec": 28.77,
-     "endSec": 29.03
+     "startSec": 30.972,
+     "endSec": 31.232
     },
     {
      "text": "yen",
-     "startSec": 29.03,
-     "endSec": 29.55
+     "startSec": 31.232,
+     "endSec": 31.752
     },
     {
      "text": "in",
-     "startSec": 29.55,
-     "endSec": 29.71
+     "startSec": 31.752,
+     "endSec": 31.912
     },
     {
      "text": "total,",
-     "startSec": 29.71,
-     "endSec": 29.95
+     "startSec": 31.912,
+     "endSec": 32.172
     },
     {
      "text": "please.",
-     "startSec": 30.27,
-     "endSec": 30.45
+     "startSec": 32.472,
+     "endSec": 32.652
     }
    ],
    "linking": [
@@ -687,92 +717,92 @@
      "noteJa": "and は /ən/、the は /ðə/ に弱り、「アンド ザ コーヒー」ではなく「アンザコーヒー」のように聞こえます。"
     },
     {
-     "span": "comes to 300 yen",
+     "span": "come to 300 yen",
      "type": "weak-form",
-     "ipa": "/kʌmz‿tə‿ˈθriːˈhʌndrəd‿jɛn/",
-     "noteJa": "to は /tuː/ ではなく /tə/ に弱り、「カムズ トゥー スリーハンドレッド イェン」ではなく「カムズタスリーハンドレッドイェン」のように聞こえます。"
+     "ipa": "/kʌm‿tə‿ˈθriː ˈhʌndrəd‿jɛn/",
+     "noteJa": "to は /tuː/ ではなく /tə/ に弱り、「カム トゥー スリーハンドレッド イェン」ではなく「カムタスリーハンドレッドイェン」のように聞こえます。"
     }
    ]
   },
   {
    "index": 7,
    "speaker": "female",
-   "startSec": 31.626,
-   "endSec": 35.119,
+   "startSec": 33.832,
+   "endSec": 37.324,
    "text": "Can I pay with a credit card, or is it cash only?",
    "translationJa": "クレジットカードで支払えますか。それとも現金だけですか。",
    "chunks": [
     {
      "text": "Can I pay with a credit card,",
-     "startSec": 31.626,
-     "endSec": 32.946
+     "startSec": 33.832,
+     "endSec": 35.152
     },
     {
      "text": "or is it cash only?",
-     "startSec": 33.246,
-     "endSec": 34.166
+     "startSec": 35.452,
+     "endSec": 36.372
     }
    ],
    "words": [
     {
      "text": "Can",
-     "startSec": 31.626,
-     "endSec": 31.766
+     "startSec": 33.832,
+     "endSec": 33.972
     },
     {
      "text": "I",
-     "startSec": 31.766,
-     "endSec": 31.886
+     "startSec": 33.972,
+     "endSec": 34.092
     },
     {
      "text": "pay",
-     "startSec": 31.886,
-     "endSec": 32.066
+     "startSec": 34.092,
+     "endSec": 34.272
     },
     {
      "text": "with",
-     "startSec": 32.066,
-     "endSec": 32.266
+     "startSec": 34.272,
+     "endSec": 34.472
     },
     {
      "text": "a",
-     "startSec": 32.266,
-     "endSec": 32.346
+     "startSec": 34.472,
+     "endSec": 34.552
     },
     {
      "text": "credit",
-     "startSec": 32.346,
-     "endSec": 32.586
+     "startSec": 34.552,
+     "endSec": 34.792
     },
     {
      "text": "card,",
-     "startSec": 32.586,
-     "endSec": 32.946
+     "startSec": 34.792,
+     "endSec": 35.152
     },
     {
      "text": "or",
-     "startSec": 33.246,
-     "endSec": 33.386
+     "startSec": 35.452,
+     "endSec": 35.592
     },
     {
      "text": "is",
-     "startSec": 33.386,
-     "endSec": 33.526
+     "startSec": 35.592,
+     "endSec": 35.732
     },
     {
      "text": "it",
-     "startSec": 33.526,
-     "endSec": 33.646
+     "startSec": 35.732,
+     "endSec": 35.852
     },
     {
      "text": "cash",
-     "startSec": 33.646,
-     "endSec": 33.826
+     "startSec": 35.852,
+     "endSec": 36.032
     },
     {
      "text": "only?",
-     "startSec": 33.826,
-     "endSec": 34.166
+     "startSec": 36.032,
+     "endSec": 36.372
     }
    ],
    "linking": [
@@ -793,182 +823,187 @@
   {
    "index": 8,
    "speaker": "male",
-   "startSec": 35.619,
-   "endSec": 40.196,
-   "text": "Of course. A bag is five yen, but you can use a free small one.",
-   "translationJa": "もちろんです。袋は 5 円ですが、無料の小さい袋もあります。",
+   "startSec": 37.824,
+   "endSec": 42.585,
+   "text": "Of course. A bag is five yen, but you can use a small one for free.",
+   "translationJa": "もちろんです。袋は 5 円ですが、小さい袋は無料で使えます。",
    "chunks": [
     {
      "text": "Of course.",
-     "startSec": 35.619,
-     "endSec": 35.999
+     "startSec": 37.824,
+     "endSec": 38.164
     },
     {
      "text": "A bag is five yen,",
-     "startSec": 36.459,
-     "endSec": 37.619
+     "startSec": 38.664,
+     "endSec": 39.824
     },
     {
-     "text": "but you can use a free small one.",
-     "startSec": 37.899,
-     "endSec": 39.419
+     "text": "but you can use a small one for free.",
+     "startSec": 40.104,
+     "endSec": 41.744
     }
    ],
    "words": [
     {
      "text": "Of",
-     "startSec": 35.619,
-     "endSec": 35.739
+     "startSec": 37.824,
+     "endSec": 37.944
     },
     {
      "text": "course.",
-     "startSec": 35.739,
-     "endSec": 35.999
+     "startSec": 37.944,
+     "endSec": 38.164
     },
     {
      "text": "A",
-     "startSec": 36.459,
-     "endSec": 36.579
+     "startSec": 38.664,
+     "endSec": 38.784
     },
     {
      "text": "bag",
-     "startSec": 36.579,
-     "endSec": 36.759
+     "startSec": 38.784,
+     "endSec": 38.964
     },
     {
      "text": "is",
-     "startSec": 36.759,
-     "endSec": 36.979
+     "startSec": 38.964,
+     "endSec": 39.184
     },
     {
      "text": "five",
-     "startSec": 36.979,
-     "endSec": 37.259
+     "startSec": 39.184,
+     "endSec": 39.464
     },
     {
      "text": "yen,",
-     "startSec": 37.259,
-     "endSec": 37.619
+     "startSec": 39.464,
+     "endSec": 39.824
     },
     {
      "text": "but",
-     "startSec": 37.899,
-     "endSec": 37.999
+     "startSec": 40.104,
+     "endSec": 40.204
     },
     {
      "text": "you",
-     "startSec": 37.999,
-     "endSec": 38.099
+     "startSec": 40.204,
+     "endSec": 40.304
     },
     {
      "text": "can",
-     "startSec": 38.099,
-     "endSec": 38.219
+     "startSec": 40.304,
+     "endSec": 40.424
     },
     {
      "text": "use",
-     "startSec": 38.219,
-     "endSec": 38.379
+     "startSec": 40.424,
+     "endSec": 40.584
     },
     {
      "text": "a",
-     "startSec": 38.379,
-     "endSec": 38.519
-    },
-    {
-     "text": "free",
-     "startSec": 38.519,
-     "endSec": 38.719
+     "startSec": 40.584,
+     "endSec": 40.724
     },
     {
      "text": "small",
-     "startSec": 38.719,
-     "endSec": 39.079
+     "startSec": 40.724,
+     "endSec": 41.004
     },
     {
-     "text": "one.",
-     "startSec": 39.079,
-     "endSec": 39.419
+     "text": "one",
+     "startSec": 41.004,
+     "endSec": 41.264
+    },
+    {
+     "text": "for",
+     "startSec": 41.264,
+     "endSec": 41.424
+    },
+    {
+     "text": "free.",
+     "startSec": 41.424,
+     "endSec": 41.744
     }
    ],
    "linking": [
     {
-     "span": "but you can use",
+     "span": "you can use",
      "type": "weak-form",
-     "ipa": "/bət‿ju‿kən‿juz/",
-     "noteJa": "but は /bʌt/ ではなく /bət/、can は /kæn/ ではなく /kən/ に弱り、「バット ユー キャン ユーズ」ではなく「バッチュカンユーズ」のように聞こえます。"
+     "ipa": "/ju‿kən‿juz/",
+     "noteJa": "can は /kæn/ ではなく /kən/ に弱り、「ユー キャン ユーズ」ではなく「ユーカンユーズ」のように聞こえます。"
     }
    ]
   },
   {
    "index": 9,
    "speaker": "female",
-   "startSec": 40.696,
-   "endSec": 43.907,
+   "startSec": 43.085,
+   "endSec": 46.296,
    "text": "A small one is fine. Thank you for your help.",
    "translationJa": "小さいので大丈夫です。ありがとうございます。",
    "chunks": [
     {
      "text": "A small one is fine.",
-     "startSec": 40.696,
-     "endSec": 41.856
+     "startSec": 43.085,
+     "endSec": 44.245
     },
     {
      "text": "Thank you for your help.",
-     "startSec": 42.456,
-     "endSec": 43.356
+     "startSec": 44.845,
+     "endSec": 45.745
     }
    ],
    "words": [
     {
      "text": "A",
-     "startSec": 40.696,
-     "endSec": 40.796
+     "startSec": 43.085,
+     "endSec": 43.185
     },
     {
      "text": "small",
-     "startSec": 40.796,
-     "endSec": 41.056
+     "startSec": 43.185,
+     "endSec": 43.445
     },
     {
      "text": "one",
-     "startSec": 41.056,
-     "endSec": 41.356
+     "startSec": 43.445,
+     "endSec": 43.745
     },
     {
      "text": "is",
-     "startSec": 41.356,
-     "endSec": 41.536
+     "startSec": 43.745,
+     "endSec": 43.925
     },
     {
      "text": "fine.",
-     "startSec": 41.536,
-     "endSec": 41.856
+     "startSec": 43.925,
+     "endSec": 44.245
     },
     {
      "text": "Thank",
-     "startSec": 42.456,
-     "endSec": 42.596
+     "startSec": 44.845,
+     "endSec": 44.985
     },
     {
      "text": "you",
-     "startSec": 42.596,
-     "endSec": 42.796
+     "startSec": 44.985,
+     "endSec": 45.185
     },
     {
      "text": "for",
-     "startSec": 42.796,
-     "endSec": 42.936
+     "startSec": 45.185,
+     "endSec": 45.325
     },
     {
      "text": "your",
-     "startSec": 42.936,
-     "endSec": 43.076
+     "startSec": 45.325,
+     "endSec": 45.465
     },
     {
      "text": "help.",
-     "startSec": 43.076,
-     "endSec": 43.356
+     "startSec": 45.465,
+     "endSec": 45.745
     }
    ],
    "linking": [

@@ -12,19 +12,19 @@
     {
       "index": 1,
       "speaker": "narrator",
-      "text": "Last Saturday, I hosted my first potluck dinner, and I was nervous for a week.",
+      "text": "Last Saturday, I hosted my first potluck dinner, and I had been nervous for a week.",
       "chunks": [
         "Last Saturday,",
         "I hosted my first potluck dinner,",
-        "and I was nervous for a week."
+        "and I had been nervous for a week."
       ],
-      "translationJa": "先週の土曜日、初めて持ち寄りディナーを開きました。1 週間ずっと緊張していました。",
+      "translationJa": "先週の土曜日、初めて持ち寄りディナーを開きました。それまで 1 週間ずっと緊張していました。",
       "linking": [
         {
-          "span": "dinner, and I was",
+          "span": "and I had been",
           "type": "weak-form",
-          "ipa": "/ˈdɪnər‿ən‿aɪ‿wəz/",
-          "noteJa": "and は /ænd/ ではなく /ən/、was は /wʌz/ ではなく /wəz/ に弱り、「ディナー アンド アイ ワズ」ではなく「ディナーナナイワズ」のように聞こえます。"
+          "ipa": "/ən‿aɪ‿əd‿bɪn/",
+          "noteJa": "and は /ænd/ ではなく /ən/、had は /hæd/ ではなく /əd/ に弱り、「アンド アイ ハッド ビーン」ではなく「アナイドビーン」のように聞こえます。"
         },
         {
           "span": "nervous for a week.",
@@ -91,7 +91,7 @@
           "span": "Most of them said",
           "type": "weak-form",
           "ipa": "/moʊst‿əv‿ðəm‿sɛd/",
-          "noteJa": "of は /ɑːv/ ではなく /əv/ に弱り、「モースト オブ ザム」ではなく「モースタヴザム」たのように聞こえます。"
+          "noteJa": "of は /ɑːv/ ではなく /əv/ に弱り、「モースト オブ ザム」ではなく「モースタヴザム」のように聞こえます。"
         },
         {
           "span": "which was a relief.",
@@ -104,19 +104,19 @@
     {
       "index": 5,
       "speaker": "narrator",
-      "text": "On the day, I cleaned the flat and made a big pot of soup.",
+      "text": "That day, I cleaned the apartment and made a big pot of soup.",
       "chunks": [
-        "On the day,",
-        "I cleaned the flat",
+        "That day,",
+        "I cleaned the apartment",
         "and made a big pot of soup."
       ],
-      "translationJa": "当日は部屋を掃除して、大きな鍋にスープを作りました。",
+      "translationJa": "当日はアパートを掃除して、大きな鍋にスープを作りました。",
       "linking": [
         {
-          "span": "cleaned the flat and made",
+          "span": "cleaned the apartment and made",
           "type": "weak-form",
-          "ipa": "/kliːnd‿ðə‿flæt‿ən‿meɪd/",
-          "noteJa": "the は /ðiː/ ではなく /ðə/、and は /ən/ に弱り、「クリンド ザ フラット アンド メイド」ではなく「クリンダフラッタンメイド」のように聞こえます。"
+          "ipa": "/kliːnd‿ðə‿əˈpɑrtmənt‿ən‿meɪd/",
+          "noteJa": "the は /ðə/、and は /ən/ に弱り、「クリーンド ザ アパートメント アンド メイド」ではなく「クリーンダザアパートメントンメイド」のように聞こえます。"
         },
         {
           "span": "a big pot of soup.",
@@ -135,7 +135,7 @@
         "and her brother brought bread",
         "that he had baked himself."
       ],
-      "translationJa": "友人のアナはサラダを持ってきて、その兄は自分で焼いたパンを持ってきてくれました。",
+      "translationJa": "友人のアナはサラダを持ってきて、彼女の兄は自分で焼いたパンを持ってきてくれました。",
       "linking": [
         {
           "span": "brought a salad, and her",
@@ -197,7 +197,7 @@
           "span": "but he called to",
           "type": "weak-form",
           "ipa": "/bət‿hi‿kɔld‿tə/",
-          "noteJa": "but は /bʌt/ ではなく /bət/、to は /tə/ に弱り、「バット ヒー コールド トゥ」ではなく「バヒーコールダタ」のように聞こえます。"
+          "noteJa": "but は /bʌt/ ではなく /bət/、to は /tə/ に弱り、「バット ヒー コールド トゥー」ではなく「バッヒーコールタ」のように聞こえます。"
         }
       ]
     },
@@ -246,25 +246,19 @@
     {
       "index": 11,
       "speaker": "narrator",
-      "text": "By the end of the evening, the flat was full of laughter, and I had almost forgotten to be nervous.",
+      "text": "By the end of the evening, the apartment was full of laughter, and I had almost forgotten to be nervous.",
       "chunks": [
         "By the end of the evening,",
-        "the flat was full of laughter,",
+        "the apartment was full of laughter,",
         "and I had almost forgotten to be nervous."
       ],
-      "translationJa": "夜の終わりには部屋は笑い声でいっぱいで、緊張していたことほとんど忘れていました。",
+      "translationJa": "夜の終わりにはアパートは笑い声でいっぱいで、緊張していたことをほとんど忘れていました。",
       "linking": [
         {
-          "span": "By the end of the evening,",
+          "span": "was full of laughter,",
           "type": "weak-form",
-          "ipa": "/baɪ‿ðə‿ɛnd‿əv‿ðə‿ˈiːvnɪŋ/",
-          "noteJa": "the は /ðə/、of は /əv/ に弱り、「バイ ジ エンド オブ ジ イブニング」ではなく「バイザエンダヴザイブニング」のように聞こえます。"
-        },
-        {
-          "span": "was full of laughter, and I",
-          "type": "weak-form",
-          "ipa": "/wəz‿fʊl‿əv‿ˈlæftər‿ən‿aɪ/",
-          "noteJa": "was は /wəz/、of は /əv/、and は /ən/ に弱り、「ワズ フル オブ ラフター アンド アイ」ではなく「ワズフーラヴラフターナナイ」のように聞こえます。"
+          "ipa": "/wəz‿fʊl‿əv‿ˈlæftər/",
+          "noteJa": "was は /wʌz/ ではなく /wəz/、of は /ɑːv/ ではなく /əv/ に弱り、「ワズ フル オブ ラフター」ではなく「ワズフーラフター」のように聞こえます。"
         }
       ]
     },
@@ -280,10 +274,10 @@
       "translationJa": "主催者が全部しなくていいこと、そして仕事を分かち合うことこそが目的だと学びました。",
       "linking": [
         {
-          "span": "learned that a host",
+          "span": "that a host",
           "type": "weak-form",
-          "ipa": "/ˈlɜrnd‿ðət‿ə‿hoʊst/",
-          "noteJa": "that は /ðæt/ ではなく /ðət/、a は /ə/ に弱り、「ラーニド ザット ア ホスト」ではなく「ラーニッダトゥホスト」のように聞こえます。"
+          "ipa": "/ðət‿ə‿hoʊst/",
+          "noteJa": "that は /ðæt/ ではなく /ðət/、a は /eɪ/ ではなく /ə/ に弱り、that a がつながって「ザット ア ホスト」ではなく「ザラホスト」のように聞こえます。"
         },
         {
           "span": "and that sharing the",

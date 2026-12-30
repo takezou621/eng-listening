@@ -67,7 +67,7 @@
           "span": "are at the back,",
           "type": "weak-form",
           "ipa": "/ər‿ət‿ðə‿bæk/",
-          "noteJa": "are は /ɑːr/ ではなく /ər/、at は /æt/ ではなく /ət/、the は /ðiː/ ではなく /ðə/ に弱り、「アー アット ザ バック」ではなく「アラダバック」のように聞こえます。"
+          "noteJa": "are は /ɑːr/ ではなく /ər/、at は /æt/ ではなく /ət/ に弱り、the も /ðə/ に弱ります。at の /t/ は the の前でほとんど聞こえず、「アー アット ザ バック」ではなく「アラッザバック」のように聞こえます。"
         },
         {
           "span": "and batteries are to",
@@ -89,10 +89,10 @@
       "translationJa": "わかりました。インスタントラーメンとコーヒーも欲しいです。",
       "linking": [
         {
-          "span": "like some instant noodles",
+          "span": "like some",
           "type": "weak-form",
-          "ipa": "/laɪk‿səm‿ˈɪnstənt‿ˈnuːdəlz/",
-          "noteJa": "some は /sʌm/ ではなく /səm/ に弱り、「ライク サム インスタント ヌードルズ」ではなく「ライクサムインスタントヌードルズ」のように聞こえます。"
+          "ipa": "/laɪk‿səm/",
+          "noteJa": "some は /sʌm/ ではなく /səm/ に弱り、「ライク サム」ではなく「ライクサム」のように聞こえます。"
         },
         {
           "span": "and a cup of coffee.",
@@ -114,40 +114,41 @@
       "translationJa": "コーヒーはあそこにあって、その隣が電子レンジです。",
       "linking": [
         {
-          "span": "there, and the",
+          "span": "and the microwave",
           "type": "weak-form",
-          "ipa": "/ðər‿ən‿ðə/",
-          "noteJa": "there は /ðɛr/ ではなく /ðər/、and は /ən/、the は /ðə/ に弱り、「ゼア アンド ザ」ではなく「ゼランザ」のように聞こえます。"
+          "ipa": "/ən‿ðə‿ˈmaɪkrəweɪv/",
+          "noteJa": "and は /ænd/ ではなく /ən/、the は /ðə/ に弱り、「アンド ザ マイクロウェイヴ」ではなく「アンザマイクロウェイヴ」のように聞こえます。"
         }
       ]
     },
     {
       "index": 6,
       "speaker": "female",
-      "text": "How much are the noodles?",
+      "text": "Thanks, I'll take those. And how much are the noodles?",
       "chunks": [
-        "How much are the noodles?"
+        "Thanks, I'll take those.",
+        "And how much are the noodles?"
       ],
-      "translationJa": "ラーメンはいくらですか。",
+      "translationJa": "ありがとう、それをください。ラーメンはいくらですか。",
       "linking": [
         {
-          "span": "are the noodles?",
+          "span": "much are the noodles?",
           "type": "weak-form",
-          "ipa": "/ər‿ðə‿ˈnuːdəlz/",
-          "noteJa": "are は /ɑːr/ ではなく /ər/、the は /ðə/ に弱り、「アー ザ ヌードルズ」ではなく「アザヌードルズ」のように聞こえます。"
+          "ipa": "/mʌtʃ‿ər‿ðə‿ˈnuːdəlz/",
+          "noteJa": "are は /ɑːr/ ではなく /ər/、the は /ðə/ に弱り、「マッチ アー ザ ヌードルズ」ではなく「マッチャザヌードルズ」のように聞こえます。"
         }
       ]
     },
     {
       "index": 7,
       "speaker": "male",
-      "text": "They're 180 yen, and the coffee is 120 yen. So that comes to 300 yen in total, please.",
+      "text": "They're 180 yen, and the coffee is 120 yen. So those come to 300 yen in total, please.",
       "chunks": [
         "They're 180 yen,",
         "and the coffee is 120 yen.",
-        "So that comes to 300 yen in total, please."
+        "So those come to 300 yen in total, please."
       ],
-      "translationJa": "ラーメンは 180 円、コーヒーは 120 円です。ですので合計は 300 円になります。",
+      "translationJa": "ラーメンは 180 円、コーヒーは 120 円です。ですのでこの 2 点で合計 300 円になります。",
       "linking": [
         {
           "span": "and the coffee",
@@ -156,10 +157,10 @@
           "noteJa": "and は /ən/、the は /ðə/ に弱り、「アンド ザ コーヒー」ではなく「アンザコーヒー」のように聞こえます。"
         },
         {
-          "span": "comes to 300 yen",
+          "span": "come to 300 yen",
           "type": "weak-form",
-          "ipa": "/kʌmz‿tə‿ˈθriːˈhʌndrəd‿jɛn/",
-          "noteJa": "to は /tuː/ ではなく /tə/ に弱り、「カムズ トゥー スリーハンドレッド イェン」ではなく「カムズタスリーハンドレッドイェン」のように聞こえます。"
+          "ipa": "/kʌm‿tə‿ˈθriː ˈhʌndrəd‿jɛn/",
+          "noteJa": "to は /tuː/ ではなく /tə/ に弱り、「カム トゥー スリーハンドレッド イェン」ではなく「カムタスリーハンドレッドイェン」のように聞こえます。"
         }
       ]
     },
@@ -190,19 +191,19 @@
     {
       "index": 9,
       "speaker": "male",
-      "text": "Of course. A bag is five yen, but you can use a free small one.",
+      "text": "Of course. A bag is five yen, but you can use a small one for free.",
       "chunks": [
         "Of course.",
         "A bag is five yen,",
-        "but you can use a free small one."
+        "but you can use a small one for free."
       ],
-      "translationJa": "もちろんです。袋は 5 円ですが、無料の小さい袋もあります。",
+      "translationJa": "もちろんです。袋は 5 円ですが、小さい袋は無料で使えます。",
       "linking": [
         {
-          "span": "but you can use",
+          "span": "you can use",
           "type": "weak-form",
-          "ipa": "/bət‿ju‿kən‿juz/",
-          "noteJa": "but は /bʌt/ ではなく /bət/、can は /kæn/ ではなく /kən/ に弱り、「バット ユー キャン ユーズ」ではなく「バッチュカンユーズ」のように聞こえます。"
+          "ipa": "/ju‿kən‿juz/",
+          "noteJa": "can は /kæn/ ではなく /kən/ に弱り、「ユー キャン ユーズ」ではなく「ユーカンユーズ」のように聞こえます。"
         }
       ]
     },
