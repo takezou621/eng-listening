@@ -1,0 +1,1418 @@
+{
+ "id": "my-first-potluck-dinner",
+ "title": "My First Potluck Dinner",
+ "titleJa": "初めて持ち寄りディナーを開いた",
+ "type": "monologue",
+ "level": "intermediate",
+ "category": "potluck",
+ "audio": "audio.m4a",
+ "durationSec": 63.566,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-30T02:13:05Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 5.212,
+   "text": "Last Saturday, I hosted my first potluck dinner, and I was nervous for a week.",
+   "translationJa": "先週の土曜日、初めて持ち寄りディナーを開きました。1 週間ずっと緊張していました。",
+   "chunks": [
+    {
+     "text": "Last Saturday,",
+     "startSec": 0.0,
+     "endSec": 0.7
+    },
+    {
+     "text": "I hosted my first potluck dinner,",
+     "startSec": 1.04,
+     "endSec": 2.68
+    },
+    {
+     "text": "and I was nervous for a week.",
+     "startSec": 3.06,
+     "endSec": 4.34
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.2
+    },
+    {
+     "text": "Saturday,",
+     "startSec": 0.2,
+     "endSec": 0.7
+    },
+    {
+     "text": "I",
+     "startSec": 1.04,
+     "endSec": 1.12
+    },
+    {
+     "text": "hosted",
+     "startSec": 1.12,
+     "endSec": 1.38
+    },
+    {
+     "text": "my",
+     "startSec": 1.38,
+     "endSec": 1.64
+    },
+    {
+     "text": "first",
+     "startSec": 1.64,
+     "endSec": 1.94
+    },
+    {
+     "text": "potluck",
+     "startSec": 1.94,
+     "endSec": 2.42
+    },
+    {
+     "text": "dinner,",
+     "startSec": 2.42,
+     "endSec": 2.68
+    },
+    {
+     "text": "and",
+     "startSec": 3.06,
+     "endSec": 3.16
+    },
+    {
+     "text": "I",
+     "startSec": 3.16,
+     "endSec": 3.28
+    },
+    {
+     "text": "was",
+     "startSec": 3.28,
+     "endSec": 3.42
+    },
+    {
+     "text": "nervous",
+     "startSec": 3.42,
+     "endSec": 3.7
+    },
+    {
+     "text": "for",
+     "startSec": 3.7,
+     "endSec": 4.06
+    },
+    {
+     "text": "a",
+     "startSec": 4.06,
+     "endSec": 4.16
+    },
+    {
+     "text": "week.",
+     "startSec": 4.16,
+     "endSec": 4.34
+    }
+   ],
+   "linking": [
+    {
+     "span": "dinner, and I was",
+     "type": "weak-form",
+     "ipa": "/ˈdɪnər‿ən‿aɪ‿wəz/",
+     "noteJa": "and は /ænd/ ではなく /ən/、was は /wʌz/ ではなく /wəz/ に弱り、「ディナー アンド アイ ワズ」ではなく「ディナーナナイワズ」のように聞こえます。"
+    },
+    {
+     "span": "nervous for a week.",
+     "type": "weak-form",
+     "ipa": "/ˈnɜrvəs‿fər‿ə‿wiːk/",
+     "noteJa": "for は /fɔːr/ ではなく /fər/、a は /eɪ/ ではなく /ə/ に弱り、「ナーバス フォー ア ウィーク」ではなく「ナーバスファラウィーク」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 5.712,
+   "endSec": 11.792,
+   "text": "A potluck is a meal where every guest brings a dish, so the host does not need to cook everything.",
+   "translationJa": "ポットラックとは、それぞれの客が料理を 1 品持ち寄る食事会のことで、主催者は全部を料理する必要がありません。",
+   "chunks": [
+    {
+     "text": "A potluck is a meal",
+     "startSec": 5.712,
+     "endSec": 6.752
+    },
+    {
+     "text": "where every guest brings a dish,",
+     "startSec": 6.752,
+     "endSec": 8.492
+    },
+    {
+     "text": "so the host does not need to cook everything.",
+     "startSec": 8.832,
+     "endSec": 10.852
+    }
+   ],
+   "words": [
+    {
+     "text": "A",
+     "startSec": 5.712,
+     "endSec": 5.772
+    },
+    {
+     "text": "potluck",
+     "startSec": 5.772,
+     "endSec": 6.232
+    },
+    {
+     "text": "is",
+     "startSec": 6.232,
+     "endSec": 6.472
+    },
+    {
+     "text": "a",
+     "startSec": 6.472,
+     "endSec": 6.552
+    },
+    {
+     "text": "meal",
+     "startSec": 6.552,
+     "endSec": 6.752
+    },
+    {
+     "text": "where",
+     "startSec": 6.752,
+     "endSec": 7.072
+    },
+    {
+     "text": "every",
+     "startSec": 7.072,
+     "endSec": 7.332
+    },
+    {
+     "text": "guest",
+     "startSec": 7.332,
+     "endSec": 7.612
+    },
+    {
+     "text": "brings",
+     "startSec": 7.612,
+     "endSec": 7.952
+    },
+    {
+     "text": "a",
+     "startSec": 7.952,
+     "endSec": 8.152
+    },
+    {
+     "text": "dish,",
+     "startSec": 8.152,
+     "endSec": 8.492
+    },
+    {
+     "text": "so",
+     "startSec": 8.832,
+     "endSec": 8.952
+    },
+    {
+     "text": "the",
+     "startSec": 8.952,
+     "endSec": 9.072
+    },
+    {
+     "text": "host",
+     "startSec": 9.072,
+     "endSec": 9.292
+    },
+    {
+     "text": "does",
+     "startSec": 9.292,
+     "endSec": 9.612
+    },
+    {
+     "text": "not",
+     "startSec": 9.612,
+     "endSec": 9.832
+    },
+    {
+     "text": "need",
+     "startSec": 9.832,
+     "endSec": 10.092
+    },
+    {
+     "text": "to",
+     "startSec": 10.092,
+     "endSec": 10.272
+    },
+    {
+     "text": "cook",
+     "startSec": 10.272,
+     "endSec": 10.432
+    },
+    {
+     "text": "everything.",
+     "startSec": 10.432,
+     "endSec": 10.852
+    }
+   ],
+   "linking": [
+    {
+     "span": "is a meal where",
+     "type": "weak-form",
+     "ipa": "/ɪz‿ə‿miːl‿wɛr/",
+     "noteJa": "a は /eɪ/ ではなく /ə/ に弱り、「イズ ア ミール」ではなく「イザミール」のように聞こえます。"
+    },
+    {
+     "span": "guest brings a dish,",
+     "type": "weak-form",
+     "ipa": "/ɡɛst‿brɪŋz‿ə‿dɪʃ/",
+     "noteJa": "a は /ə/ に弱り、「ゲスト ブリングズ ア ディッシュ」ではなく「ゲストブリングザディッシュ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 12.292,
+   "endSec": 16.491,
+   "text": "I asked six friends, and I told them to bring something small.",
+   "translationJa": "友人 6 人に声をかけ、何か小さなものを持ってくるように伝えました。",
+   "chunks": [
+    {
+     "text": "I asked six friends,",
+     "startSec": 12.292,
+     "endSec": 13.532
+    },
+    {
+     "text": "and I told them to bring something small.",
+     "startSec": 13.812,
+     "endSec": 15.612
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 12.292,
+     "endSec": 12.372
+    },
+    {
+     "text": "asked",
+     "startSec": 12.372,
+     "endSec": 12.672
+    },
+    {
+     "text": "six",
+     "startSec": 12.672,
+     "endSec": 12.972
+    },
+    {
+     "text": "friends,",
+     "startSec": 12.972,
+     "endSec": 13.532
+    },
+    {
+     "text": "and",
+     "startSec": 13.812,
+     "endSec": 13.932
+    },
+    {
+     "text": "I",
+     "startSec": 13.932,
+     "endSec": 14.032
+    },
+    {
+     "text": "told",
+     "startSec": 14.032,
+     "endSec": 14.252
+    },
+    {
+     "text": "them",
+     "startSec": 14.252,
+     "endSec": 14.472
+    },
+    {
+     "text": "to",
+     "startSec": 14.472,
+     "endSec": 14.612
+    },
+    {
+     "text": "bring",
+     "startSec": 14.612,
+     "endSec": 14.772
+    },
+    {
+     "text": "something",
+     "startSec": 14.772,
+     "endSec": 15.112
+    },
+    {
+     "text": "small.",
+     "startSec": 15.112,
+     "endSec": 15.612
+    }
+   ],
+   "linking": [
+    {
+     "span": "and I told them to",
+     "type": "weak-form",
+     "ipa": "/ən‿aɪ‿toʊld‿əm‿tə/",
+     "noteJa": "and は /ən/、them は /ðɛm/ ではなく /əm/、to は /tuː/ ではなく /tə/ に弱り、「アンド アイ トールド ザム トゥ」ではなく「アナイトールダムタ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 16.991,
+   "endSec": 20.758,
+   "text": "Most of them said yes at once, which was a relief.",
+   "translationJa": "ほとんどがすぐに賛成してくれたので、ほっとしました。",
+   "chunks": [
+    {
+     "text": "Most of them said yes at once,",
+     "startSec": 16.991,
+     "endSec": 18.631
+    },
+    {
+     "text": "which was a relief.",
+     "startSec": 18.991,
+     "endSec": 19.731
+    }
+   ],
+   "words": [
+    {
+     "text": "Most",
+     "startSec": 16.991,
+     "endSec": 17.231
+    },
+    {
+     "text": "of",
+     "startSec": 17.231,
+     "endSec": 17.391
+    },
+    {
+     "text": "them",
+     "startSec": 17.391,
+     "endSec": 17.531
+    },
+    {
+     "text": "said",
+     "startSec": 17.531,
+     "endSec": 17.851
+    },
+    {
+     "text": "yes",
+     "startSec": 17.851,
+     "endSec": 18.131
+    },
+    {
+     "text": "at",
+     "startSec": 18.131,
+     "endSec": 18.351
+    },
+    {
+     "text": "once,",
+     "startSec": 18.351,
+     "endSec": 18.631
+    },
+    {
+     "text": "which",
+     "startSec": 18.991,
+     "endSec": 19.131
+    },
+    {
+     "text": "was",
+     "startSec": 19.131,
+     "endSec": 19.331
+    },
+    {
+     "text": "a",
+     "startSec": 19.331,
+     "endSec": 19.451
+    },
+    {
+     "text": "relief.",
+     "startSec": 19.451,
+     "endSec": 19.731
+    }
+   ],
+   "linking": [
+    {
+     "span": "Most of them said",
+     "type": "weak-form",
+     "ipa": "/moʊst‿əv‿ðəm‿sɛd/",
+     "noteJa": "of は /ɑːv/ ではなく /əv/ に弱り、「モースト オブ ザム」ではなく「モースタヴザム」たのように聞こえます。"
+    },
+    {
+     "span": "which was a relief.",
+     "type": "weak-form",
+     "ipa": "/wɪtʃ‿wəz‿ə‿rɪˈlif/",
+     "noteJa": "was は /wʌz/ ではなく /wəz/、a は /ə/ に弱り、「ウィッチ ワズ ア リリーフ」ではなく「ウィッチワザリリーフ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 21.258,
+   "endSec": 25.212,
+   "text": "On the day, I cleaned the flat and made a big pot of soup.",
+   "translationJa": "当日は部屋を掃除して、大きな鍋にスープを作りました。",
+   "chunks": [
+    {
+     "text": "On the day,",
+     "startSec": 21.258,
+     "endSec": 21.738
+    },
+    {
+     "text": "I cleaned the flat",
+     "startSec": 22.018,
+     "endSec": 22.858
+    },
+    {
+     "text": "and made a big pot of soup.",
+     "startSec": 22.858,
+     "endSec": 24.318
+    }
+   ],
+   "words": [
+    {
+     "text": "On",
+     "startSec": 21.258,
+     "endSec": 21.398
+    },
+    {
+     "text": "the",
+     "startSec": 21.398,
+     "endSec": 21.498
+    },
+    {
+     "text": "day,",
+     "startSec": 21.498,
+     "endSec": 21.738
+    },
+    {
+     "text": "I",
+     "startSec": 22.018,
+     "endSec": 22.118
+    },
+    {
+     "text": "cleaned",
+     "startSec": 22.118,
+     "endSec": 22.378
+    },
+    {
+     "text": "the",
+     "startSec": 22.378,
+     "endSec": 22.598
+    },
+    {
+     "text": "flat",
+     "startSec": 22.598,
+     "endSec": 22.858
+    },
+    {
+     "text": "and",
+     "startSec": 22.858,
+     "endSec": 23.118
+    },
+    {
+     "text": "made",
+     "startSec": 23.118,
+     "endSec": 23.278
+    },
+    {
+     "text": "a",
+     "startSec": 23.278,
+     "endSec": 23.438
+    },
+    {
+     "text": "big",
+     "startSec": 23.438,
+     "endSec": 23.638
+    },
+    {
+     "text": "pot",
+     "startSec": 23.638,
+     "endSec": 23.918
+    },
+    {
+     "text": "of",
+     "startSec": 23.918,
+     "endSec": 24.078
+    },
+    {
+     "text": "soup.",
+     "startSec": 24.078,
+     "endSec": 24.318
+    }
+   ],
+   "linking": [
+    {
+     "span": "cleaned the flat and made",
+     "type": "weak-form",
+     "ipa": "/kliːnd‿ðə‿flæt‿ən‿meɪd/",
+     "noteJa": "the は /ðiː/ ではなく /ðə/、and は /ən/ に弱り、「クリンド ザ フラット アンド メイド」ではなく「クリンダフラッタンメイド」のように聞こえます。"
+    },
+    {
+     "span": "a big pot of soup.",
+     "type": "weak-form",
+     "ipa": "/ə‿bɪɡ‿pɑt‿əv‿sup/",
+     "noteJa": "a は /ə/、of は /əv/ に弱り、「ア ビッグ ポット オブ スープ」ではなく「アビッグパッタヴスープ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 25.712,
+   "endSec": 30.986,
+   "text": "My friend Ana brought a salad, and her brother brought bread that he had baked himself.",
+   "translationJa": "友人のアナはサラダを持ってきて、その兄は自分で焼いたパンを持ってきてくれました。",
+   "chunks": [
+    {
+     "text": "My friend Ana brought a salad,",
+     "startSec": 25.712,
+     "endSec": 27.312
+    },
+    {
+     "text": "and her brother brought bread",
+     "startSec": 27.632,
+     "endSec": 28.732
+    },
+    {
+     "text": "that he had baked himself.",
+     "startSec": 28.732,
+     "endSec": 29.832
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 25.712,
+     "endSec": 25.832
+    },
+    {
+     "text": "friend",
+     "startSec": 25.832,
+     "endSec": 26.132
+    },
+    {
+     "text": "Ana",
+     "startSec": 26.132,
+     "endSec": 26.412
+    },
+    {
+     "text": "brought",
+     "startSec": 26.412,
+     "endSec": 26.772
+    },
+    {
+     "text": "a",
+     "startSec": 26.772,
+     "endSec": 26.952
+    },
+    {
+     "text": "salad,",
+     "startSec": 26.952,
+     "endSec": 27.312
+    },
+    {
+     "text": "and",
+     "startSec": 27.632,
+     "endSec": 27.732
+    },
+    {
+     "text": "her",
+     "startSec": 27.732,
+     "endSec": 27.852
+    },
+    {
+     "text": "brother",
+     "startSec": 27.852,
+     "endSec": 28.152
+    },
+    {
+     "text": "brought",
+     "startSec": 28.152,
+     "endSec": 28.452
+    },
+    {
+     "text": "bread",
+     "startSec": 28.452,
+     "endSec": 28.732
+    },
+    {
+     "text": "that",
+     "startSec": 28.732,
+     "endSec": 29.032
+    },
+    {
+     "text": "he",
+     "startSec": 29.032,
+     "endSec": 29.172
+    },
+    {
+     "text": "had",
+     "startSec": 29.172,
+     "endSec": 29.312
+    },
+    {
+     "text": "baked",
+     "startSec": 29.312,
+     "endSec": 29.512
+    },
+    {
+     "text": "himself.",
+     "startSec": 29.512,
+     "endSec": 29.832
+    }
+   ],
+   "linking": [
+    {
+     "span": "brought a salad, and her",
+     "type": "weak-form",
+     "ipa": "/ˈbrɔt‿ə‿ˈsæləd‿ən‿ər/",
+     "noteJa": "a は /ə/、and は /ən/、her は /hɜr/ ではなく /ər/ に弱り、「ブロート ア サラダ アンド ハー」ではなく「ブロータサラダナナ」のように聞こえます。"
+    },
+    {
+     "span": "bread that he had",
+     "type": "weak-form",
+     "ipa": "/brɛd‿ðət‿hi‿əd/",
+     "noteJa": "that は /ðæt/ ではなく /ðət/、had は /hæd/ ではなく /əd/ に弱り、「ブレッド ザット ヒー ハッド」ではなく「ブレッダヒーアド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 31.486,
+   "endSec": 36.286,
+   "text": "The bread was still warm, and we ate half of it before the other guests arrived.",
+   "translationJa": "パンはまだ温かく、ほかの客が到着する前に半分食べてしまいました。",
+   "chunks": [
+    {
+     "text": "The bread was still warm,",
+     "startSec": 31.486,
+     "endSec": 32.746
+    },
+    {
+     "text": "and we ate half of it",
+     "startSec": 33.006,
+     "endSec": 33.966
+    },
+    {
+     "text": "before the other guests arrived.",
+     "startSec": 33.966,
+     "endSec": 35.386
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 31.486,
+     "endSec": 31.566
+    },
+    {
+     "text": "bread",
+     "startSec": 31.566,
+     "endSec": 31.806
+    },
+    {
+     "text": "was",
+     "startSec": 31.806,
+     "endSec": 32.026
+    },
+    {
+     "text": "still",
+     "startSec": 32.026,
+     "endSec": 32.306
+    },
+    {
+     "text": "warm,",
+     "startSec": 32.306,
+     "endSec": 32.746
+    },
+    {
+     "text": "and",
+     "startSec": 33.006,
+     "endSec": 33.106
+    },
+    {
+     "text": "we",
+     "startSec": 33.106,
+     "endSec": 33.246
+    },
+    {
+     "text": "ate",
+     "startSec": 33.246,
+     "endSec": 33.426
+    },
+    {
+     "text": "half",
+     "startSec": 33.426,
+     "endSec": 33.726
+    },
+    {
+     "text": "of",
+     "startSec": 33.726,
+     "endSec": 33.866
+    },
+    {
+     "text": "it",
+     "startSec": 33.866,
+     "endSec": 33.966
+    },
+    {
+     "text": "before",
+     "startSec": 33.966,
+     "endSec": 34.266
+    },
+    {
+     "text": "the",
+     "startSec": 34.266,
+     "endSec": 34.506
+    },
+    {
+     "text": "other",
+     "startSec": 34.506,
+     "endSec": 34.666
+    },
+    {
+     "text": "guests",
+     "startSec": 34.666,
+     "endSec": 34.906
+    },
+    {
+     "text": "arrived.",
+     "startSec": 34.906,
+     "endSec": 35.386
+    }
+   ],
+   "linking": [
+    {
+     "span": "was still warm, and we",
+     "type": "weak-form",
+     "ipa": "/wəz‿stɪl‿wɔrm‿ən‿wi/",
+     "noteJa": "was は /wʌz/ ではなく /wəz/、and は /ən/ に弱り、「ワズ スティル ワーム アンド ウィー」ではなく「ワズスティルワームアンウィ」のように聞こえます。"
+    },
+    {
+     "span": "half of it before",
+     "type": "weak-form",
+     "ipa": "/hæf‿əv‿ɪt‿bɪˈfɔr/",
+     "noteJa": "of は /ɑːv/ ではなく /əv/ に弱り、「ハーフ オブ イット」ではなく「ハーファヴィット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 36.786,
+   "endSec": 41.747,
+   "text": "One guest was late because he had missed his bus, but he called to let us know.",
+   "translationJa": "客が 1 人、バスに乗り遅れて遅れてきましたが、連絡をくれました。",
+   "chunks": [
+    {
+     "text": "One guest was late",
+     "startSec": 36.786,
+     "endSec": 37.806
+    },
+    {
+     "text": "because he had missed his bus,",
+     "startSec": 37.806,
+     "endSec": 39.326
+    },
+    {
+     "text": "but he called to let us know.",
+     "startSec": 39.686,
+     "endSec": 40.926
+    }
+   ],
+   "words": [
+    {
+     "text": "One",
+     "startSec": 36.786,
+     "endSec": 36.986
+    },
+    {
+     "text": "guest",
+     "startSec": 36.986,
+     "endSec": 37.226
+    },
+    {
+     "text": "was",
+     "startSec": 37.226,
+     "endSec": 37.506
+    },
+    {
+     "text": "late",
+     "startSec": 37.506,
+     "endSec": 37.806
+    },
+    {
+     "text": "because",
+     "startSec": 37.806,
+     "endSec": 38.186
+    },
+    {
+     "text": "he",
+     "startSec": 38.186,
+     "endSec": 38.406
+    },
+    {
+     "text": "had",
+     "startSec": 38.406,
+     "endSec": 38.566
+    },
+    {
+     "text": "missed",
+     "startSec": 38.566,
+     "endSec": 38.766
+    },
+    {
+     "text": "his",
+     "startSec": 38.766,
+     "endSec": 39.026
+    },
+    {
+     "text": "bus,",
+     "startSec": 39.026,
+     "endSec": 39.326
+    },
+    {
+     "text": "but",
+     "startSec": 39.686,
+     "endSec": 39.786
+    },
+    {
+     "text": "he",
+     "startSec": 39.786,
+     "endSec": 39.886
+    },
+    {
+     "text": "called",
+     "startSec": 39.886,
+     "endSec": 40.106
+    },
+    {
+     "text": "to",
+     "startSec": 40.106,
+     "endSec": 40.366
+    },
+    {
+     "text": "let",
+     "startSec": 40.366,
+     "endSec": 40.506
+    },
+    {
+     "text": "us",
+     "startSec": 40.506,
+     "endSec": 40.606
+    },
+    {
+     "text": "know.",
+     "startSec": 40.606,
+     "endSec": 40.926
+    }
+   ],
+   "linking": [
+    {
+     "span": "he had missed his bus,",
+     "type": "weak-form",
+     "ipa": "/hi‿əd‿mɪst‿ɪz‿bʌs/",
+     "noteJa": "had は /hæd/ ではなく /əd/ に弱り、「ヒー ハッド ミスト ヒズ バス」ではなく「ヒーアドミストィズバス」のように聞こえます。"
+    },
+    {
+     "span": "but he called to",
+     "type": "weak-form",
+     "ipa": "/bət‿hi‿kɔld‿tə/",
+     "noteJa": "but は /bʌt/ ではなく /bət/、to は /tə/ に弱り、「バット ヒー コールド トゥ」ではなく「バヒーコールダタ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 42.247,
+   "endSec": 46.266,
+   "text": "We put the dishes on the table and ate from small paper plates.",
+   "translationJa": "料理をテーブルに並べて、小さな紙の皿で食べました。",
+   "chunks": [
+    {
+     "text": "We put the dishes on the table",
+     "startSec": 42.247,
+     "endSec": 43.607
+    },
+    {
+     "text": "and ate from small paper plates.",
+     "startSec": 43.607,
+     "endSec": 45.267
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 42.247,
+     "endSec": 42.347
+    },
+    {
+     "text": "put",
+     "startSec": 42.347,
+     "endSec": 42.547
+    },
+    {
+     "text": "the",
+     "startSec": 42.547,
+     "endSec": 42.707
+    },
+    {
+     "text": "dishes",
+     "startSec": 42.707,
+     "endSec": 42.947
+    },
+    {
+     "text": "on",
+     "startSec": 42.947,
+     "endSec": 43.227
+    },
+    {
+     "text": "the",
+     "startSec": 43.227,
+     "endSec": 43.347
+    },
+    {
+     "text": "table",
+     "startSec": 43.347,
+     "endSec": 43.607
+    },
+    {
+     "text": "and",
+     "startSec": 43.607,
+     "endSec": 43.887
+    },
+    {
+     "text": "ate",
+     "startSec": 43.887,
+     "endSec": 44.067
+    },
+    {
+     "text": "from",
+     "startSec": 44.067,
+     "endSec": 44.347
+    },
+    {
+     "text": "small",
+     "startSec": 44.347,
+     "endSec": 44.667
+    },
+    {
+     "text": "paper",
+     "startSec": 44.667,
+     "endSec": 44.907
+    },
+    {
+     "text": "plates.",
+     "startSec": 44.907,
+     "endSec": 45.267
+    }
+   ],
+   "linking": [
+    {
+     "span": "and ate from small",
+     "type": "weak-form",
+     "ipa": "/ən‿eɪt‿frəm‿smɔl/",
+     "noteJa": "and は /ən/、from は /frʌm/ ではなく /frəm/ に弱り、「アンド エイト フロム スモール」ではなく「アネイトフラムスモール」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 46.766,
+   "endSec": 51.069,
+   "text": "Everyone asked for the soup recipe, and I promised to send it to them.",
+   "translationJa": "みんながスープのレシピを聞いてきたので、送ると約束しました。",
+   "chunks": [
+    {
+     "text": "Everyone asked for the soup recipe,",
+     "startSec": 46.766,
+     "endSec": 48.486
+    },
+    {
+     "text": "and I promised to send it to them.",
+     "startSec": 48.486,
+     "endSec": 50.246
+    }
+   ],
+   "words": [
+    {
+     "text": "Everyone",
+     "startSec": 46.766,
+     "endSec": 47.066
+    },
+    {
+     "text": "asked",
+     "startSec": 47.066,
+     "endSec": 47.366
+    },
+    {
+     "text": "for",
+     "startSec": 47.366,
+     "endSec": 47.686
+    },
+    {
+     "text": "the",
+     "startSec": 47.686,
+     "endSec": 47.786
+    },
+    {
+     "text": "soup",
+     "startSec": 47.786,
+     "endSec": 47.986
+    },
+    {
+     "text": "recipe,",
+     "startSec": 47.986,
+     "endSec": 48.486
+    },
+    {
+     "text": "and",
+     "startSec": 48.486,
+     "endSec": 48.866
+    },
+    {
+     "text": "I",
+     "startSec": 48.866,
+     "endSec": 48.986
+    },
+    {
+     "text": "promised",
+     "startSec": 48.986,
+     "endSec": 49.346
+    },
+    {
+     "text": "to",
+     "startSec": 49.346,
+     "endSec": 49.586
+    },
+    {
+     "text": "send",
+     "startSec": 49.586,
+     "endSec": 49.786
+    },
+    {
+     "text": "it",
+     "startSec": 49.786,
+     "endSec": 49.946
+    },
+    {
+     "text": "to",
+     "startSec": 49.946,
+     "endSec": 50.046
+    },
+    {
+     "text": "them.",
+     "startSec": 50.046,
+     "endSec": 50.246
+    }
+   ],
+   "linking": [
+    {
+     "span": "asked for the soup",
+     "type": "weak-form",
+     "ipa": "/æskt‿fər‿ðə‿sup/",
+     "noteJa": "for は /fɔːr/ ではなく /fər/、the は /ðə/ に弱り、「アスクト フォー ザ スープ」ではなく「アスクトファザスープ」のように聞こえます。"
+    },
+    {
+     "span": "and I promised to send",
+     "type": "weak-form",
+     "ipa": "/ən‿aɪ‿ˈprɑmɪst‿tə‿sɛnd/",
+     "noteJa": "and は /ən/、to は /tə/ に弱り、「アンド アイ プロミスト トゥ センド」ではなく「アナイプロミスタセンド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 51.569,
+   "endSec": 57.707,
+   "text": "By the end of the evening, the flat was full of laughter, and I had almost forgotten to be nervous.",
+   "translationJa": "夜の終わりには部屋は笑い声でいっぱいで、緊張していたことほとんど忘れていました。",
+   "chunks": [
+    {
+     "text": "By the end of the evening,",
+     "startSec": 51.569,
+     "endSec": 52.669
+    },
+    {
+     "text": "the flat was full of laughter,",
+     "startSec": 52.669,
+     "endSec": 54.349
+    },
+    {
+     "text": "and I had almost forgotten to be nervous.",
+     "startSec": 54.689,
+     "endSec": 56.689
+    }
+   ],
+   "words": [
+    {
+     "text": "By",
+     "startSec": 51.569,
+     "endSec": 51.709
+    },
+    {
+     "text": "the",
+     "startSec": 51.709,
+     "endSec": 51.849
+    },
+    {
+     "text": "end",
+     "startSec": 51.849,
+     "endSec": 52.069
+    },
+    {
+     "text": "of",
+     "startSec": 52.069,
+     "endSec": 52.209
+    },
+    {
+     "text": "the",
+     "startSec": 52.209,
+     "endSec": 52.329
+    },
+    {
+     "text": "evening,",
+     "startSec": 52.329,
+     "endSec": 52.669
+    },
+    {
+     "text": "the",
+     "startSec": 52.669,
+     "endSec": 52.989
+    },
+    {
+     "text": "flat",
+     "startSec": 52.989,
+     "endSec": 53.249
+    },
+    {
+     "text": "was",
+     "startSec": 53.249,
+     "endSec": 53.529
+    },
+    {
+     "text": "full",
+     "startSec": 53.529,
+     "endSec": 53.789
+    },
+    {
+     "text": "of",
+     "startSec": 53.789,
+     "endSec": 53.949
+    },
+    {
+     "text": "laughter,",
+     "startSec": 53.949,
+     "endSec": 54.349
+    },
+    {
+     "text": "and",
+     "startSec": 54.689,
+     "endSec": 54.809
+    },
+    {
+     "text": "I",
+     "startSec": 54.809,
+     "endSec": 54.909
+    },
+    {
+     "text": "had",
+     "startSec": 54.909,
+     "endSec": 55.089
+    },
+    {
+     "text": "almost",
+     "startSec": 55.089,
+     "endSec": 55.429
+    },
+    {
+     "text": "forgotten",
+     "startSec": 55.429,
+     "endSec": 55.809
+    },
+    {
+     "text": "to",
+     "startSec": 55.809,
+     "endSec": 56.249
+    },
+    {
+     "text": "be",
+     "startSec": 56.249,
+     "endSec": 56.369
+    },
+    {
+     "text": "nervous.",
+     "startSec": 56.369,
+     "endSec": 56.689
+    }
+   ],
+   "linking": [
+    {
+     "span": "By the end of the evening,",
+     "type": "weak-form",
+     "ipa": "/baɪ‿ðə‿ɛnd‿əv‿ðə‿ˈiːvnɪŋ/",
+     "noteJa": "the は /ðə/、of は /əv/ に弱り、「バイ ジ エンド オブ ジ イブニング」ではなく「バイザエンダヴザイブニング」のように聞こえます。"
+    },
+    {
+     "span": "was full of laughter, and I",
+     "type": "weak-form",
+     "ipa": "/wəz‿fʊl‿əv‿ˈlæftər‿ən‿aɪ/",
+     "noteJa": "was は /wəz/、of は /əv/、and は /ən/ に弱り、「ワズ フル オブ ラフター アンド アイ」ではなく「ワズフーラヴラフターナナイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 58.207,
+   "endSec": 63.566,
+   "text": "I learned that a host doesn't have to do everything, and that sharing the work is the whole point.",
+   "translationJa": "主催者が全部しなくていいこと、そして仕事を分かち合うことこそが目的だと学びました。",
+   "chunks": [
+    {
+     "text": "I learned that a host",
+     "startSec": 58.207,
+     "endSec": 59.127
+    },
+    {
+     "text": "doesn't have to do everything,",
+     "startSec": 59.127,
+     "endSec": 60.527
+    },
+    {
+     "text": "and that sharing the work is the whole point.",
+     "startSec": 60.867,
+     "endSec": 62.727
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 58.207,
+     "endSec": 58.287
+    },
+    {
+     "text": "learned",
+     "startSec": 58.287,
+     "endSec": 58.567
+    },
+    {
+     "text": "that",
+     "startSec": 58.567,
+     "endSec": 58.767
+    },
+    {
+     "text": "a",
+     "startSec": 58.767,
+     "endSec": 58.887
+    },
+    {
+     "text": "host",
+     "startSec": 58.887,
+     "endSec": 59.127
+    },
+    {
+     "text": "doesn't",
+     "startSec": 59.127,
+     "endSec": 59.587
+    },
+    {
+     "text": "have",
+     "startSec": 59.587,
+     "endSec": 59.747
+    },
+    {
+     "text": "to",
+     "startSec": 59.747,
+     "endSec": 59.887
+    },
+    {
+     "text": "do",
+     "startSec": 59.887,
+     "endSec": 60.027
+    },
+    {
+     "text": "everything,",
+     "startSec": 60.027,
+     "endSec": 60.527
+    },
+    {
+     "text": "and",
+     "startSec": 60.867,
+     "endSec": 60.967
+    },
+    {
+     "text": "that",
+     "startSec": 60.967,
+     "endSec": 61.087
+    },
+    {
+     "text": "sharing",
+     "startSec": 61.087,
+     "endSec": 61.347
+    },
+    {
+     "text": "the",
+     "startSec": 61.347,
+     "endSec": 61.607
+    },
+    {
+     "text": "work",
+     "startSec": 61.607,
+     "endSec": 61.827
+    },
+    {
+     "text": "is",
+     "startSec": 61.827,
+     "endSec": 62.047
+    },
+    {
+     "text": "the",
+     "startSec": 62.047,
+     "endSec": 62.187
+    },
+    {
+     "text": "whole",
+     "startSec": 62.187,
+     "endSec": 62.347
+    },
+    {
+     "text": "point.",
+     "startSec": 62.347,
+     "endSec": 62.727
+    }
+   ],
+   "linking": [
+    {
+     "span": "learned that a host",
+     "type": "weak-form",
+     "ipa": "/ˈlɜrnd‿ðət‿ə‿hoʊst/",
+     "noteJa": "that は /ðæt/ ではなく /ðət/、a は /ə/ に弱り、「ラーニド ザット ア ホスト」ではなく「ラーニッダトゥホスト」のように聞こえます。"
+    },
+    {
+     "span": "and that sharing the",
+     "type": "weak-form",
+     "ipa": "/ən‿ðət‿ˈʃɛrɪŋ‿ðə/",
+     "noteJa": "and は /ən/、that は /ðət/、the は /ðə/ に弱り、「アンド ザット シェアリング ザ」ではなく「アンダシェアリングザ」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1606 @@
+{
+ "id": "my-first-house-sit",
+ "title": "My First House Sit",
+ "titleJa": "初めて友人の家と猫を預かった",
+ "type": "monologue",
+ "level": "intermediate",
+ "category": "house-sit",
+ "audio": "audio.m4a",
+ "durationSec": 75.176,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-30T02:13:16Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 5.354,
+   "text": "Last month, my friend Ken asked me to look after his cat for a week while he was away.",
+   "translationJa": "先月、友人のケンが旅行中の 1 週間、猫の世話を頼んで来ました。",
+   "chunks": [
+    {
+     "text": "Last month,",
+     "startSec": 0.0,
+     "endSec": 0.56
+    },
+    {
+     "text": "my friend Ken asked me to look after his cat",
+     "startSec": 0.82,
+     "endSec": 3.02
+    },
+    {
+     "text": "for a week while he was away.",
+     "startSec": 3.02,
+     "endSec": 4.46
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.18
+    },
+    {
+     "text": "month,",
+     "startSec": 0.18,
+     "endSec": 0.56
+    },
+    {
+     "text": "my",
+     "startSec": 0.82,
+     "endSec": 0.92
+    },
+    {
+     "text": "friend",
+     "startSec": 0.92,
+     "endSec": 1.22
+    },
+    {
+     "text": "Ken",
+     "startSec": 1.22,
+     "endSec": 1.5
+    },
+    {
+     "text": "asked",
+     "startSec": 1.5,
+     "endSec": 1.84
+    },
+    {
+     "text": "me",
+     "startSec": 1.84,
+     "endSec": 2.08
+    },
+    {
+     "text": "to",
+     "startSec": 2.08,
+     "endSec": 2.2
+    },
+    {
+     "text": "look",
+     "startSec": 2.2,
+     "endSec": 2.36
+    },
+    {
+     "text": "after",
+     "startSec": 2.36,
+     "endSec": 2.64
+    },
+    {
+     "text": "his",
+     "startSec": 2.64,
+     "endSec": 2.82
+    },
+    {
+     "text": "cat",
+     "startSec": 2.82,
+     "endSec": 3.02
+    },
+    {
+     "text": "for",
+     "startSec": 3.02,
+     "endSec": 3.28
+    },
+    {
+     "text": "a",
+     "startSec": 3.28,
+     "endSec": 3.38
+    },
+    {
+     "text": "week",
+     "startSec": 3.38,
+     "endSec": 3.58
+    },
+    {
+     "text": "while",
+     "startSec": 3.58,
+     "endSec": 3.92
+    },
+    {
+     "text": "he",
+     "startSec": 3.92,
+     "endSec": 4.06
+    },
+    {
+     "text": "was",
+     "startSec": 4.06,
+     "endSec": 4.18
+    },
+    {
+     "text": "away.",
+     "startSec": 4.18,
+     "endSec": 4.46
+    }
+   ],
+   "linking": [
+    {
+     "span": "Last month,",
+     "type": "elision",
+     "ipa": "/læs‿mʌnθ/",
+     "noteJa": "last の語尾の /t/ が /m/ の前で落ち、「ラスト マンス」ではなく「ラスマンス」のように聞こえます。"
+    },
+    {
+     "span": "asked me to look",
+     "type": "elision",
+     "ipa": "/æsk‿mi‿tə‿lʊk/",
+     "noteJa": "asked の /kt/ が /m/ の前で /k/ になり、「アスクト ミー」ではなく「アスコミー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 5.854,
+   "endSec": 10.878,
+   "text": "He had never left the cat with anyone before, so he wrote everything down for me.",
+   "translationJa": "それまで猫を誰にも預けたことがなかったので、彼はすべて書き出してくれました。",
+   "chunks": [
+    {
+     "text": "He had never left the cat",
+     "startSec": 5.854,
+     "endSec": 7.094
+    },
+    {
+     "text": "with anyone before,",
+     "startSec": 7.094,
+     "endSec": 8.134
+    },
+    {
+     "text": "so he wrote everything down for me.",
+     "startSec": 8.494,
+     "endSec": 10.094
+    }
+   ],
+   "words": [
+    {
+     "text": "He",
+     "startSec": 5.854,
+     "endSec": 5.954
+    },
+    {
+     "text": "had",
+     "startSec": 5.954,
+     "endSec": 6.134
+    },
+    {
+     "text": "never",
+     "startSec": 6.134,
+     "endSec": 6.414
+    },
+    {
+     "text": "left",
+     "startSec": 6.414,
+     "endSec": 6.734
+    },
+    {
+     "text": "the",
+     "startSec": 6.734,
+     "endSec": 6.894
+    },
+    {
+     "text": "cat",
+     "startSec": 6.894,
+     "endSec": 7.094
+    },
+    {
+     "text": "with",
+     "startSec": 7.094,
+     "endSec": 7.294
+    },
+    {
+     "text": "anyone",
+     "startSec": 7.294,
+     "endSec": 7.514
+    },
+    {
+     "text": "before,",
+     "startSec": 7.514,
+     "endSec": 8.134
+    },
+    {
+     "text": "so",
+     "startSec": 8.494,
+     "endSec": 8.654
+    },
+    {
+     "text": "he",
+     "startSec": 8.654,
+     "endSec": 8.794
+    },
+    {
+     "text": "wrote",
+     "startSec": 8.794,
+     "endSec": 8.954
+    },
+    {
+     "text": "everything",
+     "startSec": 8.954,
+     "endSec": 9.254
+    },
+    {
+     "text": "down",
+     "startSec": 9.254,
+     "endSec": 9.674
+    },
+    {
+     "text": "for",
+     "startSec": 9.674,
+     "endSec": 9.894
+    },
+    {
+     "text": "me.",
+     "startSec": 9.894,
+     "endSec": 10.094
+    }
+   ],
+   "linking": [
+    {
+     "span": "never left the cat",
+     "type": "elision",
+     "ipa": "/ˈnɛvər‿lɛf‿ðə‿kæt/",
+     "noteJa": "left の語尾の /t/ が /ð/ の前で落ち、「ネバー レフト ザ キャット」ではなく「ネバーレフザキャット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 11.378,
+   "endSec": 16.731,
+   "text": "The cat's name was Mochi, and he was mostly calm, but he hated loud noises.",
+   "translationJa": "猫の名前はモチといい、たいていはおとなしいのですが、大きな音が苦手でした。",
+   "chunks": [
+    {
+     "text": "The cat's name was Mochi,",
+     "startSec": 11.378,
+     "endSec": 12.698
+    },
+    {
+     "text": "and he was mostly calm,",
+     "startSec": 12.998,
+     "endSec": 14.118
+    },
+    {
+     "text": "but he hated loud noises.",
+     "startSec": 14.498,
+     "endSec": 15.718
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 11.378,
+     "endSec": 11.458
+    },
+    {
+     "text": "cat's",
+     "startSec": 11.458,
+     "endSec": 11.838
+    },
+    {
+     "text": "name",
+     "startSec": 11.838,
+     "endSec": 12.038
+    },
+    {
+     "text": "was",
+     "startSec": 12.038,
+     "endSec": 12.238
+    },
+    {
+     "text": "Mochi,",
+     "startSec": 12.238,
+     "endSec": 12.698
+    },
+    {
+     "text": "and",
+     "startSec": 12.998,
+     "endSec": 13.078
+    },
+    {
+     "text": "he",
+     "startSec": 13.078,
+     "endSec": 13.198
+    },
+    {
+     "text": "was",
+     "startSec": 13.198,
+     "endSec": 13.338
+    },
+    {
+     "text": "mostly",
+     "startSec": 13.338,
+     "endSec": 13.738
+    },
+    {
+     "text": "calm,",
+     "startSec": 13.738,
+     "endSec": 14.118
+    },
+    {
+     "text": "but",
+     "startSec": 14.498,
+     "endSec": 14.578
+    },
+    {
+     "text": "he",
+     "startSec": 14.578,
+     "endSec": 14.718
+    },
+    {
+     "text": "hated",
+     "startSec": 14.718,
+     "endSec": 14.998
+    },
+    {
+     "text": "loud",
+     "startSec": 14.998,
+     "endSec": 15.258
+    },
+    {
+     "text": "noises.",
+     "startSec": 15.258,
+     "endSec": 15.718
+    }
+   ],
+   "linking": [
+    {
+     "span": "and he was mostly calm,",
+     "type": "elision",
+     "ipa": "/ən‿hi‿wəz‿ˈmoʊsli‿kɑm/",
+     "noteJa": "mostly の /t/ が /l/ の前で落ち、「モーストリー」ではなく「モースリー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 17.231,
+   "endSec": 22.64,
+   "text": "Ken said to feed him twice a day and to keep the window open exactly three centimeters.",
+   "translationJa": "ケンは 1 日 2 回餌をやって、窓をちょうど 3 センチだけ開けておくようにと言いました。",
+   "chunks": [
+    {
+     "text": "Ken said to feed him twice a day",
+     "startSec": 17.231,
+     "endSec": 18.971
+    },
+    {
+     "text": "and to keep the window open",
+     "startSec": 18.971,
+     "endSec": 20.291
+    },
+    {
+     "text": "exactly three centimeters.",
+     "startSec": 20.291,
+     "endSec": 21.471
+    }
+   ],
+   "words": [
+    {
+     "text": "Ken",
+     "startSec": 17.231,
+     "endSec": 17.411
+    },
+    {
+     "text": "said",
+     "startSec": 17.411,
+     "endSec": 17.731
+    },
+    {
+     "text": "to",
+     "startSec": 17.731,
+     "endSec": 17.891
+    },
+    {
+     "text": "feed",
+     "startSec": 17.891,
+     "endSec": 18.111
+    },
+    {
+     "text": "him",
+     "startSec": 18.111,
+     "endSec": 18.331
+    },
+    {
+     "text": "twice",
+     "startSec": 18.331,
+     "endSec": 18.531
+    },
+    {
+     "text": "a",
+     "startSec": 18.531,
+     "endSec": 18.771
+    },
+    {
+     "text": "day",
+     "startSec": 18.771,
+     "endSec": 18.971
+    },
+    {
+     "text": "and",
+     "startSec": 18.971,
+     "endSec": 19.231
+    },
+    {
+     "text": "to",
+     "startSec": 19.231,
+     "endSec": 19.331
+    },
+    {
+     "text": "keep",
+     "startSec": 19.331,
+     "endSec": 19.531
+    },
+    {
+     "text": "the",
+     "startSec": 19.531,
+     "endSec": 19.711
+    },
+    {
+     "text": "window",
+     "startSec": 19.711,
+     "endSec": 19.931
+    },
+    {
+     "text": "open",
+     "startSec": 19.931,
+     "endSec": 20.291
+    },
+    {
+     "text": "exactly",
+     "startSec": 20.291,
+     "endSec": 20.691
+    },
+    {
+     "text": "three",
+     "startSec": 20.691,
+     "endSec": 20.92
+    },
+    {
+     "text": "centimeters.",
+     "startSec": 20.92,
+     "endSec": 21.471
+    }
+   ],
+   "linking": [
+    {
+     "span": "open exactly three",
+     "type": "elision",
+     "ipa": "/ˈoʊpən‿ɪɡˈzækli‿θriː/",
+     "noteJa": "exactly の /kt/ が /l/ の前で /k/ になり、「イグザクトリー」ではなく「イグザクリ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 23.14,
+   "endSec": 29.48,
+   "text": "The first night was easy. Mochi ate, washed his face, and slept on the sofa next to me.",
+   "translationJa": "最初の夜は順調でした。モチは食べて顔を洗い、私のそばのソファで寝ました。",
+   "chunks": [
+    {
+     "text": "The first night was easy.",
+     "startSec": 23.14,
+     "endSec": 24.62
+    },
+    {
+     "text": "Mochi ate, washed his face,",
+     "startSec": 24.96,
+     "endSec": 26.54
+    },
+    {
+     "text": "and slept on the sofa next to me.",
+     "startSec": 26.54,
+     "endSec": 28.68
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 23.14,
+     "endSec": 23.22
+    },
+    {
+     "text": "first",
+     "startSec": 23.22,
+     "endSec": 23.5
+    },
+    {
+     "text": "night",
+     "startSec": 23.5,
+     "endSec": 23.8
+    },
+    {
+     "text": "was",
+     "startSec": 23.8,
+     "endSec": 24.06
+    },
+    {
+     "text": "easy.",
+     "startSec": 24.06,
+     "endSec": 24.62
+    },
+    {
+     "text": "Mochi",
+     "startSec": 24.96,
+     "endSec": 25.24
+    },
+    {
+     "text": "ate,",
+     "startSec": 25.24,
+     "endSec": 25.5
+    },
+    {
+     "text": "washed",
+     "startSec": 25.5,
+     "endSec": 25.92
+    },
+    {
+     "text": "his",
+     "startSec": 25.92,
+     "endSec": 26.24
+    },
+    {
+     "text": "face,",
+     "startSec": 26.24,
+     "endSec": 26.54
+    },
+    {
+     "text": "and",
+     "startSec": 26.54,
+     "endSec": 27.0
+    },
+    {
+     "text": "slept",
+     "startSec": 27.0,
+     "endSec": 27.28
+    },
+    {
+     "text": "on",
+     "startSec": 27.28,
+     "endSec": 27.56
+    },
+    {
+     "text": "the",
+     "startSec": 27.56,
+     "endSec": 27.68
+    },
+    {
+     "text": "sofa",
+     "startSec": 27.68,
+     "endSec": 27.88
+    },
+    {
+     "text": "next",
+     "startSec": 27.88,
+     "endSec": 28.28
+    },
+    {
+     "text": "to",
+     "startSec": 28.28,
+     "endSec": 28.52
+    },
+    {
+     "text": "me.",
+     "startSec": 28.52,
+     "endSec": 28.68
+    }
+   ],
+   "linking": [
+    {
+     "span": "The first night",
+     "type": "elision",
+     "ipa": "/ðə‿fɜrs‿naɪt/",
+     "noteJa": "first の語尾の /t/ が /n/ の前で落ち、「ファースト ナイト」ではなく「ファースナイト」のように聞こえます。"
+    },
+    {
+     "span": "sofa next to me.",
+     "type": "elision",
+     "ipa": "/ˈsoʊfə‿nɛks‿tə‿mi/",
+     "noteJa": "next の /t/ が /t/ の前で落ち、「ネクスト トゥ」ではなく「ネクストゥ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 29.98,
+   "endSec": 34.574,
+   "text": "On the second day, I just could not find him anywhere, and I panicked.",
+   "translationJa": "2 日目、どこにも見つからず、パニックになりました。",
+   "chunks": [
+    {
+     "text": "On the second day,",
+     "startSec": 29.98,
+     "endSec": 30.86
+    },
+    {
+     "text": "I just could not find him anywhere,",
+     "startSec": 31.1,
+     "endSec": 32.74
+    },
+    {
+     "text": "and I panicked.",
+     "startSec": 33.04,
+     "endSec": 33.6
+    }
+   ],
+   "words": [
+    {
+     "text": "On",
+     "startSec": 29.98,
+     "endSec": 30.1
+    },
+    {
+     "text": "the",
+     "startSec": 30.1,
+     "endSec": 30.22
+    },
+    {
+     "text": "second",
+     "startSec": 30.22,
+     "endSec": 30.54
+    },
+    {
+     "text": "day,",
+     "startSec": 30.54,
+     "endSec": 30.86
+    },
+    {
+     "text": "I",
+     "startSec": 31.1,
+     "endSec": 31.2
+    },
+    {
+     "text": "just",
+     "startSec": 31.2,
+     "endSec": 31.38
+    },
+    {
+     "text": "could",
+     "startSec": 31.38,
+     "endSec": 31.64
+    },
+    {
+     "text": "not",
+     "startSec": 31.64,
+     "endSec": 31.82
+    },
+    {
+     "text": "find",
+     "startSec": 31.82,
+     "endSec": 32.08
+    },
+    {
+     "text": "him",
+     "startSec": 32.08,
+     "endSec": 32.28
+    },
+    {
+     "text": "anywhere,",
+     "startSec": 32.28,
+     "endSec": 32.74
+    },
+    {
+     "text": "and",
+     "startSec": 33.04,
+     "endSec": 33.18
+    },
+    {
+     "text": "I",
+     "startSec": 33.18,
+     "endSec": 33.3
+    },
+    {
+     "text": "panicked.",
+     "startSec": 33.3,
+     "endSec": 33.6
+    }
+   ],
+   "linking": [
+    {
+     "span": "I just could not",
+     "type": "elision",
+     "ipa": "/aɪ‿dʒʌs‿kʊd‿nɑt/",
+     "noteJa": "just の語尾の /t/ が /k/ の前で落ち、「アイ ジャスト クッド」ではなく「アイジャスクッド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 35.074,
+   "endSec": 42.843,
+   "text": "I checked under the bed and behind the curtains before I found him in the back of a closet. It was the first time he had hidden from me.",
+   "translationJa": "ベッドの下やカーテンの裏を探して、ようやくクローゼットの奥で見つけました。私から隠れたのは初めてのことでした。",
+   "chunks": [
+    {
+     "text": "I checked under the bed and behind the curtains",
+     "startSec": 35.074,
+     "endSec": 37.134
+    },
+    {
+     "text": "before I found him in the back of a closet.",
+     "startSec": 37.134,
+     "endSec": 39.314
+    },
+    {
+     "text": "It was the first time he had hidden from me.",
+     "startSec": 40.234,
+     "endSec": 42.374
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 35.074,
+     "endSec": 35.154
+    },
+    {
+     "text": "checked",
+     "startSec": 35.154,
+     "endSec": 35.434
+    },
+    {
+     "text": "under",
+     "startSec": 35.434,
+     "endSec": 35.714
+    },
+    {
+     "text": "the",
+     "startSec": 35.714,
+     "endSec": 35.894
+    },
+    {
+     "text": "bed",
+     "startSec": 35.894,
+     "endSec": 36.174
+    },
+    {
+     "text": "and",
+     "startSec": 36.174,
+     "endSec": 36.354
+    },
+    {
+     "text": "behind",
+     "startSec": 36.354,
+     "endSec": 36.674
+    },
+    {
+     "text": "the",
+     "startSec": 36.674,
+     "endSec": 36.874
+    },
+    {
+     "text": "curtains",
+     "startSec": 36.874,
+     "endSec": 37.134
+    },
+    {
+     "text": "before",
+     "startSec": 37.134,
+     "endSec": 37.594
+    },
+    {
+     "text": "I",
+     "startSec": 37.594,
+     "endSec": 37.854
+    },
+    {
+     "text": "found",
+     "startSec": 37.854,
+     "endSec": 38.094
+    },
+    {
+     "text": "him",
+     "startSec": 38.094,
+     "endSec": 38.294
+    },
+    {
+     "text": "in",
+     "startSec": 38.294,
+     "endSec": 38.434
+    },
+    {
+     "text": "the",
+     "startSec": 38.434,
+     "endSec": 38.554
+    },
+    {
+     "text": "back",
+     "startSec": 38.554,
+     "endSec": 38.774
+    },
+    {
+     "text": "of",
+     "startSec": 38.774,
+     "endSec": 38.934
+    },
+    {
+     "text": "a",
+     "startSec": 38.934,
+     "endSec": 39.014
+    },
+    {
+     "text": "closet.",
+     "startSec": 39.014,
+     "endSec": 39.314
+    },
+    {
+     "text": "It",
+     "startSec": 40.234,
+     "endSec": 40.354
+    },
+    {
+     "text": "was",
+     "startSec": 40.354,
+     "endSec": 40.514
+    },
+    {
+     "text": "the",
+     "startSec": 40.514,
+     "endSec": 40.674
+    },
+    {
+     "text": "first",
+     "startSec": 40.674,
+     "endSec": 40.934
+    },
+    {
+     "text": "time",
+     "startSec": 40.934,
+     "endSec": 41.314
+    },
+    {
+     "text": "he",
+     "startSec": 41.314,
+     "endSec": 41.494
+    },
+    {
+     "text": "had",
+     "startSec": 41.494,
+     "endSec": 41.634
+    },
+    {
+     "text": "hidden",
+     "startSec": 41.634,
+     "endSec": 41.874
+    },
+    {
+     "text": "from",
+     "startSec": 41.874,
+     "endSec": 42.134
+    },
+    {
+     "text": "me.",
+     "startSec": 42.134,
+     "endSec": 42.374
+    }
+   ],
+   "linking": [
+    {
+     "span": "the first time he",
+     "type": "elision",
+     "ipa": "/ðə‿fɜrs‿taɪm/",
+     "noteJa": "first の /t/ が /t/ の前で落ち、「ファースト タイム」ではなく「ファースタイム」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 43.343,
+   "endSec": 48.803,
+   "text": "He came out the moment I shook the bag of treats, and we were best friends again by dinner.",
+   "translationJa": "おやつの袋を振った瞬間に出てきて、夕食までにはまた仲良しになりました。",
+   "chunks": [
+    {
+     "text": "He came out the moment I shook the bag of treats,",
+     "startSec": 43.343,
+     "endSec": 45.563
+    },
+    {
+     "text": "and we were best friends again",
+     "startSec": 46.043,
+     "endSec": 47.303
+    },
+    {
+     "text": "by dinner.",
+     "startSec": 47.303,
+     "endSec": 47.883
+    }
+   ],
+   "words": [
+    {
+     "text": "He",
+     "startSec": 43.343,
+     "endSec": 43.443
+    },
+    {
+     "text": "came",
+     "startSec": 43.443,
+     "endSec": 43.643
+    },
+    {
+     "text": "out",
+     "startSec": 43.643,
+     "endSec": 43.863
+    },
+    {
+     "text": "the",
+     "startSec": 43.863,
+     "endSec": 44.003
+    },
+    {
+     "text": "moment",
+     "startSec": 44.003,
+     "endSec": 44.303
+    },
+    {
+     "text": "I",
+     "startSec": 44.303,
+     "endSec": 44.523
+    },
+    {
+     "text": "shook",
+     "startSec": 44.523,
+     "endSec": 44.743
+    },
+    {
+     "text": "the",
+     "startSec": 44.743,
+     "endSec": 44.943
+    },
+    {
+     "text": "bag",
+     "startSec": 44.943,
+     "endSec": 45.123
+    },
+    {
+     "text": "of",
+     "startSec": 45.123,
+     "endSec": 45.303
+    },
+    {
+     "text": "treats,",
+     "startSec": 45.303,
+     "endSec": 45.563
+    },
+    {
+     "text": "and",
+     "startSec": 46.043,
+     "endSec": 46.163
+    },
+    {
+     "text": "we",
+     "startSec": 46.163,
+     "endSec": 46.303
+    },
+    {
+     "text": "were",
+     "startSec": 46.303,
+     "endSec": 46.463
+    },
+    {
+     "text": "best",
+     "startSec": 46.463,
+     "endSec": 46.683
+    },
+    {
+     "text": "friends",
+     "startSec": 46.683,
+     "endSec": 47.043
+    },
+    {
+     "text": "again",
+     "startSec": 47.043,
+     "endSec": 47.303
+    },
+    {
+     "text": "by",
+     "startSec": 47.303,
+     "endSec": 47.623
+    },
+    {
+     "text": "dinner.",
+     "startSec": 47.623,
+     "endSec": 47.883
+    }
+   ],
+   "linking": [
+    {
+     "span": "we were best friends",
+     "type": "elision",
+     "ipa": "/wi‿wɜr‿bɛs‿frɛndz/",
+     "noteJa": "best の語尾の /t/ が /f/ の前で落ち、「ベスト フレンズ」ではなく「ベスフレンズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 49.303,
+   "endSec": 54.715,
+   "text": "By the fifth day, I had learned his habits, and the last two days went by quickly.",
+   "translationJa": "5 日目までには癖もわかってきて、残り 2 日はあっという間に過ぎました。",
+   "chunks": [
+    {
+     "text": "By the fifth day,",
+     "startSec": 49.303,
+     "endSec": 50.183
+    },
+    {
+     "text": "I had learned his habits,",
+     "startSec": 50.403,
+     "endSec": 51.543
+    },
+    {
+     "text": "and the last two days went by quickly.",
+     "startSec": 51.923,
+     "endSec": 53.823
+    }
+   ],
+   "words": [
+    {
+     "text": "By",
+     "startSec": 49.303,
+     "endSec": 49.443
+    },
+    {
+     "text": "the",
+     "startSec": 49.443,
+     "endSec": 49.563
+    },
+    {
+     "text": "fifth",
+     "startSec": 49.563,
+     "endSec": 49.803
+    },
+    {
+     "text": "day,",
+     "startSec": 49.803,
+     "endSec": 50.183
+    },
+    {
+     "text": "I",
+     "startSec": 50.403,
+     "endSec": 50.523
+    },
+    {
+     "text": "had",
+     "startSec": 50.523,
+     "endSec": 50.663
+    },
+    {
+     "text": "learned",
+     "startSec": 50.663,
+     "endSec": 50.923
+    },
+    {
+     "text": "his",
+     "startSec": 50.923,
+     "endSec": 51.123
+    },
+    {
+     "text": "habits,",
+     "startSec": 51.123,
+     "endSec": 51.543
+    },
+    {
+     "text": "and",
+     "startSec": 51.923,
+     "endSec": 52.043
+    },
+    {
+     "text": "the",
+     "startSec": 52.043,
+     "endSec": 52.143
+    },
+    {
+     "text": "last",
+     "startSec": 52.143,
+     "endSec": 52.343
+    },
+    {
+     "text": "two",
+     "startSec": 52.343,
+     "endSec": 52.683
+    },
+    {
+     "text": "days",
+     "startSec": 52.683,
+     "endSec": 52.903
+    },
+    {
+     "text": "went",
+     "startSec": 52.903,
+     "endSec": 53.223
+    },
+    {
+     "text": "by",
+     "startSec": 53.223,
+     "endSec": 53.443
+    },
+    {
+     "text": "quickly.",
+     "startSec": 53.443,
+     "endSec": 53.823
+    }
+   ],
+   "linking": [
+    {
+     "span": "the last two days",
+     "type": "elision",
+     "ipa": "/ðə‿læs‿tuː‿deɪz/",
+     "noteJa": "last の /t/ が /t/ の前で落ち、「ザ ラスト トゥー」ではなく「ザラストゥー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 55.215,
+   "endSec": 60.954,
+   "text": "When Ken came back, he asked me a dozen questions, and I answered them with a long report.",
+   "translationJa": "ケンが戻ると、次々と質問されて、私は長い報告で答えました。",
+   "chunks": [
+    {
+     "text": "When Ken came back,",
+     "startSec": 55.215,
+     "endSec": 56.295
+    },
+    {
+     "text": "he asked me a dozen questions,",
+     "startSec": 56.535,
+     "endSec": 58.135
+    },
+    {
+     "text": "and I answered them with a long report.",
+     "startSec": 58.395,
+     "endSec": 60.015
+    }
+   ],
+   "words": [
+    {
+     "text": "When",
+     "startSec": 55.215,
+     "endSec": 55.375
+    },
+    {
+     "text": "Ken",
+     "startSec": 55.375,
+     "endSec": 55.595
+    },
+    {
+     "text": "came",
+     "startSec": 55.595,
+     "endSec": 55.895
+    },
+    {
+     "text": "back,",
+     "startSec": 55.895,
+     "endSec": 56.295
+    },
+    {
+     "text": "he",
+     "startSec": 56.535,
+     "endSec": 56.635
+    },
+    {
+     "text": "asked",
+     "startSec": 56.635,
+     "endSec": 56.855
+    },
+    {
+     "text": "me",
+     "startSec": 56.855,
+     "endSec": 57.115
+    },
+    {
+     "text": "a",
+     "startSec": 57.115,
+     "endSec": 57.215
+    },
+    {
+     "text": "dozen",
+     "startSec": 57.215,
+     "endSec": 57.435
+    },
+    {
+     "text": "questions,",
+     "startSec": 57.435,
+     "endSec": 58.135
+    },
+    {
+     "text": "and",
+     "startSec": 58.395,
+     "endSec": 58.495
+    },
+    {
+     "text": "I",
+     "startSec": 58.495,
+     "endSec": 58.615
+    },
+    {
+     "text": "answered",
+     "startSec": 58.615,
+     "endSec": 58.915
+    },
+    {
+     "text": "them",
+     "startSec": 58.915,
+     "endSec": 59.175
+    },
+    {
+     "text": "with",
+     "startSec": 59.175,
+     "endSec": 59.335
+    },
+    {
+     "text": "a",
+     "startSec": 59.335,
+     "endSec": 59.415
+    },
+    {
+     "text": "long",
+     "startSec": 59.415,
+     "endSec": 59.635
+    },
+    {
+     "text": "report.",
+     "startSec": 59.635,
+     "endSec": 60.015
+    }
+   ],
+   "linking": [
+    {
+     "span": "he asked me a",
+     "type": "elision",
+     "ipa": "/hi‿æsk‿mi‿ə/",
+     "noteJa": "asked の /kt/ が /m/ の前で /k/ になり、「ヒー アスクト ミー」ではなく「ヒーアスコミー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 61.454,
+   "endSec": 68.241,
+   "text": "He laughed when I told him about the closet and said that Mochi had done exactly the same thing to his sister last year.",
+   "translationJa": "クローゼットの話をすると彼は笑って、モチが昨年妹にもまったく同じことをしたと言いました。",
+   "chunks": [
+    {
+     "text": "He laughed when I told him about the closet",
+     "startSec": 61.454,
+     "endSec": 63.254
+    },
+    {
+     "text": "and said that Mochi had done",
+     "startSec": 63.254,
+     "endSec": 64.934
+    },
+    {
+     "text": "exactly the same thing to his sister last year.",
+     "startSec": 64.934,
+     "endSec": 67.414
+    }
+   ],
+   "words": [
+    {
+     "text": "He",
+     "startSec": 61.454,
+     "endSec": 61.554
+    },
+    {
+     "text": "laughed",
+     "startSec": 61.554,
+     "endSec": 61.834
+    },
+    {
+     "text": "when",
+     "startSec": 61.834,
+     "endSec": 62.134
+    },
+    {
+     "text": "I",
+     "startSec": 62.134,
+     "endSec": 62.274
+    },
+    {
+     "text": "told",
+     "startSec": 62.274,
+     "endSec": 62.494
+    },
+    {
+     "text": "him",
+     "startSec": 62.494,
+     "endSec": 62.694
+    },
+    {
+     "text": "about",
+     "startSec": 62.694,
+     "endSec": 62.894
+    },
+    {
+     "text": "the",
+     "startSec": 62.894,
+     "endSec": 63.054
+    },
+    {
+     "text": "closet",
+     "startSec": 63.054,
+     "endSec": 63.254
+    },
+    {
+     "text": "and",
+     "startSec": 63.254,
+     "endSec": 63.714
+    },
+    {
+     "text": "said",
+     "startSec": 63.714,
+     "endSec": 63.934
+    },
+    {
+     "text": "that",
+     "startSec": 63.934,
+     "endSec": 64.134
+    },
+    {
+     "text": "Mochi",
+     "startSec": 64.134,
+     "endSec": 64.534
+    },
+    {
+     "text": "had",
+     "startSec": 64.534,
+     "endSec": 64.734
+    },
+    {
+     "text": "done",
+     "startSec": 64.734,
+     "endSec": 64.934
+    },
+    {
+     "text": "exactly",
+     "startSec": 64.934,
+     "endSec": 65.234
+    },
+    {
+     "text": "the",
+     "startSec": 65.234,
+     "endSec": 65.634
+    },
+    {
+     "text": "same",
+     "startSec": 65.634,
+     "endSec": 65.874
+    },
+    {
+     "text": "thing",
+     "startSec": 65.874,
+     "endSec": 66.134
+    },
+    {
+     "text": "to",
+     "startSec": 66.134,
+     "endSec": 66.374
+    },
+    {
+     "text": "his",
+     "startSec": 66.374,
+     "endSec": 66.514
+    },
+    {
+     "text": "sister",
+     "startSec": 66.514,
+     "endSec": 66.834
+    },
+    {
+     "text": "last",
+     "startSec": 66.834,
+     "endSec": 67.074
+    },
+    {
+     "text": "year.",
+     "startSec": 67.074,
+     "endSec": 67.414
+    }
+   ],
+   "linking": [
+    {
+     "span": "done exactly the same",
+     "type": "elision",
+     "ipa": "/dʌn‿ɪɡˈzækli‿ðə‿seɪm/",
+     "noteJa": "exactly の /kt/ が /ð/ の前で /k/ になり、「イグザクトリー」ではなく「イグザクリ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 68.741,
+   "endSec": 75.176,
+   "text": "He paid me a little and left a thank-you note next to my keys, and I would gladly do it again next month.",
+   "translationJa": "少しお礼をくれて、私の鍵のそばに感謝のメモを残していました。来月でもまた喜んで引き受けます。",
+   "chunks": [
+    {
+     "text": "He paid me a little",
+     "startSec": 68.741,
+     "endSec": 69.621
+    },
+    {
+     "text": "and left a thank-you note next to my keys,",
+     "startSec": 69.621,
+     "endSec": 71.721
+    },
+    {
+     "text": "and I would gladly do it again next month.",
+     "startSec": 72.261,
+     "endSec": 74.301
+    }
+   ],
+   "words": [
+    {
+     "text": "He",
+     "startSec": 68.741,
+     "endSec": 68.841
+    },
+    {
+     "text": "paid",
+     "startSec": 68.841,
+     "endSec": 69.041
+    },
+    {
+     "text": "me",
+     "startSec": 69.041,
+     "endSec": 69.281
+    },
+    {
+     "text": "a",
+     "startSec": 69.281,
+     "endSec": 69.421
+    },
+    {
+     "text": "little",
+     "startSec": 69.421,
+     "endSec": 69.621
+    },
+    {
+     "text": "and",
+     "startSec": 69.621,
+     "endSec": 69.881
+    },
+    {
+     "text": "left",
+     "startSec": 69.881,
+     "endSec": 70.081
+    },
+    {
+     "text": "a",
+     "startSec": 70.081,
+     "endSec": 70.281
+    },
+    {
+     "text": "thank-you",
+     "startSec": 70.281,
+     "endSec": 70.681
+    },
+    {
+     "text": "note",
+     "startSec": 70.681,
+     "endSec": 70.881
+    },
+    {
+     "text": "next",
+     "startSec": 70.881,
+     "endSec": 71.101
+    },
+    {
+     "text": "to",
+     "startSec": 71.101,
+     "endSec": 71.341
+    },
+    {
+     "text": "my",
+     "startSec": 71.341,
+     "endSec": 71.461
+    },
+    {
+     "text": "keys,",
+     "startSec": 71.461,
+     "endSec": 71.721
+    },
+    {
+     "text": "and",
+     "startSec": 72.261,
+     "endSec": 72.381
+    },
+    {
+     "text": "I",
+     "startSec": 72.381,
+     "endSec": 72.501
+    },
+    {
+     "text": "would",
+     "startSec": 72.501,
+     "endSec": 72.641
+    },
+    {
+     "text": "gladly",
+     "startSec": 72.641,
+     "endSec": 72.921
+    },
+    {
+     "text": "do",
+     "startSec": 72.921,
+     "endSec": 73.261
+    },
+    {
+     "text": "it",
+     "startSec": 73.261,
+     "endSec": 73.401
+    },
+    {
+     "text": "again",
+     "startSec": 73.401,
+     "endSec": 73.601
+    },
+    {
+     "text": "next",
+     "startSec": 73.601,
+     "endSec": 73.961
+    },
+    {
+     "text": "month.",
+     "startSec": 73.961,
+     "endSec": 74.301
+    }
+   ],
+   "linking": [
+    {
+     "span": "note next to my keys,",
+     "type": "elision",
+     "ipa": "/noʊt‿nɛks‿tə‿maɪ‿kiz/",
+     "noteJa": "next の語尾の /t/ が /t/ の前で落ち、「ノート ネクスト トゥ」ではなく「ノートネクストゥ」のように聞こえます。"
+    },
+    {
+     "span": "again next month.",
+     "type": "elision",
+     "ipa": "/əˈɡɛn‿nɛks‿mʌnθ/",
+     "noteJa": "next の /t/ が /m/ の前で落ち、「ネクスト マンス」ではなく「ネクスマンス」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

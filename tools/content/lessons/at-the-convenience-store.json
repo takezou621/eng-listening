@@ -1,0 +1,228 @@
+{
+  "id": "at-the-convenience-store",
+  "title": "At the Convenience Store",
+  "titleJa": "コンビニで雑貨を買う",
+  "type": "conversation",
+  "level": "beginner",
+  "category": "convenience-store",
+  "speakerNames": {
+    "female": "Customer",
+    "male": "Clerk"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "male",
+      "text": "Good evening, and welcome in. Can I help you find anything today?",
+      "chunks": [
+        "Good evening, and welcome in.",
+        "Can I help you find anything today?"
+      ],
+      "translationJa": "いらっしゃいませ。何かお探しですか。",
+      "linking": [
+        {
+          "span": "Can I",
+          "type": "weak-form",
+          "ipa": "/kən‿aɪ/",
+          "noteJa": "can は /kæn/ ではなく /kən/ に弱り、「キャン アイ」ではなく「カナイ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "female",
+      "text": "Yes, I'm looking for a phone charger and some batteries.",
+      "chunks": [
+        "Yes, I'm looking for a phone charger",
+        "and some batteries."
+      ],
+      "translationJa": "充電器と電池を探しているのですが。",
+      "linking": [
+        {
+          "span": "looking for a",
+          "type": "weak-form",
+          "ipa": "/ˈlʊkɪŋ‿fər‿ə/",
+          "noteJa": "for は /fɔːr/ ではなく /fər/、a は /eɪ/ ではなく /ə/ に弱り、「ルッキング フォー ア」ではなく「ルッキングファラ」のように聞こえます。"
+        },
+        {
+          "span": "and some batteries.",
+          "type": "weak-form",
+          "ipa": "/ən‿səm‿ˈbætəriz/",
+          "noteJa": "and は /ænd/ ではなく /ən/、some は /sʌm/ ではなく /səm/ に弱り、「アンド サム バッタリーズ」ではなく「アンサムバッタリーズ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "male",
+      "text": "Chargers are at the back, and batteries are to the right of the register.",
+      "chunks": [
+        "Chargers are at the back,",
+        "and batteries are to the right",
+        "of the register."
+      ],
+      "translationJa": "充電器は奥の棚に、電池はレジの右側にあります。",
+      "linking": [
+        {
+          "span": "are at the back,",
+          "type": "weak-form",
+          "ipa": "/ər‿ət‿ðə‿bæk/",
+          "noteJa": "are は /ɑːr/ ではなく /ər/、at は /æt/ ではなく /ət/、the は /ðiː/ ではなく /ðə/ に弱り、「アー アット ザ バック」ではなく「アラダバック」のように聞こえます。"
+        },
+        {
+          "span": "and batteries are to",
+          "type": "weak-form",
+          "ipa": "/ən‿ˈbætəriz‿ər‿tə/",
+          "noteJa": "and は /ən/、are は /ər/、to は /tuː/ ではなく /tə/ に弱り、「アンド バッタリーズ アー トゥ」ではなく「アンバッタリーズアータ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "female",
+      "text": "Got it. I'd also like some instant noodles and a cup of coffee.",
+      "chunks": [
+        "Got it.",
+        "I'd also like some instant noodles",
+        "and a cup of coffee."
+      ],
+      "translationJa": "わかりました。インスタントラーメンとコーヒーも欲しいです。",
+      "linking": [
+        {
+          "span": "like some instant noodles",
+          "type": "weak-form",
+          "ipa": "/laɪk‿səm‿ˈɪnstənt‿ˈnuːdəlz/",
+          "noteJa": "some は /sʌm/ ではなく /səm/ に弱り、「ライク サム インスタント ヌードルズ」ではなく「ライクサムインスタントヌードルズ」のように聞こえます。"
+        },
+        {
+          "span": "and a cup of coffee.",
+          "type": "weak-form",
+          "ipa": "/ən‿ə‿kʌp‿əv‿ˈkɔfi/",
+          "noteJa": "and は /ən/、a は /ə/、of は /ɑːv/ ではなく /əv/ に弱り、「アンド ア カップ オブ コーヒー」ではなく「アナカッパヴコーヒー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "male",
+      "text": "Sure. The coffee is over there, and the microwave is next to it.",
+      "chunks": [
+        "Sure.",
+        "The coffee is over there,",
+        "and the microwave is next to it."
+      ],
+      "translationJa": "コーヒーはあそこにあって、その隣が電子レンジです。",
+      "linking": [
+        {
+          "span": "there, and the",
+          "type": "weak-form",
+          "ipa": "/ðər‿ən‿ðə/",
+          "noteJa": "there は /ðɛr/ ではなく /ðər/、and は /ən/、the は /ðə/ に弱り、「ゼア アンド ザ」ではなく「ゼランザ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "female",
+      "text": "How much are the noodles?",
+      "chunks": [
+        "How much are the noodles?"
+      ],
+      "translationJa": "ラーメンはいくらですか。",
+      "linking": [
+        {
+          "span": "are the noodles?",
+          "type": "weak-form",
+          "ipa": "/ər‿ðə‿ˈnuːdəlz/",
+          "noteJa": "are は /ɑːr/ ではなく /ər/、the は /ðə/ に弱り、「アー ザ ヌードルズ」ではなく「アザヌードルズ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "male",
+      "text": "They're 180 yen, and the coffee is 120 yen. So that comes to 300 yen in total, please.",
+      "chunks": [
+        "They're 180 yen,",
+        "and the coffee is 120 yen.",
+        "So that comes to 300 yen in total, please."
+      ],
+      "translationJa": "ラーメンは 180 円、コーヒーは 120 円です。ですので合計は 300 円になります。",
+      "linking": [
+        {
+          "span": "and the coffee",
+          "type": "weak-form",
+          "ipa": "/ən‿ðə‿ˈkɔfi/",
+          "noteJa": "and は /ən/、the は /ðə/ に弱り、「アンド ザ コーヒー」ではなく「アンザコーヒー」のように聞こえます。"
+        },
+        {
+          "span": "comes to 300 yen",
+          "type": "weak-form",
+          "ipa": "/kʌmz‿tə‿ˈθriːˈhʌndrəd‿jɛn/",
+          "noteJa": "to は /tuː/ ではなく /tə/ に弱り、「カムズ トゥー スリーハンドレッド イェン」ではなく「カムズタスリーハンドレッドイェン」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "female",
+      "text": "Can I pay with a credit card, or is it cash only?",
+      "chunks": [
+        "Can I pay with a credit card,",
+        "or is it cash only?"
+      ],
+      "translationJa": "クレジットカードで支払えますか。それとも現金だけですか。",
+      "linking": [
+        {
+          "span": "Can I",
+          "type": "weak-form",
+          "ipa": "/kən‿aɪ/",
+          "noteJa": "can は /kæn/ ではなく /kən/ に弱り、「キャン アイ」ではなく「カナイ」のように聞こえます。"
+        },
+        {
+          "span": "with a",
+          "type": "weak-form",
+          "ipa": "/wɪð‿ə/",
+          "noteJa": "a は /eɪ/ ではなく /ə/ に弱り、「ウィズ ア」ではなく「ウィザ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "male",
+      "text": "Of course. A bag is five yen, but you can use a free small one.",
+      "chunks": [
+        "Of course.",
+        "A bag is five yen,",
+        "but you can use a free small one."
+      ],
+      "translationJa": "もちろんです。袋は 5 円ですが、無料の小さい袋もあります。",
+      "linking": [
+        {
+          "span": "but you can use",
+          "type": "weak-form",
+          "ipa": "/bət‿ju‿kən‿juz/",
+          "noteJa": "but は /bʌt/ ではなく /bət/、can は /kæn/ ではなく /kən/ に弱り、「バット ユー キャン ユーズ」ではなく「バッチュカンユーズ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "female",
+      "text": "A small one is fine. Thank you for your help.",
+      "chunks": [
+        "A small one is fine.",
+        "Thank you for your help."
+      ],
+      "translationJa": "小さいので大丈夫です。ありがとうございます。",
+      "linking": [
+        {
+          "span": "Thank you for your",
+          "type": "weak-form",
+          "ipa": "/ˈθæŋk‿ju‿fər‿jʊr/",
+          "noteJa": "for は /fɔːr/ ではなく /fər/ に弱り、「サンキュー フォー ユア」ではなく「サンキューファユア」のように聞こえます。"
+        }
+      ]
+    }
+  ]
+}
