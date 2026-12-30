@@ -6,7 +6,7 @@
  "level": "beginner",
  "category": "ferry-ticket",
  "audio": "audio.m4a",
- "durationSec": 51.154,
+ "durationSec": 51.799,
  "speakerNames": {
   "female": "Customer",
   "male": "Clerk"
@@ -18,7 +18,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-30T02:30:24Z",
+ "generatedAtUtc": "2026-12-30T02:34:50Z",
  "sentences": [
   {
    "index": 0,
@@ -553,19 +553,19 @@
    "index": 5,
    "speaker": "female",
    "startSec": 25.357,
-   "endSec": 29.07,
-   "text": "We just missed the nine o'clock boat, so we have to wait.",
-   "translationJa": "9 時の船にぎりぎり間に合わなかったので、待たなければなりません。",
+   "endSec": 29.716,
+   "text": "We just missed the nine o'clock boat, so ten works well for us.",
+   "translationJa": "9 時の船にぎりぎり間に合わなかったので、10 時でちょうどいいです。",
    "chunks": [
     {
      "text": "We just missed the nine o'clock boat,",
      "startSec": 25.357,
-     "endSec": 27.037
+     "endSec": 27.017
     },
     {
-     "text": "so we have to wait.",
-     "startSec": 27.377,
-     "endSec": 28.157
+     "text": "so ten works well for us.",
+     "startSec": 27.417,
+     "endSec": 28.837
     }
    ],
    "words": [
@@ -577,11 +577,11 @@
     {
      "text": "just",
      "startSec": 25.477,
-     "endSec": 25.637
+     "endSec": 25.657
     },
     {
      "text": "missed",
-     "startSec": 25.637,
+     "startSec": 25.657,
      "endSec": 25.917
     },
     {
@@ -602,32 +602,37 @@
     {
      "text": "boat,",
      "startSec": 26.697,
-     "endSec": 27.037
+     "endSec": 27.017
     },
     {
      "text": "so",
-     "startSec": 27.377,
-     "endSec": 27.517
+     "startSec": 27.417,
+     "endSec": 27.557
     },
     {
-     "text": "we",
-     "startSec": 27.517,
-     "endSec": 27.617
+     "text": "ten",
+     "startSec": 27.557,
+     "endSec": 27.817
     },
     {
-     "text": "have",
-     "startSec": 27.617,
-     "endSec": 27.797
+     "text": "works",
+     "startSec": 27.817,
+     "endSec": 28.077
     },
     {
-     "text": "to",
-     "startSec": 27.797,
-     "endSec": 27.937
+     "text": "well",
+     "startSec": 28.077,
+     "endSec": 28.377
     },
     {
-     "text": "wait.",
-     "startSec": 27.937,
-     "endSec": 28.157
+     "text": "for",
+     "startSec": 28.377,
+     "endSec": 28.597
+    },
+    {
+     "text": "us.",
+     "startSec": 28.597,
+     "endSec": 28.837
     }
    ],
    "linking": [
@@ -642,97 +647,97 @@
   {
    "index": 6,
    "speaker": "male",
-   "startSec": 29.57,
-   "endSec": 33.928,
+   "startSec": 30.216,
+   "endSec": 34.573,
    "text": "There is a small cafe just past the gate, and most people wait there.",
    "translationJa": "改札のすぐ先に小さなカフェがあって、ほとんどのお客さんはそこで待っています。",
    "chunks": [
     {
      "text": "There is a small cafe",
-     "startSec": 29.57,
-     "endSec": 30.63
+     "startSec": 30.216,
+     "endSec": 31.276
     },
     {
      "text": "just past the gate,",
-     "startSec": 30.63,
-     "endSec": 31.73
+     "startSec": 31.276,
+     "endSec": 32.376
     },
     {
      "text": "and most people wait there.",
-     "startSec": 31.73,
-     "endSec": 33.13
+     "startSec": 32.376,
+     "endSec": 33.776
     }
    ],
    "words": [
     {
      "text": "There",
-     "startSec": 29.57,
-     "endSec": 29.69
+     "startSec": 30.216,
+     "endSec": 30.336
     },
     {
      "text": "is",
-     "startSec": 29.69,
-     "endSec": 29.81
+     "startSec": 30.336,
+     "endSec": 30.456
     },
     {
      "text": "a",
-     "startSec": 29.81,
-     "endSec": 29.91
+     "startSec": 30.456,
+     "endSec": 30.556
     },
     {
      "text": "small",
-     "startSec": 29.91,
-     "endSec": 30.19
+     "startSec": 30.556,
+     "endSec": 30.836
     },
     {
      "text": "cafe",
-     "startSec": 30.19,
-     "endSec": 30.63
+     "startSec": 30.836,
+     "endSec": 31.276
     },
     {
      "text": "just",
-     "startSec": 30.63,
-     "endSec": 31.01
+     "startSec": 31.276,
+     "endSec": 31.656
     },
     {
      "text": "past",
-     "startSec": 31.01,
-     "endSec": 31.29
+     "startSec": 31.656,
+     "endSec": 31.936
     },
     {
      "text": "the",
-     "startSec": 31.29,
-     "endSec": 31.51
+     "startSec": 31.936,
+     "endSec": 32.156
     },
     {
      "text": "gate,",
-     "startSec": 31.51,
-     "endSec": 31.73
+     "startSec": 32.156,
+     "endSec": 32.376
     },
     {
      "text": "and",
-     "startSec": 31.73,
-     "endSec": 32.09
+     "startSec": 32.376,
+     "endSec": 32.736
     },
     {
      "text": "most",
-     "startSec": 32.09,
-     "endSec": 32.25
+     "startSec": 32.736,
+     "endSec": 32.896
     },
     {
      "text": "people",
-     "startSec": 32.25,
-     "endSec": 32.53
+     "startSec": 32.896,
+     "endSec": 33.176
     },
     {
      "text": "wait",
-     "startSec": 32.53,
-     "endSec": 32.81
+     "startSec": 33.176,
+     "endSec": 33.456
     },
     {
      "text": "there.",
-     "startSec": 32.81,
-     "endSec": 33.13
+     "startSec": 33.456,
+     "endSec": 33.776
     }
    ],
    "linking": [
@@ -753,82 +758,82 @@
   {
    "index": 7,
    "speaker": "female",
-   "startSec": 34.428,
-   "endSec": 38.533,
+   "startSec": 35.073,
+   "endSec": 39.179,
    "text": "Does the cafe sell sandwiches or anything warm for a cold morning?",
    "translationJa": "そのカフェはサンドイッチや、寒い朝に温かいものを売っていますか。",
    "chunks": [
     {
      "text": "Does the cafe sell sandwiches",
-     "startSec": 34.428,
-     "endSec": 35.748
+     "startSec": 35.073,
+     "endSec": 36.393
     },
     {
      "text": "or anything warm for a cold morning?",
-     "startSec": 35.748,
-     "endSec": 37.608
+     "startSec": 36.393,
+     "endSec": 38.253
     }
    ],
    "words": [
     {
      "text": "Does",
-     "startSec": 34.428,
-     "endSec": 34.568
+     "startSec": 35.073,
+     "endSec": 35.213
     },
     {
      "text": "the",
-     "startSec": 34.568,
-     "endSec": 34.688
+     "startSec": 35.213,
+     "endSec": 35.333
     },
     {
      "text": "cafe",
-     "startSec": 34.688,
-     "endSec": 34.868
+     "startSec": 35.333,
+     "endSec": 35.513
     },
     {
      "text": "sell",
-     "startSec": 34.868,
-     "endSec": 35.328
+     "startSec": 35.513,
+     "endSec": 35.973
     },
     {
      "text": "sandwiches",
-     "startSec": 35.328,
-     "endSec": 35.748
+     "startSec": 35.973,
+     "endSec": 36.393
     },
     {
      "text": "or",
-     "startSec": 35.748,
-     "endSec": 36.148
+     "startSec": 36.393,
+     "endSec": 36.793
     },
     {
      "text": "anything",
-     "startSec": 36.148,
-     "endSec": 36.348
+     "startSec": 36.793,
+     "endSec": 36.993
     },
     {
      "text": "warm",
-     "startSec": 36.348,
-     "endSec": 36.748
+     "startSec": 36.993,
+     "endSec": 37.393
     },
     {
      "text": "for",
-     "startSec": 36.748,
-     "endSec": 36.988
+     "startSec": 37.393,
+     "endSec": 37.633
     },
     {
      "text": "a",
-     "startSec": 36.988,
-     "endSec": 37.048
+     "startSec": 37.633,
+     "endSec": 37.693
     },
     {
      "text": "cold",
-     "startSec": 37.048,
-     "endSec": 37.248
+     "startSec": 37.693,
+     "endSec": 37.893
     },
     {
      "text": "morning?",
-     "startSec": 37.248,
-     "endSec": 37.608
+     "startSec": 37.893,
+     "endSec": 38.253
     }
    ],
    "linking": [
@@ -843,152 +848,152 @@
   {
    "index": 8,
    "speaker": "male",
-   "startSec": 39.033,
-   "endSec": 46.832,
+   "startSec": 39.679,
+   "endSec": 47.477,
    "text": "Yes, and the egg sandwiches are the most popular item. They cost 300 yen each, and they usually sell out just before noon.",
    "translationJa": "はい。たまごサンドが一番人気で、1 つ 300 円です。お昼前にはたいてい売り切れてしまいます。",
    "chunks": [
     {
      "text": "Yes,",
-     "startSec": 39.033,
-     "endSec": 39.253
+     "startSec": 39.679,
+     "endSec": 39.899
     },
     {
      "text": "and the egg sandwiches",
-     "startSec": 39.253,
-     "endSec": 40.293
+     "startSec": 39.899,
+     "endSec": 40.939
     },
     {
      "text": "are the most popular item.",
-     "startSec": 40.293,
-     "endSec": 41.773
+     "startSec": 40.939,
+     "endSec": 42.419
     },
     {
      "text": "They cost 300 yen each,",
-     "startSec": 42.273,
-     "endSec": 43.873
+     "startSec": 42.919,
+     "endSec": 44.519
     },
     {
      "text": "and they usually sell out just before noon.",
-     "startSec": 43.873,
-     "endSec": 45.953
+     "startSec": 44.519,
+     "endSec": 46.599
     }
    ],
    "words": [
     {
      "text": "Yes,",
-     "startSec": 39.033,
-     "endSec": 39.253
+     "startSec": 39.679,
+     "endSec": 39.899
     },
     {
      "text": "and",
-     "startSec": 39.253,
-     "endSec": 39.633
+     "startSec": 39.899,
+     "endSec": 40.279
     },
     {
      "text": "the",
-     "startSec": 39.633,
-     "endSec": 39.733
+     "startSec": 40.279,
+     "endSec": 40.379
     },
     {
      "text": "egg",
-     "startSec": 39.733,
-     "endSec": 39.913
+     "startSec": 40.379,
+     "endSec": 40.559
     },
     {
      "text": "sandwiches",
-     "startSec": 39.913,
-     "endSec": 40.293
+     "startSec": 40.559,
+     "endSec": 40.939
     },
     {
      "text": "are",
-     "startSec": 40.293,
-     "endSec": 40.693
+     "startSec": 40.939,
+     "endSec": 41.339
     },
     {
      "text": "the",
-     "startSec": 40.693,
-     "endSec": 40.793
+     "startSec": 41.339,
+     "endSec": 41.439
     },
     {
      "text": "most",
-     "startSec": 40.793,
-     "endSec": 40.933
+     "startSec": 41.439,
+     "endSec": 41.579
     },
     {
      "text": "popular",
-     "startSec": 40.933,
-     "endSec": 41.413
+     "startSec": 41.579,
+     "endSec": 42.059
     },
     {
      "text": "item.",
-     "startSec": 41.413,
-     "endSec": 41.773
+     "startSec": 42.059,
+     "endSec": 42.419
     },
     {
      "text": "They",
-     "startSec": 42.273,
-     "endSec": 42.373
+     "startSec": 42.919,
+     "endSec": 43.019
     },
     {
      "text": "cost",
-     "startSec": 42.373,
-     "endSec": 42.573
+     "startSec": 43.019,
+     "endSec": 43.219
     },
     {
      "text": "300",
-     "startSec": 42.573,
-     "endSec": 42.993
+     "startSec": 43.219,
+     "endSec": 43.639
     },
     {
      "text": "yen",
-     "startSec": 42.993,
-     "endSec": 43.473
+     "startSec": 43.639,
+     "endSec": 44.119
     },
     {
      "text": "each,",
-     "startSec": 43.473,
-     "endSec": 43.873
+     "startSec": 44.119,
+     "endSec": 44.519
     },
     {
      "text": "and",
-     "startSec": 43.873,
-     "endSec": 44.153
+     "startSec": 44.519,
+     "endSec": 44.799
     },
     {
      "text": "they",
-     "startSec": 44.153,
-     "endSec": 44.233
+     "startSec": 44.799,
+     "endSec": 44.879
     },
     {
      "text": "usually",
-     "startSec": 44.233,
-     "endSec": 44.453
+     "startSec": 44.879,
+     "endSec": 45.099
     },
     {
      "text": "sell",
-     "startSec": 44.453,
-     "endSec": 44.873
+     "startSec": 45.099,
+     "endSec": 45.519
     },
     {
      "text": "out",
-     "startSec": 44.873,
-     "endSec": 45.093
+     "startSec": 45.519,
+     "endSec": 45.739
     },
     {
      "text": "just",
-     "startSec": 45.093,
-     "endSec": 45.333
+     "startSec": 45.739,
+     "endSec": 45.979
     },
     {
      "text": "before",
-     "startSec": 45.333,
-     "endSec": 45.653
+     "startSec": 45.979,
+     "endSec": 46.299
     },
     {
      "text": "noon.",
-     "startSec": 45.653,
-     "endSec": 45.953
+     "startSec": 46.299,
+     "endSec": 46.599
     }
    ],
    "linking": [
@@ -1009,92 +1014,92 @@
   {
    "index": 9,
    "speaker": "female",
-   "startSec": 47.332,
-   "endSec": 51.154,
+   "startSec": 47.977,
+   "endSec": 51.799,
    "text": "We'll grab a few and come back here just before ten. Thank you.",
-   "translationJa": "いくつか買って、10 時のすぐ前にここへ戻ってきます。ありがとうございます。",
+   "translationJa": "いくつか買って、10 時少し前にここへ戻ってきます。ありがとうございます。",
    "chunks": [
     {
      "text": "We'll grab a few",
-     "startSec": 47.332,
-     "endSec": 48.072
+     "startSec": 47.977,
+     "endSec": 48.717
     },
     {
      "text": "and come back here just before ten.",
-     "startSec": 48.072,
-     "endSec": 49.812
+     "startSec": 48.717,
+     "endSec": 50.457
     },
     {
      "text": "Thank you.",
-     "startSec": 50.232,
-     "endSec": 50.812
+     "startSec": 50.877,
+     "endSec": 51.457
     }
    ],
    "words": [
     {
      "text": "We'll",
-     "startSec": 47.332,
-     "endSec": 47.552
+     "startSec": 47.977,
+     "endSec": 48.197
     },
     {
      "text": "grab",
-     "startSec": 47.552,
-     "endSec": 47.752
+     "startSec": 48.197,
+     "endSec": 48.397
     },
     {
      "text": "a",
-     "startSec": 47.752,
-     "endSec": 47.912
+     "startSec": 48.397,
+     "endSec": 48.557
     },
     {
      "text": "few",
-     "startSec": 47.912,
-     "endSec": 48.072
+     "startSec": 48.557,
+     "endSec": 48.717
     },
     {
      "text": "and",
-     "startSec": 48.072,
-     "endSec": 48.252
+     "startSec": 48.717,
+     "endSec": 48.897
     },
     {
      "text": "come",
-     "startSec": 48.252,
-     "endSec": 48.392
+     "startSec": 48.897,
+     "endSec": 49.037
     },
     {
      "text": "back",
-     "startSec": 48.392,
-     "endSec": 48.632
+     "startSec": 49.037,
+     "endSec": 49.277
     },
     {
      "text": "here",
-     "startSec": 48.632,
-     "endSec": 48.872
+     "startSec": 49.277,
+     "endSec": 49.517
     },
     {
      "text": "just",
-     "startSec": 48.872,
-     "endSec": 49.172
+     "startSec": 49.517,
+     "endSec": 49.817
     },
     {
      "text": "before",
-     "startSec": 49.172,
-     "endSec": 49.392
+     "startSec": 49.817,
+     "endSec": 50.037
     },
     {
      "text": "ten.",
-     "startSec": 49.392,
-     "endSec": 49.812
+     "startSec": 50.037,
+     "endSec": 50.457
     },
     {
      "text": "Thank",
-     "startSec": 50.232,
-     "endSec": 50.532
+     "startSec": 50.877,
+     "endSec": 51.177
     },
     {
      "text": "you.",
-     "startSec": 50.532,
-     "endSec": 50.812
+     "startSec": 51.177,
+     "endSec": 51.457
     }
    ],
    "linking": [

@@ -6,7 +6,7 @@
  "level": "beginner",
  "category": "convenience-store",
  "audio": "audio.m4a",
- "durationSec": 46.296,
+ "durationSec": 51.352,
  "speakerNames": {
   "female": "Customer",
   "male": "Clerk"
@@ -18,7 +18,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-30T02:30:13Z",
+ "generatedAtUtc": "2026-12-30T02:34:45Z",
  "sentences": [
   {
    "index": 0,
@@ -536,7 +536,7 @@
     {
      "text": "Thanks,",
      "startSec": 21.911,
-     "endSec": 22.191
+     "endSec": 22.211
     },
     {
      "text": "I'll",
@@ -597,116 +597,206 @@
    "index": 6,
    "speaker": "male",
    "startSec": 26.232,
-   "endSec": 33.332,
-   "text": "They're 180 yen, and the coffee is 120 yen. So those come to 300 yen in total, please.",
-   "translationJa": "ラーメンは 180 円、コーヒーは 120 円です。ですのでこの 2 点で合計 300 円になります。",
+   "endSec": 38.387,
+   "text": "The noodles are 180 yen, and the coffee is 120 yen. Together with the charger and the batteries, that comes to 1,300 yen in total, please. I'll ring it all up for you now.",
+   "translationJa": "ラーメンは 180 円、コーヒーは 120 円です。充電器と電池と合わせて、合計 1,300 円になります。ただ今まとめてお会計します。",
    "chunks": [
     {
-     "text": "They're 180 yen,",
+     "text": "The noodles are 180 yen,",
      "startSec": 26.232,
-     "endSec": 27.392
+     "endSec": 27.852
     },
     {
      "text": "and the coffee is 120 yen.",
-     "startSec": 27.392,
-     "endSec": 29.432
+     "startSec": 27.852,
+     "endSec": 29.932
     },
     {
-     "text": "So those come to 300 yen in total, please.",
-     "startSec": 30.132,
-     "endSec": 32.652
+     "text": "Together with the charger and the batteries,",
+     "startSec": 30.632,
+     "endSec": 32.452
+    },
+    {
+     "text": "that comes to 1,300 yen in total, please.",
+     "startSec": 32.772,
+     "endSec": 35.592
+    },
+    {
+     "text": "I'll ring it all up for you now.",
+     "startSec": 36.592,
+     "endSec": 37.852
     }
    ],
    "words": [
     {
-     "text": "They're",
+     "text": "The",
      "startSec": 26.232,
-     "endSec": 26.392
+     "endSec": 26.332
+    },
+    {
+     "text": "noodles",
+     "startSec": 26.332,
+     "endSec": 26.532
+    },
+    {
+     "text": "are",
+     "startSec": 26.532,
+     "endSec": 26.832
     },
     {
      "text": "180",
-     "startSec": 26.392,
-     "endSec": 26.812
+     "startSec": 26.832,
+     "endSec": 27.272
     },
     {
      "text": "yen,",
-     "startSec": 26.812,
-     "endSec": 27.392
-    },
-    {
-     "text": "and",
-     "startSec": 27.392,
-     "endSec": 27.772
-    },
-    {
-     "text": "the",
-     "startSec": 27.772,
+     "startSec": 27.272,
      "endSec": 27.852
     },
     {
-     "text": "coffee",
+     "text": "and",
      "startSec": 27.852,
-     "endSec": 28.132
+     "endSec": 28.252
+    },
+    {
+     "text": "the",
+     "startSec": 28.252,
+     "endSec": 28.332
+    },
+    {
+     "text": "coffee",
+     "startSec": 28.332,
+     "endSec": 28.552
     },
     {
      "text": "is",
-     "startSec": 28.132,
-     "endSec": 28.392
+     "startSec": 28.552,
+     "endSec": 28.872
     },
     {
      "text": "120",
-     "startSec": 28.392,
-     "endSec": 28.752
+     "startSec": 28.872,
+     "endSec": 29.152
     },
     {
      "text": "yen.",
-     "startSec": 28.752,
-     "endSec": 29.432
+     "startSec": 29.152,
+     "endSec": 29.932
     },
     {
-     "text": "So",
-     "startSec": 30.132,
-     "endSec": 30.412
+     "text": "Together",
+     "startSec": 30.632,
+     "endSec": 30.952
     },
     {
-     "text": "those",
-     "startSec": 30.412,
-     "endSec": 30.572
+     "text": "with",
+     "startSec": 30.952,
+     "endSec": 31.272
     },
     {
-     "text": "come",
-     "startSec": 30.572,
-     "endSec": 30.812
+     "text": "the",
+     "startSec": 31.272,
+     "endSec": 31.392
+    },
+    {
+     "text": "charger",
+     "startSec": 31.392,
+     "endSec": 31.672
+    },
+    {
+     "text": "and",
+     "startSec": 31.672,
+     "endSec": 31.992
+    },
+    {
+     "text": "the",
+     "startSec": 31.992,
+     "endSec": 32.072
+    },
+    {
+     "text": "batteries,",
+     "startSec": 32.072,
+     "endSec": 32.452
+    },
+    {
+     "text": "that",
+     "startSec": 32.772,
+     "endSec": 32.892
+    },
+    {
+     "text": "comes",
+     "startSec": 32.892,
+     "endSec": 33.072
     },
     {
      "text": "to",
-     "startSec": 30.812,
-     "endSec": 30.972
+     "startSec": 33.072,
+     "endSec": 33.272
     },
     {
-     "text": "300",
-     "startSec": 30.972,
-     "endSec": 31.232
+     "text": "1,300",
+     "startSec": 33.272,
+     "endSec": 34.072
     },
     {
      "text": "yen",
-     "startSec": 31.232,
-     "endSec": 31.752
+     "startSec": 34.072,
+     "endSec": 34.652
     },
     {
      "text": "in",
-     "startSec": 31.752,
-     "endSec": 31.912
+     "startSec": 34.652,
+     "endSec": 34.832
     },
     {
      "text": "total,",
-     "startSec": 31.912,
-     "endSec": 32.172
+     "startSec": 34.832,
+     "endSec": 35.032
     },
     {
      "text": "please.",
-     "startSec": 32.472,
-     "endSec": 32.652
+     "startSec": 35.412,
+     "endSec": 35.592
+    },
+    {
+     "text": "I'll",
+     "startSec": 36.592,
+     "endSec": 36.732
+    },
+    {
+     "text": "ring",
+     "startSec": 36.732,
+     "endSec": 36.852
+    },
+    {
+     "text": "it",
+     "startSec": 36.852,
+     "endSec": 37.012
+    },
+    {
+     "text": "all",
+     "startSec": 37.012,
+     "endSec": 37.152
+    },
+    {
+     "text": "up",
+     "startSec": 37.152,
+     "endSec": 37.332
+    },
+    {
+     "text": "for",
+     "startSec": 37.332,
+     "endSec": 37.492
+    },
+    {
+     "text": "you",
+     "startSec": 37.492,
+     "endSec": 37.612
+    },
+    {
+     "text": "now.",
+     "startSec": 37.612,
+     "endSec": 37.852
     }
    ],
    "linking": [
@@ -714,95 +804,95 @@
      "span": "and the coffee",
      "type": "weak-form",
      "ipa": "/ən‿ðə‿ˈkɔfi/",
-     "noteJa": "and は /ən/、the は /ðə/ に弱り、「アンド ザ コーヒー」ではなく「アンザコーヒー」のように聞こえます。"
+     "noteJa": "and は /ən/、the は /ðə/ に弱り、「アンド ザ コーヒー」ではなく「アンザカフィ」のように聞こえます。"
     },
     {
-     "span": "come to 300 yen",
+     "span": "that comes to",
      "type": "weak-form",
-     "ipa": "/kʌm‿tə‿ˈθriː ˈhʌndrəd‿jɛn/",
-     "noteJa": "to は /tuː/ ではなく /tə/ に弱り、「カム トゥー スリーハンドレッド イェン」ではなく「カムタスリーハンドレッドイェン」のように聞こえます。"
+     "ipa": "/ðæt‿kʌmz‿tə/",
+     "noteJa": "that は /ðæt/ ではなく弱く、to は /tuː/ ではなく /tə/ に弱り、「ザット カムズ トゥー」ではなく「ザッカムズタ」のように聞こえます。"
     }
    ]
   },
   {
    "index": 7,
    "speaker": "female",
-   "startSec": 33.832,
-   "endSec": 37.324,
+   "startSec": 38.887,
+   "endSec": 42.379,
    "text": "Can I pay with a credit card, or is it cash only?",
    "translationJa": "クレジットカードで支払えますか。それとも現金だけですか。",
    "chunks": [
     {
      "text": "Can I pay with a credit card,",
-     "startSec": 33.832,
-     "endSec": 35.152
+     "startSec": 38.887,
+     "endSec": 40.207
     },
     {
      "text": "or is it cash only?",
-     "startSec": 35.452,
-     "endSec": 36.372
+     "startSec": 40.507,
+     "endSec": 41.427
     }
    ],
    "words": [
     {
      "text": "Can",
-     "startSec": 33.832,
-     "endSec": 33.972
+     "startSec": 38.887,
+     "endSec": 39.027
     },
     {
      "text": "I",
-     "startSec": 33.972,
-     "endSec": 34.092
+     "startSec": 39.027,
+     "endSec": 39.147
     },
     {
      "text": "pay",
-     "startSec": 34.092,
-     "endSec": 34.272
+     "startSec": 39.147,
+     "endSec": 39.327
     },
     {
      "text": "with",
-     "startSec": 34.272,
-     "endSec": 34.472
+     "startSec": 39.327,
+     "endSec": 39.527
     },
     {
      "text": "a",
-     "startSec": 34.472,
-     "endSec": 34.552
+     "startSec": 39.527,
+     "endSec": 39.607
     },
     {
      "text": "credit",
-     "startSec": 34.552,
-     "endSec": 34.792
+     "startSec": 39.607,
+     "endSec": 39.847
     },
     {
      "text": "card,",
-     "startSec": 34.792,
-     "endSec": 35.152
+     "startSec": 39.847,
+     "endSec": 40.207
     },
     {
      "text": "or",
-     "startSec": 35.452,
-     "endSec": 35.592
+     "startSec": 40.507,
+     "endSec": 40.647
     },
     {
      "text": "is",
-     "startSec": 35.592,
-     "endSec": 35.732
+     "startSec": 40.647,
+     "endSec": 40.787
     },
     {
      "text": "it",
-     "startSec": 35.732,
-     "endSec": 35.852
+     "startSec": 40.787,
+     "endSec": 40.907
     },
     {
      "text": "cash",
-     "startSec": 35.852,
-     "endSec": 36.032
+     "startSec": 40.907,
+     "endSec": 41.087
     },
     {
      "text": "only?",
-     "startSec": 36.032,
-     "endSec": 36.372
+     "startSec": 41.087,
+     "endSec": 41.427
     }
    ],
    "linking": [
@@ -823,107 +913,107 @@
   {
    "index": 8,
    "speaker": "male",
-   "startSec": 37.824,
-   "endSec": 42.585,
+   "startSec": 42.879,
+   "endSec": 47.641,
    "text": "Of course. A bag is five yen, but you can use a small one for free.",
    "translationJa": "もちろんです。袋は 5 円ですが、小さい袋は無料で使えます。",
    "chunks": [
     {
      "text": "Of course.",
-     "startSec": 37.824,
-     "endSec": 38.164
+     "startSec": 42.879,
+     "endSec": 43.219
     },
     {
      "text": "A bag is five yen,",
-     "startSec": 38.664,
-     "endSec": 39.824
+     "startSec": 43.719,
+     "endSec": 44.879
     },
     {
      "text": "but you can use a small one for free.",
-     "startSec": 40.104,
-     "endSec": 41.744
+     "startSec": 45.159,
+     "endSec": 46.799
     }
    ],
    "words": [
     {
      "text": "Of",
-     "startSec": 37.824,
-     "endSec": 37.944
+     "startSec": 42.879,
+     "endSec": 42.999
     },
     {
      "text": "course.",
-     "startSec": 37.944,
-     "endSec": 38.164
+     "startSec": 42.999,
+     "endSec": 43.219
     },
     {
      "text": "A",
-     "startSec": 38.664,
-     "endSec": 38.784
+     "startSec": 43.719,
+     "endSec": 43.839
     },
     {
      "text": "bag",
-     "startSec": 38.784,
-     "endSec": 38.964
+     "startSec": 43.839,
+     "endSec": 44.019
     },
     {
      "text": "is",
-     "startSec": 38.964,
-     "endSec": 39.184
+     "startSec": 44.019,
+     "endSec": 44.239
     },
     {
      "text": "five",
-     "startSec": 39.184,
-     "endSec": 39.464
+     "startSec": 44.239,
+     "endSec": 44.519
     },
     {
      "text": "yen,",
-     "startSec": 39.464,
-     "endSec": 39.824
+     "startSec": 44.519,
+     "endSec": 44.879
     },
     {
      "text": "but",
-     "startSec": 40.104,
-     "endSec": 40.204
+     "startSec": 45.159,
+     "endSec": 45.259
     },
     {
      "text": "you",
-     "startSec": 40.204,
-     "endSec": 40.304
+     "startSec": 45.259,
+     "endSec": 45.359
     },
     {
      "text": "can",
-     "startSec": 40.304,
-     "endSec": 40.424
+     "startSec": 45.359,
+     "endSec": 45.479
     },
     {
      "text": "use",
-     "startSec": 40.424,
-     "endSec": 40.584
+     "startSec": 45.479,
+     "endSec": 45.639
     },
     {
      "text": "a",
-     "startSec": 40.584,
-     "endSec": 40.724
+     "startSec": 45.639,
+     "endSec": 45.779
     },
     {
      "text": "small",
-     "startSec": 40.724,
-     "endSec": 41.004
+     "startSec": 45.779,
+     "endSec": 46.059
     },
     {
      "text": "one",
-     "startSec": 41.004,
-     "endSec": 41.264
+     "startSec": 46.059,
+     "endSec": 46.319
     },
     {
      "text": "for",
-     "startSec": 41.264,
-     "endSec": 41.424
+     "startSec": 46.319,
+     "endSec": 46.479
     },
     {
      "text": "free.",
-     "startSec": 41.424,
-     "endSec": 41.744
+     "startSec": 46.479,
+     "endSec": 46.799
     }
    ],
    "linking": [
@@ -938,72 +1028,72 @@
   {
    "index": 9,
    "speaker": "female",
-   "startSec": 43.085,
-   "endSec": 46.296,
+   "startSec": 48.141,
+   "endSec": 51.352,
    "text": "A small one is fine. Thank you for your help.",
    "translationJa": "小さいので大丈夫です。ありがとうございます。",
    "chunks": [
     {
      "text": "A small one is fine.",
-     "startSec": 43.085,
-     "endSec": 44.245
+     "startSec": 48.141,
+     "endSec": 49.301
     },
     {
      "text": "Thank you for your help.",
-     "startSec": 44.845,
-     "endSec": 45.745
+     "startSec": 49.901,
+     "endSec": 50.801
     }
    ],
    "words": [
     {
      "text": "A",
-     "startSec": 43.085,
-     "endSec": 43.185
+     "startSec": 48.141,
+     "endSec": 48.241
     },
     {
      "text": "small",
-     "startSec": 43.185,
-     "endSec": 43.445
+     "startSec": 48.241,
+     "endSec": 48.501
     },
     {
      "text": "one",
-     "startSec": 43.445,
-     "endSec": 43.745
+     "startSec": 48.501,
+     "endSec": 48.801
     },
     {
      "text": "is",
-     "startSec": 43.745,
-     "endSec": 43.925
+     "startSec": 48.801,
+     "endSec": 48.981
     },
     {
      "text": "fine.",
-     "startSec": 43.925,
-     "endSec": 44.245
+     "startSec": 48.981,
+     "endSec": 49.301
     },
     {
      "text": "Thank",
-     "startSec": 44.845,
-     "endSec": 44.985
+     "startSec": 49.901,
+     "endSec": 50.041
     },
     {
      "text": "you",
-     "startSec": 44.985,
-     "endSec": 45.185
+     "startSec": 50.041,
+     "endSec": 50.241
     },
     {
      "text": "for",
-     "startSec": 45.185,
-     "endSec": 45.325
+     "startSec": 50.241,
+     "endSec": 50.381
     },
     {
      "text": "your",
-     "startSec": 45.325,
-     "endSec": 45.465
+     "startSec": 50.381,
+     "endSec": 50.521
     },
     {
      "text": "help.",
-     "startSec": 45.465,
-     "endSec": 45.745
+     "startSec": 50.521,
+     "endSec": 50.801
     }
    ],
    "linking": [

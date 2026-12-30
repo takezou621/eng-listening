@@ -142,25 +142,27 @@
     {
       "index": 7,
       "speaker": "male",
-      "text": "They're 180 yen, and the coffee is 120 yen. So those come to 300 yen in total, please.",
+      "text": "The noodles are 180 yen, and the coffee is 120 yen. Together with the charger and the batteries, that comes to 1,300 yen in total, please. I'll ring it all up for you now.",
       "chunks": [
-        "They're 180 yen,",
+        "The noodles are 180 yen,",
         "and the coffee is 120 yen.",
-        "So those come to 300 yen in total, please."
+        "Together with the charger and the batteries,",
+        "that comes to 1,300 yen in total, please.",
+        "I'll ring it all up for you now."
       ],
-      "translationJa": "ラーメンは 180 円、コーヒーは 120 円です。ですのでこの 2 点で合計 300 円になります。",
+      "translationJa": "ラーメンは 180 円、コーヒーは 120 円です。充電器と電池と合わせて、合計 1,300 円になります。ただ今まとめてお会計します。",
       "linking": [
         {
           "span": "and the coffee",
           "type": "weak-form",
           "ipa": "/ən‿ðə‿ˈkɔfi/",
-          "noteJa": "and は /ən/、the は /ðə/ に弱り、「アンド ザ コーヒー」ではなく「アンザコーヒー」のように聞こえます。"
+          "noteJa": "and は /ən/、the は /ðə/ に弱り、「アンド ザ コーヒー」ではなく「アンザカフィ」のように聞こえます。"
         },
         {
-          "span": "come to 300 yen",
+          "span": "that comes to",
           "type": "weak-form",
-          "ipa": "/kʌm‿tə‿ˈθriː ˈhʌndrəd‿jɛn/",
-          "noteJa": "to は /tuː/ ではなく /tə/ に弱り、「カム トゥー スリーハンドレッド イェン」ではなく「カムタスリーハンドレッドイェン」のように聞こえます。"
+          "ipa": "/ðæt‿kʌmz‿tə/",
+          "noteJa": "that は /ðæt/ ではなく弱く、to は /tuː/ ではなく /tə/ に弱り、「ザット カムズ トゥー」ではなく「ザッカムズタ」のように聞こえます。"
         }
       ]
     },
