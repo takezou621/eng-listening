@@ -1,0 +1,109 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "at-the-convenience-store",
+ "lines": {
+  "L01_male.wav": {
+   "index": 1,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Good evening, and welcome in. Can I help you find anything today?",
+   "chars": 65,
+   "durationSec": 3.616,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_female.wav": {
+   "index": 2,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Yes, I'm looking for a phone charger and some batteries.",
+   "chars": 56,
+   "durationSec": 3.565,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_male.wav": {
+   "index": 3,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Chargers are at the back, and batteries are to the right of the register.",
+   "chars": 73,
+   "durationSec": 4.108,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_female.wav": {
+   "index": 4,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Got it. I'd also like some instant noodles and a cup of coffee.",
+   "chars": 63,
+   "durationSec": 3.922,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_male.wav": {
+   "index": 5,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Sure. The coffee is over there, and the microwave is next to it.",
+   "chars": 64,
+   "durationSec": 4.2,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_female.wav": {
+   "index": 6,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Thanks, I'll take those. And how much are the noodles?",
+   "chars": 54,
+   "durationSec": 3.821,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_male.wav": {
+   "index": 7,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "The noodles are 180 yen, and the coffee is 120 yen. Together with the charger and the batteries, that comes to 1,300 yen in total, please. I'll ring it all up for you now.",
+   "chars": 171,
+   "durationSec": 12.155,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_female.wav": {
+   "index": 8,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Can I pay with a credit card, or is it cash only?",
+   "chars": 49,
+   "durationSec": 3.492,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_male.wav": {
+   "index": 9,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Of course. A bag is five yen, but you can use a small one for free.",
+   "chars": 67,
+   "durationSec": 4.761,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_female.wav": {
+   "index": 10,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "A small one is fine. Thank you for your help.",
+   "chars": 45,
+   "durationSec": 3.211,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 171,
+  "lessonRequests": 1,
+  "monthChars": 137140,
+  "monthRequests": 1755,
+  "monthlyStopChars": 900000
+ }
+}

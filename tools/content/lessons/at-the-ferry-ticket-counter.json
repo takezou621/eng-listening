@@ -1,0 +1,213 @@
+{
+  "id": "at-the-ferry-ticket-counter",
+  "title": "At the Ferry Ticket Counter",
+  "titleJa": "フェリー切符売り場で発着時刻を聞く",
+  "type": "conversation",
+  "level": "beginner",
+  "category": "ferry-ticket",
+  "speakerNames": {
+    "female": "Customer",
+    "male": "Clerk"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "male",
+      "text": "Good morning. The next ferry leaves at ten, and the one after that is at twelve.",
+      "chunks": [
+        "Good morning.",
+        "The next ferry leaves at ten,",
+        "and the one after that is at twelve."
+      ],
+      "translationJa": "おはようございます。次のフェリーは 10 時発で、その次は 12 時です。",
+      "linking": [
+        {
+          "span": "The next ferry",
+          "type": "elision",
+          "ipa": "/ðə‿nɛks‿ˈfɛri/",
+          "noteJa": "next の語尾の /t/ が子音 /f/ の前で落ち、「ネクスト フェリー」ではなく「ネクスフェリー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "female",
+      "text": "Ten is perfect. How much is a ticket for an adult?",
+      "chunks": [
+        "Ten is perfect.",
+        "How much is a ticket for an adult?"
+      ],
+      "translationJa": "10 時でちょうどいいです。大人の切符はいくらですか。",
+      "linking": []
+    },
+    {
+      "index": 3,
+      "speaker": "male",
+      "text": "You must buy a ticket, and it's 450 yen. Children under six travel for free.",
+      "chunks": [
+        "You must buy a ticket,",
+        "and it's 450 yen.",
+        "Children under six travel for free."
+      ],
+      "translationJa": "チケットが必要で、450 円です。6 歳未満のお子さんは無料です。",
+      "linking": [
+        {
+          "span": "You must buy",
+          "type": "elision",
+          "ipa": "/ju‿mʌs‿ˈbaɪ/",
+          "noteJa": "must の語尾の /t/ が /b/ の前で落ち、「ユー マスト バイ」ではなく「ユーマスバイ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "female",
+      "text": "Great. Is this the last ferry of the day?",
+      "chunks": [
+        "Great.",
+        "Is this the last ferry of the day?"
+      ],
+      "translationJa": "いいですね。これが今日の最終便ですか。",
+      "linking": [
+        {
+          "span": "the last ferry of",
+          "type": "elision",
+          "ipa": "/ðə‿læs‿ˈfɛri‿əv/",
+          "noteJa": "last の語尾の /t/ が /f/ の前で落ち、「ラスト フェリー」ではなく「ラスフェリー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "male",
+      "text": "No, the last one is at eight. The first ferry of the day left at nine, so this is the next one.",
+      "chunks": [
+        "No, the last one is at eight.",
+        "The first ferry of the day left at nine,",
+        "so this is the next one."
+      ],
+      "translationJa": "いいえ、最終便は 20 時です。今日の最初の便は 9 時に出たので、これが次の便です。",
+      "linking": [
+        {
+          "span": "the last one",
+          "type": "elision",
+          "ipa": "/ðə‿læs‿wʌn/",
+          "noteJa": "last の /t/ が /w/ の前で落ち、「ザ ラスト ワン」ではなく「ザラスワン」のように聞こえます。"
+        },
+        {
+          "span": "The first ferry of",
+          "type": "elision",
+          "ipa": "/ðə‿fɜrs‿ˈfɛri‿əv/",
+          "noteJa": "first の語尾の /t/ が /f/ の前で落ち、「ファースト フェリー」ではなく「ファースフェリー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "female",
+      "text": "We just missed the nine o'clock boat, so ten works well for us.",
+      "chunks": [
+        "We just missed the nine o'clock boat,",
+        "so ten works well for us."
+      ],
+      "translationJa": "9 時の船にぎりぎり間に合わなかったので、10 時でちょうどいいです。",
+      "linking": [
+        {
+          "span": "We just missed",
+          "type": "elision",
+          "ipa": "/wi‿dʒʌs‿mɪst/",
+          "noteJa": "just の語尾の /t/ が /m/ の前で落ち、「ウィ ジャスト ミスト」ではなく「ウィジャスミスト」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "male",
+      "text": "There is a small cafe just past the gate, and most people wait there.",
+      "chunks": [
+        "There is a small cafe",
+        "just past the gate,",
+        "and most people wait there."
+      ],
+      "translationJa": "改札のすぐ先に小さなカフェがあって、ほとんどのお客さんはそこで待っています。",
+      "linking": [
+        {
+          "span": "just past the gate,",
+          "type": "elision",
+          "ipa": "/dʒʌs‿pæst‿ðə‿ɡeɪt/",
+          "noteJa": "just の /t/ が /p/ の前で落ち、「ジャスト パスト」ではなく「ジャスパスト」のように聞こえます。"
+        },
+        {
+          "span": "and most people",
+          "type": "elision",
+          "ipa": "/ən‿moʊs‿ˈpiːpəl/",
+          "noteJa": "most の語尾の /t/ が /p/ の前で落ち、「モースト ピープル」ではなく「モースピープル」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "female",
+      "text": "Does the cafe sell sandwiches or anything warm for a cold morning?",
+      "chunks": [
+        "Does the cafe sell sandwiches",
+        "or anything warm for a cold morning?"
+      ],
+      "translationJa": "そのカフェはサンドイッチや、寒い朝に温かいものを売っていますか。",
+      "linking": [
+        {
+          "span": "sell sandwiches or",
+          "type": "elision",
+          "ipa": "/sɛl‿ˈsænwɪtʃɪz‿ər/",
+          "noteJa": "sandwiches の /d/ が落ち、「サンドウィッチズ」ではなく「サンウィッチズ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "male",
+      "text": "Yes, and the egg sandwiches are the most popular item. They cost 300 yen each, and they usually sell out just before noon.",
+      "chunks": [
+        "Yes,",
+        "and the egg sandwiches",
+        "are the most popular item.",
+        "They cost 300 yen each,",
+        "and they usually sell out just before noon."
+      ],
+      "translationJa": "はい。たまごサンドが一番人気で、1 つ 300 円です。お昼前にはたいてい売り切れてしまいます。",
+      "linking": [
+        {
+          "span": "the most popular item.",
+          "type": "elision",
+          "ipa": "/ðə‿moʊs‿ˈpɑpjələr‿ˈaɪtəm/",
+          "noteJa": "most の /t/ が /p/ の前で落ち、「ザ モースト ポピュラー」ではなく「ザモースポピュラー」のように聞こえます。"
+        },
+        {
+          "span": "just before noon.",
+          "type": "elision",
+          "ipa": "/dʒʌs‿bɪˈfɔr‿ˈnun/",
+          "noteJa": "just の /t/ が /b/ の前で落ち、「ジャスト ビフォア ヌーン」ではなく「ジャスビフォアヌーン」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "female",
+      "text": "We'll grab a few and come back here just before ten. Thank you.",
+      "chunks": [
+        "We'll grab a few",
+        "and come back here just before ten.",
+        "Thank you."
+      ],
+      "translationJa": "いくつか買って、10 時少し前にここへ戻ってきます。ありがとうございます。",
+      "linking": [
+        {
+          "span": "just before ten.",
+          "type": "elision",
+          "ipa": "/dʒʌs‿bɪˈfɔr‿ˈtɛn/",
+          "noteJa": "just の /t/ が /b/ の前で落ち、「ジャスト ビフォア テン」ではなく「ジャスビフォアテン」のように聞こえます。"
+        }
+      ]
+    }
+  ]
+}

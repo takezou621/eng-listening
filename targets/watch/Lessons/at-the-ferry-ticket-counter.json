@@ -1,0 +1,1115 @@
+{
+ "id": "at-the-ferry-ticket-counter",
+ "title": "At the Ferry Ticket Counter",
+ "titleJa": "フェリー切符売り場で発着時刻を聞く",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "ferry-ticket",
+ "audio": "audio.m4a",
+ "durationSec": 51.799,
+ "speakerNames": {
+  "female": "Customer",
+  "male": "Clerk"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-30T02:34:50Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "male",
+   "startSec": 0.0,
+   "endSec": 4.822,
+   "text": "Good morning. The next ferry leaves at ten, and the one after that is at twelve.",
+   "translationJa": "おはようございます。次のフェリーは 10 時発で、その次は 12 時です。",
+   "chunks": [
+    {
+     "text": "Good morning.",
+     "startSec": 0.0,
+     "endSec": 0.46
+    },
+    {
+     "text": "The next ferry leaves at ten,",
+     "startSec": 0.8,
+     "endSec": 2.26
+    },
+    {
+     "text": "and the one after that is at twelve.",
+     "startSec": 2.26,
+     "endSec": 3.96
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 0.0,
+     "endSec": 0.14
+    },
+    {
+     "text": "morning.",
+     "startSec": 0.14,
+     "endSec": 0.46
+    },
+    {
+     "text": "The",
+     "startSec": 0.8,
+     "endSec": 0.9
+    },
+    {
+     "text": "next",
+     "startSec": 0.9,
+     "endSec": 1.06
+    },
+    {
+     "text": "ferry",
+     "startSec": 1.06,
+     "endSec": 1.42
+    },
+    {
+     "text": "leaves",
+     "startSec": 1.42,
+     "endSec": 1.78
+    },
+    {
+     "text": "at",
+     "startSec": 1.78,
+     "endSec": 1.98
+    },
+    {
+     "text": "ten,",
+     "startSec": 1.98,
+     "endSec": 2.26
+    },
+    {
+     "text": "and",
+     "startSec": 2.26,
+     "endSec": 2.64
+    },
+    {
+     "text": "the",
+     "startSec": 2.64,
+     "endSec": 2.74
+    },
+    {
+     "text": "one",
+     "startSec": 2.74,
+     "endSec": 2.9
+    },
+    {
+     "text": "after",
+     "startSec": 2.9,
+     "endSec": 3.2
+    },
+    {
+     "text": "that",
+     "startSec": 3.2,
+     "endSec": 3.4
+    },
+    {
+     "text": "is",
+     "startSec": 3.4,
+     "endSec": 3.52
+    },
+    {
+     "text": "at",
+     "startSec": 3.52,
+     "endSec": 3.62
+    },
+    {
+     "text": "twelve.",
+     "startSec": 3.62,
+     "endSec": 3.96
+    }
+   ],
+   "linking": [
+    {
+     "span": "The next ferry",
+     "type": "elision",
+     "ipa": "/ðə‿nɛks‿ˈfɛri/",
+     "noteJa": "next の語尾の /t/ が子音 /f/ の前で落ち、「ネクスト フェリー」ではなく「ネクスフェリー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "female",
+   "startSec": 5.322,
+   "endSec": 8.755,
+   "text": "Ten is perfect. How much is a ticket for an adult?",
+   "translationJa": "10 時でちょうどいいです。大人の切符はいくらですか。",
+   "chunks": [
+    {
+     "text": "Ten is perfect.",
+     "startSec": 5.322,
+     "endSec": 6.102
+    },
+    {
+     "text": "How much is a ticket for an adult?",
+     "startSec": 6.562,
+     "endSec": 8.122
+    }
+   ],
+   "words": [
+    {
+     "text": "Ten",
+     "startSec": 5.322,
+     "endSec": 5.522
+    },
+    {
+     "text": "is",
+     "startSec": 5.522,
+     "endSec": 5.702
+    },
+    {
+     "text": "perfect.",
+     "startSec": 5.702,
+     "endSec": 6.102
+    },
+    {
+     "text": "How",
+     "startSec": 6.562,
+     "endSec": 6.782
+    },
+    {
+     "text": "much",
+     "startSec": 6.782,
+     "endSec": 6.962
+    },
+    {
+     "text": "is",
+     "startSec": 6.962,
+     "endSec": 7.162
+    },
+    {
+     "text": "a",
+     "startSec": 7.162,
+     "endSec": 7.282
+    },
+    {
+     "text": "ticket",
+     "startSec": 7.282,
+     "endSec": 7.482
+    },
+    {
+     "text": "for",
+     "startSec": 7.482,
+     "endSec": 7.742
+    },
+    {
+     "text": "an",
+     "startSec": 7.742,
+     "endSec": 7.862
+    },
+    {
+     "text": "adult?",
+     "startSec": 7.862,
+     "endSec": 8.122
+    }
+   ],
+   "linking": []
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "startSec": 9.255,
+   "endSec": 14.965,
+   "text": "You must buy a ticket, and it's 450 yen. Children under six travel for free.",
+   "translationJa": "チケットが必要で、450 円です。6 歳未満のお子さんは無料です。",
+   "chunks": [
+    {
+     "text": "You must buy a ticket,",
+     "startSec": 9.255,
+     "endSec": 10.175
+    },
+    {
+     "text": "and it's 450 yen.",
+     "startSec": 10.175,
+     "endSec": 11.795
+    },
+    {
+     "text": "Children under six travel for free.",
+     "startSec": 12.555,
+     "endSec": 14.455
+    }
+   ],
+   "words": [
+    {
+     "text": "You",
+     "startSec": 9.255,
+     "endSec": 9.355
+    },
+    {
+     "text": "must",
+     "startSec": 9.355,
+     "endSec": 9.495
+    },
+    {
+     "text": "buy",
+     "startSec": 9.495,
+     "endSec": 9.755
+    },
+    {
+     "text": "a",
+     "startSec": 9.755,
+     "endSec": 9.855
+    },
+    {
+     "text": "ticket,",
+     "startSec": 9.855,
+     "endSec": 10.175
+    },
+    {
+     "text": "and",
+     "startSec": 10.175,
+     "endSec": 10.515
+    },
+    {
+     "text": "it's",
+     "startSec": 10.515,
+     "endSec": 10.655
+    },
+    {
+     "text": "450",
+     "startSec": 10.655,
+     "endSec": 11.295
+    },
+    {
+     "text": "yen.",
+     "startSec": 11.295,
+     "endSec": 11.795
+    },
+    {
+     "text": "Children",
+     "startSec": 12.555,
+     "endSec": 12.915
+    },
+    {
+     "text": "under",
+     "startSec": 12.915,
+     "endSec": 13.195
+    },
+    {
+     "text": "six",
+     "startSec": 13.195,
+     "endSec": 13.515
+    },
+    {
+     "text": "travel",
+     "startSec": 13.515,
+     "endSec": 13.855
+    },
+    {
+     "text": "for",
+     "startSec": 13.855,
+     "endSec": 14.135
+    },
+    {
+     "text": "free.",
+     "startSec": 14.135,
+     "endSec": 14.455
+    }
+   ],
+   "linking": [
+    {
+     "span": "You must buy",
+     "type": "elision",
+     "ipa": "/ju‿mʌs‿ˈbaɪ/",
+     "noteJa": "must の語尾の /t/ が /b/ の前で落ち、「ユー マスト バイ」ではなく「ユーマスバイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "startSec": 15.465,
+   "endSec": 18.231,
+   "text": "Great. Is this the last ferry of the day?",
+   "translationJa": "いいですね。これが今日の最終便ですか。",
+   "chunks": [
+    {
+     "text": "Great.",
+     "startSec": 15.465,
+     "endSec": 15.745
+    },
+    {
+     "text": "Is this the last ferry of the day?",
+     "startSec": 16.145,
+     "endSec": 17.725
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 15.465,
+     "endSec": 15.745
+    },
+    {
+     "text": "Is",
+     "startSec": 16.145,
+     "endSec": 16.345
+    },
+    {
+     "text": "this",
+     "startSec": 16.345,
+     "endSec": 16.485
+    },
+    {
+     "text": "the",
+     "startSec": 16.485,
+     "endSec": 16.685
+    },
+    {
+     "text": "last",
+     "startSec": 16.685,
+     "endSec": 16.865
+    },
+    {
+     "text": "ferry",
+     "startSec": 16.865,
+     "endSec": 17.185
+    },
+    {
+     "text": "of",
+     "startSec": 17.185,
+     "endSec": 17.445
+    },
+    {
+     "text": "the",
+     "startSec": 17.445,
+     "endSec": 17.545
+    },
+    {
+     "text": "day?",
+     "startSec": 17.545,
+     "endSec": 17.725
+    }
+   ],
+   "linking": [
+    {
+     "span": "the last ferry of",
+     "type": "elision",
+     "ipa": "/ðə‿læs‿ˈfɛri‿əv/",
+     "noteJa": "last の語尾の /t/ が /f/ の前で落ち、「ラスト フェリー」ではなく「ラスフェリー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "startSec": 18.731,
+   "endSec": 24.857,
+   "text": "No, the last one is at eight. The first ferry of the day left at nine, so this is the next one.",
+   "translationJa": "いいえ、最終便は 20 時です。今日の最初の便は 9 時に出たので、これが次の便です。",
+   "chunks": [
+    {
+     "text": "No, the last one is at eight.",
+     "startSec": 18.731,
+     "endSec": 20.271
+    },
+    {
+     "text": "The first ferry of the day left at nine,",
+     "startSec": 20.711,
+     "endSec": 22.731
+    },
+    {
+     "text": "so this is the next one.",
+     "startSec": 23.011,
+     "endSec": 24.031
+    }
+   ],
+   "words": [
+    {
+     "text": "No,",
+     "startSec": 18.731,
+     "endSec": 18.951
+    },
+    {
+     "text": "the",
+     "startSec": 19.231,
+     "endSec": 19.331
+    },
+    {
+     "text": "last",
+     "startSec": 19.331,
+     "endSec": 19.531
+    },
+    {
+     "text": "one",
+     "startSec": 19.531,
+     "endSec": 19.791
+    },
+    {
+     "text": "is",
+     "startSec": 19.791,
+     "endSec": 19.931
+    },
+    {
+     "text": "at",
+     "startSec": 19.931,
+     "endSec": 20.051
+    },
+    {
+     "text": "eight.",
+     "startSec": 20.051,
+     "endSec": 20.271
+    },
+    {
+     "text": "The",
+     "startSec": 20.711,
+     "endSec": 20.851
+    },
+    {
+     "text": "first",
+     "startSec": 20.851,
+     "endSec": 21.111
+    },
+    {
+     "text": "ferry",
+     "startSec": 21.111,
+     "endSec": 21.431
+    },
+    {
+     "text": "of",
+     "startSec": 21.431,
+     "endSec": 21.671
+    },
+    {
+     "text": "the",
+     "startSec": 21.671,
+     "endSec": 21.771
+    },
+    {
+     "text": "day",
+     "startSec": 21.771,
+     "endSec": 21.911
+    },
+    {
+     "text": "left",
+     "startSec": 21.911,
+     "endSec": 22.211
+    },
+    {
+     "text": "at",
+     "startSec": 22.211,
+     "endSec": 22.411
+    },
+    {
+     "text": "nine,",
+     "startSec": 22.411,
+     "endSec": 22.731
+    },
+    {
+     "text": "so",
+     "startSec": 23.011,
+     "endSec": 23.151
+    },
+    {
+     "text": "this",
+     "startSec": 23.151,
+     "endSec": 23.291
+    },
+    {
+     "text": "is",
+     "startSec": 23.291,
+     "endSec": 23.391
+    },
+    {
+     "text": "the",
+     "startSec": 23.391,
+     "endSec": 23.531
+    },
+    {
+     "text": "next",
+     "startSec": 23.531,
+     "endSec": 23.711
+    },
+    {
+     "text": "one.",
+     "startSec": 23.711,
+     "endSec": 24.031
+    }
+   ],
+   "linking": [
+    {
+     "span": "the last one",
+     "type": "elision",
+     "ipa": "/ðə‿læs‿wʌn/",
+     "noteJa": "last の /t/ が /w/ の前で落ち、「ザ ラスト ワン」ではなく「ザラスワン」のように聞こえます。"
+    },
+    {
+     "span": "The first ferry of",
+     "type": "elision",
+     "ipa": "/ðə‿fɜrs‿ˈfɛri‿əv/",
+     "noteJa": "first の語尾の /t/ が /f/ の前で落ち、「ファースト フェリー」ではなく「ファースフェリー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "startSec": 25.357,
+   "endSec": 29.716,
+   "text": "We just missed the nine o'clock boat, so ten works well for us.",
+   "translationJa": "9 時の船にぎりぎり間に合わなかったので、10 時でちょうどいいです。",
+   "chunks": [
+    {
+     "text": "We just missed the nine o'clock boat,",
+     "startSec": 25.357,
+     "endSec": 27.017
+    },
+    {
+     "text": "so ten works well for us.",
+     "startSec": 27.417,
+     "endSec": 28.837
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 25.357,
+     "endSec": 25.477
+    },
+    {
+     "text": "just",
+     "startSec": 25.477,
+     "endSec": 25.657
+    },
+    {
+     "text": "missed",
+     "startSec": 25.657,
+     "endSec": 25.917
+    },
+    {
+     "text": "the",
+     "startSec": 25.917,
+     "endSec": 26.157
+    },
+    {
+     "text": "nine",
+     "startSec": 26.157,
+     "endSec": 26.353
+    },
+    {
+     "text": "o'clock",
+     "startSec": 26.353,
+     "endSec": 26.697
+    },
+    {
+     "text": "boat,",
+     "startSec": 26.697,
+     "endSec": 27.017
+    },
+    {
+     "text": "so",
+     "startSec": 27.417,
+     "endSec": 27.557
+    },
+    {
+     "text": "ten",
+     "startSec": 27.557,
+     "endSec": 27.817
+    },
+    {
+     "text": "works",
+     "startSec": 27.817,
+     "endSec": 28.077
+    },
+    {
+     "text": "well",
+     "startSec": 28.077,
+     "endSec": 28.377
+    },
+    {
+     "text": "for",
+     "startSec": 28.377,
+     "endSec": 28.597
+    },
+    {
+     "text": "us.",
+     "startSec": 28.597,
+     "endSec": 28.837
+    }
+   ],
+   "linking": [
+    {
+     "span": "We just missed",
+     "type": "elision",
+     "ipa": "/wi‿dʒʌs‿mɪst/",
+     "noteJa": "just の語尾の /t/ が /m/ の前で落ち、「ウィ ジャスト ミスト」ではなく「ウィジャスミスト」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "startSec": 30.216,
+   "endSec": 34.573,
+   "text": "There is a small cafe just past the gate, and most people wait there.",
+   "translationJa": "改札のすぐ先に小さなカフェがあって、ほとんどのお客さんはそこで待っています。",
+   "chunks": [
+    {
+     "text": "There is a small cafe",
+     "startSec": 30.216,
+     "endSec": 31.276
+    },
+    {
+     "text": "just past the gate,",
+     "startSec": 31.276,
+     "endSec": 32.376
+    },
+    {
+     "text": "and most people wait there.",
+     "startSec": 32.376,
+     "endSec": 33.776
+    }
+   ],
+   "words": [
+    {
+     "text": "There",
+     "startSec": 30.216,
+     "endSec": 30.336
+    },
+    {
+     "text": "is",
+     "startSec": 30.336,
+     "endSec": 30.456
+    },
+    {
+     "text": "a",
+     "startSec": 30.456,
+     "endSec": 30.556
+    },
+    {
+     "text": "small",
+     "startSec": 30.556,
+     "endSec": 30.836
+    },
+    {
+     "text": "cafe",
+     "startSec": 30.836,
+     "endSec": 31.276
+    },
+    {
+     "text": "just",
+     "startSec": 31.276,
+     "endSec": 31.656
+    },
+    {
+     "text": "past",
+     "startSec": 31.656,
+     "endSec": 31.936
+    },
+    {
+     "text": "the",
+     "startSec": 31.936,
+     "endSec": 32.156
+    },
+    {
+     "text": "gate,",
+     "startSec": 32.156,
+     "endSec": 32.376
+    },
+    {
+     "text": "and",
+     "startSec": 32.376,
+     "endSec": 32.736
+    },
+    {
+     "text": "most",
+     "startSec": 32.736,
+     "endSec": 32.896
+    },
+    {
+     "text": "people",
+     "startSec": 32.896,
+     "endSec": 33.176
+    },
+    {
+     "text": "wait",
+     "startSec": 33.176,
+     "endSec": 33.456
+    },
+    {
+     "text": "there.",
+     "startSec": 33.456,
+     "endSec": 33.776
+    }
+   ],
+   "linking": [
+    {
+     "span": "just past the gate,",
+     "type": "elision",
+     "ipa": "/dʒʌs‿pæst‿ðə‿ɡeɪt/",
+     "noteJa": "just の /t/ が /p/ の前で落ち、「ジャスト パスト」ではなく「ジャスパスト」のように聞こえます。"
+    },
+    {
+     "span": "and most people",
+     "type": "elision",
+     "ipa": "/ən‿moʊs‿ˈpiːpəl/",
+     "noteJa": "most の語尾の /t/ が /p/ の前で落ち、「モースト ピープル」ではなく「モースピープル」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "startSec": 35.073,
+   "endSec": 39.179,
+   "text": "Does the cafe sell sandwiches or anything warm for a cold morning?",
+   "translationJa": "そのカフェはサンドイッチや、寒い朝に温かいものを売っていますか。",
+   "chunks": [
+    {
+     "text": "Does the cafe sell sandwiches",
+     "startSec": 35.073,
+     "endSec": 36.393
+    },
+    {
+     "text": "or anything warm for a cold morning?",
+     "startSec": 36.393,
+     "endSec": 38.253
+    }
+   ],
+   "words": [
+    {
+     "text": "Does",
+     "startSec": 35.073,
+     "endSec": 35.213
+    },
+    {
+     "text": "the",
+     "startSec": 35.213,
+     "endSec": 35.333
+    },
+    {
+     "text": "cafe",
+     "startSec": 35.333,
+     "endSec": 35.513
+    },
+    {
+     "text": "sell",
+     "startSec": 35.513,
+     "endSec": 35.973
+    },
+    {
+     "text": "sandwiches",
+     "startSec": 35.973,
+     "endSec": 36.393
+    },
+    {
+     "text": "or",
+     "startSec": 36.393,
+     "endSec": 36.793
+    },
+    {
+     "text": "anything",
+     "startSec": 36.793,
+     "endSec": 36.993
+    },
+    {
+     "text": "warm",
+     "startSec": 36.993,
+     "endSec": 37.393
+    },
+    {
+     "text": "for",
+     "startSec": 37.393,
+     "endSec": 37.633
+    },
+    {
+     "text": "a",
+     "startSec": 37.633,
+     "endSec": 37.693
+    },
+    {
+     "text": "cold",
+     "startSec": 37.693,
+     "endSec": 37.893
+    },
+    {
+     "text": "morning?",
+     "startSec": 37.893,
+     "endSec": 38.253
+    }
+   ],
+   "linking": [
+    {
+     "span": "sell sandwiches or",
+     "type": "elision",
+     "ipa": "/sɛl‿ˈsænwɪtʃɪz‿ər/",
+     "noteJa": "sandwiches の /d/ が落ち、「サンドウィッチズ」ではなく「サンウィッチズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "startSec": 39.679,
+   "endSec": 47.477,
+   "text": "Yes, and the egg sandwiches are the most popular item. They cost 300 yen each, and they usually sell out just before noon.",
+   "translationJa": "はい。たまごサンドが一番人気で、1 つ 300 円です。お昼前にはたいてい売り切れてしまいます。",
+   "chunks": [
+    {
+     "text": "Yes,",
+     "startSec": 39.679,
+     "endSec": 39.899
+    },
+    {
+     "text": "and the egg sandwiches",
+     "startSec": 39.899,
+     "endSec": 40.939
+    },
+    {
+     "text": "are the most popular item.",
+     "startSec": 40.939,
+     "endSec": 42.419
+    },
+    {
+     "text": "They cost 300 yen each,",
+     "startSec": 42.919,
+     "endSec": 44.519
+    },
+    {
+     "text": "and they usually sell out just before noon.",
+     "startSec": 44.519,
+     "endSec": 46.599
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 39.679,
+     "endSec": 39.899
+    },
+    {
+     "text": "and",
+     "startSec": 39.899,
+     "endSec": 40.279
+    },
+    {
+     "text": "the",
+     "startSec": 40.279,
+     "endSec": 40.379
+    },
+    {
+     "text": "egg",
+     "startSec": 40.379,
+     "endSec": 40.559
+    },
+    {
+     "text": "sandwiches",
+     "startSec": 40.559,
+     "endSec": 40.939
+    },
+    {
+     "text": "are",
+     "startSec": 40.939,
+     "endSec": 41.339
+    },
+    {
+     "text": "the",
+     "startSec": 41.339,
+     "endSec": 41.439
+    },
+    {
+     "text": "most",
+     "startSec": 41.439,
+     "endSec": 41.579
+    },
+    {
+     "text": "popular",
+     "startSec": 41.579,
+     "endSec": 42.059
+    },
+    {
+     "text": "item.",
+     "startSec": 42.059,
+     "endSec": 42.419
+    },
+    {
+     "text": "They",
+     "startSec": 42.919,
+     "endSec": 43.019
+    },
+    {
+     "text": "cost",
+     "startSec": 43.019,
+     "endSec": 43.219
+    },
+    {
+     "text": "300",
+     "startSec": 43.219,
+     "endSec": 43.639
+    },
+    {
+     "text": "yen",
+     "startSec": 43.639,
+     "endSec": 44.119
+    },
+    {
+     "text": "each,",
+     "startSec": 44.119,
+     "endSec": 44.519
+    },
+    {
+     "text": "and",
+     "startSec": 44.519,
+     "endSec": 44.799
+    },
+    {
+     "text": "they",
+     "startSec": 44.799,
+     "endSec": 44.879
+    },
+    {
+     "text": "usually",
+     "startSec": 44.879,
+     "endSec": 45.099
+    },
+    {
+     "text": "sell",
+     "startSec": 45.099,
+     "endSec": 45.519
+    },
+    {
+     "text": "out",
+     "startSec": 45.519,
+     "endSec": 45.739
+    },
+    {
+     "text": "just",
+     "startSec": 45.739,
+     "endSec": 45.979
+    },
+    {
+     "text": "before",
+     "startSec": 45.979,
+     "endSec": 46.299
+    },
+    {
+     "text": "noon.",
+     "startSec": 46.299,
+     "endSec": 46.599
+    }
+   ],
+   "linking": [
+    {
+     "span": "the most popular item.",
+     "type": "elision",
+     "ipa": "/ðə‿moʊs‿ˈpɑpjələr‿ˈaɪtəm/",
+     "noteJa": "most の /t/ が /p/ の前で落ち、「ザ モースト ポピュラー」ではなく「ザモースポピュラー」のように聞こえます。"
+    },
+    {
+     "span": "just before noon.",
+     "type": "elision",
+     "ipa": "/dʒʌs‿bɪˈfɔr‿ˈnun/",
+     "noteJa": "just の /t/ が /b/ の前で落ち、「ジャスト ビフォア ヌーン」ではなく「ジャスビフォアヌーン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "startSec": 47.977,
+   "endSec": 51.799,
+   "text": "We'll grab a few and come back here just before ten. Thank you.",
+   "translationJa": "いくつか買って、10 時少し前にここへ戻ってきます。ありがとうございます。",
+   "chunks": [
+    {
+     "text": "We'll grab a few",
+     "startSec": 47.977,
+     "endSec": 48.717
+    },
+    {
+     "text": "and come back here just before ten.",
+     "startSec": 48.717,
+     "endSec": 50.457
+    },
+    {
+     "text": "Thank you.",
+     "startSec": 50.877,
+     "endSec": 51.457
+    }
+   ],
+   "words": [
+    {
+     "text": "We'll",
+     "startSec": 47.977,
+     "endSec": 48.197
+    },
+    {
+     "text": "grab",
+     "startSec": 48.197,
+     "endSec": 48.397
+    },
+    {
+     "text": "a",
+     "startSec": 48.397,
+     "endSec": 48.557
+    },
+    {
+     "text": "few",
+     "startSec": 48.557,
+     "endSec": 48.717
+    },
+    {
+     "text": "and",
+     "startSec": 48.717,
+     "endSec": 48.897
+    },
+    {
+     "text": "come",
+     "startSec": 48.897,
+     "endSec": 49.037
+    },
+    {
+     "text": "back",
+     "startSec": 49.037,
+     "endSec": 49.277
+    },
+    {
+     "text": "here",
+     "startSec": 49.277,
+     "endSec": 49.517
+    },
+    {
+     "text": "just",
+     "startSec": 49.517,
+     "endSec": 49.817
+    },
+    {
+     "text": "before",
+     "startSec": 49.817,
+     "endSec": 50.037
+    },
+    {
+     "text": "ten.",
+     "startSec": 50.037,
+     "endSec": 50.457
+    },
+    {
+     "text": "Thank",
+     "startSec": 50.877,
+     "endSec": 51.177
+    },
+    {
+     "text": "you.",
+     "startSec": 51.177,
+     "endSec": 51.457
+    }
+   ],
+   "linking": [
+    {
+     "span": "just before ten.",
+     "type": "elision",
+     "ipa": "/dʒʌs‿bɪˈfɔr‿ˈtɛn/",
+     "noteJa": "just の /t/ が /b/ の前で落ち、「ジャスト ビフォア テン」ではなく「ジャスビフォアテン」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

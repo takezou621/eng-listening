@@ -1,0 +1,1109 @@
+{
+ "id": "at-the-convenience-store",
+ "title": "At the Convenience Store",
+ "titleJa": "コンビニで雑貨を買う",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "convenience-store",
+ "audio": "audio.m4a",
+ "durationSec": 51.352,
+ "speakerNames": {
+  "female": "Customer",
+  "male": "Clerk"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-30T02:40:36Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "male",
+   "startSec": 0.0,
+   "endSec": 3.616,
+   "text": "Good evening, and welcome in. Can I help you find anything today?",
+   "translationJa": "いらっしゃいませ。何かお探しですか。",
+   "chunks": [
+    {
+     "text": "Good evening, and welcome in.",
+     "startSec": 0.0,
+     "endSec": 1.34
+    },
+    {
+     "text": "Can I help you find anything today?",
+     "startSec": 1.34,
+     "endSec": 3.12
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 0.0,
+     "endSec": 0.16
+    },
+    {
+     "text": "evening,",
+     "startSec": 0.16,
+     "endSec": 0.36
+    },
+    {
+     "text": "and",
+     "startSec": 0.36,
+     "endSec": 0.76
+    },
+    {
+     "text": "welcome",
+     "startSec": 0.76,
+     "endSec": 1.06
+    },
+    {
+     "text": "in.",
+     "startSec": 1.06,
+     "endSec": 1.34
+    },
+    {
+     "text": "Can",
+     "startSec": 1.34,
+     "endSec": 1.92
+    },
+    {
+     "text": "I",
+     "startSec": 1.92,
+     "endSec": 2.02
+    },
+    {
+     "text": "help",
+     "startSec": 2.02,
+     "endSec": 2.18
+    },
+    {
+     "text": "you",
+     "startSec": 2.18,
+     "endSec": 2.3
+    },
+    {
+     "text": "find",
+     "startSec": 2.3,
+     "endSec": 2.48
+    },
+    {
+     "text": "anything",
+     "startSec": 2.48,
+     "endSec": 2.72
+    },
+    {
+     "text": "today?",
+     "startSec": 2.72,
+     "endSec": 3.12
+    }
+   ],
+   "linking": [
+    {
+     "span": "Can I",
+     "type": "weak-form",
+     "ipa": "/kən‿aɪ/",
+     "noteJa": "can は /kæn/ ではなく /kən/ に弱り、「キャン アイ」ではなく「カナイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "female",
+   "startSec": 4.116,
+   "endSec": 7.68,
+   "text": "Yes, I'm looking for a phone charger and some batteries.",
+   "translationJa": "充電器と電池を探しているのですが。",
+   "chunks": [
+    {
+     "text": "Yes, I'm looking for a phone charger",
+     "startSec": 4.116,
+     "endSec": 6.036
+    },
+    {
+     "text": "and some batteries.",
+     "startSec": 6.036,
+     "endSec": 6.996
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 4.116,
+     "endSec": 4.376
+    },
+    {
+     "text": "I'm",
+     "startSec": 4.756,
+     "endSec": 5.016
+    },
+    {
+     "text": "looking",
+     "startSec": 5.016,
+     "endSec": 5.216
+    },
+    {
+     "text": "for",
+     "startSec": 5.216,
+     "endSec": 5.416
+    },
+    {
+     "text": "a",
+     "startSec": 5.416,
+     "endSec": 5.516
+    },
+    {
+     "text": "phone",
+     "startSec": 5.516,
+     "endSec": 5.716
+    },
+    {
+     "text": "charger",
+     "startSec": 5.716,
+     "endSec": 6.036
+    },
+    {
+     "text": "and",
+     "startSec": 6.036,
+     "endSec": 6.396
+    },
+    {
+     "text": "some",
+     "startSec": 6.396,
+     "endSec": 6.576
+    },
+    {
+     "text": "batteries.",
+     "startSec": 6.576,
+     "endSec": 6.996
+    }
+   ],
+   "linking": [
+    {
+     "span": "looking for a",
+     "type": "weak-form",
+     "ipa": "/ˈlʊkɪŋ‿fər‿ə/",
+     "noteJa": "for は /fɔːr/ ではなく /fər/、a は /eɪ/ ではなく /ə/ に弱り、「ルッキング フォー ア」ではなく「ルッキングファラ」のように聞こえます。"
+    },
+    {
+     "span": "and some batteries.",
+     "type": "weak-form",
+     "ipa": "/ən‿səm‿ˈbætəriz/",
+     "noteJa": "and は /ænd/ ではなく /ən/、some は /sʌm/ ではなく /səm/ に弱り、「アンド サム バッタリーズ」ではなく「アンサムバッタリーズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "startSec": 8.18,
+   "endSec": 12.288,
+   "text": "Chargers are at the back, and batteries are to the right of the register.",
+   "translationJa": "充電器は奥の棚に、電池はレジの右側にあります。",
+   "chunks": [
+    {
+     "text": "Chargers are at the back,",
+     "startSec": 8.18,
+     "endSec": 9.3
+    },
+    {
+     "text": "and batteries are to the right",
+     "startSec": 9.56,
+     "endSec": 10.68
+    },
+    {
+     "text": "of the register.",
+     "startSec": 10.68,
+     "endSec": 11.28
+    }
+   ],
+   "words": [
+    {
+     "text": "Chargers",
+     "startSec": 8.18,
+     "endSec": 8.46
+    },
+    {
+     "text": "are",
+     "startSec": 8.46,
+     "endSec": 8.78
+    },
+    {
+     "text": "at",
+     "startSec": 8.78,
+     "endSec": 8.88
+    },
+    {
+     "text": "the",
+     "startSec": 8.88,
+     "endSec": 9.0
+    },
+    {
+     "text": "back,",
+     "startSec": 9.0,
+     "endSec": 9.3
+    },
+    {
+     "text": "and",
+     "startSec": 9.56,
+     "endSec": 9.66
+    },
+    {
+     "text": "batteries",
+     "startSec": 9.66,
+     "endSec": 10.0
+    },
+    {
+     "text": "are",
+     "startSec": 10.0,
+     "endSec": 10.26
+    },
+    {
+     "text": "to",
+     "startSec": 10.26,
+     "endSec": 10.4
+    },
+    {
+     "text": "the",
+     "startSec": 10.4,
+     "endSec": 10.48
+    },
+    {
+     "text": "right",
+     "startSec": 10.48,
+     "endSec": 10.68
+    },
+    {
+     "text": "of",
+     "startSec": 10.68,
+     "endSec": 10.8
+    },
+    {
+     "text": "the",
+     "startSec": 10.8,
+     "endSec": 10.88
+    },
+    {
+     "text": "register.",
+     "startSec": 10.88,
+     "endSec": 11.28
+    }
+   ],
+   "linking": [
+    {
+     "span": "are at the back,",
+     "type": "weak-form",
+     "ipa": "/ər‿ət‿ðə‿bæk/",
+     "noteJa": "are は /ɑːr/ ではなく /ər/、at は /æt/ ではなく /ət/ に弱り、the も /ðə/ に弱ります。at の /t/ は the の前でほとんど聞こえず、「アー アット ザ バック」ではなく「アラッザバック」のように聞こえます。"
+    },
+    {
+     "span": "and batteries are to",
+     "type": "weak-form",
+     "ipa": "/ən‿ˈbætəriz‿ər‿tə/",
+     "noteJa": "and は /ən/、are は /ər/、to は /tuː/ ではなく /tə/ に弱り、「アンド バッタリーズ アー トゥ」ではなく「アンバッタリーズアータ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "startSec": 12.788,
+   "endSec": 16.71,
+   "text": "Got it. I'd also like some instant noodles and a cup of coffee.",
+   "translationJa": "わかりました。インスタントラーメンとコーヒーも欲しいです。",
+   "chunks": [
+    {
+     "text": "Got it.",
+     "startSec": 12.788,
+     "endSec": 13.188
+    },
+    {
+     "text": "I'd also like some instant noodles",
+     "startSec": 13.508,
+     "endSec": 15.088
+    },
+    {
+     "text": "and a cup of coffee.",
+     "startSec": 15.088,
+     "endSec": 16.048
+    }
+   ],
+   "words": [
+    {
+     "text": "Got",
+     "startSec": 12.788,
+     "endSec": 13.008
+    },
+    {
+     "text": "it.",
+     "startSec": 13.008,
+     "endSec": 13.188
+    },
+    {
+     "text": "I'd",
+     "startSec": 13.508,
+     "endSec": 13.748
+    },
+    {
+     "text": "also",
+     "startSec": 13.748,
+     "endSec": 13.988
+    },
+    {
+     "text": "like",
+     "startSec": 13.988,
+     "endSec": 14.188
+    },
+    {
+     "text": "some",
+     "startSec": 14.188,
+     "endSec": 14.388
+    },
+    {
+     "text": "instant",
+     "startSec": 14.388,
+     "endSec": 14.668
+    },
+    {
+     "text": "noodles",
+     "startSec": 14.668,
+     "endSec": 15.088
+    },
+    {
+     "text": "and",
+     "startSec": 15.088,
+     "endSec": 15.388
+    },
+    {
+     "text": "a",
+     "startSec": 15.388,
+     "endSec": 15.468
+    },
+    {
+     "text": "cup",
+     "startSec": 15.468,
+     "endSec": 15.648
+    },
+    {
+     "text": "of",
+     "startSec": 15.648,
+     "endSec": 15.828
+    },
+    {
+     "text": "coffee.",
+     "startSec": 15.828,
+     "endSec": 16.048
+    }
+   ],
+   "linking": [
+    {
+     "span": "like some",
+     "type": "weak-form",
+     "ipa": "/laɪk‿səm/",
+     "noteJa": "some は /sʌm/ ではなく /səm/ に弱り、「ライク サム」ではなく「ライクサム」のように聞こえます。"
+    },
+    {
+     "span": "and a cup of coffee.",
+     "type": "weak-form",
+     "ipa": "/ən‿ə‿kʌp‿əv‿ˈkɔfi/",
+     "noteJa": "and は /ən/、a は /ə/、of は /ɑːv/ ではなく /əv/ に弱り、「アンド ア カップ オブ コーヒー」ではなく「アナカッパヴコーヒー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "startSec": 17.21,
+   "endSec": 21.411,
+   "text": "Sure. The coffee is over there, and the microwave is next to it.",
+   "translationJa": "コーヒーはあそこにあって、その隣が電子レンジです。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 17.21,
+     "endSec": 17.49
+    },
+    {
+     "text": "The coffee is over there,",
+     "startSec": 17.81,
+     "endSec": 18.93
+    },
+    {
+     "text": "and the microwave is next to it.",
+     "startSec": 18.93,
+     "endSec": 20.65
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 17.21,
+     "endSec": 17.49
+    },
+    {
+     "text": "The",
+     "startSec": 17.81,
+     "endSec": 17.89
+    },
+    {
+     "text": "coffee",
+     "startSec": 17.89,
+     "endSec": 18.15
+    },
+    {
+     "text": "is",
+     "startSec": 18.15,
+     "endSec": 18.41
+    },
+    {
+     "text": "over",
+     "startSec": 18.41,
+     "endSec": 18.63
+    },
+    {
+     "text": "there,",
+     "startSec": 18.63,
+     "endSec": 18.93
+    },
+    {
+     "text": "and",
+     "startSec": 18.93,
+     "endSec": 19.25
+    },
+    {
+     "text": "the",
+     "startSec": 19.25,
+     "endSec": 19.33
+    },
+    {
+     "text": "microwave",
+     "startSec": 19.33,
+     "endSec": 19.69
+    },
+    {
+     "text": "is",
+     "startSec": 19.69,
+     "endSec": 20.03
+    },
+    {
+     "text": "next",
+     "startSec": 20.03,
+     "endSec": 20.25
+    },
+    {
+     "text": "to",
+     "startSec": 20.25,
+     "endSec": 20.51
+    },
+    {
+     "text": "it.",
+     "startSec": 20.51,
+     "endSec": 20.65
+    }
+   ],
+   "linking": [
+    {
+     "span": "and the microwave",
+     "type": "weak-form",
+     "ipa": "/ən‿ðə‿ˈmaɪkrəweɪv/",
+     "noteJa": "and は /ænd/ ではなく /ən/、the は /ðə/ に弱り、「アンド ザ マイクロウェイヴ」ではなく「アンザマイクロウェイヴ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "startSec": 21.911,
+   "endSec": 25.732,
+   "text": "Thanks, I'll take those. And how much are the noodles?",
+   "translationJa": "ありがとう、それをください。ラーメンはいくらですか。",
+   "chunks": [
+    {
+     "text": "Thanks, I'll take those.",
+     "startSec": 21.911,
+     "endSec": 23.451
+    },
+    {
+     "text": "And how much are the noodles?",
+     "startSec": 24.051,
+     "endSec": 25.011
+    }
+   ],
+   "words": [
+    {
+     "text": "Thanks,",
+     "startSec": 21.911,
+     "endSec": 22.211
+    },
+    {
+     "text": "I'll",
+     "startSec": 22.651,
+     "endSec": 22.871
+    },
+    {
+     "text": "take",
+     "startSec": 22.871,
+     "endSec": 23.091
+    },
+    {
+     "text": "those.",
+     "startSec": 23.091,
+     "endSec": 23.451
+    },
+    {
+     "text": "And",
+     "startSec": 24.051,
+     "endSec": 24.131
+    },
+    {
+     "text": "how",
+     "startSec": 24.131,
+     "endSec": 24.311
+    },
+    {
+     "text": "much",
+     "startSec": 24.311,
+     "endSec": 24.491
+    },
+    {
+     "text": "are",
+     "startSec": 24.491,
+     "endSec": 24.671
+    },
+    {
+     "text": "the",
+     "startSec": 24.671,
+     "endSec": 24.771
+    },
+    {
+     "text": "noodles?",
+     "startSec": 24.771,
+     "endSec": 25.011
+    }
+   ],
+   "linking": [
+    {
+     "span": "much are the noodles?",
+     "type": "weak-form",
+     "ipa": "/mʌtʃ‿ər‿ðə‿ˈnuːdəlz/",
+     "noteJa": "are は /ɑːr/ ではなく /ər/、the は /ðə/ に弱り、「マッチ アー ザ ヌードルズ」ではなく「マッチャザヌードルズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "startSec": 26.232,
+   "endSec": 38.387,
+   "text": "The noodles are 180 yen, and the coffee is 120 yen. Together with the charger and the batteries, that comes to 1,300 yen in total, please. I'll ring it all up for you now.",
+   "translationJa": "ラーメンは 180 円、コーヒーは 120 円です。充電器と電池と合わせて、合計 1,300 円になります。ただ今まとめてお会計します。",
+   "chunks": [
+    {
+     "text": "The noodles are 180 yen,",
+     "startSec": 26.232,
+     "endSec": 27.852
+    },
+    {
+     "text": "and the coffee is 120 yen.",
+     "startSec": 27.852,
+     "endSec": 29.932
+    },
+    {
+     "text": "Together with the charger and the batteries,",
+     "startSec": 30.632,
+     "endSec": 32.452
+    },
+    {
+     "text": "that comes to 1,300 yen in total, please.",
+     "startSec": 32.772,
+     "endSec": 35.592
+    },
+    {
+     "text": "I'll ring it all up for you now.",
+     "startSec": 36.592,
+     "endSec": 37.852
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 26.232,
+     "endSec": 26.332
+    },
+    {
+     "text": "noodles",
+     "startSec": 26.332,
+     "endSec": 26.532
+    },
+    {
+     "text": "are",
+     "startSec": 26.532,
+     "endSec": 26.832
+    },
+    {
+     "text": "180",
+     "startSec": 26.832,
+     "endSec": 27.272
+    },
+    {
+     "text": "yen,",
+     "startSec": 27.272,
+     "endSec": 27.852
+    },
+    {
+     "text": "and",
+     "startSec": 27.852,
+     "endSec": 28.252
+    },
+    {
+     "text": "the",
+     "startSec": 28.252,
+     "endSec": 28.332
+    },
+    {
+     "text": "coffee",
+     "startSec": 28.332,
+     "endSec": 28.552
+    },
+    {
+     "text": "is",
+     "startSec": 28.552,
+     "endSec": 28.872
+    },
+    {
+     "text": "120",
+     "startSec": 28.872,
+     "endSec": 29.152
+    },
+    {
+     "text": "yen.",
+     "startSec": 29.152,
+     "endSec": 29.932
+    },
+    {
+     "text": "Together",
+     "startSec": 30.632,
+     "endSec": 30.952
+    },
+    {
+     "text": "with",
+     "startSec": 30.952,
+     "endSec": 31.272
+    },
+    {
+     "text": "the",
+     "startSec": 31.272,
+     "endSec": 31.392
+    },
+    {
+     "text": "charger",
+     "startSec": 31.392,
+     "endSec": 31.672
+    },
+    {
+     "text": "and",
+     "startSec": 31.672,
+     "endSec": 31.992
+    },
+    {
+     "text": "the",
+     "startSec": 31.992,
+     "endSec": 32.072
+    },
+    {
+     "text": "batteries,",
+     "startSec": 32.072,
+     "endSec": 32.452
+    },
+    {
+     "text": "that",
+     "startSec": 32.772,
+     "endSec": 32.892
+    },
+    {
+     "text": "comes",
+     "startSec": 32.892,
+     "endSec": 33.072
+    },
+    {
+     "text": "to",
+     "startSec": 33.072,
+     "endSec": 33.272
+    },
+    {
+     "text": "1,300",
+     "startSec": 33.272,
+     "endSec": 34.072
+    },
+    {
+     "text": "yen",
+     "startSec": 34.072,
+     "endSec": 34.652
+    },
+    {
+     "text": "in",
+     "startSec": 34.652,
+     "endSec": 34.832
+    },
+    {
+     "text": "total,",
+     "startSec": 34.832,
+     "endSec": 35.032
+    },
+    {
+     "text": "please.",
+     "startSec": 35.412,
+     "endSec": 35.592
+    },
+    {
+     "text": "I'll",
+     "startSec": 36.592,
+     "endSec": 36.732
+    },
+    {
+     "text": "ring",
+     "startSec": 36.732,
+     "endSec": 36.852
+    },
+    {
+     "text": "it",
+     "startSec": 36.852,
+     "endSec": 37.012
+    },
+    {
+     "text": "all",
+     "startSec": 37.012,
+     "endSec": 37.152
+    },
+    {
+     "text": "up",
+     "startSec": 37.152,
+     "endSec": 37.332
+    },
+    {
+     "text": "for",
+     "startSec": 37.332,
+     "endSec": 37.492
+    },
+    {
+     "text": "you",
+     "startSec": 37.492,
+     "endSec": 37.612
+    },
+    {
+     "text": "now.",
+     "startSec": 37.612,
+     "endSec": 37.852
+    }
+   ],
+   "linking": [
+    {
+     "span": "and the coffee",
+     "type": "weak-form",
+     "ipa": "/ən‿ðə‿ˈkɔfi/",
+     "noteJa": "and は /ən/、the は /ðə/ に弱り、「アンド ザ コーヒー」ではなく「アンザカフィ」のように聞こえます。"
+    },
+    {
+     "span": "that comes to",
+     "type": "weak-form",
+     "ipa": "/ðæt‿kʌmz‿tə/",
+     "noteJa": "to は /tuː/ ではなく /tə/ に弱り、「ザット カムズ トゥー」ではなく「ザッカムズタ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "startSec": 38.887,
+   "endSec": 42.379,
+   "text": "Can I pay with a credit card, or is it cash only?",
+   "translationJa": "クレジットカードで支払えますか。それとも現金だけですか。",
+   "chunks": [
+    {
+     "text": "Can I pay with a credit card,",
+     "startSec": 38.887,
+     "endSec": 40.207
+    },
+    {
+     "text": "or is it cash only?",
+     "startSec": 40.507,
+     "endSec": 41.427
+    }
+   ],
+   "words": [
+    {
+     "text": "Can",
+     "startSec": 38.887,
+     "endSec": 39.027
+    },
+    {
+     "text": "I",
+     "startSec": 39.027,
+     "endSec": 39.147
+    },
+    {
+     "text": "pay",
+     "startSec": 39.147,
+     "endSec": 39.327
+    },
+    {
+     "text": "with",
+     "startSec": 39.327,
+     "endSec": 39.527
+    },
+    {
+     "text": "a",
+     "startSec": 39.527,
+     "endSec": 39.607
+    },
+    {
+     "text": "credit",
+     "startSec": 39.607,
+     "endSec": 39.847
+    },
+    {
+     "text": "card,",
+     "startSec": 39.847,
+     "endSec": 40.207
+    },
+    {
+     "text": "or",
+     "startSec": 40.507,
+     "endSec": 40.647
+    },
+    {
+     "text": "is",
+     "startSec": 40.647,
+     "endSec": 40.787
+    },
+    {
+     "text": "it",
+     "startSec": 40.787,
+     "endSec": 40.907
+    },
+    {
+     "text": "cash",
+     "startSec": 40.907,
+     "endSec": 41.087
+    },
+    {
+     "text": "only?",
+     "startSec": 41.087,
+     "endSec": 41.427
+    }
+   ],
+   "linking": [
+    {
+     "span": "Can I",
+     "type": "weak-form",
+     "ipa": "/kən‿aɪ/",
+     "noteJa": "can は /kæn/ ではなく /kən/ に弱り、「キャン アイ」ではなく「カナイ」のように聞こえます。"
+    },
+    {
+     "span": "with a",
+     "type": "weak-form",
+     "ipa": "/wɪð‿ə/",
+     "noteJa": "a は /eɪ/ ではなく /ə/ に弱り、「ウィズ ア」ではなく「ウィザ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "startSec": 42.879,
+   "endSec": 47.641,
+   "text": "Of course. A bag is five yen, but you can use a small one for free.",
+   "translationJa": "もちろんです。袋は 5 円ですが、小さい袋は無料で使えます。",
+   "chunks": [
+    {
+     "text": "Of course.",
+     "startSec": 42.879,
+     "endSec": 43.219
+    },
+    {
+     "text": "A bag is five yen,",
+     "startSec": 43.719,
+     "endSec": 44.879
+    },
+    {
+     "text": "but you can use a small one for free.",
+     "startSec": 45.159,
+     "endSec": 46.799
+    }
+   ],
+   "words": [
+    {
+     "text": "Of",
+     "startSec": 42.879,
+     "endSec": 42.999
+    },
+    {
+     "text": "course.",
+     "startSec": 42.999,
+     "endSec": 43.219
+    },
+    {
+     "text": "A",
+     "startSec": 43.719,
+     "endSec": 43.839
+    },
+    {
+     "text": "bag",
+     "startSec": 43.839,
+     "endSec": 44.019
+    },
+    {
+     "text": "is",
+     "startSec": 44.019,
+     "endSec": 44.239
+    },
+    {
+     "text": "five",
+     "startSec": 44.239,
+     "endSec": 44.519
+    },
+    {
+     "text": "yen,",
+     "startSec": 44.519,
+     "endSec": 44.879
+    },
+    {
+     "text": "but",
+     "startSec": 45.159,
+     "endSec": 45.259
+    },
+    {
+     "text": "you",
+     "startSec": 45.259,
+     "endSec": 45.359
+    },
+    {
+     "text": "can",
+     "startSec": 45.359,
+     "endSec": 45.479
+    },
+    {
+     "text": "use",
+     "startSec": 45.479,
+     "endSec": 45.639
+    },
+    {
+     "text": "a",
+     "startSec": 45.639,
+     "endSec": 45.779
+    },
+    {
+     "text": "small",
+     "startSec": 45.779,
+     "endSec": 46.059
+    },
+    {
+     "text": "one",
+     "startSec": 46.059,
+     "endSec": 46.319
+    },
+    {
+     "text": "for",
+     "startSec": 46.319,
+     "endSec": 46.479
+    },
+    {
+     "text": "free.",
+     "startSec": 46.479,
+     "endSec": 46.799
+    }
+   ],
+   "linking": [
+    {
+     "span": "you can use",
+     "type": "weak-form",
+     "ipa": "/ju‿kən‿juz/",
+     "noteJa": "can は /kæn/ ではなく /kən/ に弱り、「ユー キャン ユーズ」ではなく「ユーカンユーズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "startSec": 48.141,
+   "endSec": 51.352,
+   "text": "A small one is fine. Thank you for your help.",
+   "translationJa": "小さいので大丈夫です。ありがとうございます。",
+   "chunks": [
+    {
+     "text": "A small one is fine.",
+     "startSec": 48.141,
+     "endSec": 49.301
+    },
+    {
+     "text": "Thank you for your help.",
+     "startSec": 49.901,
+     "endSec": 50.801
+    }
+   ],
+   "words": [
+    {
+     "text": "A",
+     "startSec": 48.141,
+     "endSec": 48.241
+    },
+    {
+     "text": "small",
+     "startSec": 48.241,
+     "endSec": 48.501
+    },
+    {
+     "text": "one",
+     "startSec": 48.501,
+     "endSec": 48.801
+    },
+    {
+     "text": "is",
+     "startSec": 48.801,
+     "endSec": 48.981
+    },
+    {
+     "text": "fine.",
+     "startSec": 48.981,
+     "endSec": 49.301
+    },
+    {
+     "text": "Thank",
+     "startSec": 49.901,
+     "endSec": 50.041
+    },
+    {
+     "text": "you",
+     "startSec": 50.041,
+     "endSec": 50.241
+    },
+    {
+     "text": "for",
+     "startSec": 50.241,
+     "endSec": 50.381
+    },
+    {
+     "text": "your",
+     "startSec": 50.381,
+     "endSec": 50.521
+    },
+    {
+     "text": "help.",
+     "startSec": 50.521,
+     "endSec": 50.801
+    }
+   ],
+   "linking": [
+    {
+     "span": "Thank you for your",
+     "type": "weak-form",
+     "ipa": "/ˈθæŋk‿ju‿fər‿jʊr/",
+     "noteJa": "for は /fɔːr/ ではなく /fər/ に弱り、「サンキュー フォー ユア」ではなく「サンキューファユア」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}
