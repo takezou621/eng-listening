@@ -1,0 +1,127 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "at-the-locksmith",
+ "lines": {
+  "L01_male.wav": {
+   "index": 1,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Good morning. Welcome in. What can I do for you today? Are you looking for a key or a lock?",
+   "chars": 91,
+   "durationSec": 5.228,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_female.wav": {
+   "index": 2,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Good morning. I'd like a copy of my house key. I only have one, and my sister needs one too.",
+   "chars": 92,
+   "durationSec": 6.287,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_male.wav": {
+   "index": 3,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Sure, we can cut a copy while you wait. It usually takes about five minutes. Do you have the key with you?",
+   "chars": 106,
+   "durationSec": 6.141,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_female.wav": {
+   "index": 4,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Yes, here it is. It's a brass key with a round head. Can you cut a good copy from it, even if it looks a bit worn?",
+   "chars": 114,
+   "durationSec": 7.968,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_male.wav": {
+   "index": 5,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "I can try. Old keys are sometimes hard to copy, but this one looks fine. That round head is good brass, so it should cut cleanly.",
+   "chars": 129,
+   "durationSec": 8.765,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_female.wav": {
+   "index": 6,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "That's good to hear. My sister lives near the station, and she often comes home late. She wants one key for home and one for her locker at work, so she asked me for two copies.",
+   "chars": 176,
+   "durationSec": 11.312,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_male.wav": {
+   "index": 7,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "In that case, I'll make two copies for her as well. That makes three in total. Is that right, or do you need any more for other family members?",
+   "chars": 143,
+   "durationSec": 8.479,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_female.wav": {
+   "index": 8,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Three is right. And can I get a small key ring for each of them? I want to keep them together in my bag for now, in case one of us loses a key.",
+   "chars": 143,
+   "durationSec": 8.965,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_male.wav": {
+   "index": 9,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Of course. I'll put each copy in a small paper sleeve, and you can pick a ring from that box. The red ones are a bit cheaper than the steel ones.",
+   "chars": 145,
+   "durationSec": 8.505,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_female.wav": {
+   "index": 10,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Great, I'll take three red ones. How much will that be in total? And can I pay with my card, or is it cash only?",
+   "chars": 112,
+   "durationSec": 7.944,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_male.wav": {
+   "index": 11,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "That would be eight dollars for all three copies, and the key rings are one dollar each. That makes eleven dollars in total. You can pay by card. Just tap your card on the reader right there.",
+   "chars": 191,
+   "durationSec": 11.098,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L12_female.wav": {
+   "index": 12,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Perfect. I'll take it all, and I'll come back if I need one more key. Thank you for the quick work this morning.",
+   "chars": 112,
+   "durationSec": 6.899,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 176,
+  "lessonRequests": 1,
+  "monthChars": 144943,
+  "monthRequests": 1817,
+  "monthlyStopChars": 900000
+ }
+}

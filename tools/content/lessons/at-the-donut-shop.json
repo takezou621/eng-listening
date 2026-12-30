@@ -1,0 +1,302 @@
+{
+  "id": "at-the-donut-shop",
+  "title": "At the Donut Shop",
+  "titleJa": "ドーナツ店で職場のパーティー用に選ぶ",
+  "type": "conversation",
+  "level": "beginner",
+  "category": "donut-shop",
+  "speakerNames": {
+    "female": "Customer",
+    "male": "Clerk"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "male",
+      "text": "Good morning! We just pulled a fresh batch out of the oven. What can I get for you today?",
+      "chunks": [
+        "Good morning!",
+        "We just pulled a fresh batch out of the oven.",
+        "What can I get for you today?"
+      ],
+      "translationJa": "おはようございます！ 焼きたてのドーナツがちょうどオーブンから出てきたところです。本日は何になさいますか。",
+      "linking": [
+        {
+          "span": "pulled a fresh",
+          "type": "linking",
+          "ipa": "/pʊld‿ə‿frɛʃ/",
+          "noteJa": "pulled の語尾の /d/ が a の母音につながって、間に休止なく「プルド ア」ではなく「プルダ」と聞こえます。"
+        },
+        {
+          "span": "out of the oven.",
+          "type": "flapping",
+          "ipa": "/ˈaʊɾə‿ðə‿ˈʌvən/",
+          "noteJa": "out の /t/ が of の母音に挟まれて弾音 /ɾ/ に変わり、「アウト オブ ザ」ではなく「アウラザ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "female",
+      "text": "Good morning. It's my first time here, and I'm planning a little party at my office later. What do you have today?",
+      "chunks": [
+        "Good morning. It's my first time here,",
+        "and I'm planning a little party at my office later.",
+        "What do you have today?"
+      ],
+      "translationJa": "おはようございます。初めて来ました。あとで職場で小さなパーティーをする予定なんです。今日は何がありますか。",
+      "linking": [
+        {
+          "span": "a little party",
+          "type": "flapping",
+          "ipa": "/ə‿ˈlɪɾəl‿ˈpɑrɾi/",
+          "noteJa": "little の /t/ と party の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、「ア リトル パーティー」ではなく「ア リル パーリー」のように聞こえます。"
+        },
+        {
+          "span": "later.",
+          "type": "flapping",
+          "ipa": "/ˈleɪɾər/",
+          "noteJa": "later の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「レイター」ではなく「レイラー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "male",
+      "text": "We have a pretty big selection for a Saturday morning. Glazed, chocolate, jelly, and the maple bars always go fast, so you picked a good time to come in.",
+      "chunks": [
+        "We have a pretty big selection for a Saturday morning.",
+        "Glazed, chocolate, jelly, and the maple bars always go fast,",
+        "so you picked a good time to come in."
+      ],
+      "translationJa": "土曜日の朝にしてはかなり豊富に揃っていますよ。グレーズド、チョコレート、ジャム入り、それにメープルバーはいつも早く売り切れますので、良いタイミングに来ましたね。",
+      "linking": [
+        {
+          "span": "a pretty big",
+          "type": "flapping",
+          "ipa": "/ə‿ˈprɪɾi‿bɪɡ/",
+          "noteJa": "pretty の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「プリティ」ではなく「プリリ」のように聞こえます。"
+        },
+        {
+          "span": "a Saturday",
+          "type": "flapping",
+          "ipa": "/ə‿ˈsæɾərˌdeɪ/",
+          "noteJa": "Saturday の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、「サタデー」ではなく「サラデイ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "female",
+      "text": "Then I'd better grab a few maple bars now. How many do you have left? I need at least a dozen for the whole team.",
+      "chunks": [
+        "Then I'd better grab a few maple bars now.",
+        "How many do you have left?",
+        "I need at least a dozen for the whole team."
+      ],
+      "translationJa": "それなら今のうちにメープルバーをいくつか押さえておいた方がいいですね。あと何個残っていますか。チーム全員のために少なくとも 1 ダースは必要なんです。",
+      "linking": [
+        {
+          "span": "better grab",
+          "type": "flapping",
+          "ipa": "/ˈbɛɾər‿ɡræb/",
+          "noteJa": "better の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ベター」ではなく「ベラー」のように聞こえます。"
+        },
+        {
+          "span": "least a dozen",
+          "type": "linking",
+          "ipa": "/liːst‿ə‿ˈdʌzən/",
+          "noteJa": "least の語尾の /t/ が a の母音につながって、間に休止なく「リースト ア ダズン」ではなく「リースタダズン」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "male",
+      "text": "I put a dozen maple bars aside for a customer about ten minutes ago, but she never came back for them.",
+      "chunks": [
+        "I put a dozen maple bars aside",
+        "for a customer about ten minutes ago,",
+        "but she never came back for them."
+      ],
+      "translationJa": "10 分ほど前にお客様のためにメープルバーを 1 ダース取っておいたのですが、その方は結局戻ってきませんでした。",
+      "linking": [
+        {
+          "span": "put a dozen",
+          "type": "flapping",
+          "ipa": "/pʊɾə‿ˈdʌzən/",
+          "noteJa": "put の /t/ が a の母音の前で弾音 /ɾ/ に変わり、「プット ア」ではなく「プラ」と聞こえます。"
+        },
+        {
+          "span": "for a customer",
+          "type": "weak-form",
+          "ipa": "/fər‿ə‿ˈkʌstəmər/",
+          "noteJa": "for は /fɔːr/ ではなく /fər/、a は /eɪ/ ではなく /ə/ に弱り、「フォー ア カスタマー」ではなく「ファラカスタマー」のように軽く聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "female",
+      "text": "That was lucky for me! I'll take all of them. And could I get a box of the little ones to go with them?",
+      "chunks": [
+        "That was lucky for me!",
+        "I'll take all of them.",
+        "And could I get a box of the little ones to go with them?"
+      ],
+      "translationJa": "それは運が良かった！ 全部いただきます。それと、一緒に小さいドーナツも 1 箱もらえますか。",
+      "linking": [
+        {
+          "span": "get a box",
+          "type": "flapping",
+          "ipa": "/ˈɡɛɾə‿bɑks/",
+          "noteJa": "get の /t/ が a の母音の前で弾音 /ɾ/ に変わり、「ゲット ア ボックス」ではなく「ゲラボックス」と聞こえます。"
+        },
+        {
+          "span": "little ones",
+          "type": "flapping",
+          "ipa": "/ˈlɪɾəl‿wʌnz/",
+          "noteJa": "little の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「リトル ワンズ」ではなく「リルワンズ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "male",
+      "text": "Sure. The mini chocolate ones and the tiny powdered ones are in that tray. I'll put a lid on each box for you.",
+      "chunks": [
+        "Sure. The mini chocolate ones and the tiny powdered ones",
+        "are in that tray.",
+        "I'll put a lid on each box for you."
+      ],
+      "translationJa": "もちろんです。ミニチョコと小さな粉砂糖のものはあのトレイにあります。それぞれの箱に蓋をお付けしますね。",
+      "linking": [
+        {
+          "span": "put a lid",
+          "type": "flapping",
+          "ipa": "/pʊɾə‿lɪd/",
+          "noteJa": "put の /t/ が a の母音の前で弾音 /ɾ/ に変わり、「プット ア リッド」ではなく「プラリッド」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "female",
+      "text": "Perfect. My boss is crazy about powdered donuts, so she'll be pretty happy. Do you have any coffee to go with them?",
+      "chunks": [
+        "Perfect. My boss is crazy about powdered donuts,",
+        "so she'll be pretty happy.",
+        "Do you have any coffee to go with them?"
+      ],
+      "translationJa": "完璧です。上司が粉砂糖のドーナツが大好きなので、きっととても喜びます。一緒に買えるコーヒーはありますか。",
+      "linking": [
+        {
+          "span": "pretty happy.",
+          "type": "flapping",
+          "ipa": "/ˈprɪɾi‿ˈhæpi/",
+          "noteJa": "pretty の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「プリティ」ではなく「プリリ」のように聞こえます。"
+        },
+        {
+          "span": "to go",
+          "type": "weak-form",
+          "ipa": "/tə‿ɡoʊ/",
+          "noteJa": "to は /tuː/ ではなく /tə/ に弱り、「トゥー ゴー」ではなく「タゴー」のように軽く聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "male",
+      "text": "We have a fresh pot of coffee ready. It's a dollar a cup, or you can get a whole carafe for a little less. It's a better deal for a party.",
+      "chunks": [
+        "We have a fresh pot of coffee ready.",
+        "It's a dollar a cup, or you can get a whole carafe for a little less.",
+        "It's a better deal for a party."
+      ],
+      "translationJa": "淹れたてのコーヒーがございます。1 杯 1 ドルですが、ポットごとなら少しお得です。パーティーにはこちらの方がお得ですよ。",
+      "linking": [
+        {
+          "span": "for a little less.",
+          "type": "flapping",
+          "ipa": "/fər‿ə‿ˈlɪɾəl‿lɛs/",
+          "noteJa": "little の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「リトル」ではなく「リル」のように聞こえます。"
+        },
+        {
+          "span": "a better deal",
+          "type": "flapping",
+          "ipa": "/ə‿ˈbɛɾər‿diːl/",
+          "noteJa": "better の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ベター」ではなく「ベラー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "female",
+      "text": "I'll take the carafe then. It's a lot of coffee, but everyone at the office drinks it in the morning.",
+      "chunks": [
+        "I'll take the carafe then.",
+        "It's a lot of coffee,",
+        "but everyone at the office drinks it in the morning."
+      ],
+      "translationJa": "ではポットでください。かなりの量のコーヒーですが、職場のみんな朝に飲むんです。",
+      "linking": [
+        {
+          "span": "lot of coffee,",
+          "type": "flapping",
+          "ipa": "/lɑɾəv‿ˈkɔfi/",
+          "noteJa": "lot の /t/ が of の母音に挟まれて弾音 /ɾ/ に変わり、「ロット オブ」ではなく「ララブ」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "male",
+      "text": "Great choice. I'll put everything in one big bag, and I'll add a few napkins for the whole team. That comes to eleven dollars in total.",
+      "chunks": [
+        "Great choice. I'll put everything in one big bag,",
+        "and I'll add a few napkins for the whole team.",
+        "That comes to eleven dollars in total."
+      ],
+      "translationJa": "良い選択です。全部を 1 つの大きな袋に入れて、チーム全員分のナプキンを少し足しておきますね。合計で 11 ドルになります。",
+      "linking": [
+        {
+          "span": "add a few",
+          "type": "flapping",
+          "ipa": "/æɾə‿fju/",
+          "noteJa": "add の /d/ が a の母音の前で弾音 /ɾ/ に変わり、「アド ア フュー」ではなく「アラフュー」と聞こえます。"
+        },
+        {
+          "span": "napkins for the",
+          "type": "weak-form",
+          "ipa": "/ˈnæpkɪnz‿fər‿ðə/",
+          "noteJa": "for は /fɔːr/ ではなく /fər/、the は /ðə/ に弱り、「ナプキンズ フォー ザ」ではなく「ナプキンズファザ」のように軽く聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "speaker": "female",
+      "text": "Eleven is a pretty good price for all of this. I'll come back later on today, and I'll tell my coworkers about this place.",
+      "chunks": [
+        "Eleven is a pretty good price for all of this.",
+        "I'll come back later on today,",
+        "and I'll tell my coworkers about this place."
+      ],
+      "translationJa": "これだけで 11 ドルならかなりお得ですね。今日のうちにまた来ます。同僚にもこの店のことを伝えておきますね。",
+      "linking": [
+        {
+          "span": "a pretty good",
+          "type": "flapping",
+          "ipa": "/ə‿ˈprɪɾi‿ɡʊd/",
+          "noteJa": "pretty の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「プリティ」ではなく「プリリ」のように聞こえます。"
+        },
+        {
+          "span": "later on",
+          "type": "flapping",
+          "ipa": "/ˈleɪɾər‿ɑn/",
+          "noteJa": "later の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「レイター オン」ではなく「レイラロン」のように聞こえます。"
+        }
+      ]
+    }
+  ]
+}

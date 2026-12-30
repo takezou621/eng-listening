@@ -1,0 +1,2095 @@
+{
+ "id": "my-first-overnight-train-ride",
+ "title": "My First Overnight Train Ride",
+ "titleJa": "初めて夜行列車に乗った",
+ "type": "monologue",
+ "level": "intermediate",
+ "category": "overnight-train",
+ "audio": "audio.m4a",
+ "durationSec": 103.477,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-30T15:34:59Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 8.126,
+   "text": "Last month I took my first overnight train from Chicago to Salt Lake City, because I wanted to see the mountains without the stress of driving.",
+   "translationJa": "先月、運転のストレスなしに山を見たくて、シカゴからソルトレイクシティまで初めて夜行列車に乗った。",
+   "chunks": [
+    {
+     "text": "Last month I took my first overnight train",
+     "startSec": 0.0,
+     "endSec": 2.3
+    },
+    {
+     "text": "from Chicago to Salt Lake City,",
+     "startSec": 2.3,
+     "endSec": 4.0
+    },
+    {
+     "text": "because I wanted to see the mountains without the stress of driving.",
+     "startSec": 4.48,
+     "endSec": 7.18
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.2
+    },
+    {
+     "text": "month",
+     "startSec": 0.2,
+     "endSec": 0.52
+    },
+    {
+     "text": "I",
+     "startSec": 0.52,
+     "endSec": 0.76
+    },
+    {
+     "text": "took",
+     "startSec": 0.76,
+     "endSec": 0.96
+    },
+    {
+     "text": "my",
+     "startSec": 0.96,
+     "endSec": 1.18
+    },
+    {
+     "text": "first",
+     "startSec": 1.18,
+     "endSec": 1.48
+    },
+    {
+     "text": "overnight",
+     "startSec": 1.48,
+     "endSec": 1.78
+    },
+    {
+     "text": "train",
+     "startSec": 1.78,
+     "endSec": 2.3
+    },
+    {
+     "text": "from",
+     "startSec": 2.3,
+     "endSec": 2.54
+    },
+    {
+     "text": "Chicago",
+     "startSec": 2.54,
+     "endSec": 2.9
+    },
+    {
+     "text": "to",
+     "startSec": 2.9,
+     "endSec": 3.28
+    },
+    {
+     "text": "Salt",
+     "startSec": 3.28,
+     "endSec": 3.44
+    },
+    {
+     "text": "Lake",
+     "startSec": 3.44,
+     "endSec": 3.7
+    },
+    {
+     "text": "City,",
+     "startSec": 3.7,
+     "endSec": 4.0
+    },
+    {
+     "text": "because",
+     "startSec": 4.48,
+     "endSec": 4.64
+    },
+    {
+     "text": "I",
+     "startSec": 4.64,
+     "endSec": 4.8
+    },
+    {
+     "text": "wanted",
+     "startSec": 4.8,
+     "endSec": 5.04
+    },
+    {
+     "text": "to",
+     "startSec": 5.04,
+     "endSec": 5.24
+    },
+    {
+     "text": "see",
+     "startSec": 5.24,
+     "endSec": 5.4
+    },
+    {
+     "text": "the",
+     "startSec": 5.4,
+     "endSec": 5.54
+    },
+    {
+     "text": "mountains",
+     "startSec": 5.54,
+     "endSec": 5.88
+    },
+    {
+     "text": "without",
+     "startSec": 5.88,
+     "endSec": 6.16
+    },
+    {
+     "text": "the",
+     "startSec": 6.16,
+     "endSec": 6.44
+    },
+    {
+     "text": "stress",
+     "startSec": 6.44,
+     "endSec": 6.64
+    },
+    {
+     "text": "of",
+     "startSec": 6.64,
+     "endSec": 6.9
+    },
+    {
+     "text": "driving.",
+     "startSec": 6.9,
+     "endSec": 7.18
+    }
+   ],
+   "linking": [
+    {
+     "span": "first overnight",
+     "type": "linking",
+     "ipa": "/fɜrst‿ˈoʊvərnaɪt/",
+     "noteJa": "first の語尾の /t/ が overnight の母音につながって、間に休止なく「ファーストーバーナイト」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 8.626,
+   "endSec": 15.277,
+   "text": "I booked a small roomette with two narrow beds, and a friend who often takes this train told me what to bring.",
+   "translationJa": "狭いベッドが 2 つある小さなコンパートメントを予約した。この列車によく乗る友人が、持っていくものを教えてくれた。",
+   "chunks": [
+    {
+     "text": "I booked a small roomette with two narrow beds,",
+     "startSec": 8.626,
+     "endSec": 11.146
+    },
+    {
+     "text": "and a friend who often takes this train",
+     "startSec": 11.526,
+     "endSec": 13.286
+    },
+    {
+     "text": "told me what to bring.",
+     "startSec": 13.286,
+     "endSec": 14.386
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 8.626,
+     "endSec": 8.726
+    },
+    {
+     "text": "booked",
+     "startSec": 8.726,
+     "endSec": 8.966
+    },
+    {
+     "text": "a",
+     "startSec": 8.966,
+     "endSec": 9.166
+    },
+    {
+     "text": "small",
+     "startSec": 9.166,
+     "endSec": 9.426
+    },
+    {
+     "text": "roomette",
+     "startSec": 9.426,
+     "endSec": 9.966
+    },
+    {
+     "text": "with",
+     "startSec": 9.966,
+     "endSec": 10.226
+    },
+    {
+     "text": "two",
+     "startSec": 10.226,
+     "endSec": 10.426
+    },
+    {
+     "text": "narrow",
+     "startSec": 10.426,
+     "endSec": 10.726
+    },
+    {
+     "text": "beds,",
+     "startSec": 10.726,
+     "endSec": 11.146
+    },
+    {
+     "text": "and",
+     "startSec": 11.526,
+     "endSec": 11.626
+    },
+    {
+     "text": "a",
+     "startSec": 11.626,
+     "endSec": 11.726
+    },
+    {
+     "text": "friend",
+     "startSec": 11.726,
+     "endSec": 12.026
+    },
+    {
+     "text": "who",
+     "startSec": 12.026,
+     "endSec": 12.246
+    },
+    {
+     "text": "often",
+     "startSec": 12.246,
+     "endSec": 12.486
+    },
+    {
+     "text": "takes",
+     "startSec": 12.486,
+     "endSec": 12.806
+    },
+    {
+     "text": "this",
+     "startSec": 12.806,
+     "endSec": 13.026
+    },
+    {
+     "text": "train",
+     "startSec": 13.026,
+     "endSec": 13.286
+    },
+    {
+     "text": "told",
+     "startSec": 13.286,
+     "endSec": 13.626
+    },
+    {
+     "text": "me",
+     "startSec": 13.626,
+     "endSec": 13.846
+    },
+    {
+     "text": "what",
+     "startSec": 13.846,
+     "endSec": 14.026
+    },
+    {
+     "text": "to",
+     "startSec": 14.026,
+     "endSec": 14.166
+    },
+    {
+     "text": "bring.",
+     "startSec": 14.166,
+     "endSec": 14.386
+    }
+   ],
+   "linking": [
+    {
+     "span": "beds, and a",
+     "type": "linking",
+     "ipa": "/bɛdz‿ən‿ə/",
+     "noteJa": "beds の語尾の /z/ が and の母音につながって、間に休止なく「ベッズァンナ」と聞こえます。"
+    },
+    {
+     "span": "told me",
+     "type": "assimilation",
+     "ipa": "/toʊlb‿mi/",
+     "noteJa": "told の語尾の /d/ が me の /m/ に引き寄せられて /b/ になり、「トールド ミー」ではなく「トールブミー」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 15.777,
+   "endSec": 23.041,
+   "text": "She said the train gets cold at night, so I packed a warm sweater, a good book, and some snacks in a canvas bag.",
+   "translationJa": "夜は車内が冷えると言われたので、暖かいセーターと良い本、少しのおやつをキャンバス地のバッグに入れた。",
+   "chunks": [
+    {
+     "text": "She said the train gets cold at night,",
+     "startSec": 15.777,
+     "endSec": 17.657
+    },
+    {
+     "text": "so I packed a warm sweater, a good book,",
+     "startSec": 17.977,
+     "endSec": 20.197
+    },
+    {
+     "text": "and some snacks in a canvas bag.",
+     "startSec": 20.497,
+     "endSec": 22.177
+    }
+   ],
+   "words": [
+    {
+     "text": "She",
+     "startSec": 15.777,
+     "endSec": 15.917
+    },
+    {
+     "text": "said",
+     "startSec": 15.917,
+     "endSec": 16.177
+    },
+    {
+     "text": "the",
+     "startSec": 16.177,
+     "endSec": 16.337
+    },
+    {
+     "text": "train",
+     "startSec": 16.337,
+     "endSec": 16.577
+    },
+    {
+     "text": "gets",
+     "startSec": 16.577,
+     "endSec": 16.897
+    },
+    {
+     "text": "cold",
+     "startSec": 16.897,
+     "endSec": 17.197
+    },
+    {
+     "text": "at",
+     "startSec": 17.197,
+     "endSec": 17.397
+    },
+    {
+     "text": "night,",
+     "startSec": 17.397,
+     "endSec": 17.657
+    },
+    {
+     "text": "so",
+     "startSec": 17.977,
+     "endSec": 18.097
+    },
+    {
+     "text": "I",
+     "startSec": 18.097,
+     "endSec": 18.217
+    },
+    {
+     "text": "packed",
+     "startSec": 18.217,
+     "endSec": 18.437
+    },
+    {
+     "text": "a",
+     "startSec": 18.437,
+     "endSec": 18.657
+    },
+    {
+     "text": "warm",
+     "startSec": 18.657,
+     "endSec": 18.837
+    },
+    {
+     "text": "sweater,",
+     "startSec": 18.837,
+     "endSec": 19.237
+    },
+    {
+     "text": "a",
+     "startSec": 19.237,
+     "endSec": 19.717
+    },
+    {
+     "text": "good",
+     "startSec": 19.717,
+     "endSec": 19.897
+    },
+    {
+     "text": "book,",
+     "startSec": 19.897,
+     "endSec": 20.197
+    },
+    {
+     "text": "and",
+     "startSec": 20.497,
+     "endSec": 20.617
+    },
+    {
+     "text": "some",
+     "startSec": 20.617,
+     "endSec": 20.797
+    },
+    {
+     "text": "snacks",
+     "startSec": 20.797,
+     "endSec": 21.177
+    },
+    {
+     "text": "in",
+     "startSec": 21.177,
+     "endSec": 21.477
+    },
+    {
+     "text": "a",
+     "startSec": 21.477,
+     "endSec": 21.557
+    },
+    {
+     "text": "canvas",
+     "startSec": 21.557,
+     "endSec": 21.797
+    },
+    {
+     "text": "bag.",
+     "startSec": 21.797,
+     "endSec": 22.177
+    }
+   ],
+   "linking": [
+    {
+     "span": "a good book,",
+     "type": "assimilation",
+     "ipa": "/ə‿ɡʊb‿bʊk/",
+     "noteJa": "good の語尾の /d/ が book の /b/ に引き寄せられて /b/ になり、「グッド ブック」ではなく「グブブック」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 23.541,
+   "endSec": 30.691,
+   "text": "We boarded just after six in the evening, and the attendant showed me where to put my suitcase before I climbed up to my bed.",
+   "translationJa": "夕方 6 時過ぎに乗り込むと、乗務員がベッドに上がる前にスーツケースをどこに置くか教えてくれた。",
+   "chunks": [
+    {
+     "text": "We boarded just after six in the evening,",
+     "startSec": 23.541,
+     "endSec": 25.641
+    },
+    {
+     "text": "and the attendant showed me where to put my suitcase",
+     "startSec": 25.901,
+     "endSec": 28.001
+    },
+    {
+     "text": "before I climbed up to my bed.",
+     "startSec": 28.001,
+     "endSec": 29.841
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 23.541,
+     "endSec": 23.641
+    },
+    {
+     "text": "boarded",
+     "startSec": 23.641,
+     "endSec": 23.921
+    },
+    {
+     "text": "just",
+     "startSec": 23.921,
+     "endSec": 24.261
+    },
+    {
+     "text": "after",
+     "startSec": 24.261,
+     "endSec": 24.621
+    },
+    {
+     "text": "six",
+     "startSec": 24.621,
+     "endSec": 24.901
+    },
+    {
+     "text": "in",
+     "startSec": 24.901,
+     "endSec": 25.141
+    },
+    {
+     "text": "the",
+     "startSec": 25.141,
+     "endSec": 25.241
+    },
+    {
+     "text": "evening,",
+     "startSec": 25.241,
+     "endSec": 25.641
+    },
+    {
+     "text": "and",
+     "startSec": 25.901,
+     "endSec": 25.981
+    },
+    {
+     "text": "the",
+     "startSec": 25.981,
+     "endSec": 26.101
+    },
+    {
+     "text": "attendant",
+     "startSec": 26.101,
+     "endSec": 26.361
+    },
+    {
+     "text": "showed",
+     "startSec": 26.361,
+     "endSec": 26.821
+    },
+    {
+     "text": "me",
+     "startSec": 26.821,
+     "endSec": 27.001
+    },
+    {
+     "text": "where",
+     "startSec": 27.001,
+     "endSec": 27.241
+    },
+    {
+     "text": "to",
+     "startSec": 27.241,
+     "endSec": 27.381
+    },
+    {
+     "text": "put",
+     "startSec": 27.381,
+     "endSec": 27.561
+    },
+    {
+     "text": "my",
+     "startSec": 27.561,
+     "endSec": 27.721
+    },
+    {
+     "text": "suitcase",
+     "startSec": 27.721,
+     "endSec": 28.001
+    },
+    {
+     "text": "before",
+     "startSec": 28.001,
+     "endSec": 28.601
+    },
+    {
+     "text": "I",
+     "startSec": 28.601,
+     "endSec": 28.821
+    },
+    {
+     "text": "climbed",
+     "startSec": 28.821,
+     "endSec": 29.021
+    },
+    {
+     "text": "up",
+     "startSec": 29.021,
+     "endSec": 29.301
+    },
+    {
+     "text": "to",
+     "startSec": 29.301,
+     "endSec": 29.461
+    },
+    {
+     "text": "my",
+     "startSec": 29.461,
+     "endSec": 29.581
+    },
+    {
+     "text": "bed.",
+     "startSec": 29.581,
+     "endSec": 29.841
+    }
+   ],
+   "linking": [
+    {
+     "span": "just after",
+     "type": "linking",
+     "ipa": "/dʒʌst‿ˈæftər/",
+     "noteJa": "just の語尾の /t/ が after の母音につながって、間に休止なく「ジャスタフター」と聞こえます。"
+    },
+    {
+     "span": "showed me",
+     "type": "assimilation",
+     "ipa": "/ʃoʊb‿mi/",
+     "noteJa": "showed の語尾の /d/ が me の /m/ に引き寄せられて /b/ になり、「ショウド ミー」ではなく「ショウブミー」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 31.191,
+   "endSec": 39.011,
+   "text": "The bed was narrower than I expected, and I hit my head on the shelf when I sat up. That was a good lesson in being careful.",
+   "translationJa": "ベッドは思ったより狭く、起き上がったときに棚に頭をぶつけた。慎重さを学ぶ良い教訓だった。",
+   "chunks": [
+    {
+     "text": "The bed was narrower than I expected,",
+     "startSec": 31.191,
+     "endSec": 32.991
+    },
+    {
+     "text": "and I hit my head on the shelf when I sat up.",
+     "startSec": 32.991,
+     "endSec": 35.731
+    },
+    {
+     "text": "That was a good lesson in being careful.",
+     "startSec": 36.491,
+     "endSec": 38.411
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 31.191,
+     "endSec": 31.271
+    },
+    {
+     "text": "bed",
+     "startSec": 31.271,
+     "endSec": 31.511
+    },
+    {
+     "text": "was",
+     "startSec": 31.511,
+     "endSec": 31.731
+    },
+    {
+     "text": "narrower",
+     "startSec": 31.731,
+     "endSec": 32.011
+    },
+    {
+     "text": "than",
+     "startSec": 32.011,
+     "endSec": 32.431
+    },
+    {
+     "text": "I",
+     "startSec": 32.431,
+     "endSec": 32.571
+    },
+    {
+     "text": "expected,",
+     "startSec": 32.571,
+     "endSec": 32.991
+    },
+    {
+     "text": "and",
+     "startSec": 32.991,
+     "endSec": 33.551
+    },
+    {
+     "text": "I",
+     "startSec": 33.551,
+     "endSec": 33.691
+    },
+    {
+     "text": "hit",
+     "startSec": 33.691,
+     "endSec": 33.851
+    },
+    {
+     "text": "my",
+     "startSec": 33.851,
+     "endSec": 34.031
+    },
+    {
+     "text": "head",
+     "startSec": 34.031,
+     "endSec": 34.311
+    },
+    {
+     "text": "on",
+     "startSec": 34.311,
+     "endSec": 34.451
+    },
+    {
+     "text": "the",
+     "startSec": 34.451,
+     "endSec": 34.571
+    },
+    {
+     "text": "shelf",
+     "startSec": 34.571,
+     "endSec": 34.811
+    },
+    {
+     "text": "when",
+     "startSec": 34.811,
+     "endSec": 35.111
+    },
+    {
+     "text": "I",
+     "startSec": 35.111,
+     "endSec": 35.271
+    },
+    {
+     "text": "sat",
+     "startSec": 35.271,
+     "endSec": 35.431
+    },
+    {
+     "text": "up.",
+     "startSec": 35.431,
+     "endSec": 35.731
+    },
+    {
+     "text": "That",
+     "startSec": 36.491,
+     "endSec": 36.691
+    },
+    {
+     "text": "was",
+     "startSec": 36.691,
+     "endSec": 36.891
+    },
+    {
+     "text": "a",
+     "startSec": 36.891,
+     "endSec": 37.051
+    },
+    {
+     "text": "good",
+     "startSec": 37.051,
+     "endSec": 37.231
+    },
+    {
+     "text": "lesson",
+     "startSec": 37.231,
+     "endSec": 37.511
+    },
+    {
+     "text": "in",
+     "startSec": 37.511,
+     "endSec": 37.811
+    },
+    {
+     "text": "being",
+     "startSec": 37.811,
+     "endSec": 37.991
+    },
+    {
+     "text": "careful.",
+     "startSec": 37.991,
+     "endSec": 38.411
+    }
+   ],
+   "linking": [
+    {
+     "span": "hit my head",
+     "type": "assimilation",
+     "ipa": "/hɪp‿maɪ‿hɛd/",
+     "noteJa": "hit の語尾の /t/ が my の /m/ に引き寄せられて /p/ になり、「ヒット マイ」ではなく「ヒップマイ」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 39.511,
+   "endSec": 48.461,
+   "text": "I slept better than I thought I would, and when I woke up we were already in Nebraska, passing flat fields and big barns under a pale morning sky.",
+   "translationJa": "思ったよりよく眠れ、目が覚めるともうネブラスカ州を走っていて、青白い朝の空の下を平らな畑と大きな納屋が過ぎていった。",
+   "chunks": [
+    {
+     "text": "I slept better than I thought I would,",
+     "startSec": 39.511,
+     "endSec": 41.271
+    },
+    {
+     "text": "and when I woke up we were already in Nebraska,",
+     "startSec": 41.491,
+     "endSec": 43.611
+    },
+    {
+     "text": "passing flat fields and big barns under a pale morning sky.",
+     "startSec": 44.171,
+     "endSec": 47.551
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 39.511,
+     "endSec": 39.611
+    },
+    {
+     "text": "slept",
+     "startSec": 39.611,
+     "endSec": 39.831
+    },
+    {
+     "text": "better",
+     "startSec": 39.831,
+     "endSec": 40.231
+    },
+    {
+     "text": "than",
+     "startSec": 40.231,
+     "endSec": 40.511
+    },
+    {
+     "text": "I",
+     "startSec": 40.511,
+     "endSec": 40.631
+    },
+    {
+     "text": "thought",
+     "startSec": 40.631,
+     "endSec": 40.831
+    },
+    {
+     "text": "I",
+     "startSec": 40.831,
+     "endSec": 41.011
+    },
+    {
+     "text": "would,",
+     "startSec": 41.011,
+     "endSec": 41.271
+    },
+    {
+     "text": "and",
+     "startSec": 41.491,
+     "endSec": 41.671
+    },
+    {
+     "text": "when",
+     "startSec": 41.671,
+     "endSec": 41.811
+    },
+    {
+     "text": "I",
+     "startSec": 41.811,
+     "endSec": 41.951
+    },
+    {
+     "text": "woke",
+     "startSec": 41.951,
+     "endSec": 42.131
+    },
+    {
+     "text": "up",
+     "startSec": 42.131,
+     "endSec": 42.391
+    },
+    {
+     "text": "we",
+     "startSec": 42.391,
+     "endSec": 42.571
+    },
+    {
+     "text": "were",
+     "startSec": 42.571,
+     "endSec": 42.711
+    },
+    {
+     "text": "already",
+     "startSec": 42.711,
+     "endSec": 43.071
+    },
+    {
+     "text": "in",
+     "startSec": 43.071,
+     "endSec": 43.291
+    },
+    {
+     "text": "Nebraska,",
+     "startSec": 43.291,
+     "endSec": 43.611
+    },
+    {
+     "text": "passing",
+     "startSec": 44.171,
+     "endSec": 44.531
+    },
+    {
+     "text": "flat",
+     "startSec": 44.531,
+     "endSec": 44.851
+    },
+    {
+     "text": "fields",
+     "startSec": 44.851,
+     "endSec": 45.171
+    },
+    {
+     "text": "and",
+     "startSec": 45.171,
+     "endSec": 45.591
+    },
+    {
+     "text": "big",
+     "startSec": 45.591,
+     "endSec": 45.771
+    },
+    {
+     "text": "barns",
+     "startSec": 45.771,
+     "endSec": 46.311
+    },
+    {
+     "text": "under",
+     "startSec": 46.311,
+     "endSec": 46.511
+    },
+    {
+     "text": "a",
+     "startSec": 46.511,
+     "endSec": 46.651
+    },
+    {
+     "text": "pale",
+     "startSec": 46.651,
+     "endSec": 46.831
+    },
+    {
+     "text": "morning",
+     "startSec": 46.831,
+     "endSec": 47.151
+    },
+    {
+     "text": "sky.",
+     "startSec": 47.151,
+     "endSec": 47.551
+    }
+   ],
+   "linking": [
+    {
+     "span": "better",
+     "type": "flapping",
+     "ipa": "/ˈbɛɾər/",
+     "noteJa": "better の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ベター」ではなく「ベラー」のように聞こえます。"
+    },
+    {
+     "span": "and big barns",
+     "type": "assimilation",
+     "ipa": "/əm‿bɪɡ‿bɑrnz/",
+     "noteJa": "and の語尾の /d/ が落ち、残った /n/ が big の /b/ に引き寄せられて /m/ になり、「アンド ビッグ」ではなく「アムビッグ」(ンは唇を閉じて鳴らす音) と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 48.961,
+   "endSec": 57.591,
+   "text": "I went to the dining car for breakfast and shared a table with an older man from Chicago. He had made this trip ten times and knew every stop.",
+   "translationJa": "朝食にダイニングカーへ行き、シカゴ出身の年配の男性とテーブルを共にした。彼はこの旅を 10 回していて、どの駅も知っていた。",
+   "chunks": [
+    {
+     "text": "I went to the dining car for breakfast",
+     "startSec": 48.961,
+     "endSec": 50.641
+    },
+    {
+     "text": "and shared a table with an older man from Chicago.",
+     "startSec": 50.641,
+     "endSec": 53.241
+    },
+    {
+     "text": "He had made this trip ten times and knew every stop.",
+     "startSec": 54.301,
+     "endSec": 57.061
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 48.961,
+     "endSec": 49.061
+    },
+    {
+     "text": "went",
+     "startSec": 49.061,
+     "endSec": 49.281
+    },
+    {
+     "text": "to",
+     "startSec": 49.281,
+     "endSec": 49.421
+    },
+    {
+     "text": "the",
+     "startSec": 49.421,
+     "endSec": 49.541
+    },
+    {
+     "text": "dining",
+     "startSec": 49.541,
+     "endSec": 49.781
+    },
+    {
+     "text": "car",
+     "startSec": 49.781,
+     "endSec": 50.121
+    },
+    {
+     "text": "for",
+     "startSec": 50.121,
+     "endSec": 50.341
+    },
+    {
+     "text": "breakfast",
+     "startSec": 50.341,
+     "endSec": 50.641
+    },
+    {
+     "text": "and",
+     "startSec": 50.641,
+     "endSec": 51.121
+    },
+    {
+     "text": "shared",
+     "startSec": 51.121,
+     "endSec": 51.361
+    },
+    {
+     "text": "a",
+     "startSec": 51.361,
+     "endSec": 51.541
+    },
+    {
+     "text": "table",
+     "startSec": 51.541,
+     "endSec": 51.861
+    },
+    {
+     "text": "with",
+     "startSec": 51.861,
+     "endSec": 52.101
+    },
+    {
+     "text": "an",
+     "startSec": 52.101,
+     "endSec": 52.241
+    },
+    {
+     "text": "older",
+     "startSec": 52.241,
+     "endSec": 52.361
+    },
+    {
+     "text": "man",
+     "startSec": 52.361,
+     "endSec": 52.721
+    },
+    {
+     "text": "from",
+     "startSec": 52.721,
+     "endSec": 52.941
+    },
+    {
+     "text": "Chicago.",
+     "startSec": 52.941,
+     "endSec": 53.241
+    },
+    {
+     "text": "He",
+     "startSec": 54.301,
+     "endSec": 54.421
+    },
+    {
+     "text": "had",
+     "startSec": 54.421,
+     "endSec": 54.581
+    },
+    {
+     "text": "made",
+     "startSec": 54.581,
+     "endSec": 54.781
+    },
+    {
+     "text": "this",
+     "startSec": 54.781,
+     "endSec": 55.041
+    },
+    {
+     "text": "trip",
+     "startSec": 55.041,
+     "endSec": 55.281
+    },
+    {
+     "text": "ten",
+     "startSec": 55.281,
+     "endSec": 55.641
+    },
+    {
+     "text": "times",
+     "startSec": 55.641,
+     "endSec": 55.961
+    },
+    {
+     "text": "and",
+     "startSec": 55.961,
+     "endSec": 56.221
+    },
+    {
+     "text": "knew",
+     "startSec": 56.221,
+     "endSec": 56.381
+    },
+    {
+     "text": "every",
+     "startSec": 56.381,
+     "endSec": 56.681
+    },
+    {
+     "text": "stop.",
+     "startSec": 56.681,
+     "endSec": 57.061
+    }
+   ],
+   "linking": [
+    {
+     "span": "went to the",
+     "type": "weak-form",
+     "ipa": "/wɛnt‿tə‿ðə/",
+     "noteJa": "to は /tuː/ ではなく /tə/、the は /ðə/ に弱り、「ウェント トゥー ザ」ではなく「ウェントタザ」のように軽く聞こえます。"
+    },
+    {
+     "span": "had made",
+     "type": "assimilation",
+     "ipa": "/həb‿meɪd/",
+     "noteJa": "had の語尾の /d/ が made の /m/ に引き寄せられて /b/ になり、「ハッド メイド」ではなく「ハブメイド」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 58.091,
+   "endSec": 65.561,
+   "text": "He said the best view comes right after the train leaves Denver, so I moved to a seat on the left side of the car for the afternoon.",
+   "translationJa": "列車がデンバーを出てすぐが一番の景色だと言われたので、午後は車両の左側の席へ移動した。",
+   "chunks": [
+    {
+     "text": "He said the best view comes right after the train leaves Denver,",
+     "startSec": 58.091,
+     "endSec": 61.071
+    },
+    {
+     "text": "so I moved to a seat on the left side of the car for the afternoon.",
+     "startSec": 61.511,
+     "endSec": 64.611
+    }
+   ],
+   "words": [
+    {
+     "text": "He",
+     "startSec": 58.091,
+     "endSec": 58.191
+    },
+    {
+     "text": "said",
+     "startSec": 58.191,
+     "endSec": 58.431
+    },
+    {
+     "text": "the",
+     "startSec": 58.431,
+     "endSec": 58.591
+    },
+    {
+     "text": "best",
+     "startSec": 58.591,
+     "endSec": 58.831
+    },
+    {
+     "text": "view",
+     "startSec": 58.831,
+     "endSec": 59.151
+    },
+    {
+     "text": "comes",
+     "startSec": 59.151,
+     "endSec": 59.431
+    },
+    {
+     "text": "right",
+     "startSec": 59.431,
+     "endSec": 59.711
+    },
+    {
+     "text": "after",
+     "startSec": 59.711,
+     "endSec": 60.071
+    },
+    {
+     "text": "the",
+     "startSec": 60.071,
+     "endSec": 60.211
+    },
+    {
+     "text": "train",
+     "startSec": 60.211,
+     "endSec": 60.431
+    },
+    {
+     "text": "leaves",
+     "startSec": 60.431,
+     "endSec": 60.711
+    },
+    {
+     "text": "Denver,",
+     "startSec": 60.711,
+     "endSec": 61.071
+    },
+    {
+     "text": "so",
+     "startSec": 61.511,
+     "endSec": 61.671
+    },
+    {
+     "text": "I",
+     "startSec": 61.671,
+     "endSec": 61.811
+    },
+    {
+     "text": "moved",
+     "startSec": 61.811,
+     "endSec": 62.031
+    },
+    {
+     "text": "to",
+     "startSec": 62.031,
+     "endSec": 62.251
+    },
+    {
+     "text": "a",
+     "startSec": 62.251,
+     "endSec": 62.371
+    },
+    {
+     "text": "seat",
+     "startSec": 62.371,
+     "endSec": 62.611
+    },
+    {
+     "text": "on",
+     "startSec": 62.611,
+     "endSec": 62.791
+    },
+    {
+     "text": "the",
+     "startSec": 62.791,
+     "endSec": 62.911
+    },
+    {
+     "text": "left",
+     "startSec": 62.911,
+     "endSec": 63.091
+    },
+    {
+     "text": "side",
+     "startSec": 63.091,
+     "endSec": 63.351
+    },
+    {
+     "text": "of",
+     "startSec": 63.351,
+     "endSec": 63.491
+    },
+    {
+     "text": "the",
+     "startSec": 63.491,
+     "endSec": 63.591
+    },
+    {
+     "text": "car",
+     "startSec": 63.591,
+     "endSec": 63.791
+    },
+    {
+     "text": "for",
+     "startSec": 63.791,
+     "endSec": 64.071
+    },
+    {
+     "text": "the",
+     "startSec": 64.071,
+     "endSec": 64.191
+    },
+    {
+     "text": "afternoon.",
+     "startSec": 64.191,
+     "endSec": 64.611
+    }
+   ],
+   "linking": [
+    {
+     "span": "right after",
+     "type": "flapping",
+     "ipa": "/ˈraɪɾ‿ˈæftər/",
+     "noteJa": "right の /t/ が after の母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ライト アフター」ではなく「ライラフター」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 66.061,
+   "endSec": 74.528,
+   "text": "I took his advice, and by early afternoon the view had become spectacular. I must have taken a hundred photos between noon and three.",
+   "translationJa": "その言葉どおりにすると、午後の早い時間には景色が見事になっていた。正午から 3 時までに 100 枚は写真を撮ったと思う。",
+   "chunks": [
+    {
+     "text": "I took his advice,",
+     "startSec": 66.061,
+     "endSec": 67.001
+    },
+    {
+     "text": "and by early afternoon the view had become spectacular.",
+     "startSec": 67.001,
+     "endSec": 70.041
+    },
+    {
+     "text": "I must have taken a hundred photos between noon and three.",
+     "startSec": 71.081,
+     "endSec": 73.961
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 66.061,
+     "endSec": 66.161
+    },
+    {
+     "text": "took",
+     "startSec": 66.161,
+     "endSec": 66.361
+    },
+    {
+     "text": "his",
+     "startSec": 66.361,
+     "endSec": 66.561
+    },
+    {
+     "text": "advice,",
+     "startSec": 66.561,
+     "endSec": 67.001
+    },
+    {
+     "text": "and",
+     "startSec": 67.001,
+     "endSec": 67.401
+    },
+    {
+     "text": "by",
+     "startSec": 67.401,
+     "endSec": 67.581
+    },
+    {
+     "text": "early",
+     "startSec": 67.581,
+     "endSec": 67.841
+    },
+    {
+     "text": "afternoon",
+     "startSec": 67.841,
+     "endSec": 68.301
+    },
+    {
+     "text": "the",
+     "startSec": 68.301,
+     "endSec": 68.661
+    },
+    {
+     "text": "view",
+     "startSec": 68.661,
+     "endSec": 68.881
+    },
+    {
+     "text": "had",
+     "startSec": 68.881,
+     "endSec": 69.101
+    },
+    {
+     "text": "become",
+     "startSec": 69.101,
+     "endSec": 69.321
+    },
+    {
+     "text": "spectacular.",
+     "startSec": 69.321,
+     "endSec": 70.041
+    },
+    {
+     "text": "I",
+     "startSec": 71.081,
+     "endSec": 71.201
+    },
+    {
+     "text": "must",
+     "startSec": 71.201,
+     "endSec": 71.401
+    },
+    {
+     "text": "have",
+     "startSec": 71.401,
+     "endSec": 71.621
+    },
+    {
+     "text": "taken",
+     "startSec": 71.621,
+     "endSec": 71.921
+    },
+    {
+     "text": "a",
+     "startSec": 71.921,
+     "endSec": 72.081
+    },
+    {
+     "text": "hundred",
+     "startSec": 72.081,
+     "endSec": 72.301
+    },
+    {
+     "text": "photos",
+     "startSec": 72.301,
+     "endSec": 72.701
+    },
+    {
+     "text": "between",
+     "startSec": 72.701,
+     "endSec": 73.221
+    },
+    {
+     "text": "noon",
+     "startSec": 73.221,
+     "endSec": 73.421
+    },
+    {
+     "text": "and",
+     "startSec": 73.421,
+     "endSec": 73.721
+    },
+    {
+     "text": "three.",
+     "startSec": 73.721,
+     "endSec": 73.961
+    }
+   ],
+   "linking": [
+    {
+     "span": "had become",
+     "type": "assimilation",
+     "ipa": "/həb‿bɪˈkʌm/",
+     "noteJa": "had の語尾の /d/ が become の /b/ に引き寄せられて /b/ になり、「ハッド ビカム」ではなく「ハッビカム」と聞こえます。"
+    },
+    {
+     "span": "must have taken",
+     "type": "elision",
+     "ipa": "/mʌs‿əv‿ˈteɪkən/",
+     "noteJa": "must の語尾の /t/ が have の前で落ち、have の /h/ も聞こえず、「マスト ハブ テイケン」ではなく「マスァブテイケン」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 75.028,
+   "endSec": 84.728,
+   "text": "Later, a woman across the aisle asked me if I had been to Salt Lake City before. I said no, and we talked about the city until the train slowed down.",
+   "translationJa": "しばらくすると、通路を挟んだ女性にソルトレイクシティへ来たことがあるかと聞かれた。ないと答えると、列車が減速するまで市の話をした。",
+   "chunks": [
+    {
+     "text": "Later, a woman across the aisle asked me",
+     "startSec": 75.028,
+     "endSec": 77.308
+    },
+    {
+     "text": "if I had been to Salt Lake City before.",
+     "startSec": 77.308,
+     "endSec": 79.248
+    },
+    {
+     "text": "I said no, and we talked about the city until the train slowed down.",
+     "startSec": 80.128,
+     "endSec": 83.908
+    }
+   ],
+   "words": [
+    {
+     "text": "Later,",
+     "startSec": 75.028,
+     "endSec": 75.308
+    },
+    {
+     "text": "a",
+     "startSec": 75.308,
+     "endSec": 75.608
+    },
+    {
+     "text": "woman",
+     "startSec": 75.608,
+     "endSec": 75.888
+    },
+    {
+     "text": "across",
+     "startSec": 75.888,
+     "endSec": 76.268
+    },
+    {
+     "text": "the",
+     "startSec": 76.268,
+     "endSec": 76.508
+    },
+    {
+     "text": "aisle",
+     "startSec": 76.508,
+     "endSec": 76.688
+    },
+    {
+     "text": "asked",
+     "startSec": 76.688,
+     "endSec": 77.068
+    },
+    {
+     "text": "me",
+     "startSec": 77.068,
+     "endSec": 77.308
+    },
+    {
+     "text": "if",
+     "startSec": 77.308,
+     "endSec": 77.508
+    },
+    {
+     "text": "I",
+     "startSec": 77.508,
+     "endSec": 77.628
+    },
+    {
+     "text": "had",
+     "startSec": 77.628,
+     "endSec": 77.788
+    },
+    {
+     "text": "been",
+     "startSec": 77.788,
+     "endSec": 77.948
+    },
+    {
+     "text": "to",
+     "startSec": 77.948,
+     "endSec": 78.128
+    },
+    {
+     "text": "Salt",
+     "startSec": 78.128,
+     "endSec": 78.288
+    },
+    {
+     "text": "Lake",
+     "startSec": 78.288,
+     "endSec": 78.608
+    },
+    {
+     "text": "City",
+     "startSec": 78.608,
+     "endSec": 78.868
+    },
+    {
+     "text": "before.",
+     "startSec": 78.868,
+     "endSec": 79.248
+    },
+    {
+     "text": "I",
+     "startSec": 80.128,
+     "endSec": 80.288
+    },
+    {
+     "text": "said",
+     "startSec": 80.288,
+     "endSec": 80.488
+    },
+    {
+     "text": "no,",
+     "startSec": 80.488,
+     "endSec": 80.848
+    },
+    {
+     "text": "and",
+     "startSec": 81.088,
+     "endSec": 81.188
+    },
+    {
+     "text": "we",
+     "startSec": 81.188,
+     "endSec": 81.348
+    },
+    {
+     "text": "talked",
+     "startSec": 81.348,
+     "endSec": 81.528
+    },
+    {
+     "text": "about",
+     "startSec": 81.528,
+     "endSec": 81.888
+    },
+    {
+     "text": "the",
+     "startSec": 81.888,
+     "endSec": 82.068
+    },
+    {
+     "text": "city",
+     "startSec": 82.068,
+     "endSec": 82.328
+    },
+    {
+     "text": "until",
+     "startSec": 82.328,
+     "endSec": 82.608
+    },
+    {
+     "text": "the",
+     "startSec": 82.608,
+     "endSec": 82.848
+    },
+    {
+     "text": "train",
+     "startSec": 82.848,
+     "endSec": 83.088
+    },
+    {
+     "text": "slowed",
+     "startSec": 83.088,
+     "endSec": 83.408
+    },
+    {
+     "text": "down.",
+     "startSec": 83.408,
+     "endSec": 83.908
+    }
+   ],
+   "linking": [
+    {
+     "span": "Later,",
+     "type": "flapping",
+     "ipa": "/ˈleɪɾər/",
+     "noteJa": "Later の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「レイター」ではなく「レイラー」のように聞こえます。"
+    },
+    {
+     "span": "had been",
+     "type": "assimilation",
+     "ipa": "/həb‿bɪn/",
+     "noteJa": "had の語尾の /d/ が been の /b/ に引き寄せられて /b/ になり、「ハッド ビーン」ではなく「ハブビン」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 85.228,
+   "endSec": 94.094,
+   "text": "By the time we arrived, it was dark and the platform was full of snow. I stepped off the train with my canvas bag and took a deep breath.",
+   "translationJa": "到着した頃には暗くなり、ホームは雪で覆われていた。キャンバス地のバッグを持って列車を降り、深呼吸をした。",
+   "chunks": [
+    {
+     "text": "By the time we arrived, it was dark",
+     "startSec": 85.228,
+     "endSec": 87.288
+    },
+    {
+     "text": "and the platform was full of snow.",
+     "startSec": 87.288,
+     "endSec": 89.148
+    },
+    {
+     "text": "I stepped off the train with my canvas bag and took a deep breath.",
+     "startSec": 89.948,
+     "endSec": 93.188
+    }
+   ],
+   "words": [
+    {
+     "text": "By",
+     "startSec": 85.228,
+     "endSec": 85.348
+    },
+    {
+     "text": "the",
+     "startSec": 85.348,
+     "endSec": 85.488
+    },
+    {
+     "text": "time",
+     "startSec": 85.488,
+     "endSec": 85.808
+    },
+    {
+     "text": "we",
+     "startSec": 85.808,
+     "endSec": 85.968
+    },
+    {
+     "text": "arrived,",
+     "startSec": 85.968,
+     "endSec": 86.508
+    },
+    {
+     "text": "it",
+     "startSec": 86.728,
+     "endSec": 86.808
+    },
+    {
+     "text": "was",
+     "startSec": 86.808,
+     "endSec": 86.928
+    },
+    {
+     "text": "dark",
+     "startSec": 86.928,
+     "endSec": 87.288
+    },
+    {
+     "text": "and",
+     "startSec": 87.288,
+     "endSec": 87.548
+    },
+    {
+     "text": "the",
+     "startSec": 87.548,
+     "endSec": 87.648
+    },
+    {
+     "text": "platform",
+     "startSec": 87.648,
+     "endSec": 88.008
+    },
+    {
+     "text": "was",
+     "startSec": 88.008,
+     "endSec": 88.388
+    },
+    {
+     "text": "full",
+     "startSec": 88.388,
+     "endSec": 88.628
+    },
+    {
+     "text": "of",
+     "startSec": 88.628,
+     "endSec": 88.808
+    },
+    {
+     "text": "snow.",
+     "startSec": 88.808,
+     "endSec": 89.148
+    },
+    {
+     "text": "I",
+     "startSec": 89.948,
+     "endSec": 90.048
+    },
+    {
+     "text": "stepped",
+     "startSec": 90.048,
+     "endSec": 90.288
+    },
+    {
+     "text": "off",
+     "startSec": 90.288,
+     "endSec": 90.568
+    },
+    {
+     "text": "the",
+     "startSec": 90.568,
+     "endSec": 90.728
+    },
+    {
+     "text": "train",
+     "startSec": 90.728,
+     "endSec": 91.008
+    },
+    {
+     "text": "with",
+     "startSec": 91.008,
+     "endSec": 91.248
+    },
+    {
+     "text": "my",
+     "startSec": 91.248,
+     "endSec": 91.428
+    },
+    {
+     "text": "canvas",
+     "startSec": 91.428,
+     "endSec": 91.688
+    },
+    {
+     "text": "bag",
+     "startSec": 91.688,
+     "endSec": 92.088
+    },
+    {
+     "text": "and",
+     "startSec": 92.088,
+     "endSec": 92.328
+    },
+    {
+     "text": "took",
+     "startSec": 92.328,
+     "endSec": 92.488
+    },
+    {
+     "text": "a",
+     "startSec": 92.488,
+     "endSec": 92.668
+    },
+    {
+     "text": "deep",
+     "startSec": 92.668,
+     "endSec": 92.828
+    },
+    {
+     "text": "breath.",
+     "startSec": 92.828,
+     "endSec": 93.188
+    }
+   ],
+   "linking": [
+    {
+     "span": "stepped off",
+     "type": "linking",
+     "ipa": "/stɛpt‿ɔf/",
+     "noteJa": "stepped の語尾の /t/ が off の母音につながって、間に休止なく「ステップトッフ」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 94.594,
+   "endSec": 103.477,
+   "text": "That overnight ride taught me more than a plane trip ever could. Next month I might take the same train back, and this time I'll bring a better pillow.",
+   "translationJa": "あの夜行の旅は、飛行機よりも多くのものを教えてくれた。来月は同じ列車で帰るかもしれない。今度はもっと良い枕を持っていこう。",
+   "chunks": [
+    {
+     "text": "That overnight ride taught me more than a plane trip ever could.",
+     "startSec": 94.594,
+     "endSec": 97.754
+    },
+    {
+     "text": "Next month I might take the same train back,",
+     "startSec": 98.534,
+     "endSec": 100.674
+    },
+    {
+     "text": "and this time I'll bring a better pillow.",
+     "startSec": 100.674,
+     "endSec": 102.494
+    }
+   ],
+   "words": [
+    {
+     "text": "That",
+     "startSec": 94.594,
+     "endSec": 94.754
+    },
+    {
+     "text": "overnight",
+     "startSec": 94.754,
+     "endSec": 95.054
+    },
+    {
+     "text": "ride",
+     "startSec": 95.054,
+     "endSec": 95.594
+    },
+    {
+     "text": "taught",
+     "startSec": 95.594,
+     "endSec": 95.874
+    },
+    {
+     "text": "me",
+     "startSec": 95.874,
+     "endSec": 96.134
+    },
+    {
+     "text": "more",
+     "startSec": 96.134,
+     "endSec": 96.354
+    },
+    {
+     "text": "than",
+     "startSec": 96.354,
+     "endSec": 96.514
+    },
+    {
+     "text": "a",
+     "startSec": 96.514,
+     "endSec": 96.614
+    },
+    {
+     "text": "plane",
+     "startSec": 96.614,
+     "endSec": 96.814
+    },
+    {
+     "text": "trip",
+     "startSec": 96.814,
+     "endSec": 97.134
+    },
+    {
+     "text": "ever",
+     "startSec": 97.134,
+     "endSec": 97.394
+    },
+    {
+     "text": "could.",
+     "startSec": 97.394,
+     "endSec": 97.754
+    },
+    {
+     "text": "Next",
+     "startSec": 98.534,
+     "endSec": 98.734
+    },
+    {
+     "text": "month",
+     "startSec": 98.734,
+     "endSec": 99.074
+    },
+    {
+     "text": "I",
+     "startSec": 99.074,
+     "endSec": 99.334
+    },
+    {
+     "text": "might",
+     "startSec": 99.334,
+     "endSec": 99.514
+    },
+    {
+     "text": "take",
+     "startSec": 99.514,
+     "endSec": 99.754
+    },
+    {
+     "text": "the",
+     "startSec": 99.754,
+     "endSec": 99.894
+    },
+    {
+     "text": "same",
+     "startSec": 99.894,
+     "endSec": 100.074
+    },
+    {
+     "text": "train",
+     "startSec": 100.074,
+     "endSec": 100.374
+    },
+    {
+     "text": "back,",
+     "startSec": 100.374,
+     "endSec": 100.674
+    },
+    {
+     "text": "and",
+     "startSec": 100.674,
+     "endSec": 101.094
+    },
+    {
+     "text": "this",
+     "startSec": 101.094,
+     "endSec": 101.274
+    },
+    {
+     "text": "time",
+     "startSec": 101.274,
+     "endSec": 101.534
+    },
+    {
+     "text": "I'll",
+     "startSec": 101.534,
+     "endSec": 101.714
+    },
+    {
+     "text": "bring",
+     "startSec": 101.714,
+     "endSec": 101.914
+    },
+    {
+     "text": "a",
+     "startSec": 101.914,
+     "endSec": 102.034
+    },
+    {
+     "text": "better",
+     "startSec": 102.034,
+     "endSec": 102.234
+    },
+    {
+     "text": "pillow.",
+     "startSec": 102.234,
+     "endSec": 102.494
+    }
+   ],
+   "linking": [
+    {
+     "span": "taught me",
+     "type": "assimilation",
+     "ipa": "/tɔp‿mi/",
+     "noteJa": "taught の語尾の /t/ が me の /m/ に引き寄せられて /p/ になり、「トート ミー」ではなく「トープミー」と聞こえます。"
+    },
+    {
+     "span": "a better pillow.",
+     "type": "flapping",
+     "ipa": "/ə‿ˈbɛɾər‿ˈpɪloʊ/",
+     "noteJa": "better の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ベター」ではなく「ベラー」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

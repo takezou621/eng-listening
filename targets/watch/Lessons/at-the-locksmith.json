@@ -1,0 +1,2120 @@
+{
+ "id": "at-the-locksmith",
+ "title": "At the Locksmith",
+ "titleJa": "鍵屋で合鍵を作る",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "locksmith",
+ "audio": "audio.m4a",
+ "durationSec": 103.091,
+ "speakerNames": {
+  "female": "Customer",
+  "male": "Clerk"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-30T15:42:08Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "male",
+   "startSec": 0.0,
+   "endSec": 5.228,
+   "text": "Good morning. Welcome in. What can I do for you today? Are you looking for a key or a lock?",
+   "translationJa": "おはようございます。いらっしゃいませ。本日は何でしょうか。鍵をお探しですか、それとも錠前ですか。",
+   "chunks": [
+    {
+     "text": "Good morning. Welcome in.",
+     "startSec": 0.0,
+     "endSec": 1.28
+    },
+    {
+     "text": "What can I do for you today?",
+     "startSec": 1.64,
+     "endSec": 2.68
+    },
+    {
+     "text": "Are you looking for a key or a lock?",
+     "startSec": 2.68,
+     "endSec": 4.72
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 0.0,
+     "endSec": 0.14
+    },
+    {
+     "text": "morning.",
+     "startSec": 0.14,
+     "endSec": 0.46
+    },
+    {
+     "text": "Welcome",
+     "startSec": 0.76,
+     "endSec": 1.06
+    },
+    {
+     "text": "in.",
+     "startSec": 1.06,
+     "endSec": 1.28
+    },
+    {
+     "text": "What",
+     "startSec": 1.64,
+     "endSec": 1.74
+    },
+    {
+     "text": "can",
+     "startSec": 1.74,
+     "endSec": 1.86
+    },
+    {
+     "text": "I",
+     "startSec": 1.86,
+     "endSec": 1.98
+    },
+    {
+     "text": "do",
+     "startSec": 1.98,
+     "endSec": 2.12
+    },
+    {
+     "text": "for",
+     "startSec": 2.12,
+     "endSec": 2.3
+    },
+    {
+     "text": "you",
+     "startSec": 2.3,
+     "endSec": 2.42
+    },
+    {
+     "text": "today?",
+     "startSec": 2.42,
+     "endSec": 2.68
+    },
+    {
+     "text": "Are",
+     "startSec": 2.68,
+     "endSec": 3.24
+    },
+    {
+     "text": "you",
+     "startSec": 3.24,
+     "endSec": 3.36
+    },
+    {
+     "text": "looking",
+     "startSec": 3.36,
+     "endSec": 3.58
+    },
+    {
+     "text": "for",
+     "startSec": 3.58,
+     "endSec": 3.82
+    },
+    {
+     "text": "a",
+     "startSec": 3.82,
+     "endSec": 3.9
+    },
+    {
+     "text": "key",
+     "startSec": 3.9,
+     "endSec": 4.14
+    },
+    {
+     "text": "or",
+     "startSec": 4.14,
+     "endSec": 4.38
+    },
+    {
+     "text": "a",
+     "startSec": 4.38,
+     "endSec": 4.46
+    },
+    {
+     "text": "lock?",
+     "startSec": 4.46,
+     "endSec": 4.72
+    }
+   ],
+   "linking": [
+    {
+     "span": "Good morning.",
+     "type": "assimilation",
+     "ipa": "/ɡʊb‿ˈmɔrnɪŋ/",
+     "noteJa": "Good の語尾の /d/ が morning の /m/ に引き寄せられて /b/ になり、「グッド モーニング」ではなく「グブモーニング」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "female",
+   "startSec": 5.728,
+   "endSec": 12.015,
+   "text": "Good morning. I'd like a copy of my house key. I only have one, and my sister needs one too.",
+   "translationJa": "おはようございます。家の鍵の合鍵を作りたいのですが。今一つしかなくて、妹にも一つ必要なんです。",
+   "chunks": [
+    {
+     "text": "Good morning. I'd like a copy of my house key.",
+     "startSec": 5.728,
+     "endSec": 8.248
+    },
+    {
+     "text": "I only have one, and my sister needs one too.",
+     "startSec": 8.728,
+     "endSec": 11.468
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 5.728,
+     "endSec": 5.868
+    },
+    {
+     "text": "morning.",
+     "startSec": 5.868,
+     "endSec": 6.268
+    },
+    {
+     "text": "I'd",
+     "startSec": 6.628,
+     "endSec": 6.868
+    },
+    {
+     "text": "like",
+     "startSec": 6.868,
+     "endSec": 6.988
+    },
+    {
+     "text": "a",
+     "startSec": 6.988,
+     "endSec": 7.128
+    },
+    {
+     "text": "copy",
+     "startSec": 7.128,
+     "endSec": 7.428
+    },
+    {
+     "text": "of",
+     "startSec": 7.428,
+     "endSec": 7.588
+    },
+    {
+     "text": "my",
+     "startSec": 7.588,
+     "endSec": 7.708
+    },
+    {
+     "text": "house",
+     "startSec": 7.708,
+     "endSec": 7.968
+    },
+    {
+     "text": "key.",
+     "startSec": 7.968,
+     "endSec": 8.248
+    },
+    {
+     "text": "I",
+     "startSec": 8.728,
+     "endSec": 8.848
+    },
+    {
+     "text": "only",
+     "startSec": 8.848,
+     "endSec": 9.048
+    },
+    {
+     "text": "have",
+     "startSec": 9.048,
+     "endSec": 9.368
+    },
+    {
+     "text": "one,",
+     "startSec": 9.368,
+     "endSec": 9.668
+    },
+    {
+     "text": "and",
+     "startSec": 9.988,
+     "endSec": 10.128
+    },
+    {
+     "text": "my",
+     "startSec": 10.128,
+     "endSec": 10.248
+    },
+    {
+     "text": "sister",
+     "startSec": 10.248,
+     "endSec": 10.548
+    },
+    {
+     "text": "needs",
+     "startSec": 10.548,
+     "endSec": 10.888
+    },
+    {
+     "text": "one",
+     "startSec": 10.888,
+     "endSec": 11.188
+    },
+    {
+     "text": "too.",
+     "startSec": 11.188,
+     "endSec": 11.468
+    }
+   ],
+   "linking": [
+    {
+     "span": "and my sister",
+     "type": "assimilation",
+     "ipa": "/əm‿maɪ‿ˈsɪstər/",
+     "noteJa": "and の語尾の /d/ が落ち、残った /n/ が my の /m/ に引き寄せられて /m/ になり、「アンド マイ」ではなく「アムマイ」(ンは唇を閉じて鳴らす音) と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "startSec": 12.515,
+   "endSec": 18.655,
+   "text": "Sure, we can cut a copy while you wait. It usually takes about five minutes. Do you have the key with you?",
+   "translationJa": "承りました。お待ちいただいている間にお作りしますよ。たいてい 5 分ほどかかります。鍵はお持ちですか。",
+   "chunks": [
+    {
+     "text": "Sure, we can cut a copy while you wait.",
+     "startSec": 12.515,
+     "endSec": 14.475
+    },
+    {
+     "text": "It usually takes about five minutes.",
+     "startSec": 14.915,
+     "endSec": 16.655
+    },
+    {
+     "text": "Do you have the key with you?",
+     "startSec": 17.255,
+     "endSec": 18.215
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure,",
+     "startSec": 12.515,
+     "endSec": 12.735
+    },
+    {
+     "text": "we",
+     "startSec": 13.015,
+     "endSec": 13.135
+    },
+    {
+     "text": "can",
+     "startSec": 13.135,
+     "endSec": 13.255
+    },
+    {
+     "text": "cut",
+     "startSec": 13.255,
+     "endSec": 13.455
+    },
+    {
+     "text": "a",
+     "startSec": 13.455,
+     "endSec": 13.555
+    },
+    {
+     "text": "copy",
+     "startSec": 13.555,
+     "endSec": 13.775
+    },
+    {
+     "text": "while",
+     "startSec": 13.775,
+     "endSec": 14.075
+    },
+    {
+     "text": "you",
+     "startSec": 14.075,
+     "endSec": 14.195
+    },
+    {
+     "text": "wait.",
+     "startSec": 14.195,
+     "endSec": 14.475
+    },
+    {
+     "text": "It",
+     "startSec": 14.915,
+     "endSec": 15.055
+    },
+    {
+     "text": "usually",
+     "startSec": 15.055,
+     "endSec": 15.335
+    },
+    {
+     "text": "takes",
+     "startSec": 15.335,
+     "endSec": 15.735
+    },
+    {
+     "text": "about",
+     "startSec": 15.735,
+     "endSec": 15.995
+    },
+    {
+     "text": "five",
+     "startSec": 15.995,
+     "endSec": 16.375
+    },
+    {
+     "text": "minutes.",
+     "startSec": 16.375,
+     "endSec": 16.655
+    },
+    {
+     "text": "Do",
+     "startSec": 17.255,
+     "endSec": 17.355
+    },
+    {
+     "text": "you",
+     "startSec": 17.355,
+     "endSec": 17.455
+    },
+    {
+     "text": "have",
+     "startSec": 17.455,
+     "endSec": 17.575
+    },
+    {
+     "text": "the",
+     "startSec": 17.575,
+     "endSec": 17.695
+    },
+    {
+     "text": "key",
+     "startSec": 17.695,
+     "endSec": 17.855
+    },
+    {
+     "text": "with",
+     "startSec": 17.855,
+     "endSec": 18.055
+    },
+    {
+     "text": "you?",
+     "startSec": 18.055,
+     "endSec": 18.215
+    }
+   ],
+   "linking": [
+    {
+     "span": "can cut",
+     "type": "assimilation",
+     "ipa": "/kəŋ‿kʌt/",
+     "noteJa": "can の語尾の /n/ が cut の /k/ に引き寄せられて /ŋ/ になり、「キャン カット」ではなく「クンカット」(ンは舌の奥で鳴る音) と聞こえます。"
+    },
+    {
+     "span": "It usually",
+     "type": "palatalization",
+     "ipa": "/ɪˈtʃuːʒuəli/",
+     "noteJa": "It の /t/ と usually の /j/ が溶け合って /tʃ/ になり、「イット ユージュアリ」ではなく「イッチュージュアリ」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "startSec": 19.155,
+   "endSec": 27.124,
+   "text": "Yes, here it is. It's a brass key with a round head. Can you cut a good copy from it, even if it looks a bit worn?",
+   "translationJa": "はい、これです。丸い頭の真鍮の鍵です。少しすり減っていますが、これできれいな合鍵は作れますか。",
+   "chunks": [
+    {
+     "text": "Yes, here it is.",
+     "startSec": 19.155,
+     "endSec": 20.435
+    },
+    {
+     "text": "It's a brass key with a round head.",
+     "startSec": 21.055,
+     "endSec": 22.655
+    },
+    {
+     "text": "Can you cut a good copy from it, even if it looks a bit worn?",
+     "startSec": 23.255,
+     "endSec": 26.235
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 19.155,
+     "endSec": 19.415
+    },
+    {
+     "text": "here",
+     "startSec": 19.835,
+     "endSec": 20.055
+    },
+    {
+     "text": "it",
+     "startSec": 20.055,
+     "endSec": 20.215
+    },
+    {
+     "text": "is.",
+     "startSec": 20.215,
+     "endSec": 20.435
+    },
+    {
+     "text": "It's",
+     "startSec": 21.055,
+     "endSec": 21.215
+    },
+    {
+     "text": "a",
+     "startSec": 21.215,
+     "endSec": 21.275
+    },
+    {
+     "text": "brass",
+     "startSec": 21.275,
+     "endSec": 21.435
+    },
+    {
+     "text": "key",
+     "startSec": 21.435,
+     "endSec": 21.835
+    },
+    {
+     "text": "with",
+     "startSec": 21.835,
+     "endSec": 22.035
+    },
+    {
+     "text": "a",
+     "startSec": 22.035,
+     "endSec": 22.135
+    },
+    {
+     "text": "round",
+     "startSec": 22.135,
+     "endSec": 22.335
+    },
+    {
+     "text": "head.",
+     "startSec": 22.335,
+     "endSec": 22.655
+    },
+    {
+     "text": "Can",
+     "startSec": 23.255,
+     "endSec": 23.355
+    },
+    {
+     "text": "you",
+     "startSec": 23.355,
+     "endSec": 23.475
+    },
+    {
+     "text": "cut",
+     "startSec": 23.475,
+     "endSec": 23.675
+    },
+    {
+     "text": "a",
+     "startSec": 23.675,
+     "endSec": 23.775
+    },
+    {
+     "text": "good",
+     "startSec": 23.775,
+     "endSec": 23.935
+    },
+    {
+     "text": "copy",
+     "startSec": 23.935,
+     "endSec": 24.195
+    },
+    {
+     "text": "from",
+     "startSec": 24.195,
+     "endSec": 24.535
+    },
+    {
+     "text": "it,",
+     "startSec": 24.535,
+     "endSec": 24.695
+    },
+    {
+     "text": "even",
+     "startSec": 24.995,
+     "endSec": 25.215
+    },
+    {
+     "text": "if",
+     "startSec": 25.215,
+     "endSec": 25.395
+    },
+    {
+     "text": "it",
+     "startSec": 25.395,
+     "endSec": 25.495
+    },
+    {
+     "text": "looks",
+     "startSec": 25.495,
+     "endSec": 25.635
+    },
+    {
+     "text": "a",
+     "startSec": 25.635,
+     "endSec": 25.835
+    },
+    {
+     "text": "bit",
+     "startSec": 25.835,
+     "endSec": 25.955
+    },
+    {
+     "text": "worn?",
+     "startSec": 25.955,
+     "endSec": 26.235
+    }
+   ],
+   "linking": [
+    {
+     "span": "a good copy",
+     "type": "assimilation",
+     "ipa": "/ə‿ɡʊɡ‿ˈkɑpi/",
+     "noteJa": "good の語尾の /d/ が copy の /k/ に引き寄せられて /ɡ/ になり、「グッド コピー」ではなく「ググコピー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "startSec": 27.624,
+   "endSec": 36.389,
+   "text": "I can try. Old keys are sometimes hard to copy, but this one looks fine. That round head is good brass, so it should cut cleanly.",
+   "translationJa": "やってみましょう。古い鍵はときどき複製が難しいのですが、これは状態が良さそうです。丸い頭の部分は質の良い真鍮ですから、きれいに切れるはずです。",
+   "chunks": [
+    {
+     "text": "I can try. Old keys are sometimes hard to copy,",
+     "startSec": 27.624,
+     "endSec": 30.444
+    },
+    {
+     "text": "but this one looks fine.",
+     "startSec": 30.784,
+     "endSec": 31.824
+    },
+    {
+     "text": "That round head is good brass, so it should cut cleanly.",
+     "startSec": 32.644,
+     "endSec": 35.524
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 27.624,
+     "endSec": 27.704
+    },
+    {
+     "text": "can",
+     "startSec": 27.704,
+     "endSec": 27.844
+    },
+    {
+     "text": "try.",
+     "startSec": 27.844,
+     "endSec": 28.104
+    },
+    {
+     "text": "Old",
+     "startSec": 28.104,
+     "endSec": 28.704
+    },
+    {
+     "text": "keys",
+     "startSec": 28.704,
+     "endSec": 29.004
+    },
+    {
+     "text": "are",
+     "startSec": 29.004,
+     "endSec": 29.244
+    },
+    {
+     "text": "sometimes",
+     "startSec": 29.244,
+     "endSec": 29.644
+    },
+    {
+     "text": "hard",
+     "startSec": 29.644,
+     "endSec": 29.924
+    },
+    {
+     "text": "to",
+     "startSec": 29.924,
+     "endSec": 30.124
+    },
+    {
+     "text": "copy,",
+     "startSec": 30.124,
+     "endSec": 30.444
+    },
+    {
+     "text": "but",
+     "startSec": 30.784,
+     "endSec": 30.864
+    },
+    {
+     "text": "this",
+     "startSec": 30.864,
+     "endSec": 31.004
+    },
+    {
+     "text": "one",
+     "startSec": 31.004,
+     "endSec": 31.204
+    },
+    {
+     "text": "looks",
+     "startSec": 31.204,
+     "endSec": 31.404
+    },
+    {
+     "text": "fine.",
+     "startSec": 31.404,
+     "endSec": 31.824
+    },
+    {
+     "text": "That",
+     "startSec": 32.644,
+     "endSec": 32.784
+    },
+    {
+     "text": "round",
+     "startSec": 32.784,
+     "endSec": 33.004
+    },
+    {
+     "text": "head",
+     "startSec": 33.004,
+     "endSec": 33.284
+    },
+    {
+     "text": "is",
+     "startSec": 33.284,
+     "endSec": 33.484
+    },
+    {
+     "text": "good",
+     "startSec": 33.484,
+     "endSec": 33.684
+    },
+    {
+     "text": "brass,",
+     "startSec": 33.684,
+     "endSec": 34.024
+    },
+    {
+     "text": "so",
+     "startSec": 34.404,
+     "endSec": 34.544
+    },
+    {
+     "text": "it",
+     "startSec": 34.544,
+     "endSec": 34.644
+    },
+    {
+     "text": "should",
+     "startSec": 34.644,
+     "endSec": 34.784
+    },
+    {
+     "text": "cut",
+     "startSec": 34.784,
+     "endSec": 35.004
+    },
+    {
+     "text": "cleanly.",
+     "startSec": 35.004,
+     "endSec": 35.524
+    }
+   ],
+   "linking": [
+    {
+     "span": "good brass,",
+     "type": "assimilation",
+     "ipa": "/ɡʊb‿bræs/",
+     "noteJa": "good の語尾の /d/ が brass の /b/ に引き寄せられて /b/ になり、「グッド ブラス」ではなく「グブブラス」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "startSec": 36.889,
+   "endSec": 48.201,
+   "text": "That's good to hear. My sister lives near the station, and she often comes home late. She wants one key for home and one for her locker at work, so she asked me for two copies.",
+   "translationJa": "それを聞いて安心しました。妹は駅の近くに住んでいて、遅く帰ってくることが多いんです。家用と職場のロッカー用に 1 本ずつほしいそうで、合鍵を 2 本頼まれたんです。",
+   "chunks": [
+    {
+     "text": "That's good to hear.",
+     "startSec": 36.889,
+     "endSec": 37.769
+    },
+    {
+     "text": "My sister lives near the station, and she often comes home late.",
+     "startSec": 38.029,
+     "endSec": 41.429
+    },
+    {
+     "text": "She wants one key for home and one for her locker at work, so she asked me for two copies.",
+     "startSec": 42.209,
+     "endSec": 47.249
+    }
+   ],
+   "words": [
+    {
+     "text": "That's",
+     "startSec": 36.889,
+     "endSec": 37.189
+    },
+    {
+     "text": "good",
+     "startSec": 37.189,
+     "endSec": 37.349
+    },
+    {
+     "text": "to",
+     "startSec": 37.349,
+     "endSec": 37.489
+    },
+    {
+     "text": "hear.",
+     "startSec": 37.489,
+     "endSec": 37.769
+    },
+    {
+     "text": "My",
+     "startSec": 38.029,
+     "endSec": 38.209
+    },
+    {
+     "text": "sister",
+     "startSec": 38.209,
+     "endSec": 38.549
+    },
+    {
+     "text": "lives",
+     "startSec": 38.549,
+     "endSec": 38.869
+    },
+    {
+     "text": "near",
+     "startSec": 38.869,
+     "endSec": 39.049
+    },
+    {
+     "text": "the",
+     "startSec": 39.049,
+     "endSec": 39.209
+    },
+    {
+     "text": "station,",
+     "startSec": 39.209,
+     "endSec": 39.649
+    },
+    {
+     "text": "and",
+     "startSec": 39.969,
+     "endSec": 40.149
+    },
+    {
+     "text": "she",
+     "startSec": 40.149,
+     "endSec": 40.309
+    },
+    {
+     "text": "often",
+     "startSec": 40.309,
+     "endSec": 40.529
+    },
+    {
+     "text": "comes",
+     "startSec": 40.529,
+     "endSec": 40.889
+    },
+    {
+     "text": "home",
+     "startSec": 40.889,
+     "endSec": 41.129
+    },
+    {
+     "text": "late.",
+     "startSec": 41.129,
+     "endSec": 41.429
+    },
+    {
+     "text": "She",
+     "startSec": 42.209,
+     "endSec": 42.489
+    },
+    {
+     "text": "wants",
+     "startSec": 42.489,
+     "endSec": 42.689
+    },
+    {
+     "text": "one",
+     "startSec": 42.689,
+     "endSec": 43.029
+    },
+    {
+     "text": "key",
+     "startSec": 43.029,
+     "endSec": 43.289
+    },
+    {
+     "text": "for",
+     "startSec": 43.289,
+     "endSec": 43.449
+    },
+    {
+     "text": "home",
+     "startSec": 43.449,
+     "endSec": 43.649
+    },
+    {
+     "text": "and",
+     "startSec": 43.649,
+     "endSec": 43.949
+    },
+    {
+     "text": "one",
+     "startSec": 43.949,
+     "endSec": 44.149
+    },
+    {
+     "text": "for",
+     "startSec": 44.149,
+     "endSec": 44.329
+    },
+    {
+     "text": "her",
+     "startSec": 44.329,
+     "endSec": 44.469
+    },
+    {
+     "text": "locker",
+     "startSec": 44.469,
+     "endSec": 44.669
+    },
+    {
+     "text": "at",
+     "startSec": 44.669,
+     "endSec": 44.969
+    },
+    {
+     "text": "work,",
+     "startSec": 44.969,
+     "endSec": 45.169
+    },
+    {
+     "text": "so",
+     "startSec": 45.609,
+     "endSec": 45.769
+    },
+    {
+     "text": "she",
+     "startSec": 45.769,
+     "endSec": 45.949
+    },
+    {
+     "text": "asked",
+     "startSec": 45.949,
+     "endSec": 46.149
+    },
+    {
+     "text": "me",
+     "startSec": 46.149,
+     "endSec": 46.449
+    },
+    {
+     "text": "for",
+     "startSec": 46.449,
+     "endSec": 46.609
+    },
+    {
+     "text": "two",
+     "startSec": 46.609,
+     "endSec": 46.809
+    },
+    {
+     "text": "copies.",
+     "startSec": 46.809,
+     "endSec": 47.249
+    }
+   ],
+   "linking": [
+    {
+     "span": "one key",
+     "type": "assimilation",
+     "ipa": "/wʌŋ‿ki/",
+     "noteJa": "one の語尾の /n/ が key の /k/ に引き寄せられて /ŋ/ になり、「ワン キー」ではなく「ワン(ンは舌の奥で鳴る音)キー」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "startSec": 48.701,
+   "endSec": 57.179,
+   "text": "In that case, I'll make two copies for her as well. That makes three in total. Is that right, or do you need any more for other family members?",
+   "translationJa": "それでは、妹さん用に 2 本お作りしましょう。合計 3 本になります。それでよろしいですか。ご家族の方向けにさらに必要ですか。",
+   "chunks": [
+    {
+     "text": "In that case, I'll make two copies for her as well.",
+     "startSec": 48.701,
+     "endSec": 51.001
+    },
+    {
+     "text": "That makes three in total.",
+     "startSec": 51.961,
+     "endSec": 53.021
+    },
+    {
+     "text": "Is that right, or do you need any more for other family members?",
+     "startSec": 53.661,
+     "endSec": 56.241
+    }
+   ],
+   "words": [
+    {
+     "text": "In",
+     "startSec": 48.701,
+     "endSec": 48.801
+    },
+    {
+     "text": "that",
+     "startSec": 48.801,
+     "endSec": 48.941
+    },
+    {
+     "text": "case,",
+     "startSec": 48.941,
+     "endSec": 49.221
+    },
+    {
+     "text": "I'll",
+     "startSec": 49.221,
+     "endSec": 49.541
+    },
+    {
+     "text": "make",
+     "startSec": 49.541,
+     "endSec": 49.721
+    },
+    {
+     "text": "two",
+     "startSec": 49.721,
+     "endSec": 49.941
+    },
+    {
+     "text": "copies",
+     "startSec": 49.941,
+     "endSec": 50.321
+    },
+    {
+     "text": "for",
+     "startSec": 50.321,
+     "endSec": 50.581
+    },
+    {
+     "text": "her",
+     "startSec": 50.581,
+     "endSec": 50.681
+    },
+    {
+     "text": "as",
+     "startSec": 50.681,
+     "endSec": 50.821
+    },
+    {
+     "text": "well.",
+     "startSec": 50.821,
+     "endSec": 51.001
+    },
+    {
+     "text": "That",
+     "startSec": 51.961,
+     "endSec": 52.061
+    },
+    {
+     "text": "makes",
+     "startSec": 52.061,
+     "endSec": 52.241
+    },
+    {
+     "text": "three",
+     "startSec": 52.241,
+     "endSec": 52.561
+    },
+    {
+     "text": "in",
+     "startSec": 52.561,
+     "endSec": 52.781
+    },
+    {
+     "text": "total.",
+     "startSec": 52.781,
+     "endSec": 53.021
+    },
+    {
+     "text": "Is",
+     "startSec": 53.661,
+     "endSec": 53.761
+    },
+    {
+     "text": "that",
+     "startSec": 53.761,
+     "endSec": 53.901
+    },
+    {
+     "text": "right,",
+     "startSec": 53.901,
+     "endSec": 54.161
+    },
+    {
+     "text": "or",
+     "startSec": 54.161,
+     "endSec": 54.461
+    },
+    {
+     "text": "do",
+     "startSec": 54.461,
+     "endSec": 54.581
+    },
+    {
+     "text": "you",
+     "startSec": 54.581,
+     "endSec": 54.681
+    },
+    {
+     "text": "need",
+     "startSec": 54.681,
+     "endSec": 54.801
+    },
+    {
+     "text": "any",
+     "startSec": 54.801,
+     "endSec": 54.981
+    },
+    {
+     "text": "more",
+     "startSec": 54.981,
+     "endSec": 55.221
+    },
+    {
+     "text": "for",
+     "startSec": 55.221,
+     "endSec": 55.421
+    },
+    {
+     "text": "other",
+     "startSec": 55.421,
+     "endSec": 55.601
+    },
+    {
+     "text": "family",
+     "startSec": 55.601,
+     "endSec": 55.861
+    },
+    {
+     "text": "members?",
+     "startSec": 55.861,
+     "endSec": 56.241
+    }
+   ],
+   "linking": [
+    {
+     "span": "that case,",
+     "type": "assimilation",
+     "ipa": "/ðæk‿keɪs/",
+     "noteJa": "that の語尾の /t/ が case の /k/ に引き寄せられて /k/ になり、「ザット ケース」ではなく「ザッケース」と聞こえます。"
+    },
+    {
+     "span": "That makes",
+     "type": "assimilation",
+     "ipa": "/ðæp‿meɪks/",
+     "noteJa": "That の語尾の /t/ が makes の /m/ に引き寄せられて /p/ になり、「ザット メイクス」ではなく「ザップメイクス」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "startSec": 57.679,
+   "endSec": 66.645,
+   "text": "Three is right. And can I get a small key ring for each of them? I want to keep them together in my bag for now, in case one of us loses a key.",
+   "translationJa": "3 本で正しいです。それと、それぞれに小さなキーリングをもらえますか。私たちのどちらかが鍵を失くしたときのために、今はバッグの中にまとめて入れておきたいんです。",
+   "chunks": [
+    {
+     "text": "Three is right. And can I get a small key ring for each of them?",
+     "startSec": 57.679,
+     "endSec": 60.839
+    },
+    {
+     "text": "I want to keep them together in my bag for now, in case one of us loses a key.",
+     "startSec": 61.619,
+     "endSec": 65.759
+    }
+   ],
+   "words": [
+    {
+     "text": "Three",
+     "startSec": 57.679,
+     "endSec": 57.899
+    },
+    {
+     "text": "is",
+     "startSec": 57.899,
+     "endSec": 58.079
+    },
+    {
+     "text": "right.",
+     "startSec": 58.079,
+     "endSec": 58.339
+    },
+    {
+     "text": "And",
+     "startSec": 58.699,
+     "endSec": 58.919
+    },
+    {
+     "text": "can",
+     "startSec": 58.919,
+     "endSec": 59.059
+    },
+    {
+     "text": "I",
+     "startSec": 59.059,
+     "endSec": 59.179
+    },
+    {
+     "text": "get",
+     "startSec": 59.179,
+     "endSec": 59.319
+    },
+    {
+     "text": "a",
+     "startSec": 59.319,
+     "endSec": 59.419
+    },
+    {
+     "text": "small",
+     "startSec": 59.419,
+     "endSec": 59.679
+    },
+    {
+     "text": "key",
+     "startSec": 59.679,
+     "endSec": 59.919
+    },
+    {
+     "text": "ring",
+     "startSec": 59.919,
+     "endSec": 60.119
+    },
+    {
+     "text": "for",
+     "startSec": 60.119,
+     "endSec": 60.319
+    },
+    {
+     "text": "each",
+     "startSec": 60.319,
+     "endSec": 60.519
+    },
+    {
+     "text": "of",
+     "startSec": 60.519,
+     "endSec": 60.659
+    },
+    {
+     "text": "them?",
+     "startSec": 60.659,
+     "endSec": 60.839
+    },
+    {
+     "text": "I",
+     "startSec": 61.619,
+     "endSec": 61.779
+    },
+    {
+     "text": "want",
+     "startSec": 61.779,
+     "endSec": 61.959
+    },
+    {
+     "text": "to",
+     "startSec": 61.959,
+     "endSec": 62.119
+    },
+    {
+     "text": "keep",
+     "startSec": 62.119,
+     "endSec": 62.299
+    },
+    {
+     "text": "them",
+     "startSec": 62.299,
+     "endSec": 62.479
+    },
+    {
+     "text": "together",
+     "startSec": 62.479,
+     "endSec": 62.779
+    },
+    {
+     "text": "in",
+     "startSec": 62.779,
+     "endSec": 63.059
+    },
+    {
+     "text": "my",
+     "startSec": 63.059,
+     "endSec": 63.159
+    },
+    {
+     "text": "bag",
+     "startSec": 63.159,
+     "endSec": 63.379
+    },
+    {
+     "text": "for",
+     "startSec": 63.379,
+     "endSec": 63.619
+    },
+    {
+     "text": "now,",
+     "startSec": 63.619,
+     "endSec": 63.839
+    },
+    {
+     "text": "in",
+     "startSec": 64.199,
+     "endSec": 64.359
+    },
+    {
+     "text": "case",
+     "startSec": 64.359,
+     "endSec": 64.539
+    },
+    {
+     "text": "one",
+     "startSec": 64.539,
+     "endSec": 64.839
+    },
+    {
+     "text": "of",
+     "startSec": 64.839,
+     "endSec": 64.959
+    },
+    {
+     "text": "us",
+     "startSec": 64.959,
+     "endSec": 65.099
+    },
+    {
+     "text": "loses",
+     "startSec": 65.099,
+     "endSec": 65.279
+    },
+    {
+     "text": "a",
+     "startSec": 65.279,
+     "endSec": 65.599
+    },
+    {
+     "text": "key.",
+     "startSec": 65.599,
+     "endSec": 65.759
+    }
+   ],
+   "linking": [
+    {
+     "span": "in my bag",
+     "type": "assimilation",
+     "ipa": "/ɪm‿maɪ‿bæɡ/",
+     "noteJa": "in の語尾の /n/ が my の /m/ に引き寄せられて /m/ になり、「イン マイ バッグ」ではなく「イムマイバッグ」と聞こえます。"
+    },
+    {
+     "span": "in case",
+     "type": "assimilation",
+     "ipa": "/ɪŋ‿keɪs/",
+     "noteJa": "in の語尾の /n/ が case の /k/ に引き寄せられて /ŋ/ になり、「イン ケース」ではなく「イン(ンは舌の奥で鳴る音)ケース」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "startSec": 67.145,
+   "endSec": 75.65,
+   "text": "Of course. I'll put each copy in a small paper sleeve, and you can pick a ring from that box. The red ones are a bit cheaper than the steel ones.",
+   "translationJa": "もちろんです。それぞれ小さな紙の袋に入れて、その箱からリングをお選びください。赤い方がスチール製より少しお安いです。",
+   "chunks": [
+    {
+     "text": "Of course. I'll put each copy in a small paper sleeve,",
+     "startSec": 67.145,
+     "endSec": 70.105
+    },
+    {
+     "text": "and you can pick a ring from that box.",
+     "startSec": 70.105,
+     "endSec": 71.905
+    },
+    {
+     "text": "The red ones are a bit cheaper than the steel ones.",
+     "startSec": 72.765,
+     "endSec": 75.125
+    }
+   ],
+   "words": [
+    {
+     "text": "Of",
+     "startSec": 67.145,
+     "endSec": 67.265
+    },
+    {
+     "text": "course.",
+     "startSec": 67.265,
+     "endSec": 67.465
+    },
+    {
+     "text": "I'll",
+     "startSec": 67.985,
+     "endSec": 68.105
+    },
+    {
+     "text": "put",
+     "startSec": 68.105,
+     "endSec": 68.305
+    },
+    {
+     "text": "each",
+     "startSec": 68.305,
+     "endSec": 68.485
+    },
+    {
+     "text": "copy",
+     "startSec": 68.485,
+     "endSec": 68.785
+    },
+    {
+     "text": "in",
+     "startSec": 68.785,
+     "endSec": 69.105
+    },
+    {
+     "text": "a",
+     "startSec": 69.105,
+     "endSec": 69.165
+    },
+    {
+     "text": "small",
+     "startSec": 69.165,
+     "endSec": 69.405
+    },
+    {
+     "text": "paper",
+     "startSec": 69.405,
+     "endSec": 69.685
+    },
+    {
+     "text": "sleeve,",
+     "startSec": 69.685,
+     "endSec": 70.105
+    },
+    {
+     "text": "and",
+     "startSec": 70.105,
+     "endSec": 70.545
+    },
+    {
+     "text": "you",
+     "startSec": 70.545,
+     "endSec": 70.645
+    },
+    {
+     "text": "can",
+     "startSec": 70.645,
+     "endSec": 70.765
+    },
+    {
+     "text": "pick",
+     "startSec": 70.765,
+     "endSec": 70.945
+    },
+    {
+     "text": "a",
+     "startSec": 70.945,
+     "endSec": 71.045
+    },
+    {
+     "text": "ring",
+     "startSec": 71.045,
+     "endSec": 71.245
+    },
+    {
+     "text": "from",
+     "startSec": 71.245,
+     "endSec": 71.445
+    },
+    {
+     "text": "that",
+     "startSec": 71.445,
+     "endSec": 71.625
+    },
+    {
+     "text": "box.",
+     "startSec": 71.625,
+     "endSec": 71.905
+    },
+    {
+     "text": "The",
+     "startSec": 72.765,
+     "endSec": 72.945
+    },
+    {
+     "text": "red",
+     "startSec": 72.945,
+     "endSec": 73.125
+    },
+    {
+     "text": "ones",
+     "startSec": 73.125,
+     "endSec": 73.365
+    },
+    {
+     "text": "are",
+     "startSec": 73.365,
+     "endSec": 73.585
+    },
+    {
+     "text": "a",
+     "startSec": 73.585,
+     "endSec": 73.685
+    },
+    {
+     "text": "bit",
+     "startSec": 73.685,
+     "endSec": 73.845
+    },
+    {
+     "text": "cheaper",
+     "startSec": 73.845,
+     "endSec": 74.145
+    },
+    {
+     "text": "than",
+     "startSec": 74.145,
+     "endSec": 74.425
+    },
+    {
+     "text": "the",
+     "startSec": 74.425,
+     "endSec": 74.525
+    },
+    {
+     "text": "steel",
+     "startSec": 74.525,
+     "endSec": 74.685
+    },
+    {
+     "text": "ones.",
+     "startSec": 74.685,
+     "endSec": 75.125
+    }
+   ],
+   "linking": [
+    {
+     "span": "can pick",
+     "type": "assimilation",
+     "ipa": "/kəm‿pɪk/",
+     "noteJa": "can の語尾の /n/ が pick の /p/ に引き寄せられて /m/ になり、「キャン ピック」ではなく「クンピック」(ンは唇を閉じて鳴らす音) と聞こえます。"
+    },
+    {
+     "span": "that box.",
+     "type": "assimilation",
+     "ipa": "/ðæp‿bɑks/",
+     "noteJa": "that の語尾の /t/ が box の /b/ に引き寄せられて /p/ になり、「ザット ボックス」ではなく「ザップボックス」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "startSec": 76.15,
+   "endSec": 84.094,
+   "text": "Great, I'll take three red ones. How much will that be in total? And can I pay with my card, or is it cash only?",
+   "translationJa": "じゃあ赤を 3 つください。合計でいくらになりますか。カードで払えますか、それとも現金のみですか。",
+   "chunks": [
+    {
+     "text": "Great, I'll take three red ones.",
+     "startSec": 76.15,
+     "endSec": 78.01
+    },
+    {
+     "text": "How much will that be in total?",
+     "startSec": 78.73,
+     "endSec": 79.97
+    },
+    {
+     "text": "And can I pay with my card, or is it cash only?",
+     "startSec": 79.97,
+     "endSec": 83.17
+    }
+   ],
+   "words": [
+    {
+     "text": "Great,",
+     "startSec": 76.15,
+     "endSec": 76.39
+    },
+    {
+     "text": "I'll",
+     "startSec": 76.79,
+     "endSec": 76.99
+    },
+    {
+     "text": "take",
+     "startSec": 76.99,
+     "endSec": 77.21
+    },
+    {
+     "text": "three",
+     "startSec": 77.21,
+     "endSec": 77.53
+    },
+    {
+     "text": "red",
+     "startSec": 77.53,
+     "endSec": 77.75
+    },
+    {
+     "text": "ones.",
+     "startSec": 77.75,
+     "endSec": 78.01
+    },
+    {
+     "text": "How",
+     "startSec": 78.73,
+     "endSec": 78.83
+    },
+    {
+     "text": "much",
+     "startSec": 78.83,
+     "endSec": 79.03
+    },
+    {
+     "text": "will",
+     "startSec": 79.03,
+     "endSec": 79.23
+    },
+    {
+     "text": "that",
+     "startSec": 79.23,
+     "endSec": 79.39
+    },
+    {
+     "text": "be",
+     "startSec": 79.39,
+     "endSec": 79.57
+    },
+    {
+     "text": "in",
+     "startSec": 79.57,
+     "endSec": 79.73
+    },
+    {
+     "text": "total?",
+     "startSec": 79.73,
+     "endSec": 79.97
+    },
+    {
+     "text": "And",
+     "startSec": 79.97,
+     "endSec": 80.75
+    },
+    {
+     "text": "can",
+     "startSec": 80.75,
+     "endSec": 80.89
+    },
+    {
+     "text": "I",
+     "startSec": 80.89,
+     "endSec": 81.03
+    },
+    {
+     "text": "pay",
+     "startSec": 81.03,
+     "endSec": 81.19
+    },
+    {
+     "text": "with",
+     "startSec": 81.19,
+     "endSec": 81.37
+    },
+    {
+     "text": "my",
+     "startSec": 81.37,
+     "endSec": 81.53
+    },
+    {
+     "text": "card,",
+     "startSec": 81.53,
+     "endSec": 81.85
+    },
+    {
+     "text": "or",
+     "startSec": 82.19,
+     "endSec": 82.33
+    },
+    {
+     "text": "is",
+     "startSec": 82.33,
+     "endSec": 82.51
+    },
+    {
+     "text": "it",
+     "startSec": 82.51,
+     "endSec": 82.61
+    },
+    {
+     "text": "cash",
+     "startSec": 82.61,
+     "endSec": 82.75
+    },
+    {
+     "text": "only?",
+     "startSec": 82.75,
+     "endSec": 83.17
+    }
+   ],
+   "linking": [
+    {
+     "span": "that be",
+     "type": "assimilation",
+     "ipa": "/ðæp‿bi/",
+     "noteJa": "that の語尾の /t/ が be の /b/ に引き寄せられて /p/ になり、「ザット ビー」ではなく「ザップビー」と聞こえます。"
+    },
+    {
+     "span": "cash only?",
+     "type": "linking",
+     "ipa": "/kæʃ‿ˈoʊnli/",
+     "noteJa": "cash の語尾の /ʃ/ が only の母音につながって、間に休止なく「キャショウンリー」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "male",
+   "startSec": 84.594,
+   "endSec": 95.692,
+   "text": "That would be eight dollars for all three copies, and the key rings are one dollar each. That makes eleven dollars in total. You can pay by card. Just tap your card on the reader right there.",
+   "translationJa": "合鍵 3 本で 8 ドル、キーリングは 1 つ 1 ドルです。合計で 11 ドルになります。カードでお払いいただけます。そちらのリーダーにカードをタップしてください。",
+   "chunks": [
+    {
+     "text": "That would be eight dollars for all three copies,",
+     "startSec": 84.594,
+     "endSec": 86.734
+    },
+    {
+     "text": "and the key rings are one dollar each.",
+     "startSec": 86.734,
+     "endSec": 88.654
+    },
+    {
+     "text": "That makes eleven dollars in total.",
+     "startSec": 89.534,
+     "endSec": 91.134
+    },
+    {
+     "text": "You can pay by card. Just tap your card on the reader right there.",
+     "startSec": 91.134,
+     "endSec": 95.194
+    }
+   ],
+   "words": [
+    {
+     "text": "That",
+     "startSec": 84.594,
+     "endSec": 84.734
+    },
+    {
+     "text": "would",
+     "startSec": 84.734,
+     "endSec": 84.894
+    },
+    {
+     "text": "be",
+     "startSec": 84.894,
+     "endSec": 85.034
+    },
+    {
+     "text": "eight",
+     "startSec": 85.034,
+     "endSec": 85.142
+    },
+    {
+     "text": "dollars",
+     "startSec": 85.142,
+     "endSec": 85.294
+    },
+    {
+     "text": "for",
+     "startSec": 85.294,
+     "endSec": 85.874
+    },
+    {
+     "text": "all",
+     "startSec": 85.874,
+     "endSec": 86.054
+    },
+    {
+     "text": "three",
+     "startSec": 86.054,
+     "endSec": 86.314
+    },
+    {
+     "text": "copies,",
+     "startSec": 86.314,
+     "endSec": 86.734
+    },
+    {
+     "text": "and",
+     "startSec": 86.734,
+     "endSec": 87.174
+    },
+    {
+     "text": "the",
+     "startSec": 87.174,
+     "endSec": 87.234
+    },
+    {
+     "text": "key",
+     "startSec": 87.234,
+     "endSec": 87.414
+    },
+    {
+     "text": "rings",
+     "startSec": 87.414,
+     "endSec": 87.654
+    },
+    {
+     "text": "are",
+     "startSec": 87.654,
+     "endSec": 87.894
+    },
+    {
+     "text": "one",
+     "startSec": 87.894,
+     "endSec": 88.027
+    },
+    {
+     "text": "dollar",
+     "startSec": 88.027,
+     "endSec": 88.294
+    },
+    {
+     "text": "each.",
+     "startSec": 88.294,
+     "endSec": 88.654
+    },
+    {
+     "text": "That",
+     "startSec": 89.534,
+     "endSec": 89.714
+    },
+    {
+     "text": "makes",
+     "startSec": 89.714,
+     "endSec": 89.894
+    },
+    {
+     "text": "eleven",
+     "startSec": 89.894,
+     "endSec": 90.106
+    },
+    {
+     "text": "dollars",
+     "startSec": 90.106,
+     "endSec": 90.354
+    },
+    {
+     "text": "in",
+     "startSec": 90.354,
+     "endSec": 90.954
+    },
+    {
+     "text": "total.",
+     "startSec": 90.954,
+     "endSec": 91.134
+    },
+    {
+     "text": "You",
+     "startSec": 91.134,
+     "endSec": 91.894
+    },
+    {
+     "text": "can",
+     "startSec": 91.894,
+     "endSec": 92.034
+    },
+    {
+     "text": "pay",
+     "startSec": 92.034,
+     "endSec": 92.214
+    },
+    {
+     "text": "by",
+     "startSec": 92.214,
+     "endSec": 92.374
+    },
+    {
+     "text": "card.",
+     "startSec": 92.374,
+     "endSec": 92.674
+    },
+    {
+     "text": "Just",
+     "startSec": 93.294,
+     "endSec": 93.394
+    },
+    {
+     "text": "tap",
+     "startSec": 93.394,
+     "endSec": 93.674
+    },
+    {
+     "text": "your",
+     "startSec": 93.674,
+     "endSec": 93.854
+    },
+    {
+     "text": "card",
+     "startSec": 93.854,
+     "endSec": 94.134
+    },
+    {
+     "text": "on",
+     "startSec": 94.134,
+     "endSec": 94.294
+    },
+    {
+     "text": "the",
+     "startSec": 94.294,
+     "endSec": 94.414
+    },
+    {
+     "text": "reader",
+     "startSec": 94.414,
+     "endSec": 94.554
+    },
+    {
+     "text": "right",
+     "startSec": 94.554,
+     "endSec": 94.874
+    },
+    {
+     "text": "there.",
+     "startSec": 94.874,
+     "endSec": 95.194
+    }
+   ],
+   "linking": [
+    {
+     "span": "would be",
+     "type": "assimilation",
+     "ipa": "/wʊb‿bi/",
+     "noteJa": "would の語尾の /d/ が be の /b/ に引き寄せられて /b/ になり、「ウッド ビー」ではなく「ウッビー」と聞こえます。"
+    },
+    {
+     "span": "That makes",
+     "type": "assimilation",
+     "ipa": "/ðæp‿meɪks/",
+     "noteJa": "That の語尾の /t/ が makes の /m/ に引き寄せられて /p/ になり、「ザット メイクス」ではなく「ザップメイクス」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "female",
+   "startSec": 96.192,
+   "endSec": 103.091,
+   "text": "Perfect. I'll take it all, and I'll come back if I need one more key. Thank you for the quick work this morning.",
+   "translationJa": "それでは全部お願いします。もう一つ必要になったらまた来ます。今朝は素早い作業をありがとうございました。",
+   "chunks": [
+    {
+     "text": "Perfect. I'll take it all, and I'll come back if I need one more key.",
+     "startSec": 96.192,
+     "endSec": 99.952
+    },
+    {
+     "text": "Thank you for the quick work this morning.",
+     "startSec": 100.832,
+     "endSec": 102.532
+    }
+   ],
+   "words": [
+    {
+     "text": "Perfect.",
+     "startSec": 96.192,
+     "endSec": 96.532
+    },
+    {
+     "text": "I'll",
+     "startSec": 96.912,
+     "endSec": 97.212
+    },
+    {
+     "text": "take",
+     "startSec": 97.212,
+     "endSec": 97.412
+    },
+    {
+     "text": "it",
+     "startSec": 97.412,
+     "endSec": 97.592
+    },
+    {
+     "text": "all,",
+     "startSec": 97.592,
+     "endSec": 97.792
+    },
+    {
+     "text": "and",
+     "startSec": 98.092,
+     "endSec": 98.252
+    },
+    {
+     "text": "I'll",
+     "startSec": 98.252,
+     "endSec": 98.392
+    },
+    {
+     "text": "come",
+     "startSec": 98.392,
+     "endSec": 98.592
+    },
+    {
+     "text": "back",
+     "startSec": 98.592,
+     "endSec": 98.792
+    },
+    {
+     "text": "if",
+     "startSec": 98.792,
+     "endSec": 98.992
+    },
+    {
+     "text": "I",
+     "startSec": 98.992,
+     "endSec": 99.112
+    },
+    {
+     "text": "need",
+     "startSec": 99.112,
+     "endSec": 99.252
+    },
+    {
+     "text": "one",
+     "startSec": 99.252,
+     "endSec": 99.492
+    },
+    {
+     "text": "more",
+     "startSec": 99.492,
+     "endSec": 99.692
+    },
+    {
+     "text": "key.",
+     "startSec": 99.692,
+     "endSec": 99.952
+    },
+    {
+     "text": "Thank",
+     "startSec": 100.832,
+     "endSec": 100.952
+    },
+    {
+     "text": "you",
+     "startSec": 100.952,
+     "endSec": 101.172
+    },
+    {
+     "text": "for",
+     "startSec": 101.172,
+     "endSec": 101.312
+    },
+    {
+     "text": "the",
+     "startSec": 101.312,
+     "endSec": 101.432
+    },
+    {
+     "text": "quick",
+     "startSec": 101.432,
+     "endSec": 101.612
+    },
+    {
+     "text": "work",
+     "startSec": 101.612,
+     "endSec": 101.932
+    },
+    {
+     "text": "this",
+     "startSec": 101.932,
+     "endSec": 102.152
+    },
+    {
+     "text": "morning.",
+     "startSec": 102.152,
+     "endSec": 102.532
+    }
+   ],
+   "linking": [
+    {
+     "span": "for the quick",
+     "type": "weak-form",
+     "ipa": "/fər‿ðə‿kwɪk/",
+     "noteJa": "for は /fɔːr/ ではなく /fər/、the は /ðiː/ ではなく /ðə/ に弱り、「フォー ザ クイック」ではなく「ファザクイック」のように軽く聞こえます。"
+    }
+   ]
+  }
+ ]
+}

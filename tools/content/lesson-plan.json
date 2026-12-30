@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "noteJa": "v1.0 の 12 本計画 (GM 決定: 会話 8 本 + モノローグ 4 本、初級 6 + 中級 6)。シチュエーションは重複しない。行数の目安: 会話 8〜12 行、モノローグ 10〜14 行。speakerNames と lines は LLM 生成 (generate_scripts.py) が決めるため、ここには書かない。 v1.2 (#104): 希少音変化タイプ (同化・侵入・弱形) に焦点を当てた 3 本を追加 (situation にタイプ別の注釈方針を記載)。 v1.22 (#104 第 2 波): 同タイプを焦点とする 3 本 (seeing-a-doctor 同化 / a-day-at-the-beach 侵入 / renting-a-bicycle 弱形) を追加。 v1.23 (#104 第 3 波): さらに薄い 3 種を焦点とする 3 本 (buying-a-train-ticket 脱落 / at-the-bank 縮約 / taking-a-cooking-class 口蓋化) を追加。各レッスンの focus {type, minCount} は generate_scripts.py の validate_script が強制する (不足時は再生成)。 v1.26 (#104 第 4 波): assimilation の分散解消を中心に 4 本 (at-the-pharmacy / mailing-a-package / my-first-camping-trip 同化、a-day-at-the-museum 侵入) を追加。 v1.27 (#104 第 5 波): 口蓋化 (palatalization) を焦点とする 3 本 (at-the-library / at-the-hair-salon / my-first-part-time-job) と縮約 (reduction) を焦点とする 1 本 (ordering-pizza-delivery) を追加。 v1.28 (#104 第 6 波): 脱落 (elision) を焦点とする 3 本 (ordering-at-a-food-truck / returning-a-broken-speaker / my-first-class-presentation) と弱形 (weak-form) を焦点とする 1 本 (buying-a-birthday-gift) を追加。 v1.29 (#104 第 7 波): 弾音化 (flapping) を焦点とする 2 本 (meeting-a-new-neighbor / running-my-first-marathon) と縮約 (reduction) を焦点とする 2 本 (inviting-a-friend-to-a-movie / at-the-car-repair-shop) を追加。 v1.30 (#104 第 8 波): 侵入 (intrusion) を焦点とする 2 本 (buying-groceries / my-vegetable-garden) と同化 (assimilation) を焦点とする 2 本 (ordering-ice-cream / booking-a-tennis-court) を追加。 v1.31 (#104 第 9 波): 脱落 (elision) を焦点とする 2 本 (at-the-bus-stop / learning-to-play-the-guitar) と口蓋化 (palatalization) を焦点とする 2 本 (joining-a-photography-club / a-day-at-the-aquarium) を追加。 v1.32 (#104 第 10 波): 侵入 (intrusion) を焦点とする 2 本 (at-the-flower-shop / a-morning-at-the-market) と縮約 (reduction) を焦点とする 2 本 (asking-a-friend-to-help-move / my-first-solo-trip) を追加。 v1.33 (#104 第 11 波): 同化 (assimilation) を焦点とする 3 本 (at-the-bakery / planning-a-study-group / volunteering-at-an-animal-shelter) と侵入 (intrusion) を焦点とする 1 本 (calling-the-internet-provider) を追加。 v1.36 (#104 第 12 波): 最薄の 2 種を焦点とする 4 本 (trying-on-running-shoes 弾音化 / my-first-ski-lesson 弾音化 / renting-a-car 縮約 / cooking-dinner-for-my-family 縮約) を追加。 v1.37 (#104 第 13 波): 最薄の 2 種を焦点とする 4 本 (at-the-school-open-day 口蓋化 / my-first-job-interview 口蓋化 / at-the-lost-and-found 弱形 / a-day-at-my-grandparents-house 弱形) を追加。 v1.38 (#104 第 14 波): 最薄の 2 種を焦点とする 4 本 (at-the-dry-cleaner 同化 / training-for-a-half-marathon 同化 / a-trip-to-the-zoo 侵入 / my-first-piano-recital 侵入) を追加。 v1.39 (#104 第 15 波): 最薄の 2 種を焦点とする 4 本 (planning-a-surprise-party 縮約 / learning-to-drive 縮約 / buying-new-glasses 口蓋化 / hosting-an-exchange-student 口蓋化) を追加。 v1.40 (#104 第 16 波): 最薄の 2 種を焦点とする 4 本 (at-the-dentist 同化 / my-first-bike-commute 同化 / at-the-bookstore 脱落 / a-weekend-hiking-trip 脱落) を追加。 v1.41 (#104 第 17 波): 最薄の 2 種を焦点とする 4 本 (at-the-travel-agency 侵入 / my-new-puppy 侵入 / signing-up-for-swimming-lessons 口蓋化 / working-from-home 口蓋化) を追加。 v1.42 (#104 第 18 波): 最薄の 2 種を焦点とする 4 本 (at-the-phone-store 縮約 / my-first-time-ice-skating 縮約 / at-the-vet 同化 / my-first-pottery-class 同化) を追加。 v1.49 (#104 第 25 波): 最薄の weak-form 2 本と次点の intrusion 2 本を追加。 v1.50 (#104 第 26 波): 最薄の reduction 2 本と次点の assimilation 2 本を追加。 v1.51 (#104 第 27 波): 最薄の palatalization 2 本と次点の intrusion 2 本を追加。 v1.52 (#104 第 28 波): 実測で最薄の palatalization 2 本と次点の assimilation 2 本を追加。 v1.53 (#104 第 29 波): 実測で最薄の intrusion 2 本と次点の reduction 2 本を追加。 v1.54 (#104 第 30 波): 実測で最薄の weak-form 2 本と次点の elision 2 本を追加。",
+  "noteJa": "v1.0 の 12 本計画 (GM 決定: 会話 8 本 + モノローグ 4 本、初級 6 + 中級 6)。シチュエーションは重複しない。行数の目安: 会話 8〜12 行、モノローグ 10〜14 行。speakerNames と lines は LLM 生成 (generate_scripts.py) が決めるため、ここには書かない。 v1.2 (#104): 希少音変化タイプ (同化・侵入・弱形) に焦点を当てた 3 本を追加 (situation にタイプ別の注釈方針を記載)。 v1.22 (#104 第 2 波): 同タイプを焦点とする 3 本 (seeing-a-doctor 同化 / a-day-at-the-beach 侵入 / renting-a-bicycle 弱形) を追加。 v1.23 (#104 第 3 波): さらに薄い 3 種を焦点とする 3 本 (buying-a-train-ticket 脱落 / at-the-bank 縮約 / taking-a-cooking-class 口蓋化) を追加。各レッスンの focus {type, minCount} は generate_scripts.py の validate_script が強制する (不足時は再生成)。 v1.26 (#104 第 4 波): assimilation の分散解消を中心に 4 本 (at-the-pharmacy / mailing-a-package / my-first-camping-trip 同化、a-day-at-the-museum 侵入) を追加。 v1.27 (#104 第 5 波): 口蓋化 (palatalization) を焦点とする 3 本 (at-the-library / at-the-hair-salon / my-first-part-time-job) と縮約 (reduction) を焦点とする 1 本 (ordering-pizza-delivery) を追加。 v1.28 (#104 第 6 波): 脱落 (elision) を焦点とする 3 本 (ordering-at-a-food-truck / returning-a-broken-speaker / my-first-class-presentation) と弱形 (weak-form) を焦点とする 1 本 (buying-a-birthday-gift) を追加。 v1.29 (#104 第 7 波): 弾音化 (flapping) を焦点とする 2 本 (meeting-a-new-neighbor / running-my-first-marathon) と縮約 (reduction) を焦点とする 2 本 (inviting-a-friend-to-a-movie / at-the-car-repair-shop) を追加。 v1.30 (#104 第 8 波): 侵入 (intrusion) を焦点とする 2 本 (buying-groceries / my-vegetable-garden) と同化 (assimilation) を焦点とする 2 本 (ordering-ice-cream / booking-a-tennis-court) を追加。 v1.31 (#104 第 9 波): 脱落 (elision) を焦点とする 2 本 (at-the-bus-stop / learning-to-play-the-guitar) と口蓋化 (palatalization) を焦点とする 2 本 (joining-a-photography-club / a-day-at-the-aquarium) を追加。 v1.32 (#104 第 10 波): 侵入 (intrusion) を焦点とする 2 本 (at-the-flower-shop / a-morning-at-the-market) と縮約 (reduction) を焦点とする 2 本 (asking-a-friend-to-help-move / my-first-solo-trip) を追加。 v1.33 (#104 第 11 波): 同化 (assimilation) を焦点とする 3 本 (at-the-bakery / planning-a-study-group / volunteering-at-an-animal-shelter) と侵入 (intrusion) を焦点とする 1 本 (calling-the-internet-provider) を追加。 v1.36 (#104 第 12 波): 最薄の 2 種を焦点とする 4 本 (trying-on-running-shoes 弾音化 / my-first-ski-lesson 弾音化 / renting-a-car 縮約 / cooking-dinner-for-my-family 縮約) を追加。 v1.37 (#104 第 13 波): 最薄の 2 種を焦点とする 4 本 (at-the-school-open-day 口蓋化 / my-first-job-interview 口蓋化 / at-the-lost-and-found 弱形 / a-day-at-my-grandparents-house 弱形) を追加。 v1.38 (#104 第 14 波): 最薄の 2 種を焦点とする 4 本 (at-the-dry-cleaner 同化 / training-for-a-half-marathon 同化 / a-trip-to-the-zoo 侵入 / my-first-piano-recital 侵入) を追加。 v1.39 (#104 第 15 波): 最薄の 2 種を焦点とする 4 本 (planning-a-surprise-party 縮約 / learning-to-drive 縮約 / buying-new-glasses 口蓋化 / hosting-an-exchange-student 口蓋化) を追加。 v1.40 (#104 第 16 波): 最薄の 2 種を焦点とする 4 本 (at-the-dentist 同化 / my-first-bike-commute 同化 / at-the-bookstore 脱落 / a-weekend-hiking-trip 脱落) を追加。 v1.41 (#104 第 17 波): 最薄の 2 種を焦点とする 4 本 (at-the-travel-agency 侵入 / my-new-puppy 侵入 / signing-up-for-swimming-lessons 口蓋化 / working-from-home 口蓋化) を追加。 v1.42 (#104 第 18 波): 最薄の 2 種を焦点とする 4 本 (at-the-phone-store 縮約 / my-first-time-ice-skating 縮約 / at-the-vet 同化 / my-first-pottery-class 同化) を追加。 v1.49 (#104 第 25 波): 最薄の weak-form 2 本と次点の intrusion 2 本を追加。 v1.50 (#104 第 26 波): 最薄の reduction 2 本と次点の assimilation 2 本を追加。 v1.51 (#104 第 27 波): 最薄の palatalization 2 本と次点の intrusion 2 本を追加。 v1.52 (#104 第 28 波): 実測で最薄の palatalization 2 本と次点の assimilation 2 本を追加。 v1.53 (#104 第 29 波): 実測で最薄の intrusion 2 本と次点の reduction 2 本を追加。 v1.54 (#104 第 30 波): 実測で最薄の weak-form 2 本と次点の elision 2 本を追加。 v1.55 (#104 第 31 波): 実測で最薄の assimilation 2 本と次点の flapping 2 本を追加。",
   "lessons": [
     {
       "id": "cafe-ordering",
@@ -2076,6 +2076,72 @@
       ],
       "focus": {
         "type": "elision",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "at-the-locksmith",
+      "title": "At the Locksmith",
+      "titleJa": "鍵屋で合鍵を作る",
+      "type": "conversation",
+      "level": "beginner",
+      "category": "locksmith",
+      "situation": "鍵屋で、店員と話しながら家の鍵の合鍵を作る初級の会話。真鍮の丸い頭の鍵・5 分で作れる・少しすり減っているが状態は良い・妹用に 2 本で計 3 本・キーリングは赤の方がスチールより安い・紙の袋に入れる・8 ドルと 1 ドルずつで計 11 ドル・カードで払う・また来る、を平易な語彙で話す。音変化注釈は同化 (assimilation) を中心に配置する: 語末の /t d n/ が次の語の頭子音に引き寄せられるもの (Good morning /ɡʊb ˈmɔrnɪŋ/・and my /əm maɪ/・can cut /kəŋ kʌt/・good copy /ɡʊɡ ˈkɑpi/・good brass /ɡʊb bræs/・One key /wʌŋ ki/・that case /ðæk keɪs/・That makes /ðæp meɪks/・in my bag /ɪm maɪ/・in case /ɪŋ keɪs/・can pick /kəm pɪk/・that box /ðæp bɑks/・that be /ðæp bi/・would be /wʊb bi/)。母音の前の /t/ は同化させず、It usually のように /j/ と溶けるものは口蓋化として付ける。text は正規の綴りで書き、ipa と noteJa に引き寄せられた音を書く。レッスン全体で assimilation を最低 8 箇所含める。注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "female",
+        "male"
+      ],
+      "focus": {
+        "type": "assimilation",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "my-first-overnight-train-ride",
+      "title": "My First Overnight Train Ride",
+      "titleJa": "初めて夜行列車に乗った",
+      "type": "monologue",
+      "level": "intermediate",
+      "category": "overnight-train",
+      "situation": "先月、シカゴからソルトレイクシティまで初めて夜行列車に乗った人のモノローグ。運転のストレスを避けたかった・小さなコンパートメントを予約・友人が持参品を教えた・乗務員がスーツケースの置き場所を案内・棚に頭をぶつけた・目が覚めるとネブラスカ・ダイニングカーでシカゴ出身の年配の男性と同席・列車がデンバーを出てから山が見えると聞き左側の席へ移動・写真を 100 枚撮った・通路向かいの女性にソルトレイクシティへ来たことがあるかと聞かれる・雪のホームで深呼吸・来月は同じ列車で戻る、を中級の語彙で話す。音変化注釈は同化 (assimilation) を中心に配置する: 語末の /t d n/ が次の語の頭子音に引き寄せられるもの (told me /toʊlb mi/・good book /ɡʊb bʊk/・showed me /ʃoʊb mi/・hit my /hɪp maɪ/・and big /əm bɪɡ/・had made /həb meɪd/・had become /həb bɪˈkʌm/・had been /həb bɪn/・taught me /tɔp mi/)。first overnight のように母音の前の /t/ は落ちずにつながる (linking) だけで、better のような母音に挟まれた /t/ は弾音化なので assimilation には付けない。text は正規の綴りで書き、ipa と noteJa に引き寄せられた音を書く。レッスン全体で assimilation を最低 8 箇所含める。注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "narrator"
+      ],
+      "focus": {
+        "type": "assimilation",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "at-the-donut-shop",
+      "title": "At the Donut Shop",
+      "titleJa": "ドーナツ店で職場のパーティー用に選ぶ",
+      "type": "conversation",
+      "level": "beginner",
+      "category": "donut-shop",
+      "situation": "ドーナツ店で、店員と話しながら職場の小さなパーティー用に選ぶ初級の会話。焼きたてが出たところ・土曜日にしては種類が豊富・メープルバーが人気で早く売り切れる・10 分前に取っておいた 1 ダースが残っている・小さいサイズを箱に・ミニチョコと小さな粉砂糖・上司が粉砂糖が好き・コーヒーはポットごとがお得・全部で 11 ドル・同僚に伝える、を平易な語彙で話す。音変化注釈は弾音化 (flapping) を中心に配置する: 母音 (r の後ろの母音を含む) に挟まれた /t/ /d/ が弾音 /ɾ/ になる語や語組 (out of the /aʊɾə/・a little /ə lɪɾəl/・party /pɑrɾi/・later /leɪɾər/・pretty /prɪɾi/・Saturday /sæɾər deɪ/・better /bɛɾər/・put a /pʊɾə/・get a /ɡɛɾə/・lot of /lɑɾəv/・add a /æɾə/・later on /leɪɾər ɑn/)。強勢のある母音の前の /t/ (today など) や子音の前の /t/、語末の /t/、let you のような /j/ が続く場合 (口蓋化) には flapping を付けない。text は正規の綴りで書き、ipa と noteJa に弾音後の音を書く。レッスン全体で flapping を最低 8 箇所含める。注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "female",
+        "male"
+      ],
+      "focus": {
+        "type": "flapping",
+        "minCount": 8
+      }
+    },
+    {
+      "id": "my-first-open-mic-night",
+      "title": "My First Open Mic Night",
+      "titleJa": "初めてオープンマイクの舞台に立った",
+      "type": "monologue",
+      "level": "intermediate",
+      "category": "open-mic",
+      "situation": "先週の金曜日、ダウンタウンの小さなバーのオープンマイクで初めて舞台に立った人のモノローグ。1 週間前に申し込んだ・ルームメイトに十数回読み聞かせた・ひどい料理と市バスのネタ・手がふるえながら申込用紙に署名・9 時過ぎに名前を呼ばれる・最初の一言で笑いを取る・途中でネタを忘れて静かになる・「ゆっくりでいいよ」と声が飛び締めの一言を言えた・ルームメイトは落ち着いて見えたと言うが心臓は激しく打っていた・次回の申し込みを済ませた、を中級の語彙で話す。音変化注釈は弾音化 (flapping) を中心に配置する: 母音 (r の後ろの母音を含む) に挟まれた /t/ /d/ が弾音 /ɾ/ になる語や語組 (at an /əɾ ən/・a little /ə lɪɾəl/・pretty /prɪɾi/・needed a /niːdɪɾə/・city /sɪɾi/・read it /rɛɾɪɾ/・got a /ɡɑɾə/・forgot a /ɡɑɾə/・made it /meɪɾɪt/・lot easier /lɑɾ ˈiːziər/・Later /leɪɾər/・totally /toʊɾəli/・already /ɔlˈrɛɾi/)。kept telling のような /t/ の前の /t/、picked it のような子音の後ろの /t/、at least のような子音の前の /t/、at me のような /m/ の前には flapping を付けない。text は正規の綴りで書き、ipa と noteJa に弾音後の音を書く。レッスン全体で flapping を最低 8 箇所含める。注釈全体を合計 12 箇所以上にする。",
+      "speakers": [
+        "narrator"
+      ],
+      "focus": {
+        "type": "flapping",
         "minCount": 8
       }
     }

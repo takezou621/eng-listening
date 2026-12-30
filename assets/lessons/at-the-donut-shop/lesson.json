@@ -1,0 +1,1934 @@
+{
+ "id": "at-the-donut-shop",
+ "title": "At the Donut Shop",
+ "titleJa": "ドーナツ店で職場のパーティー用に選ぶ",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "donut-shop",
+ "audio": "audio.m4a",
+ "durationSec": 89.733,
+ "speakerNames": {
+  "female": "Customer",
+  "male": "Clerk"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-30T15:42:15Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "male",
+   "startSec": 0.0,
+   "endSec": 4.809,
+   "text": "Good morning! We just pulled a fresh batch out of the oven. What can I get for you today?",
+   "translationJa": "おはようございます！ 焼きたてのドーナツがちょうどオーブンから出てきたところです。本日は何になさいますか。",
+   "chunks": [
+    {
+     "text": "Good morning!",
+     "startSec": 0.0,
+     "endSec": 0.46
+    },
+    {
+     "text": "We just pulled a fresh batch out of the oven.",
+     "startSec": 0.78,
+     "endSec": 2.74
+    },
+    {
+     "text": "What can I get for you today?",
+     "startSec": 3.22,
+     "endSec": 4.28
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 0.0,
+     "endSec": 0.14
+    },
+    {
+     "text": "morning!",
+     "startSec": 0.14,
+     "endSec": 0.46
+    },
+    {
+     "text": "We",
+     "startSec": 0.78,
+     "endSec": 0.88
+    },
+    {
+     "text": "just",
+     "startSec": 0.88,
+     "endSec": 1.04
+    },
+    {
+     "text": "pulled",
+     "startSec": 1.04,
+     "endSec": 1.32
+    },
+    {
+     "text": "a",
+     "startSec": 1.32,
+     "endSec": 1.48
+    },
+    {
+     "text": "fresh",
+     "startSec": 1.48,
+     "endSec": 1.72
+    },
+    {
+     "text": "batch",
+     "startSec": 1.72,
+     "endSec": 2.04
+    },
+    {
+     "text": "out",
+     "startSec": 2.04,
+     "endSec": 2.3
+    },
+    {
+     "text": "of",
+     "startSec": 2.3,
+     "endSec": 2.4
+    },
+    {
+     "text": "the",
+     "startSec": 2.4,
+     "endSec": 2.52
+    },
+    {
+     "text": "oven.",
+     "startSec": 2.52,
+     "endSec": 2.74
+    },
+    {
+     "text": "What",
+     "startSec": 3.22,
+     "endSec": 3.36
+    },
+    {
+     "text": "can",
+     "startSec": 3.36,
+     "endSec": 3.48
+    },
+    {
+     "text": "I",
+     "startSec": 3.48,
+     "endSec": 3.6
+    },
+    {
+     "text": "get",
+     "startSec": 3.6,
+     "endSec": 3.72
+    },
+    {
+     "text": "for",
+     "startSec": 3.72,
+     "endSec": 3.9
+    },
+    {
+     "text": "you",
+     "startSec": 3.9,
+     "endSec": 4.02
+    },
+    {
+     "text": "today?",
+     "startSec": 4.02,
+     "endSec": 4.28
+    }
+   ],
+   "linking": [
+    {
+     "span": "pulled a fresh",
+     "type": "linking",
+     "ipa": "/pʊld‿ə‿frɛʃ/",
+     "noteJa": "pulled の語尾の /d/ が a の母音につながって、間に休止なく「プルド ア」ではなく「プルダ」と聞こえます。"
+    },
+    {
+     "span": "out of the oven.",
+     "type": "flapping",
+     "ipa": "/ˈaʊɾə‿ðə‿ˈʌvən/",
+     "noteJa": "out の /t/ が of の母音に挟まれて弾音 /ɾ/ に変わり、「アウト オブ ザ」ではなく「アウラザ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "female",
+   "startSec": 5.309,
+   "endSec": 12.406,
+   "text": "Good morning. It's my first time here, and I'm planning a little party at my office later. What do you have today?",
+   "translationJa": "おはようございます。初めて来ました。あとで職場で小さなパーティーをする予定なんです。今日は何がありますか。",
+   "chunks": [
+    {
+     "text": "Good morning. It's my first time here,",
+     "startSec": 5.309,
+     "endSec": 7.449
+    },
+    {
+     "text": "and I'm planning a little party at my office later.",
+     "startSec": 7.689,
+     "endSec": 10.009
+    },
+    {
+     "text": "What do you have today?",
+     "startSec": 10.849,
+     "endSec": 11.889
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 5.309,
+     "endSec": 5.469
+    },
+    {
+     "text": "morning.",
+     "startSec": 5.469,
+     "endSec": 5.849
+    },
+    {
+     "text": "It's",
+     "startSec": 6.229,
+     "endSec": 6.469
+    },
+    {
+     "text": "my",
+     "startSec": 6.469,
+     "endSec": 6.569
+    },
+    {
+     "text": "first",
+     "startSec": 6.569,
+     "endSec": 6.849
+    },
+    {
+     "text": "time",
+     "startSec": 6.849,
+     "endSec": 7.169
+    },
+    {
+     "text": "here,",
+     "startSec": 7.169,
+     "endSec": 7.449
+    },
+    {
+     "text": "and",
+     "startSec": 7.689,
+     "endSec": 7.829
+    },
+    {
+     "text": "I'm",
+     "startSec": 7.829,
+     "endSec": 8.009
+    },
+    {
+     "text": "planning",
+     "startSec": 8.009,
+     "endSec": 8.249
+    },
+    {
+     "text": "a",
+     "startSec": 8.249,
+     "endSec": 8.489
+    },
+    {
+     "text": "little",
+     "startSec": 8.489,
+     "endSec": 8.649
+    },
+    {
+     "text": "party",
+     "startSec": 8.649,
+     "endSec": 8.949
+    },
+    {
+     "text": "at",
+     "startSec": 8.949,
+     "endSec": 9.169
+    },
+    {
+     "text": "my",
+     "startSec": 9.169,
+     "endSec": 9.309
+    },
+    {
+     "text": "office",
+     "startSec": 9.309,
+     "endSec": 9.649
+    },
+    {
+     "text": "later.",
+     "startSec": 9.649,
+     "endSec": 10.009
+    },
+    {
+     "text": "What",
+     "startSec": 10.849,
+     "endSec": 11.049
+    },
+    {
+     "text": "do",
+     "startSec": 11.049,
+     "endSec": 11.249
+    },
+    {
+     "text": "you",
+     "startSec": 11.249,
+     "endSec": 11.349
+    },
+    {
+     "text": "have",
+     "startSec": 11.349,
+     "endSec": 11.529
+    },
+    {
+     "text": "today?",
+     "startSec": 11.529,
+     "endSec": 11.889
+    }
+   ],
+   "linking": [
+    {
+     "span": "a little party",
+     "type": "flapping",
+     "ipa": "/ə‿ˈlɪɾəl‿ˈpɑrɾi/",
+     "noteJa": "little の /t/ と party の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、「ア リトル パーティー」ではなく「ア リル パーリー」のように聞こえます。"
+    },
+    {
+     "span": "later.",
+     "type": "flapping",
+     "ipa": "/ˈleɪɾər/",
+     "noteJa": "later の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「レイター」ではなく「レイラー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "startSec": 12.906,
+   "endSec": 22.077,
+   "text": "We have a pretty big selection for a Saturday morning. Glazed, chocolate, jelly, and the maple bars always go fast, so you picked a good time to come in.",
+   "translationJa": "土曜日の朝にしてはかなり豊富に揃っていますよ。グレーズド、チョコレート、ジャム入り、それにメープルバーはいつも早く売り切れますので、良いタイミングに来ましたね。",
+   "chunks": [
+    {
+     "text": "We have a pretty big selection for a Saturday morning.",
+     "startSec": 12.906,
+     "endSec": 15.266
+    },
+    {
+     "text": "Glazed, chocolate, jelly, and the maple bars always go fast,",
+     "startSec": 15.686,
+     "endSec": 19.446
+    },
+    {
+     "text": "so you picked a good time to come in.",
+     "startSec": 19.826,
+     "endSec": 21.226
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 12.906,
+     "endSec": 13.006
+    },
+    {
+     "text": "have",
+     "startSec": 13.006,
+     "endSec": 13.126
+    },
+    {
+     "text": "a",
+     "startSec": 13.126,
+     "endSec": 13.226
+    },
+    {
+     "text": "pretty",
+     "startSec": 13.226,
+     "endSec": 13.506
+    },
+    {
+     "text": "big",
+     "startSec": 13.506,
+     "endSec": 13.746
+    },
+    {
+     "text": "selection",
+     "startSec": 13.746,
+     "endSec": 14.066
+    },
+    {
+     "text": "for",
+     "startSec": 14.066,
+     "endSec": 14.466
+    },
+    {
+     "text": "a",
+     "startSec": 14.466,
+     "endSec": 14.546
+    },
+    {
+     "text": "Saturday",
+     "startSec": 14.546,
+     "endSec": 14.806
+    },
+    {
+     "text": "morning.",
+     "startSec": 14.806,
+     "endSec": 15.266
+    },
+    {
+     "text": "Glazed,",
+     "startSec": 15.686,
+     "endSec": 16.226
+    },
+    {
+     "text": "chocolate,",
+     "startSec": 16.466,
+     "endSec": 16.706
+    },
+    {
+     "text": "jelly,",
+     "startSec": 17.166,
+     "endSec": 17.366
+    },
+    {
+     "text": "and",
+     "startSec": 17.366,
+     "endSec": 17.806
+    },
+    {
+     "text": "the",
+     "startSec": 17.806,
+     "endSec": 17.886
+    },
+    {
+     "text": "maple",
+     "startSec": 17.886,
+     "endSec": 18.046
+    },
+    {
+     "text": "bars",
+     "startSec": 18.046,
+     "endSec": 18.426
+    },
+    {
+     "text": "always",
+     "startSec": 18.426,
+     "endSec": 18.766
+    },
+    {
+     "text": "go",
+     "startSec": 18.766,
+     "endSec": 19.086
+    },
+    {
+     "text": "fast,",
+     "startSec": 19.086,
+     "endSec": 19.446
+    },
+    {
+     "text": "so",
+     "startSec": 19.826,
+     "endSec": 19.946
+    },
+    {
+     "text": "you",
+     "startSec": 19.946,
+     "endSec": 20.026
+    },
+    {
+     "text": "picked",
+     "startSec": 20.026,
+     "endSec": 20.206
+    },
+    {
+     "text": "a",
+     "startSec": 20.206,
+     "endSec": 20.346
+    },
+    {
+     "text": "good",
+     "startSec": 20.346,
+     "endSec": 20.506
+    },
+    {
+     "text": "time",
+     "startSec": 20.506,
+     "endSec": 20.726
+    },
+    {
+     "text": "to",
+     "startSec": 20.726,
+     "endSec": 20.886
+    },
+    {
+     "text": "come",
+     "startSec": 20.886,
+     "endSec": 21.046
+    },
+    {
+     "text": "in.",
+     "startSec": 21.046,
+     "endSec": 21.226
+    }
+   ],
+   "linking": [
+    {
+     "span": "a pretty big",
+     "type": "flapping",
+     "ipa": "/ə‿ˈprɪɾi‿bɪɡ/",
+     "noteJa": "pretty の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「プリティ」ではなく「プリリ」のように聞こえます。"
+    },
+    {
+     "span": "a Saturday",
+     "type": "flapping",
+     "ipa": "/ə‿ˈsæɾərˌdeɪ/",
+     "noteJa": "Saturday の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、「サタデー」ではなく「サラデイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "startSec": 22.577,
+   "endSec": 29.26,
+   "text": "Then I'd better grab a few maple bars now. How many do you have left? I need at least a dozen for the whole team.",
+   "translationJa": "それなら今のうちにメープルバーをいくつか押さえておいた方がいいですね。あと何個残っていますか。チーム全員のために少なくとも 1 ダースは必要なんです。",
+   "chunks": [
+    {
+     "text": "Then I'd better grab a few maple bars now.",
+     "startSec": 22.577,
+     "endSec": 24.617
+    },
+    {
+     "text": "How many do you have left?",
+     "startSec": 25.197,
+     "endSec": 26.197
+    },
+    {
+     "text": "I need at least a dozen for the whole team.",
+     "startSec": 26.797,
+     "endSec": 28.717
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 22.577,
+     "endSec": 22.757
+    },
+    {
+     "text": "I'd",
+     "startSec": 22.757,
+     "endSec": 22.897
+    },
+    {
+     "text": "better",
+     "startSec": 22.897,
+     "endSec": 23.097
+    },
+    {
+     "text": "grab",
+     "startSec": 23.097,
+     "endSec": 23.437
+    },
+    {
+     "text": "a",
+     "startSec": 23.437,
+     "endSec": 23.577
+    },
+    {
+     "text": "few",
+     "startSec": 23.577,
+     "endSec": 23.757
+    },
+    {
+     "text": "maple",
+     "startSec": 23.757,
+     "endSec": 23.977
+    },
+    {
+     "text": "bars",
+     "startSec": 23.977,
+     "endSec": 24.317
+    },
+    {
+     "text": "now.",
+     "startSec": 24.317,
+     "endSec": 24.617
+    },
+    {
+     "text": "How",
+     "startSec": 25.197,
+     "endSec": 25.337
+    },
+    {
+     "text": "many",
+     "startSec": 25.337,
+     "endSec": 25.497
+    },
+    {
+     "text": "do",
+     "startSec": 25.497,
+     "endSec": 25.697
+    },
+    {
+     "text": "you",
+     "startSec": 25.697,
+     "endSec": 25.797
+    },
+    {
+     "text": "have",
+     "startSec": 25.797,
+     "endSec": 25.957
+    },
+    {
+     "text": "left?",
+     "startSec": 25.957,
+     "endSec": 26.197
+    },
+    {
+     "text": "I",
+     "startSec": 26.797,
+     "endSec": 26.957
+    },
+    {
+     "text": "need",
+     "startSec": 26.957,
+     "endSec": 27.117
+    },
+    {
+     "text": "at",
+     "startSec": 27.117,
+     "endSec": 27.257
+    },
+    {
+     "text": "least",
+     "startSec": 27.257,
+     "endSec": 27.417
+    },
+    {
+     "text": "a",
+     "startSec": 27.417,
+     "endSec": 27.637
+    },
+    {
+     "text": "dozen",
+     "startSec": 27.637,
+     "endSec": 27.877
+    },
+    {
+     "text": "for",
+     "startSec": 27.877,
+     "endSec": 28.137
+    },
+    {
+     "text": "the",
+     "startSec": 28.137,
+     "endSec": 28.237
+    },
+    {
+     "text": "whole",
+     "startSec": 28.237,
+     "endSec": 28.397
+    },
+    {
+     "text": "team.",
+     "startSec": 28.397,
+     "endSec": 28.717
+    }
+   ],
+   "linking": [
+    {
+     "span": "better grab",
+     "type": "flapping",
+     "ipa": "/ˈbɛɾər‿ɡræb/",
+     "noteJa": "better の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ベター」ではなく「ベラー」のように聞こえます。"
+    },
+    {
+     "span": "least a dozen",
+     "type": "linking",
+     "ipa": "/liːst‿ə‿ˈdʌzən/",
+     "noteJa": "least の語尾の /t/ が a の母音につながって、間に休止なく「リースト ア ダズン」ではなく「リースタダズン」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "startSec": 29.76,
+   "endSec": 35.685,
+   "text": "I put a dozen maple bars aside for a customer about ten minutes ago, but she never came back for them.",
+   "translationJa": "10 分ほど前にお客様のためにメープルバーを 1 ダース取っておいたのですが、その方は結局戻ってきませんでした。",
+   "chunks": [
+    {
+     "text": "I put a dozen maple bars aside",
+     "startSec": 29.76,
+     "endSec": 31.32
+    },
+    {
+     "text": "for a customer about ten minutes ago,",
+     "startSec": 31.32,
+     "endSec": 33.36
+    },
+    {
+     "text": "but she never came back for them.",
+     "startSec": 33.64,
+     "endSec": 34.9
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 29.76,
+     "endSec": 29.82
+    },
+    {
+     "text": "put",
+     "startSec": 29.82,
+     "endSec": 29.98
+    },
+    {
+     "text": "a",
+     "startSec": 29.98,
+     "endSec": 30.06
+    },
+    {
+     "text": "dozen",
+     "startSec": 30.06,
+     "endSec": 30.38
+    },
+    {
+     "text": "maple",
+     "startSec": 30.38,
+     "endSec": 30.64
+    },
+    {
+     "text": "bars",
+     "startSec": 30.64,
+     "endSec": 31.04
+    },
+    {
+     "text": "aside",
+     "startSec": 31.04,
+     "endSec": 31.32
+    },
+    {
+     "text": "for",
+     "startSec": 31.32,
+     "endSec": 31.68
+    },
+    {
+     "text": "a",
+     "startSec": 31.68,
+     "endSec": 31.76
+    },
+    {
+     "text": "customer",
+     "startSec": 31.76,
+     "endSec": 32.1
+    },
+    {
+     "text": "about",
+     "startSec": 32.1,
+     "endSec": 32.48
+    },
+    {
+     "text": "ten",
+     "startSec": 32.48,
+     "endSec": 32.78
+    },
+    {
+     "text": "minutes",
+     "startSec": 32.78,
+     "endSec": 33.02
+    },
+    {
+     "text": "ago,",
+     "startSec": 33.02,
+     "endSec": 33.36
+    },
+    {
+     "text": "but",
+     "startSec": 33.64,
+     "endSec": 33.74
+    },
+    {
+     "text": "she",
+     "startSec": 33.74,
+     "endSec": 33.86
+    },
+    {
+     "text": "never",
+     "startSec": 33.86,
+     "endSec": 34.02
+    },
+    {
+     "text": "came",
+     "startSec": 34.02,
+     "endSec": 34.3
+    },
+    {
+     "text": "back",
+     "startSec": 34.3,
+     "endSec": 34.5
+    },
+    {
+     "text": "for",
+     "startSec": 34.5,
+     "endSec": 34.72
+    },
+    {
+     "text": "them.",
+     "startSec": 34.72,
+     "endSec": 34.9
+    }
+   ],
+   "linking": [
+    {
+     "span": "put a dozen",
+     "type": "flapping",
+     "ipa": "/pʊɾə‿ˈdʌzən/",
+     "noteJa": "put の /t/ が a の母音の前で弾音 /ɾ/ に変わり、「プット ア」ではなく「プラ」と聞こえます。"
+    },
+    {
+     "span": "for a customer",
+     "type": "weak-form",
+     "ipa": "/fər‿ə‿ˈkʌstəmər/",
+     "noteJa": "for は /fɔːr/ ではなく /fər/、a は /eɪ/ ではなく /ə/ に弱り、「フォー ア カスタマー」ではなく「ファラカスタマー」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "startSec": 36.185,
+   "endSec": 42.291,
+   "text": "That was lucky for me! I'll take all of them. And could I get a box of the little ones to go with them?",
+   "translationJa": "それは運が良かった！ 全部いただきます。それと、一緒に小さいドーナツも 1 箱もらえますか。",
+   "chunks": [
+    {
+     "text": "That was lucky for me!",
+     "startSec": 36.185,
+     "endSec": 37.245
+    },
+    {
+     "text": "I'll take all of them.",
+     "startSec": 37.685,
+     "endSec": 38.725
+    },
+    {
+     "text": "And could I get a box of the little ones to go with them?",
+     "startSec": 39.225,
+     "endSec": 41.445
+    }
+   ],
+   "words": [
+    {
+     "text": "That",
+     "startSec": 36.185,
+     "endSec": 36.365
+    },
+    {
+     "text": "was",
+     "startSec": 36.365,
+     "endSec": 36.505
+    },
+    {
+     "text": "lucky",
+     "startSec": 36.505,
+     "endSec": 36.805
+    },
+    {
+     "text": "for",
+     "startSec": 36.805,
+     "endSec": 37.085
+    },
+    {
+     "text": "me!",
+     "startSec": 37.085,
+     "endSec": 37.245
+    },
+    {
+     "text": "I'll",
+     "startSec": 37.685,
+     "endSec": 37.925
+    },
+    {
+     "text": "take",
+     "startSec": 37.925,
+     "endSec": 38.105
+    },
+    {
+     "text": "all",
+     "startSec": 38.105,
+     "endSec": 38.385
+    },
+    {
+     "text": "of",
+     "startSec": 38.385,
+     "endSec": 38.525
+    },
+    {
+     "text": "them.",
+     "startSec": 38.525,
+     "endSec": 38.725
+    },
+    {
+     "text": "And",
+     "startSec": 39.225,
+     "endSec": 39.365
+    },
+    {
+     "text": "could",
+     "startSec": 39.365,
+     "endSec": 39.505
+    },
+    {
+     "text": "I",
+     "startSec": 39.505,
+     "endSec": 39.625
+    },
+    {
+     "text": "get",
+     "startSec": 39.625,
+     "endSec": 39.765
+    },
+    {
+     "text": "a",
+     "startSec": 39.765,
+     "endSec": 39.825
+    },
+    {
+     "text": "box",
+     "startSec": 39.825,
+     "endSec": 40.025
+    },
+    {
+     "text": "of",
+     "startSec": 40.025,
+     "endSec": 40.265
+    },
+    {
+     "text": "the",
+     "startSec": 40.265,
+     "endSec": 40.365
+    },
+    {
+     "text": "little",
+     "startSec": 40.365,
+     "endSec": 40.525
+    },
+    {
+     "text": "ones",
+     "startSec": 40.525,
+     "endSec": 40.765
+    },
+    {
+     "text": "to",
+     "startSec": 40.765,
+     "endSec": 40.985
+    },
+    {
+     "text": "go",
+     "startSec": 40.985,
+     "endSec": 41.105
+    },
+    {
+     "text": "with",
+     "startSec": 41.105,
+     "endSec": 41.265
+    },
+    {
+     "text": "them?",
+     "startSec": 41.265,
+     "endSec": 41.445
+    }
+   ],
+   "linking": [
+    {
+     "span": "get a box",
+     "type": "flapping",
+     "ipa": "/ˈɡɛɾə‿bɑks/",
+     "noteJa": "get の /t/ が a の母音の前で弾音 /ɾ/ に変わり、「ゲット ア ボックス」ではなく「ゲラボックス」と聞こえます。"
+    },
+    {
+     "span": "little ones",
+     "type": "flapping",
+     "ipa": "/ˈlɪɾəl‿wʌnz/",
+     "noteJa": "little の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「リトル ワンズ」ではなく「リルワンズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "startSec": 42.791,
+   "endSec": 49.556,
+   "text": "Sure. The mini chocolate ones and the tiny powdered ones are in that tray. I'll put a lid on each box for you.",
+   "translationJa": "もちろんです。ミニチョコと小さな粉砂糖のものはあのトレイにあります。それぞれの箱に蓋をお付けしますね。",
+   "chunks": [
+    {
+     "text": "Sure. The mini chocolate ones and the tiny powdered ones",
+     "startSec": 42.791,
+     "endSec": 45.791
+    },
+    {
+     "text": "are in that tray.",
+     "startSec": 45.791,
+     "endSec": 46.611
+    },
+    {
+     "text": "I'll put a lid on each box for you.",
+     "startSec": 47.451,
+     "endSec": 49.111
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 42.791,
+     "endSec": 43.051
+    },
+    {
+     "text": "The",
+     "startSec": 43.051,
+     "endSec": 43.471
+    },
+    {
+     "text": "mini",
+     "startSec": 43.471,
+     "endSec": 43.671
+    },
+    {
+     "text": "chocolate",
+     "startSec": 43.671,
+     "endSec": 44.031
+    },
+    {
+     "text": "ones",
+     "startSec": 44.031,
+     "endSec": 44.451
+    },
+    {
+     "text": "and",
+     "startSec": 44.451,
+     "endSec": 44.691
+    },
+    {
+     "text": "the",
+     "startSec": 44.691,
+     "endSec": 44.791
+    },
+    {
+     "text": "tiny",
+     "startSec": 44.791,
+     "endSec": 45.031
+    },
+    {
+     "text": "powdered",
+     "startSec": 45.031,
+     "endSec": 45.451
+    },
+    {
+     "text": "ones",
+     "startSec": 45.451,
+     "endSec": 45.791
+    },
+    {
+     "text": "are",
+     "startSec": 45.791,
+     "endSec": 46.031
+    },
+    {
+     "text": "in",
+     "startSec": 46.031,
+     "endSec": 46.151
+    },
+    {
+     "text": "that",
+     "startSec": 46.151,
+     "endSec": 46.311
+    },
+    {
+     "text": "tray.",
+     "startSec": 46.311,
+     "endSec": 46.611
+    },
+    {
+     "text": "I'll",
+     "startSec": 47.451,
+     "endSec": 47.571
+    },
+    {
+     "text": "put",
+     "startSec": 47.571,
+     "endSec": 47.751
+    },
+    {
+     "text": "a",
+     "startSec": 47.751,
+     "endSec": 47.831
+    },
+    {
+     "text": "lid",
+     "startSec": 47.831,
+     "endSec": 48.031
+    },
+    {
+     "text": "on",
+     "startSec": 48.031,
+     "endSec": 48.171
+    },
+    {
+     "text": "each",
+     "startSec": 48.171,
+     "endSec": 48.351
+    },
+    {
+     "text": "box",
+     "startSec": 48.351,
+     "endSec": 48.631
+    },
+    {
+     "text": "for",
+     "startSec": 48.631,
+     "endSec": 48.891
+    },
+    {
+     "text": "you.",
+     "startSec": 48.891,
+     "endSec": 49.111
+    }
+   ],
+   "linking": [
+    {
+     "span": "put a lid",
+     "type": "flapping",
+     "ipa": "/pʊɾə‿lɪd/",
+     "noteJa": "put の /t/ が a の母音の前で弾音 /ɾ/ に変わり、「プット ア リッド」ではなく「プラリッド」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "startSec": 50.056,
+   "endSec": 57.757,
+   "text": "Perfect. My boss is crazy about powdered donuts, so she'll be pretty happy. Do you have any coffee to go with them?",
+   "translationJa": "完璧です。上司が粉砂糖のドーナツが大好きなので、きっととても喜びます。一緒に買えるコーヒーはありますか。",
+   "chunks": [
+    {
+     "text": "Perfect. My boss is crazy about powdered donuts,",
+     "startSec": 50.056,
+     "endSec": 53.136
+    },
+    {
+     "text": "so she'll be pretty happy.",
+     "startSec": 53.476,
+     "endSec": 54.856
+    },
+    {
+     "text": "Do you have any coffee to go with them?",
+     "startSec": 55.616,
+     "endSec": 57.276
+    }
+   ],
+   "words": [
+    {
+     "text": "Perfect.",
+     "startSec": 50.056,
+     "endSec": 50.416
+    },
+    {
+     "text": "My",
+     "startSec": 50.796,
+     "endSec": 51.016
+    },
+    {
+     "text": "boss",
+     "startSec": 51.016,
+     "endSec": 51.256
+    },
+    {
+     "text": "is",
+     "startSec": 51.256,
+     "endSec": 51.476
+    },
+    {
+     "text": "crazy",
+     "startSec": 51.476,
+     "endSec": 51.736
+    },
+    {
+     "text": "about",
+     "startSec": 51.736,
+     "endSec": 52.196
+    },
+    {
+     "text": "powdered",
+     "startSec": 52.196,
+     "endSec": 52.596
+    },
+    {
+     "text": "donuts,",
+     "startSec": 52.596,
+     "endSec": 53.136
+    },
+    {
+     "text": "so",
+     "startSec": 53.476,
+     "endSec": 53.756
+    },
+    {
+     "text": "she'll",
+     "startSec": 53.756,
+     "endSec": 54.076
+    },
+    {
+     "text": "be",
+     "startSec": 54.076,
+     "endSec": 54.196
+    },
+    {
+     "text": "pretty",
+     "startSec": 54.196,
+     "endSec": 54.416
+    },
+    {
+     "text": "happy.",
+     "startSec": 54.416,
+     "endSec": 54.856
+    },
+    {
+     "text": "Do",
+     "startSec": 55.616,
+     "endSec": 55.776
+    },
+    {
+     "text": "you",
+     "startSec": 55.776,
+     "endSec": 55.896
+    },
+    {
+     "text": "have",
+     "startSec": 55.896,
+     "endSec": 56.076
+    },
+    {
+     "text": "any",
+     "startSec": 56.076,
+     "endSec": 56.196
+    },
+    {
+     "text": "coffee",
+     "startSec": 56.196,
+     "endSec": 56.496
+    },
+    {
+     "text": "to",
+     "startSec": 56.496,
+     "endSec": 56.796
+    },
+    {
+     "text": "go",
+     "startSec": 56.796,
+     "endSec": 56.916
+    },
+    {
+     "text": "with",
+     "startSec": 56.916,
+     "endSec": 57.096
+    },
+    {
+     "text": "them?",
+     "startSec": 57.096,
+     "endSec": 57.276
+    }
+   ],
+   "linking": [
+    {
+     "span": "pretty happy.",
+     "type": "flapping",
+     "ipa": "/ˈprɪɾi‿ˈhæpi/",
+     "noteJa": "pretty の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「プリティ」ではなく「プリリ」のように聞こえます。"
+    },
+    {
+     "span": "to go",
+     "type": "weak-form",
+     "ipa": "/tə‿ɡoʊ/",
+     "noteJa": "to は /tuː/ ではなく /tə/ に弱り、「トゥー ゴー」ではなく「タゴー」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "startSec": 58.257,
+   "endSec": 66.525,
+   "text": "We have a fresh pot of coffee ready. It's a dollar a cup, or you can get a whole carafe for a little less. It's a better deal for a party.",
+   "translationJa": "淹れたてのコーヒーがございます。1 杯 1 ドルですが、ポットごとなら少しお得です。パーティーにはこちらの方がお得ですよ。",
+   "chunks": [
+    {
+     "text": "We have a fresh pot of coffee ready.",
+     "startSec": 58.257,
+     "endSec": 59.857
+    },
+    {
+     "text": "It's a dollar a cup, or you can get a whole carafe for a little less.",
+     "startSec": 59.857,
+     "endSec": 63.697
+    },
+    {
+     "text": "It's a better deal for a party.",
+     "startSec": 64.597,
+     "endSec": 65.937
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 58.257,
+     "endSec": 58.337
+    },
+    {
+     "text": "have",
+     "startSec": 58.337,
+     "endSec": 58.477
+    },
+    {
+     "text": "a",
+     "startSec": 58.477,
+     "endSec": 58.577
+    },
+    {
+     "text": "fresh",
+     "startSec": 58.577,
+     "endSec": 58.837
+    },
+    {
+     "text": "pot",
+     "startSec": 58.837,
+     "endSec": 59.157
+    },
+    {
+     "text": "of",
+     "startSec": 59.157,
+     "endSec": 59.297
+    },
+    {
+     "text": "coffee",
+     "startSec": 59.297,
+     "endSec": 59.477
+    },
+    {
+     "text": "ready.",
+     "startSec": 59.477,
+     "endSec": 59.857
+    },
+    {
+     "text": "It's",
+     "startSec": 59.857,
+     "endSec": 60.677
+    },
+    {
+     "text": "a",
+     "startSec": 60.677,
+     "endSec": 60.737
+    },
+    {
+     "text": "dollar",
+     "startSec": 60.737,
+     "endSec": 60.977
+    },
+    {
+     "text": "a",
+     "startSec": 60.977,
+     "endSec": 61.217
+    },
+    {
+     "text": "cup,",
+     "startSec": 61.217,
+     "endSec": 61.437
+    },
+    {
+     "text": "or",
+     "startSec": 61.437,
+     "endSec": 61.797
+    },
+    {
+     "text": "you",
+     "startSec": 61.797,
+     "endSec": 61.917
+    },
+    {
+     "text": "can",
+     "startSec": 61.917,
+     "endSec": 62.037
+    },
+    {
+     "text": "get",
+     "startSec": 62.037,
+     "endSec": 62.157
+    },
+    {
+     "text": "a",
+     "startSec": 62.157,
+     "endSec": 62.257
+    },
+    {
+     "text": "whole",
+     "startSec": 62.257,
+     "endSec": 62.437
+    },
+    {
+     "text": "carafe",
+     "startSec": 62.437,
+     "endSec": 62.897
+    },
+    {
+     "text": "for",
+     "startSec": 62.897,
+     "endSec": 63.117
+    },
+    {
+     "text": "a",
+     "startSec": 63.117,
+     "endSec": 63.217
+    },
+    {
+     "text": "little",
+     "startSec": 63.217,
+     "endSec": 63.357
+    },
+    {
+     "text": "less.",
+     "startSec": 63.357,
+     "endSec": 63.697
+    },
+    {
+     "text": "It's",
+     "startSec": 64.597,
+     "endSec": 64.797
+    },
+    {
+     "text": "a",
+     "startSec": 64.797,
+     "endSec": 64.857
+    },
+    {
+     "text": "better",
+     "startSec": 64.857,
+     "endSec": 65.037
+    },
+    {
+     "text": "deal",
+     "startSec": 65.037,
+     "endSec": 65.317
+    },
+    {
+     "text": "for",
+     "startSec": 65.317,
+     "endSec": 65.537
+    },
+    {
+     "text": "a",
+     "startSec": 65.537,
+     "endSec": 65.637
+    },
+    {
+     "text": "party.",
+     "startSec": 65.637,
+     "endSec": 65.937
+    }
+   ],
+   "linking": [
+    {
+     "span": "for a little less.",
+     "type": "flapping",
+     "ipa": "/fər‿ə‿ˈlɪɾəl‿lɛs/",
+     "noteJa": "little の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「リトル」ではなく「リル」のように聞こえます。"
+    },
+    {
+     "span": "a better deal",
+     "type": "flapping",
+     "ipa": "/ə‿ˈbɛɾər‿diːl/",
+     "noteJa": "better の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「ベター」ではなく「ベラー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "startSec": 67.025,
+   "endSec": 73.149,
+   "text": "I'll take the carafe then. It's a lot of coffee, but everyone at the office drinks it in the morning.",
+   "translationJa": "ではポットでください。かなりの量のコーヒーですが、職場のみんな朝に飲むんです。",
+   "chunks": [
+    {
+     "text": "I'll take the carafe then.",
+     "startSec": 67.025,
+     "endSec": 68.285
+    },
+    {
+     "text": "It's a lot of coffee,",
+     "startSec": 68.725,
+     "endSec": 69.765
+    },
+    {
+     "text": "but everyone at the office drinks it in the morning.",
+     "startSec": 70.105,
+     "endSec": 72.245
+    }
+   ],
+   "words": [
+    {
+     "text": "I'll",
+     "startSec": 67.025,
+     "endSec": 67.205
+    },
+    {
+     "text": "take",
+     "startSec": 67.205,
+     "endSec": 67.405
+    },
+    {
+     "text": "the",
+     "startSec": 67.405,
+     "endSec": 67.585
+    },
+    {
+     "text": "carafe",
+     "startSec": 67.585,
+     "endSec": 68.025
+    },
+    {
+     "text": "then.",
+     "startSec": 68.025,
+     "endSec": 68.285
+    },
+    {
+     "text": "It's",
+     "startSec": 68.725,
+     "endSec": 68.985
+    },
+    {
+     "text": "a",
+     "startSec": 68.985,
+     "endSec": 69.065
+    },
+    {
+     "text": "lot",
+     "startSec": 69.065,
+     "endSec": 69.225
+    },
+    {
+     "text": "of",
+     "startSec": 69.225,
+     "endSec": 69.365
+    },
+    {
+     "text": "coffee,",
+     "startSec": 69.365,
+     "endSec": 69.765
+    },
+    {
+     "text": "but",
+     "startSec": 70.105,
+     "endSec": 70.225
+    },
+    {
+     "text": "everyone",
+     "startSec": 70.225,
+     "endSec": 70.505
+    },
+    {
+     "text": "at",
+     "startSec": 70.505,
+     "endSec": 70.745
+    },
+    {
+     "text": "the",
+     "startSec": 70.745,
+     "endSec": 70.845
+    },
+    {
+     "text": "office",
+     "startSec": 70.845,
+     "endSec": 71.125
+    },
+    {
+     "text": "drinks",
+     "startSec": 71.125,
+     "endSec": 71.425
+    },
+    {
+     "text": "it",
+     "startSec": 71.425,
+     "endSec": 71.745
+    },
+    {
+     "text": "in",
+     "startSec": 71.745,
+     "endSec": 71.865
+    },
+    {
+     "text": "the",
+     "startSec": 71.865,
+     "endSec": 71.945
+    },
+    {
+     "text": "morning.",
+     "startSec": 71.945,
+     "endSec": 72.245
+    }
+   ],
+   "linking": [
+    {
+     "span": "lot of coffee,",
+     "type": "flapping",
+     "ipa": "/lɑɾəv‿ˈkɔfi/",
+     "noteJa": "lot の /t/ が of の母音に挟まれて弾音 /ɾ/ に変わり、「ロット オブ」ではなく「ララブ」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "male",
+   "startSec": 73.649,
+   "endSec": 81.703,
+   "text": "Great choice. I'll put everything in one big bag, and I'll add a few napkins for the whole team. That comes to eleven dollars in total.",
+   "translationJa": "良い選択です。全部を 1 つの大きな袋に入れて、チーム全員分のナプキンを少し足しておきますね。合計で 11 ドルになります。",
+   "chunks": [
+    {
+     "text": "Great choice. I'll put everything in one big bag,",
+     "startSec": 73.649,
+     "endSec": 76.369
+    },
+    {
+     "text": "and I'll add a few napkins for the whole team.",
+     "startSec": 76.669,
+     "endSec": 78.529
+    },
+    {
+     "text": "That comes to eleven dollars in total.",
+     "startSec": 79.309,
+     "endSec": 81.109
+    }
+   ],
+   "words": [
+    {
+     "text": "Great",
+     "startSec": 73.649,
+     "endSec": 73.889
+    },
+    {
+     "text": "choice.",
+     "startSec": 73.889,
+     "endSec": 74.209
+    },
+    {
+     "text": "I'll",
+     "startSec": 74.209,
+     "endSec": 74.829
+    },
+    {
+     "text": "put",
+     "startSec": 74.829,
+     "endSec": 75.029
+    },
+    {
+     "text": "everything",
+     "startSec": 75.029,
+     "endSec": 75.349
+    },
+    {
+     "text": "in",
+     "startSec": 75.349,
+     "endSec": 75.609
+    },
+    {
+     "text": "one",
+     "startSec": 75.609,
+     "endSec": 75.789
+    },
+    {
+     "text": "big",
+     "startSec": 75.789,
+     "endSec": 76.009
+    },
+    {
+     "text": "bag,",
+     "startSec": 76.009,
+     "endSec": 76.369
+    },
+    {
+     "text": "and",
+     "startSec": 76.669,
+     "endSec": 76.809
+    },
+    {
+     "text": "I'll",
+     "startSec": 76.809,
+     "endSec": 76.969
+    },
+    {
+     "text": "add",
+     "startSec": 76.969,
+     "endSec": 77.089
+    },
+    {
+     "text": "a",
+     "startSec": 77.089,
+     "endSec": 77.169
+    },
+    {
+     "text": "few",
+     "startSec": 77.169,
+     "endSec": 77.349
+    },
+    {
+     "text": "napkins",
+     "startSec": 77.349,
+     "endSec": 77.749
+    },
+    {
+     "text": "for",
+     "startSec": 77.749,
+     "endSec": 77.929
+    },
+    {
+     "text": "the",
+     "startSec": 77.929,
+     "endSec": 78.029
+    },
+    {
+     "text": "whole",
+     "startSec": 78.029,
+     "endSec": 78.149
+    },
+    {
+     "text": "team.",
+     "startSec": 78.149,
+     "endSec": 78.529
+    },
+    {
+     "text": "That",
+     "startSec": 79.309,
+     "endSec": 79.449
+    },
+    {
+     "text": "comes",
+     "startSec": 79.449,
+     "endSec": 79.669
+    },
+    {
+     "text": "to",
+     "startSec": 79.669,
+     "endSec": 79.889
+    },
+    {
+     "text": "eleven",
+     "startSec": 79.889,
+     "endSec": 80.064
+    },
+    {
+     "text": "dollars",
+     "startSec": 80.064,
+     "endSec": 80.269
+    },
+    {
+     "text": "in",
+     "startSec": 80.269,
+     "endSec": 80.849
+    },
+    {
+     "text": "total.",
+     "startSec": 80.849,
+     "endSec": 81.109
+    }
+   ],
+   "linking": [
+    {
+     "span": "add a few",
+     "type": "flapping",
+     "ipa": "/æɾə‿fju/",
+     "noteJa": "add の /d/ が a の母音の前で弾音 /ɾ/ に変わり、「アド ア フュー」ではなく「アラフュー」と聞こえます。"
+    },
+    {
+     "span": "napkins for the",
+     "type": "weak-form",
+     "ipa": "/ˈnæpkɪnz‿fər‿ðə/",
+     "noteJa": "for は /fɔːr/ ではなく /fər/、the は /ðə/ に弱り、「ナプキンズ フォー ザ」ではなく「ナプキンズファザ」のように軽く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "female",
+   "startSec": 82.203,
+   "endSec": 89.733,
+   "text": "Eleven is a pretty good price for all of this. I'll come back later on today, and I'll tell my coworkers about this place.",
+   "translationJa": "これだけで 11 ドルならかなりお得ですね。今日のうちにまた来ます。同僚にもこの店のことを伝えておきますね。",
+   "chunks": [
+    {
+     "text": "Eleven is a pretty good price for all of this.",
+     "startSec": 82.203,
+     "endSec": 84.363
+    },
+    {
+     "text": "I'll come back later on today,",
+     "startSec": 85.003,
+     "endSec": 86.243
+    },
+    {
+     "text": "and I'll tell my coworkers about this place.",
+     "startSec": 86.683,
+     "endSec": 88.743
+    }
+   ],
+   "words": [
+    {
+     "text": "Eleven",
+     "startSec": 82.203,
+     "endSec": 82.443
+    },
+    {
+     "text": "is",
+     "startSec": 82.443,
+     "endSec": 82.743
+    },
+    {
+     "text": "a",
+     "startSec": 82.743,
+     "endSec": 82.843
+    },
+    {
+     "text": "pretty",
+     "startSec": 82.843,
+     "endSec": 83.083
+    },
+    {
+     "text": "good",
+     "startSec": 83.083,
+     "endSec": 83.323
+    },
+    {
+     "text": "price",
+     "startSec": 83.323,
+     "endSec": 83.583
+    },
+    {
+     "text": "for",
+     "startSec": 83.583,
+     "endSec": 83.883
+    },
+    {
+     "text": "all",
+     "startSec": 83.883,
+     "endSec": 84.063
+    },
+    {
+     "text": "of",
+     "startSec": 84.063,
+     "endSec": 84.183
+    },
+    {
+     "text": "this.",
+     "startSec": 84.183,
+     "endSec": 84.363
+    },
+    {
+     "text": "I'll",
+     "startSec": 85.003,
+     "endSec": 85.123
+    },
+    {
+     "text": "come",
+     "startSec": 85.123,
+     "endSec": 85.283
+    },
+    {
+     "text": "back",
+     "startSec": 85.283,
+     "endSec": 85.483
+    },
+    {
+     "text": "later",
+     "startSec": 85.483,
+     "endSec": 85.763
+    },
+    {
+     "text": "on",
+     "startSec": 85.763,
+     "endSec": 86.023
+    },
+    {
+     "text": "today,",
+     "startSec": 86.023,
+     "endSec": 86.243
+    },
+    {
+     "text": "and",
+     "startSec": 86.683,
+     "endSec": 86.883
+    },
+    {
+     "text": "I'll",
+     "startSec": 86.883,
+     "endSec": 87.003
+    },
+    {
+     "text": "tell",
+     "startSec": 87.003,
+     "endSec": 87.203
+    },
+    {
+     "text": "my",
+     "startSec": 87.203,
+     "endSec": 87.383
+    },
+    {
+     "text": "coworkers",
+     "startSec": 87.383,
+     "endSec": 87.843
+    },
+    {
+     "text": "about",
+     "startSec": 87.843,
+     "endSec": 88.183
+    },
+    {
+     "text": "this",
+     "startSec": 88.183,
+     "endSec": 88.423
+    },
+    {
+     "text": "place.",
+     "startSec": 88.423,
+     "endSec": 88.743
+    }
+   ],
+   "linking": [
+    {
+     "span": "a pretty good",
+     "type": "flapping",
+     "ipa": "/ə‿ˈprɪɾi‿ɡʊd/",
+     "noteJa": "pretty の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「プリティ」ではなく「プリリ」のように聞こえます。"
+    },
+    {
+     "span": "later on",
+     "type": "flapping",
+     "ipa": "/ˈleɪɾər‿ɑn/",
+     "noteJa": "later の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「レイター オン」ではなく「レイラロン」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

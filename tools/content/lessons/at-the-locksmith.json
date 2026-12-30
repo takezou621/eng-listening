@@ -1,0 +1,276 @@
+{
+  "id": "at-the-locksmith",
+  "title": "At the Locksmith",
+  "titleJa": "鍵屋で合鍵を作る",
+  "type": "conversation",
+  "level": "beginner",
+  "category": "locksmith",
+  "speakerNames": {
+    "female": "Customer",
+    "male": "Clerk"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "male",
+      "text": "Good morning. Welcome in. What can I do for you today? Are you looking for a key or a lock?",
+      "chunks": [
+        "Good morning. Welcome in.",
+        "What can I do for you today?",
+        "Are you looking for a key or a lock?"
+      ],
+      "translationJa": "おはようございます。いらっしゃいませ。本日は何でしょうか。鍵をお探しですか、それとも錠前ですか。",
+      "linking": [
+        {
+          "span": "Good morning.",
+          "type": "assimilation",
+          "ipa": "/ɡʊb‿ˈmɔrnɪŋ/",
+          "noteJa": "Good の語尾の /d/ が morning の /m/ に引き寄せられて /b/ になり、「グッド モーニング」ではなく「グブモーニング」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "female",
+      "text": "Good morning. I'd like a copy of my house key. I only have one, and my sister needs one too.",
+      "chunks": [
+        "Good morning. I'd like a copy of my house key.",
+        "I only have one, and my sister needs one too."
+      ],
+      "translationJa": "おはようございます。家の鍵の合鍵を作りたいのですが。今一つしかなくて、妹にも一つ必要なんです。",
+      "linking": [
+        {
+          "span": "and my sister",
+          "type": "assimilation",
+          "ipa": "/əm‿maɪ‿ˈsɪstər/",
+          "noteJa": "and の語尾の /d/ が落ち、残った /n/ が my の /m/ に引き寄せられて /m/ になり、「アンド マイ」ではなく「アムマイ」(ンは唇を閉じて鳴らす音) と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "male",
+      "text": "Sure, we can cut a copy while you wait. It usually takes about five minutes. Do you have the key with you?",
+      "chunks": [
+        "Sure, we can cut a copy while you wait.",
+        "It usually takes about five minutes.",
+        "Do you have the key with you?"
+      ],
+      "translationJa": "承りました。お待ちいただいている間にお作りしますよ。たいてい 5 分ほどかかります。鍵はお持ちですか。",
+      "linking": [
+        {
+          "span": "can cut",
+          "type": "assimilation",
+          "ipa": "/kəŋ‿kʌt/",
+          "noteJa": "can の語尾の /n/ が cut の /k/ に引き寄せられて /ŋ/ になり、「キャン カット」ではなく「クンカット」(ンは舌の奥で鳴る音) と聞こえます。"
+        },
+        {
+          "span": "It usually",
+          "type": "palatalization",
+          "ipa": "/ɪˈtʃuːʒuəli/",
+          "noteJa": "It の /t/ と usually の /j/ が溶け合って /tʃ/ になり、「イット ユージュアリ」ではなく「イッチュージュアリ」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "female",
+      "text": "Yes, here it is. It's a brass key with a round head. Can you cut a good copy from it, even if it looks a bit worn?",
+      "chunks": [
+        "Yes, here it is.",
+        "It's a brass key with a round head.",
+        "Can you cut a good copy from it, even if it looks a bit worn?"
+      ],
+      "translationJa": "はい、これです。丸い頭の真鍮の鍵です。少しすり減っていますが、これできれいな合鍵は作れますか。",
+      "linking": [
+        {
+          "span": "a good copy",
+          "type": "assimilation",
+          "ipa": "/ə‿ɡʊɡ‿ˈkɑpi/",
+          "noteJa": "good の語尾の /d/ が copy の /k/ に引き寄せられて /ɡ/ になり、「グッド コピー」ではなく「ググコピー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "male",
+      "text": "I can try. Old keys are sometimes hard to copy, but this one looks fine. That round head is good brass, so it should cut cleanly.",
+      "chunks": [
+        "I can try. Old keys are sometimes hard to copy,",
+        "but this one looks fine.",
+        "That round head is good brass, so it should cut cleanly."
+      ],
+      "translationJa": "やってみましょう。古い鍵はときどき複製が難しいのですが、これは状態が良さそうです。丸い頭の部分は質の良い真鍮ですから、きれいに切れるはずです。",
+      "linking": [
+        {
+          "span": "good brass,",
+          "type": "assimilation",
+          "ipa": "/ɡʊb‿bræs/",
+          "noteJa": "good の語尾の /d/ が brass の /b/ に引き寄せられて /b/ になり、「グッド ブラス」ではなく「グブブラス」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "female",
+      "text": "That's good to hear. My sister lives near the station, and she often comes home late. She wants one key for home and one for her locker at work, so she asked me for two copies.",
+      "chunks": [
+        "That's good to hear.",
+        "My sister lives near the station, and she often comes home late.",
+        "She wants one key for home and one for her locker at work, so she asked me for two copies."
+      ],
+      "translationJa": "それを聞いて安心しました。妹は駅の近くに住んでいて、遅く帰ってくることが多いんです。家用と職場のロッカー用に 1 本ずつほしいそうで、合鍵を 2 本頼まれたんです。",
+      "linking": [
+        {
+          "span": "one key",
+          "type": "assimilation",
+          "ipa": "/wʌŋ‿ki/",
+          "noteJa": "one の語尾の /n/ が key の /k/ に引き寄せられて /ŋ/ になり、「ワン キー」ではなく「ワン(ンは舌の奥で鳴る音)キー」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "male",
+      "text": "In that case, I'll make two copies for her as well. That makes three in total. Is that right, or do you need any more for other family members?",
+      "chunks": [
+        "In that case, I'll make two copies for her as well.",
+        "That makes three in total.",
+        "Is that right, or do you need any more for other family members?"
+      ],
+      "translationJa": "それでは、妹さん用に 2 本お作りしましょう。合計 3 本になります。それでよろしいですか。ご家族の方向けにさらに必要ですか。",
+      "linking": [
+        {
+          "span": "that case,",
+          "type": "assimilation",
+          "ipa": "/ðæk‿keɪs/",
+          "noteJa": "that の語尾の /t/ が case の /k/ に引き寄せられて /k/ になり、「ザット ケース」ではなく「ザッケース」と聞こえます。"
+        },
+        {
+          "span": "That makes",
+          "type": "assimilation",
+          "ipa": "/ðæp‿meɪks/",
+          "noteJa": "That の語尾の /t/ が makes の /m/ に引き寄せられて /p/ になり、「ザット メイクス」ではなく「ザップメイクス」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "female",
+      "text": "Three is right. And can I get a small key ring for each of them? I want to keep them together in my bag for now, in case one of us loses a key.",
+      "chunks": [
+        "Three is right. And can I get a small key ring for each of them?",
+        "I want to keep them together in my bag for now, in case one of us loses a key."
+      ],
+      "translationJa": "3 本で正しいです。それと、それぞれに小さなキーリングをもらえますか。私たちのどちらかが鍵を失くしたときのために、今はバッグの中にまとめて入れておきたいんです。",
+      "linking": [
+        {
+          "span": "in my bag",
+          "type": "assimilation",
+          "ipa": "/ɪm‿maɪ‿bæɡ/",
+          "noteJa": "in の語尾の /n/ が my の /m/ に引き寄せられて /m/ になり、「イン マイ バッグ」ではなく「イムマイバッグ」と聞こえます。"
+        },
+        {
+          "span": "in case",
+          "type": "assimilation",
+          "ipa": "/ɪŋ‿keɪs/",
+          "noteJa": "in の語尾の /n/ が case の /k/ に引き寄せられて /ŋ/ になり、「イン ケース」ではなく「イン(ンは舌の奥で鳴る音)ケース」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "male",
+      "text": "Of course. I'll put each copy in a small paper sleeve, and you can pick a ring from that box. The red ones are a bit cheaper than the steel ones.",
+      "chunks": [
+        "Of course. I'll put each copy in a small paper sleeve,",
+        "and you can pick a ring from that box.",
+        "The red ones are a bit cheaper than the steel ones."
+      ],
+      "translationJa": "もちろんです。それぞれ小さな紙の袋に入れて、その箱からリングをお選びください。赤い方がスチール製より少しお安いです。",
+      "linking": [
+        {
+          "span": "can pick",
+          "type": "assimilation",
+          "ipa": "/kəm‿pɪk/",
+          "noteJa": "can の語尾の /n/ が pick の /p/ に引き寄せられて /m/ になり、「キャン ピック」ではなく「クンピック」(ンは唇を閉じて鳴らす音) と聞こえます。"
+        },
+        {
+          "span": "that box.",
+          "type": "assimilation",
+          "ipa": "/ðæp‿bɑks/",
+          "noteJa": "that の語尾の /t/ が box の /b/ に引き寄せられて /p/ になり、「ザット ボックス」ではなく「ザップボックス」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "female",
+      "text": "Great, I'll take three red ones. How much will that be in total? And can I pay with my card, or is it cash only?",
+      "chunks": [
+        "Great, I'll take three red ones.",
+        "How much will that be in total?",
+        "And can I pay with my card, or is it cash only?"
+      ],
+      "translationJa": "じゃあ赤を 3 つください。合計でいくらになりますか。カードで払えますか、それとも現金のみですか。",
+      "linking": [
+        {
+          "span": "that be",
+          "type": "assimilation",
+          "ipa": "/ðæp‿bi/",
+          "noteJa": "that の語尾の /t/ が be の /b/ に引き寄せられて /p/ になり、「ザット ビー」ではなく「ザップビー」と聞こえます。"
+        },
+        {
+          "span": "cash only?",
+          "type": "linking",
+          "ipa": "/kæʃ‿ˈoʊnli/",
+          "noteJa": "cash の語尾の /ʃ/ が only の母音につながって、間に休止なく「キャショウンリー」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "male",
+      "text": "That would be eight dollars for all three copies, and the key rings are one dollar each. That makes eleven dollars in total. You can pay by card. Just tap your card on the reader right there.",
+      "chunks": [
+        "That would be eight dollars for all three copies,",
+        "and the key rings are one dollar each.",
+        "That makes eleven dollars in total.",
+        "You can pay by card. Just tap your card on the reader right there."
+      ],
+      "translationJa": "合鍵 3 本で 8 ドル、キーリングは 1 つ 1 ドルです。合計で 11 ドルになります。カードでお払いいただけます。そちらのリーダーにカードをタップしてください。",
+      "linking": [
+        {
+          "span": "would be",
+          "type": "assimilation",
+          "ipa": "/wʊb‿bi/",
+          "noteJa": "would の語尾の /d/ が be の /b/ に引き寄せられて /b/ になり、「ウッド ビー」ではなく「ウッビー」と聞こえます。"
+        },
+        {
+          "span": "That makes",
+          "type": "assimilation",
+          "ipa": "/ðæp‿meɪks/",
+          "noteJa": "That の語尾の /t/ が makes の /m/ に引き寄せられて /p/ になり、「ザット メイクス」ではなく「ザップメイクス」と聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "speaker": "female",
+      "text": "Perfect. I'll take it all, and I'll come back if I need one more key. Thank you for the quick work this morning.",
+      "chunks": [
+        "Perfect. I'll take it all, and I'll come back if I need one more key.",
+        "Thank you for the quick work this morning."
+      ],
+      "translationJa": "それでは全部お願いします。もう一つ必要になったらまた来ます。今朝は素早い作業をありがとうございました。",
+      "linking": [
+        {
+          "span": "for the quick",
+          "type": "weak-form",
+          "ipa": "/fər‿ðə‿kwɪk/",
+          "noteJa": "for は /fɔːr/ ではなく /fər/、the は /ðiː/ ではなく /ðə/ に弱り、「フォー ザ クイック」ではなく「ファザクイック」のように軽く聞こえます。"
+        }
+      ]
+    }
+  ]
+}
