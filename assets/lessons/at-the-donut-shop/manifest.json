@@ -1,0 +1,127 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "at-the-donut-shop",
+ "lines": {
+  "L01_male.wav": {
+   "index": 1,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Good morning! We just pulled a fresh batch out of the oven. What can I get for you today?",
+   "chars": 89,
+   "durationSec": 4.809,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_female.wav": {
+   "index": 2,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Good morning. It's my first time here, and I'm planning a little party at my office later. What do you have today?",
+   "chars": 114,
+   "durationSec": 7.097,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_male.wav": {
+   "index": 3,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "We have a pretty big selection for a Saturday morning. Glazed, chocolate, jelly, and the maple bars always go fast, so you picked a good time to come in.",
+   "chars": 153,
+   "durationSec": 9.171,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_female.wav": {
+   "index": 4,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Then I'd better grab a few maple bars now. How many do you have left? I need at least a dozen for the whole team.",
+   "chars": 113,
+   "durationSec": 6.683,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_male.wav": {
+   "index": 5,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "I put a dozen maple bars aside for a customer about ten minutes ago, but she never came back for them.",
+   "chars": 102,
+   "durationSec": 5.925,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_female.wav": {
+   "index": 6,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "That was lucky for me! I'll take all of them. And could I get a box of the little ones to go with them?",
+   "chars": 103,
+   "durationSec": 6.106,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_male.wav": {
+   "index": 7,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Sure. The mini chocolate ones and the tiny powdered ones are in that tray. I'll put a lid on each box for you.",
+   "chars": 110,
+   "durationSec": 6.765,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_female.wav": {
+   "index": 8,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Perfect. My boss is crazy about powdered donuts, so she'll be pretty happy. Do you have any coffee to go with them?",
+   "chars": 115,
+   "durationSec": 7.701,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_male.wav": {
+   "index": 9,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "We have a fresh pot of coffee ready. It's a dollar a cup, or you can get a whole carafe for a little less. It's a better deal for a party.",
+   "chars": 138,
+   "durationSec": 8.268,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_female.wav": {
+   "index": 10,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "I'll take the carafe then. It's a lot of coffee, but everyone at the office drinks it in the morning.",
+   "chars": 101,
+   "durationSec": 6.124,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_male.wav": {
+   "index": 11,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Great choice. I'll put everything in one big bag, and I'll add a few napkins for the whole team. That comes to eleven dollars in total.",
+   "chars": 135,
+   "durationSec": 8.053,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L12_female.wav": {
+   "index": 12,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Eleven is a pretty good price for all of this. I'll come back later on today, and I'll tell my coworkers about this place.",
+   "chars": 122,
+   "durationSec": 7.53,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 153,
+  "lessonRequests": 1,
+  "monthChars": 143170,
+  "monthRequests": 1805,
+  "monthlyStopChars": 900000
+ }
+}
