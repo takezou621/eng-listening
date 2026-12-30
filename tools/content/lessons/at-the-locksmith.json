@@ -19,7 +19,7 @@
         "What can I do for you today?",
         "Are you looking for a key or a lock?"
       ],
-      "translationJa": "おはようございます。いらっしゃいませ。本日は何でしょうか。鍵をお探しですか、それとも鍵のかかる錠前ですか。",
+      "translationJa": "おはようございます。いらっしゃいませ。本日は何でしょうか。鍵をお探しですか、それとも錠前ですか。",
       "linking": [
         {
           "span": "Good morning.",
@@ -62,13 +62,13 @@
           "span": "can cut",
           "type": "assimilation",
           "ipa": "/kəŋ‿kʌt/",
-          "noteJa": "can の語尾の /n/ が cut の /k/ に引き寄せられて /ŋ/ になり、「キャン カット」ではなく「キャンクット」(ンは舌の奥で鳴る音) と聞こえます。"
+          "noteJa": "can の語尾の /n/ が cut の /k/ に引き寄せられて /ŋ/ になり、「キャン カット」ではなく「クンカット」(ンは舌の奥で鳴る音) と聞こえます。"
         },
         {
           "span": "It usually",
-          "type": "linking",
-          "ipa": "/ɪt‿ˈjuːʒuəli/",
-          "noteJa": "It の語尾の /t/ が usually の母音につながって、間に休止なく「イッチュージュアリ」と聞こえます。"
+          "type": "palatalization",
+          "ipa": "/ɪˈtʃuːʒuəli/",
+          "noteJa": "It の /t/ と usually の /j/ が溶け合って /tʃ/ になり、「イット ユージュアリ」ではなく「イッチュージュアリ」と聞こえます。"
         }
       ]
     },
@@ -113,18 +113,18 @@
     {
       "index": 6,
       "speaker": "female",
-      "text": "That's good to hear. My sister lives near the station, and she often comes home late. One key on her ring is not enough, so she asked me for a copy.",
+      "text": "That's good to hear. My sister lives near the station, and she often comes home late after her shift. One key is not safe for her, so she asked me for two copies.",
       "chunks": [
         "That's good to hear.",
-        "My sister lives near the station, and she often comes home late.",
-        "One key on her ring is not enough, so she asked me for a copy."
+        "My sister lives near the station, and she often comes home late after her shift.",
+        "One key is not safe for her, so she asked me for two copies."
       ],
-      "translationJa": "それを聞いて安心しました。妹は駅の近くに住んでいて、よく遅く帰ってくるんです。鍵が一つだけでは困るので、合鍵を頼まれたんです。",
+      "translationJa": "それを聞いて安心しました。妹は駅の近くに住んでいて、シフトのあと遅く帰ってくることが多いんです。鍵が一つだと不安なので、合鍵を 2 本頼まれたんです。",
       "linking": [
         {
-          "span": "One key on",
+          "span": "One key is",
           "type": "assimilation",
-          "ipa": "/wʌŋ‿ki‿ɑn/",
+          "ipa": "/wʌŋ‿ki/",
           "noteJa": "One の語尾の /n/ が key の /k/ に引き寄せられて /ŋ/ になり、「ワン キー」ではなく「ワン(ンは舌の奥で鳴る音)キー」と聞こえます。"
         }
       ]
@@ -157,10 +157,10 @@
     {
       "index": 8,
       "speaker": "female",
-      "text": "Three is right. And can I get a small key ring for each of them? I want to keep them together in my bag, in case I lose one again.",
+      "text": "Three is right. And can I get a small key ring for each of them? I want to keep them together in my bag, in case one of us loses a key.",
       "chunks": [
         "Three is right. And can I get a small key ring for each of them?",
-        "I want to keep them together in my bag, in case I lose one again."
+        "I want to keep them together in my bag, in case one of us loses a key."
       ],
       "translationJa": "3 本で正しいです。それと、それぞれに小さなキーリングをもらえますか。また一つ失くした場合に備えて、バッグの中にまとめて入れておきたいんです。",
       "linking": [
@@ -171,7 +171,7 @@
           "noteJa": "in の語尾の /n/ が my の /m/ に引き寄せられて /m/ になり、「イン マイ バッグ」ではなく「イムマイバッグ」と聞こえます。"
         },
         {
-          "span": "in case I lose",
+          "span": "in case",
           "type": "assimilation",
           "ipa": "/ɪŋ‿keɪs/",
           "noteJa": "in の語尾の /n/ が case の /k/ に引き寄せられて /ŋ/ になり、「イン ケース」ではなく「イン(ンは舌の奥で鳴る音)ケース」と聞こえます。"
@@ -206,13 +206,13 @@
     {
       "index": 10,
       "speaker": "female",
-      "text": "Great, I'll take two red ones. How much will that be in total? And can I pay with my card, or is it cash only?",
+      "text": "Great, I'll take three red ones. How much will that be in total? And can I pay with my card, or is it cash only?",
       "chunks": [
-        "Great, I'll take two red ones.",
+        "Great, I'll take three red ones.",
         "How much will that be in total?",
         "And can I pay with my card, or is it cash only?"
       ],
-      "translationJa": "じゃあ赤を 2 つください。合計でいくらになりますか。カードで払えますか、それとも現金のみですか。",
+      "translationJa": "じゃあ赤を 3 つください。合計でいくらになりますか。カードで払えますか、それとも現金のみですか。",
       "linking": [
         {
           "span": "that be",
@@ -224,20 +224,21 @@
           "span": "cash only?",
           "type": "linking",
           "ipa": "/kæʃ‿ˈoʊnli/",
-          "noteJa": "cash の語尾の /ʃ/ が only の母音につながって、間に休止なく「キャショウリ」と聞こえます。"
+          "noteJa": "cash の語尾の /ʃ/ が only の母音につながって、間に休止なく「キャショウンリー」と聞こえます。"
         }
       ]
     },
     {
       "index": 11,
       "speaker": "male",
-      "text": "That would be eight dollars for all three copies, and the key rings are one dollar each. You can pay by card. Just tap right there on the counter.",
+      "text": "That would be eight dollars for all three copies, and the key rings are one dollar each. That makes eleven dollars in total. You can pay by card. Just tap your card on the reader right there.",
       "chunks": [
         "That would be eight dollars for all three copies,",
         "and the key rings are one dollar each.",
-        "You can pay by card. Just tap right there on the counter."
+        "That makes eleven dollars in total.",
+        "You can pay by card. Just tap your card on the reader right there."
       ],
-      "translationJa": "合鍵 3 本で 8 ドル、キーリングは 1 つ 1 ドルです。カードでお払いいただけます。カウンターのそこにタップしてください。",
+      "translationJa": "合鍵 3 本で 8 ドル、キーリングは 1 つ 1 ドルです。合計で 11 ドルになります。カードでお払いいただけます。そちらのリーダーにカードをタップしてください。",
       "linking": [
         {
           "span": "would be",
@@ -246,10 +247,10 @@
           "noteJa": "would の語尾の /d/ が be の /b/ に引き寄せられて /b/ になり、「ウッド ビー」ではなく「ウッビー」と聞こえます。"
         },
         {
-          "span": "one dollar",
-          "type": "linking",
-          "ipa": "/wʌn‿ˈdɑlər/",
-          "noteJa": "one の語尾の /n/ が dollar の /d/ につながって、間に休止なく「ワンダラー」と聞こえます。"
+          "span": "That makes",
+          "type": "assimilation",
+          "ipa": "/ðæp‿meɪks/",
+          "noteJa": "That の語尾の /t/ が makes の /m/ に引き寄せられて /p/ になり、「ザット メイクス」ではなく「ザップメイクス」と聞こえます。"
         }
       ]
     },

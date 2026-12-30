@@ -6,7 +6,7 @@
  "level": "intermediate",
  "category": "open-mic",
  "audio": "audio.m4a",
- "durationSec": 93.367,
+ "durationSec": 93.369,
  "speakerNames": {
   "narrator": "Narrator"
  },
@@ -17,7 +17,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-30T15:14:59Z",
+ "generatedAtUtc": "2026-12-30T15:29:47Z",
  "sentences": [
   {
    "index": 0,
@@ -477,7 +477,7 @@
    "startSec": 21.563,
    "endSec": 28.448,
    "text": "I read it out loud to my roommate a dozen times, and she laughed at the right parts, which was a pretty good sign.",
-   "translationJa": "それをルームメイトに 10 数回声に出して読み、彼女は笑うべきところで笑ってくれた。それはかなり良い兆候だった。",
+   "translationJa": "それをルームメイトに十数回声に出して読み、彼女は笑うべきところで笑ってくれた。それはかなり良い兆候だった。",
    "chunks": [
     {
      "text": "I read it out loud to my roommate a dozen times,",
@@ -621,8 +621,8 @@
     {
      "span": "read it out",
      "type": "flapping",
-     "ipa": "/ˈrɛɾɪt‿aʊt/",
-     "noteJa": "read の /d/ が it の母音に挟まれて弾音 /ɾ/ に変わり、「レッド イット」ではなく「レリット」と聞こえます。"
+     "ipa": "/ˈrɛɾɪɾ‿aʊt/",
+     "noteJa": "read の /d/ と it の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、「レッド イット アウト」ではなく「レリラウト」のように聞こえます。"
     },
     {
      "span": "a pretty good",
@@ -636,130 +636,125 @@
    "index": 4,
    "speaker": "narrator",
    "startSec": 28.948,
-   "endSec": 34.805,
-   "text": "On the night, my hands were shaking a little as I wrote my name on the signup list at the back of the room.",
-   "translationJa": "当日、部屋の奥の申込リストに名前を書いたとき、手が少しふるえていた。",
+   "endSec": 34.808,
+   "text": "That night, my hands were shaking a little as I wrote my name on the sign-up sheet at the back of the room.",
+   "translationJa": "その夜、部屋の奥の申込用紙に名前を書いたとき、手が少しふるえていた。",
    "chunks": [
     {
-     "text": "On the night, my hands were shaking a little",
+     "text": "That night, my hands were shaking a little",
      "startSec": 28.948,
-     "endSec": 31.108
+     "endSec": 31.068
     },
     {
-     "text": "as I wrote my name on the signup list at the back of the room.",
-     "startSec": 31.108,
+     "text": "as I wrote my name on the sign-up sheet at the back of the room.",
+     "startSec": 31.068,
      "endSec": 33.948
     }
    ],
    "words": [
     {
-     "text": "On",
+     "text": "That",
      "startSec": 28.948,
-     "endSec": 29.068
-    },
-    {
-     "text": "the",
-     "startSec": 29.068,
-     "endSec": 29.188
+     "endSec": 29.128
     },
     {
      "text": "night,",
-     "startSec": 29.188,
-     "endSec": 29.448
+     "startSec": 29.128,
+     "endSec": 29.408
     },
     {
      "text": "my",
-     "startSec": 29.688,
-     "endSec": 29.788
+     "startSec": 29.648,
+     "endSec": 29.748
     },
     {
      "text": "hands",
-     "startSec": 29.788,
-     "endSec": 30.128
+     "startSec": 29.748,
+     "endSec": 30.108
     },
     {
      "text": "were",
-     "startSec": 30.128,
+     "startSec": 30.108,
      "endSec": 30.328
     },
     {
      "text": "shaking",
      "startSec": 30.328,
-     "endSec": 30.628
+     "endSec": 30.608
     },
     {
      "text": "a",
-     "startSec": 30.628,
-     "endSec": 30.908
+     "startSec": 30.608,
+     "endSec": 30.888
     },
     {
      "text": "little",
-     "startSec": 30.908,
-     "endSec": 31.108
+     "startSec": 30.888,
+     "endSec": 31.068
     },
     {
      "text": "as",
-     "startSec": 31.108,
-     "endSec": 31.308
+     "startSec": 31.068,
+     "endSec": 31.288
     },
     {
      "text": "I",
-     "startSec": 31.308,
-     "endSec": 31.428
+     "startSec": 31.288,
+     "endSec": 31.388
     },
     {
      "text": "wrote",
-     "startSec": 31.428,
-     "endSec": 31.608
+     "startSec": 31.388,
+     "endSec": 31.588
     },
     {
      "text": "my",
-     "startSec": 31.608,
-     "endSec": 31.808
+     "startSec": 31.588,
+     "endSec": 31.768
     },
     {
      "text": "name",
-     "startSec": 31.808,
-     "endSec": 32.028
+     "startSec": 31.768,
+     "endSec": 31.988
     },
     {
      "text": "on",
-     "startSec": 32.028,
-     "endSec": 32.228
+     "startSec": 31.988,
+     "endSec": 32.188
     },
     {
      "text": "the",
-     "startSec": 32.228,
-     "endSec": 32.348
+     "startSec": 32.188,
+     "endSec": 32.308
     },
     {
-     "text": "signup",
-     "startSec": 32.348,
-     "endSec": 32.748
+     "text": "sign-up",
+     "startSec": 32.308,
+     "endSec": 32.728
     },
     {
-     "text": "list",
-     "startSec": 32.748,
-     "endSec": 32.968
+     "text": "sheet",
+     "startSec": 32.728,
+     "endSec": 33.008
     },
     {
      "text": "at",
-     "startSec": 32.968,
+     "startSec": 33.008,
      "endSec": 33.208
     },
     {
      "text": "the",
      "startSec": 33.208,
-     "endSec": 33.268
+     "endSec": 33.288
     },
     {
      "text": "back",
-     "startSec": 33.268,
-     "endSec": 33.488
+     "startSec": 33.288,
+     "endSec": 33.508
     },
     {
      "text": "of",
-     "startSec": 33.488,
+     "startSec": 33.508,
      "endSec": 33.648
     },
     {
@@ -785,147 +780,147 @@
   {
    "index": 5,
    "speaker": "narrator",
-   "startSec": 35.305,
-   "endSec": 42.595,
+   "startSec": 35.308,
+   "endSec": 42.598,
    "text": "The host called my name at a little after nine, and suddenly I was walking toward the microphone with a spotlight in my eyes.",
    "translationJa": "司会者が 9 時少し過ぎに私の名前を呼び、気がつくとスポットライトを浴びながらマイクに向かって歩いていた。",
    "chunks": [
     {
      "text": "The host called my name at a little after nine,",
-     "startSec": 35.305,
-     "endSec": 37.605
+     "startSec": 35.308,
+     "endSec": 37.608
     },
     {
      "text": "and suddenly I was walking toward the microphone",
-     "startSec": 37.965,
-     "endSec": 39.985
+     "startSec": 37.968,
+     "endSec": 39.988
     },
     {
      "text": "with a spotlight in my eyes.",
-     "startSec": 39.985,
-     "endSec": 41.585
+     "startSec": 39.988,
+     "endSec": 41.588
     }
    ],
    "words": [
     {
      "text": "The",
-     "startSec": 35.305,
-     "endSec": 35.385
+     "startSec": 35.308,
+     "endSec": 35.388
     },
     {
      "text": "host",
-     "startSec": 35.385,
-     "endSec": 35.605
+     "startSec": 35.388,
+     "endSec": 35.608
     },
     {
      "text": "called",
-     "startSec": 35.605,
-     "endSec": 35.965
+     "startSec": 35.608,
+     "endSec": 35.968
     },
     {
      "text": "my",
-     "startSec": 35.965,
-     "endSec": 36.185
+     "startSec": 35.968,
+     "endSec": 36.188
     },
     {
      "text": "name",
-     "startSec": 36.185,
-     "endSec": 36.425
+     "startSec": 36.188,
+     "endSec": 36.428
     },
     {
      "text": "at",
-     "startSec": 36.425,
-     "endSec": 36.625
+     "startSec": 36.428,
+     "endSec": 36.628
     },
     {
      "text": "a",
-     "startSec": 36.625,
-     "endSec": 36.705
+     "startSec": 36.628,
+     "endSec": 36.708
     },
     {
      "text": "little",
-     "startSec": 36.705,
-     "endSec": 36.905
+     "startSec": 36.708,
+     "endSec": 36.908
     },
     {
      "text": "after",
-     "startSec": 36.905,
-     "endSec": 37.265
+     "startSec": 36.908,
+     "endSec": 37.268
     },
     {
      "text": "nine,",
-     "startSec": 37.265,
-     "endSec": 37.605
+     "startSec": 37.268,
+     "endSec": 37.608
     },
     {
      "text": "and",
-     "startSec": 37.965,
-     "endSec": 38.145
+     "startSec": 37.968,
+     "endSec": 38.148
     },
     {
      "text": "suddenly",
-     "startSec": 38.145,
-     "endSec": 38.405
+     "startSec": 38.148,
+     "endSec": 38.408
     },
     {
      "text": "I",
-     "startSec": 38.405,
-     "endSec": 38.725
+     "startSec": 38.408,
+     "endSec": 38.728
     },
     {
      "text": "was",
-     "startSec": 38.725,
-     "endSec": 38.865
+     "startSec": 38.728,
+     "endSec": 38.868
     },
     {
      "text": "walking",
-     "startSec": 38.865,
-     "endSec": 39.165
+     "startSec": 38.868,
+     "endSec": 39.168
     },
     {
      "text": "toward",
-     "startSec": 39.165,
-     "endSec": 39.445
+     "startSec": 39.168,
+     "endSec": 39.448
     },
     {
      "text": "the",
-     "startSec": 39.445,
-     "endSec": 39.645
+     "startSec": 39.448,
+     "endSec": 39.648
     },
     {
      "text": "microphone",
-     "startSec": 39.645,
-     "endSec": 39.985
+     "startSec": 39.648,
+     "endSec": 39.988
     },
     {
      "text": "with",
-     "startSec": 39.985,
-     "endSec": 40.405
+     "startSec": 39.988,
+     "endSec": 40.408
     },
     {
      "text": "a",
-     "startSec": 40.405,
-     "endSec": 40.485
+     "startSec": 40.408,
+     "endSec": 40.488
     },
     {
      "text": "spotlight",
-     "startSec": 40.485,
-     "endSec": 40.805
+     "startSec": 40.488,
+     "endSec": 40.808
     },
     {
      "text": "in",
-     "startSec": 40.805,
-     "endSec": 41.165
+     "startSec": 40.808,
+     "endSec": 41.168
     },
     {
      "text": "my",
-     "startSec": 41.165,
-     "endSec": 41.325
+     "startSec": 41.168,
+     "endSec": 41.328
     },
     {
      "text": "eyes.",
-     "startSec": 41.325,
-     "endSec": 41.585
+     "startSec": 41.328,
+     "endSec": 41.588
     }
    ],
    "linking": [
@@ -940,137 +935,137 @@
   {
    "index": 6,
    "speaker": "narrator",
-   "startSec": 43.095,
-   "endSec": 49.307,
+   "startSec": 43.098,
+   "endSec": 49.309,
    "text": "I got a laugh on my very first line, and that little burst of energy got me through the next two minutes.",
    "translationJa": "最初の一言で笑いが取れ、その小さな勢いのおかげで次の 2 分を乗り切れた。",
    "chunks": [
     {
      "text": "I got a laugh on my very first line,",
-     "startSec": 43.095,
-     "endSec": 45.095
+     "startSec": 43.098,
+     "endSec": 45.098
     },
     {
      "text": "and that little burst of energy",
-     "startSec": 45.415,
-     "endSec": 46.695
+     "startSec": 45.418,
+     "endSec": 46.698
     },
     {
      "text": "got me through the next two minutes.",
-     "startSec": 46.695,
-     "endSec": 48.315
+     "startSec": 46.698,
+     "endSec": 48.318
     }
    ],
    "words": [
     {
      "text": "I",
-     "startSec": 43.095,
-     "endSec": 43.175
+     "startSec": 43.098,
+     "endSec": 43.178
     },
     {
      "text": "got",
-     "startSec": 43.175,
-     "endSec": 43.375
+     "startSec": 43.178,
+     "endSec": 43.378
     },
     {
      "text": "a",
-     "startSec": 43.375,
-     "endSec": 43.515
+     "startSec": 43.378,
+     "endSec": 43.518
     },
     {
      "text": "laugh",
-     "startSec": 43.515,
-     "endSec": 43.755
+     "startSec": 43.518,
+     "endSec": 43.758
     },
     {
      "text": "on",
-     "startSec": 43.755,
-     "endSec": 43.975
+     "startSec": 43.758,
+     "endSec": 43.978
     },
     {
      "text": "my",
-     "startSec": 43.975,
-     "endSec": 44.115
+     "startSec": 43.978,
+     "endSec": 44.118
     },
     {
      "text": "very",
-     "startSec": 44.115,
-     "endSec": 44.395
+     "startSec": 44.118,
+     "endSec": 44.398
     },
     {
      "text": "first",
-     "startSec": 44.395,
-     "endSec": 44.695
+     "startSec": 44.398,
+     "endSec": 44.698
     },
     {
      "text": "line,",
-     "startSec": 44.695,
-     "endSec": 45.095
+     "startSec": 44.698,
+     "endSec": 45.098
     },
     {
      "text": "and",
-     "startSec": 45.415,
-     "endSec": 45.515
+     "startSec": 45.418,
+     "endSec": 45.518
     },
     {
      "text": "that",
-     "startSec": 45.515,
-     "endSec": 45.655
+     "startSec": 45.518,
+     "endSec": 45.658
     },
     {
      "text": "little",
-     "startSec": 45.655,
-     "endSec": 45.895
+     "startSec": 45.658,
+     "endSec": 45.898
     },
     {
      "text": "burst",
-     "startSec": 45.895,
-     "endSec": 46.195
+     "startSec": 45.898,
+     "endSec": 46.198
     },
     {
      "text": "of",
-     "startSec": 46.195,
-     "endSec": 46.435
+     "startSec": 46.198,
+     "endSec": 46.438
     },
     {
      "text": "energy",
-     "startSec": 46.435,
-     "endSec": 46.695
+     "startSec": 46.438,
+     "endSec": 46.698
     },
     {
      "text": "got",
-     "startSec": 46.695,
-     "endSec": 47.055
+     "startSec": 46.698,
+     "endSec": 47.058
     },
     {
      "text": "me",
-     "startSec": 47.055,
-     "endSec": 47.235
+     "startSec": 47.058,
+     "endSec": 47.238
     },
     {
      "text": "through",
-     "startSec": 47.235,
-     "endSec": 47.455
+     "startSec": 47.238,
+     "endSec": 47.458
     },
     {
      "text": "the",
-     "startSec": 47.455,
-     "endSec": 47.595
+     "startSec": 47.458,
+     "endSec": 47.598
     },
     {
      "text": "next",
-     "startSec": 47.595,
-     "endSec": 47.795
+     "startSec": 47.598,
+     "endSec": 47.798
     },
     {
      "text": "two",
-     "startSec": 47.795,
-     "endSec": 48.075
+     "startSec": 47.798,
+     "endSec": 48.078
     },
     {
      "text": "minutes.",
-     "startSec": 48.075,
-     "endSec": 48.315
+     "startSec": 48.078,
+     "endSec": 48.318
     }
    ],
    "linking": [
@@ -1091,117 +1086,117 @@
   {
    "index": 7,
    "speaker": "narrator",
-   "startSec": 49.807,
-   "endSec": 54.937,
+   "startSec": 49.809,
+   "endSec": 54.939,
    "text": "Then I forgot a joke in the middle, and for a second nobody in the room made a sound.",
    "translationJa": "しかし途中で 1 つのネタを忘れてしまい、一瞬、部屋中が静かになった。",
    "chunks": [
     {
      "text": "Then I forgot a joke in the middle,",
-     "startSec": 49.807,
-     "endSec": 51.447
+     "startSec": 49.809,
+     "endSec": 51.449
     },
     {
      "text": "and for a second nobody in the room made a sound.",
-     "startSec": 51.747,
-     "endSec": 54.087
+     "startSec": 51.749,
+     "endSec": 54.089
     }
    ],
    "words": [
     {
      "text": "Then",
-     "startSec": 49.807,
-     "endSec": 50.007
+     "startSec": 49.809,
+     "endSec": 50.009
     },
     {
      "text": "I",
-     "startSec": 50.007,
-     "endSec": 50.147
+     "startSec": 50.009,
+     "endSec": 50.149
     },
     {
      "text": "forgot",
-     "startSec": 50.147,
-     "endSec": 50.387
+     "startSec": 50.149,
+     "endSec": 50.389
     },
     {
      "text": "a",
-     "startSec": 50.387,
-     "endSec": 50.627
+     "startSec": 50.389,
+     "endSec": 50.629
     },
     {
      "text": "joke",
-     "startSec": 50.627,
-     "endSec": 50.847
+     "startSec": 50.629,
+     "endSec": 50.849
     },
     {
      "text": "in",
-     "startSec": 50.847,
-     "endSec": 51.067
+     "startSec": 50.849,
+     "endSec": 51.069
     },
     {
      "text": "the",
-     "startSec": 51.067,
-     "endSec": 51.147
+     "startSec": 51.069,
+     "endSec": 51.149
     },
     {
      "text": "middle,",
-     "startSec": 51.147,
-     "endSec": 51.447
+     "startSec": 51.149,
+     "endSec": 51.449
     },
     {
      "text": "and",
-     "startSec": 51.747,
-     "endSec": 51.847
+     "startSec": 51.749,
+     "endSec": 51.849
     },
     {
      "text": "for",
-     "startSec": 51.847,
-     "endSec": 52.007
+     "startSec": 51.849,
+     "endSec": 52.009
     },
     {
      "text": "a",
-     "startSec": 52.007,
-     "endSec": 52.147
+     "startSec": 52.009,
+     "endSec": 52.149
     },
     {
      "text": "second",
-     "startSec": 52.147,
-     "endSec": 52.467
+     "startSec": 52.149,
+     "endSec": 52.469
     },
     {
      "text": "nobody",
-     "startSec": 52.467,
-     "endSec": 52.747
+     "startSec": 52.469,
+     "endSec": 52.749
     },
     {
      "text": "in",
-     "startSec": 52.747,
-     "endSec": 53.107
+     "startSec": 52.749,
+     "endSec": 53.109
     },
     {
      "text": "the",
-     "startSec": 53.107,
-     "endSec": 53.207
+     "startSec": 53.109,
+     "endSec": 53.209
     },
     {
      "text": "room",
-     "startSec": 53.207,
-     "endSec": 53.387
+     "startSec": 53.209,
+     "endSec": 53.389
     },
     {
      "text": "made",
-     "startSec": 53.387,
-     "endSec": 53.667
+     "startSec": 53.389,
+     "endSec": 53.669
     },
     {
      "text": "a",
-     "startSec": 53.667,
-     "endSec": 53.787
+     "startSec": 53.669,
+     "endSec": 53.789
     },
     {
      "text": "sound.",
-     "startSec": 53.787,
-     "endSec": 54.087
+     "startSec": 53.789,
+     "endSec": 54.089
     }
    ],
    "linking": [
@@ -1222,132 +1217,132 @@
   {
    "index": 8,
    "speaker": "narrator",
-   "startSec": 55.437,
-   "endSec": 62.572,
+   "startSec": 55.439,
+   "endSec": 62.575,
    "text": "I took a deep breath, looked at a friendly face near the bar, and admitted that I had completely lost my place.",
-   "translationJa": "深呼吸をしてバーの近くの親しげな顔を見つめ、完全に場所を失くしてしまったと認めた。",
+   "translationJa": "深呼吸をしてバーの近くの親しげな顔を見つめ、どこまで話したか分からなくなってしまったと認めた。",
    "chunks": [
     {
      "text": "I took a deep breath, looked at a friendly face near the bar,",
-     "startSec": 55.437,
-     "endSec": 58.677
+     "startSec": 55.439,
+     "endSec": 58.679
     },
     {
      "text": "and admitted that I had completely lost my place.",
-     "startSec": 59.117,
-     "endSec": 61.537
+     "startSec": 59.119,
+     "endSec": 61.539
     }
    ],
    "words": [
     {
      "text": "I",
-     "startSec": 55.437,
-     "endSec": 55.517
+     "startSec": 55.439,
+     "endSec": 55.519
     },
     {
      "text": "took",
-     "startSec": 55.517,
-     "endSec": 55.757
+     "startSec": 55.519,
+     "endSec": 55.759
     },
     {
      "text": "a",
-     "startSec": 55.757,
-     "endSec": 55.917
+     "startSec": 55.759,
+     "endSec": 55.919
     },
     {
      "text": "deep",
-     "startSec": 55.917,
-     "endSec": 56.137
+     "startSec": 55.919,
+     "endSec": 56.139
     },
     {
      "text": "breath,",
-     "startSec": 56.137,
-     "endSec": 56.557
+     "startSec": 56.139,
+     "endSec": 56.559
     },
     {
      "text": "looked",
-     "startSec": 56.917,
-     "endSec": 57.057
+     "startSec": 56.919,
+     "endSec": 57.059
     },
     {
      "text": "at",
-     "startSec": 57.057,
-     "endSec": 57.217
+     "startSec": 57.059,
+     "endSec": 57.219
     },
     {
      "text": "a",
-     "startSec": 57.217,
-     "endSec": 57.297
+     "startSec": 57.219,
+     "endSec": 57.299
     },
     {
      "text": "friendly",
-     "startSec": 57.297,
-     "endSec": 57.557
+     "startSec": 57.299,
+     "endSec": 57.559
     },
     {
      "text": "face",
-     "startSec": 57.557,
-     "endSec": 57.957
+     "startSec": 57.559,
+     "endSec": 57.959
     },
     {
      "text": "near",
-     "startSec": 57.957,
-     "endSec": 58.277
+     "startSec": 57.959,
+     "endSec": 58.279
     },
     {
      "text": "the",
-     "startSec": 58.277,
-     "endSec": 58.417
+     "startSec": 58.279,
+     "endSec": 58.419
     },
     {
      "text": "bar,",
-     "startSec": 58.417,
-     "endSec": 58.677
+     "startSec": 58.419,
+     "endSec": 58.679
     },
     {
      "text": "and",
-     "startSec": 59.117,
-     "endSec": 59.277
+     "startSec": 59.119,
+     "endSec": 59.279
     },
     {
      "text": "admitted",
-     "startSec": 59.277,
-     "endSec": 59.577
+     "startSec": 59.279,
+     "endSec": 59.579
     },
     {
      "text": "that",
-     "startSec": 59.577,
-     "endSec": 59.857
+     "startSec": 59.579,
+     "endSec": 59.859
     },
     {
      "text": "I",
-     "startSec": 59.857,
-     "endSec": 59.977
+     "startSec": 59.859,
+     "endSec": 59.979
     },
     {
      "text": "had",
-     "startSec": 59.977,
-     "endSec": 60.117
+     "startSec": 59.979,
+     "endSec": 60.119
     },
     {
      "text": "completely",
-     "startSec": 60.117,
-     "endSec": 60.497
+     "startSec": 60.119,
+     "endSec": 60.499
     },
     {
      "text": "lost",
-     "startSec": 60.497,
-     "endSec": 60.997
+     "startSec": 60.499,
+     "endSec": 60.999
     },
     {
      "text": "my",
-     "startSec": 60.997,
-     "endSec": 61.237
+     "startSec": 60.999,
+     "endSec": 61.239
     },
     {
      "text": "place.",
-     "startSec": 61.237,
-     "endSec": 61.537
+     "startSec": 61.239,
+     "endSec": 61.539
     }
    ],
    "linking": [
@@ -1362,137 +1357,137 @@
   {
    "index": 9,
    "speaker": "narrator",
-   "startSec": 63.072,
-   "endSec": 70.323,
+   "startSec": 63.075,
+   "endSec": 70.325,
    "text": "Somebody yelled, \"Take your time!\" and the whole room laughed with me, not at me, which somehow made it a lot easier.",
    "translationJa": "誰かが「ゆっくりでいいよ！」と叫び、部屋中が私を笑うのではなく一緒に笑ってくれた。なぜかそれでずっと楽になった。",
    "chunks": [
     {
      "text": "Somebody yelled, \"Take your time!\"",
-     "startSec": 63.072,
-     "endSec": 64.832
+     "startSec": 63.075,
+     "endSec": 64.835
     },
     {
      "text": "and the whole room laughed with me, not at me,",
-     "startSec": 65.112,
-     "endSec": 67.392
+     "startSec": 65.115,
+     "endSec": 67.395
     },
     {
      "text": "which somehow made it a lot easier.",
-     "startSec": 67.732,
-     "endSec": 69.372
+     "startSec": 67.735,
+     "endSec": 69.375
     }
    ],
    "words": [
     {
      "text": "Somebody",
-     "startSec": 63.072,
-     "endSec": 63.412
+     "startSec": 63.075,
+     "endSec": 63.415
     },
     {
      "text": "yelled,",
-     "startSec": 63.412,
-     "endSec": 63.812
+     "startSec": 63.415,
+     "endSec": 63.815
     },
     {
      "text": "\"Take",
-     "startSec": 64.132,
-     "endSec": 64.252
+     "startSec": 64.135,
+     "endSec": 64.255
     },
     {
      "text": "your",
-     "startSec": 64.252,
-     "endSec": 64.452
+     "startSec": 64.255,
+     "endSec": 64.455
     },
     {
      "text": "time!\"",
-     "startSec": 64.452,
-     "endSec": 64.832
+     "startSec": 64.455,
+     "endSec": 64.835
     },
     {
      "text": "and",
-     "startSec": 65.112,
-     "endSec": 65.252
+     "startSec": 65.115,
+     "endSec": 65.255
     },
     {
      "text": "the",
-     "startSec": 65.252,
-     "endSec": 65.372
+     "startSec": 65.255,
+     "endSec": 65.375
     },
     {
      "text": "whole",
-     "startSec": 65.372,
-     "endSec": 65.532
+     "startSec": 65.375,
+     "endSec": 65.535
     },
     {
      "text": "room",
-     "startSec": 65.532,
-     "endSec": 65.812
+     "startSec": 65.535,
+     "endSec": 65.815
     },
     {
      "text": "laughed",
-     "startSec": 65.812,
-     "endSec": 66.092
+     "startSec": 65.815,
+     "endSec": 66.095
     },
     {
      "text": "with",
-     "startSec": 66.092,
-     "endSec": 66.332
+     "startSec": 66.095,
+     "endSec": 66.335
     },
     {
      "text": "me,",
-     "startSec": 66.332,
-     "endSec": 66.532
+     "startSec": 66.335,
+     "endSec": 66.535
     },
     {
      "text": "not",
-     "startSec": 66.792,
-     "endSec": 67.012
+     "startSec": 66.795,
+     "endSec": 67.015
     },
     {
      "text": "at",
-     "startSec": 67.012,
-     "endSec": 67.172
+     "startSec": 67.015,
+     "endSec": 67.175
     },
     {
      "text": "me,",
-     "startSec": 67.172,
-     "endSec": 67.392
+     "startSec": 67.175,
+     "endSec": 67.395
     },
     {
      "text": "which",
-     "startSec": 67.732,
-     "endSec": 67.912
+     "startSec": 67.735,
+     "endSec": 67.915
     },
     {
      "text": "somehow",
-     "startSec": 67.912,
-     "endSec": 68.192
+     "startSec": 67.915,
+     "endSec": 68.195
     },
     {
      "text": "made",
-     "startSec": 68.192,
-     "endSec": 68.652
+     "startSec": 68.195,
+     "endSec": 68.655
     },
     {
      "text": "it",
-     "startSec": 68.652,
-     "endSec": 68.772
+     "startSec": 68.655,
+     "endSec": 68.775
     },
     {
      "text": "a",
-     "startSec": 68.772,
-     "endSec": 68.852
+     "startSec": 68.775,
+     "endSec": 68.855
     },
     {
      "text": "lot",
-     "startSec": 68.852,
-     "endSec": 69.032
+     "startSec": 68.855,
+     "endSec": 69.035
     },
     {
      "text": "easier.",
-     "startSec": 69.032,
-     "endSec": 69.372
+     "startSec": 69.035,
+     "endSec": 69.375
     }
    ],
    "linking": [
@@ -1513,145 +1508,145 @@
   {
    "index": 10,
    "speaker": "narrator",
-   "startSec": 70.823,
-   "endSec": 77.597,
+   "startSec": 70.825,
+   "endSec": 77.599,
    "text": "I skipped the missing joke, picked it back up, and delivered the closing line a little better than I had in practice.",
-   "translationJa": "忘れたネタは飛ばして話を続き、練習したときよりも少しうまく締めの一言を言えた。",
+   "translationJa": "忘れたネタは飛ばして話を続け、練習したときよりも少しうまく締めの一言を言えた。",
    "chunks": [
     {
      "text": "I skipped the missing joke, picked it back up,",
-     "startSec": 70.823,
-     "endSec": 73.223
+     "startSec": 70.825,
+     "endSec": 73.225
     },
     {
      "text": "and delivered the closing line a little better",
-     "startSec": 73.523,
-     "endSec": 75.483
+     "startSec": 73.525,
+     "endSec": 75.485
     },
     {
      "text": "than I had in practice.",
-     "startSec": 75.483,
-     "endSec": 76.543
+     "startSec": 75.485,
+     "endSec": 76.545
     }
    ],
    "words": [
     {
      "text": "I",
-     "startSec": 70.823,
-     "endSec": 70.903
+     "startSec": 70.825,
+     "endSec": 70.905
     },
     {
      "text": "skipped",
-     "startSec": 70.903,
-     "endSec": 71.203
+     "startSec": 70.905,
+     "endSec": 71.205
     },
     {
      "text": "the",
-     "startSec": 71.203,
-     "endSec": 71.423
+     "startSec": 71.205,
+     "endSec": 71.425
     },
     {
      "text": "missing",
-     "startSec": 71.423,
-     "endSec": 71.643
+     "startSec": 71.425,
+     "endSec": 71.645
     },
     {
      "text": "joke,",
-     "startSec": 71.643,
-     "endSec": 72.083
+     "startSec": 71.645,
+     "endSec": 72.085
     },
     {
      "text": "picked",
-     "startSec": 72.423,
-     "endSec": 72.583
+     "startSec": 72.425,
+     "endSec": 72.585
     },
     {
      "text": "it",
-     "startSec": 72.583,
-     "endSec": 72.743
+     "startSec": 72.585,
+     "endSec": 72.745
     },
     {
      "text": "back",
-     "startSec": 72.743,
-     "endSec": 72.943
+     "startSec": 72.745,
+     "endSec": 72.945
     },
     {
      "text": "up,",
-     "startSec": 72.943,
-     "endSec": 73.223
+     "startSec": 72.945,
+     "endSec": 73.225
     },
     {
      "text": "and",
-     "startSec": 73.523,
-     "endSec": 73.623
+     "startSec": 73.525,
+     "endSec": 73.625
     },
     {
      "text": "delivered",
-     "startSec": 73.623,
-     "endSec": 73.903
+     "startSec": 73.625,
+     "endSec": 73.905
     },
     {
      "text": "the",
-     "startSec": 73.903,
-     "endSec": 74.163
+     "startSec": 73.905,
+     "endSec": 74.165
     },
     {
      "text": "closing",
-     "startSec": 74.163,
-     "endSec": 74.423
+     "startSec": 74.165,
+     "endSec": 74.425
     },
     {
      "text": "line",
-     "startSec": 74.423,
-     "endSec": 74.783
+     "startSec": 74.425,
+     "endSec": 74.785
     },
     {
      "text": "a",
-     "startSec": 74.783,
-     "endSec": 74.983
+     "startSec": 74.785,
+     "endSec": 74.985
     },
     {
      "text": "little",
-     "startSec": 74.983,
-     "endSec": 75.163
+     "startSec": 74.985,
+     "endSec": 75.165
     },
     {
      "text": "better",
-     "startSec": 75.163,
-     "endSec": 75.483
+     "startSec": 75.165,
+     "endSec": 75.485
     },
     {
      "text": "than",
-     "startSec": 75.483,
-     "endSec": 75.743
+     "startSec": 75.485,
+     "endSec": 75.745
     },
     {
      "text": "I",
-     "startSec": 75.743,
-     "endSec": 75.863
+     "startSec": 75.745,
+     "endSec": 75.865
     },
     {
      "text": "had",
-     "startSec": 75.863,
-     "endSec": 76.043
+     "startSec": 75.865,
+     "endSec": 76.045
     },
     {
      "text": "in",
-     "startSec": 76.043,
-     "endSec": 76.203
+     "startSec": 76.045,
+     "endSec": 76.205
     },
     {
      "text": "practice.",
-     "startSec": 76.203,
-     "endSec": 76.543
+     "startSec": 76.205,
+     "endSec": 76.545
     }
    ],
    "linking": [
     {
      "span": "picked it back",
-     "type": "flapping",
-     "ipa": "/ˈpɪkɾɪt‿bæk/",
-     "noteJa": "picked の /t/ が it の母音に挟まれて弾音 /ɾ/ に変わり、「ピックト イット」ではなく「ピクリット」と聞こえます。"
+     "type": "linking",
+     "ipa": "/pɪkt‿ɪt‿bæk/",
+     "noteJa": "picked の語尾の /t/ が it の母音につながって、間に休止なく「ピックト イット バック」ではなく「ピクティッバック」と聞こえます。"
     },
     {
      "span": "a little better",
@@ -1664,132 +1659,132 @@
   {
    "index": 11,
    "speaker": "narrator",
-   "startSec": 78.097,
-   "endSec": 84.886,
+   "startSec": 78.099,
+   "endSec": 84.889,
    "text": "Later, my roommate said I looked totally relaxed up there, and I didn't tell her how hard my heart had been pounding.",
    "translationJa": "後でルームメイトは「とても落ち着いて見えた」と言ったが、心臓がどれだけ激しく打っていたかは言わなかった。",
    "chunks": [
     {
      "text": "Later, my roommate said I looked totally relaxed up there,",
-     "startSec": 78.097,
-     "endSec": 81.237
+     "startSec": 78.099,
+     "endSec": 81.239
     },
     {
      "text": "and I didn't tell her how hard my heart had been pounding.",
-     "startSec": 81.537,
-     "endSec": 83.977
+     "startSec": 81.539,
+     "endSec": 83.979
     }
    ],
    "words": [
     {
      "text": "Later,",
-     "startSec": 78.097,
-     "endSec": 78.377
+     "startSec": 78.099,
+     "endSec": 78.379
     },
     {
      "text": "my",
-     "startSec": 78.577,
-     "endSec": 78.717
+     "startSec": 78.579,
+     "endSec": 78.719
     },
     {
      "text": "roommate",
-     "startSec": 78.717,
-     "endSec": 78.977
+     "startSec": 78.719,
+     "endSec": 78.979
     },
     {
      "text": "said",
-     "startSec": 78.977,
-     "endSec": 79.417
+     "startSec": 78.979,
+     "endSec": 79.419
     },
     {
      "text": "I",
-     "startSec": 79.417,
-     "endSec": 79.617
+     "startSec": 79.419,
+     "endSec": 79.619
     },
     {
      "text": "looked",
-     "startSec": 79.617,
-     "endSec": 79.817
+     "startSec": 79.619,
+     "endSec": 79.819
     },
     {
      "text": "totally",
-     "startSec": 79.817,
-     "endSec": 80.137
+     "startSec": 79.819,
+     "endSec": 80.139
     },
     {
      "text": "relaxed",
-     "startSec": 80.137,
-     "endSec": 80.597
+     "startSec": 80.139,
+     "endSec": 80.599
     },
     {
      "text": "up",
-     "startSec": 80.597,
-     "endSec": 80.977
+     "startSec": 80.599,
+     "endSec": 80.979
     },
     {
      "text": "there,",
-     "startSec": 80.977,
-     "endSec": 81.237
+     "startSec": 80.979,
+     "endSec": 81.239
     },
     {
      "text": "and",
-     "startSec": 81.537,
-     "endSec": 81.657
+     "startSec": 81.539,
+     "endSec": 81.659
     },
     {
      "text": "I",
-     "startSec": 81.657,
-     "endSec": 81.757
+     "startSec": 81.659,
+     "endSec": 81.759
     },
     {
      "text": "didn't",
-     "startSec": 81.757,
-     "endSec": 82.037
+     "startSec": 81.759,
+     "endSec": 82.039
     },
     {
      "text": "tell",
-     "startSec": 82.037,
-     "endSec": 82.237
+     "startSec": 82.039,
+     "endSec": 82.239
     },
     {
      "text": "her",
-     "startSec": 82.237,
-     "endSec": 82.417
+     "startSec": 82.239,
+     "endSec": 82.419
     },
     {
      "text": "how",
-     "startSec": 82.417,
-     "endSec": 82.577
+     "startSec": 82.419,
+     "endSec": 82.579
     },
     {
      "text": "hard",
-     "startSec": 82.577,
-     "endSec": 82.817
+     "startSec": 82.579,
+     "endSec": 82.819
     },
     {
      "text": "my",
-     "startSec": 82.817,
-     "endSec": 82.997
+     "startSec": 82.819,
+     "endSec": 82.999
     },
     {
      "text": "heart",
-     "startSec": 82.997,
-     "endSec": 83.257
+     "startSec": 82.999,
+     "endSec": 83.259
     },
     {
      "text": "had",
-     "startSec": 83.257,
-     "endSec": 83.457
+     "startSec": 83.259,
+     "endSec": 83.459
     },
     {
      "text": "been",
-     "startSec": 83.457,
-     "endSec": 83.657
+     "startSec": 83.459,
+     "endSec": 83.659
     },
     {
      "text": "pounding.",
-     "startSec": 83.657,
-     "endSec": 83.977
+     "startSec": 83.659,
+     "endSec": 83.979
     }
    ],
    "linking": [
@@ -1802,7 +1797,7 @@
     {
      "span": "totally relaxed",
      "type": "flapping",
-     "ipa": "/ˈtoʊtəli‿rɪˈlækst/",
+     "ipa": "/ˈtoʊɾəli‿rɪˈlækst/",
      "noteJa": "totally の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「トータリー」ではなく「トウラリー」のように聞こえます。"
     }
    ]
@@ -1810,162 +1805,162 @@
   {
    "index": 12,
    "speaker": "narrator",
-   "startSec": 85.386,
-   "endSec": 93.367,
+   "startSec": 85.389,
+   "endSec": 93.369,
    "text": "I already signed up for the next one. My goal is to get a little tighter, a little funnier, and a lot less afraid of the microphone.",
    "translationJa": "次回の申し込みはもう済ませた。目標は、もう少し引き締まって、もう少し面白くなって、マイクへの怖さがずっと減ることだ。",
    "chunks": [
     {
      "text": "I already signed up for the next one.",
-     "startSec": 85.386,
-     "endSec": 87.226
+     "startSec": 85.389,
+     "endSec": 87.229
     },
     {
      "text": "My goal is to get a little tighter, a little funnier,",
-     "startSec": 87.686,
-     "endSec": 90.446
+     "startSec": 87.689,
+     "endSec": 90.449
     },
     {
      "text": "and a lot less afraid of the microphone.",
-     "startSec": 90.726,
-     "endSec": 92.346
+     "startSec": 90.729,
+     "endSec": 92.349
     }
    ],
    "words": [
     {
      "text": "I",
-     "startSec": 85.386,
-     "endSec": 85.466
+     "startSec": 85.389,
+     "endSec": 85.469
     },
     {
      "text": "already",
-     "startSec": 85.466,
-     "endSec": 85.766
+     "startSec": 85.469,
+     "endSec": 85.769
     },
     {
      "text": "signed",
-     "startSec": 85.766,
-     "endSec": 86.126
+     "startSec": 85.769,
+     "endSec": 86.129
     },
     {
      "text": "up",
-     "startSec": 86.126,
-     "endSec": 86.366
+     "startSec": 86.129,
+     "endSec": 86.369
     },
     {
      "text": "for",
-     "startSec": 86.366,
-     "endSec": 86.566
+     "startSec": 86.369,
+     "endSec": 86.569
     },
     {
      "text": "the",
-     "startSec": 86.566,
-     "endSec": 86.686
+     "startSec": 86.569,
+     "endSec": 86.689
     },
     {
      "text": "next",
-     "startSec": 86.686,
-     "endSec": 86.886
+     "startSec": 86.689,
+     "endSec": 86.889
     },
     {
      "text": "one.",
-     "startSec": 86.886,
-     "endSec": 87.226
+     "startSec": 86.889,
+     "endSec": 87.229
     },
     {
      "text": "My",
-     "startSec": 87.686,
-     "endSec": 87.846
+     "startSec": 87.689,
+     "endSec": 87.849
     },
     {
      "text": "goal",
-     "startSec": 87.846,
-     "endSec": 88.086
+     "startSec": 87.849,
+     "endSec": 88.089
     },
     {
      "text": "is",
-     "startSec": 88.086,
-     "endSec": 88.306
+     "startSec": 88.089,
+     "endSec": 88.309
     },
     {
      "text": "to",
-     "startSec": 88.306,
-     "endSec": 88.446
+     "startSec": 88.309,
+     "endSec": 88.449
     },
     {
      "text": "get",
-     "startSec": 88.446,
-     "endSec": 88.606
+     "startSec": 88.449,
+     "endSec": 88.609
     },
     {
      "text": "a",
-     "startSec": 88.606,
-     "endSec": 88.726
+     "startSec": 88.609,
+     "endSec": 88.729
     },
     {
      "text": "little",
-     "startSec": 88.726,
-     "endSec": 88.906
+     "startSec": 88.729,
+     "endSec": 88.909
     },
     {
      "text": "tighter,",
-     "startSec": 88.906,
-     "endSec": 89.246
+     "startSec": 88.909,
+     "endSec": 89.249
     },
     {
      "text": "a",
-     "startSec": 89.246,
-     "endSec": 89.746
+     "startSec": 89.249,
+     "endSec": 89.749
     },
     {
      "text": "little",
-     "startSec": 89.746,
-     "endSec": 89.926
+     "startSec": 89.749,
+     "endSec": 89.929
     },
     {
      "text": "funnier,",
-     "startSec": 89.926,
-     "endSec": 90.446
+     "startSec": 89.929,
+     "endSec": 90.449
     },
     {
      "text": "and",
-     "startSec": 90.726,
-     "endSec": 90.826
+     "startSec": 90.729,
+     "endSec": 90.829
     },
     {
      "text": "a",
-     "startSec": 90.826,
-     "endSec": 90.926
+     "startSec": 90.829,
+     "endSec": 90.929
     },
     {
      "text": "lot",
-     "startSec": 90.926,
-     "endSec": 91.126
+     "startSec": 90.929,
+     "endSec": 91.129
     },
     {
      "text": "less",
-     "startSec": 91.126,
-     "endSec": 91.366
+     "startSec": 91.129,
+     "endSec": 91.369
     },
     {
      "text": "afraid",
-     "startSec": 91.366,
-     "endSec": 91.686
+     "startSec": 91.369,
+     "endSec": 91.689
     },
     {
      "text": "of",
-     "startSec": 91.686,
-     "endSec": 91.906
+     "startSec": 91.689,
+     "endSec": 91.909
     },
     {
      "text": "the",
-     "startSec": 91.906,
-     "endSec": 91.986
+     "startSec": 91.909,
+     "endSec": 91.989
     },
     {
      "text": "microphone.",
-     "startSec": 91.986,
-     "endSec": 92.346
+     "startSec": 91.989,
+     "endSec": 92.349
     }
    ],
    "linking": [
@@ -1973,12 +1968,12 @@
      "span": "already signed",
      "type": "flapping",
      "ipa": "/ɔlˈrɛɾi‿saɪnd/",
-     "noteJa": "already の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、「オールレディ」ではなく「オールレリ」のように聞こえます。"
+     "noteJa": "already の /d/ が母音に挟まれて弾音 /ɾ/ に変わり、「オールレディ」ではなく「オールレリ」のように聞こえます。"
     },
     {
      "span": "a little tighter,",
      "type": "flapping",
-     "ipa": "/ə‿ˈlɪɾəl‿ˈtaɪtər/",
+     "ipa": "/ə‿ˈlɪɾəl‿ˈtaɪɾər/",
      "noteJa": "little の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「リトル」ではなく「リル」のように聞こえます。"
     }
    ]

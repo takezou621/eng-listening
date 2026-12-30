@@ -12,19 +12,19 @@
     {
       "index": 1,
       "speaker": "narrator",
-      "text": "Last month I took my first overnight train from Chicago to Denver, because I wanted to see the mountains without the stress of driving.",
+      "text": "Last month I took my first overnight train from Chicago to Salt Lake City, because I wanted to see the mountains without the stress of driving.",
       "chunks": [
         "Last month I took my first overnight train",
-        "from Chicago to Denver,",
+        "from Chicago to Salt Lake City,",
         "because I wanted to see the mountains without the stress of driving."
       ],
-      "translationJa": "先月、運転のストレスなしに山を見たくて、シカゴからデンバーまで初めて夜行列車に乗った。",
+      "translationJa": "先月、運転のストレスなしに山を見たくて、シカゴからソルトレイクシティまで初めて夜行列車に乗った。",
       "linking": [
         {
           "span": "first overnight",
-          "type": "elision",
-          "ipa": "/fɜrs‿ˈoʊvərnaɪt/",
-          "noteJa": "first の語尾の /t/ が次の子音の前で落ちて /s/ と一つになり、「ファースト オーバーナイト」ではなく「ファースォーバーナイト」と聞こえます。"
+          "type": "linking",
+          "ipa": "/fɜrst‿ˈoʊvərnaɪt/",
+          "noteJa": "first の語尾の /t/ が overnight の母音につながって、間に休止なく「ファーストーバーナイト」と聞こえます。"
         }
       ]
     },
@@ -48,7 +48,7 @@
         {
           "span": "told me",
           "type": "assimilation",
-          "ipa": "/toʊb‿mi/",
+          "ipa": "/toʊlb‿mi/",
           "noteJa": "told の語尾の /d/ が me の /m/ に引き寄せられて /b/ になり、「トールド ミー」ではなく「トールブミー」と聞こえます。"
         }
       ]
@@ -144,13 +144,13 @@
     {
       "index": 7,
       "speaker": "narrator",
-      "text": "I went to the dining car for breakfast and shared a table with an older man from Denver. He had made this trip ten times and knew every stop.",
+      "text": "I went to the dining car for breakfast and shared a table with an older man from Chicago. He had made this trip ten times and knew every stop.",
       "chunks": [
         "I went to the dining car for breakfast",
-        "and shared a table with an older man from Denver.",
+        "and shared a table with an older man from Chicago.",
         "He had made this trip ten times and knew every stop."
       ],
-      "translationJa": "朝食にダイニングカーへ行き、デンバー出身の年配の男性とテーブルを共にした。彼はこの旅を 10 回していて、どの駅も知っていた。",
+      "translationJa": "朝食にダイニングカーへ行き、シカゴ出身の年配の男性とテーブルを共にした。彼はこの旅を 10 回していて、どの駅も知っていた。",
       "linking": [
         {
           "span": "went to the",
@@ -212,19 +212,19 @@
     {
       "index": 10,
       "speaker": "narrator",
-      "text": "Later, a woman across the aisle asked me if I had been to Denver before. I said no, and we talked about the city until the train slowed down.",
+      "text": "Later, a woman across the aisle asked me if I had been to Salt Lake City before. I said no, and we talked about the city until the train slowed down.",
       "chunks": [
         "Later, a woman across the aisle asked me",
-        "if I had been to Denver before.",
+        "if I had been to Salt Lake City before.",
         "I said no, and we talked about the city until the train slowed down."
       ],
-      "translationJa": "しばらくすると、通路を挟んだ女性にデンバーへ来たことがあるかと聞かれた。ないと答えると、列車が減速するまで市の話をした。",
+      "translationJa": "しばらくすると、通路を挟んだ女性にソルトレイクシティへ来たことがあるかと聞かれた。ないと答えると、列車が減速するまで市の話をした。",
       "linking": [
         {
-          "span": "Later, a",
+          "span": "Later,",
           "type": "flapping",
-          "ipa": "/ˈleɪɾər‿ə/",
-          "noteJa": "Later の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「レイター ア」ではなく「レイララ」のように聞こえます。"
+          "ipa": "/ˈleɪɾər/",
+          "noteJa": "Later の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、破裂せずに舌を軽く弾くため、「レイター」ではなく「レイラー」のように聞こえます。"
         },
         {
           "span": "had been",

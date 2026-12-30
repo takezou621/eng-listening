@@ -6,7 +6,7 @@
  "level": "beginner",
  "category": "locksmith",
  "audio": "audio.m4a",
- "durationSec": 98.472,
+ "durationSec": 102.045,
  "speakerNames": {
   "female": "Customer",
   "male": "Clerk"
@@ -18,7 +18,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-30T15:14:15Z",
+ "generatedAtUtc": "2026-12-30T15:28:59Z",
  "sentences": [
   {
    "index": 0,
@@ -26,7 +26,7 @@
    "startSec": 0.0,
    "endSec": 5.228,
    "text": "Good morning. Welcome in. What can I do for you today? Are you looking for a key or a lock?",
-   "translationJa": "おはようございます。いらっしゃいませ。本日は何でしょうか。鍵をお探しですか、それとも鍵のかかる錠前ですか。",
+   "translationJa": "おはようございます。いらっしゃいませ。本日は何でしょうか。鍵をお探しですか、それとも錠前ですか。",
    "chunks": [
     {
      "text": "Good morning. Welcome in.",
@@ -426,13 +426,13 @@
      "span": "can cut",
      "type": "assimilation",
      "ipa": "/kəŋ‿kʌt/",
-     "noteJa": "can の語尾の /n/ が cut の /k/ に引き寄せられて /ŋ/ になり、「キャン カット」ではなく「キャンクット」(ンは舌の奥で鳴る音) と聞こえます。"
+     "noteJa": "can の語尾の /n/ が cut の /k/ に引き寄せられて /ŋ/ になり、「キャン カット」ではなく「クンカット」(ンは舌の奥で鳴る音) と聞こえます。"
     },
     {
      "span": "It usually",
-     "type": "linking",
-     "ipa": "/ɪt‿ˈjuːʒuəli/",
-     "noteJa": "It の語尾の /t/ が usually の母音につながって、間に休止なく「イッチュージュアリ」と聞こえます。"
+     "type": "palatalization",
+     "ipa": "/ɪˈtʃuːʒuəli/",
+     "noteJa": "It の /t/ と usually の /j/ が溶け合って /tʃ/ になり、「イット ユージュアリ」ではなく「イッチュージュアリ」と聞こえます。"
     }
    ]
   },
@@ -775,24 +775,24 @@
    "index": 5,
    "speaker": "female",
    "startSec": 36.889,
-   "endSec": 46.633,
-   "text": "That's good to hear. My sister lives near the station, and she often comes home late. One key on her ring is not enough, so she asked me for a copy.",
-   "translationJa": "それを聞いて安心しました。妹は駅の近くに住んでいて、よく遅く帰ってくるんです。鍵が一つだけでは困るので、合鍵を頼まれたんです。",
+   "endSec": 47.509,
+   "text": "That's good to hear. My sister lives near the station, and she often comes home late after her shift. One key is not safe for her, so she asked me for two copies.",
+   "translationJa": "それを聞いて安心しました。妹は駅の近くに住んでいて、シフトのあと遅く帰ってくることが多いんです。鍵が一つだと不安なので、合鍵を 2 本頼まれたんです。",
    "chunks": [
     {
      "text": "That's good to hear.",
      "startSec": 36.889,
-     "endSec": 37.769
+     "endSec": 37.729
     },
     {
-     "text": "My sister lives near the station, and she often comes home late.",
-     "startSec": 38.049,
-     "endSec": 41.429
+     "text": "My sister lives near the station, and she often comes home late after her shift.",
+     "startSec": 38.029,
+     "endSec": 42.229
     },
     {
-     "text": "One key on her ring is not enough, so she asked me for a copy.",
-     "startSec": 42.329,
-     "endSec": 45.769
+     "text": "One key is not safe for her, so she asked me for two copies.",
+     "startSec": 43.009,
+     "endSec": 46.529
     }
    ],
    "words": [
@@ -814,11 +814,11 @@
     {
      "text": "hear.",
      "startSec": 37.489,
-     "endSec": 37.769
+     "endSec": 37.729
     },
     {
      "text": "My",
-     "startSec": 38.049,
+     "startSec": 38.029,
      "endSec": 38.209
     },
     {
@@ -839,124 +839,134 @@
     {
      "text": "the",
      "startSec": 39.049,
-     "endSec": 39.209
+     "endSec": 39.229
     },
     {
      "text": "station,",
-     "startSec": 39.209,
-     "endSec": 39.569
+     "startSec": 39.229,
+     "endSec": 39.669
     },
     {
      "text": "and",
      "startSec": 39.989,
-     "endSec": 40.149
+     "endSec": 40.169
     },
     {
      "text": "she",
-     "startSec": 40.149,
-     "endSec": 40.309
+     "startSec": 40.169,
+     "endSec": 40.329
     },
     {
      "text": "often",
-     "startSec": 40.309,
-     "endSec": 40.529
+     "startSec": 40.329,
+     "endSec": 40.569
     },
     {
      "text": "comes",
-     "startSec": 40.529,
-     "endSec": 40.889
+     "startSec": 40.569,
+     "endSec": 40.909
     },
     {
      "text": "home",
-     "startSec": 40.889,
-     "endSec": 41.129
+     "startSec": 40.909,
+     "endSec": 41.109
     },
     {
-     "text": "late.",
-     "startSec": 41.129,
-     "endSec": 41.429
+     "text": "late",
+     "startSec": 41.109,
+     "endSec": 41.409
     },
     {
-     "text": "One",
-     "startSec": 42.329,
-     "endSec": 42.509
-    },
-    {
-     "text": "key",
-     "startSec": 42.509,
-     "endSec": 42.769
-    },
-    {
-     "text": "on",
-     "startSec": 42.769,
-     "endSec": 42.949
+     "text": "after",
+     "startSec": 41.409,
+     "endSec": 41.749
     },
     {
      "text": "her",
-     "startSec": 42.949,
-     "endSec": 43.089
+     "startSec": 41.749,
+     "endSec": 41.929
     },
     {
-     "text": "ring",
-     "startSec": 43.089,
-     "endSec": 43.269
+     "text": "shift.",
+     "startSec": 41.929,
+     "endSec": 42.229
+    },
+    {
+     "text": "One",
+     "startSec": 43.009,
+     "endSec": 43.329
+    },
+    {
+     "text": "key",
+     "startSec": 43.329,
+     "endSec": 43.589
     },
     {
      "text": "is",
-     "startSec": 43.269,
-     "endSec": 43.449
+     "startSec": 43.589,
+     "endSec": 43.769
     },
     {
      "text": "not",
-     "startSec": 43.449,
-     "endSec": 43.649
-    },
-    {
-     "text": "enough,",
-     "startSec": 43.649,
+     "startSec": 43.769,
      "endSec": 43.949
     },
     {
-     "text": "so",
-     "startSec": 44.349,
-     "endSec": 44.529
-    },
-    {
-     "text": "she",
-     "startSec": 44.529,
-     "endSec": 44.709
-    },
-    {
-     "text": "asked",
-     "startSec": 44.709,
-     "endSec": 44.909
-    },
-    {
-     "text": "me",
-     "startSec": 44.909,
-     "endSec": 45.189
+     "text": "safe",
+     "startSec": 43.949,
+     "endSec": 44.269
     },
     {
      "text": "for",
-     "startSec": 45.189,
-     "endSec": 45.349
+     "startSec": 44.269,
+     "endSec": 44.489
     },
     {
-     "text": "a",
-     "startSec": 45.349,
-     "endSec": 45.429
+     "text": "her,",
+     "startSec": 44.489,
+     "endSec": 44.669
     },
     {
-     "text": "copy.",
-     "startSec": 45.429,
-     "endSec": 45.769
+     "text": "so",
+     "startSec": 44.969,
+     "endSec": 45.089
+    },
+    {
+     "text": "she",
+     "startSec": 45.089,
+     "endSec": 45.249
+    },
+    {
+     "text": "asked",
+     "startSec": 45.249,
+     "endSec": 45.469
+    },
+    {
+     "text": "me",
+     "startSec": 45.469,
+     "endSec": 45.749
+    },
+    {
+     "text": "for",
+     "startSec": 45.749,
+     "endSec": 45.889
+    },
+    {
+     "text": "two",
+     "startSec": 45.889,
+     "endSec": 46.109
+    },
+    {
+     "text": "copies.",
+     "startSec": 46.109,
+     "endSec": 46.529
     }
    ],
    "linking": [
     {
-     "span": "One key on",
+     "span": "One key is",
      "type": "assimilation",
-     "ipa": "/wʌŋ‿ki‿ɑn/",
+     "ipa": "/wʌŋ‿ki/",
      "noteJa": "One の語尾の /n/ が key の /k/ に引き寄せられて /ŋ/ になり、「ワン キー」ではなく「ワン(ンは舌の奥で鳴る音)キー」と聞こえます。"
     }
    ]
@@ -964,172 +974,172 @@
   {
    "index": 6,
    "speaker": "male",
-   "startSec": 47.133,
-   "endSec": 55.612,
+   "startSec": 48.009,
+   "endSec": 56.488,
    "text": "In that case, I'll make two copies for her as well. That makes three in total. Is that right, or do you need any more for other family members?",
    "translationJa": "それでは、妹さん用に 2 本お作りしましょう。合計 3 本になります。それでよろしいですか。ご家族の方向けにさらに必要ですか。",
    "chunks": [
     {
      "text": "In that case, I'll make two copies for her as well.",
-     "startSec": 47.133,
-     "endSec": 49.433
+     "startSec": 48.009,
+     "endSec": 50.309
     },
     {
      "text": "That makes three in total.",
-     "startSec": 50.393,
-     "endSec": 51.453
+     "startSec": 51.269,
+     "endSec": 52.329
     },
     {
      "text": "Is that right, or do you need any more for other family members?",
-     "startSec": 52.093,
-     "endSec": 54.673
+     "startSec": 52.969,
+     "endSec": 55.549
     }
    ],
    "words": [
     {
      "text": "In",
-     "startSec": 47.133,
-     "endSec": 47.233
+     "startSec": 48.009,
+     "endSec": 48.109
     },
     {
      "text": "that",
-     "startSec": 47.233,
-     "endSec": 47.373
+     "startSec": 48.109,
+     "endSec": 48.249
     },
     {
      "text": "case,",
-     "startSec": 47.373,
-     "endSec": 47.653
+     "startSec": 48.249,
+     "endSec": 48.529
     },
     {
      "text": "I'll",
-     "startSec": 47.653,
-     "endSec": 47.973
+     "startSec": 48.529,
+     "endSec": 48.849
     },
     {
      "text": "make",
-     "startSec": 47.973,
-     "endSec": 48.153
+     "startSec": 48.849,
+     "endSec": 49.029
     },
     {
      "text": "two",
-     "startSec": 48.153,
-     "endSec": 48.373
+     "startSec": 49.029,
+     "endSec": 49.249
     },
     {
      "text": "copies",
-     "startSec": 48.373,
-     "endSec": 48.753
+     "startSec": 49.249,
+     "endSec": 49.629
     },
     {
      "text": "for",
-     "startSec": 48.753,
-     "endSec": 49.013
+     "startSec": 49.629,
+     "endSec": 49.889
     },
     {
      "text": "her",
-     "startSec": 49.013,
-     "endSec": 49.113
+     "startSec": 49.889,
+     "endSec": 49.989
     },
     {
      "text": "as",
-     "startSec": 49.113,
-     "endSec": 49.253
+     "startSec": 49.989,
+     "endSec": 50.129
     },
     {
      "text": "well.",
-     "startSec": 49.253,
-     "endSec": 49.433
+     "startSec": 50.129,
+     "endSec": 50.309
     },
     {
      "text": "That",
-     "startSec": 50.393,
-     "endSec": 50.493
+     "startSec": 51.269,
+     "endSec": 51.369
     },
     {
      "text": "makes",
-     "startSec": 50.493,
-     "endSec": 50.673
+     "startSec": 51.369,
+     "endSec": 51.549
     },
     {
      "text": "three",
-     "startSec": 50.673,
-     "endSec": 50.993
+     "startSec": 51.549,
+     "endSec": 51.869
     },
     {
      "text": "in",
-     "startSec": 50.993,
-     "endSec": 51.213
+     "startSec": 51.869,
+     "endSec": 52.089
     },
     {
      "text": "total.",
-     "startSec": 51.213,
-     "endSec": 51.453
+     "startSec": 52.089,
+     "endSec": 52.329
     },
     {
      "text": "Is",
-     "startSec": 52.093,
-     "endSec": 52.193
+     "startSec": 52.969,
+     "endSec": 53.069
     },
     {
      "text": "that",
-     "startSec": 52.193,
-     "endSec": 52.333
+     "startSec": 53.069,
+     "endSec": 53.209
     },
     {
      "text": "right,",
-     "startSec": 52.333,
-     "endSec": 52.593
+     "startSec": 53.209,
+     "endSec": 53.469
     },
     {
      "text": "or",
-     "startSec": 52.593,
-     "endSec": 52.893
+     "startSec": 53.469,
+     "endSec": 53.769
     },
     {
      "text": "do",
-     "startSec": 52.893,
-     "endSec": 53.013
+     "startSec": 53.769,
+     "endSec": 53.889
     },
     {
      "text": "you",
-     "startSec": 53.013,
-     "endSec": 53.113
+     "startSec": 53.889,
+     "endSec": 53.989
     },
     {
      "text": "need",
-     "startSec": 53.113,
-     "endSec": 53.233
+     "startSec": 53.989,
+     "endSec": 54.109
     },
     {
      "text": "any",
-     "startSec": 53.233,
-     "endSec": 53.413
+     "startSec": 54.109,
+     "endSec": 54.289
     },
     {
      "text": "more",
-     "startSec": 53.413,
-     "endSec": 53.653
+     "startSec": 54.289,
+     "endSec": 54.529
     },
     {
      "text": "for",
-     "startSec": 53.653,
-     "endSec": 53.853
+     "startSec": 54.529,
+     "endSec": 54.729
     },
     {
      "text": "other",
-     "startSec": 53.853,
-     "endSec": 54.033
+     "startSec": 54.729,
+     "endSec": 54.909
     },
     {
      "text": "family",
-     "startSec": 54.033,
-     "endSec": 54.293
+     "startSec": 54.909,
+     "endSec": 55.169
     },
     {
      "text": "members?",
-     "startSec": 54.293,
-     "endSec": 54.673
+     "startSec": 55.169,
+     "endSec": 55.549
     }
    ],
    "linking": [
@@ -1150,172 +1160,182 @@
   {
    "index": 7,
    "speaker": "female",
-   "startSec": 56.112,
-   "endSec": 64.534,
-   "text": "Three is right. And can I get a small key ring for each of them? I want to keep them together in my bag, in case I lose one again.",
+   "startSec": 56.988,
+   "endSec": 65.598,
+   "text": "Three is right. And can I get a small key ring for each of them? I want to keep them together in my bag, in case one of us loses a key.",
    "translationJa": "3 本で正しいです。それと、それぞれに小さなキーリングをもらえますか。また一つ失くした場合に備えて、バッグの中にまとめて入れておきたいんです。",
    "chunks": [
     {
      "text": "Three is right. And can I get a small key ring for each of them?",
-     "startSec": 56.112,
-     "endSec": 59.272
+     "startSec": 56.988,
+     "endSec": 60.148
     },
     {
-     "text": "I want to keep them together in my bag, in case I lose one again.",
-     "startSec": 60.072,
-     "endSec": 63.612
+     "text": "I want to keep them together in my bag, in case one of us loses a key.",
+     "startSec": 60.928,
+     "endSec": 64.708
     }
    ],
    "words": [
     {
      "text": "Three",
-     "startSec": 56.112,
-     "endSec": 56.332
+     "startSec": 56.988,
+     "endSec": 57.188
     },
     {
      "text": "is",
-     "startSec": 56.332,
-     "endSec": 56.512
+     "startSec": 57.188,
+     "endSec": 57.388
     },
     {
      "text": "right.",
-     "startSec": 56.512,
-     "endSec": 56.752
+     "startSec": 57.388,
+     "endSec": 57.648
     },
     {
      "text": "And",
-     "startSec": 57.132,
-     "endSec": 57.352
+     "startSec": 58.008,
+     "endSec": 58.228
     },
     {
      "text": "can",
-     "startSec": 57.352,
-     "endSec": 57.492
+     "startSec": 58.228,
+     "endSec": 58.368
     },
     {
      "text": "I",
-     "startSec": 57.492,
-     "endSec": 57.632
+     "startSec": 58.368,
+     "endSec": 58.488
     },
     {
      "text": "get",
-     "startSec": 57.632,
-     "endSec": 57.772
+     "startSec": 58.488,
+     "endSec": 58.648
     },
     {
      "text": "a",
-     "startSec": 57.772,
-     "endSec": 57.852
+     "startSec": 58.648,
+     "endSec": 58.728
     },
     {
      "text": "small",
-     "startSec": 57.852,
-     "endSec": 58.132
+     "startSec": 58.728,
+     "endSec": 59.008
     },
     {
      "text": "key",
-     "startSec": 58.132,
-     "endSec": 58.352
+     "startSec": 59.008,
+     "endSec": 59.228
     },
     {
      "text": "ring",
-     "startSec": 58.352,
-     "endSec": 58.552
+     "startSec": 59.228,
+     "endSec": 59.428
     },
     {
      "text": "for",
-     "startSec": 58.552,
-     "endSec": 58.752
+     "startSec": 59.428,
+     "endSec": 59.628
     },
     {
      "text": "each",
-     "startSec": 58.752,
-     "endSec": 58.972
+     "startSec": 59.628,
+     "endSec": 59.828
     },
     {
      "text": "of",
-     "startSec": 58.972,
-     "endSec": 59.092
+     "startSec": 59.828,
+     "endSec": 59.968
     },
     {
      "text": "them?",
-     "startSec": 59.092,
-     "endSec": 59.272
+     "startSec": 59.968,
+     "endSec": 60.148
     },
     {
      "text": "I",
-     "startSec": 60.072,
-     "endSec": 60.212
+     "startSec": 60.928,
+     "endSec": 61.088
     },
     {
      "text": "want",
-     "startSec": 60.212,
-     "endSec": 60.372
+     "startSec": 61.088,
+     "endSec": 61.248
     },
     {
      "text": "to",
-     "startSec": 60.372,
-     "endSec": 60.552
+     "startSec": 61.248,
+     "endSec": 61.428
     },
     {
      "text": "keep",
-     "startSec": 60.552,
-     "endSec": 60.732
+     "startSec": 61.428,
+     "endSec": 61.608
     },
     {
      "text": "them",
-     "startSec": 60.732,
-     "endSec": 60.912
+     "startSec": 61.608,
+     "endSec": 61.788
     },
     {
      "text": "together",
-     "startSec": 60.912,
-     "endSec": 61.212
+     "startSec": 61.788,
+     "endSec": 62.108
     },
     {
      "text": "in",
-     "startSec": 61.212,
-     "endSec": 61.492
+     "startSec": 62.108,
+     "endSec": 62.368
     },
     {
      "text": "my",
-     "startSec": 61.492,
-     "endSec": 61.592
+     "startSec": 62.368,
+     "endSec": 62.488
     },
     {
      "text": "bag,",
-     "startSec": 61.592,
-     "endSec": 61.912
+     "startSec": 62.488,
+     "endSec": 62.788
     },
     {
      "text": "in",
-     "startSec": 62.232,
-     "endSec": 62.412
+     "startSec": 63.128,
+     "endSec": 63.308
     },
     {
      "text": "case",
-     "startSec": 62.412,
-     "endSec": 62.612
-    },
-    {
-     "text": "I",
-     "startSec": 62.612,
-     "endSec": 62.872
-    },
-    {
-     "text": "lose",
-     "startSec": 62.872,
-     "endSec": 63.092
+     "startSec": 63.308,
+     "endSec": 63.488
     },
     {
      "text": "one",
-     "startSec": 63.092,
-     "endSec": 63.332
+     "startSec": 63.488,
+     "endSec": 63.808
     },
     {
-     "text": "again.",
-     "startSec": 63.332,
-     "endSec": 63.612
+     "text": "of",
+     "startSec": 63.808,
+     "endSec": 63.928
+    },
+    {
+     "text": "us",
+     "startSec": 63.928,
+     "endSec": 64.048
+    },
+    {
+     "text": "loses",
+     "startSec": 64.048,
+     "endSec": 64.248
+    },
+    {
+     "text": "a",
+     "startSec": 64.248,
+     "endSec": 64.548
+    },
+    {
+     "text": "key.",
+     "startSec": 64.548,
+     "endSec": 64.708
     }
    ],
    "linking": [
@@ -1326,7 +1346,7 @@
      "noteJa": "in の語尾の /n/ が my の /m/ に引き寄せられて /m/ になり、「イン マイ バッグ」ではなく「イムマイバッグ」と聞こえます。"
     },
     {
-     "span": "in case I lose",
+     "span": "in case",
      "type": "assimilation",
      "ipa": "/ɪŋ‿keɪs/",
      "noteJa": "in の語尾の /n/ が case の /k/ に引き寄せられて /ŋ/ になり、「イン ケース」ではなく「イン(ンは舌の奥で鳴る音)ケース」と聞こえます。"
@@ -1336,182 +1356,182 @@
   {
    "index": 8,
    "speaker": "male",
-   "startSec": 65.034,
-   "endSec": 73.54,
+   "startSec": 66.098,
+   "endSec": 74.603,
    "text": "Of course. I'll put each copy in a small paper sleeve, and you can pick a ring from that box. The red ones are a bit cheaper than the steel ones.",
    "translationJa": "もちろんです。それぞれ小さな紙の袋に入れて、その箱からリングをお選びください。赤い方がスチール製より少しお安いです。",
    "chunks": [
     {
      "text": "Of course. I'll put each copy in a small paper sleeve,",
-     "startSec": 65.034,
-     "endSec": 67.994
+     "startSec": 66.098,
+     "endSec": 69.058
     },
     {
      "text": "and you can pick a ring from that box.",
-     "startSec": 67.994,
-     "endSec": 69.794
+     "startSec": 69.058,
+     "endSec": 70.858
     },
     {
      "text": "The red ones are a bit cheaper than the steel ones.",
-     "startSec": 70.654,
-     "endSec": 73.014
+     "startSec": 71.718,
+     "endSec": 74.078
     }
    ],
    "words": [
     {
      "text": "Of",
-     "startSec": 65.034,
-     "endSec": 65.154
+     "startSec": 66.098,
+     "endSec": 66.218
     },
     {
      "text": "course.",
-     "startSec": 65.154,
-     "endSec": 65.354
+     "startSec": 66.218,
+     "endSec": 66.418
     },
     {
      "text": "I'll",
-     "startSec": 65.874,
-     "endSec": 65.994
+     "startSec": 66.938,
+     "endSec": 67.058
     },
     {
      "text": "put",
-     "startSec": 65.994,
-     "endSec": 66.194
+     "startSec": 67.058,
+     "endSec": 67.258
     },
     {
      "text": "each",
-     "startSec": 66.194,
-     "endSec": 66.374
+     "startSec": 67.258,
+     "endSec": 67.438
     },
     {
      "text": "copy",
-     "startSec": 66.374,
-     "endSec": 66.674
+     "startSec": 67.438,
+     "endSec": 67.738
     },
     {
      "text": "in",
-     "startSec": 66.674,
-     "endSec": 66.994
+     "startSec": 67.738,
+     "endSec": 68.058
     },
     {
      "text": "a",
-     "startSec": 66.994,
-     "endSec": 67.054
+     "startSec": 68.058,
+     "endSec": 68.118
     },
     {
      "text": "small",
-     "startSec": 67.054,
-     "endSec": 67.294
+     "startSec": 68.118,
+     "endSec": 68.358
     },
     {
      "text": "paper",
-     "startSec": 67.294,
-     "endSec": 67.574
+     "startSec": 68.358,
+     "endSec": 68.638
     },
     {
      "text": "sleeve,",
-     "startSec": 67.574,
-     "endSec": 67.994
+     "startSec": 68.638,
+     "endSec": 69.058
     },
     {
      "text": "and",
-     "startSec": 67.994,
-     "endSec": 68.434
+     "startSec": 69.058,
+     "endSec": 69.498
     },
     {
      "text": "you",
-     "startSec": 68.434,
-     "endSec": 68.534
+     "startSec": 69.498,
+     "endSec": 69.598
     },
     {
      "text": "can",
-     "startSec": 68.534,
-     "endSec": 68.654
+     "startSec": 69.598,
+     "endSec": 69.718
     },
     {
      "text": "pick",
-     "startSec": 68.654,
-     "endSec": 68.834
+     "startSec": 69.718,
+     "endSec": 69.898
     },
     {
      "text": "a",
-     "startSec": 68.834,
-     "endSec": 68.934
+     "startSec": 69.898,
+     "endSec": 69.998
     },
     {
      "text": "ring",
-     "startSec": 68.934,
-     "endSec": 69.134
+     "startSec": 69.998,
+     "endSec": 70.198
     },
     {
      "text": "from",
-     "startSec": 69.134,
-     "endSec": 69.334
+     "startSec": 70.198,
+     "endSec": 70.398
     },
     {
      "text": "that",
-     "startSec": 69.334,
-     "endSec": 69.514
+     "startSec": 70.398,
+     "endSec": 70.578
     },
     {
      "text": "box.",
-     "startSec": 69.514,
-     "endSec": 69.794
+     "startSec": 70.578,
+     "endSec": 70.858
     },
     {
      "text": "The",
-     "startSec": 70.654,
-     "endSec": 70.834
+     "startSec": 71.718,
+     "endSec": 71.898
     },
     {
      "text": "red",
-     "startSec": 70.834,
-     "endSec": 71.014
+     "startSec": 71.898,
+     "endSec": 72.078
     },
     {
      "text": "ones",
-     "startSec": 71.014,
-     "endSec": 71.254
+     "startSec": 72.078,
+     "endSec": 72.318
     },
     {
      "text": "are",
-     "startSec": 71.254,
-     "endSec": 71.474
+     "startSec": 72.318,
+     "endSec": 72.538
     },
     {
      "text": "a",
-     "startSec": 71.474,
-     "endSec": 71.574
+     "startSec": 72.538,
+     "endSec": 72.638
     },
     {
      "text": "bit",
-     "startSec": 71.574,
-     "endSec": 71.734
+     "startSec": 72.638,
+     "endSec": 72.798
     },
     {
      "text": "cheaper",
-     "startSec": 71.734,
-     "endSec": 72.034
+     "startSec": 72.798,
+     "endSec": 73.098
     },
     {
      "text": "than",
-     "startSec": 72.034,
-     "endSec": 72.314
+     "startSec": 73.098,
+     "endSec": 73.378
     },
     {
      "text": "the",
-     "startSec": 72.314,
-     "endSec": 72.414
+     "startSec": 73.378,
+     "endSec": 73.478
     },
     {
      "text": "steel",
-     "startSec": 72.414,
-     "endSec": 72.574
+     "startSec": 73.478,
+     "endSec": 73.638
     },
     {
      "text": "ones.",
-     "startSec": 72.574,
-     "endSec": 73.014
+     "startSec": 73.638,
+     "endSec": 74.078
     }
    ],
    "linking": [
@@ -1532,152 +1552,152 @@
   {
    "index": 9,
    "speaker": "female",
-   "startSec": 74.04,
-   "endSec": 81.969,
-   "text": "Great, I'll take two red ones. How much will that be in total? And can I pay with my card, or is it cash only?",
-   "translationJa": "じゃあ赤を 2 つください。合計でいくらになりますか。カードで払えますか、それとも現金のみですか。",
+   "startSec": 75.103,
+   "endSec": 83.048,
+   "text": "Great, I'll take three red ones. How much will that be in total? And can I pay with my card, or is it cash only?",
+   "translationJa": "じゃあ赤を 3 つください。合計でいくらになりますか。カードで払えますか、それとも現金のみですか。",
    "chunks": [
     {
-     "text": "Great, I'll take two red ones.",
-     "startSec": 74.04,
-     "endSec": 75.88
+     "text": "Great, I'll take three red ones.",
+     "startSec": 75.103,
+     "endSec": 76.963
     },
     {
      "text": "How much will that be in total?",
-     "startSec": 76.6,
-     "endSec": 77.84
+     "startSec": 77.683,
+     "endSec": 78.923
     },
     {
      "text": "And can I pay with my card, or is it cash only?",
-     "startSec": 77.84,
-     "endSec": 81.04
+     "startSec": 78.923,
+     "endSec": 82.123
     }
    ],
    "words": [
     {
      "text": "Great,",
-     "startSec": 74.04,
-     "endSec": 74.28
+     "startSec": 75.103,
+     "endSec": 75.343
     },
     {
      "text": "I'll",
-     "startSec": 74.68,
-     "endSec": 74.88
+     "startSec": 75.743,
+     "endSec": 75.943
     },
     {
      "text": "take",
-     "startSec": 74.88,
-     "endSec": 75.1
+     "startSec": 75.943,
+     "endSec": 76.163
     },
     {
-     "text": "two",
-     "startSec": 75.1,
-     "endSec": 75.42
+     "text": "three",
+     "startSec": 76.163,
+     "endSec": 76.483
     },
     {
      "text": "red",
-     "startSec": 75.42,
-     "endSec": 75.64
+     "startSec": 76.483,
+     "endSec": 76.703
     },
     {
      "text": "ones.",
-     "startSec": 75.64,
-     "endSec": 75.88
+     "startSec": 76.703,
+     "endSec": 76.963
     },
     {
      "text": "How",
-     "startSec": 76.6,
-     "endSec": 76.72
+     "startSec": 77.683,
+     "endSec": 77.783
     },
     {
      "text": "much",
-     "startSec": 76.72,
-     "endSec": 76.9
+     "startSec": 77.783,
+     "endSec": 77.983
     },
     {
      "text": "will",
-     "startSec": 76.9,
-     "endSec": 77.12
+     "startSec": 77.983,
+     "endSec": 78.183
     },
     {
      "text": "that",
-     "startSec": 77.12,
-     "endSec": 77.26
+     "startSec": 78.183,
+     "endSec": 78.343
     },
     {
      "text": "be",
-     "startSec": 77.26,
-     "endSec": 77.46
+     "startSec": 78.343,
+     "endSec": 78.523
     },
     {
      "text": "in",
-     "startSec": 77.46,
-     "endSec": 77.62
+     "startSec": 78.523,
+     "endSec": 78.683
     },
     {
      "text": "total?",
-     "startSec": 77.62,
-     "endSec": 77.84
+     "startSec": 78.683,
+     "endSec": 78.923
     },
     {
      "text": "And",
-     "startSec": 77.84,
-     "endSec": 78.62
+     "startSec": 78.923,
+     "endSec": 79.703
     },
     {
      "text": "can",
-     "startSec": 78.62,
-     "endSec": 78.78
+     "startSec": 79.703,
+     "endSec": 79.843
     },
     {
      "text": "I",
-     "startSec": 78.78,
-     "endSec": 78.9
+     "startSec": 79.843,
+     "endSec": 79.983
     },
     {
      "text": "pay",
-     "startSec": 78.9,
-     "endSec": 79.08
+     "startSec": 79.983,
+     "endSec": 80.143
     },
     {
      "text": "with",
-     "startSec": 79.08,
-     "endSec": 79.26
+     "startSec": 80.143,
+     "endSec": 80.323
     },
     {
      "text": "my",
-     "startSec": 79.26,
-     "endSec": 79.4
+     "startSec": 80.323,
+     "endSec": 80.483
     },
     {
      "text": "card,",
-     "startSec": 79.4,
-     "endSec": 79.72
+     "startSec": 80.483,
+     "endSec": 80.803
     },
     {
      "text": "or",
-     "startSec": 80.06,
-     "endSec": 80.2
+     "startSec": 81.143,
+     "endSec": 81.283
     },
     {
      "text": "is",
-     "startSec": 80.2,
-     "endSec": 80.38
+     "startSec": 81.283,
+     "endSec": 81.463
     },
     {
      "text": "it",
-     "startSec": 80.38,
-     "endSec": 80.48
+     "startSec": 81.463,
+     "endSec": 81.563
     },
     {
      "text": "cash",
-     "startSec": 80.48,
-     "endSec": 80.64
+     "startSec": 81.563,
+     "endSec": 81.703
     },
     {
      "text": "only?",
-     "startSec": 80.64,
-     "endSec": 81.04
+     "startSec": 81.703,
+     "endSec": 82.123
     }
    ],
    "linking": [
@@ -1691,179 +1711,224 @@
      "span": "cash only?",
      "type": "linking",
      "ipa": "/kæʃ‿ˈoʊnli/",
-     "noteJa": "cash の語尾の /ʃ/ が only の母音につながって、間に休止なく「キャショウリ」と聞こえます。"
+     "noteJa": "cash の語尾の /ʃ/ が only の母音につながって、間に休止なく「キャショウンリー」と聞こえます。"
     }
    ]
   },
   {
    "index": 10,
    "speaker": "male",
-   "startSec": 82.469,
-   "endSec": 91.072,
-   "text": "That would be eight dollars for all three copies, and the key rings are one dollar each. You can pay by card. Just tap right there on the counter.",
-   "translationJa": "合鍵 3 本で 8 ドル、キーリングは 1 つ 1 ドルです。カードでお払いいただけます。カウンターのそこにタップしてください。",
+   "startSec": 83.548,
+   "endSec": 94.645,
+   "text": "That would be eight dollars for all three copies, and the key rings are one dollar each. That makes eleven dollars in total. You can pay by card. Just tap your card on the reader right there.",
+   "translationJa": "合鍵 3 本で 8 ドル、キーリングは 1 つ 1 ドルです。合計で 11 ドルになります。カードでお払いいただけます。そちらのリーダーにカードをタップしてください。",
    "chunks": [
     {
      "text": "That would be eight dollars for all three copies,",
-     "startSec": 82.469,
-     "endSec": 84.609
+     "startSec": 83.548,
+     "endSec": 85.688
     },
     {
      "text": "and the key rings are one dollar each.",
-     "startSec": 84.609,
-     "endSec": 86.509
+     "startSec": 85.688,
+     "endSec": 87.608
     },
     {
-     "text": "You can pay by card. Just tap right there on the counter.",
-     "startSec": 87.449,
-     "endSec": 90.449
+     "text": "That makes eleven dollars in total.",
+     "startSec": 88.488,
+     "endSec": 90.088
+    },
+    {
+     "text": "You can pay by card. Just tap your card on the reader right there.",
+     "startSec": 90.088,
+     "endSec": 94.148
     }
    ],
    "words": [
     {
      "text": "That",
-     "startSec": 82.469,
-     "endSec": 82.609
+     "startSec": 83.548,
+     "endSec": 83.688
     },
     {
      "text": "would",
-     "startSec": 82.609,
-     "endSec": 82.769
+     "startSec": 83.688,
+     "endSec": 83.848
     },
     {
      "text": "be",
-     "startSec": 82.769,
-     "endSec": 82.909
+     "startSec": 83.848,
+     "endSec": 83.988
     },
     {
      "text": "eight",
-     "startSec": 82.909,
-     "endSec": 83.017
+     "startSec": 83.988,
+     "endSec": 84.096
     },
     {
      "text": "dollars",
-     "startSec": 83.017,
-     "endSec": 83.169
+     "startSec": 84.096,
+     "endSec": 84.248
     },
     {
      "text": "for",
-     "startSec": 83.169,
-     "endSec": 83.749
+     "startSec": 84.248,
+     "endSec": 84.828
     },
     {
      "text": "all",
-     "startSec": 83.749,
-     "endSec": 83.929
+     "startSec": 84.828,
+     "endSec": 85.008
     },
     {
      "text": "three",
-     "startSec": 83.929,
-     "endSec": 84.209
+     "startSec": 85.008,
+     "endSec": 85.268
     },
     {
      "text": "copies,",
-     "startSec": 84.209,
-     "endSec": 84.609
+     "startSec": 85.268,
+     "endSec": 85.688
     },
     {
      "text": "and",
-     "startSec": 84.609,
-     "endSec": 85.029
+     "startSec": 85.688,
+     "endSec": 86.128
     },
     {
      "text": "the",
-     "startSec": 85.029,
-     "endSec": 85.109
+     "startSec": 86.128,
+     "endSec": 86.188
     },
     {
      "text": "key",
-     "startSec": 85.109,
-     "endSec": 85.289
+     "startSec": 86.188,
+     "endSec": 86.368
     },
     {
      "text": "rings",
-     "startSec": 85.289,
-     "endSec": 85.529
+     "startSec": 86.368,
+     "endSec": 86.608
     },
     {
      "text": "are",
-     "startSec": 85.529,
-     "endSec": 85.769
+     "startSec": 86.608,
+     "endSec": 86.848
     },
     {
      "text": "one",
-     "startSec": 85.769,
-     "endSec": 85.862
+     "startSec": 86.848,
+     "endSec": 86.981
     },
     {
      "text": "dollar",
-     "startSec": 85.862,
-     "endSec": 86.049
+     "startSec": 86.981,
+     "endSec": 87.248
     },
     {
      "text": "each.",
-     "startSec": 86.049,
-     "endSec": 86.509
+     "startSec": 87.248,
+     "endSec": 87.608
+    },
+    {
+     "text": "That",
+     "startSec": 88.488,
+     "endSec": 88.668
+    },
+    {
+     "text": "makes",
+     "startSec": 88.668,
+     "endSec": 88.848
+    },
+    {
+     "text": "eleven",
+     "startSec": 88.848,
+     "endSec": 89.06
+    },
+    {
+     "text": "dollars",
+     "startSec": 89.06,
+     "endSec": 89.308
+    },
+    {
+     "text": "in",
+     "startSec": 89.308,
+     "endSec": 89.908
+    },
+    {
+     "text": "total.",
+     "startSec": 89.908,
+     "endSec": 90.088
     },
     {
      "text": "You",
-     "startSec": 87.449,
-     "endSec": 87.569
+     "startSec": 90.088,
+     "endSec": 90.848
     },
     {
      "text": "can",
-     "startSec": 87.569,
-     "endSec": 87.709
+     "startSec": 90.848,
+     "endSec": 90.988
     },
     {
      "text": "pay",
-     "startSec": 87.709,
-     "endSec": 87.889
+     "startSec": 90.988,
+     "endSec": 91.168
     },
     {
      "text": "by",
-     "startSec": 87.889,
-     "endSec": 88.049
+     "startSec": 91.168,
+     "endSec": 91.328
     },
     {
      "text": "card.",
-     "startSec": 88.049,
-     "endSec": 88.349
+     "startSec": 91.328,
+     "endSec": 91.628
     },
     {
      "text": "Just",
-     "startSec": 88.969,
-     "endSec": 89.089
+     "startSec": 92.248,
+     "endSec": 92.348
     },
     {
      "text": "tap",
-     "startSec": 89.089,
-     "endSec": 89.369
+     "startSec": 92.348,
+     "endSec": 92.628
     },
     {
-     "text": "right",
-     "startSec": 89.369,
-     "endSec": 89.629
+     "text": "your",
+     "startSec": 92.628,
+     "endSec": 92.808
     },
     {
-     "text": "there",
-     "startSec": 89.629,
-     "endSec": 89.889
+     "text": "card",
+     "startSec": 92.808,
+     "endSec": 93.088
     },
     {
      "text": "on",
-     "startSec": 89.889,
-     "endSec": 90.049
+     "startSec": 93.088,
+     "endSec": 93.248
     },
     {
      "text": "the",
-     "startSec": 90.049,
-     "endSec": 90.149
+     "startSec": 93.248,
+     "endSec": 93.368
     },
     {
-     "text": "counter.",
-     "startSec": 90.149,
-     "endSec": 90.449
+     "text": "reader",
+     "startSec": 93.368,
+     "endSec": 93.508
+    },
+    {
+     "text": "right",
+     "startSec": 93.508,
+     "endSec": 93.828
+    },
+    {
+     "text": "there.",
+     "startSec": 93.828,
+     "endSec": 94.148
     }
    ],
    "linking": [
@@ -1874,147 +1939,147 @@
      "noteJa": "would の語尾の /d/ が be の /b/ に引き寄せられて /b/ になり、「ウッド ビー」ではなく「ウッビー」と聞こえます。"
     },
     {
-     "span": "one dollar",
-     "type": "linking",
-     "ipa": "/wʌn‿ˈdɑlər/",
-     "noteJa": "one の語尾の /n/ が dollar の /d/ につながって、間に休止なく「ワンダラー」と聞こえます。"
+     "span": "That makes",
+     "type": "assimilation",
+     "ipa": "/ðæp‿meɪks/",
+     "noteJa": "That の語尾の /t/ が makes の /m/ に引き寄せられて /p/ になり、「ザット メイクス」ではなく「ザップメイクス」と聞こえます。"
     }
    ]
   },
   {
    "index": 11,
    "speaker": "female",
-   "startSec": 91.572,
-   "endSec": 98.472,
+   "startSec": 95.145,
+   "endSec": 102.045,
    "text": "Perfect. I'll take it all, and I'll come back if I need one more key. Thank you for the quick work this morning.",
    "translationJa": "それでは全部お願いします。もう一つ必要になったらまた来ます。今朝は素早い作業をありがとうございました。",
    "chunks": [
     {
      "text": "Perfect. I'll take it all, and I'll come back if I need one more key.",
-     "startSec": 91.572,
-     "endSec": 95.332
+     "startSec": 95.145,
+     "endSec": 98.905
     },
     {
      "text": "Thank you for the quick work this morning.",
-     "startSec": 96.212,
-     "endSec": 97.912
+     "startSec": 99.785,
+     "endSec": 101.485
     }
    ],
    "words": [
     {
      "text": "Perfect.",
-     "startSec": 91.572,
-     "endSec": 91.912
+     "startSec": 95.145,
+     "endSec": 95.485
     },
     {
      "text": "I'll",
-     "startSec": 92.292,
-     "endSec": 92.592
+     "startSec": 95.865,
+     "endSec": 96.165
     },
     {
      "text": "take",
-     "startSec": 92.592,
-     "endSec": 92.792
+     "startSec": 96.165,
+     "endSec": 96.365
     },
     {
      "text": "it",
-     "startSec": 92.792,
-     "endSec": 92.972
+     "startSec": 96.365,
+     "endSec": 96.545
     },
     {
      "text": "all,",
-     "startSec": 92.972,
-     "endSec": 93.172
+     "startSec": 96.545,
+     "endSec": 96.745
     },
     {
      "text": "and",
-     "startSec": 93.472,
-     "endSec": 93.632
+     "startSec": 97.045,
+     "endSec": 97.205
     },
     {
      "text": "I'll",
-     "startSec": 93.632,
-     "endSec": 93.772
+     "startSec": 97.205,
+     "endSec": 97.345
     },
     {
      "text": "come",
-     "startSec": 93.772,
-     "endSec": 93.972
+     "startSec": 97.345,
+     "endSec": 97.545
     },
     {
      "text": "back",
-     "startSec": 93.972,
-     "endSec": 94.172
+     "startSec": 97.545,
+     "endSec": 97.745
     },
     {
      "text": "if",
-     "startSec": 94.172,
-     "endSec": 94.372
+     "startSec": 97.745,
+     "endSec": 97.945
     },
     {
      "text": "I",
-     "startSec": 94.372,
-     "endSec": 94.492
+     "startSec": 97.945,
+     "endSec": 98.065
     },
     {
      "text": "need",
-     "startSec": 94.492,
-     "endSec": 94.632
+     "startSec": 98.065,
+     "endSec": 98.205
     },
     {
      "text": "one",
-     "startSec": 94.632,
-     "endSec": 94.872
+     "startSec": 98.205,
+     "endSec": 98.445
     },
     {
      "text": "more",
-     "startSec": 94.872,
-     "endSec": 95.072
+     "startSec": 98.445,
+     "endSec": 98.645
     },
     {
      "text": "key.",
-     "startSec": 95.072,
-     "endSec": 95.332
+     "startSec": 98.645,
+     "endSec": 98.905
     },
     {
      "text": "Thank",
-     "startSec": 96.212,
-     "endSec": 96.332
+     "startSec": 99.785,
+     "endSec": 99.905
     },
     {
      "text": "you",
-     "startSec": 96.332,
-     "endSec": 96.552
+     "startSec": 99.905,
+     "endSec": 100.125
     },
     {
      "text": "for",
-     "startSec": 96.552,
-     "endSec": 96.692
+     "startSec": 100.125,
+     "endSec": 100.265
     },
     {
      "text": "the",
-     "startSec": 96.692,
-     "endSec": 96.812
+     "startSec": 100.265,
+     "endSec": 100.385
     },
     {
      "text": "quick",
-     "startSec": 96.812,
-     "endSec": 96.992
+     "startSec": 100.385,
+     "endSec": 100.565
     },
     {
      "text": "work",
-     "startSec": 96.992,
-     "endSec": 97.312
+     "startSec": 100.565,
+     "endSec": 100.885
     },
     {
      "text": "this",
-     "startSec": 97.312,
-     "endSec": 97.532
+     "startSec": 100.885,
+     "endSec": 101.105
     },
     {
      "text": "morning.",
-     "startSec": 97.532,
-     "endSec": 97.912
+     "startSec": 101.105,
+     "endSec": 101.485
     }
    ],
    "linking": [
