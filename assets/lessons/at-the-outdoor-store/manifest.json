@@ -1,0 +1,127 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "at-the-outdoor-store",
+ "lines": {
+  "L01_male.wav": {
+   "index": 1,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Hi. I am going camping this weekend, and I need a few things. Can you help me find them?",
+   "chars": 88,
+   "durationSec": 5.35,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_female.wav": {
+   "index": 2,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Of course. Are you staying at a campsite, or are you hiking out to a spot?",
+   "chars": 74,
+   "durationSec": 5.031,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_male.wav": {
+   "index": 3,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "We are driving to a lake about two hours away. The site has a table and a fire ring, but no electricity.",
+   "chars": 104,
+   "durationSec": 6.726,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_female.wav": {
+   "index": 4,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Then you do not need a big battery. I would say this small lantern is enough. It is forty hours on one charge.",
+   "chars": 110,
+   "durationSec": 6.979,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_male.wav": {
+   "index": 5,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "That looks good. How do I turn it on? I see a hook on the top, so I can hang it up.",
+   "chars": 83,
+   "durationSec": 5.391,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_female.wav": {
+   "index": 6,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Just press the button on the side. You can see it from across the campsite at night, but it is not too bright to read by.",
+   "chars": 121,
+   "durationSec": 7.19,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_male.wav": {
+   "index": 7,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Great. I also need a sleeping bag. It goes down to about forty degrees at night, so I want something warm.",
+   "chars": 106,
+   "durationSec": 6.62,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_female.wav": {
+   "index": 8,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "This one is rated to thirty degrees. It is a little heavier, but you will be glad to have it at four in the morning.",
+   "chars": 116,
+   "durationSec": 6.757,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_male.wav": {
+   "index": 9,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "I agree. And my wife tends to get cold easily, so I will take two of them. How much are they together?",
+   "chars": 102,
+   "durationSec": 6.232,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_female.wav": {
+   "index": 10,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Each bag is sixty dollars, so two would be one hundred and twenty. The lantern is twenty-five, so you are at one hundred and forty-five.",
+   "chars": 136,
+   "durationSec": 8.916,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_male.wav": {
+   "index": 11,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Sounds fair. Do you take cash, or should I go out to the car for my card?",
+   "chars": 73,
+   "durationSec": 4.496,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L12_female.wav": {
+   "index": 12,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Either is fine. There is an outlet by the door if you want to test the lantern before you go.",
+   "chars": 93,
+   "durationSec": 5.389,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 1206,
+  "lessonRequests": 12,
+  "monthChars": 148697,
+  "monthRequests": 1853,
+  "monthlyStopChars": 900000
+ }
+}

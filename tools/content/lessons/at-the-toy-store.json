@@ -1,0 +1,260 @@
+{
+  "id": "at-the-toy-store",
+  "title": "At the Toy Store",
+  "titleJa": "おもちゃ屋で甥の誕生日プレゼントを選ぶ",
+  "type": "conversation",
+  "level": "beginner",
+  "category": "toy-store",
+  "speakerNames": {
+    "female": "Customer",
+    "male": "Clerk"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "male",
+      "text": "Good afternoon. Are you looking for anything in particular, or are you just looking around?",
+      "chunks": [
+        "Good afternoon.",
+        "Are you looking for anything in particular, or are you just looking around?"
+      ],
+      "translationJa": "こんにちは。何かお探しのものはありますか。それとも、ちょっと見ているだけですか。",
+      "linking": [
+        {
+          "span": "looking around?",
+          "type": "linking",
+          "ipa": "/ˈlʊkɪŋ‿əˈraʊnd/",
+          "noteJa": "looking の語尾の /ŋ/ が around の母音にそのままつながって、「ルッキング アラウンド」ではなく「ルッキングナラウンド」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "female",
+      "text": "Hi. I want to buy a birthday gift for my nephew. He is turning five on Saturday, and he kind of likes trains.",
+      "chunks": [
+        "Hi. I want to buy a birthday gift for my nephew.",
+        "He is turning five on Saturday, and he kind of likes trains."
+      ],
+      "translationJa": "こんにちは。甥の誕生日プレゼントを探しています。土曜日で 5 歳になるんですが、電車がちょっと好きなんです。",
+      "linking": [
+        {
+          "span": "want to",
+          "type": "reduction",
+          "ipa": "/ˈwɑnə/",
+          "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
+        },
+        {
+          "span": "kind of",
+          "type": "reduction",
+          "ipa": "/ˈkaɪndə/",
+          "noteJa": "kind of が /kaɪnd əv/ から /ˈkaɪndə/ に縮まり、「カインド オブ」ではなく「カインダ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "male",
+      "text": "Then you have to see this wooden train set. It is very popular with four and five year olds.",
+      "chunks": [
+        "Then you have to see this wooden train set.",
+        "It is very popular with four and five year olds."
+      ],
+      "translationJa": "それなら、この木製の電車セットをぜひご覧ください。4 歳と 5 歳の子にとても人気なんです。",
+      "linking": [
+        {
+          "span": "have to",
+          "type": "reduction",
+          "ipa": "/ˈhæftə/",
+          "noteJa": "have to が /hæv tu/ から /ˈhæftə/ に縮まり、「ハヴ トゥ」ではなく「ハフタ」のように聞こえます。"
+        },
+        {
+          "span": "It is",
+          "type": "linking",
+          "ipa": "/ɪt‿ɪz/",
+          "noteJa": "It の語尾の /t/ が is の母音につながって、「イット イズ」ではなく「イティズ」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "female",
+      "text": "Oh, that looks nice. Does it need batteries, or is it ready to go?",
+      "chunks": [
+        "Oh, that looks nice.",
+        "Does it need batteries, or is it ready to go?"
+      ],
+      "translationJa": "まあ、いいですね。電池は必要ですか。それとも、そのまま遊べますか。",
+      "linking": [
+        {
+          "span": "Does it",
+          "type": "linking",
+          "ipa": "/dʌz‿ɪt/",
+          "noteJa": "Does の語尾の /z/ が it の母音につながって、「ダズ イット」ではなく「ダジット」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "male",
+      "text": "No batteries needed. You just sort of snap the tracks together, and the trains roll by hand.",
+      "chunks": [
+        "No batteries needed.",
+        "You just sort of snap the tracks together, and the trains roll by hand."
+      ],
+      "translationJa": "電池は不要です。線路をパチッとはめ合わせるだけで、電車は手で転がして遊びます。",
+      "linking": [
+        {
+          "span": "sort of",
+          "type": "reduction",
+          "ipa": "/ˈsɔrɾə/",
+          "noteJa": "sort of が /sɔrt əv/ から /ˈsɔrɾə/ に縮まり、「ソート オブ」ではなく「ソーラ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "female",
+      "text": "Perfect. How much is it, and do you wrap gifts? I have to go straight to the party after this.",
+      "chunks": [
+        "Perfect. How much is it, and do you wrap gifts?",
+        "I have to go straight to the party after this."
+      ],
+      "translationJa": "素敵です。おいくらですか。それと、プレゼントのラッピングはしてもらえますか。このあと直接パーティーに行かないといけないんです。",
+      "linking": [
+        {
+          "span": "have to",
+          "type": "reduction",
+          "ipa": "/ˈhæftə/",
+          "noteJa": "have to が /hæv tu/ から /ˈhæftə/ に縮まり、「ハヴ トゥ」ではなく「ハフタ」のように聞こえます。"
+        },
+        {
+          "span": "go straight",
+          "type": "linking",
+          "ipa": "/ɡoʊ‿streɪt/",
+          "noteJa": "go の母音が straight の /s/ にそのままつながって、「ゴー ストレイト」ではなく「ゴウストレイト」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "male",
+      "text": "It is eighteen dollars, and gift wrapping is free. We can do it while you wait, if you like.",
+      "chunks": [
+        "It is eighteen dollars, and gift wrapping is free.",
+        "We can do it while you wait, if you like."
+      ],
+      "translationJa": "18 ドルで、ラッピングは無料です。よろしければ、お待ちの間にお包みしますよ。",
+      "linking": [
+        {
+          "span": "It is",
+          "type": "linking",
+          "ipa": "/ɪt‿ɪz/",
+          "noteJa": "It の語尾の /t/ が is の母音につながって、「イット イズ」ではなく「イティズ」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "female",
+      "text": "Yes, please. I am going to get this puzzle too. It has twenty-four big pieces, so it is good for small hands.",
+      "chunks": [
+        "Yes, please. I am going to get this puzzle too.",
+        "It has twenty-four big pieces, so it is good for small hands."
+      ],
+      "translationJa": "お願いします。それと、このパズルも買います。大きいピースが 24 個入っていて、小さな手でも遊びやすいんです。",
+      "linking": [
+        {
+          "span": "going to",
+          "type": "reduction",
+          "ipa": "/ˈɡənə/",
+          "noteJa": "going to が /ˈɡoʊɪŋ tu/ から /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+        },
+        {
+          "span": "puzzle too.",
+          "type": "linking",
+          "ipa": "/ˈpʌzəl‿tu/",
+          "noteJa": "puzzle の語尾の /l/ が too の母音につながって、「パズル トゥー」ではなく「パズルトゥー」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "male",
+      "text": "Good choice. A lot of kids start with that one. The puzzle is nine dollars, so the total comes to twenty-seven dollars.",
+      "chunks": [
+        "Good choice. A lot of kids start with that one.",
+        "The puzzle is nine dollars, so the total comes to twenty-seven dollars."
+      ],
+      "translationJa": "いい選択です。多くの子があのパズルから始めています。パズルは 9 ドルなので、合計は 27 ドルになります。",
+      "linking": [
+        {
+          "span": "A lot of",
+          "type": "reduction",
+          "ipa": "/ə‿ˈlɑɾə/",
+          "noteJa": "a lot of が /ə lɑt əv/ から /ə ˈlɑɾə/ に縮まり、「ア ロット オブ」ではなく「ア ララ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "female",
+      "text": "Great. Can I pay by card? I did not bring enough cash today.",
+      "chunks": [
+        "Great. Can I pay by card?",
+        "I did not bring enough cash today."
+      ],
+      "translationJa": "わかりました。カードで払えますか。今日は現金を十分持ってこなかったんです。",
+      "linking": [
+        {
+          "span": "Can I",
+          "type": "linking",
+          "ipa": "/kən‿aɪ/",
+          "noteJa": "Can の語尾の /n/ が I の母音につながって、「キャン アイ」ではなく「ケナイ」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "male",
+      "text": "Of course. Just tap right here. I will have the gift wrapped in two minutes.",
+      "chunks": [
+        "Of course. Just tap right here.",
+        "I will have the gift wrapped in two minutes."
+      ],
+      "translationJa": "もちろんです。ここにカードをタップしてください。2 分でラッピングしてお渡ししますね。",
+      "linking": [
+        {
+          "span": "Just tap",
+          "type": "elision",
+          "ipa": "/dʒʌs‿tæp/",
+          "noteJa": "Just の語尾の /t/ が次の tap の /t/ の前で抜けて、「ジャスト タップ」ではなく「ジャスタップ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "speaker": "female",
+      "text": "Thank you so much. He is going to love the train set. I will come back for his sister's birthday.",
+      "chunks": [
+        "Thank you so much. He is going to love the train set.",
+        "I will come back for his sister's birthday."
+      ],
+      "translationJa": "本当にありがとうございます。きっと電車セットを気に入ると思います。妹の誕生日にもまた来ます。",
+      "linking": [
+        {
+          "span": "He is",
+          "type": "linking",
+          "ipa": "/hi‿ɪz/",
+          "noteJa": "He の母音が is の母音につながって、「ヒー イズ」ではなく「ヒイズ」のように一息で聞こえます。"
+        },
+        {
+          "span": "going to",
+          "type": "reduction",
+          "ipa": "/ˈɡənə/",
+          "noteJa": "going to が /ˈɡoʊɪŋ tu/ から /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+        }
+      ]
+    }
+  ]
+}

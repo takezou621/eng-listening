@@ -1,0 +1,2035 @@
+{
+ "id": "my-first-hot-air-balloon-ride",
+ "title": "My First Hot Air Balloon Ride",
+ "titleJa": "初めて熱気球に乗った",
+ "type": "monologue",
+ "level": "intermediate",
+ "category": "hot-air-balloon",
+ "audio": "audio.m4a",
+ "durationSec": 102.461,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-31T05:44:29Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 7.37,
+   "text": "Last month I crossed something off my bucket list: I took my first hot air balloon ride over the valley where I grew up.",
+   "translationJa": "先月、人生でやりたいことリストの一つを達成した。私が育った谷の上空を、初めて熱気球で飛んだのだ。",
+   "chunks": [
+    {
+     "text": "Last month I crossed something off my bucket list:",
+     "startSec": 0.0,
+     "endSec": 2.42
+    },
+    {
+     "text": "I took my first hot air balloon ride over the valley where I grew up.",
+     "startSec": 2.96,
+     "endSec": 6.56
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.18
+    },
+    {
+     "text": "month",
+     "startSec": 0.18,
+     "endSec": 0.52
+    },
+    {
+     "text": "I",
+     "startSec": 0.52,
+     "endSec": 0.74
+    },
+    {
+     "text": "crossed",
+     "startSec": 0.74,
+     "endSec": 1.02
+    },
+    {
+     "text": "something",
+     "startSec": 1.02,
+     "endSec": 1.46
+    },
+    {
+     "text": "off",
+     "startSec": 1.46,
+     "endSec": 1.68
+    },
+    {
+     "text": "my",
+     "startSec": 1.68,
+     "endSec": 1.86
+    },
+    {
+     "text": "bucket",
+     "startSec": 1.86,
+     "endSec": 2.1
+    },
+    {
+     "text": "list:",
+     "startSec": 2.1,
+     "endSec": 2.42
+    },
+    {
+     "text": "I",
+     "startSec": 2.96,
+     "endSec": 3.08
+    },
+    {
+     "text": "took",
+     "startSec": 3.08,
+     "endSec": 3.24
+    },
+    {
+     "text": "my",
+     "startSec": 3.24,
+     "endSec": 3.46
+    },
+    {
+     "text": "first",
+     "startSec": 3.46,
+     "endSec": 3.78
+    },
+    {
+     "text": "hot",
+     "startSec": 3.78,
+     "endSec": 4.08
+    },
+    {
+     "text": "air",
+     "startSec": 4.08,
+     "endSec": 4.28
+    },
+    {
+     "text": "balloon",
+     "startSec": 4.28,
+     "endSec": 4.48
+    },
+    {
+     "text": "ride",
+     "startSec": 4.48,
+     "endSec": 4.9
+    },
+    {
+     "text": "over",
+     "startSec": 4.9,
+     "endSec": 5.16
+    },
+    {
+     "text": "the",
+     "startSec": 5.16,
+     "endSec": 5.3
+    },
+    {
+     "text": "valley",
+     "startSec": 5.3,
+     "endSec": 5.56
+    },
+    {
+     "text": "where",
+     "startSec": 5.56,
+     "endSec": 5.94
+    },
+    {
+     "text": "I",
+     "startSec": 5.94,
+     "endSec": 6.1
+    },
+    {
+     "text": "grew",
+     "startSec": 6.1,
+     "endSec": 6.26
+    },
+    {
+     "text": "up.",
+     "startSec": 6.26,
+     "endSec": 6.56
+    }
+   ],
+   "linking": [
+    {
+     "span": "crossed something",
+     "type": "elision",
+     "ipa": "/krɔs‿ˈsʌmθɪŋ/",
+     "noteJa": "crossed の語尾の /t/ が次の something の /s/ の前で抜けて、「クロスド サムシング」ではなく「クロッサムシング」のように聞こえます。"
+    },
+    {
+     "span": "grew up.",
+     "type": "intrusion",
+     "ipa": "/ɡru‿w‿ʌp/",
+     "noteJa": "grew の母音 /u/ の後ろに /w/ が挟まって up につながり、「グルー アップ」ではなく「グルーワップ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 7.87,
+   "endSec": 18.751,
+   "text": "My brother gave it to me as a gift for my fortieth birthday, so I did not have to pay a thing. We got to the field before sunrise, and the crew was already unloading the basket.",
+   "translationJa": "40 歳の誕生日に兄がプレゼントしてくれたので、一円も払わずに済んだ。日の出前に集合場所に着くと、クルーはすでにゴンドラを降ろしていた。",
+   "chunks": [
+    {
+     "text": "My brother gave it to me as a gift for my fortieth birthday, so I did not have to pay a thing.",
+     "startSec": 7.87,
+     "endSec": 12.83
+    },
+    {
+     "text": "We got to the field before sunrise, and the crew was already unloading the basket.",
+     "startSec": 13.33,
+     "endSec": 17.75
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 7.87,
+     "endSec": 7.99
+    },
+    {
+     "text": "brother",
+     "startSec": 7.99,
+     "endSec": 8.33
+    },
+    {
+     "text": "gave",
+     "startSec": 8.33,
+     "endSec": 8.61
+    },
+    {
+     "text": "it",
+     "startSec": 8.61,
+     "endSec": 8.81
+    },
+    {
+     "text": "to",
+     "startSec": 8.81,
+     "endSec": 8.93
+    },
+    {
+     "text": "me",
+     "startSec": 8.93,
+     "endSec": 9.05
+    },
+    {
+     "text": "as",
+     "startSec": 9.05,
+     "endSec": 9.23
+    },
+    {
+     "text": "a",
+     "startSec": 9.23,
+     "endSec": 9.33
+    },
+    {
+     "text": "gift",
+     "startSec": 9.33,
+     "endSec": 9.51
+    },
+    {
+     "text": "for",
+     "startSec": 9.51,
+     "endSec": 9.77
+    },
+    {
+     "text": "my",
+     "startSec": 9.77,
+     "endSec": 9.93
+    },
+    {
+     "text": "fortieth",
+     "startSec": 9.93,
+     "endSec": 10.45
+    },
+    {
+     "text": "birthday,",
+     "startSec": 10.45,
+     "endSec": 10.85
+    },
+    {
+     "text": "so",
+     "startSec": 11.23,
+     "endSec": 11.37
+    },
+    {
+     "text": "I",
+     "startSec": 11.37,
+     "endSec": 11.51
+    },
+    {
+     "text": "did",
+     "startSec": 11.51,
+     "endSec": 11.65
+    },
+    {
+     "text": "not",
+     "startSec": 11.65,
+     "endSec": 11.85
+    },
+    {
+     "text": "have",
+     "startSec": 11.85,
+     "endSec": 12.09
+    },
+    {
+     "text": "to",
+     "startSec": 12.09,
+     "endSec": 12.23
+    },
+    {
+     "text": "pay",
+     "startSec": 12.23,
+     "endSec": 12.43
+    },
+    {
+     "text": "a",
+     "startSec": 12.43,
+     "endSec": 12.53
+    },
+    {
+     "text": "thing.",
+     "startSec": 12.53,
+     "endSec": 12.83
+    },
+    {
+     "text": "We",
+     "startSec": 13.33,
+     "endSec": 13.69
+    },
+    {
+     "text": "got",
+     "startSec": 13.69,
+     "endSec": 13.91
+    },
+    {
+     "text": "to",
+     "startSec": 13.91,
+     "endSec": 14.07
+    },
+    {
+     "text": "the",
+     "startSec": 14.07,
+     "endSec": 14.17
+    },
+    {
+     "text": "field",
+     "startSec": 14.17,
+     "endSec": 14.47
+    },
+    {
+     "text": "before",
+     "startSec": 14.47,
+     "endSec": 14.81
+    },
+    {
+     "text": "sunrise,",
+     "startSec": 14.81,
+     "endSec": 15.17
+    },
+    {
+     "text": "and",
+     "startSec": 15.75,
+     "endSec": 15.87
+    },
+    {
+     "text": "the",
+     "startSec": 15.87,
+     "endSec": 15.97
+    },
+    {
+     "text": "crew",
+     "startSec": 15.97,
+     "endSec": 16.17
+    },
+    {
+     "text": "was",
+     "startSec": 16.17,
+     "endSec": 16.43
+    },
+    {
+     "text": "already",
+     "startSec": 16.43,
+     "endSec": 16.79
+    },
+    {
+     "text": "unloading",
+     "startSec": 16.79,
+     "endSec": 17.23
+    },
+    {
+     "text": "the",
+     "startSec": 17.23,
+     "endSec": 17.49
+    },
+    {
+     "text": "basket.",
+     "startSec": 17.49,
+     "endSec": 17.75
+    }
+   ],
+   "linking": [
+    {
+     "span": "gave it",
+     "type": "linking",
+     "ipa": "/ɡeɪv‿ɪt/",
+     "noteJa": "gave の語尾の /v/ が it の母音につながって、「ゲイヴ イット」ではなく「ゲイヴィット」のように一息で聞こえます。"
+    },
+    {
+     "span": "so I",
+     "type": "intrusion",
+     "ipa": "/soʊ‿w‿aɪ/",
+     "noteJa": "so の母音 /oʊ/ の後ろに /w/ が挟まって I につながり、「ソー アイ」ではなく「ソウワイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 19.251,
+   "endSec": 27.507,
+   "text": "The pilot walked us through the safety steps while the fans filled the envelope. Seeing it grow so quickly was the most surprising part.",
+   "translationJa": "送風機が気球の袋を膨らませている間、パイロットが安全手順を説明してくれた。袋があっという間に膨らむのが一番の驚きだった。",
+   "chunks": [
+    {
+     "text": "The pilot walked us through the safety steps while the fans filled the envelope.",
+     "startSec": 19.251,
+     "endSec": 22.851
+    },
+    {
+     "text": "Seeing it grow so quickly was the most surprising part.",
+     "startSec": 23.791,
+     "endSec": 26.991
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 19.251,
+     "endSec": 19.331
+    },
+    {
+     "text": "pilot",
+     "startSec": 19.331,
+     "endSec": 19.631
+    },
+    {
+     "text": "walked",
+     "startSec": 19.631,
+     "endSec": 19.971
+    },
+    {
+     "text": "us",
+     "startSec": 19.971,
+     "endSec": 20.231
+    },
+    {
+     "text": "through",
+     "startSec": 20.231,
+     "endSec": 20.411
+    },
+    {
+     "text": "the",
+     "startSec": 20.411,
+     "endSec": 20.551
+    },
+    {
+     "text": "safety",
+     "startSec": 20.551,
+     "endSec": 20.771
+    },
+    {
+     "text": "steps",
+     "startSec": 20.771,
+     "endSec": 21.251
+    },
+    {
+     "text": "while",
+     "startSec": 21.251,
+     "endSec": 21.571
+    },
+    {
+     "text": "the",
+     "startSec": 21.571,
+     "endSec": 21.711
+    },
+    {
+     "text": "fans",
+     "startSec": 21.711,
+     "endSec": 22.071
+    },
+    {
+     "text": "filled",
+     "startSec": 22.071,
+     "endSec": 22.391
+    },
+    {
+     "text": "the",
+     "startSec": 22.391,
+     "endSec": 22.571
+    },
+    {
+     "text": "envelope.",
+     "startSec": 22.571,
+     "endSec": 22.851
+    },
+    {
+     "text": "Seeing",
+     "startSec": 23.791,
+     "endSec": 24.031
+    },
+    {
+     "text": "it",
+     "startSec": 24.031,
+     "endSec": 24.271
+    },
+    {
+     "text": "grow",
+     "startSec": 24.271,
+     "endSec": 24.471
+    },
+    {
+     "text": "so",
+     "startSec": 24.471,
+     "endSec": 24.811
+    },
+    {
+     "text": "quickly",
+     "startSec": 24.811,
+     "endSec": 25.211
+    },
+    {
+     "text": "was",
+     "startSec": 25.211,
+     "endSec": 25.611
+    },
+    {
+     "text": "the",
+     "startSec": 25.611,
+     "endSec": 25.771
+    },
+    {
+     "text": "most",
+     "startSec": 25.771,
+     "endSec": 25.951
+    },
+    {
+     "text": "surprising",
+     "startSec": 25.951,
+     "endSec": 26.251
+    },
+    {
+     "text": "part.",
+     "startSec": 26.251,
+     "endSec": 26.991
+    }
+   ],
+   "linking": [
+    {
+     "span": "Seeing it",
+     "type": "intrusion",
+     "ipa": "/ˈsiːɪŋ‿j‿ɪt/",
+     "noteJa": "Seeing の語尾の /ɪ/ の後ろに /j/ が挟まって it につながり、「シーイング イット」ではなく「シーインギット」のように一息で聞こえます。"
+    },
+    {
+     "span": "grow so",
+     "type": "linking",
+     "ipa": "/ɡroʊ‿soʊ/",
+     "noteJa": "grow の母音が so の /s/ にそのままつながって、「グロー ソー」ではなく「グロウソー」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 28.007,
+   "endSec": 35.889,
+   "text": "I had expected a rough pull, but the rise was so gentle that I only knew we were airborne when the houses below us began to shrink.",
+   "translationJa": "ぐいと引っ張られると思っていたが、上昇はとてもゆっくりで、下の家が小さくなり始めたときに初めて浮かんだとわかった。",
+   "chunks": [
+    {
+     "text": "I had expected a rough pull, but the rise was so gentle",
+     "startSec": 28.007,
+     "endSec": 31.207
+    },
+    {
+     "text": "that I only knew we were airborne when the houses below us began to shrink.",
+     "startSec": 31.207,
+     "endSec": 34.987
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 28.007,
+     "endSec": 28.087
+    },
+    {
+     "text": "had",
+     "startSec": 28.087,
+     "endSec": 28.267
+    },
+    {
+     "text": "expected",
+     "startSec": 28.267,
+     "endSec": 28.687
+    },
+    {
+     "text": "a",
+     "startSec": 28.687,
+     "endSec": 28.967
+    },
+    {
+     "text": "rough",
+     "startSec": 28.967,
+     "endSec": 29.187
+    },
+    {
+     "text": "pull,",
+     "startSec": 29.187,
+     "endSec": 29.527
+    },
+    {
+     "text": "but",
+     "startSec": 29.887,
+     "endSec": 29.987
+    },
+    {
+     "text": "the",
+     "startSec": 29.987,
+     "endSec": 30.087
+    },
+    {
+     "text": "rise",
+     "startSec": 30.087,
+     "endSec": 30.347
+    },
+    {
+     "text": "was",
+     "startSec": 30.347,
+     "endSec": 30.627
+    },
+    {
+     "text": "so",
+     "startSec": 30.627,
+     "endSec": 30.867
+    },
+    {
+     "text": "gentle",
+     "startSec": 30.867,
+     "endSec": 31.207
+    },
+    {
+     "text": "that",
+     "startSec": 31.207,
+     "endSec": 31.507
+    },
+    {
+     "text": "I",
+     "startSec": 31.507,
+     "endSec": 31.627
+    },
+    {
+     "text": "only",
+     "startSec": 31.627,
+     "endSec": 31.787
+    },
+    {
+     "text": "knew",
+     "startSec": 31.787,
+     "endSec": 32.087
+    },
+    {
+     "text": "we",
+     "startSec": 32.087,
+     "endSec": 32.247
+    },
+    {
+     "text": "were",
+     "startSec": 32.247,
+     "endSec": 32.407
+    },
+    {
+     "text": "airborne",
+     "startSec": 32.407,
+     "endSec": 32.627
+    },
+    {
+     "text": "when",
+     "startSec": 32.627,
+     "endSec": 33.087
+    },
+    {
+     "text": "the",
+     "startSec": 33.087,
+     "endSec": 33.227
+    },
+    {
+     "text": "houses",
+     "startSec": 33.227,
+     "endSec": 33.467
+    },
+    {
+     "text": "below",
+     "startSec": 33.467,
+     "endSec": 33.907
+    },
+    {
+     "text": "us",
+     "startSec": 33.907,
+     "endSec": 34.187
+    },
+    {
+     "text": "began",
+     "startSec": 34.187,
+     "endSec": 34.447
+    },
+    {
+     "text": "to",
+     "startSec": 34.447,
+     "endSec": 34.687
+    },
+    {
+     "text": "shrink.",
+     "startSec": 34.687,
+     "endSec": 34.987
+    }
+   ],
+   "linking": [
+    {
+     "span": "knew we",
+     "type": "intrusion",
+     "ipa": "/nu‿w‿wiː/",
+     "noteJa": "knew の母音 /u/ の後ろに /w/ が挟まって we につながり、「ニュー ウィー」ではなく「ニューウィー」のように聞こえます。"
+    },
+    {
+     "span": "below us",
+     "type": "intrusion",
+     "ipa": "/bɪˈloʊ‿w‿əs/",
+     "noteJa": "below の母音 /oʊ/ の後ろに /w/ が挟まって us につながり、「ビロー アス」ではなく「ビロウワス」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 36.389,
+   "endSec": 45.458,
+   "text": "We went up to about three thousand feet and drifted east with the wind. The pilot pointed out my old school and the farm where I picked apples as a kid.",
+   "translationJa": "高度は約 3,000 フィート (約 900 m) まで上がり、風に乗って東へ流された。パイロットが私の母校や、子どもの頃リンゴを摘んだ農園を指して教えてくれた。",
+   "chunks": [
+    {
+     "text": "We went up to about three thousand feet and drifted east with the wind.",
+     "startSec": 36.389,
+     "endSec": 39.669
+    },
+    {
+     "text": "The pilot pointed out my old school and the farm where I picked apples as a kid.",
+     "startSec": 40.509,
+     "endSec": 44.609
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 36.389,
+     "endSec": 36.489
+    },
+    {
+     "text": "went",
+     "startSec": 36.489,
+     "endSec": 36.689
+    },
+    {
+     "text": "up",
+     "startSec": 36.689,
+     "endSec": 36.869
+    },
+    {
+     "text": "to",
+     "startSec": 36.869,
+     "endSec": 37.029
+    },
+    {
+     "text": "about",
+     "startSec": 37.029,
+     "endSec": 37.249
+    },
+    {
+     "text": "three",
+     "startSec": 37.249,
+     "endSec": 37.541
+    },
+    {
+     "text": "thousand",
+     "startSec": 37.541,
+     "endSec": 38.009
+    },
+    {
+     "text": "feet",
+     "startSec": 38.009,
+     "endSec": 38.289
+    },
+    {
+     "text": "and",
+     "startSec": 38.289,
+     "endSec": 38.489
+    },
+    {
+     "text": "drifted",
+     "startSec": 38.489,
+     "endSec": 38.709
+    },
+    {
+     "text": "east",
+     "startSec": 38.709,
+     "endSec": 39.109
+    },
+    {
+     "text": "with",
+     "startSec": 39.109,
+     "endSec": 39.349
+    },
+    {
+     "text": "the",
+     "startSec": 39.349,
+     "endSec": 39.469
+    },
+    {
+     "text": "wind.",
+     "startSec": 39.469,
+     "endSec": 39.669
+    },
+    {
+     "text": "The",
+     "startSec": 40.509,
+     "endSec": 40.609
+    },
+    {
+     "text": "pilot",
+     "startSec": 40.609,
+     "endSec": 40.909
+    },
+    {
+     "text": "pointed",
+     "startSec": 40.909,
+     "endSec": 41.289
+    },
+    {
+     "text": "out",
+     "startSec": 41.289,
+     "endSec": 41.609
+    },
+    {
+     "text": "my",
+     "startSec": 41.609,
+     "endSec": 41.809
+    },
+    {
+     "text": "old",
+     "startSec": 41.809,
+     "endSec": 42.029
+    },
+    {
+     "text": "school",
+     "startSec": 42.029,
+     "endSec": 42.269
+    },
+    {
+     "text": "and",
+     "startSec": 42.269,
+     "endSec": 42.589
+    },
+    {
+     "text": "the",
+     "startSec": 42.589,
+     "endSec": 42.709
+    },
+    {
+     "text": "farm",
+     "startSec": 42.709,
+     "endSec": 42.989
+    },
+    {
+     "text": "where",
+     "startSec": 42.989,
+     "endSec": 43.329
+    },
+    {
+     "text": "I",
+     "startSec": 43.329,
+     "endSec": 43.449
+    },
+    {
+     "text": "picked",
+     "startSec": 43.449,
+     "endSec": 43.649
+    },
+    {
+     "text": "apples",
+     "startSec": 43.649,
+     "endSec": 43.969
+    },
+    {
+     "text": "as",
+     "startSec": 43.969,
+     "endSec": 44.289
+    },
+    {
+     "text": "a",
+     "startSec": 44.289,
+     "endSec": 44.389
+    },
+    {
+     "text": "kid.",
+     "startSec": 44.389,
+     "endSec": 44.609
+    }
+   ],
+   "linking": [
+    {
+     "span": "pointed out",
+     "type": "flapping",
+     "ipa": "/ˈpɔɪnɾɪɾ‿aʊt/",
+     "noteJa": "pointed の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、語尾の /d/ も次の out の母音に挟まれて弾音になるため、「ポインテッド アウト」ではなく「ポインリラウト」のように聞こえます。"
+    },
+    {
+     "span": "east with",
+     "type": "elision",
+     "ipa": "/ist‿wɪθ/",
+     "noteJa": "east の語尾の /t/ が次の with の /w/ の前で抜けて、「イースト ウィズ」ではなく「イースウィズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 45.958,
+   "endSec": 54.125,
+   "text": "It was so quiet up there. You could hear dogs barking and kids yelling hello from their yards, and they sounded closer than they looked.",
+   "translationJa": "上空はとても静かだった。犬の鳴き声や、庭から子供たちが「こんにちは」と叫ぶ声が聞こえ、見た目よりずっと近くに感じられた。",
+   "chunks": [
+    {
+     "text": "It was so quiet up there.",
+     "startSec": 45.958,
+     "endSec": 47.358
+    },
+    {
+     "text": "You could hear dogs barking and kids yelling hello from their yards, and they sounded closer than they looked.",
+     "startSec": 47.738,
+     "endSec": 53.258
+    }
+   ],
+   "words": [
+    {
+     "text": "It",
+     "startSec": 45.958,
+     "endSec": 46.038
+    },
+    {
+     "text": "was",
+     "startSec": 46.038,
+     "endSec": 46.198
+    },
+    {
+     "text": "so",
+     "startSec": 46.198,
+     "endSec": 46.478
+    },
+    {
+     "text": "quiet",
+     "startSec": 46.478,
+     "endSec": 46.838
+    },
+    {
+     "text": "up",
+     "startSec": 46.838,
+     "endSec": 47.118
+    },
+    {
+     "text": "there.",
+     "startSec": 47.118,
+     "endSec": 47.358
+    },
+    {
+     "text": "You",
+     "startSec": 47.738,
+     "endSec": 47.958
+    },
+    {
+     "text": "could",
+     "startSec": 47.958,
+     "endSec": 48.118
+    },
+    {
+     "text": "hear",
+     "startSec": 48.118,
+     "endSec": 48.318
+    },
+    {
+     "text": "dogs",
+     "startSec": 48.318,
+     "endSec": 48.598
+    },
+    {
+     "text": "barking",
+     "startSec": 48.598,
+     "endSec": 49.098
+    },
+    {
+     "text": "and",
+     "startSec": 49.098,
+     "endSec": 49.398
+    },
+    {
+     "text": "kids",
+     "startSec": 49.398,
+     "endSec": 49.618
+    },
+    {
+     "text": "yelling",
+     "startSec": 49.618,
+     "endSec": 49.958
+    },
+    {
+     "text": "hello",
+     "startSec": 49.958,
+     "endSec": 50.278
+    },
+    {
+     "text": "from",
+     "startSec": 50.278,
+     "endSec": 50.598
+    },
+    {
+     "text": "their",
+     "startSec": 50.598,
+     "endSec": 50.798
+    },
+    {
+     "text": "yards,",
+     "startSec": 50.798,
+     "endSec": 51.158
+    },
+    {
+     "text": "and",
+     "startSec": 51.638,
+     "endSec": 51.758
+    },
+    {
+     "text": "they",
+     "startSec": 51.758,
+     "endSec": 51.898
+    },
+    {
+     "text": "sounded",
+     "startSec": 51.898,
+     "endSec": 52.158
+    },
+    {
+     "text": "closer",
+     "startSec": 52.158,
+     "endSec": 52.538
+    },
+    {
+     "text": "than",
+     "startSec": 52.538,
+     "endSec": 52.898
+    },
+    {
+     "text": "they",
+     "startSec": 52.898,
+     "endSec": 53.018
+    },
+    {
+     "text": "looked.",
+     "startSec": 53.018,
+     "endSec": 53.258
+    }
+   ],
+   "linking": [
+    {
+     "span": "barking and",
+     "type": "linking",
+     "ipa": "/ˈbɑrkɪŋ‿ən/",
+     "noteJa": "barking の語尾の /ŋ/ が弱った and (/ən/) につながって、「バーキング アンド」ではなく「バーキンガン」のように一息で聞こえます。"
+    },
+    {
+     "span": "hello from",
+     "type": "linking",
+     "ipa": "/həˈloʊ‿frʌm/",
+     "noteJa": "hello の母音 /oʊ/ が from の /f/ にそのままつながって、「ハロー フロム」ではなく「ハロウフロム」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 54.625,
+   "endSec": 63.95,
+   "text": "After about forty five minutes, the pilot found a field and brought us down. The landing was a little bumpy, and the basket tipped onto its side.",
+   "translationJa": "45 分ほど飛んで、パイロットが畑を見つけて降りてくれた。着地は少し揺れて、ゴンドラは横に倒れた。",
+   "chunks": [
+    {
+     "text": "After about forty five minutes, the pilot found a field and brought us down.",
+     "startSec": 54.625,
+     "endSec": 58.645
+    },
+    {
+     "text": "The landing was a little bumpy, and the basket tipped onto its side.",
+     "startSec": 59.485,
+     "endSec": 63.125
+    }
+   ],
+   "words": [
+    {
+     "text": "After",
+     "startSec": 54.625,
+     "endSec": 54.865
+    },
+    {
+     "text": "about",
+     "startSec": 54.865,
+     "endSec": 55.185
+    },
+    {
+     "text": "forty",
+     "startSec": 55.185,
+     "endSec": 55.407
+    },
+    {
+     "text": "five",
+     "startSec": 55.407,
+     "endSec": 55.585
+    },
+    {
+     "text": "minutes,",
+     "startSec": 55.585,
+     "endSec": 56.185
+    },
+    {
+     "text": "the",
+     "startSec": 56.185,
+     "endSec": 56.605
+    },
+    {
+     "text": "pilot",
+     "startSec": 56.605,
+     "endSec": 56.885
+    },
+    {
+     "text": "found",
+     "startSec": 56.885,
+     "endSec": 57.225
+    },
+    {
+     "text": "a",
+     "startSec": 57.225,
+     "endSec": 57.385
+    },
+    {
+     "text": "field",
+     "startSec": 57.385,
+     "endSec": 57.705
+    },
+    {
+     "text": "and",
+     "startSec": 57.705,
+     "endSec": 57.925
+    },
+    {
+     "text": "brought",
+     "startSec": 57.925,
+     "endSec": 58.145
+    },
+    {
+     "text": "us",
+     "startSec": 58.145,
+     "endSec": 58.345
+    },
+    {
+     "text": "down.",
+     "startSec": 58.345,
+     "endSec": 58.645
+    },
+    {
+     "text": "The",
+     "startSec": 59.485,
+     "endSec": 59.585
+    },
+    {
+     "text": "landing",
+     "startSec": 59.585,
+     "endSec": 59.865
+    },
+    {
+     "text": "was",
+     "startSec": 59.865,
+     "endSec": 60.205
+    },
+    {
+     "text": "a",
+     "startSec": 60.205,
+     "endSec": 60.365
+    },
+    {
+     "text": "little",
+     "startSec": 60.365,
+     "endSec": 60.565
+    },
+    {
+     "text": "bumpy,",
+     "startSec": 60.565,
+     "endSec": 61.205
+    },
+    {
+     "text": "and",
+     "startSec": 61.205,
+     "endSec": 61.485
+    },
+    {
+     "text": "the",
+     "startSec": 61.485,
+     "endSec": 61.605
+    },
+    {
+     "text": "basket",
+     "startSec": 61.605,
+     "endSec": 61.945
+    },
+    {
+     "text": "tipped",
+     "startSec": 61.945,
+     "endSec": 62.305
+    },
+    {
+     "text": "onto",
+     "startSec": 62.305,
+     "endSec": 62.565
+    },
+    {
+     "text": "its",
+     "startSec": 62.565,
+     "endSec": 62.765
+    },
+    {
+     "text": "side.",
+     "startSec": 62.765,
+     "endSec": 63.125
+    }
+   ],
+   "linking": [
+    {
+     "span": "brought us",
+     "type": "linking",
+     "ipa": "/brɔt‿ʌs/",
+     "noteJa": "brought の語尾の /t/ が us の母音につながって、「ブロート アス」ではなく「ブロータス」のように一息で聞こえます。"
+    },
+    {
+     "span": "tipped onto",
+     "type": "elision",
+     "ipa": "/tɪp‿ˈɑntu/",
+     "noteJa": "tipped の語尾の /t/ が次の onto の母音の前で抜けて、「ティップト オントゥ」ではなく「ティップオントゥ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 64.45,
+   "endSec": 70.394,
+   "text": "We all climbed out laughing, and the crew drove the balloon and basket back to the meeting point in a truck.",
+   "translationJa": "全員笑いながら外に出て、クルーがトラックで気球とゴンドラを集合場所まで運んでくれた。",
+   "chunks": [
+    {
+     "text": "We all climbed out laughing,",
+     "startSec": 64.45,
+     "endSec": 65.71
+    },
+    {
+     "text": "and the crew drove the balloon and basket back to the meeting point in a truck.",
+     "startSec": 65.71,
+     "endSec": 69.49
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 64.45,
+     "endSec": 64.53
+    },
+    {
+     "text": "all",
+     "startSec": 64.53,
+     "endSec": 64.71
+    },
+    {
+     "text": "climbed",
+     "startSec": 64.71,
+     "endSec": 65.01
+    },
+    {
+     "text": "out",
+     "startSec": 65.01,
+     "endSec": 65.29
+    },
+    {
+     "text": "laughing,",
+     "startSec": 65.29,
+     "endSec": 65.71
+    },
+    {
+     "text": "and",
+     "startSec": 65.71,
+     "endSec": 66.13
+    },
+    {
+     "text": "the",
+     "startSec": 66.13,
+     "endSec": 66.23
+    },
+    {
+     "text": "crew",
+     "startSec": 66.23,
+     "endSec": 66.45
+    },
+    {
+     "text": "drove",
+     "startSec": 66.45,
+     "endSec": 66.77
+    },
+    {
+     "text": "the",
+     "startSec": 66.77,
+     "endSec": 66.97
+    },
+    {
+     "text": "balloon",
+     "startSec": 66.97,
+     "endSec": 67.23
+    },
+    {
+     "text": "and",
+     "startSec": 67.23,
+     "endSec": 67.47
+    },
+    {
+     "text": "basket",
+     "startSec": 67.47,
+     "endSec": 67.75
+    },
+    {
+     "text": "back",
+     "startSec": 67.75,
+     "endSec": 68.19
+    },
+    {
+     "text": "to",
+     "startSec": 68.19,
+     "endSec": 68.39
+    },
+    {
+     "text": "the",
+     "startSec": 68.39,
+     "endSec": 68.47
+    },
+    {
+     "text": "meeting",
+     "startSec": 68.47,
+     "endSec": 68.65
+    },
+    {
+     "text": "point",
+     "startSec": 68.65,
+     "endSec": 68.99
+    },
+    {
+     "text": "in",
+     "startSec": 68.99,
+     "endSec": 69.19
+    },
+    {
+     "text": "a",
+     "startSec": 69.19,
+     "endSec": 69.27
+    },
+    {
+     "text": "truck.",
+     "startSec": 69.27,
+     "endSec": 69.49
+    }
+   ],
+   "linking": [
+    {
+     "span": "We all",
+     "type": "intrusion",
+     "ipa": "/wi‿j‿ɔl/",
+     "noteJa": "We の母音 /i/ の後ろに /j/ が挟まって all につながり、「ウィー オール」ではなく「ウィヤオール」のように聞こえます。"
+    },
+    {
+     "span": "and basket",
+     "type": "elision",
+     "ipa": "/ən‿ˈbæskɪt/",
+     "noteJa": "and が弱って /ən/ になり、/d/ が次の basket の /b/ の前で抜けて、「アンド バスケット」ではなく「アンバスケット」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 70.894,
+   "endSec": 77.485,
+   "text": "My brother asked me how it compared to his first flight, and honestly I told him there is no comparison at all.",
+   "translationJa": "兄は自分の初飛行と比べてどうかと聞いてきたが、正直、比べものにならないと答えた。",
+   "chunks": [
+    {
+     "text": "My brother asked me how it compared to his first flight,",
+     "startSec": 70.894,
+     "endSec": 73.534
+    },
+    {
+     "text": "and honestly I told him there is no comparison at all.",
+     "startSec": 73.534,
+     "endSec": 76.674
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 70.894,
+     "endSec": 71.014
+    },
+    {
+     "text": "brother",
+     "startSec": 71.014,
+     "endSec": 71.334
+    },
+    {
+     "text": "asked",
+     "startSec": 71.334,
+     "endSec": 71.614
+    },
+    {
+     "text": "me",
+     "startSec": 71.614,
+     "endSec": 71.914
+    },
+    {
+     "text": "how",
+     "startSec": 71.914,
+     "endSec": 72.114
+    },
+    {
+     "text": "it",
+     "startSec": 72.114,
+     "endSec": 72.234
+    },
+    {
+     "text": "compared",
+     "startSec": 72.234,
+     "endSec": 72.414
+    },
+    {
+     "text": "to",
+     "startSec": 72.414,
+     "endSec": 72.774
+    },
+    {
+     "text": "his",
+     "startSec": 72.774,
+     "endSec": 72.914
+    },
+    {
+     "text": "first",
+     "startSec": 72.914,
+     "endSec": 73.134
+    },
+    {
+     "text": "flight,",
+     "startSec": 73.134,
+     "endSec": 73.534
+    },
+    {
+     "text": "and",
+     "startSec": 73.534,
+     "endSec": 74.014
+    },
+    {
+     "text": "honestly",
+     "startSec": 74.014,
+     "endSec": 74.314
+    },
+    {
+     "text": "I",
+     "startSec": 74.314,
+     "endSec": 74.674
+    },
+    {
+     "text": "told",
+     "startSec": 74.674,
+     "endSec": 74.894
+    },
+    {
+     "text": "him",
+     "startSec": 74.894,
+     "endSec": 75.134
+    },
+    {
+     "text": "there",
+     "startSec": 75.134,
+     "endSec": 75.314
+    },
+    {
+     "text": "is",
+     "startSec": 75.314,
+     "endSec": 75.434
+    },
+    {
+     "text": "no",
+     "startSec": 75.434,
+     "endSec": 75.654
+    },
+    {
+     "text": "comparison",
+     "startSec": 75.654,
+     "endSec": 75.974
+    },
+    {
+     "text": "at",
+     "startSec": 75.974,
+     "endSec": 76.414
+    },
+    {
+     "text": "all.",
+     "startSec": 76.414,
+     "endSec": 76.674
+    }
+   ],
+   "linking": [
+    {
+     "span": "how it",
+     "type": "intrusion",
+     "ipa": "/haʊ‿w‿ɪt/",
+     "noteJa": "how の母音 /aʊ/ の後ろに /w/ が挟まって it につながり、「ハウ イット」ではなく「ハウウィット」のように聞こえます。"
+    },
+    {
+     "span": "told him",
+     "type": "elision",
+     "ipa": "/toʊl‿ɪm/",
+     "noteJa": "told の /d/ が次の /h/ の前で抜け、him の /h/ も弱って、「トールド ヒム」ではなく「トールリム」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 77.985,
+   "endSec": 87.603,
+   "text": "A plane takes you up fast, but a balloon lets you see every detail slowly. I now understand why people say it is the most peaceful way to fly.",
+   "translationJa": "飛行機は一気に上がるが、熱気球は細部までゆっくり見せてくれる。これが一番平和な飛行方法だと言われる理由がわかった。",
+   "chunks": [
+    {
+     "text": "A plane takes you up fast, but a balloon lets you see every detail slowly.",
+     "startSec": 77.985,
+     "endSec": 82.025
+    },
+    {
+     "text": "I now understand why people say it is the most peaceful way to fly.",
+     "startSec": 82.025,
+     "endSec": 86.685
+    }
+   ],
+   "words": [
+    {
+     "text": "A",
+     "startSec": 77.985,
+     "endSec": 78.065
+    },
+    {
+     "text": "plane",
+     "startSec": 78.065,
+     "endSec": 78.325
+    },
+    {
+     "text": "takes",
+     "startSec": 78.325,
+     "endSec": 78.645
+    },
+    {
+     "text": "you",
+     "startSec": 78.645,
+     "endSec": 78.865
+    },
+    {
+     "text": "up",
+     "startSec": 78.865,
+     "endSec": 79.025
+    },
+    {
+     "text": "fast,",
+     "startSec": 79.025,
+     "endSec": 79.385
+    },
+    {
+     "text": "but",
+     "startSec": 79.385,
+     "endSec": 79.885
+    },
+    {
+     "text": "a",
+     "startSec": 79.885,
+     "endSec": 79.985
+    },
+    {
+     "text": "balloon",
+     "startSec": 79.985,
+     "endSec": 80.245
+    },
+    {
+     "text": "lets",
+     "startSec": 80.245,
+     "endSec": 80.605
+    },
+    {
+     "text": "you",
+     "startSec": 80.605,
+     "endSec": 80.765
+    },
+    {
+     "text": "see",
+     "startSec": 80.765,
+     "endSec": 80.945
+    },
+    {
+     "text": "every",
+     "startSec": 80.945,
+     "endSec": 81.225
+    },
+    {
+     "text": "detail",
+     "startSec": 81.225,
+     "endSec": 81.625
+    },
+    {
+     "text": "slowly.",
+     "startSec": 81.625,
+     "endSec": 82.025
+    },
+    {
+     "text": "I",
+     "startSec": 82.025,
+     "endSec": 83.045
+    },
+    {
+     "text": "now",
+     "startSec": 83.045,
+     "endSec": 83.245
+    },
+    {
+     "text": "understand",
+     "startSec": 83.245,
+     "endSec": 83.625
+    },
+    {
+     "text": "why",
+     "startSec": 83.625,
+     "endSec": 84.225
+    },
+    {
+     "text": "people",
+     "startSec": 84.225,
+     "endSec": 84.545
+    },
+    {
+     "text": "say",
+     "startSec": 84.545,
+     "endSec": 84.865
+    },
+    {
+     "text": "it",
+     "startSec": 84.865,
+     "endSec": 85.065
+    },
+    {
+     "text": "is",
+     "startSec": 85.065,
+     "endSec": 85.165
+    },
+    {
+     "text": "the",
+     "startSec": 85.165,
+     "endSec": 85.285
+    },
+    {
+     "text": "most",
+     "startSec": 85.285,
+     "endSec": 85.485
+    },
+    {
+     "text": "peaceful",
+     "startSec": 85.485,
+     "endSec": 85.805
+    },
+    {
+     "text": "way",
+     "startSec": 85.805,
+     "endSec": 86.265
+    },
+    {
+     "text": "to",
+     "startSec": 86.265,
+     "endSec": 86.425
+    },
+    {
+     "text": "fly.",
+     "startSec": 86.425,
+     "endSec": 86.685
+    }
+   ],
+   "linking": [
+    {
+     "span": "say it",
+     "type": "intrusion",
+     "ipa": "/seɪ‿j‿ɪt/",
+     "noteJa": "say の母音 /eɪ/ の後ろに /j/ が挟まって it につながり、「セイ イット」ではなく「セイヤイト」のように聞こえます。"
+    },
+    {
+     "span": "is the",
+     "type": "elision",
+     "ipa": "/ɪz‿ðə/",
+     "noteJa": "is の /z/ が次の the の /ð/ の前で弱り、「イズ ザ」ではなく「イッザ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 88.103,
+   "endSec": 93.522,
+   "text": "It is not cheap, and you are at the mercy of the weather, but I would go again in a heartbeat.",
+   "translationJa": "決して安くはないし、天候次第のところもあるが、またすぐにでも乗りたい。",
+   "chunks": [
+    {
+     "text": "It is not cheap, and you are at the mercy of the weather,",
+     "startSec": 88.103,
+     "endSec": 90.663
+    },
+    {
+     "text": "but I would go again in a heartbeat.",
+     "startSec": 91.043,
+     "endSec": 92.443
+    }
+   ],
+   "words": [
+    {
+     "text": "It",
+     "startSec": 88.103,
+     "endSec": 88.183
+    },
+    {
+     "text": "is",
+     "startSec": 88.183,
+     "endSec": 88.283
+    },
+    {
+     "text": "not",
+     "startSec": 88.283,
+     "endSec": 88.523
+    },
+    {
+     "text": "cheap,",
+     "startSec": 88.523,
+     "endSec": 88.863
+    },
+    {
+     "text": "and",
+     "startSec": 89.183,
+     "endSec": 89.283
+    },
+    {
+     "text": "you",
+     "startSec": 89.283,
+     "endSec": 89.443
+    },
+    {
+     "text": "are",
+     "startSec": 89.443,
+     "endSec": 89.563
+    },
+    {
+     "text": "at",
+     "startSec": 89.563,
+     "endSec": 89.683
+    },
+    {
+     "text": "the",
+     "startSec": 89.683,
+     "endSec": 89.783
+    },
+    {
+     "text": "mercy",
+     "startSec": 89.783,
+     "endSec": 90.003
+    },
+    {
+     "text": "of",
+     "startSec": 90.003,
+     "endSec": 90.263
+    },
+    {
+     "text": "the",
+     "startSec": 90.263,
+     "endSec": 90.363
+    },
+    {
+     "text": "weather,",
+     "startSec": 90.363,
+     "endSec": 90.663
+    },
+    {
+     "text": "but",
+     "startSec": 91.043,
+     "endSec": 91.143
+    },
+    {
+     "text": "I",
+     "startSec": 91.143,
+     "endSec": 91.283
+    },
+    {
+     "text": "would",
+     "startSec": 91.283,
+     "endSec": 91.423
+    },
+    {
+     "text": "go",
+     "startSec": 91.423,
+     "endSec": 91.603
+    },
+    {
+     "text": "again",
+     "startSec": 91.603,
+     "endSec": 91.843
+    },
+    {
+     "text": "in",
+     "startSec": 91.843,
+     "endSec": 92.163
+    },
+    {
+     "text": "a",
+     "startSec": 92.163,
+     "endSec": 92.243
+    },
+    {
+     "text": "heartbeat.",
+     "startSec": 92.243,
+     "endSec": 92.443
+    }
+   ],
+   "linking": [
+    {
+     "span": "It is",
+     "type": "linking",
+     "ipa": "/ɪt‿ɪz/",
+     "noteJa": "It の語尾の /t/ が is の母音につながって、「イット イズ」ではなく「イティズ」のように一息で聞こえます。"
+    },
+    {
+     "span": "you are",
+     "type": "intrusion",
+     "ipa": "/ju‿w‿ɑr/",
+     "noteJa": "you の母音 /u/ の後ろに /w/ が挟まって are につながり、「ユー アー」ではなく「ユーワー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 94.022,
+   "endSec": 102.461,
+   "text": "In fact, my wife and I are going to book a sunrise flight for our anniversary next spring. I hope it is just as calm as this one.",
+   "translationJa": "実際、来年の春の記念日に、妻と朝日のフライトを予約するつもりだ。今回と同じくらい穏やかな日だといい。",
+   "chunks": [
+    {
+     "text": "In fact, my wife and I are going to book a sunrise flight for our anniversary next spring.",
+     "startSec": 94.022,
+     "endSec": 99.002
+    },
+    {
+     "text": "I hope it is just as calm as this one.",
+     "startSec": 99.862,
+     "endSec": 101.962
+    }
+   ],
+   "words": [
+    {
+     "text": "In",
+     "startSec": 94.022,
+     "endSec": 94.142
+    },
+    {
+     "text": "fact,",
+     "startSec": 94.142,
+     "endSec": 94.402
+    },
+    {
+     "text": "my",
+     "startSec": 94.742,
+     "endSec": 94.902
+    },
+    {
+     "text": "wife",
+     "startSec": 94.902,
+     "endSec": 95.122
+    },
+    {
+     "text": "and",
+     "startSec": 95.122,
+     "endSec": 95.462
+    },
+    {
+     "text": "I",
+     "startSec": 95.462,
+     "endSec": 95.642
+    },
+    {
+     "text": "are",
+     "startSec": 95.642,
+     "endSec": 95.782
+    },
+    {
+     "text": "going",
+     "startSec": 95.782,
+     "endSec": 96.002
+    },
+    {
+     "text": "to",
+     "startSec": 96.002,
+     "endSec": 96.162
+    },
+    {
+     "text": "book",
+     "startSec": 96.162,
+     "endSec": 96.362
+    },
+    {
+     "text": "a",
+     "startSec": 96.362,
+     "endSec": 96.542
+    },
+    {
+     "text": "sunrise",
+     "startSec": 96.542,
+     "endSec": 96.722
+    },
+    {
+     "text": "flight",
+     "startSec": 96.722,
+     "endSec": 97.282
+    },
+    {
+     "text": "for",
+     "startSec": 97.282,
+     "endSec": 97.582
+    },
+    {
+     "text": "our",
+     "startSec": 97.582,
+     "endSec": 97.722
+    },
+    {
+     "text": "anniversary",
+     "startSec": 97.722,
+     "endSec": 98.042
+    },
+    {
+     "text": "next",
+     "startSec": 98.042,
+     "endSec": 98.602
+    },
+    {
+     "text": "spring.",
+     "startSec": 98.602,
+     "endSec": 99.002
+    },
+    {
+     "text": "I",
+     "startSec": 99.862,
+     "endSec": 100.002
+    },
+    {
+     "text": "hope",
+     "startSec": 100.002,
+     "endSec": 100.202
+    },
+    {
+     "text": "it",
+     "startSec": 100.202,
+     "endSec": 100.402
+    },
+    {
+     "text": "is",
+     "startSec": 100.402,
+     "endSec": 100.542
+    },
+    {
+     "text": "just",
+     "startSec": 100.542,
+     "endSec": 100.742
+    },
+    {
+     "text": "as",
+     "startSec": 100.742,
+     "endSec": 100.962
+    },
+    {
+     "text": "calm",
+     "startSec": 100.962,
+     "endSec": 101.202
+    },
+    {
+     "text": "as",
+     "startSec": 101.202,
+     "endSec": 101.502
+    },
+    {
+     "text": "this",
+     "startSec": 101.502,
+     "endSec": 101.722
+    },
+    {
+     "text": "one.",
+     "startSec": 101.722,
+     "endSec": 101.962
+    }
+   ],
+   "linking": [
+    {
+     "span": "I are",
+     "type": "intrusion",
+     "ipa": "/aɪ‿j‿ɑr/",
+     "noteJa": "I の母音 /aɪ/ の後ろに /j/ が挟まって are につながり、「アイ アー」ではなく「アイヤー」のように聞こえます。"
+    },
+    {
+     "span": "is just",
+     "type": "elision",
+     "ipa": "/ɪz‿dʒʌst/",
+     "noteJa": "is の /z/ が次の just の /dʒ/ の前で弱り、「イズ ジャスト」ではなく「イッジャスト」のように一息で聞こえます。"
+    }
+   ]
+  }
+ ]
+}

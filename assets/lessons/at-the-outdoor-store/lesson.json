@@ -1,0 +1,1734 @@
+{
+ "id": "at-the-outdoor-store",
+ "title": "At the Outdoor Store",
+ "titleJa": "アウトドア店でキャンプ用品を揃える",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "outdoor-store",
+ "audio": "audio.m4a",
+ "durationSec": 80.577,
+ "speakerNames": {
+  "female": "Clerk",
+  "male": "Customer"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-31T05:44:22Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "male",
+   "startSec": 0.0,
+   "endSec": 5.35,
+   "text": "Hi. I am going camping this weekend, and I need a few things. Can you help me find them?",
+   "translationJa": "こんにちは。今週末にキャンプに行くので、いくつか買いたいものがあります。探すのを手伝ってもらえますか。",
+   "chunks": [
+    {
+     "text": "Hi. I am going camping this weekend, and I need a few things.",
+     "startSec": 0.0,
+     "endSec": 3.02
+    },
+    {
+     "text": "Can you help me find them?",
+     "startSec": 3.88,
+     "endSec": 4.92
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi.",
+     "startSec": 0.0,
+     "endSec": 0.24
+    },
+    {
+     "text": "I",
+     "startSec": 0.52,
+     "endSec": 0.66
+    },
+    {
+     "text": "am",
+     "startSec": 0.66,
+     "endSec": 0.74
+    },
+    {
+     "text": "going",
+     "startSec": 0.74,
+     "endSec": 0.9
+    },
+    {
+     "text": "camping",
+     "startSec": 0.9,
+     "endSec": 1.2
+    },
+    {
+     "text": "this",
+     "startSec": 1.2,
+     "endSec": 1.5
+    },
+    {
+     "text": "weekend,",
+     "startSec": 1.5,
+     "endSec": 1.86
+    },
+    {
+     "text": "and",
+     "startSec": 1.86,
+     "endSec": 2.22
+    },
+    {
+     "text": "I",
+     "startSec": 2.22,
+     "endSec": 2.32
+    },
+    {
+     "text": "need",
+     "startSec": 2.32,
+     "endSec": 2.46
+    },
+    {
+     "text": "a",
+     "startSec": 2.46,
+     "endSec": 2.56
+    },
+    {
+     "text": "few",
+     "startSec": 2.56,
+     "endSec": 2.7
+    },
+    {
+     "text": "things.",
+     "startSec": 2.7,
+     "endSec": 3.02
+    },
+    {
+     "text": "Can",
+     "startSec": 3.88,
+     "endSec": 4.06
+    },
+    {
+     "text": "you",
+     "startSec": 4.06,
+     "endSec": 4.14
+    },
+    {
+     "text": "help",
+     "startSec": 4.14,
+     "endSec": 4.34
+    },
+    {
+     "text": "me",
+     "startSec": 4.34,
+     "endSec": 4.48
+    },
+    {
+     "text": "find",
+     "startSec": 4.48,
+     "endSec": 4.7
+    },
+    {
+     "text": "them?",
+     "startSec": 4.7,
+     "endSec": 4.92
+    }
+   ],
+   "linking": [
+    {
+     "span": "I am",
+     "type": "intrusion",
+     "ipa": "/aɪ‿j‿æm/",
+     "noteJa": "I の母音 /aɪ/ の後ろに /j/ が挟まって am につながり、「アイ アム」ではなく「アイヤム」のように聞こえます。"
+    },
+    {
+     "span": "find them?",
+     "type": "elision",
+     "ipa": "/faɪn‿ðəm/",
+     "noteJa": "find の語尾の /d/ が次の them の /ð/ の前で抜けて、「ファインド ゼム」ではなく「ファインザム」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "female",
+   "startSec": 5.85,
+   "endSec": 10.881,
+   "text": "Of course. Are you staying at a campsite, or are you hiking out to a spot?",
+   "translationJa": "もちろんです。キャンプ場に泊まるのですか。それとも、場所まで歩いて行くのですか。",
+   "chunks": [
+    {
+     "text": "Of course. Are you staying at a campsite,",
+     "startSec": 5.85,
+     "endSec": 8.21
+    },
+    {
+     "text": "or are you hiking out to a spot?",
+     "startSec": 8.51,
+     "endSec": 9.91
+    }
+   ],
+   "words": [
+    {
+     "text": "Of",
+     "startSec": 5.85,
+     "endSec": 6.01
+    },
+    {
+     "text": "course.",
+     "startSec": 6.01,
+     "endSec": 6.25
+    },
+    {
+     "text": "Are",
+     "startSec": 6.77,
+     "endSec": 6.93
+    },
+    {
+     "text": "you",
+     "startSec": 6.93,
+     "endSec": 7.07
+    },
+    {
+     "text": "staying",
+     "startSec": 7.07,
+     "endSec": 7.35
+    },
+    {
+     "text": "at",
+     "startSec": 7.35,
+     "endSec": 7.55
+    },
+    {
+     "text": "a",
+     "startSec": 7.55,
+     "endSec": 7.59
+    },
+    {
+     "text": "campsite,",
+     "startSec": 7.59,
+     "endSec": 8.21
+    },
+    {
+     "text": "or",
+     "startSec": 8.51,
+     "endSec": 8.67
+    },
+    {
+     "text": "are",
+     "startSec": 8.67,
+     "endSec": 8.79
+    },
+    {
+     "text": "you",
+     "startSec": 8.79,
+     "endSec": 8.89
+    },
+    {
+     "text": "hiking",
+     "startSec": 8.89,
+     "endSec": 9.13
+    },
+    {
+     "text": "out",
+     "startSec": 9.13,
+     "endSec": 9.43
+    },
+    {
+     "text": "to",
+     "startSec": 9.43,
+     "endSec": 9.61
+    },
+    {
+     "text": "a",
+     "startSec": 9.61,
+     "endSec": 9.69
+    },
+    {
+     "text": "spot?",
+     "startSec": 9.69,
+     "endSec": 9.91
+    }
+   ],
+   "linking": [
+    {
+     "span": "Are you",
+     "type": "intrusion",
+     "ipa": "/ɑr‿j‿u/",
+     "noteJa": "Are の母音の後ろに /j/ が挟まって you につながり、「アー ユー」ではなく「アリュー」のように聞こえます。"
+    },
+    {
+     "span": "staying at",
+     "type": "linking",
+     "ipa": "/ˈsteɪɪŋ‿æt/",
+     "noteJa": "staying の語尾の /ŋ/ が at の母音につながって、「ステイング アット」ではなく「ステイインガット」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "startSec": 11.381,
+   "endSec": 18.107,
+   "text": "We are driving to a lake about two hours away. The site has a table and a fire ring, but no electricity.",
+   "translationJa": "車で 2 時間ほどの湖に行きます。サイトにはテーブルと焚き火台がありますが、電気はありません。",
+   "chunks": [
+    {
+     "text": "We are driving to a lake about two hours away.",
+     "startSec": 11.381,
+     "endSec": 13.581
+    },
+    {
+     "text": "The site has a table and a fire ring, but no electricity.",
+     "startSec": 14.101,
+     "endSec": 16.981
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 11.381,
+     "endSec": 11.481
+    },
+    {
+     "text": "are",
+     "startSec": 11.481,
+     "endSec": 11.581
+    },
+    {
+     "text": "driving",
+     "startSec": 11.581,
+     "endSec": 11.861
+    },
+    {
+     "text": "to",
+     "startSec": 11.861,
+     "endSec": 12.121
+    },
+    {
+     "text": "a",
+     "startSec": 12.121,
+     "endSec": 12.241
+    },
+    {
+     "text": "lake",
+     "startSec": 12.241,
+     "endSec": 12.441
+    },
+    {
+     "text": "about",
+     "startSec": 12.441,
+     "endSec": 12.701
+    },
+    {
+     "text": "two",
+     "startSec": 12.701,
+     "endSec": 12.961
+    },
+    {
+     "text": "hours",
+     "startSec": 12.961,
+     "endSec": 13.221
+    },
+    {
+     "text": "away.",
+     "startSec": 13.221,
+     "endSec": 13.581
+    },
+    {
+     "text": "The",
+     "startSec": 14.101,
+     "endSec": 14.201
+    },
+    {
+     "text": "site",
+     "startSec": 14.201,
+     "endSec": 14.401
+    },
+    {
+     "text": "has",
+     "startSec": 14.401,
+     "endSec": 14.641
+    },
+    {
+     "text": "a",
+     "startSec": 14.641,
+     "endSec": 14.761
+    },
+    {
+     "text": "table",
+     "startSec": 14.761,
+     "endSec": 15.021
+    },
+    {
+     "text": "and",
+     "startSec": 15.021,
+     "endSec": 15.381
+    },
+    {
+     "text": "a",
+     "startSec": 15.381,
+     "endSec": 15.461
+    },
+    {
+     "text": "fire",
+     "startSec": 15.461,
+     "endSec": 15.721
+    },
+    {
+     "text": "ring,",
+     "startSec": 15.721,
+     "endSec": 16.021
+    },
+    {
+     "text": "but",
+     "startSec": 16.021,
+     "endSec": 16.341
+    },
+    {
+     "text": "no",
+     "startSec": 16.341,
+     "endSec": 16.521
+    },
+    {
+     "text": "electricity.",
+     "startSec": 16.521,
+     "endSec": 16.981
+    }
+   ],
+   "linking": [
+    {
+     "span": "We are",
+     "type": "intrusion",
+     "ipa": "/wi‿j‿ɑr/",
+     "noteJa": "We の母音 /i/ の後ろに /j/ が挟まって are につながり、「ウィー アー」ではなく「ウィヤー」のように聞こえます。"
+    },
+    {
+     "span": "two hours",
+     "type": "intrusion",
+     "ipa": "/tuː‿w‿ˈaʊərz/",
+     "noteJa": "two の母音 /uː/ の後ろに /w/ が挟まって hours につながり、「トゥー アワーズ」ではなく「トゥーワワーズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "startSec": 18.607,
+   "endSec": 25.586,
+   "text": "Then you do not need a big battery. I would say this small lantern is enough. It is forty hours on one charge.",
+   "translationJa": "それなら大きなバッテリーは要りません。この小さなランタンで十分だと思います。1 回の充電で 40 時間点灯します。",
+   "chunks": [
+    {
+     "text": "Then you do not need a big battery.",
+     "startSec": 18.607,
+     "endSec": 20.147
+    },
+    {
+     "text": "I would say this small lantern is enough. It is forty hours on one charge.",
+     "startSec": 20.147,
+     "endSec": 24.987
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 18.607,
+     "endSec": 18.787
+    },
+    {
+     "text": "you",
+     "startSec": 18.787,
+     "endSec": 18.947
+    },
+    {
+     "text": "do",
+     "startSec": 18.947,
+     "endSec": 19.067
+    },
+    {
+     "text": "not",
+     "startSec": 19.067,
+     "endSec": 19.267
+    },
+    {
+     "text": "need",
+     "startSec": 19.267,
+     "endSec": 19.507
+    },
+    {
+     "text": "a",
+     "startSec": 19.507,
+     "endSec": 19.627
+    },
+    {
+     "text": "big",
+     "startSec": 19.627,
+     "endSec": 19.807
+    },
+    {
+     "text": "battery.",
+     "startSec": 19.807,
+     "endSec": 20.147
+    },
+    {
+     "text": "I",
+     "startSec": 20.147,
+     "endSec": 20.867
+    },
+    {
+     "text": "would",
+     "startSec": 20.867,
+     "endSec": 21.007
+    },
+    {
+     "text": "say",
+     "startSec": 21.007,
+     "endSec": 21.227
+    },
+    {
+     "text": "this",
+     "startSec": 21.227,
+     "endSec": 21.407
+    },
+    {
+     "text": "small",
+     "startSec": 21.407,
+     "endSec": 21.707
+    },
+    {
+     "text": "lantern",
+     "startSec": 21.707,
+     "endSec": 22.067
+    },
+    {
+     "text": "is",
+     "startSec": 22.067,
+     "endSec": 22.387
+    },
+    {
+     "text": "enough.",
+     "startSec": 22.387,
+     "endSec": 22.587
+    },
+    {
+     "text": "It",
+     "startSec": 22.587,
+     "endSec": 23.327
+    },
+    {
+     "text": "is",
+     "startSec": 23.327,
+     "endSec": 23.447
+    },
+    {
+     "text": "forty",
+     "startSec": 23.447,
+     "endSec": 23.727
+    },
+    {
+     "text": "hours",
+     "startSec": 23.727,
+     "endSec": 24.107
+    },
+    {
+     "text": "on",
+     "startSec": 24.107,
+     "endSec": 24.387
+    },
+    {
+     "text": "one",
+     "startSec": 24.387,
+     "endSec": 24.567
+    },
+    {
+     "text": "charge.",
+     "startSec": 24.567,
+     "endSec": 24.987
+    }
+   ],
+   "linking": [
+    {
+     "span": "small lantern",
+     "type": "elision",
+     "ipa": "/smɔl‿ˈlæntərn/",
+     "noteJa": "small の語尾の /l/ が次の lantern の /l/ と重なって一つになり、「スモール ランタン」ではなく「スモーランタン」のように聞こえます。"
+    },
+    {
+     "span": "is enough.",
+     "type": "linking",
+     "ipa": "/ɪz‿ɪˈnʌf/",
+     "noteJa": "is の語尾の /z/ が enough の母音につながって、「イズ イナフ」ではなく「イジナフ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "startSec": 26.086,
+   "endSec": 31.477,
+   "text": "That looks good. How do I turn it on? I see a hook on the top, so I can hang it up.",
+   "translationJa": "良さそうですね。どうやって点けるんですか。上にフックがあるので、吊るせるんですね。",
+   "chunks": [
+    {
+     "text": "That looks good. How do I turn it on?",
+     "startSec": 26.086,
+     "endSec": 27.946
+    },
+    {
+     "text": "I see a hook on the top, so I can hang it up.",
+     "startSec": 28.406,
+     "endSec": 30.666
+    }
+   ],
+   "words": [
+    {
+     "text": "That",
+     "startSec": 26.086,
+     "endSec": 26.226
+    },
+    {
+     "text": "looks",
+     "startSec": 26.226,
+     "endSec": 26.386
+    },
+    {
+     "text": "good.",
+     "startSec": 26.386,
+     "endSec": 26.746
+    },
+    {
+     "text": "How",
+     "startSec": 27.086,
+     "endSec": 27.206
+    },
+    {
+     "text": "do",
+     "startSec": 27.206,
+     "endSec": 27.286
+    },
+    {
+     "text": "I",
+     "startSec": 27.286,
+     "endSec": 27.386
+    },
+    {
+     "text": "turn",
+     "startSec": 27.386,
+     "endSec": 27.586
+    },
+    {
+     "text": "it",
+     "startSec": 27.586,
+     "endSec": 27.746
+    },
+    {
+     "text": "on?",
+     "startSec": 27.746,
+     "endSec": 27.946
+    },
+    {
+     "text": "I",
+     "startSec": 28.406,
+     "endSec": 28.526
+    },
+    {
+     "text": "see",
+     "startSec": 28.526,
+     "endSec": 28.706
+    },
+    {
+     "text": "a",
+     "startSec": 28.706,
+     "endSec": 28.826
+    },
+    {
+     "text": "hook",
+     "startSec": 28.826,
+     "endSec": 28.986
+    },
+    {
+     "text": "on",
+     "startSec": 28.986,
+     "endSec": 29.126
+    },
+    {
+     "text": "the",
+     "startSec": 29.126,
+     "endSec": 29.246
+    },
+    {
+     "text": "top,",
+     "startSec": 29.246,
+     "endSec": 29.526
+    },
+    {
+     "text": "so",
+     "startSec": 29.806,
+     "endSec": 29.926
+    },
+    {
+     "text": "I",
+     "startSec": 29.926,
+     "endSec": 30.026
+    },
+    {
+     "text": "can",
+     "startSec": 30.026,
+     "endSec": 30.146
+    },
+    {
+     "text": "hang",
+     "startSec": 30.146,
+     "endSec": 30.326
+    },
+    {
+     "text": "it",
+     "startSec": 30.326,
+     "endSec": 30.466
+    },
+    {
+     "text": "up.",
+     "startSec": 30.466,
+     "endSec": 30.666
+    }
+   ],
+   "linking": [
+    {
+     "span": "do I",
+     "type": "intrusion",
+     "ipa": "/duː‿w‿aɪ/",
+     "noteJa": "do の母音 /uː/ の後ろに /w/ が挟まって I につながり、「ドゥー アイ」ではなく「ドゥワイ」のように聞こえます。"
+    },
+    {
+     "span": "hang it",
+     "type": "linking",
+     "ipa": "/hæŋ‿ɪt/",
+     "noteJa": "hang の語尾の /ŋ/ が it の母音につながって、「ハング イット」ではなく「ハンギット」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "startSec": 31.977,
+   "endSec": 39.167,
+   "text": "Just press the button on the side. You can see it from across the campsite at night, but it is not too bright to read by.",
+   "translationJa": "横のボタンを押すだけです。夜はキャンプ場の反対側からでも見えますが、読書には眩しすぎない明るさです。",
+   "chunks": [
+    {
+     "text": "Just press the button on the side.",
+     "startSec": 31.977,
+     "endSec": 33.537
+    },
+    {
+     "text": "You can see it from across the campsite at night, but it is not too bright to read by.",
+     "startSec": 34.057,
+     "endSec": 38.317
+    }
+   ],
+   "words": [
+    {
+     "text": "Just",
+     "startSec": 31.977,
+     "endSec": 32.197
+    },
+    {
+     "text": "press",
+     "startSec": 32.197,
+     "endSec": 32.457
+    },
+    {
+     "text": "the",
+     "startSec": 32.457,
+     "endSec": 32.677
+    },
+    {
+     "text": "button",
+     "startSec": 32.677,
+     "endSec": 32.857
+    },
+    {
+     "text": "on",
+     "startSec": 32.857,
+     "endSec": 33.117
+    },
+    {
+     "text": "the",
+     "startSec": 33.117,
+     "endSec": 33.237
+    },
+    {
+     "text": "side.",
+     "startSec": 33.237,
+     "endSec": 33.537
+    },
+    {
+     "text": "You",
+     "startSec": 34.057,
+     "endSec": 34.177
+    },
+    {
+     "text": "can",
+     "startSec": 34.177,
+     "endSec": 34.317
+    },
+    {
+     "text": "see",
+     "startSec": 34.317,
+     "endSec": 34.557
+    },
+    {
+     "text": "it",
+     "startSec": 34.557,
+     "endSec": 34.697
+    },
+    {
+     "text": "from",
+     "startSec": 34.697,
+     "endSec": 34.837
+    },
+    {
+     "text": "across",
+     "startSec": 34.837,
+     "endSec": 35.037
+    },
+    {
+     "text": "the",
+     "startSec": 35.037,
+     "endSec": 35.357
+    },
+    {
+     "text": "campsite",
+     "startSec": 35.357,
+     "endSec": 35.857
+    },
+    {
+     "text": "at",
+     "startSec": 35.857,
+     "endSec": 36.017
+    },
+    {
+     "text": "night,",
+     "startSec": 36.017,
+     "endSec": 36.257
+    },
+    {
+     "text": "but",
+     "startSec": 36.657,
+     "endSec": 36.757
+    },
+    {
+     "text": "it",
+     "startSec": 36.757,
+     "endSec": 36.877
+    },
+    {
+     "text": "is",
+     "startSec": 36.877,
+     "endSec": 36.997
+    },
+    {
+     "text": "not",
+     "startSec": 36.997,
+     "endSec": 37.197
+    },
+    {
+     "text": "too",
+     "startSec": 37.197,
+     "endSec": 37.437
+    },
+    {
+     "text": "bright",
+     "startSec": 37.437,
+     "endSec": 37.657
+    },
+    {
+     "text": "to",
+     "startSec": 37.657,
+     "endSec": 37.917
+    },
+    {
+     "text": "read",
+     "startSec": 37.917,
+     "endSec": 38.057
+    },
+    {
+     "text": "by.",
+     "startSec": 38.057,
+     "endSec": 38.317
+    }
+   ],
+   "linking": [
+    {
+     "span": "button on",
+     "type": "linking",
+     "ipa": "/ˈbʌtn‿ɑn/",
+     "noteJa": "button の語尾の /n/ が on の母音につながって、「ボタン オン」ではなく「バットノン」のように一息で聞こえます。"
+    },
+    {
+     "span": "see it",
+     "type": "intrusion",
+     "ipa": "/siː‿j‿ɪt/",
+     "noteJa": "see の母音 /iː/ の後ろに /j/ が挟まって it につながり、「シー イット」ではなく「シーヤイト」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "startSec": 39.667,
+   "endSec": 46.287,
+   "text": "Great. I also need a sleeping bag. It goes down to about forty degrees at night, so I want something warm.",
+   "translationJa": "いいですね。それと寝袋も必要です。夜は気温が 40 度 (約 4 ℃) まで下がるので、暖かいものがいいんです。",
+   "chunks": [
+    {
+     "text": "Great. I also need a sleeping bag.",
+     "startSec": 39.667,
+     "endSec": 41.607
+    },
+    {
+     "text": "It goes down to about forty degrees at night, so I want something warm.",
+     "startSec": 42.067,
+     "endSec": 45.427
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 39.667,
+     "endSec": 39.907
+    },
+    {
+     "text": "I",
+     "startSec": 40.287,
+     "endSec": 40.387
+    },
+    {
+     "text": "also",
+     "startSec": 40.387,
+     "endSec": 40.547
+    },
+    {
+     "text": "need",
+     "startSec": 40.547,
+     "endSec": 40.847
+    },
+    {
+     "text": "a",
+     "startSec": 40.847,
+     "endSec": 40.967
+    },
+    {
+     "text": "sleeping",
+     "startSec": 40.967,
+     "endSec": 41.207
+    },
+    {
+     "text": "bag.",
+     "startSec": 41.207,
+     "endSec": 41.607
+    },
+    {
+     "text": "It",
+     "startSec": 42.067,
+     "endSec": 42.187
+    },
+    {
+     "text": "goes",
+     "startSec": 42.187,
+     "endSec": 42.347
+    },
+    {
+     "text": "down",
+     "startSec": 42.347,
+     "endSec": 42.627
+    },
+    {
+     "text": "to",
+     "startSec": 42.627,
+     "endSec": 42.807
+    },
+    {
+     "text": "about",
+     "startSec": 42.807,
+     "endSec": 42.987
+    },
+    {
+     "text": "forty",
+     "startSec": 42.987,
+     "endSec": 43.327
+    },
+    {
+     "text": "degrees",
+     "startSec": 43.327,
+     "endSec": 43.647
+    },
+    {
+     "text": "at",
+     "startSec": 43.647,
+     "endSec": 43.927
+    },
+    {
+     "text": "night,",
+     "startSec": 43.927,
+     "endSec": 44.167
+    },
+    {
+     "text": "so",
+     "startSec": 44.427,
+     "endSec": 44.527
+    },
+    {
+     "text": "I",
+     "startSec": 44.527,
+     "endSec": 44.627
+    },
+    {
+     "text": "want",
+     "startSec": 44.627,
+     "endSec": 44.787
+    },
+    {
+     "text": "something",
+     "startSec": 44.787,
+     "endSec": 45.047
+    },
+    {
+     "text": "warm.",
+     "startSec": 45.047,
+     "endSec": 45.427
+    }
+   ],
+   "linking": [
+    {
+     "span": "goes down",
+     "type": "linking",
+     "ipa": "/ɡoʊz‿daʊn/",
+     "noteJa": "goes の語尾の /z/ が down の /d/ にそのままつながって、「ゴーズ ダウン」ではなく「ゴウズダウン」のように一息で聞こえます。"
+    },
+    {
+     "span": "so I",
+     "type": "intrusion",
+     "ipa": "/soʊ‿w‿aɪ/",
+     "noteJa": "so の母音 /oʊ/ の後ろに /w/ が挟まって I につながり、「ソー アイ」ではなく「ソウワイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "startSec": 46.787,
+   "endSec": 53.544,
+   "text": "This one is rated to thirty degrees. It is a little heavier, but you will be glad to have it at four in the morning.",
+   "translationJa": "こちらは 30 度 (約 −1 ℃) まで対応しています。少し重いですが、朝 4 時には持ってきてよかったと思うと思いますよ。",
+   "chunks": [
+    {
+     "text": "This one is rated to thirty degrees.",
+     "startSec": 46.787,
+     "endSec": 48.407
+    },
+    {
+     "text": "It is a little heavier, but you will be glad to have it at four in the morning.",
+     "startSec": 49.087,
+     "endSec": 52.627
+    }
+   ],
+   "words": [
+    {
+     "text": "This",
+     "startSec": 46.787,
+     "endSec": 46.987
+    },
+    {
+     "text": "one",
+     "startSec": 46.987,
+     "endSec": 47.167
+    },
+    {
+     "text": "is",
+     "startSec": 47.167,
+     "endSec": 47.327
+    },
+    {
+     "text": "rated",
+     "startSec": 47.327,
+     "endSec": 47.547
+    },
+    {
+     "text": "to",
+     "startSec": 47.547,
+     "endSec": 47.807
+    },
+    {
+     "text": "thirty",
+     "startSec": 47.807,
+     "endSec": 48.047
+    },
+    {
+     "text": "degrees.",
+     "startSec": 48.047,
+     "endSec": 48.407
+    },
+    {
+     "text": "It",
+     "startSec": 49.087,
+     "endSec": 49.267
+    },
+    {
+     "text": "is",
+     "startSec": 49.267,
+     "endSec": 49.347
+    },
+    {
+     "text": "a",
+     "startSec": 49.347,
+     "endSec": 49.467
+    },
+    {
+     "text": "little",
+     "startSec": 49.467,
+     "endSec": 49.647
+    },
+    {
+     "text": "heavier,",
+     "startSec": 49.647,
+     "endSec": 50.047
+    },
+    {
+     "text": "but",
+     "startSec": 50.447,
+     "endSec": 50.567
+    },
+    {
+     "text": "you",
+     "startSec": 50.567,
+     "endSec": 50.707
+    },
+    {
+     "text": "will",
+     "startSec": 50.707,
+     "endSec": 50.827
+    },
+    {
+     "text": "be",
+     "startSec": 50.827,
+     "endSec": 50.947
+    },
+    {
+     "text": "glad",
+     "startSec": 50.947,
+     "endSec": 51.187
+    },
+    {
+     "text": "to",
+     "startSec": 51.187,
+     "endSec": 51.367
+    },
+    {
+     "text": "have",
+     "startSec": 51.367,
+     "endSec": 51.567
+    },
+    {
+     "text": "it",
+     "startSec": 51.567,
+     "endSec": 51.667
+    },
+    {
+     "text": "at",
+     "startSec": 51.667,
+     "endSec": 51.767
+    },
+    {
+     "text": "four",
+     "startSec": 51.767,
+     "endSec": 52.007
+    },
+    {
+     "text": "in",
+     "startSec": 52.007,
+     "endSec": 52.287
+    },
+    {
+     "text": "the",
+     "startSec": 52.287,
+     "endSec": 52.347
+    },
+    {
+     "text": "morning.",
+     "startSec": 52.347,
+     "endSec": 52.627
+    }
+   ],
+   "linking": [
+    {
+     "span": "It is",
+     "type": "linking",
+     "ipa": "/ɪt‿ɪz/",
+     "noteJa": "It の語尾の /t/ が is の母音につながって、「イット イズ」ではなく「イティズ」のように一息で聞こえます。"
+    },
+    {
+     "span": "have it",
+     "type": "linking",
+     "ipa": "/hæv‿ɪt/",
+     "noteJa": "have の語尾の /v/ が it の母音につながって、「ハヴ イット」ではなく「ハヴィット」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "startSec": 54.044,
+   "endSec": 60.275,
+   "text": "I agree. And my wife tends to get cold easily, so I will take two of them. How much are they together?",
+   "translationJa": "同感です。妻は寒がりなので、2 つ買います。合わせていくらになりますか。",
+   "chunks": [
+    {
+     "text": "I agree. And my wife tends to get cold easily, so I will take two of them.",
+     "startSec": 54.044,
+     "endSec": 58.044
+    },
+    {
+     "text": "How much are they together?",
+     "startSec": 58.804,
+     "endSec": 59.604
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 54.044,
+     "endSec": 54.124
+    },
+    {
+     "text": "agree.",
+     "startSec": 54.124,
+     "endSec": 54.444
+    },
+    {
+     "text": "And",
+     "startSec": 54.824,
+     "endSec": 54.984
+    },
+    {
+     "text": "my",
+     "startSec": 54.984,
+     "endSec": 55.104
+    },
+    {
+     "text": "wife",
+     "startSec": 55.104,
+     "endSec": 55.364
+    },
+    {
+     "text": "tends",
+     "startSec": 55.364,
+     "endSec": 55.584
+    },
+    {
+     "text": "to",
+     "startSec": 55.584,
+     "endSec": 55.784
+    },
+    {
+     "text": "get",
+     "startSec": 55.784,
+     "endSec": 55.904
+    },
+    {
+     "text": "cold",
+     "startSec": 55.904,
+     "endSec": 56.164
+    },
+    {
+     "text": "easily,",
+     "startSec": 56.164,
+     "endSec": 56.644
+    },
+    {
+     "text": "so",
+     "startSec": 56.984,
+     "endSec": 57.084
+    },
+    {
+     "text": "I",
+     "startSec": 57.084,
+     "endSec": 57.184
+    },
+    {
+     "text": "will",
+     "startSec": 57.184,
+     "endSec": 57.304
+    },
+    {
+     "text": "take",
+     "startSec": 57.304,
+     "endSec": 57.484
+    },
+    {
+     "text": "two",
+     "startSec": 57.484,
+     "endSec": 57.724
+    },
+    {
+     "text": "of",
+     "startSec": 57.724,
+     "endSec": 57.864
+    },
+    {
+     "text": "them.",
+     "startSec": 57.864,
+     "endSec": 58.044
+    },
+    {
+     "text": "How",
+     "startSec": 58.804,
+     "endSec": 58.924
+    },
+    {
+     "text": "much",
+     "startSec": 58.924,
+     "endSec": 59.044
+    },
+    {
+     "text": "are",
+     "startSec": 59.044,
+     "endSec": 59.224
+    },
+    {
+     "text": "they",
+     "startSec": 59.224,
+     "endSec": 59.344
+    },
+    {
+     "text": "together?",
+     "startSec": 59.344,
+     "endSec": 59.604
+    }
+   ],
+   "linking": [
+    {
+     "span": "I agree.",
+     "type": "intrusion",
+     "ipa": "/aɪ‿j‿əˈɡri/",
+     "noteJa": "I の母音 /aɪ/ の後ろに /j/ が挟まって agree につながり、「アイ アグリー」ではなく「アイヤグリー」のように聞こえます。"
+    },
+    {
+     "span": "two of",
+     "type": "intrusion",
+     "ipa": "/tuː‿w‿əv/",
+     "noteJa": "two の母音 /uː/ の後ろに /w/ が挟まって of につながり、「トゥー オブ」ではなく「トゥーワヴ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "startSec": 60.775,
+   "endSec": 69.691,
+   "text": "Each bag is sixty dollars, so two would be one hundred and twenty. The lantern is twenty-five, so you are at one hundred and forty-five.",
+   "translationJa": "寝袋は 1 つ 60 ドルなので、2 つで 120 ドルです。ランタンが 25 ドルなので、合計は 145 ドルになります。",
+   "chunks": [
+    {
+     "text": "Each bag is sixty dollars, so two would be one hundred and twenty.",
+     "startSec": 60.775,
+     "endSec": 63.915
+    },
+    {
+     "text": "The lantern is twenty-five, so you are at one hundred and forty-five.",
+     "startSec": 65.255,
+     "endSec": 68.435
+    }
+   ],
+   "words": [
+    {
+     "text": "Each",
+     "startSec": 60.775,
+     "endSec": 60.995
+    },
+    {
+     "text": "bag",
+     "startSec": 60.995,
+     "endSec": 61.215
+    },
+    {
+     "text": "is",
+     "startSec": 61.215,
+     "endSec": 61.455
+    },
+    {
+     "text": "sixty",
+     "startSec": 61.455,
+     "endSec": 61.64
+    },
+    {
+     "text": "dollars,",
+     "startSec": 61.64,
+     "endSec": 61.935
+    },
+    {
+     "text": "so",
+     "startSec": 62.615,
+     "endSec": 62.815
+    },
+    {
+     "text": "two",
+     "startSec": 62.815,
+     "endSec": 63.055
+    },
+    {
+     "text": "would",
+     "startSec": 63.055,
+     "endSec": 63.255
+    },
+    {
+     "text": "be",
+     "startSec": 63.255,
+     "endSec": 63.375
+    },
+    {
+     "text": "one",
+     "startSec": 63.375,
+     "endSec": 63.456
+    },
+    {
+     "text": "hundred",
+     "startSec": 63.456,
+     "endSec": 63.645
+    },
+    {
+     "text": "and",
+     "startSec": 63.645,
+     "endSec": 63.726
+    },
+    {
+     "text": "twenty.",
+     "startSec": 63.726,
+     "endSec": 63.915
+    },
+    {
+     "text": "The",
+     "startSec": 65.255,
+     "endSec": 65.375
+    },
+    {
+     "text": "lantern",
+     "startSec": 65.375,
+     "endSec": 65.575
+    },
+    {
+     "text": "is",
+     "startSec": 65.575,
+     "endSec": 65.915
+    },
+    {
+     "text": "twenty-five,",
+     "startSec": 65.915,
+     "endSec": 66.275
+    },
+    {
+     "text": "so",
+     "startSec": 66.935,
+     "endSec": 67.075
+    },
+    {
+     "text": "you",
+     "startSec": 67.075,
+     "endSec": 67.235
+    },
+    {
+     "text": "are",
+     "startSec": 67.235,
+     "endSec": 67.355
+    },
+    {
+     "text": "at",
+     "startSec": 67.355,
+     "endSec": 67.495
+    },
+    {
+     "text": "one",
+     "startSec": 67.495,
+     "endSec": 67.613
+    },
+    {
+     "text": "hundred",
+     "startSec": 67.613,
+     "endSec": 67.887
+    },
+    {
+     "text": "and",
+     "startSec": 67.887,
+     "endSec": 68.004
+    },
+    {
+     "text": "forty-five.",
+     "startSec": 68.004,
+     "endSec": 68.435
+    }
+   ],
+   "linking": [
+    {
+     "span": "is twenty-five,",
+     "type": "linking",
+     "ipa": "/ɪz‿ˈtwɛni/",
+     "noteJa": "is の語尾の /z/ が twenty-five の /t/ にそのままつながって、「イズ トゥエンティファイヴ」ではなく「イズトゥエンティファイヴ」のように一息で聞こえます。"
+    },
+    {
+     "span": "you are",
+     "type": "intrusion",
+     "ipa": "/ju‿w‿ɑr/",
+     "noteJa": "you の母音 /u/ の後ろに /w/ が挟まって are につながり、「ユー アー」ではなく「ユーワー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "male",
+   "startSec": 70.191,
+   "endSec": 74.687,
+   "text": "Sounds fair. Do you take cash, or should I go out to the car for my card?",
+   "translationJa": "妥当ですね。現金は使えますか。それともカードを取りに車まで戻った方がいいですか。",
+   "chunks": [
+    {
+     "text": "Sounds fair. Do you take cash,",
+     "startSec": 70.191,
+     "endSec": 71.971
+    },
+    {
+     "text": "or should I go out to the car for my card?",
+     "startSec": 71.971,
+     "endSec": 73.831
+    }
+   ],
+   "words": [
+    {
+     "text": "Sounds",
+     "startSec": 70.191,
+     "endSec": 70.451
+    },
+    {
+     "text": "fair.",
+     "startSec": 70.451,
+     "endSec": 70.851
+    },
+    {
+     "text": "Do",
+     "startSec": 71.191,
+     "endSec": 71.351
+    },
+    {
+     "text": "you",
+     "startSec": 71.351,
+     "endSec": 71.431
+    },
+    {
+     "text": "take",
+     "startSec": 71.431,
+     "endSec": 71.611
+    },
+    {
+     "text": "cash,",
+     "startSec": 71.611,
+     "endSec": 71.971
+    },
+    {
+     "text": "or",
+     "startSec": 71.971,
+     "endSec": 72.311
+    },
+    {
+     "text": "should",
+     "startSec": 72.311,
+     "endSec": 72.471
+    },
+    {
+     "text": "I",
+     "startSec": 72.471,
+     "endSec": 72.591
+    },
+    {
+     "text": "go",
+     "startSec": 72.591,
+     "endSec": 72.731
+    },
+    {
+     "text": "out",
+     "startSec": 72.731,
+     "endSec": 72.851
+    },
+    {
+     "text": "to",
+     "startSec": 72.851,
+     "endSec": 72.971
+    },
+    {
+     "text": "the",
+     "startSec": 72.971,
+     "endSec": 73.071
+    },
+    {
+     "text": "car",
+     "startSec": 73.071,
+     "endSec": 73.251
+    },
+    {
+     "text": "for",
+     "startSec": 73.251,
+     "endSec": 73.451
+    },
+    {
+     "text": "my",
+     "startSec": 73.451,
+     "endSec": 73.571
+    },
+    {
+     "text": "card?",
+     "startSec": 73.571,
+     "endSec": 73.831
+    }
+   ],
+   "linking": [
+    {
+     "span": "go out",
+     "type": "intrusion",
+     "ipa": "/ɡoʊ‿w‿aʊt/",
+     "noteJa": "go の母音 /oʊ/ の後ろに /w/ が挟まって out につながり、「ゴー アウト」ではなく「ゴウワウト」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "female",
+   "startSec": 75.187,
+   "endSec": 80.577,
+   "text": "Either is fine. There is an outlet by the door if you want to test the lantern before you go.",
+   "translationJa": "どちらでも大丈夫です。お帰り前にランタンを試したい場合は、ドアのそばにコンセントがありますよ。",
+   "chunks": [
+    {
+     "text": "Either is fine.",
+     "startSec": 75.187,
+     "endSec": 75.927
+    },
+    {
+     "text": "There is an outlet by the door if you want to test the lantern before you go.",
+     "startSec": 76.307,
+     "endSec": 79.707
+    }
+   ],
+   "words": [
+    {
+     "text": "Either",
+     "startSec": 75.187,
+     "endSec": 75.427
+    },
+    {
+     "text": "is",
+     "startSec": 75.427,
+     "endSec": 75.627
+    },
+    {
+     "text": "fine.",
+     "startSec": 75.627,
+     "endSec": 75.927
+    },
+    {
+     "text": "There",
+     "startSec": 76.307,
+     "endSec": 76.507
+    },
+    {
+     "text": "is",
+     "startSec": 76.507,
+     "endSec": 76.607
+    },
+    {
+     "text": "an",
+     "startSec": 76.607,
+     "endSec": 76.747
+    },
+    {
+     "text": "outlet",
+     "startSec": 76.747,
+     "endSec": 76.947
+    },
+    {
+     "text": "by",
+     "startSec": 76.947,
+     "endSec": 77.307
+    },
+    {
+     "text": "the",
+     "startSec": 77.307,
+     "endSec": 77.427
+    },
+    {
+     "text": "door",
+     "startSec": 77.427,
+     "endSec": 77.647
+    },
+    {
+     "text": "if",
+     "startSec": 77.647,
+     "endSec": 77.887
+    },
+    {
+     "text": "you",
+     "startSec": 77.887,
+     "endSec": 77.987
+    },
+    {
+     "text": "want",
+     "startSec": 77.987,
+     "endSec": 78.147
+    },
+    {
+     "text": "to",
+     "startSec": 78.147,
+     "endSec": 78.307
+    },
+    {
+     "text": "test",
+     "startSec": 78.307,
+     "endSec": 78.507
+    },
+    {
+     "text": "the",
+     "startSec": 78.507,
+     "endSec": 78.707
+    },
+    {
+     "text": "lantern",
+     "startSec": 78.707,
+     "endSec": 78.927
+    },
+    {
+     "text": "before",
+     "startSec": 78.927,
+     "endSec": 79.307
+    },
+    {
+     "text": "you",
+     "startSec": 79.307,
+     "endSec": 79.527
+    },
+    {
+     "text": "go.",
+     "startSec": 79.527,
+     "endSec": 79.707
+    }
+   ],
+   "linking": [
+    {
+     "span": "There is",
+     "type": "linking",
+     "ipa": "/ðɛr‿ɪz/",
+     "noteJa": "There の語尾の /r/ が is の母音につながって、「ゼア イズ」ではなく「ゼアリズ」のように一息で聞こえます。"
+    }
+   ]
+  }
+ ]
+}
