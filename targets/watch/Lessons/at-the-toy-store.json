@@ -18,7 +18,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-31T05:44:08Z",
+ "generatedAtUtc": "2026-12-31T05:53:47Z",
  "sentences": [
   {
    "index": 0,
@@ -121,7 +121,7 @@
      "span": "looking around?",
      "type": "linking",
      "ipa": "/ˈlʊkɪŋ‿əˈraʊnd/",
-     "noteJa": "looking の語尾の /ŋ/ が around の母音にそのままつながって、「ルッキング アラウンド」ではなく「ルッキングナラウンド」のように一息で聞こえます。"
+     "noteJa": "looking の語尾の /ŋ/ が around の母音にそのままつながって、「ルッキング アラウンド」ではなく「ルッキンガラウンド」のように一息で聞こえます。"
     }
    ]
   },
@@ -281,7 +281,7 @@
    "speaker": "male",
    "startSec": 13.312,
    "endSec": 18.662,
-   "text": "Then you have to see this wooden train set. It is very popular with four and five year olds.",
+   "text": "Then you have to see this wooden train set. It is very popular with four- and five-year-olds.",
    "translationJa": "それなら、この木製の電車セットをぜひご覧ください。4 歳と 5 歳の子にとても人気なんです。",
    "chunks": [
     {
@@ -290,7 +290,7 @@
      "endSec": 15.092
     },
     {
-     "text": "It is very popular with four and five year olds.",
+     "text": "It is very popular with four- and five-year-olds.",
      "startSec": 15.552,
      "endSec": 18.032
     }
@@ -367,7 +367,7 @@
      "endSec": 16.812
     },
     {
-     "text": "four",
+     "text": "four-",
      "startSec": 16.812,
      "endSec": 17.112
     },
@@ -377,18 +377,8 @@
      "endSec": 17.332
     },
     {
-     "text": "five",
+     "text": "five-year-olds.",
      "startSec": 17.332,
-     "endSec": 17.552
-    },
-    {
-     "text": "year",
-     "startSec": 17.552,
-     "endSec": 17.772
-    },
-    {
-     "text": "olds.",
-     "startSec": 17.772,
      "endSec": 18.032
     }
    ],
@@ -401,9 +391,9 @@
     },
     {
      "span": "It is",
-     "type": "linking",
-     "ipa": "/ɪt‿ɪz/",
-     "noteJa": "It の語尾の /t/ が is の母音につながって、「イット イズ」ではなく「イティズ」のように一息で聞こえます。"
+     "type": "flapping",
+     "ipa": "/ɪ‿ɾɪz/",
+     "noteJa": "It の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、is の母音につながって、「イット イズ」ではなく「イリズ」のように聞こえます。"
     }
    ]
   },
@@ -751,10 +741,10 @@
      "noteJa": "have to が /hæv tu/ から /ˈhæftə/ に縮まり、「ハヴ トゥ」ではなく「ハフタ」のように聞こえます。"
     },
     {
-     "span": "go straight",
-     "type": "linking",
-     "ipa": "/ɡoʊ‿streɪt/",
-     "noteJa": "go の母音が straight の /s/ にそのままつながって、「ゴー ストレイト」ではなく「ゴウストレイト」のように一息で聞こえます。"
+     "span": "straight to",
+     "type": "elision",
+     "ipa": "/streɪ‿tə/",
+     "noteJa": "straight の語尾の /t/ と to の /t/ が重なって一つになり、to が弱って /tə/ になるため、「ストレイト トゥ」ではなく「ストレイタ」のように聞こえます。"
     }
    ]
   },
@@ -877,9 +867,9 @@
    "linking": [
     {
      "span": "It is",
-     "type": "linking",
-     "ipa": "/ɪt‿ɪz/",
-     "noteJa": "It の語尾の /t/ が is の母音につながって、「イット イズ」ではなく「イティズ」のように一息で聞こえます。"
+     "type": "flapping",
+     "ipa": "/ɪ‿ɾɪz/",
+     "noteJa": "It の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、is の母音につながって、「イット イズ」ではなく「イリズ」のように聞こえます。"
     }
    ]
   },
@@ -1022,10 +1012,10 @@
      "noteJa": "going to が /ˈɡoʊɪŋ tu/ から /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
     },
     {
-     "span": "puzzle too.",
-     "type": "linking",
-     "ipa": "/ˈpʌzəl‿tu/",
-     "noteJa": "puzzle の語尾の /l/ が too の母音につながって、「パズル トゥー」ではなく「パズルトゥー」のように一息で聞こえます。"
+     "span": "I am",
+     "type": "intrusion",
+     "ipa": "/aɪ‿j‿æm/",
+     "noteJa": "I の母音 /aɪ/ の後ろに /j/ が挟まって am につながり、「アイ アム」ではなく「アイヤム」のように聞こえます。"
     }
    ]
   },
@@ -1260,7 +1250,7 @@
      "span": "Can I",
      "type": "linking",
      "ipa": "/kən‿aɪ/",
-     "noteJa": "Can の語尾の /n/ が I の母音につながって、「キャン アイ」ではなく「ケナイ」のように一息で聞こえます。"
+     "noteJa": "Can が弱って /kən/ になり、語尾の /n/ が I の母音につながって、「キャン アイ」ではなく「カナイ」のように一息で聞こえます。"
     }
    ]
   },
@@ -1375,7 +1365,7 @@
    "startSec": 68.676,
    "endSec": 74.648,
    "text": "Thank you so much. He is going to love the train set. I will come back for his sister's birthday.",
-   "translationJa": "本当にありがとうございます。きっと電車セットを気に入ると思います。妹の誕生日にもまた来ます。",
+   "translationJa": "本当にありがとうございます。きっと電車セットを気に入ると思います。姪の誕生日にもまた来ます。",
    "chunks": [
     {
      "text": "Thank you so much. He is going to love the train set.",
@@ -1493,9 +1483,9 @@
    "linking": [
     {
      "span": "He is",
-     "type": "linking",
-     "ipa": "/hi‿ɪz/",
-     "noteJa": "He の母音が is の母音につながって、「ヒー イズ」ではなく「ヒイズ」のように一息で聞こえます。"
+     "type": "intrusion",
+     "ipa": "/hi‿j‿ɪz/",
+     "noteJa": "He の母音 /i/ の後ろに /j/ が挟まって is につながり、「ヒー イズ」ではなく「ヒーイズ」のように聞こえます。"
     },
     {
      "span": "going to",

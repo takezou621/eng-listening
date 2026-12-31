@@ -6,7 +6,7 @@
  "level": "beginner",
  "category": "outdoor-store",
  "audio": "audio.m4a",
- "durationSec": 80.577,
+ "durationSec": 80.507,
  "speakerNames": {
   "female": "Clerk",
   "male": "Customer"
@@ -18,7 +18,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2026-12-31T05:44:22Z",
+ "generatedAtUtc": "2026-12-31T05:58:50Z",
  "sentences": [
   {
    "index": 0,
@@ -157,7 +157,7 @@
    "startSec": 5.85,
    "endSec": 10.881,
    "text": "Of course. Are you staying at a campsite, or are you hiking out to a spot?",
-   "translationJa": "もちろんです。キャンプ場に泊まるのですか。それとも、場所まで歩いて行くのですか。",
+   "translationJa": "もちろんです。キャンプ場に泊まるのですか。それとも、奥のスポットまで歩いて行くのですか。",
    "chunks": [
     {
      "text": "Of course. Are you staying at a campsite,",
@@ -254,10 +254,10 @@
    ],
    "linking": [
     {
-     "span": "Are you",
-     "type": "intrusion",
-     "ipa": "/ɑr‿j‿u/",
-     "noteJa": "Are の母音の後ろに /j/ が挟まって you につながり、「アー ユー」ではなく「アリュー」のように聞こえます。"
+     "span": "hiking out",
+     "type": "linking",
+     "ipa": "/ˈhaɪkɪŋ‿aʊt/",
+     "noteJa": "hiking の語尾の /ŋ/ が out の母音につながって、「ハイキング アウト」ではなく「ハイキンガウト」のように一息で聞こえます。"
     },
     {
      "span": "staying at",
@@ -273,7 +273,7 @@
    "startSec": 11.381,
    "endSec": 18.107,
    "text": "We are driving to a lake about two hours away. The site has a table and a fire ring, but no electricity.",
-   "translationJa": "車で 2 時間ほどの湖に行きます。サイトにはテーブルと焚き火台がありますが、電気はありません。",
+   "translationJa": "車で 2 時間ほどの湖に行きます。サイトにはテーブルと焚き火用の囲い (ファイヤーリング) がありますが、電気はありません。",
    "chunks": [
     {
      "text": "We are driving to a lake about two hours away.",
@@ -408,7 +408,7 @@
     {
      "span": "two hours",
      "type": "intrusion",
-     "ipa": "/tuː‿w‿ˈaʊərz/",
+     "ipa": "/tu‿w‿ˈaʊərz/",
      "noteJa": "two の母音 /uː/ の後ろに /w/ が挟まって hours につながり、「トゥー アワーズ」ではなく「トゥーワワーズ」のように聞こえます。"
     }
    ]
@@ -417,144 +417,134 @@
    "index": 3,
    "speaker": "female",
    "startSec": 18.607,
-   "endSec": 25.586,
-   "text": "Then you do not need a big battery. I would say this small lantern is enough. It is forty hours on one charge.",
-   "translationJa": "それなら大きなバッテリーは要りません。この小さなランタンで十分だと思います。1 回の充電で 40 時間点灯します。",
+   "endSec": 25.369,
+   "text": "Then a lantern is a must. I would say this small one is enough. It lasts forty hours on one charge.",
+   "translationJa": "それならランタンは必須ですね。この小さいもので十分だと思います。1 回の充電で 40 時間点灯します。",
    "chunks": [
     {
-     "text": "Then you do not need a big battery.",
+     "text": "Then a lantern is a must.",
      "startSec": 18.607,
-     "endSec": 20.147
+     "endSec": 19.767
     },
     {
-     "text": "I would say this small lantern is enough. It is forty hours on one charge.",
-     "startSec": 20.147,
-     "endSec": 24.987
+     "text": "I would say this small one is enough. It lasts forty hours on one charge.",
+     "startSec": 19.767,
+     "endSec": 24.747
     }
    ],
    "words": [
     {
      "text": "Then",
      "startSec": 18.607,
-     "endSec": 18.787
+     "endSec": 18.807
     },
     {
-     "text": "you",
-     "startSec": 18.787,
-     "endSec": 18.947
+     "text": "a",
+     "startSec": 18.807,
+     "endSec": 18.927
     },
     {
-     "text": "do",
-     "startSec": 18.947,
-     "endSec": 19.067
+     "text": "lantern",
+     "startSec": 18.927,
+     "endSec": 19.127
     },
     {
-     "text": "not",
-     "startSec": 19.067,
-     "endSec": 19.267
-    },
-    {
-     "text": "need",
-     "startSec": 19.267,
+     "text": "is",
+     "startSec": 19.127,
      "endSec": 19.507
     },
     {
      "text": "a",
      "startSec": 19.507,
-     "endSec": 19.627
+     "endSec": 19.567
     },
     {
-     "text": "big",
-     "startSec": 19.627,
-     "endSec": 19.807
-    },
-    {
-     "text": "battery.",
-     "startSec": 19.807,
-     "endSec": 20.147
+     "text": "must.",
+     "startSec": 19.567,
+     "endSec": 19.767
     },
     {
      "text": "I",
-     "startSec": 20.147,
-     "endSec": 20.867
+     "startSec": 19.767,
+     "endSec": 20.587
     },
     {
      "text": "would",
-     "startSec": 20.867,
-     "endSec": 21.007
+     "startSec": 20.587,
+     "endSec": 20.747
     },
     {
      "text": "say",
-     "startSec": 21.007,
-     "endSec": 21.227
+     "startSec": 20.747,
+     "endSec": 20.967
     },
     {
      "text": "this",
-     "startSec": 21.227,
-     "endSec": 21.407
+     "startSec": 20.967,
+     "endSec": 21.167
     },
     {
      "text": "small",
-     "startSec": 21.407,
-     "endSec": 21.707
-    },
-    {
-     "text": "lantern",
-     "startSec": 21.707,
-     "endSec": 22.067
-    },
-    {
-     "text": "is",
-     "startSec": 22.067,
-     "endSec": 22.387
-    },
-    {
-     "text": "enough.",
-     "startSec": 22.387,
-     "endSec": 22.587
-    },
-    {
-     "text": "It",
-     "startSec": 22.587,
-     "endSec": 23.327
-    },
-    {
-     "text": "is",
-     "startSec": 23.327,
-     "endSec": 23.447
-    },
-    {
-     "text": "forty",
-     "startSec": 23.447,
-     "endSec": 23.727
-    },
-    {
-     "text": "hours",
-     "startSec": 23.727,
-     "endSec": 24.107
-    },
-    {
-     "text": "on",
-     "startSec": 24.107,
-     "endSec": 24.387
+     "startSec": 21.167,
+     "endSec": 21.467
     },
     {
      "text": "one",
-     "startSec": 24.387,
-     "endSec": 24.567
+     "startSec": 21.467,
+     "endSec": 21.727
+    },
+    {
+     "text": "is",
+     "startSec": 21.727,
+     "endSec": 21.887
+    },
+    {
+     "text": "enough.",
+     "startSec": 21.887,
+     "endSec": 22.127
+    },
+    {
+     "text": "It",
+     "startSec": 22.127,
+     "endSec": 22.867
+    },
+    {
+     "text": "lasts",
+     "startSec": 22.867,
+     "endSec": 23.027
+    },
+    {
+     "text": "forty",
+     "startSec": 23.027,
+     "endSec": 23.547
+    },
+    {
+     "text": "hours",
+     "startSec": 23.547,
+     "endSec": 23.907
+    },
+    {
+     "text": "on",
+     "startSec": 23.907,
+     "endSec": 24.167
+    },
+    {
+     "text": "one",
+     "startSec": 24.167,
+     "endSec": 24.347
     },
     {
      "text": "charge.",
-     "startSec": 24.567,
-     "endSec": 24.987
+     "startSec": 24.347,
+     "endSec": 24.747
     }
    ],
    "linking": [
     {
-     "span": "small lantern",
-     "type": "elision",
-     "ipa": "/smɔl‿ˈlæntərn/",
-     "noteJa": "small の語尾の /l/ が次の lantern の /l/ と重なって一つになり、「スモール ランタン」ではなく「スモーランタン」のように聞こえます。"
+     "span": "lantern is",
+     "type": "linking",
+     "ipa": "/ˈlæntərn‿ɪz/",
+     "noteJa": "lantern の語尾の /n/ が is の母音につながって、「ランタン イズ」ではなく「ランタニズ」のように一息で聞こえます。"
     },
     {
      "span": "is enough.",
@@ -567,140 +557,135 @@
   {
    "index": 4,
    "speaker": "male",
-   "startSec": 26.086,
-   "endSec": 31.477,
-   "text": "That looks good. How do I turn it on? I see a hook on the top, so I can hang it up.",
+   "startSec": 25.869,
+   "endSec": 31.227,
+   "text": "That looks good. How do I turn it on? I see a hook on top, so I can hang it up.",
    "translationJa": "良さそうですね。どうやって点けるんですか。上にフックがあるので、吊るせるんですね。",
    "chunks": [
     {
      "text": "That looks good. How do I turn it on?",
-     "startSec": 26.086,
-     "endSec": 27.946
+     "startSec": 25.869,
+     "endSec": 27.729
     },
     {
-     "text": "I see a hook on the top, so I can hang it up.",
-     "startSec": 28.406,
-     "endSec": 30.666
+     "text": "I see a hook on top, so I can hang it up.",
+     "startSec": 28.189,
+     "endSec": 30.389
     }
    ],
    "words": [
     {
      "text": "That",
-     "startSec": 26.086,
-     "endSec": 26.226
+     "startSec": 25.869,
+     "endSec": 26.009
     },
     {
      "text": "looks",
-     "startSec": 26.226,
-     "endSec": 26.386
+     "startSec": 26.009,
+     "endSec": 26.169
     },
     {
      "text": "good.",
-     "startSec": 26.386,
-     "endSec": 26.746
+     "startSec": 26.169,
+     "endSec": 26.529
     },
     {
      "text": "How",
-     "startSec": 27.086,
-     "endSec": 27.206
+     "startSec": 26.889,
+     "endSec": 26.989
     },
     {
      "text": "do",
-     "startSec": 27.206,
-     "endSec": 27.286
+     "startSec": 26.989,
+     "endSec": 27.069
     },
     {
      "text": "I",
-     "startSec": 27.286,
-     "endSec": 27.386
+     "startSec": 27.069,
+     "endSec": 27.169
     },
     {
      "text": "turn",
-     "startSec": 27.386,
-     "endSec": 27.586
+     "startSec": 27.169,
+     "endSec": 27.369
     },
     {
      "text": "it",
-     "startSec": 27.586,
-     "endSec": 27.746
+     "startSec": 27.369,
+     "endSec": 27.529
     },
     {
      "text": "on?",
-     "startSec": 27.746,
-     "endSec": 27.946
+     "startSec": 27.529,
+     "endSec": 27.729
     },
     {
      "text": "I",
-     "startSec": 28.406,
-     "endSec": 28.526
+     "startSec": 28.189,
+     "endSec": 28.309
     },
     {
      "text": "see",
-     "startSec": 28.526,
-     "endSec": 28.706
+     "startSec": 28.309,
+     "endSec": 28.489
     },
     {
      "text": "a",
-     "startSec": 28.706,
-     "endSec": 28.826
+     "startSec": 28.489,
+     "endSec": 28.609
     },
     {
      "text": "hook",
-     "startSec": 28.826,
-     "endSec": 28.986
+     "startSec": 28.609,
+     "endSec": 28.769
     },
     {
      "text": "on",
-     "startSec": 28.986,
-     "endSec": 29.126
-    },
-    {
-     "text": "the",
-     "startSec": 29.126,
-     "endSec": 29.246
+     "startSec": 28.769,
+     "endSec": 28.949
     },
     {
      "text": "top,",
-     "startSec": 29.246,
-     "endSec": 29.526
+     "startSec": 28.949,
+     "endSec": 29.229
     },
     {
      "text": "so",
-     "startSec": 29.806,
-     "endSec": 29.926
+     "startSec": 29.549,
+     "endSec": 29.669
     },
     {
      "text": "I",
-     "startSec": 29.926,
-     "endSec": 30.026
+     "startSec": 29.669,
+     "endSec": 29.769
     },
     {
      "text": "can",
-     "startSec": 30.026,
-     "endSec": 30.146
+     "startSec": 29.769,
+     "endSec": 29.889
     },
     {
      "text": "hang",
-     "startSec": 30.146,
-     "endSec": 30.326
+     "startSec": 29.889,
+     "endSec": 30.049
     },
     {
      "text": "it",
-     "startSec": 30.326,
-     "endSec": 30.466
+     "startSec": 30.049,
+     "endSec": 30.189
     },
     {
      "text": "up.",
-     "startSec": 30.466,
-     "endSec": 30.666
+     "startSec": 30.189,
+     "endSec": 30.389
     }
    ],
    "linking": [
     {
      "span": "do I",
      "type": "intrusion",
-     "ipa": "/duː‿w‿aɪ/",
-     "noteJa": "do の母音 /uː/ の後ろに /w/ が挟まって I につながり、「ドゥー アイ」ではなく「ドゥワイ」のように聞こえます。"
+     "ipa": "/du‿w‿aɪ/",
+     "noteJa": "do の母音 /u/ の後ろに /w/ が挟まって I につながり、「ドゥー アイ」ではなく「ドゥーワイ」のように聞こえます。"
     },
     {
      "span": "hang it",
@@ -713,301 +698,296 @@
   {
    "index": 5,
    "speaker": "female",
-   "startSec": 31.977,
-   "endSec": 39.167,
-   "text": "Just press the button on the side. You can see it from across the campsite at night, but it is not too bright to read by.",
-   "translationJa": "横のボタンを押すだけです。夜はキャンプ場の反対側からでも見えますが、読書には眩しすぎない明るさです。",
+   "startSec": 31.727,
+   "endSec": 38.775,
+   "text": "Just press the button on the side. You can see it from across the campsite at night, and it is bright enough to read by.",
+   "translationJa": "横のボタンを押すだけです。夜はキャンプ場の反対側からでも見えますし、本を読むのにも十分な明るさです。",
    "chunks": [
     {
      "text": "Just press the button on the side.",
-     "startSec": 31.977,
-     "endSec": 33.537
+     "startSec": 31.727,
+     "endSec": 33.287
     },
     {
-     "text": "You can see it from across the campsite at night, but it is not too bright to read by.",
-     "startSec": 34.057,
-     "endSec": 38.317
+     "text": "You can see it from across the campsite at night, and it is bright enough to read by.",
+     "startSec": 33.287,
+     "endSec": 37.907
     }
    ],
    "words": [
     {
      "text": "Just",
-     "startSec": 31.977,
-     "endSec": 32.197
+     "startSec": 31.727,
+     "endSec": 31.947
     },
     {
      "text": "press",
-     "startSec": 32.197,
-     "endSec": 32.457
+     "startSec": 31.947,
+     "endSec": 32.207
     },
     {
      "text": "the",
-     "startSec": 32.457,
-     "endSec": 32.677
+     "startSec": 32.207,
+     "endSec": 32.427
     },
     {
      "text": "button",
-     "startSec": 32.677,
-     "endSec": 32.857
+     "startSec": 32.427,
+     "endSec": 32.647
     },
     {
      "text": "on",
-     "startSec": 32.857,
-     "endSec": 33.117
+     "startSec": 32.647,
+     "endSec": 32.867
     },
     {
      "text": "the",
-     "startSec": 33.117,
-     "endSec": 33.237
+     "startSec": 32.867,
+     "endSec": 32.967
     },
     {
      "text": "side.",
-     "startSec": 33.237,
-     "endSec": 33.537
+     "startSec": 32.967,
+     "endSec": 33.287
     },
     {
      "text": "You",
-     "startSec": 34.057,
-     "endSec": 34.177
+     "startSec": 33.287,
+     "endSec": 33.927
     },
     {
      "text": "can",
-     "startSec": 34.177,
-     "endSec": 34.317
+     "startSec": 33.927,
+     "endSec": 34.047
     },
     {
      "text": "see",
-     "startSec": 34.317,
-     "endSec": 34.557
+     "startSec": 34.047,
+     "endSec": 34.307
     },
     {
      "text": "it",
-     "startSec": 34.557,
-     "endSec": 34.697
+     "startSec": 34.307,
+     "endSec": 34.447
     },
     {
      "text": "from",
-     "startSec": 34.697,
-     "endSec": 34.837
+     "startSec": 34.447,
+     "endSec": 34.587
     },
     {
      "text": "across",
-     "startSec": 34.837,
-     "endSec": 35.037
+     "startSec": 34.587,
+     "endSec": 34.787
     },
     {
      "text": "the",
-     "startSec": 35.037,
-     "endSec": 35.357
+     "startSec": 34.787,
+     "endSec": 35.107
     },
     {
      "text": "campsite",
-     "startSec": 35.357,
-     "endSec": 35.857
+     "startSec": 35.107,
+     "endSec": 35.627
     },
     {
      "text": "at",
-     "startSec": 35.857,
-     "endSec": 36.017
+     "startSec": 35.627,
+     "endSec": 35.787
     },
     {
      "text": "night,",
-     "startSec": 36.017,
-     "endSec": 36.257
+     "startSec": 35.787,
+     "endSec": 36.027
     },
     {
-     "text": "but",
-     "startSec": 36.657,
-     "endSec": 36.757
+     "text": "and",
+     "startSec": 36.447,
+     "endSec": 36.567
     },
     {
      "text": "it",
-     "startSec": 36.757,
-     "endSec": 36.877
+     "startSec": 36.567,
+     "endSec": 36.667
     },
     {
      "text": "is",
-     "startSec": 36.877,
-     "endSec": 36.997
-    },
-    {
-     "text": "not",
-     "startSec": 36.997,
-     "endSec": 37.197
-    },
-    {
-     "text": "too",
-     "startSec": 37.197,
-     "endSec": 37.437
+     "startSec": 36.667,
+     "endSec": 36.767
     },
     {
      "text": "bright",
-     "startSec": 37.437,
-     "endSec": 37.657
+     "startSec": 36.767,
+     "endSec": 37.027
+    },
+    {
+     "text": "enough",
+     "startSec": 37.027,
+     "endSec": 37.267
     },
     {
      "text": "to",
-     "startSec": 37.657,
-     "endSec": 37.917
+     "startSec": 37.267,
+     "endSec": 37.487
     },
     {
      "text": "read",
-     "startSec": 37.917,
-     "endSec": 38.057
+     "startSec": 37.487,
+     "endSec": 37.647
     },
     {
      "text": "by.",
-     "startSec": 38.057,
-     "endSec": 38.317
+     "startSec": 37.647,
+     "endSec": 37.907
     }
    ],
    "linking": [
     {
      "span": "button on",
      "type": "linking",
-     "ipa": "/ˈbʌtn‿ɑn/",
-     "noteJa": "button の語尾の /n/ が on の母音につながって、「ボタン オン」ではなく「バットノン」のように一息で聞こえます。"
+     "ipa": "/ˈbʌʔn̩‿ɑn/",
+     "noteJa": "button の語尾の /n/ が on の母音につながって (button の /t/ は喉で軽く止まる音になる)、「ボタン オン」ではなく「バッノン」のように一息で聞こえます。"
     },
     {
      "span": "see it",
      "type": "intrusion",
-     "ipa": "/siː‿j‿ɪt/",
-     "noteJa": "see の母音 /iː/ の後ろに /j/ が挟まって it につながり、「シー イット」ではなく「シーヤイト」のように聞こえます。"
+     "ipa": "/si‿j‿ɪt/",
+     "noteJa": "see の母音 /i/ の後ろに軽くヤ行の /j/ が挟まって it につながり、「シー イット」ではなく「シーィット」のように一息で聞こえます。"
     }
    ]
   },
   {
    "index": 6,
    "speaker": "male",
-   "startSec": 39.667,
-   "endSec": 46.287,
+   "startSec": 39.275,
+   "endSec": 45.895,
    "text": "Great. I also need a sleeping bag. It goes down to about forty degrees at night, so I want something warm.",
    "translationJa": "いいですね。それと寝袋も必要です。夜は気温が 40 度 (約 4 ℃) まで下がるので、暖かいものがいいんです。",
    "chunks": [
     {
      "text": "Great. I also need a sleeping bag.",
-     "startSec": 39.667,
-     "endSec": 41.607
+     "startSec": 39.275,
+     "endSec": 41.215
     },
     {
      "text": "It goes down to about forty degrees at night, so I want something warm.",
-     "startSec": 42.067,
-     "endSec": 45.427
+     "startSec": 41.675,
+     "endSec": 45.035
     }
    ],
    "words": [
     {
      "text": "Great.",
-     "startSec": 39.667,
-     "endSec": 39.907
+     "startSec": 39.275,
+     "endSec": 39.515
     },
     {
      "text": "I",
-     "startSec": 40.287,
-     "endSec": 40.387
+     "startSec": 39.895,
+     "endSec": 39.995
     },
     {
      "text": "also",
-     "startSec": 40.387,
-     "endSec": 40.547
+     "startSec": 39.995,
+     "endSec": 40.155
     },
     {
      "text": "need",
-     "startSec": 40.547,
-     "endSec": 40.847
+     "startSec": 40.155,
+     "endSec": 40.455
     },
     {
      "text": "a",
-     "startSec": 40.847,
-     "endSec": 40.967
+     "startSec": 40.455,
+     "endSec": 40.575
     },
     {
      "text": "sleeping",
-     "startSec": 40.967,
-     "endSec": 41.207
+     "startSec": 40.575,
+     "endSec": 40.815
     },
     {
      "text": "bag.",
-     "startSec": 41.207,
-     "endSec": 41.607
+     "startSec": 40.815,
+     "endSec": 41.215
     },
     {
      "text": "It",
-     "startSec": 42.067,
-     "endSec": 42.187
+     "startSec": 41.675,
+     "endSec": 41.795
     },
     {
      "text": "goes",
-     "startSec": 42.187,
-     "endSec": 42.347
+     "startSec": 41.795,
+     "endSec": 41.955
     },
     {
      "text": "down",
-     "startSec": 42.347,
-     "endSec": 42.627
+     "startSec": 41.955,
+     "endSec": 42.235
     },
     {
      "text": "to",
-     "startSec": 42.627,
-     "endSec": 42.807
+     "startSec": 42.235,
+     "endSec": 42.415
     },
     {
      "text": "about",
-     "startSec": 42.807,
-     "endSec": 42.987
+     "startSec": 42.415,
+     "endSec": 42.595
     },
     {
      "text": "forty",
-     "startSec": 42.987,
-     "endSec": 43.327
+     "startSec": 42.595,
+     "endSec": 42.935
     },
     {
      "text": "degrees",
-     "startSec": 43.327,
-     "endSec": 43.647
+     "startSec": 42.935,
+     "endSec": 43.255
     },
     {
      "text": "at",
-     "startSec": 43.647,
-     "endSec": 43.927
+     "startSec": 43.255,
+     "endSec": 43.535
     },
     {
      "text": "night,",
-     "startSec": 43.927,
-     "endSec": 44.167
+     "startSec": 43.535,
+     "endSec": 43.775
     },
     {
      "text": "so",
-     "startSec": 44.427,
-     "endSec": 44.527
+     "startSec": 44.035,
+     "endSec": 44.135
     },
     {
      "text": "I",
-     "startSec": 44.527,
-     "endSec": 44.627
+     "startSec": 44.135,
+     "endSec": 44.235
     },
     {
      "text": "want",
-     "startSec": 44.627,
-     "endSec": 44.787
+     "startSec": 44.235,
+     "endSec": 44.395
     },
     {
      "text": "something",
-     "startSec": 44.787,
-     "endSec": 45.047
+     "startSec": 44.395,
+     "endSec": 44.655
     },
     {
      "text": "warm.",
-     "startSec": 45.047,
-     "endSec": 45.427
+     "startSec": 44.655,
+     "endSec": 45.035
     }
    ],
    "linking": [
     {
-     "span": "goes down",
-     "type": "linking",
-     "ipa": "/ɡoʊz‿daʊn/",
-     "noteJa": "goes の語尾の /z/ が down の /d/ にそのままつながって、「ゴーズ ダウン」ではなく「ゴウズダウン」のように一息で聞こえます。"
+     "span": "want something",
+     "type": "elision",
+     "ipa": "/wɑn‿ˈsʌmθɪŋ/",
+     "noteJa": "want の語尾の /t/ が次の something の /s/ の前で抜けて、「ウォント サムシング」ではなく「ワンサムシング」のように聞こえます。"
     },
     {
      "span": "so I",
@@ -1020,155 +1000,155 @@
   {
    "index": 7,
    "speaker": "female",
-   "startSec": 46.787,
-   "endSec": 53.544,
+   "startSec": 46.395,
+   "endSec": 53.151,
    "text": "This one is rated to thirty degrees. It is a little heavier, but you will be glad to have it at four in the morning.",
-   "translationJa": "こちらは 30 度 (約 −1 ℃) まで対応しています。少し重いですが、朝 4 時には持ってきてよかったと思うと思いますよ。",
+   "translationJa": "こちらは 30 度 (約 −1 ℃) まで対応しています。少し重いですが、朝 4 時にはきっと持ってきてよかったと思いますよ。",
    "chunks": [
     {
      "text": "This one is rated to thirty degrees.",
-     "startSec": 46.787,
-     "endSec": 48.407
+     "startSec": 46.395,
+     "endSec": 48.015
     },
     {
      "text": "It is a little heavier, but you will be glad to have it at four in the morning.",
-     "startSec": 49.087,
-     "endSec": 52.627
+     "startSec": 48.695,
+     "endSec": 52.235
     }
    ],
    "words": [
     {
      "text": "This",
-     "startSec": 46.787,
-     "endSec": 46.987
+     "startSec": 46.395,
+     "endSec": 46.595
     },
     {
      "text": "one",
-     "startSec": 46.987,
-     "endSec": 47.167
+     "startSec": 46.595,
+     "endSec": 46.775
     },
     {
      "text": "is",
-     "startSec": 47.167,
-     "endSec": 47.327
+     "startSec": 46.775,
+     "endSec": 46.935
     },
     {
      "text": "rated",
-     "startSec": 47.327,
-     "endSec": 47.547
+     "startSec": 46.935,
+     "endSec": 47.155
     },
     {
      "text": "to",
-     "startSec": 47.547,
-     "endSec": 47.807
+     "startSec": 47.155,
+     "endSec": 47.415
     },
     {
      "text": "thirty",
-     "startSec": 47.807,
-     "endSec": 48.047
+     "startSec": 47.415,
+     "endSec": 47.655
     },
     {
      "text": "degrees.",
-     "startSec": 48.047,
-     "endSec": 48.407
+     "startSec": 47.655,
+     "endSec": 48.015
     },
     {
      "text": "It",
-     "startSec": 49.087,
-     "endSec": 49.267
+     "startSec": 48.695,
+     "endSec": 48.875
     },
     {
      "text": "is",
-     "startSec": 49.267,
-     "endSec": 49.347
+     "startSec": 48.875,
+     "endSec": 48.955
     },
     {
      "text": "a",
-     "startSec": 49.347,
-     "endSec": 49.467
+     "startSec": 48.955,
+     "endSec": 49.075
     },
     {
      "text": "little",
-     "startSec": 49.467,
-     "endSec": 49.647
+     "startSec": 49.075,
+     "endSec": 49.255
     },
     {
      "text": "heavier,",
-     "startSec": 49.647,
-     "endSec": 50.047
+     "startSec": 49.255,
+     "endSec": 49.655
     },
     {
      "text": "but",
-     "startSec": 50.447,
-     "endSec": 50.567
+     "startSec": 50.055,
+     "endSec": 50.175
     },
     {
      "text": "you",
-     "startSec": 50.567,
-     "endSec": 50.707
+     "startSec": 50.175,
+     "endSec": 50.315
     },
     {
      "text": "will",
-     "startSec": 50.707,
-     "endSec": 50.827
+     "startSec": 50.315,
+     "endSec": 50.435
     },
     {
      "text": "be",
-     "startSec": 50.827,
-     "endSec": 50.947
+     "startSec": 50.435,
+     "endSec": 50.555
     },
     {
      "text": "glad",
-     "startSec": 50.947,
-     "endSec": 51.187
+     "startSec": 50.555,
+     "endSec": 50.795
     },
     {
      "text": "to",
-     "startSec": 51.187,
-     "endSec": 51.367
+     "startSec": 50.795,
+     "endSec": 50.975
     },
     {
      "text": "have",
-     "startSec": 51.367,
-     "endSec": 51.567
+     "startSec": 50.975,
+     "endSec": 51.175
     },
     {
      "text": "it",
-     "startSec": 51.567,
-     "endSec": 51.667
+     "startSec": 51.175,
+     "endSec": 51.275
     },
     {
      "text": "at",
-     "startSec": 51.667,
-     "endSec": 51.767
+     "startSec": 51.275,
+     "endSec": 51.375
     },
     {
      "text": "four",
-     "startSec": 51.767,
-     "endSec": 52.007
+     "startSec": 51.375,
+     "endSec": 51.615
     },
     {
      "text": "in",
-     "startSec": 52.007,
-     "endSec": 52.287
+     "startSec": 51.615,
+     "endSec": 51.895
     },
     {
      "text": "the",
-     "startSec": 52.287,
-     "endSec": 52.347
+     "startSec": 51.895,
+     "endSec": 51.955
     },
     {
      "text": "morning.",
-     "startSec": 52.347,
-     "endSec": 52.627
+     "startSec": 51.955,
+     "endSec": 52.235
     }
    ],
    "linking": [
     {
      "span": "It is",
-     "type": "linking",
-     "ipa": "/ɪt‿ɪz/",
-     "noteJa": "It の語尾の /t/ が is の母音につながって、「イット イズ」ではなく「イティズ」のように一息で聞こえます。"
+     "type": "flapping",
+     "ipa": "/ɪɾɪz/",
+     "noteJa": "It の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、is の母音につながって、「イット イズ」ではなく「イリズ」のように聞こえます。"
     },
     {
      "span": "have it",
@@ -1181,132 +1161,132 @@
   {
    "index": 8,
    "speaker": "male",
-   "startSec": 54.044,
-   "endSec": 60.275,
-   "text": "I agree. And my wife tends to get cold easily, so I will take two of them. How much are they together?",
-   "translationJa": "同感です。妻は寒がりなので、2 つ買います。合わせていくらになりますか。",
+   "startSec": 53.651,
+   "endSec": 60.205,
+   "text": "I agree. And my wife tends to get cold easily, so I will take two of them. How much is everything together?",
+   "translationJa": "そうですね。妻は寒がりなので、2 つ買います。全部合わせていくらになりますか。",
    "chunks": [
     {
      "text": "I agree. And my wife tends to get cold easily, so I will take two of them.",
-     "startSec": 54.044,
-     "endSec": 58.044
+     "startSec": 53.651,
+     "endSec": 57.671
     },
     {
-     "text": "How much are they together?",
-     "startSec": 58.804,
-     "endSec": 59.604
+     "text": "How much is everything together?",
+     "startSec": 58.411,
+     "endSec": 59.551
     }
    ],
    "words": [
     {
      "text": "I",
-     "startSec": 54.044,
-     "endSec": 54.124
+     "startSec": 53.651,
+     "endSec": 53.731
     },
     {
      "text": "agree.",
-     "startSec": 54.124,
-     "endSec": 54.444
+     "startSec": 53.731,
+     "endSec": 54.051
     },
     {
      "text": "And",
-     "startSec": 54.824,
-     "endSec": 54.984
+     "startSec": 54.431,
+     "endSec": 54.591
     },
     {
      "text": "my",
-     "startSec": 54.984,
-     "endSec": 55.104
+     "startSec": 54.591,
+     "endSec": 54.711
     },
     {
      "text": "wife",
-     "startSec": 55.104,
-     "endSec": 55.364
+     "startSec": 54.711,
+     "endSec": 54.951
     },
     {
      "text": "tends",
-     "startSec": 55.364,
-     "endSec": 55.584
+     "startSec": 54.951,
+     "endSec": 55.191
     },
     {
      "text": "to",
-     "startSec": 55.584,
-     "endSec": 55.784
+     "startSec": 55.191,
+     "endSec": 55.391
     },
     {
      "text": "get",
-     "startSec": 55.784,
-     "endSec": 55.904
+     "startSec": 55.391,
+     "endSec": 55.531
     },
     {
      "text": "cold",
-     "startSec": 55.904,
-     "endSec": 56.164
+     "startSec": 55.531,
+     "endSec": 55.771
     },
     {
      "text": "easily,",
-     "startSec": 56.164,
-     "endSec": 56.644
+     "startSec": 55.771,
+     "endSec": 56.251
     },
     {
      "text": "so",
-     "startSec": 56.984,
-     "endSec": 57.084
+     "startSec": 56.591,
+     "endSec": 56.691
     },
     {
      "text": "I",
-     "startSec": 57.084,
-     "endSec": 57.184
+     "startSec": 56.691,
+     "endSec": 56.791
     },
     {
      "text": "will",
-     "startSec": 57.184,
-     "endSec": 57.304
+     "startSec": 56.791,
+     "endSec": 56.911
     },
     {
      "text": "take",
-     "startSec": 57.304,
-     "endSec": 57.484
+     "startSec": 56.911,
+     "endSec": 57.091
     },
     {
      "text": "two",
-     "startSec": 57.484,
-     "endSec": 57.724
+     "startSec": 57.091,
+     "endSec": 57.331
     },
     {
      "text": "of",
-     "startSec": 57.724,
-     "endSec": 57.864
+     "startSec": 57.331,
+     "endSec": 57.471
     },
     {
      "text": "them.",
-     "startSec": 57.864,
-     "endSec": 58.044
+     "startSec": 57.471,
+     "endSec": 57.671
     },
     {
      "text": "How",
-     "startSec": 58.804,
-     "endSec": 58.924
+     "startSec": 58.411,
+     "endSec": 58.531
     },
     {
      "text": "much",
-     "startSec": 58.924,
-     "endSec": 59.044
+     "startSec": 58.531,
+     "endSec": 58.651
     },
     {
-     "text": "are",
-     "startSec": 59.044,
-     "endSec": 59.224
+     "text": "is",
+     "startSec": 58.651,
+     "endSec": 58.831
     },
     {
-     "text": "they",
-     "startSec": 59.224,
-     "endSec": 59.344
+     "text": "everything",
+     "startSec": 58.831,
+     "endSec": 59.091
     },
     {
      "text": "together?",
-     "startSec": 59.344,
-     "endSec": 59.604
+     "startSec": 59.091,
+     "endSec": 59.551
     }
    ],
    "linking": [
@@ -1319,7 +1299,7 @@
     {
      "span": "two of",
      "type": "intrusion",
-     "ipa": "/tuː‿w‿əv/",
+     "ipa": "/tu‿w‿əv/",
      "noteJa": "two の母音 /uː/ の後ろに /w/ が挟まって of につながり、「トゥー オブ」ではなく「トゥーワヴ」のように聞こえます。"
     }
    ]
@@ -1327,155 +1307,155 @@
   {
    "index": 9,
    "speaker": "female",
-   "startSec": 60.775,
-   "endSec": 69.691,
+   "startSec": 60.705,
+   "endSec": 69.621,
    "text": "Each bag is sixty dollars, so two would be one hundred and twenty. The lantern is twenty-five, so you are at one hundred and forty-five.",
    "translationJa": "寝袋は 1 つ 60 ドルなので、2 つで 120 ドルです。ランタンが 25 ドルなので、合計は 145 ドルになります。",
    "chunks": [
     {
      "text": "Each bag is sixty dollars, so two would be one hundred and twenty.",
-     "startSec": 60.775,
-     "endSec": 63.915
+     "startSec": 60.705,
+     "endSec": 63.845
     },
     {
      "text": "The lantern is twenty-five, so you are at one hundred and forty-five.",
-     "startSec": 65.255,
-     "endSec": 68.435
+     "startSec": 65.185,
+     "endSec": 68.365
     }
    ],
    "words": [
     {
      "text": "Each",
-     "startSec": 60.775,
-     "endSec": 60.995
+     "startSec": 60.705,
+     "endSec": 60.925
     },
     {
      "text": "bag",
-     "startSec": 60.995,
-     "endSec": 61.215
+     "startSec": 60.925,
+     "endSec": 61.145
     },
     {
      "text": "is",
-     "startSec": 61.215,
-     "endSec": 61.455
+     "startSec": 61.145,
+     "endSec": 61.385
     },
     {
      "text": "sixty",
-     "startSec": 61.455,
-     "endSec": 61.64
+     "startSec": 61.385,
+     "endSec": 61.57
     },
     {
      "text": "dollars,",
-     "startSec": 61.64,
-     "endSec": 61.935
+     "startSec": 61.57,
+     "endSec": 61.865
     },
     {
      "text": "so",
-     "startSec": 62.615,
-     "endSec": 62.815
+     "startSec": 62.545,
+     "endSec": 62.745
     },
     {
      "text": "two",
-     "startSec": 62.815,
-     "endSec": 63.055
+     "startSec": 62.745,
+     "endSec": 62.985
     },
     {
      "text": "would",
-     "startSec": 63.055,
-     "endSec": 63.255
+     "startSec": 62.985,
+     "endSec": 63.185
     },
     {
      "text": "be",
-     "startSec": 63.255,
-     "endSec": 63.375
+     "startSec": 63.185,
+     "endSec": 63.305
     },
     {
      "text": "one",
-     "startSec": 63.375,
-     "endSec": 63.456
+     "startSec": 63.305,
+     "endSec": 63.386
     },
     {
      "text": "hundred",
-     "startSec": 63.456,
-     "endSec": 63.645
+     "startSec": 63.386,
+     "endSec": 63.575
     },
     {
      "text": "and",
-     "startSec": 63.645,
-     "endSec": 63.726
+     "startSec": 63.575,
+     "endSec": 63.656
     },
     {
      "text": "twenty.",
-     "startSec": 63.726,
-     "endSec": 63.915
+     "startSec": 63.656,
+     "endSec": 63.845
     },
     {
      "text": "The",
-     "startSec": 65.255,
-     "endSec": 65.375
+     "startSec": 65.185,
+     "endSec": 65.305
     },
     {
      "text": "lantern",
-     "startSec": 65.375,
-     "endSec": 65.575
+     "startSec": 65.305,
+     "endSec": 65.505
     },
     {
      "text": "is",
-     "startSec": 65.575,
-     "endSec": 65.915
+     "startSec": 65.505,
+     "endSec": 65.845
     },
     {
      "text": "twenty-five,",
-     "startSec": 65.915,
-     "endSec": 66.275
+     "startSec": 65.845,
+     "endSec": 66.205
     },
     {
      "text": "so",
-     "startSec": 66.935,
-     "endSec": 67.075
+     "startSec": 66.865,
+     "endSec": 67.005
     },
     {
      "text": "you",
-     "startSec": 67.075,
-     "endSec": 67.235
+     "startSec": 67.005,
+     "endSec": 67.165
     },
     {
      "text": "are",
-     "startSec": 67.235,
-     "endSec": 67.355
+     "startSec": 67.165,
+     "endSec": 67.285
     },
     {
      "text": "at",
-     "startSec": 67.355,
-     "endSec": 67.495
+     "startSec": 67.285,
+     "endSec": 67.425
     },
     {
      "text": "one",
-     "startSec": 67.495,
-     "endSec": 67.613
+     "startSec": 67.425,
+     "endSec": 67.542
     },
     {
      "text": "hundred",
-     "startSec": 67.613,
-     "endSec": 67.887
+     "startSec": 67.542,
+     "endSec": 67.817
     },
     {
      "text": "and",
-     "startSec": 67.887,
-     "endSec": 68.004
+     "startSec": 67.817,
+     "endSec": 67.934
     },
     {
      "text": "forty-five.",
-     "startSec": 68.004,
-     "endSec": 68.435
+     "startSec": 67.934,
+     "endSec": 68.365
     }
    ],
    "linking": [
     {
-     "span": "is twenty-five,",
+     "span": "bag is",
      "type": "linking",
-     "ipa": "/ɪz‿ˈtwɛni/",
-     "noteJa": "is の語尾の /z/ が twenty-five の /t/ にそのままつながって、「イズ トゥエンティファイヴ」ではなく「イズトゥエンティファイヴ」のように一息で聞こえます。"
+     "ipa": "/bæɡ‿ɪz/",
+     "noteJa": "bag の語尾の /ɡ/ が is の母音にそのままつながって、「バッグ イズ」ではなく「バギズ」のように一息で聞こえます。"
     },
     {
      "span": "you are",
@@ -1488,107 +1468,107 @@
   {
    "index": 10,
    "speaker": "male",
-   "startSec": 70.191,
-   "endSec": 74.687,
+   "startSec": 70.121,
+   "endSec": 74.617,
    "text": "Sounds fair. Do you take cash, or should I go out to the car for my card?",
    "translationJa": "妥当ですね。現金は使えますか。それともカードを取りに車まで戻った方がいいですか。",
    "chunks": [
     {
      "text": "Sounds fair. Do you take cash,",
-     "startSec": 70.191,
-     "endSec": 71.971
+     "startSec": 70.121,
+     "endSec": 71.901
     },
     {
      "text": "or should I go out to the car for my card?",
-     "startSec": 71.971,
-     "endSec": 73.831
+     "startSec": 71.901,
+     "endSec": 73.761
     }
    ],
    "words": [
     {
      "text": "Sounds",
-     "startSec": 70.191,
-     "endSec": 70.451
+     "startSec": 70.121,
+     "endSec": 70.381
     },
     {
      "text": "fair.",
-     "startSec": 70.451,
-     "endSec": 70.851
+     "startSec": 70.381,
+     "endSec": 70.781
     },
     {
      "text": "Do",
-     "startSec": 71.191,
-     "endSec": 71.351
+     "startSec": 71.121,
+     "endSec": 71.281
     },
     {
      "text": "you",
-     "startSec": 71.351,
-     "endSec": 71.431
+     "startSec": 71.281,
+     "endSec": 71.361
     },
     {
      "text": "take",
-     "startSec": 71.431,
-     "endSec": 71.611
+     "startSec": 71.361,
+     "endSec": 71.541
     },
     {
      "text": "cash,",
-     "startSec": 71.611,
-     "endSec": 71.971
+     "startSec": 71.541,
+     "endSec": 71.901
     },
     {
      "text": "or",
-     "startSec": 71.971,
-     "endSec": 72.311
+     "startSec": 71.901,
+     "endSec": 72.241
     },
     {
      "text": "should",
-     "startSec": 72.311,
-     "endSec": 72.471
+     "startSec": 72.241,
+     "endSec": 72.401
     },
     {
      "text": "I",
-     "startSec": 72.471,
-     "endSec": 72.591
+     "startSec": 72.401,
+     "endSec": 72.521
     },
     {
      "text": "go",
-     "startSec": 72.591,
-     "endSec": 72.731
+     "startSec": 72.521,
+     "endSec": 72.661
     },
     {
      "text": "out",
-     "startSec": 72.731,
-     "endSec": 72.851
+     "startSec": 72.661,
+     "endSec": 72.781
     },
     {
      "text": "to",
-     "startSec": 72.851,
-     "endSec": 72.971
+     "startSec": 72.781,
+     "endSec": 72.901
     },
     {
      "text": "the",
-     "startSec": 72.971,
-     "endSec": 73.071
+     "startSec": 72.901,
+     "endSec": 73.001
     },
     {
      "text": "car",
-     "startSec": 73.071,
-     "endSec": 73.251
+     "startSec": 73.001,
+     "endSec": 73.181
     },
     {
      "text": "for",
-     "startSec": 73.251,
-     "endSec": 73.451
+     "startSec": 73.181,
+     "endSec": 73.381
     },
     {
      "text": "my",
-     "startSec": 73.451,
-     "endSec": 73.571
+     "startSec": 73.381,
+     "endSec": 73.501
     },
     {
      "text": "card?",
-     "startSec": 73.571,
-     "endSec": 73.831
+     "startSec": 73.501,
+     "endSec": 73.761
     }
    ],
    "linking": [
@@ -1603,122 +1583,122 @@
   {
    "index": 11,
    "speaker": "female",
-   "startSec": 75.187,
-   "endSec": 80.577,
+   "startSec": 75.117,
+   "endSec": 80.507,
    "text": "Either is fine. There is an outlet by the door if you want to test the lantern before you go.",
    "translationJa": "どちらでも大丈夫です。お帰り前にランタンを試したい場合は、ドアのそばにコンセントがありますよ。",
    "chunks": [
     {
      "text": "Either is fine.",
-     "startSec": 75.187,
-     "endSec": 75.927
+     "startSec": 75.117,
+     "endSec": 75.857
     },
     {
      "text": "There is an outlet by the door if you want to test the lantern before you go.",
-     "startSec": 76.307,
-     "endSec": 79.707
+     "startSec": 76.237,
+     "endSec": 79.637
     }
    ],
    "words": [
     {
      "text": "Either",
-     "startSec": 75.187,
-     "endSec": 75.427
+     "startSec": 75.117,
+     "endSec": 75.357
     },
     {
      "text": "is",
-     "startSec": 75.427,
-     "endSec": 75.627
+     "startSec": 75.357,
+     "endSec": 75.557
     },
     {
      "text": "fine.",
-     "startSec": 75.627,
-     "endSec": 75.927
+     "startSec": 75.557,
+     "endSec": 75.857
     },
     {
      "text": "There",
-     "startSec": 76.307,
-     "endSec": 76.507
+     "startSec": 76.237,
+     "endSec": 76.437
     },
     {
      "text": "is",
-     "startSec": 76.507,
-     "endSec": 76.607
+     "startSec": 76.437,
+     "endSec": 76.537
     },
     {
      "text": "an",
-     "startSec": 76.607,
-     "endSec": 76.747
+     "startSec": 76.537,
+     "endSec": 76.677
     },
     {
      "text": "outlet",
-     "startSec": 76.747,
-     "endSec": 76.947
+     "startSec": 76.677,
+     "endSec": 76.877
     },
     {
      "text": "by",
-     "startSec": 76.947,
-     "endSec": 77.307
+     "startSec": 76.877,
+     "endSec": 77.237
     },
     {
      "text": "the",
-     "startSec": 77.307,
-     "endSec": 77.427
+     "startSec": 77.237,
+     "endSec": 77.357
     },
     {
      "text": "door",
-     "startSec": 77.427,
-     "endSec": 77.647
+     "startSec": 77.357,
+     "endSec": 77.577
     },
     {
      "text": "if",
-     "startSec": 77.647,
-     "endSec": 77.887
+     "startSec": 77.577,
+     "endSec": 77.817
     },
     {
      "text": "you",
-     "startSec": 77.887,
-     "endSec": 77.987
+     "startSec": 77.817,
+     "endSec": 77.917
     },
     {
      "text": "want",
-     "startSec": 77.987,
-     "endSec": 78.147
+     "startSec": 77.917,
+     "endSec": 78.077
     },
     {
      "text": "to",
-     "startSec": 78.147,
-     "endSec": 78.307
+     "startSec": 78.077,
+     "endSec": 78.237
     },
     {
      "text": "test",
-     "startSec": 78.307,
-     "endSec": 78.507
+     "startSec": 78.237,
+     "endSec": 78.437
     },
     {
      "text": "the",
-     "startSec": 78.507,
-     "endSec": 78.707
+     "startSec": 78.437,
+     "endSec": 78.637
     },
     {
      "text": "lantern",
-     "startSec": 78.707,
-     "endSec": 78.927
+     "startSec": 78.637,
+     "endSec": 78.857
     },
     {
      "text": "before",
-     "startSec": 78.927,
-     "endSec": 79.307
+     "startSec": 78.857,
+     "endSec": 79.237
     },
     {
      "text": "you",
-     "startSec": 79.307,
-     "endSec": 79.527
+     "startSec": 79.237,
+     "endSec": 79.457
     },
     {
      "text": "go.",
-     "startSec": 79.527,
-     "endSec": 79.707
+     "startSec": 79.457,
+     "endSec": 79.637
     }
    ],
    "linking": [
