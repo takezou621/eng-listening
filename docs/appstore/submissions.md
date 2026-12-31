@@ -253,6 +253,23 @@ v1.49 の申請記録 PR #247 は open のまま未マージ (後続 PR との�
 ## v1.49 (build 61) — 2026-12-28 (希少音変化レッスン拡充・第 25 波 #104 weak-form 補強 + intrusion 補強 + v1.48 承認記録)
 
 - セッション開始: **2026-12-28 08:23 JST** (提出期限 11:23 JST)。v1.48 (build 60) の公開検知 (iTunes Lookup jp = 1.48 @ `currentVersionReleaseDate = 2026-12-22T21:58:41Z` = `2026-12-23 06:58:41 JST`、監督側 2026-12-23 07:09 JST 定期チェック。本セッションが 2026-12-28 08:24 JST に再確認) により自動開始 (オーナー決定 2026-12-07 / 2026-12-14)。release-prep #245。開始時の Mac mini 負荷は load averages 1.17 / 1.15 / 1.10 (上位は node 22.9%。TTS・アライメント中は load averages 105.75 / 70.43 / 40.91、上位は Spotlight の mds_stores 203.9% と iOS シミュレータのシステムプロセスで、他作業・システムによるものと判断して止めていない)。TTS・アライメントは直列で実行した。
+- 所要: セッション開始 08:23 JST → 提出 **09:34:20 JST** = **約 1 時間 11 分** (期限内)。マージ 09:02 → 提出 09:34。
+- 提出経路の記録 (本節は申請記録 PR で追記):
+
+| 工程 | 経路 | 時刻 (JST) | 結果 |
+|---|---|---|---|
+| 版上げ PR | PR #246 (`feat/v1.49-wave25`) → squash merge `4991878` (09:02:09)。独立レビュー (DSH サブエージェント 2 回) の指摘と CodeRabbit 9 スレッドを `af12a56`・`92b57f4` で反映し、スレッドはすべて解決済み。cubic は最終 head `92b57f4` の check run (cubic-dev-ai) で neutral (指摘なし)、GitGuardian は pass | 08:42 作成 → 09:02 マージ | **MERGED** |
+| upload | GitHub Actions `appstore.yml` `mode=upload` (version 1.49 / build 61)、**self-hosted ランナー `m1-eng-listening`**、ref `main` = `4991878` | 09:02:16–09:13:08 (run 52191952567、約 11 分) | **success** (1 回目)。`UPLOAD SUCCEEDED with no errors` / `No errors uploading archive` |
+| 用途文字列ゲート (最終バイナリ) | `[4/7]` 生成直後の `ios/app/Info.plist` と `[6/7]` アーカイブ済み `.app` の Info.plist の両方で全 `NS*UsageDescription` を抽出 | 09:03 / 09:12 | 2 件のみ: `NSMicrophoneUsageDescription` = 確定文 (シャドーイング練習であなたの発音を録音し、この端末の中でお手本の音声と聞き比べるために使用します。録音した音声が外部に送信されることはありません)、`NSLocalNetworkUsageDescription` = Expo Dev Launcher の既知の例外 (v1.1 以降同じ)。デフォルト文・汎用文なし。**制約**: `.ipa` はランナーの work dir にあり run 終了後のクリーンアップで消えるため、`.ipa` 展開後の `.app` では無く同じアーカイブの `.app/Info.plist` で監査した (v1.48 と同じ制約) |
+| build 61 | ASC API: id `d73d3a25-a1a6-4b81-9f31-53fdcb70f775`、uploadedDate `2026-12-27T16:13:49-08:00` (= 09:13:49 JST) | 09:25:21 | **VALID**、`usesNonExemptEncryption` は null → ASC API PATCH で `false` (09:25、応答で確認) |
+| apply | `mode=apply` (run 52193304042): version 1.49 作成 (`d8ea7784-31c6-45af-a40c-9715f3c914c1`)、AFTER_APPROVAL、build 61 割当、localizations・review notes (3,251 文字) 更新 | 09:23:33–09:25:10 | **success** |
+| プロモーションテキスト | ASC API PATCH (version 1.49 の ja `appStoreVersionLocalizations` `862dce31-…`、117 文字。`listing-ja-final.md` から取得) | 09:25:28 | 前版から引き継がれた 105 本 / 1,927 か所を 109 本 / 2,007 か所へ更新。PATCH 後の応答で本文一致 |
+| submit | `mode=submit` (run 52194794005) | **09:34:20** (`submittedDate = 2026-12-28T00:34:19.895Z`) | **version 1.49 = WAITING_FOR_REVIEW** (09:36:39 確認) / `appVersionState = WAITING_FOR_REVIEW` / `releaseType = AFTER_APPROVAL` / build 61 (VALID・`usesNonExemptEncryption = false`) / reviewSubmission `072a0023-03f3-4e4e-8b34-ef06c5a94654` (IOS) = `WAITING_FOR_REVIEW`、item 1 件 = `READY_FOR_REVIEW` (appStoreVersion。v1.48 と同じ形式) |
+
+- Watch: 本版も Watch 同梱レッスン (218 ファイル) を更新。Info.plist・アイコン・スクリーンショットの変更は無し (既存資産の差し替えのみ)。
+- セルフレビュー: `ocr review --from origin/main --audience agent` は 20 分以上無出力、`ocr llm test` は `caller deadline exceeded` で LLM 接続不可のためスキップ。実効的なレビューは上記の独立レビューで行った。
+- 留保: `audit_word_timings.py` の TOTAL 10 件は main に以前からある既存レッスンのスリバー (既存レッスン無改変のため対象外)。新規 4 本の音声は実聴していない (ゲートは F0・話速)。Light/Dark・W8・Duo XCUITest は UI 変更がないため本版では未実施 (スクリーン構成は v1.48 と同一)。
+
 - 内容テーマ: **希少音変化レッスン拡充・第 25 波 (#104) — 第 12〜24 波棚卸し後の最薄タイプ weak-form (弱形) と intrusion (侵入) の補強** および **v1.48 (build 60) の承認記録転記**。
   - 根拠 (本版前の全 105 レッスン / 1,221 文 / 注釈 1,927 件の実物棚卸し・08:25 JST、`origin/main` = `c992db2`): linking 418 (99 本) / elision 236 (65 本) / flapping 233 (78 本・焦点 6) / palatalization 212 (43 本・焦点 18) / assimilation 210 (28 本・焦点 19) / reduction 209 (49 本・焦点 16) / **intrusion 205 (34 本・焦点 15)** / **weak-form 204 (54 本・焦点 6)**。最薄は weak-form、次点は intrusion で、v1.48 台帳の見込みと一致した。
   - omp は 08:24 JST に API キー未設定 (`ZAI_API_KEY` なし) で停止したことを確認し、DSH 本体で実施した (issue #245 に記録)。`generate_scripts.py` の Gemini API キーは gemini-billing-guard で意図的に無効化されたままなので復元せず、DSH 本体で執筆した台本を `validate_script` (focus `{type, minCount}` を含む) で検証した。新規 4 本の 80 注釈すべてが、アプリの `wordLinkMap` と同じ「空白区切りの全トークン一致」で本文に対応することを確認した (a-day-at-the-lake の 3 span はトークン一致するよう修正し、うち 1 行は TTS 再生成した)。
