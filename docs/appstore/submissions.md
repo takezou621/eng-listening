@@ -2,6 +2,28 @@
 
 ミミトレ (App ID 6837503600) の審査提出記録。run ID・時刻・ゲート結果を残す。
 
+## v1.56 (build 68) — 2026-12-31 (希少音変化レッスン拡充・第 32 波 #104 reduction 補強 + intrusion 補強 + v1.55 承認記録)
+
+- セッション開始: **2026-12-31 14:32 JST** (提出期限 17:32 JST)。v1.55 (build 67) の公開検知 (iTunes Lookup jp = 1.55 @ `currentVersionReleaseDate = 2026-12-31T04:53:03Z` = `2026-12-31 13:53:03 JST`、監督側 14:26 JST 定期チェック。本セッションが 14:40 JST に再確認) により自動開始 (オーナー決定 2026-12-07 / 2026-12-14)。release-prep #266。開始時の Mac mini 負荷は load averages 1.24 / 1.45 / 1.48 (上位は dsh node 19.1%、Virtualization VM 6.2%、mDNSResponder 3.1%。他作業のビルドは止めていない)。
+- 内容テーマ: **希少音変化レッスン拡充・第 32 波 (#104) — 第 12〜31 波棚卸し後の最薄タイプ reduction (縮約) と intrusion (侵入) の補強** および **v1.55 (build 67) の承認記録転記**。
+  - 根拠 (本版前の全 133 レッスン / 1,537 文 / 注釈 2,404 件の実物棚卸し・14:38 JST、`main` = `55cb95d`。#263 確定版と一致): linking 475 (122 本) / flapping 298 (90 本・焦点 8) / weak-form 288 (64 本・焦点 10) / elision 282 (79 本・焦点 12) / assimilation 279 (36 本・焦点 25) / **intrusion 261 (45 本・焦点 21)** / palatalization 261 (52 本・焦点 22) / **reduction 260 (55 本・焦点 20)**。実測で最薄は reduction、次点は intrusion (palatalization と同着。intrusion はレッスン数 45 本と少なく第 29 波以降補強していない)。計画はタイプ名を実測で確定してから決める方針のため、前波 (assimilation + flapping) と異なる **縮約 2 本 + 侵入 2 本** を実施した (issue #266 に記録)。次版計画 `files/next-version-plan.md` は main にも作業コピーにも存在せず (未確認)、プロンプト記載の候補 1 位を実施した。
+  - omp は 14:39 JST に `ZAI_API_KEY` なし・`~/.omp/agent/models.yml` 不在で停止することを確認し、指示の例外規定に従い DSH 本体で実施した。`generate_scripts.py` の Gemini API キーは gemini-billing-guard で意図的に無効化されたままなので復元せず、DSH 本体で執筆した台本を `validate_script` (focus `{type, minCount}` を含む) で検証した。独立レビュー (Claude Opus 5.5 via claude CLI。Gemini Neon は agy の認証エラー (authentication required) で未実施) の Major 17 件を反映した: He is / show up / do it / I am / I only / the envelope を侵入に、Are you (you が元から /j/) と knew we を侵入から外し、It is (4 か所) と brought us を弾音化に、told me を脱落に、is the / is just を同化に、tipped onto を連結に、and I / to the を弱形に揃え、had to の ipa とカタカナ (/ˈhætə/「ハタ」)、wanted to の ipa (/ˈwɑnəɾə/「ワナラ」) と span、pointed out / east with の ipa を修正した。本文の矛盾 (アウトドア店: 電気がないのに「大きなバッテリーは不要」→「ランタンは必須」に変更、熱気球: 兄の初飛行との比較→自分の初飛行機に変更) と、母音＋子音に付けた連結 5 件 (garage was / puzzle too / go straight / goes down / is twenty-five / grow so / hello from) を別の注釈に差し替えた。Minor のうちカタカナ (ルッキンガラウンド / カナイ / シュダ / シーイット / ポイニラウト / セイイット / トーリム)、ハイフン (four- and five-year-olds / forty-five)、on top / How much is everything together?、和訳 12 件 (「彼には大きすぎた」「言われていたので」「一銭も」「降ろしてくれた」「日の出フライト」「結婚記念日」など) も反映した。2 回目のレビューで small one (子音＋子音で脱落していない) を lantern is の連結に、told him を弱形 (him の /h/ が落ちて /d/ は残る) に変え、兄の誕生日プレゼントの和訳のねじれを直し、Minor の button on の声門閉鎖 /ˈbʌʔn̩/、/uː/ /iː/ 表記のコーパス多数派 (ː なし) への統一、it is bright enough to read by への本文変更 (アウトドア店 L06 を再生成)、fire ring の訳「焚き火用の囲い」、カタカナ (ヒーヤズ / シーィット / ドゥーワイ / バクサ / レンミー) も反映した。修正後に `validate_script` とトークン一致・重なりなしを再検証した。新規 4 本の 86 注釈すべてが、アプリの `wordLinkMap` と同じ「空白区切りの全トークン一致 (句読点・引用符を含む)」で本文に一意に対応し、同じ行の span が重ならないことを確認した。
+    - `at-the-toy-store` (会話・初級・おもちゃ屋で甥の誕生日プレゼントを選ぶ): 縮約 8 件 (注釈計 17)
+    - `my-first-yard-sale` (モノローグ・中級・初めて庭でフリーマーケットを開いた): 縮約 13 件 (注釈計 23)
+    - `at-the-outdoor-store` (会話・初級・アウトドア店でキャンプ用品を揃える): 侵入 10 件 (注釈計 22)
+    - `my-first-hot-air-balloon-ride` (モノローグ・中級・初めて熱気球に乗った): 侵入 10 件 (注釈計 24)
+  - 補強後の実測 (137 レッスン / 1,585 文 / 注釈 2,490 件・会話 77 / モノローグ 60、初級 72 / 中級 65): reduction 260 → **281** (+21)、intrusion 261 → **285** (+24)。その他 palatalization 261 / weak-form 290 / elision 293 / assimilation 283 / flapping 306 / linking 491 (最薄は palatalization 261 に移った)。
+  - TTS 使用量 (`tools/content/usage/monthly-2026-12.json`): 2026-12 累計 **144,943 → 151,158 文字 / 1,817 → 1,873 リクエスト** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 16.80%)。内訳は新規 4 本の初回生成 5,335 文字 (おもちゃ屋 1,097 / フリーマーケット 1,451 / アウトドア店 1,206 / 熱気球 1,581) と、独立レビュー対応で本文を変えた 8 行の再生成 880 文字 (おもちゃ屋 L03・フリーマーケット L06・アウトドア店 L04/L05/L06/L09・熱気球 L07/L09)。一貫性ゲートは 4 本とも初回・再生成後とも GATE PASS。
+  - 検証: `check_voice_consistency.py` は 4 本とも初回生成で GATE PASS (再生成なし)、`audit_word_timings.py` は新規 4 本 0 件 (TOTAL 10 件は main に以前からある分と同じ)、Watch 同期 274 ファイル (= 137 × 2)。提出経路・時刻・ゲート結果は申請記録 PR で追記する。
+- 提出経路の記録: 申請記録 PR で追記する。
+
+### 前版 v1.55 (build 67) の承認・公開 (2026-12-31 13:53:03 JST 公開 / 14:26 JST 監督側公開確認・14:43 JST 本セッション ASC 実物確認)
+
+- ASC API (14:43 JST): appStoreVersion `8013a720-8bf4-45f5-a243-f08fe3b0bf63` = `appStoreState READY_FOR_SALE` / `appVersionState READY_FOR_DISTRIBUTION` / `releaseType AFTER_APPROVAL` (createdDate 2026-12-30T08:01:52-08:00)。割当て build = `a9e60acb-1688-4edb-b6bf-34291f0f8854` (version 67、VALID、`uploadedDate = 2026-12-30T07:58:05-08:00` = `2026-12-31 00:58:05 JST`、`usesNonExemptEncryption = false`)。
+- reviewSubmission `b0b294c8-d643-4072-99d5-17f6b5c8b4b6` (IOS) = `COMPLETE`、item 1 件 = `APPROVED`、`submittedDate = 2026-12-30T16:03:49.872Z` (= 2026-12-31 01:03:49 JST)。リジェクト無し。
+- iTunes Lookup jp: version **1.55**、`currentVersionReleaseDate = 2026-12-31T04:53:03Z` (= 2026-12-31 13:53:03 JST)。
+- 申請記録 PR #265 (docs/v1.55-submission-record、OPEN・checks GREEN のまま残っていた) を本セッション開始後の 14:41 JST に squash マージ (前例 #262 と同じ扱い) → `main` = `55cb95d`。build 68 の uploads は無し (最大 build 67 の次は 68)。リジェクトを伝える新規 issue・run なし (最新 run = ASC metrics ledger 52830475322 success、App Store submit 52787109562 success のまま)。
+
 ## v1.55 (build 67) — 2026-12-31 (希少音変化レッスン拡充・第 31 波 #104 assimilation 補強 + flapping 補強 + v1.54 承認記録)
 
 - セッション開始: **2026-12-31 00:02:58 JST** (提出期限 03:02:58 JST)。v1.54 (build 66) の公開検知 (iTunes Lookup jp = 1.54 @ `currentVersionReleaseDate = 2026-12-30T14:49:33Z` = `2026-12-30 23:49:33 JST`、監督側 23:56 JST 定期チェック。本セッションが 00:03 JST に再確認) により自動開始 (オーナー決定 2026-12-07 / 2026-12-14)。release-prep #263。開始時の Mac mini 負荷は load averages 16.67 / 23.21 / 22.00 (上位は WindowServer 8.4%、Virtualization VM 7.6%、node 6.5%。5 分・15 分平均の高値は監督側確認のとおり eyechecker 2.90 の Tests 連続実行によるもの。他作業のビルドは止めていない)。

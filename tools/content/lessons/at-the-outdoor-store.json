@@ -1,0 +1,290 @@
+{
+  "id": "at-the-outdoor-store",
+  "title": "At the Outdoor Store",
+  "titleJa": "アウトドア店でキャンプ用品を揃える",
+  "type": "conversation",
+  "level": "beginner",
+  "category": "outdoor-store",
+  "speakerNames": {
+    "female": "Clerk",
+    "male": "Customer"
+  },
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "male",
+      "text": "Hi. I am going camping this weekend, and I need a few things. Can you help me find them?",
+      "chunks": [
+        "Hi. I am going camping this weekend, and I need a few things.",
+        "Can you help me find them?"
+      ],
+      "translationJa": "こんにちは。今週末にキャンプに行くので、いくつか買いたいものがあります。探すのを手伝ってもらえますか。",
+      "linking": [
+        {
+          "span": "I am",
+          "type": "intrusion",
+          "ipa": "/aɪ‿j‿æm/",
+          "noteJa": "I の母音 /aɪ/ の後ろに /j/ が挟まって am につながり、「アイ アム」ではなく「アイヤム」のように聞こえます。"
+        },
+        {
+          "span": "find them?",
+          "type": "elision",
+          "ipa": "/faɪn‿ðəm/",
+          "noteJa": "find の語尾の /d/ が次の them の /ð/ の前で抜けて、「ファインド ゼム」ではなく「ファインザム」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "speaker": "female",
+      "text": "Of course. Are you staying at a campsite, or are you hiking out to a spot?",
+      "chunks": [
+        "Of course. Are you staying at a campsite,",
+        "or are you hiking out to a spot?"
+      ],
+      "translationJa": "もちろんです。キャンプ場に泊まるのですか。それとも、奥のスポットまで歩いて行くのですか。",
+      "linking": [
+        {
+          "span": "hiking out",
+          "type": "linking",
+          "ipa": "/ˈhaɪkɪŋ‿aʊt/",
+          "noteJa": "hiking の語尾の /ŋ/ が out の母音につながって、「ハイキング アウト」ではなく「ハイキンガウト」のように一息で聞こえます。"
+        },
+        {
+          "span": "staying at",
+          "type": "linking",
+          "ipa": "/ˈsteɪɪŋ‿æt/",
+          "noteJa": "staying の語尾の /ŋ/ が at の母音につながって、「ステイング アット」ではなく「ステイインガット」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "male",
+      "text": "We are driving to a lake about two hours away. The site has a table and a fire ring, but no electricity.",
+      "chunks": [
+        "We are driving to a lake about two hours away.",
+        "The site has a table and a fire ring, but no electricity."
+      ],
+      "translationJa": "車で 2 時間ほどの湖に行きます。サイトにはテーブルと焚き火用の囲い (ファイヤーリング) がありますが、電気はありません。",
+      "linking": [
+        {
+          "span": "We are",
+          "type": "intrusion",
+          "ipa": "/wi‿j‿ɑr/",
+          "noteJa": "We の母音 /i/ の後ろに /j/ が挟まって are につながり、「ウィー アー」ではなく「ウィヤー」のように聞こえます。"
+        },
+        {
+          "span": "two hours",
+          "type": "intrusion",
+          "ipa": "/tu‿w‿ˈaʊərz/",
+          "noteJa": "two の母音 /uː/ の後ろに /w/ が挟まって hours につながり、「トゥー アワーズ」ではなく「トゥーワワーズ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "speaker": "female",
+      "text": "Then a lantern is a must. I would say this small one is enough. It lasts forty hours on one charge.",
+      "chunks": [
+        "Then a lantern is a must.",
+        "I would say this small one is enough. It lasts forty hours on one charge."
+      ],
+      "translationJa": "それならランタンは必須ですね。この小さいもので十分だと思います。1 回の充電で 40 時間点灯します。",
+      "linking": [
+        {
+          "span": "lantern is",
+          "type": "linking",
+          "ipa": "/ˈlæntərn‿ɪz/",
+          "noteJa": "lantern の語尾の /n/ が is の母音につながって、「ランタン イズ」ではなく「ランタニズ」のように一息で聞こえます。"
+        },
+        {
+          "span": "is enough.",
+          "type": "linking",
+          "ipa": "/ɪz‿ɪˈnʌf/",
+          "noteJa": "is の語尾の /z/ が enough の母音につながって、「イズ イナフ」ではなく「イジナフ」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "speaker": "male",
+      "text": "That looks good. How do I turn it on? I see a hook on top, so I can hang it up.",
+      "chunks": [
+        "That looks good. How do I turn it on?",
+        "I see a hook on top, so I can hang it up."
+      ],
+      "translationJa": "良さそうですね。どうやって点けるんですか。上にフックがあるので、吊るせるんですね。",
+      "linking": [
+        {
+          "span": "do I",
+          "type": "intrusion",
+          "ipa": "/du‿w‿aɪ/",
+          "noteJa": "do の母音 /u/ の後ろに /w/ が挟まって I につながり、「ドゥー アイ」ではなく「ドゥーワイ」のように聞こえます。"
+        },
+        {
+          "span": "hang it",
+          "type": "linking",
+          "ipa": "/hæŋ‿ɪt/",
+          "noteJa": "hang の語尾の /ŋ/ が it の母音につながって、「ハング イット」ではなく「ハンギット」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "speaker": "female",
+      "text": "Just press the button on the side. You can see it from across the campsite at night, and it is bright enough to read by.",
+      "chunks": [
+        "Just press the button on the side.",
+        "You can see it from across the campsite at night, and it is bright enough to read by."
+      ],
+      "translationJa": "横のボタンを押すだけです。夜はキャンプ場の反対側からでも見えますし、本を読むのにも十分な明るさです。",
+      "linking": [
+        {
+          "span": "button on",
+          "type": "linking",
+          "ipa": "/ˈbʌʔn̩‿ɑn/",
+          "noteJa": "button の語尾の /n/ が on の母音につながって (button の /t/ は喉で軽く止まる音になる)、「ボタン オン」ではなく「バッノン」のように一息で聞こえます。"
+        },
+        {
+          "span": "see it",
+          "type": "intrusion",
+          "ipa": "/si‿j‿ɪt/",
+          "noteJa": "see の母音 /i/ の後ろに軽くヤ行の /j/ が挟まって it につながり、「シー イット」ではなく「シーィット」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "speaker": "male",
+      "text": "Great. I also need a sleeping bag. It goes down to about forty degrees at night, so I want something warm.",
+      "chunks": [
+        "Great. I also need a sleeping bag.",
+        "It goes down to about forty degrees at night, so I want something warm."
+      ],
+      "translationJa": "いいですね。それと寝袋も必要です。夜は気温が 40 度 (約 4 ℃) まで下がるので、暖かいものがいいんです。",
+      "linking": [
+        {
+          "span": "want something",
+          "type": "elision",
+          "ipa": "/wɑn‿ˈsʌmθɪŋ/",
+          "noteJa": "want の語尾の /t/ が次の something の /s/ の前で抜けて、「ウォント サムシング」ではなく「ワンサムシング」のように聞こえます。"
+        },
+        {
+          "span": "so I",
+          "type": "intrusion",
+          "ipa": "/soʊ‿w‿aɪ/",
+          "noteJa": "so の母音 /oʊ/ の後ろに /w/ が挟まって I につながり、「ソー アイ」ではなく「ソウワイ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "speaker": "female",
+      "text": "This one is rated to thirty degrees. It is a little heavier, but you will be glad to have it at four in the morning.",
+      "chunks": [
+        "This one is rated to thirty degrees.",
+        "It is a little heavier, but you will be glad to have it at four in the morning."
+      ],
+      "translationJa": "こちらは 30 度 (約 −1 ℃) まで対応しています。少し重いですが、朝 4 時にはきっと持ってきてよかったと思いますよ。",
+      "linking": [
+        {
+          "span": "It is",
+          "type": "flapping",
+          "ipa": "/ɪɾɪz/",
+          "noteJa": "It の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、is の母音につながって、「イット イズ」ではなく「イリズ」のように聞こえます。"
+        },
+        {
+          "span": "have it",
+          "type": "linking",
+          "ipa": "/hæv‿ɪt/",
+          "noteJa": "have の語尾の /v/ が it の母音につながって、「ハヴ イット」ではなく「ハヴィット」のように一息で聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "speaker": "male",
+      "text": "I agree. And my wife tends to get cold easily, so I will take two of them. How much is everything together?",
+      "chunks": [
+        "I agree. And my wife tends to get cold easily, so I will take two of them.",
+        "How much is everything together?"
+      ],
+      "translationJa": "そうですね。妻は寒がりなので、2 つ買います。全部合わせていくらになりますか。",
+      "linking": [
+        {
+          "span": "I agree.",
+          "type": "intrusion",
+          "ipa": "/aɪ‿j‿əˈɡri/",
+          "noteJa": "I の母音 /aɪ/ の後ろに /j/ が挟まって agree につながり、「アイ アグリー」ではなく「アイヤグリー」のように聞こえます。"
+        },
+        {
+          "span": "two of",
+          "type": "intrusion",
+          "ipa": "/tu‿w‿əv/",
+          "noteJa": "two の母音 /uː/ の後ろに /w/ が挟まって of につながり、「トゥー オブ」ではなく「トゥーワヴ」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "speaker": "female",
+      "text": "Each bag is sixty dollars, so two would be one hundred and twenty. The lantern is twenty-five, so you are at one hundred and forty-five.",
+      "chunks": [
+        "Each bag is sixty dollars, so two would be one hundred and twenty.",
+        "The lantern is twenty-five, so you are at one hundred and forty-five."
+      ],
+      "translationJa": "寝袋は 1 つ 60 ドルなので、2 つで 120 ドルです。ランタンが 25 ドルなので、合計は 145 ドルになります。",
+      "linking": [
+        {
+          "span": "bag is",
+          "type": "linking",
+          "ipa": "/bæɡ‿ɪz/",
+          "noteJa": "bag の語尾の /ɡ/ が is の母音にそのままつながって、「バッグ イズ」ではなく「バギズ」のように一息で聞こえます。"
+        },
+        {
+          "span": "you are",
+          "type": "intrusion",
+          "ipa": "/ju‿w‿ɑr/",
+          "noteJa": "you の母音 /u/ の後ろに /w/ が挟まって are につながり、「ユー アー」ではなく「ユーワー」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "speaker": "male",
+      "text": "Sounds fair. Do you take cash, or should I go out to the car for my card?",
+      "chunks": [
+        "Sounds fair. Do you take cash,",
+        "or should I go out to the car for my card?"
+      ],
+      "translationJa": "妥当ですね。現金は使えますか。それともカードを取りに車まで戻った方がいいですか。",
+      "linking": [
+        {
+          "span": "go out",
+          "type": "intrusion",
+          "ipa": "/ɡoʊ‿w‿aʊt/",
+          "noteJa": "go の母音 /oʊ/ の後ろに /w/ が挟まって out につながり、「ゴー アウト」ではなく「ゴウワウト」のように聞こえます。"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "speaker": "female",
+      "text": "Either is fine. There is an outlet by the door if you want to test the lantern before you go.",
+      "chunks": [
+        "Either is fine.",
+        "There is an outlet by the door if you want to test the lantern before you go."
+      ],
+      "translationJa": "どちらでも大丈夫です。お帰り前にランタンを試したい場合は、ドアのそばにコンセントがありますよ。",
+      "linking": [
+        {
+          "span": "There is",
+          "type": "linking",
+          "ipa": "/ðɛr‿ɪz/",
+          "noteJa": "There の語尾の /r/ が is の母音につながって、「ゼア イズ」ではなく「ゼアリズ」のように一息で聞こえます。"
+        }
+      ]
+    }
+  ]
+}

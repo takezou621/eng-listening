@@ -1,0 +1,1499 @@
+{
+ "id": "at-the-toy-store",
+ "title": "At the Toy Store",
+ "titleJa": "おもちゃ屋で甥の誕生日プレゼントを選ぶ",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "toy-store",
+ "audio": "audio.m4a",
+ "durationSec": 74.648,
+ "speakerNames": {
+  "female": "Customer",
+  "male": "Clerk"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2026-12-31T05:53:47Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "male",
+   "startSec": 0.0,
+   "endSec": 4.84,
+   "text": "Good afternoon. Are you looking for anything in particular, or are you just looking around?",
+   "translationJa": "こんにちは。何かお探しのものはありますか。それとも、ちょっと見ているだけですか。",
+   "chunks": [
+    {
+     "text": "Good afternoon.",
+     "startSec": 0.0,
+     "endSec": 0.54
+    },
+    {
+     "text": "Are you looking for anything in particular, or are you just looking around?",
+     "startSec": 0.98,
+     "endSec": 3.92
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 0.0,
+     "endSec": 0.14
+    },
+    {
+     "text": "afternoon.",
+     "startSec": 0.14,
+     "endSec": 0.54
+    },
+    {
+     "text": "Are",
+     "startSec": 0.98,
+     "endSec": 1.08
+    },
+    {
+     "text": "you",
+     "startSec": 1.08,
+     "endSec": 1.2
+    },
+    {
+     "text": "looking",
+     "startSec": 1.2,
+     "endSec": 1.4
+    },
+    {
+     "text": "for",
+     "startSec": 1.4,
+     "endSec": 1.62
+    },
+    {
+     "text": "anything",
+     "startSec": 1.62,
+     "endSec": 1.84
+    },
+    {
+     "text": "in",
+     "startSec": 1.84,
+     "endSec": 2.12
+    },
+    {
+     "text": "particular,",
+     "startSec": 2.12,
+     "endSec": 2.5
+    },
+    {
+     "text": "or",
+     "startSec": 2.9,
+     "endSec": 3.0
+    },
+    {
+     "text": "are",
+     "startSec": 3.0,
+     "endSec": 3.12
+    },
+    {
+     "text": "you",
+     "startSec": 3.12,
+     "endSec": 3.2
+    },
+    {
+     "text": "just",
+     "startSec": 3.2,
+     "endSec": 3.34
+    },
+    {
+     "text": "looking",
+     "startSec": 3.34,
+     "endSec": 3.6
+    },
+    {
+     "text": "around?",
+     "startSec": 3.6,
+     "endSec": 3.92
+    }
+   ],
+   "linking": [
+    {
+     "span": "looking around?",
+     "type": "linking",
+     "ipa": "/ˈlʊkɪŋ‿əˈraʊnd/",
+     "noteJa": "looking の語尾の /ŋ/ が around の母音にそのままつながって、「ルッキング アラウンド」ではなく「ルッキンガラウンド」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "female",
+   "startSec": 5.34,
+   "endSec": 12.812,
+   "text": "Hi. I want to buy a birthday gift for my nephew. He is turning five on Saturday, and he kind of likes trains.",
+   "translationJa": "こんにちは。甥の誕生日プレゼントを探しています。土曜日で 5 歳になるんですが、電車がちょっと好きなんです。",
+   "chunks": [
+    {
+     "text": "Hi. I want to buy a birthday gift for my nephew.",
+     "startSec": 5.34,
+     "endSec": 7.92
+    },
+    {
+     "text": "He is turning five on Saturday, and he kind of likes trains.",
+     "startSec": 8.54,
+     "endSec": 11.78
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi.",
+     "startSec": 5.34,
+     "endSec": 5.64
+    },
+    {
+     "text": "I",
+     "startSec": 5.92,
+     "endSec": 6.06
+    },
+    {
+     "text": "want",
+     "startSec": 6.06,
+     "endSec": 6.26
+    },
+    {
+     "text": "to",
+     "startSec": 6.26,
+     "endSec": 6.38
+    },
+    {
+     "text": "buy",
+     "startSec": 6.38,
+     "endSec": 6.54
+    },
+    {
+     "text": "a",
+     "startSec": 6.54,
+     "endSec": 6.66
+    },
+    {
+     "text": "birthday",
+     "startSec": 6.66,
+     "endSec": 6.94
+    },
+    {
+     "text": "gift",
+     "startSec": 6.94,
+     "endSec": 7.26
+    },
+    {
+     "text": "for",
+     "startSec": 7.26,
+     "endSec": 7.5
+    },
+    {
+     "text": "my",
+     "startSec": 7.5,
+     "endSec": 7.64
+    },
+    {
+     "text": "nephew.",
+     "startSec": 7.64,
+     "endSec": 7.92
+    },
+    {
+     "text": "He",
+     "startSec": 8.54,
+     "endSec": 8.66
+    },
+    {
+     "text": "is",
+     "startSec": 8.66,
+     "endSec": 8.8
+    },
+    {
+     "text": "turning",
+     "startSec": 8.8,
+     "endSec": 9.02
+    },
+    {
+     "text": "five",
+     "startSec": 9.02,
+     "endSec": 9.4
+    },
+    {
+     "text": "on",
+     "startSec": 9.4,
+     "endSec": 9.66
+    },
+    {
+     "text": "Saturday,",
+     "startSec": 9.66,
+     "endSec": 9.98
+    },
+    {
+     "text": "and",
+     "startSec": 10.52,
+     "endSec": 10.66
+    },
+    {
+     "text": "he",
+     "startSec": 10.66,
+     "endSec": 10.76
+    },
+    {
+     "text": "kind",
+     "startSec": 10.76,
+     "endSec": 10.98
+    },
+    {
+     "text": "of",
+     "startSec": 10.98,
+     "endSec": 11.16
+    },
+    {
+     "text": "likes",
+     "startSec": 11.16,
+     "endSec": 11.36
+    },
+    {
+     "text": "trains.",
+     "startSec": 11.36,
+     "endSec": 11.78
+    }
+   ],
+   "linking": [
+    {
+     "span": "want to",
+     "type": "reduction",
+     "ipa": "/ˈwɑnə/",
+     "noteJa": "want to が /wɑnt tu/ から /ˈwɑnə/ に縮まり、「ウォント トゥ」ではなく「ワナ」のように聞こえます。"
+    },
+    {
+     "span": "kind of",
+     "type": "reduction",
+     "ipa": "/ˈkaɪndə/",
+     "noteJa": "kind of が /kaɪnd əv/ から /ˈkaɪndə/ に縮まり、「カインド オブ」ではなく「カインダ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "startSec": 13.312,
+   "endSec": 18.662,
+   "text": "Then you have to see this wooden train set. It is very popular with four- and five-year-olds.",
+   "translationJa": "それなら、この木製の電車セットをぜひご覧ください。4 歳と 5 歳の子にとても人気なんです。",
+   "chunks": [
+    {
+     "text": "Then you have to see this wooden train set.",
+     "startSec": 13.312,
+     "endSec": 15.092
+    },
+    {
+     "text": "It is very popular with four- and five-year-olds.",
+     "startSec": 15.552,
+     "endSec": 18.032
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 13.312,
+     "endSec": 13.472
+    },
+    {
+     "text": "you",
+     "startSec": 13.472,
+     "endSec": 13.592
+    },
+    {
+     "text": "have",
+     "startSec": 13.592,
+     "endSec": 13.712
+    },
+    {
+     "text": "to",
+     "startSec": 13.712,
+     "endSec": 13.832
+    },
+    {
+     "text": "see",
+     "startSec": 13.832,
+     "endSec": 13.992
+    },
+    {
+     "text": "this",
+     "startSec": 13.992,
+     "endSec": 14.172
+    },
+    {
+     "text": "wooden",
+     "startSec": 14.172,
+     "endSec": 14.392
+    },
+    {
+     "text": "train",
+     "startSec": 14.392,
+     "endSec": 14.732
+    },
+    {
+     "text": "set.",
+     "startSec": 14.732,
+     "endSec": 15.092
+    },
+    {
+     "text": "It",
+     "startSec": 15.552,
+     "endSec": 15.632
+    },
+    {
+     "text": "is",
+     "startSec": 15.632,
+     "endSec": 15.732
+    },
+    {
+     "text": "very",
+     "startSec": 15.732,
+     "endSec": 15.932
+    },
+    {
+     "text": "popular",
+     "startSec": 15.932,
+     "endSec": 16.472
+    },
+    {
+     "text": "with",
+     "startSec": 16.472,
+     "endSec": 16.812
+    },
+    {
+     "text": "four-",
+     "startSec": 16.812,
+     "endSec": 17.112
+    },
+    {
+     "text": "and",
+     "startSec": 17.112,
+     "endSec": 17.332
+    },
+    {
+     "text": "five-year-olds.",
+     "startSec": 17.332,
+     "endSec": 18.032
+    }
+   ],
+   "linking": [
+    {
+     "span": "have to",
+     "type": "reduction",
+     "ipa": "/ˈhæftə/",
+     "noteJa": "have to が /hæv tu/ から /ˈhæftə/ に縮まり、「ハヴ トゥ」ではなく「ハフタ」のように聞こえます。"
+    },
+    {
+     "span": "It is",
+     "type": "flapping",
+     "ipa": "/ɪ‿ɾɪz/",
+     "noteJa": "It の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、is の母音につながって、「イット イズ」ではなく「イリズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "startSec": 19.162,
+   "endSec": 23.867,
+   "text": "Oh, that looks nice. Does it need batteries, or is it ready to go?",
+   "translationJa": "まあ、いいですね。電池は必要ですか。それとも、そのまま遊べますか。",
+   "chunks": [
+    {
+     "text": "Oh, that looks nice.",
+     "startSec": 19.162,
+     "endSec": 20.402
+    },
+    {
+     "text": "Does it need batteries, or is it ready to go?",
+     "startSec": 21.102,
+     "endSec": 23.322
+    }
+   ],
+   "words": [
+    {
+     "text": "Oh,",
+     "startSec": 19.162,
+     "endSec": 19.342
+    },
+    {
+     "text": "that",
+     "startSec": 19.642,
+     "endSec": 19.802
+    },
+    {
+     "text": "looks",
+     "startSec": 19.802,
+     "endSec": 20.042
+    },
+    {
+     "text": "nice.",
+     "startSec": 20.042,
+     "endSec": 20.402
+    },
+    {
+     "text": "Does",
+     "startSec": 21.102,
+     "endSec": 21.202
+    },
+    {
+     "text": "it",
+     "startSec": 21.202,
+     "endSec": 21.342
+    },
+    {
+     "text": "need",
+     "startSec": 21.342,
+     "endSec": 21.502
+    },
+    {
+     "text": "batteries,",
+     "startSec": 21.502,
+     "endSec": 21.922
+    },
+    {
+     "text": "or",
+     "startSec": 22.362,
+     "endSec": 22.502
+    },
+    {
+     "text": "is",
+     "startSec": 22.502,
+     "endSec": 22.642
+    },
+    {
+     "text": "it",
+     "startSec": 22.642,
+     "endSec": 22.742
+    },
+    {
+     "text": "ready",
+     "startSec": 22.742,
+     "endSec": 22.902
+    },
+    {
+     "text": "to",
+     "startSec": 22.902,
+     "endSec": 23.162
+    },
+    {
+     "text": "go?",
+     "startSec": 23.162,
+     "endSec": 23.322
+    }
+   ],
+   "linking": [
+    {
+     "span": "Does it",
+     "type": "linking",
+     "ipa": "/dʌz‿ɪt/",
+     "noteJa": "Does の語尾の /z/ が it の母音につながって、「ダズ イット」ではなく「ダジット」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "startSec": 24.367,
+   "endSec": 29.81,
+   "text": "No batteries needed. You just sort of snap the tracks together, and the trains roll by hand.",
+   "translationJa": "電池は不要です。線路をパチッとはめ合わせるだけで、電車は手で転がして遊びます。",
+   "chunks": [
+    {
+     "text": "No batteries needed.",
+     "startSec": 24.367,
+     "endSec": 25.327
+    },
+    {
+     "text": "You just sort of snap the tracks together, and the trains roll by hand.",
+     "startSec": 25.687,
+     "endSec": 28.967
+    }
+   ],
+   "words": [
+    {
+     "text": "No",
+     "startSec": 24.367,
+     "endSec": 24.507
+    },
+    {
+     "text": "batteries",
+     "startSec": 24.507,
+     "endSec": 24.867
+    },
+    {
+     "text": "needed.",
+     "startSec": 24.867,
+     "endSec": 25.327
+    },
+    {
+     "text": "You",
+     "startSec": 25.687,
+     "endSec": 25.807
+    },
+    {
+     "text": "just",
+     "startSec": 25.807,
+     "endSec": 26.007
+    },
+    {
+     "text": "sort",
+     "startSec": 26.007,
+     "endSec": 26.227
+    },
+    {
+     "text": "of",
+     "startSec": 26.227,
+     "endSec": 26.347
+    },
+    {
+     "text": "snap",
+     "startSec": 26.347,
+     "endSec": 26.587
+    },
+    {
+     "text": "the",
+     "startSec": 26.587,
+     "endSec": 26.787
+    },
+    {
+     "text": "tracks",
+     "startSec": 26.787,
+     "endSec": 26.987
+    },
+    {
+     "text": "together,",
+     "startSec": 26.987,
+     "endSec": 27.487
+    },
+    {
+     "text": "and",
+     "startSec": 27.487,
+     "endSec": 27.887
+    },
+    {
+     "text": "the",
+     "startSec": 27.887,
+     "endSec": 27.967
+    },
+    {
+     "text": "trains",
+     "startSec": 27.967,
+     "endSec": 28.187
+    },
+    {
+     "text": "roll",
+     "startSec": 28.187,
+     "endSec": 28.467
+    },
+    {
+     "text": "by",
+     "startSec": 28.467,
+     "endSec": 28.667
+    },
+    {
+     "text": "hand.",
+     "startSec": 28.667,
+     "endSec": 28.967
+    }
+   ],
+   "linking": [
+    {
+     "span": "sort of",
+     "type": "reduction",
+     "ipa": "/ˈsɔrɾə/",
+     "noteJa": "sort of が /sɔrt əv/ から /ˈsɔrɾə/ に縮まり、「ソート オブ」ではなく「ソーラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "startSec": 30.31,
+   "endSec": 36.407,
+   "text": "Perfect. How much is it, and do you wrap gifts? I have to go straight to the party after this.",
+   "translationJa": "素敵です。おいくらですか。それと、プレゼントのラッピングはしてもらえますか。このあと直接パーティーに行かないといけないんです。",
+   "chunks": [
+    {
+     "text": "Perfect. How much is it, and do you wrap gifts?",
+     "startSec": 30.31,
+     "endSec": 32.99
+    },
+    {
+     "text": "I have to go straight to the party after this.",
+     "startSec": 33.73,
+     "endSec": 35.83
+    }
+   ],
+   "words": [
+    {
+     "text": "Perfect.",
+     "startSec": 30.31,
+     "endSec": 30.63
+    },
+    {
+     "text": "How",
+     "startSec": 31.09,
+     "endSec": 31.31
+    },
+    {
+     "text": "much",
+     "startSec": 31.31,
+     "endSec": 31.49
+    },
+    {
+     "text": "is",
+     "startSec": 31.49,
+     "endSec": 31.73
+    },
+    {
+     "text": "it,",
+     "startSec": 31.73,
+     "endSec": 31.95
+    },
+    {
+     "text": "and",
+     "startSec": 32.13,
+     "endSec": 32.29
+    },
+    {
+     "text": "do",
+     "startSec": 32.29,
+     "endSec": 32.41
+    },
+    {
+     "text": "you",
+     "startSec": 32.41,
+     "endSec": 32.51
+    },
+    {
+     "text": "wrap",
+     "startSec": 32.51,
+     "endSec": 32.73
+    },
+    {
+     "text": "gifts?",
+     "startSec": 32.73,
+     "endSec": 32.99
+    },
+    {
+     "text": "I",
+     "startSec": 33.73,
+     "endSec": 33.85
+    },
+    {
+     "text": "have",
+     "startSec": 33.85,
+     "endSec": 34.03
+    },
+    {
+     "text": "to",
+     "startSec": 34.03,
+     "endSec": 34.17
+    },
+    {
+     "text": "go",
+     "startSec": 34.17,
+     "endSec": 34.31
+    },
+    {
+     "text": "straight",
+     "startSec": 34.31,
+     "endSec": 34.59
+    },
+    {
+     "text": "to",
+     "startSec": 34.59,
+     "endSec": 34.81
+    },
+    {
+     "text": "the",
+     "startSec": 34.81,
+     "endSec": 34.89
+    },
+    {
+     "text": "party",
+     "startSec": 34.89,
+     "endSec": 35.17
+    },
+    {
+     "text": "after",
+     "startSec": 35.17,
+     "endSec": 35.47
+    },
+    {
+     "text": "this.",
+     "startSec": 35.47,
+     "endSec": 35.83
+    }
+   ],
+   "linking": [
+    {
+     "span": "have to",
+     "type": "reduction",
+     "ipa": "/ˈhæftə/",
+     "noteJa": "have to が /hæv tu/ から /ˈhæftə/ に縮まり、「ハヴ トゥ」ではなく「ハフタ」のように聞こえます。"
+    },
+    {
+     "span": "straight to",
+     "type": "elision",
+     "ipa": "/streɪ‿tə/",
+     "noteJa": "straight の語尾の /t/ と to の /t/ が重なって一つになり、to が弱って /tə/ になるため、「ストレイト トゥ」ではなく「ストレイタ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "startSec": 36.907,
+   "endSec": 42.103,
+   "text": "It is eighteen dollars, and gift wrapping is free. We can do it while you wait, if you like.",
+   "translationJa": "18 ドルで、ラッピングは無料です。よろしければ、お待ちの間にお包みしますよ。",
+   "chunks": [
+    {
+     "text": "It is eighteen dollars, and gift wrapping is free.",
+     "startSec": 36.907,
+     "endSec": 39.327
+    },
+    {
+     "text": "We can do it while you wait, if you like.",
+     "startSec": 39.887,
+     "endSec": 41.587
+    }
+   ],
+   "words": [
+    {
+     "text": "It",
+     "startSec": 36.907,
+     "endSec": 37.007
+    },
+    {
+     "text": "is",
+     "startSec": 37.007,
+     "endSec": 37.107
+    },
+    {
+     "text": "eighteen",
+     "startSec": 37.107,
+     "endSec": 37.327
+    },
+    {
+     "text": "dollars,",
+     "startSec": 37.327,
+     "endSec": 37.547
+    },
+    {
+     "text": "and",
+     "startSec": 37.547,
+     "endSec": 38.307
+    },
+    {
+     "text": "gift",
+     "startSec": 38.307,
+     "endSec": 38.507
+    },
+    {
+     "text": "wrapping",
+     "startSec": 38.507,
+     "endSec": 38.767
+    },
+    {
+     "text": "is",
+     "startSec": 38.767,
+     "endSec": 39.047
+    },
+    {
+     "text": "free.",
+     "startSec": 39.047,
+     "endSec": 39.327
+    },
+    {
+     "text": "We",
+     "startSec": 39.887,
+     "endSec": 39.987
+    },
+    {
+     "text": "can",
+     "startSec": 39.987,
+     "endSec": 40.127
+    },
+    {
+     "text": "do",
+     "startSec": 40.127,
+     "endSec": 40.267
+    },
+    {
+     "text": "it",
+     "startSec": 40.267,
+     "endSec": 40.407
+    },
+    {
+     "text": "while",
+     "startSec": 40.407,
+     "endSec": 40.567
+    },
+    {
+     "text": "you",
+     "startSec": 40.567,
+     "endSec": 40.707
+    },
+    {
+     "text": "wait,",
+     "startSec": 40.707,
+     "endSec": 40.927
+    },
+    {
+     "text": "if",
+     "startSec": 40.927,
+     "endSec": 41.247
+    },
+    {
+     "text": "you",
+     "startSec": 41.247,
+     "endSec": 41.347
+    },
+    {
+     "text": "like.",
+     "startSec": 41.347,
+     "endSec": 41.587
+    }
+   ],
+   "linking": [
+    {
+     "span": "It is",
+     "type": "flapping",
+     "ipa": "/ɪ‿ɾɪz/",
+     "noteJa": "It の /t/ が母音に挟まれて弾音 /ɾ/ に変わり、is の母音につながって、「イット イズ」ではなく「イリズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "startSec": 42.603,
+   "endSec": 50.553,
+   "text": "Yes, please. I am going to get this puzzle too. It has twenty-four big pieces, so it is good for small hands.",
+   "translationJa": "お願いします。それと、このパズルも買います。大きいピースが 24 個入っていて、小さな手でも遊びやすいんです。",
+   "chunks": [
+    {
+     "text": "Yes, please. I am going to get this puzzle too.",
+     "startSec": 42.603,
+     "endSec": 45.623
+    },
+    {
+     "text": "It has twenty-four big pieces, so it is good for small hands.",
+     "startSec": 46.143,
+     "endSec": 49.563
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 42.603,
+     "endSec": 42.843
+    },
+    {
+     "text": "please.",
+     "startSec": 43.183,
+     "endSec": 43.463
+    },
+    {
+     "text": "I",
+     "startSec": 43.943,
+     "endSec": 44.123
+    },
+    {
+     "text": "am",
+     "startSec": 44.123,
+     "endSec": 44.243
+    },
+    {
+     "text": "going",
+     "startSec": 44.243,
+     "endSec": 44.443
+    },
+    {
+     "text": "to",
+     "startSec": 44.443,
+     "endSec": 44.583
+    },
+    {
+     "text": "get",
+     "startSec": 44.583,
+     "endSec": 44.743
+    },
+    {
+     "text": "this",
+     "startSec": 44.743,
+     "endSec": 44.923
+    },
+    {
+     "text": "puzzle",
+     "startSec": 44.923,
+     "endSec": 45.203
+    },
+    {
+     "text": "too.",
+     "startSec": 45.203,
+     "endSec": 45.623
+    },
+    {
+     "text": "It",
+     "startSec": 46.143,
+     "endSec": 46.263
+    },
+    {
+     "text": "has",
+     "startSec": 46.263,
+     "endSec": 46.423
+    },
+    {
+     "text": "twenty-four",
+     "startSec": 46.423,
+     "endSec": 46.743
+    },
+    {
+     "text": "big",
+     "startSec": 46.743,
+     "endSec": 47.283
+    },
+    {
+     "text": "pieces,",
+     "startSec": 47.283,
+     "endSec": 47.663
+    },
+    {
+     "text": "so",
+     "startSec": 48.083,
+     "endSec": 48.323
+    },
+    {
+     "text": "it",
+     "startSec": 48.323,
+     "endSec": 48.443
+    },
+    {
+     "text": "is",
+     "startSec": 48.443,
+     "endSec": 48.563
+    },
+    {
+     "text": "good",
+     "startSec": 48.563,
+     "endSec": 48.763
+    },
+    {
+     "text": "for",
+     "startSec": 48.763,
+     "endSec": 48.963
+    },
+    {
+     "text": "small",
+     "startSec": 48.963,
+     "endSec": 49.203
+    },
+    {
+     "text": "hands.",
+     "startSec": 49.203,
+     "endSec": 49.563
+    }
+   ],
+   "linking": [
+    {
+     "span": "going to",
+     "type": "reduction",
+     "ipa": "/ˈɡənə/",
+     "noteJa": "going to が /ˈɡoʊɪŋ tu/ から /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+    },
+    {
+     "span": "I am",
+     "type": "intrusion",
+     "ipa": "/aɪ‿j‿æm/",
+     "noteJa": "I の母音 /aɪ/ の後ろに /j/ が挟まって am につながり、「アイ アム」ではなく「アイヤム」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "startSec": 51.053,
+   "endSec": 58.489,
+   "text": "Good choice. A lot of kids start with that one. The puzzle is nine dollars, so the total comes to twenty-seven dollars.",
+   "translationJa": "いい選択です。多くの子があのパズルから始めています。パズルは 9 ドルなので、合計は 27 ドルになります。",
+   "chunks": [
+    {
+     "text": "Good choice. A lot of kids start with that one.",
+     "startSec": 51.053,
+     "endSec": 53.553
+    },
+    {
+     "text": "The puzzle is nine dollars, so the total comes to twenty-seven dollars.",
+     "startSec": 54.013,
+     "endSec": 57.213
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 51.053,
+     "endSec": 51.213
+    },
+    {
+     "text": "choice.",
+     "startSec": 51.213,
+     "endSec": 51.573
+    },
+    {
+     "text": "A",
+     "startSec": 51.573,
+     "endSec": 52.093
+    },
+    {
+     "text": "lot",
+     "startSec": 52.093,
+     "endSec": 52.273
+    },
+    {
+     "text": "of",
+     "startSec": 52.273,
+     "endSec": 52.413
+    },
+    {
+     "text": "kids",
+     "startSec": 52.413,
+     "endSec": 52.613
+    },
+    {
+     "text": "start",
+     "startSec": 52.613,
+     "endSec": 52.933
+    },
+    {
+     "text": "with",
+     "startSec": 52.933,
+     "endSec": 53.113
+    },
+    {
+     "text": "that",
+     "startSec": 53.113,
+     "endSec": 53.273
+    },
+    {
+     "text": "one.",
+     "startSec": 53.273,
+     "endSec": 53.553
+    },
+    {
+     "text": "The",
+     "startSec": 54.013,
+     "endSec": 54.113
+    },
+    {
+     "text": "puzzle",
+     "startSec": 54.113,
+     "endSec": 54.333
+    },
+    {
+     "text": "is",
+     "startSec": 54.333,
+     "endSec": 54.633
+    },
+    {
+     "text": "nine",
+     "startSec": 54.633,
+     "endSec": 54.746
+    },
+    {
+     "text": "dollars,",
+     "startSec": 54.746,
+     "endSec": 54.973
+    },
+    {
+     "text": "so",
+     "startSec": 55.613,
+     "endSec": 55.753
+    },
+    {
+     "text": "the",
+     "startSec": 55.753,
+     "endSec": 55.833
+    },
+    {
+     "text": "total",
+     "startSec": 55.833,
+     "endSec": 56.053
+    },
+    {
+     "text": "comes",
+     "startSec": 56.053,
+     "endSec": 56.393
+    },
+    {
+     "text": "to",
+     "startSec": 56.393,
+     "endSec": 56.613
+    },
+    {
+     "text": "twenty-seven",
+     "startSec": 56.613,
+     "endSec": 56.973
+    },
+    {
+     "text": "dollars.",
+     "startSec": 56.973,
+     "endSec": 57.213
+    }
+   ],
+   "linking": [
+    {
+     "span": "A lot of",
+     "type": "reduction",
+     "ipa": "/ə‿ˈlɑɾə/",
+     "noteJa": "a lot of が /ə lɑt əv/ から /ə ˈlɑɾə/ に縮まり、「ア ロット オブ」ではなく「ア ララ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "startSec": 58.989,
+   "endSec": 63.322,
+   "text": "Great. Can I pay by card? I did not bring enough cash today.",
+   "translationJa": "わかりました。カードで払えますか。今日は現金を十分持ってこなかったんです。",
+   "chunks": [
+    {
+     "text": "Great. Can I pay by card?",
+     "startSec": 58.989,
+     "endSec": 60.709
+    },
+    {
+     "text": "I did not bring enough cash today.",
+     "startSec": 61.209,
+     "endSec": 62.769
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 58.989,
+     "endSec": 59.289
+    },
+    {
+     "text": "Can",
+     "startSec": 59.749,
+     "endSec": 59.869
+    },
+    {
+     "text": "I",
+     "startSec": 59.869,
+     "endSec": 60.009
+    },
+    {
+     "text": "pay",
+     "startSec": 60.009,
+     "endSec": 60.189
+    },
+    {
+     "text": "by",
+     "startSec": 60.189,
+     "endSec": 60.409
+    },
+    {
+     "text": "card?",
+     "startSec": 60.409,
+     "endSec": 60.709
+    },
+    {
+     "text": "I",
+     "startSec": 61.209,
+     "endSec": 61.309
+    },
+    {
+     "text": "did",
+     "startSec": 61.309,
+     "endSec": 61.469
+    },
+    {
+     "text": "not",
+     "startSec": 61.469,
+     "endSec": 61.629
+    },
+    {
+     "text": "bring",
+     "startSec": 61.629,
+     "endSec": 61.889
+    },
+    {
+     "text": "enough",
+     "startSec": 61.889,
+     "endSec": 62.109
+    },
+    {
+     "text": "cash",
+     "startSec": 62.109,
+     "endSec": 62.389
+    },
+    {
+     "text": "today.",
+     "startSec": 62.389,
+     "endSec": 62.769
+    }
+   ],
+   "linking": [
+    {
+     "span": "Can I",
+     "type": "linking",
+     "ipa": "/kən‿aɪ/",
+     "noteJa": "Can が弱って /kən/ になり、語尾の /n/ が I の母音につながって、「キャン アイ」ではなく「カナイ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "male",
+   "startSec": 63.822,
+   "endSec": 68.176,
+   "text": "Of course. Just tap right here. I will have the gift wrapped in two minutes.",
+   "translationJa": "もちろんです。ここにカードをタップしてください。2 分でラッピングしてお渡ししますね。",
+   "chunks": [
+    {
+     "text": "Of course. Just tap right here.",
+     "startSec": 63.822,
+     "endSec": 65.702
+    },
+    {
+     "text": "I will have the gift wrapped in two minutes.",
+     "startSec": 65.702,
+     "endSec": 67.522
+    }
+   ],
+   "words": [
+    {
+     "text": "Of",
+     "startSec": 63.822,
+     "endSec": 63.942
+    },
+    {
+     "text": "course.",
+     "startSec": 63.942,
+     "endSec": 64.142
+    },
+    {
+     "text": "Just",
+     "startSec": 64.622,
+     "endSec": 64.902
+    },
+    {
+     "text": "tap",
+     "startSec": 64.902,
+     "endSec": 65.142
+    },
+    {
+     "text": "right",
+     "startSec": 65.142,
+     "endSec": 65.422
+    },
+    {
+     "text": "here.",
+     "startSec": 65.422,
+     "endSec": 65.702
+    },
+    {
+     "text": "I",
+     "startSec": 65.702,
+     "endSec": 66.062
+    },
+    {
+     "text": "will",
+     "startSec": 66.062,
+     "endSec": 66.202
+    },
+    {
+     "text": "have",
+     "startSec": 66.202,
+     "endSec": 66.342
+    },
+    {
+     "text": "the",
+     "startSec": 66.342,
+     "endSec": 66.462
+    },
+    {
+     "text": "gift",
+     "startSec": 66.462,
+     "endSec": 66.622
+    },
+    {
+     "text": "wrapped",
+     "startSec": 66.622,
+     "endSec": 66.902
+    },
+    {
+     "text": "in",
+     "startSec": 66.902,
+     "endSec": 67.102
+    },
+    {
+     "text": "two",
+     "startSec": 67.102,
+     "endSec": 67.282
+    },
+    {
+     "text": "minutes.",
+     "startSec": 67.282,
+     "endSec": 67.522
+    }
+   ],
+   "linking": [
+    {
+     "span": "Just tap",
+     "type": "elision",
+     "ipa": "/dʒʌs‿tæp/",
+     "noteJa": "Just の語尾の /t/ が次の tap の /t/ の前で抜けて、「ジャスト タップ」ではなく「ジャスタップ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "female",
+   "startSec": 68.676,
+   "endSec": 74.648,
+   "text": "Thank you so much. He is going to love the train set. I will come back for his sister's birthday.",
+   "translationJa": "本当にありがとうございます。きっと電車セットを気に入ると思います。姪の誕生日にもまた来ます。",
+   "chunks": [
+    {
+     "text": "Thank you so much. He is going to love the train set.",
+     "startSec": 68.676,
+     "endSec": 71.696
+    },
+    {
+     "text": "I will come back for his sister's birthday.",
+     "startSec": 72.156,
+     "endSec": 74.036
+    }
+   ],
+   "words": [
+    {
+     "text": "Thank",
+     "startSec": 68.676,
+     "endSec": 68.856
+    },
+    {
+     "text": "you",
+     "startSec": 68.856,
+     "endSec": 69.076
+    },
+    {
+     "text": "so",
+     "startSec": 69.076,
+     "endSec": 69.296
+    },
+    {
+     "text": "much.",
+     "startSec": 69.296,
+     "endSec": 69.656
+    },
+    {
+     "text": "He",
+     "startSec": 70.036,
+     "endSec": 70.216
+    },
+    {
+     "text": "is",
+     "startSec": 70.216,
+     "endSec": 70.356
+    },
+    {
+     "text": "going",
+     "startSec": 70.356,
+     "endSec": 70.536
+    },
+    {
+     "text": "to",
+     "startSec": 70.536,
+     "endSec": 70.716
+    },
+    {
+     "text": "love",
+     "startSec": 70.716,
+     "endSec": 70.916
+    },
+    {
+     "text": "the",
+     "startSec": 70.916,
+     "endSec": 71.096
+    },
+    {
+     "text": "train",
+     "startSec": 71.096,
+     "endSec": 71.316
+    },
+    {
+     "text": "set.",
+     "startSec": 71.316,
+     "endSec": 71.696
+    },
+    {
+     "text": "I",
+     "startSec": 72.156,
+     "endSec": 72.316
+    },
+    {
+     "text": "will",
+     "startSec": 72.316,
+     "endSec": 72.456
+    },
+    {
+     "text": "come",
+     "startSec": 72.456,
+     "endSec": 72.656
+    },
+    {
+     "text": "back",
+     "startSec": 72.656,
+     "endSec": 72.876
+    },
+    {
+     "text": "for",
+     "startSec": 72.876,
+     "endSec": 73.096
+    },
+    {
+     "text": "his",
+     "startSec": 73.096,
+     "endSec": 73.236
+    },
+    {
+     "text": "sister's",
+     "startSec": 73.236,
+     "endSec": 73.716
+    },
+    {
+     "text": "birthday.",
+     "startSec": 73.716,
+     "endSec": 74.036
+    }
+   ],
+   "linking": [
+    {
+     "span": "He is",
+     "type": "intrusion",
+     "ipa": "/hi‿j‿ɪz/",
+     "noteJa": "He の母音 /i/ の後ろに /j/ が挟まって is につながり、「ヒー イズ」ではなく「ヒーイズ」のように聞こえます。"
+    },
+    {
+     "span": "going to",
+     "type": "reduction",
+     "ipa": "/ˈɡənə/",
+     "noteJa": "going to が /ˈɡoʊɪŋ tu/ から /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}
