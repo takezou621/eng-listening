@@ -29,7 +29,7 @@
 | プロモーションテキスト | spec に含めない項目のため ASC API で ja localization を PATCH (listing-ja-final.md の 141 レッスン・2,547 か所の文面) | 09:55 | 反映を GET で確認 (説明文・What's New も 141 / 2,547 を確認) |
 
 - 使用した release spec: `dist/appstore/release-1.57.json` (workflow が `main` = `c3afe13` の docs から生成。version 1.57 / build 69 / AFTER_APPROVAL。マージ前にローカルで `appstore-spec.py` → `asc_submit validate` no issues を確認済み)。build は ASC の実物 (v1.56 に割当てられた build 68・VALID、最大 build 68) の次の **69**。説明文・プロモーションテキスト・レビューノートの収録数を 141 本 / 2,547 か所 (会話 79・モノローグ 62・初級 74・中級 67) に更新した (効果の断言・競合への言及は追加していない)。What's New (ja) を追加。審査メモは 4,000 文字上限内 (3,508 文字)。価格・課金・法務申告・アプリ本体コード (UI) の変更は無し。advanced レベルは導入していない。
-- 本版は UI 変更・Watch 構成変更を含まない (Watch は同梱レッスン 4 本の追加と `orderedIds` の登録のみ) ため、Light/Dark・W8・iPhone Duo の各ゲートは前版 (v1.56) と同じ画面構成で実施済みの結果を踏襲した。
+- 本版は UI 変更・Watch 構成変更を含まない (Watch は同梱レッスン 4 本の追加と `orderedIds` の登録のみ) ため、W8・iPhone Duo の各ゲートは前版 (v1.56) と同じ画面構成で実施済みの結果を踏襲した。**W7 (Light/Dark 両モードの実画面確認) は本セッションでは実施していない** (逸脱。前版 v1.52〜v1.56 の記録も同じ扱い)。画面コードは不変だが、新規 4 本を表示した両テーマの証跡はなく、スクリーンショットは添付していない。
 - 未確認項目: `appStoreReviewSubmissions` の単体・一覧 API が 2027-01-01 09:16 JST 以降 HTTP 404 で読めず、reviewSubmission の ID と item state は未確認 (提出の根拠は submit run の "version 1.57 submitted for review" と appStoreVersion = WAITING_FOR_REVIEW)。`files/next-version-plan.md` は存在せず未確認。KPI (タイプ別注釈バランス・新規レッスン完了率) の判定は実施後最初の月次 (分母 100 未満は判定不可)。ocr セルフレビューは LLM 接続が HTTP 429 (rate limited) で全 25 ファイル失敗したためスキップ (独立レビューは Claude Opus 5.5 で実施)。
 
 ### 前版 v1.56 (build 68) の承認・公開 (2027-01-01 08:01:41 JST 公開 / 09:02 JST 監督側公開確認・09:08 JST 本セッション ASC 実物確認)
