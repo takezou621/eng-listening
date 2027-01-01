@@ -1,0 +1,1650 @@
+{
+ "id": "my-first-thanksgiving-dinner",
+ "title": "My First Thanksgiving Dinner",
+ "titleJa": "初めて友人を招いて感謝祭のディナーを作った",
+ "type": "monologue",
+ "level": "intermediate",
+ "category": "thanksgiving-dinner",
+ "audio": "audio.m4a",
+ "durationSec": 83.209,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2027-01-01T00:20:19Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 7.226,
+   "text": "Last November, I hosted my first Thanksgiving dinner for six friends. I had to plan everything by myself.",
+   "translationJa": "昨年 11 月、初めて 6 人の友人のために感謝祭のディナーを開きました。すべてを自分で計画しなければなりませんでした。",
+   "chunks": [
+    {
+     "text": "Last November, I hosted my first Thanksgiving dinner for six friends.",
+     "startSec": 0.0,
+     "endSec": 3.94
+    },
+    {
+     "text": "I had to plan everything by myself.",
+     "startSec": 4.72,
+     "endSec": 6.66
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.2
+    },
+    {
+     "text": "November,",
+     "startSec": 0.2,
+     "endSec": 0.66
+    },
+    {
+     "text": "I",
+     "startSec": 1.04,
+     "endSec": 1.16
+    },
+    {
+     "text": "hosted",
+     "startSec": 1.16,
+     "endSec": 1.4
+    },
+    {
+     "text": "my",
+     "startSec": 1.4,
+     "endSec": 1.66
+    },
+    {
+     "text": "first",
+     "startSec": 1.66,
+     "endSec": 1.98
+    },
+    {
+     "text": "Thanksgiving",
+     "startSec": 1.98,
+     "endSec": 2.3
+    },
+    {
+     "text": "dinner",
+     "startSec": 2.3,
+     "endSec": 2.86
+    },
+    {
+     "text": "for",
+     "startSec": 2.86,
+     "endSec": 3.18
+    },
+    {
+     "text": "six",
+     "startSec": 3.18,
+     "endSec": 3.38
+    },
+    {
+     "text": "friends.",
+     "startSec": 3.38,
+     "endSec": 3.94
+    },
+    {
+     "text": "I",
+     "startSec": 4.72,
+     "endSec": 4.84
+    },
+    {
+     "text": "had",
+     "startSec": 4.84,
+     "endSec": 5.0
+    },
+    {
+     "text": "to",
+     "startSec": 5.0,
+     "endSec": 5.16
+    },
+    {
+     "text": "plan",
+     "startSec": 5.16,
+     "endSec": 5.44
+    },
+    {
+     "text": "everything",
+     "startSec": 5.44,
+     "endSec": 5.78
+    },
+    {
+     "text": "by",
+     "startSec": 5.78,
+     "endSec": 6.16
+    },
+    {
+     "text": "myself.",
+     "startSec": 6.16,
+     "endSec": 6.66
+    }
+   ],
+   "linking": [
+    {
+     "span": "had to",
+     "type": "reduction",
+     "ipa": "/ˈhætə/",
+     "noteJa": "had to が /hæd tu/ から /ˈhætə/ に縮まり、「ハッド トゥ」ではなく「ハタ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 7.726,
+   "endSec": 14.126,
+   "text": "I started to worry two weeks before. A turkey takes a long time to thaw, and I did not know that.",
+   "translationJa": "2 週間前から心配になり始めました。七面鳥は解凍に長い時間がかかることを、私は知らなかったのです。",
+   "chunks": [
+    {
+     "text": "I started to worry two weeks before.",
+     "startSec": 7.726,
+     "endSec": 9.526
+    },
+    {
+     "text": "A turkey takes a long time to thaw,",
+     "startSec": 10.026,
+     "endSec": 12.026
+    },
+    {
+     "text": "and I did not know that.",
+     "startSec": 12.286,
+     "endSec": 13.306
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 7.726,
+     "endSec": 7.806
+    },
+    {
+     "text": "started",
+     "startSec": 7.806,
+     "endSec": 8.166
+    },
+    {
+     "text": "to",
+     "startSec": 8.166,
+     "endSec": 8.326
+    },
+    {
+     "text": "worry",
+     "startSec": 8.326,
+     "endSec": 8.566
+    },
+    {
+     "text": "two",
+     "startSec": 8.566,
+     "endSec": 8.886
+    },
+    {
+     "text": "weeks",
+     "startSec": 8.886,
+     "endSec": 9.106
+    },
+    {
+     "text": "before.",
+     "startSec": 9.106,
+     "endSec": 9.526
+    },
+    {
+     "text": "A",
+     "startSec": 10.026,
+     "endSec": 10.126
+    },
+    {
+     "text": "turkey",
+     "startSec": 10.126,
+     "endSec": 10.346
+    },
+    {
+     "text": "takes",
+     "startSec": 10.346,
+     "endSec": 10.786
+    },
+    {
+     "text": "a",
+     "startSec": 10.786,
+     "endSec": 10.986
+    },
+    {
+     "text": "long",
+     "startSec": 10.986,
+     "endSec": 11.206
+    },
+    {
+     "text": "time",
+     "startSec": 11.206,
+     "endSec": 11.486
+    },
+    {
+     "text": "to",
+     "startSec": 11.486,
+     "endSec": 11.686
+    },
+    {
+     "text": "thaw,",
+     "startSec": 11.686,
+     "endSec": 12.026
+    },
+    {
+     "text": "and",
+     "startSec": 12.286,
+     "endSec": 12.366
+    },
+    {
+     "text": "I",
+     "startSec": 12.366,
+     "endSec": 12.486
+    },
+    {
+     "text": "did",
+     "startSec": 12.486,
+     "endSec": 12.646
+    },
+    {
+     "text": "not",
+     "startSec": 12.646,
+     "endSec": 12.846
+    },
+    {
+     "text": "know",
+     "startSec": 12.846,
+     "endSec": 13.086
+    },
+    {
+     "text": "that.",
+     "startSec": 13.086,
+     "endSec": 13.306
+    }
+   ],
+   "linking": [
+    {
+     "span": "started to",
+     "type": "reduction",
+     "ipa": "/ˈstɑrɾɪɾə/",
+     "noteJa": "started to が /stɑrtɪd tu/ から /ˈstɑrɾɪɾə/ に縮まり、「スターティドゥ トゥ」ではなく「スターリラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 14.626,
+   "endSec": 21.214,
+   "text": "I read a lot of recipes online, and most of them said to thaw the bird in the refrigerator for four days.",
+   "translationJa": "オンラインでたくさんのレシピを読みました。ほとんどのレシピに、冷蔵庫で 4 日間かけて解凍するようにと書いてありました。",
+   "chunks": [
+    {
+     "text": "I read a lot of recipes online,",
+     "startSec": 14.626,
+     "endSec": 16.246
+    },
+    {
+     "text": "and most of them said to thaw the bird",
+     "startSec": 16.766,
+     "endSec": 18.466
+    },
+    {
+     "text": "in the refrigerator for four days.",
+     "startSec": 18.466,
+     "endSec": 20.186
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 14.626,
+     "endSec": 14.706
+    },
+    {
+     "text": "read",
+     "startSec": 14.706,
+     "endSec": 14.926
+    },
+    {
+     "text": "a",
+     "startSec": 14.926,
+     "endSec": 15.066
+    },
+    {
+     "text": "lot",
+     "startSec": 15.066,
+     "endSec": 15.266
+    },
+    {
+     "text": "of",
+     "startSec": 15.266,
+     "endSec": 15.406
+    },
+    {
+     "text": "recipes",
+     "startSec": 15.406,
+     "endSec": 15.826
+    },
+    {
+     "text": "online,",
+     "startSec": 15.826,
+     "endSec": 16.246
+    },
+    {
+     "text": "and",
+     "startSec": 16.766,
+     "endSec": 16.846
+    },
+    {
+     "text": "most",
+     "startSec": 16.846,
+     "endSec": 17.046
+    },
+    {
+     "text": "of",
+     "startSec": 17.046,
+     "endSec": 17.246
+    },
+    {
+     "text": "them",
+     "startSec": 17.246,
+     "endSec": 17.366
+    },
+    {
+     "text": "said",
+     "startSec": 17.366,
+     "endSec": 17.666
+    },
+    {
+     "text": "to",
+     "startSec": 17.666,
+     "endSec": 17.826
+    },
+    {
+     "text": "thaw",
+     "startSec": 17.826,
+     "endSec": 18.086
+    },
+    {
+     "text": "the",
+     "startSec": 18.086,
+     "endSec": 18.206
+    },
+    {
+     "text": "bird",
+     "startSec": 18.206,
+     "endSec": 18.466
+    },
+    {
+     "text": "in",
+     "startSec": 18.466,
+     "endSec": 18.646
+    },
+    {
+     "text": "the",
+     "startSec": 18.646,
+     "endSec": 18.746
+    },
+    {
+     "text": "refrigerator",
+     "startSec": 18.746,
+     "endSec": 19.106
+    },
+    {
+     "text": "for",
+     "startSec": 19.106,
+     "endSec": 19.686
+    },
+    {
+     "text": "four",
+     "startSec": 19.686,
+     "endSec": 19.886
+    },
+    {
+     "text": "days.",
+     "startSec": 19.886,
+     "endSec": 20.186
+    }
+   ],
+   "linking": [
+    {
+     "span": "a lot of",
+     "type": "reduction",
+     "ipa": "/ə ˈlɑɾə/",
+     "noteJa": "a lot of が /ə lɑt əv/ から /ə ˈlɑɾə/ に縮まり、「ア ロット オブ」ではなく「ア ロラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 21.714,
+   "endSec": 28.429,
+   "text": "I wanted to start on Sunday, but my fridge was too small for the bird. I had to ask my neighbor for help.",
+   "translationJa": "日曜日に始めたかったのですが、冷蔵庫が小さすぎて七面鳥が入りませんでした。隣人に助けを求めなければなりませんでした。",
+   "chunks": [
+    {
+     "text": "I wanted to start on Sunday,",
+     "startSec": 21.714,
+     "endSec": 23.134
+    },
+    {
+     "text": "but my fridge was too small for the bird.",
+     "startSec": 23.434,
+     "endSec": 25.394
+    },
+    {
+     "text": "I had to ask my neighbor for help.",
+     "startSec": 26.214,
+     "endSec": 27.954
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 21.714,
+     "endSec": 21.794
+    },
+    {
+     "text": "wanted",
+     "startSec": 21.794,
+     "endSec": 22.054
+    },
+    {
+     "text": "to",
+     "startSec": 22.054,
+     "endSec": 22.254
+    },
+    {
+     "text": "start",
+     "startSec": 22.254,
+     "endSec": 22.494
+    },
+    {
+     "text": "on",
+     "startSec": 22.494,
+     "endSec": 22.694
+    },
+    {
+     "text": "Sunday,",
+     "startSec": 22.694,
+     "endSec": 23.134
+    },
+    {
+     "text": "but",
+     "startSec": 23.434,
+     "endSec": 23.534
+    },
+    {
+     "text": "my",
+     "startSec": 23.534,
+     "endSec": 23.674
+    },
+    {
+     "text": "fridge",
+     "startSec": 23.674,
+     "endSec": 23.974
+    },
+    {
+     "text": "was",
+     "startSec": 23.974,
+     "endSec": 24.254
+    },
+    {
+     "text": "too",
+     "startSec": 24.254,
+     "endSec": 24.434
+    },
+    {
+     "text": "small",
+     "startSec": 24.434,
+     "endSec": 24.794
+    },
+    {
+     "text": "for",
+     "startSec": 24.794,
+     "endSec": 25.054
+    },
+    {
+     "text": "the",
+     "startSec": 25.054,
+     "endSec": 25.154
+    },
+    {
+     "text": "bird.",
+     "startSec": 25.154,
+     "endSec": 25.394
+    },
+    {
+     "text": "I",
+     "startSec": 26.214,
+     "endSec": 26.334
+    },
+    {
+     "text": "had",
+     "startSec": 26.334,
+     "endSec": 26.514
+    },
+    {
+     "text": "to",
+     "startSec": 26.514,
+     "endSec": 26.694
+    },
+    {
+     "text": "ask",
+     "startSec": 26.694,
+     "endSec": 26.874
+    },
+    {
+     "text": "my",
+     "startSec": 26.874,
+     "endSec": 27.134
+    },
+    {
+     "text": "neighbor",
+     "startSec": 27.134,
+     "endSec": 27.354
+    },
+    {
+     "text": "for",
+     "startSec": 27.354,
+     "endSec": 27.654
+    },
+    {
+     "text": "help.",
+     "startSec": 27.654,
+     "endSec": 27.954
+    }
+   ],
+   "linking": [
+    {
+     "span": "wanted to",
+     "type": "reduction",
+     "ipa": "/ˈwɑnəɾə/",
+     "noteJa": "wanted to が /wɑntɪd tu/ から /ˈwɑnəɾə/ に縮まり、「ワンティドゥ トゥ」ではなく「ワナラ」のように聞こえます。"
+    },
+    {
+     "span": "had to",
+     "type": "reduction",
+     "ipa": "/ˈhætə/",
+     "noteJa": "had to が /hæd tu/ から /ˈhætə/ に縮まり、「ハッド トゥ」ではなく「ハタ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 28.929,
+   "endSec": 33.979,
+   "text": "She laughed and said, \"You should have called me earlier. My fridge is empty this week.\"",
+   "translationJa": "彼女は笑って、「もっと早く言ってくれればよかったのに。今週はうちの冷蔵庫は空よ」と言ってくれました。",
+   "chunks": [
+    {
+     "text": "She laughed and said,",
+     "startSec": 28.929,
+     "endSec": 29.949
+    },
+    {
+     "text": "\"You should have called me earlier.",
+     "startSec": 30.169,
+     "endSec": 31.329
+    },
+    {
+     "text": "My fridge is empty this week.\"",
+     "startSec": 31.909,
+     "endSec": 33.449
+    }
+   ],
+   "words": [
+    {
+     "text": "She",
+     "startSec": 28.929,
+     "endSec": 29.069
+    },
+    {
+     "text": "laughed",
+     "startSec": 29.069,
+     "endSec": 29.369
+    },
+    {
+     "text": "and",
+     "startSec": 29.369,
+     "endSec": 29.649
+    },
+    {
+     "text": "said,",
+     "startSec": 29.649,
+     "endSec": 29.949
+    },
+    {
+     "text": "\"You",
+     "startSec": 30.169,
+     "endSec": 30.269
+    },
+    {
+     "text": "should",
+     "startSec": 30.269,
+     "endSec": 30.429
+    },
+    {
+     "text": "have",
+     "startSec": 30.429,
+     "endSec": 30.569
+    },
+    {
+     "text": "called",
+     "startSec": 30.569,
+     "endSec": 30.769
+    },
+    {
+     "text": "me",
+     "startSec": 30.769,
+     "endSec": 30.989
+    },
+    {
+     "text": "earlier.",
+     "startSec": 30.989,
+     "endSec": 31.329
+    },
+    {
+     "text": "My",
+     "startSec": 31.909,
+     "endSec": 32.049
+    },
+    {
+     "text": "fridge",
+     "startSec": 32.049,
+     "endSec": 32.349
+    },
+    {
+     "text": "is",
+     "startSec": 32.349,
+     "endSec": 32.609
+    },
+    {
+     "text": "empty",
+     "startSec": 32.609,
+     "endSec": 32.829
+    },
+    {
+     "text": "this",
+     "startSec": 32.829,
+     "endSec": 33.189
+    },
+    {
+     "text": "week.\"",
+     "startSec": 33.189,
+     "endSec": 33.449
+    }
+   ],
+   "linking": [
+    {
+     "span": "should have",
+     "type": "reduction",
+     "ipa": "/ˈʃʊɾə/",
+     "noteJa": "should have が /ʃʊd hæv/ から /ˈʃʊɾə/ に縮まり、「シュドゥ ハヴ」ではなく「シュダ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 34.479,
+   "endSec": 39.819,
+   "text": "On Thursday morning I took the turkey out of her fridge and carried it home like a big baby.",
+   "translationJa": "木曜日の朝、七面鳥を彼女の冷蔵庫から取り出し、大きな赤ん坊のように抱えて家まで運びました。",
+   "chunks": [
+    {
+     "text": "On Thursday morning I took the turkey out of her fridge",
+     "startSec": 34.479,
+     "endSec": 37.039
+    },
+    {
+     "text": "and carried it home like a big baby.",
+     "startSec": 37.039,
+     "endSec": 38.819
+    }
+   ],
+   "words": [
+    {
+     "text": "On",
+     "startSec": 34.479,
+     "endSec": 34.619
+    },
+    {
+     "text": "Thursday",
+     "startSec": 34.619,
+     "endSec": 34.839
+    },
+    {
+     "text": "morning",
+     "startSec": 34.839,
+     "endSec": 35.299
+    },
+    {
+     "text": "I",
+     "startSec": 35.299,
+     "endSec": 35.599
+    },
+    {
+     "text": "took",
+     "startSec": 35.599,
+     "endSec": 35.799
+    },
+    {
+     "text": "the",
+     "startSec": 35.799,
+     "endSec": 35.979
+    },
+    {
+     "text": "turkey",
+     "startSec": 35.979,
+     "endSec": 36.199
+    },
+    {
+     "text": "out",
+     "startSec": 36.199,
+     "endSec": 36.539
+    },
+    {
+     "text": "of",
+     "startSec": 36.539,
+     "endSec": 36.619
+    },
+    {
+     "text": "her",
+     "startSec": 36.619,
+     "endSec": 36.739
+    },
+    {
+     "text": "fridge",
+     "startSec": 36.739,
+     "endSec": 37.039
+    },
+    {
+     "text": "and",
+     "startSec": 37.039,
+     "endSec": 37.319
+    },
+    {
+     "text": "carried",
+     "startSec": 37.319,
+     "endSec": 37.599
+    },
+    {
+     "text": "it",
+     "startSec": 37.599,
+     "endSec": 37.779
+    },
+    {
+     "text": "home",
+     "startSec": 37.779,
+     "endSec": 37.999
+    },
+    {
+     "text": "like",
+     "startSec": 37.999,
+     "endSec": 38.279
+    },
+    {
+     "text": "a",
+     "startSec": 38.279,
+     "endSec": 38.399
+    },
+    {
+     "text": "big",
+     "startSec": 38.399,
+     "endSec": 38.579
+    },
+    {
+     "text": "baby.",
+     "startSec": 38.579,
+     "endSec": 38.819
+    }
+   ],
+   "linking": [
+    {
+     "span": "out of",
+     "type": "reduction",
+     "ipa": "/ˈaʊɾə/",
+     "noteJa": "out of が /aʊt əv/ から /ˈaʊɾə/ に縮まり、「アウト オブ」ではなく「アウラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 40.319,
+   "endSec": 46.757,
+   "text": "The oven was old, and the temperature went up and down. I sort of panicked when the light stopped working.",
+   "translationJa": "オーブンは古く、温度が上下しました。ライトが消えたとき、少し慌ててしまいました。",
+   "chunks": [
+    {
+     "text": "The oven was old, and the temperature went up and down.",
+     "startSec": 40.319,
+     "endSec": 43.099
+    },
+    {
+     "text": "I sort of panicked when the light stopped working.",
+     "startSec": 43.899,
+     "endSec": 46.219
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 40.319,
+     "endSec": 40.419
+    },
+    {
+     "text": "oven",
+     "startSec": 40.419,
+     "endSec": 40.639
+    },
+    {
+     "text": "was",
+     "startSec": 40.639,
+     "endSec": 40.899
+    },
+    {
+     "text": "old,",
+     "startSec": 40.899,
+     "endSec": 41.279
+    },
+    {
+     "text": "and",
+     "startSec": 41.279,
+     "endSec": 41.599
+    },
+    {
+     "text": "the",
+     "startSec": 41.599,
+     "endSec": 41.699
+    },
+    {
+     "text": "temperature",
+     "startSec": 41.699,
+     "endSec": 42.059
+    },
+    {
+     "text": "went",
+     "startSec": 42.059,
+     "endSec": 42.419
+    },
+    {
+     "text": "up",
+     "startSec": 42.419,
+     "endSec": 42.619
+    },
+    {
+     "text": "and",
+     "startSec": 42.619,
+     "endSec": 42.779
+    },
+    {
+     "text": "down.",
+     "startSec": 42.779,
+     "endSec": 43.099
+    },
+    {
+     "text": "I",
+     "startSec": 43.899,
+     "endSec": 43.999
+    },
+    {
+     "text": "sort",
+     "startSec": 43.999,
+     "endSec": 44.279
+    },
+    {
+     "text": "of",
+     "startSec": 44.279,
+     "endSec": 44.419
+    },
+    {
+     "text": "panicked",
+     "startSec": 44.419,
+     "endSec": 44.679
+    },
+    {
+     "text": "when",
+     "startSec": 44.679,
+     "endSec": 45.119
+    },
+    {
+     "text": "the",
+     "startSec": 45.119,
+     "endSec": 45.259
+    },
+    {
+     "text": "light",
+     "startSec": 45.259,
+     "endSec": 45.439
+    },
+    {
+     "text": "stopped",
+     "startSec": 45.439,
+     "endSec": 45.739
+    },
+    {
+     "text": "working.",
+     "startSec": 45.739,
+     "endSec": 46.219
+    }
+   ],
+   "linking": [
+    {
+     "span": "sort of",
+     "type": "reduction",
+     "ipa": "/ˈsɔrɾə/",
+     "noteJa": "sort of が /sɔrt əv/ から /ˈsɔrɾə/ に縮まり、「ソート オブ」ではなく「ソーラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 47.257,
+   "endSec": 53.238,
+   "text": "My friends arrived at three. One of them brought pie, and another brought a bag of rolls.",
+   "translationJa": "友人たちは 3 時に到着しました。一人はパイを、もう一人はロールパンの袋を持ってきてくれました。",
+   "chunks": [
+    {
+     "text": "My friends arrived at three.",
+     "startSec": 47.257,
+     "endSec": 48.657
+    },
+    {
+     "text": "One of them brought pie,",
+     "startSec": 49.117,
+     "endSec": 50.217
+    },
+    {
+     "text": "and another brought a bag of rolls.",
+     "startSec": 50.217,
+     "endSec": 52.197
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 47.257,
+     "endSec": 47.377
+    },
+    {
+     "text": "friends",
+     "startSec": 47.377,
+     "endSec": 47.717
+    },
+    {
+     "text": "arrived",
+     "startSec": 47.717,
+     "endSec": 48.097
+    },
+    {
+     "text": "at",
+     "startSec": 48.097,
+     "endSec": 48.397
+    },
+    {
+     "text": "three.",
+     "startSec": 48.397,
+     "endSec": 48.657
+    },
+    {
+     "text": "One",
+     "startSec": 49.117,
+     "endSec": 49.337
+    },
+    {
+     "text": "of",
+     "startSec": 49.337,
+     "endSec": 49.477
+    },
+    {
+     "text": "them",
+     "startSec": 49.477,
+     "endSec": 49.617
+    },
+    {
+     "text": "brought",
+     "startSec": 49.617,
+     "endSec": 49.897
+    },
+    {
+     "text": "pie,",
+     "startSec": 49.897,
+     "endSec": 50.217
+    },
+    {
+     "text": "and",
+     "startSec": 50.217,
+     "endSec": 50.717
+    },
+    {
+     "text": "another",
+     "startSec": 50.717,
+     "endSec": 51.037
+    },
+    {
+     "text": "brought",
+     "startSec": 51.037,
+     "endSec": 51.377
+    },
+    {
+     "text": "a",
+     "startSec": 51.377,
+     "endSec": 51.557
+    },
+    {
+     "text": "bag",
+     "startSec": 51.557,
+     "endSec": 51.737
+    },
+    {
+     "text": "of",
+     "startSec": 51.737,
+     "endSec": 51.917
+    },
+    {
+     "text": "rolls.",
+     "startSec": 51.917,
+     "endSec": 52.197
+    }
+   ],
+   "linking": [
+    {
+     "span": "bag of",
+     "type": "reduction",
+     "ipa": "/ˈbæɡə/",
+     "noteJa": "bag of が /bæɡ əv/ から /ˈbæɡə/ に縮まり、「バッグ オブ」ではなく「バガ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 53.738,
+   "endSec": 59.863,
+   "text": "We were out of butter, so I ran to the corner store. The owner smiled and said, \"Big day?\"",
+   "translationJa": "バターが切れていたので、角の店まで走りました。店主は微笑んで「今日は大事な日かい」と言いました。",
+   "chunks": [
+    {
+     "text": "We were out of butter, so I ran to the corner store.",
+     "startSec": 53.738,
+     "endSec": 56.318
+    },
+    {
+     "text": "The owner smiled and said, \"Big day?\"",
+     "startSec": 57.078,
+     "endSec": 59.298
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 53.738,
+     "endSec": 53.838
+    },
+    {
+     "text": "were",
+     "startSec": 53.838,
+     "endSec": 54.018
+    },
+    {
+     "text": "out",
+     "startSec": 54.018,
+     "endSec": 54.198
+    },
+    {
+     "text": "of",
+     "startSec": 54.198,
+     "endSec": 54.318
+    },
+    {
+     "text": "butter,",
+     "startSec": 54.318,
+     "endSec": 54.618
+    },
+    {
+     "text": "so",
+     "startSec": 54.898,
+     "endSec": 55.058
+    },
+    {
+     "text": "I",
+     "startSec": 55.058,
+     "endSec": 55.198
+    },
+    {
+     "text": "ran",
+     "startSec": 55.198,
+     "endSec": 55.378
+    },
+    {
+     "text": "to",
+     "startSec": 55.378,
+     "endSec": 55.618
+    },
+    {
+     "text": "the",
+     "startSec": 55.618,
+     "endSec": 55.698
+    },
+    {
+     "text": "corner",
+     "startSec": 55.698,
+     "endSec": 55.898
+    },
+    {
+     "text": "store.",
+     "startSec": 55.898,
+     "endSec": 56.318
+    },
+    {
+     "text": "The",
+     "startSec": 57.078,
+     "endSec": 57.278
+    },
+    {
+     "text": "owner",
+     "startSec": 57.278,
+     "endSec": 57.498
+    },
+    {
+     "text": "smiled",
+     "startSec": 57.498,
+     "endSec": 57.958
+    },
+    {
+     "text": "and",
+     "startSec": 57.958,
+     "endSec": 58.318
+    },
+    {
+     "text": "said,",
+     "startSec": 58.318,
+     "endSec": 58.598
+    },
+    {
+     "text": "\"Big",
+     "startSec": 58.898,
+     "endSec": 59.058
+    },
+    {
+     "text": "day?\"",
+     "startSec": 59.058,
+     "endSec": 59.298
+    }
+   ],
+   "linking": [
+    {
+     "span": "out of",
+     "type": "reduction",
+     "ipa": "/ˈaʊɾə/",
+     "noteJa": "out of が /aʊt əv/ から /ˈaʊɾə/ に縮まり、「アウト オブ」ではなく「アウラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 60.363,
+   "endSec": 67.503,
+   "text": "Dinner was only an hour late. The turkey was a little dry, but everybody was kind and we ate almost everything.",
+   "translationJa": "ディナーは 1 時間遅れただけでした。七面鳥は少しパサパサでしたが、みんな優しくて、ほとんど全部食べました。",
+   "chunks": [
+    {
+     "text": "Dinner was only an hour late.",
+     "startSec": 60.363,
+     "endSec": 61.823
+    },
+    {
+     "text": "The turkey was a little dry,",
+     "startSec": 61.823,
+     "endSec": 63.803
+    },
+    {
+     "text": "but everybody was kind and we ate almost everything.",
+     "startSec": 64.123,
+     "endSec": 66.583
+    }
+   ],
+   "words": [
+    {
+     "text": "Dinner",
+     "startSec": 60.363,
+     "endSec": 60.563
+    },
+    {
+     "text": "was",
+     "startSec": 60.563,
+     "endSec": 60.823
+    },
+    {
+     "text": "only",
+     "startSec": 60.823,
+     "endSec": 61.183
+    },
+    {
+     "text": "an",
+     "startSec": 61.183,
+     "endSec": 61.343
+    },
+    {
+     "text": "hour",
+     "startSec": 61.343,
+     "endSec": 61.543
+    },
+    {
+     "text": "late.",
+     "startSec": 61.543,
+     "endSec": 61.823
+    },
+    {
+     "text": "The",
+     "startSec": 61.823,
+     "endSec": 62.483
+    },
+    {
+     "text": "turkey",
+     "startSec": 62.483,
+     "endSec": 62.663
+    },
+    {
+     "text": "was",
+     "startSec": 62.663,
+     "endSec": 63.043
+    },
+    {
+     "text": "a",
+     "startSec": 63.043,
+     "endSec": 63.183
+    },
+    {
+     "text": "little",
+     "startSec": 63.183,
+     "endSec": 63.383
+    },
+    {
+     "text": "dry,",
+     "startSec": 63.383,
+     "endSec": 63.803
+    },
+    {
+     "text": "but",
+     "startSec": 64.123,
+     "endSec": 64.223
+    },
+    {
+     "text": "everybody",
+     "startSec": 64.223,
+     "endSec": 64.483
+    },
+    {
+     "text": "was",
+     "startSec": 64.483,
+     "endSec": 64.843
+    },
+    {
+     "text": "kind",
+     "startSec": 64.843,
+     "endSec": 65.123
+    },
+    {
+     "text": "and",
+     "startSec": 65.123,
+     "endSec": 65.383
+    },
+    {
+     "text": "we",
+     "startSec": 65.383,
+     "endSec": 65.523
+    },
+    {
+     "text": "ate",
+     "startSec": 65.523,
+     "endSec": 65.683
+    },
+    {
+     "text": "almost",
+     "startSec": 65.683,
+     "endSec": 66.043
+    },
+    {
+     "text": "everything.",
+     "startSec": 66.043,
+     "endSec": 66.583
+    }
+   ],
+   "linking": [
+    {
+     "span": "ate almost",
+     "type": "flapping",
+     "ipa": "/eɪɾ‿ˈɔlmoʊst/",
+     "noteJa": "ate の語尾の /t/ が母音に挟まれて弾音 /ɾ/ になり、「エイト オールモウスト」ではなく「エイローモウスト」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 68.003,
+   "endSec": 74.029,
+   "text": "Later I found out that everyone had brought extra food just in case. I had to laugh at that.",
+   "translationJa": "後で、全員が万一のために追加の食事を持ってきていたと分かりました。思わず笑ってしまいました。",
+   "chunks": [
+    {
+     "text": "Later I found out that everyone had brought extra food",
+     "startSec": 68.003,
+     "endSec": 70.723
+    },
+    {
+     "text": "just in case.",
+     "startSec": 70.723,
+     "endSec": 71.523
+    },
+    {
+     "text": "I had to laugh at that.",
+     "startSec": 72.403,
+     "endSec": 73.543
+    }
+   ],
+   "words": [
+    {
+     "text": "Later",
+     "startSec": 68.003,
+     "endSec": 68.223
+    },
+    {
+     "text": "I",
+     "startSec": 68.223,
+     "endSec": 68.463
+    },
+    {
+     "text": "found",
+     "startSec": 68.463,
+     "endSec": 68.683
+    },
+    {
+     "text": "out",
+     "startSec": 68.683,
+     "endSec": 68.963
+    },
+    {
+     "text": "that",
+     "startSec": 68.963,
+     "endSec": 69.163
+    },
+    {
+     "text": "everyone",
+     "startSec": 69.163,
+     "endSec": 69.463
+    },
+    {
+     "text": "had",
+     "startSec": 69.463,
+     "endSec": 69.783
+    },
+    {
+     "text": "brought",
+     "startSec": 69.783,
+     "endSec": 70.003
+    },
+    {
+     "text": "extra",
+     "startSec": 70.003,
+     "endSec": 70.263
+    },
+    {
+     "text": "food",
+     "startSec": 70.263,
+     "endSec": 70.723
+    },
+    {
+     "text": "just",
+     "startSec": 70.723,
+     "endSec": 71.003
+    },
+    {
+     "text": "in",
+     "startSec": 71.003,
+     "endSec": 71.223
+    },
+    {
+     "text": "case.",
+     "startSec": 71.223,
+     "endSec": 71.523
+    },
+    {
+     "text": "I",
+     "startSec": 72.403,
+     "endSec": 72.563
+    },
+    {
+     "text": "had",
+     "startSec": 72.563,
+     "endSec": 72.723
+    },
+    {
+     "text": "to",
+     "startSec": 72.723,
+     "endSec": 72.903
+    },
+    {
+     "text": "laugh",
+     "startSec": 72.903,
+     "endSec": 73.123
+    },
+    {
+     "text": "at",
+     "startSec": 73.123,
+     "endSec": 73.303
+    },
+    {
+     "text": "that.",
+     "startSec": 73.303,
+     "endSec": 73.543
+    }
+   ],
+   "linking": [
+    {
+     "span": "had to",
+     "type": "reduction",
+     "ipa": "/ˈhætə/",
+     "noteJa": "had to が /hæd tu/ から /ˈhætə/ に縮まり、「ハッド トゥ」ではなく「ハタ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 74.529,
+   "endSec": 83.209,
+   "text": "Next year I'm going to start earlier, and I'll probably make the same menu again. I have to get a bigger oven before I try a larger turkey.",
+   "translationJa": "来年はもっと早く始めて、同じメニューをまた作るでしょう。大きな七面鳥に挑戦する前に、大きなオーブンを買わなければなりません。",
+   "chunks": [
+    {
+     "text": "Next year I'm going to start earlier,",
+     "startSec": 74.529,
+     "endSec": 76.209
+    },
+    {
+     "text": "and I'll probably make the same menu again.",
+     "startSec": 76.209,
+     "endSec": 78.609
+    },
+    {
+     "text": "I have to get a bigger oven before I try a larger turkey.",
+     "startSec": 79.389,
+     "endSec": 82.229
+    }
+   ],
+   "words": [
+    {
+     "text": "Next",
+     "startSec": 74.529,
+     "endSec": 74.729
+    },
+    {
+     "text": "year",
+     "startSec": 74.729,
+     "endSec": 75.009
+    },
+    {
+     "text": "I'm",
+     "startSec": 75.009,
+     "endSec": 75.289
+    },
+    {
+     "text": "going",
+     "startSec": 75.289,
+     "endSec": 75.409
+    },
+    {
+     "text": "to",
+     "startSec": 75.409,
+     "endSec": 75.609
+    },
+    {
+     "text": "start",
+     "startSec": 75.609,
+     "endSec": 75.789
+    },
+    {
+     "text": "earlier,",
+     "startSec": 75.789,
+     "endSec": 76.209
+    },
+    {
+     "text": "and",
+     "startSec": 76.209,
+     "endSec": 76.669
+    },
+    {
+     "text": "I'll",
+     "startSec": 76.669,
+     "endSec": 76.769
+    },
+    {
+     "text": "probably",
+     "startSec": 76.769,
+     "endSec": 77.169
+    },
+    {
+     "text": "make",
+     "startSec": 77.169,
+     "endSec": 77.509
+    },
+    {
+     "text": "the",
+     "startSec": 77.509,
+     "endSec": 77.669
+    },
+    {
+     "text": "same",
+     "startSec": 77.669,
+     "endSec": 77.869
+    },
+    {
+     "text": "menu",
+     "startSec": 77.869,
+     "endSec": 78.209
+    },
+    {
+     "text": "again.",
+     "startSec": 78.209,
+     "endSec": 78.609
+    },
+    {
+     "text": "I",
+     "startSec": 79.389,
+     "endSec": 79.529
+    },
+    {
+     "text": "have",
+     "startSec": 79.529,
+     "endSec": 79.689
+    },
+    {
+     "text": "to",
+     "startSec": 79.689,
+     "endSec": 79.869
+    },
+    {
+     "text": "get",
+     "startSec": 79.869,
+     "endSec": 80.009
+    },
+    {
+     "text": "a",
+     "startSec": 80.009,
+     "endSec": 80.129
+    },
+    {
+     "text": "bigger",
+     "startSec": 80.129,
+     "endSec": 80.369
+    },
+    {
+     "text": "oven",
+     "startSec": 80.369,
+     "endSec": 80.729
+    },
+    {
+     "text": "before",
+     "startSec": 80.729,
+     "endSec": 81.049
+    },
+    {
+     "text": "I",
+     "startSec": 81.049,
+     "endSec": 81.329
+    },
+    {
+     "text": "try",
+     "startSec": 81.329,
+     "endSec": 81.469
+    },
+    {
+     "text": "a",
+     "startSec": 81.469,
+     "endSec": 81.669
+    },
+    {
+     "text": "larger",
+     "startSec": 81.669,
+     "endSec": 81.869
+    },
+    {
+     "text": "turkey.",
+     "startSec": 81.869,
+     "endSec": 82.229
+    }
+   ],
+   "linking": [
+    {
+     "span": "going to",
+     "type": "reduction",
+     "ipa": "/ˈɡənə/",
+     "noteJa": "going to が /ɡoʊɪŋ tu/ から /ˈɡənə/ に縮まり、「ゴーイング トゥ」ではなく「ガナ」のように聞こえます。"
+    },
+    {
+     "span": "have to",
+     "type": "reduction",
+     "ipa": "/ˈhæftə/",
+     "noteJa": "have to が /hæv tu/ から /ˈhæftə/ に縮まり、「ハヴ トゥ」ではなく「ハフタ」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}
