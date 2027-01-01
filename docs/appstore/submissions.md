@@ -14,8 +14,22 @@
     - `my-first-hot-air-balloon-ride` (モノローグ・中級・初めて熱気球に乗った): 侵入 10 件 (注釈計 24)
   - 補強後の実測 (137 レッスン / 1,585 文 / 注釈 2,490 件・会話 77 / モノローグ 60、初級 72 / 中級 65): reduction 260 → **281** (+21)、intrusion 261 → **285** (+24)。その他 palatalization 261 / weak-form 290 / elision 293 / assimilation 283 / flapping 306 / linking 491 (最薄は palatalization 261 に移った)。
   - TTS 使用量 (`tools/content/usage/monthly-2026-12.json`): 2026-12 累計 **144,943 → 151,158 文字 / 1,817 → 1,873 リクエスト** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 16.80%)。内訳は新規 4 本の初回生成 5,335 文字 (おもちゃ屋 1,097 / フリーマーケット 1,451 / アウトドア店 1,206 / 熱気球 1,581) と、独立レビュー対応で本文を変えた 8 行の再生成 880 文字 (おもちゃ屋 L03・フリーマーケット L06・アウトドア店 L04/L05/L06/L09・熱気球 L07/L09)。一貫性ゲートは 4 本とも初回・再生成後とも GATE PASS。
-  - 検証: `check_voice_consistency.py` は 4 本とも初回生成で GATE PASS (再生成なし)、`audit_word_timings.py` は新規 4 本 0 件 (TOTAL 10 件は main に以前からある分と同じ)、Watch 同期 274 ファイル (= 137 × 2)。提出経路・時刻・ゲート結果は申請記録 PR で追記する。
-- 提出経路の記録: 申請記録 PR で追記する。
+  - 検証: `check_voice_consistency.py` は 4 本とも初回生成・再生成後とも GATE PASS、`audit_word_timings.py` は新規 4 本 0 件 (TOTAL 10 件は main に以前からある分と同じ)、Watch 同期 274 ファイル (= 137 × 2)。
+- 所要: セッション開始 14:32 JST → 提出 **15:41:00 JST** = **約 69 分** (期限内)。マージ 15:13 → 提出 15:41。
+- 提出経路の記録:
+
+| 工程 | 経路 | 時刻 (JST) | 結果 |
+|---|---|---|---|
+| PR | release/v1.56-wave32 → PR #267 (squash)。独立レビュー (Claude Opus 5.5 via claude CLI で台本とメタデータを 2 ラウンドレビューし Major 17 + 3 / Minor を反映。Gemini Neon は agy の認証エラー (authentication required) で未実施)。CodeRabbit のインライン指摘 14 件 (侵入と連結の区別・It is の弾音化・had to の ipa・審査メモ冒頭の 133→137・棚卸し表の追加前 assimilation 279 など) は実物で確認して修正し、残った 7 スレッドに返信して resolved。cubic-dev-ai check run = completed/neutral、GitGuardian pass | 14:53 作成 → **15:13:41 マージ** | **MERGED** → `main` = `d51ab2c` |
+| upload | GitHub Actions `appstore.yml` `mode=upload` (version 1.56 / build 68)、**self-hosted ランナー `m1-eng-listening`** (runner.environment=self-hosted を step 2 で確認)、ref `main` = `d51ab2c` | 15:13:42–15:32:21 (run 52914185008、約 19 分) | **success** (1 回目)。`Archive and upload the iOS build` success、altool "No errors uploading archive" |
+| 用途文字列ゲート (最終バイナリ) | `appstore-upload.sh` の [4/7] 生成直後 `Info.plist` と [6/7] アーカイブ済み `.app/Info.plist` (`version=1.56 build=68`) の自動ゲート。run ログ (52,413 行) からアーカイブ済み .app の文面を実物で読んだ | 15:19 確認 | **PASS**。アーカイブ `NS*UsageDescription` は 2 件のみ: `NSMicrophoneUsageDescription` = 「シャドーイング練習であなたの発音を録音し、この端末の中でお手本の音声と聞き比べるために使用します。録音した音声が外部に送信されることはありません。」(確定文) / `NSLocalNetworkUsageDescription` = "Expo Dev Launcher uses the local network to discover and connect to development servers running on your computer." (Expo Dev Launcher 由来の既知の例外。v1.49〜v1.55 まで審査通過済みと同じ文)。プラグイン既定文 ("Allow … to access your …") は 0 件。`.ipa` 自体はランナーの work dir が run 終了後のクリーンアップで消えるため取得していない (監査はアーカイブ済み .app の Info.plist で実施) |
+| build 68 | ASC API `builds?filter[app]`、`processingState = VALID`、`uploadedDate = 2026-12-30T22:34:20-08:00` (= 15:34:20 JST) | 15:37:29 VALID 確認 | **VALID**、`usesNonExemptEncryption` は null → v1.51 で発生した型の再発を避けるため ASC API PATCH で事前に `false` (15:38、15:40 の GET で確認) |
+| apply | `mode=apply` (run 52917291812): version 1.56 作成 (`ef530933-eff9-4ecd-9e18-d4d9b0c635c5`)、AFTER_APPROVAL、build 68 割当、localizations・review notes 更新 | 15:38:37–15:40:xx | **success** |
+| submit | `mode=submit` (run 52917499194) — usesNonExemptEncryption=false 設定後 | **15:41:00** (`submittedDate = 2026-12-31T06:41:00.985Z`) | **version 1.56 = WAITING_FOR_REVIEW** (15:41:24 確認) / `appVersionState = WAITING_FOR_REVIEW` / `releaseType = AFTER_APPROVAL` / build 68 (VALID・`usesNonExemptEncryption = false`) / reviewSubmission (IOS) `ef99f44d-10d6-4efb-8a8a-aed1b7549dd6` = `WAITING_FOR_REVIEW`、item 1 件 = `READY_FOR_REVIEW` (v1.51〜v1.55 と同じ形式)。usesNonExemptEncryption エラーは再発していない |
+
+- 使用した release spec: `dist/appstore/release-1.56.json` (workflow が `main` = `d51ab2c` の docs から生成。version 1.56 / build 68 / AFTER_APPROVAL。ローカルで `appstore-spec.py` → `asc_submit validate` no issues を確認済み)。build は ASC の実物 (v1.55 に割当てられた build 67・VALID、最大 build 67) の次の **68**。説明文・プロモーションテキスト・レビューノートの収録数を 137 本 / 2,490 か所 (会話 77・モノローグ 60・初級 72・中級 65) に更新した (効果の断言・競合への言及は追加していない)。What's New (ja) を追加。審査メモは 4,000 文字上限内 (3,066 文字)。価格・課金・法務申告・アプリ本体コード (UI) の変更は無し。advanced レベルは導入していない。
+- 本版は UI 変更・Watch 構成変更を含まない (Watch は同梱レッスン 4 本の追加と `orderedIds` の登録のみ) ため、Light/Dark・W8・iPhone Duo の各ゲートは前版 (v1.55) と同じ画面構成で実施済みの結果を踏襲した。
+- 未確認項目: `files/next-version-plan.md` は存在せず未確認。KPI (タイプ別注釈バランス・新規レッスン完了率) の判定は実施後最初の月次 (分母 100 未満は判定不可)。ocr セルフレビューは LLM 接続が HTTP 429 (rate limited) で全 25 ファイル失敗したためスキップ (独立レビューは Claude Opus 5.5 で 2 ラウンド実施)。
 
 ### 前版 v1.55 (build 67) の承認・公開 (2026-12-31 13:53:03 JST 公開 / 14:26 JST 監督側公開確認・14:43 JST 本セッション ASC 実物確認)
 
