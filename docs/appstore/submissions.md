@@ -2,6 +2,28 @@
 
 ミミトレ (App ID 6837503600) の審査提出記録。run ID・時刻・ゲート結果を残す。
 
+## v1.57 (build 69) — 2027-01-01 (希少音変化レッスン拡充・第 33 波 #104 palatalization 補強 + reduction 補強 + v1.56 承認記録)
+
+- セッション開始: **2027-01-01 09:06 JST** (提出期限 12:06 JST)。v1.56 (build 68) の公開検知 (iTunes Lookup jp = 1.56 @ `currentVersionReleaseDate = 2026-12-31T23:01:41Z` = `2027-01-01 08:01:41 JST`、監督側 09:02 JST 定期チェック。本セッションが 09:07 JST に再確認) により自動開始 (オーナー決定 2026-12-07 / 2026-12-14)。release-prep #269。開始時の Mac mini 負荷は load averages 2.66 / 2.01 / 1.73 (上位は Docker Desktop Helper 29.1%、Virtualization VM 20.7%、syspolicyd 8.5%。他作業のビルドは止めていない)。
+- 内容テーマ: **希少音変化レッスン拡充・第 33 波 (#104) — 第 12〜32 波棚卸し後の最薄タイプ palatalization (口蓋化) と reduction (縮約) の補強** および **v1.56 (build 68) の承認記録転記**。
+  - 根拠 (本版前の全 137 レッスン / 1,585 文 / 注釈 2,490 件の実物棚卸し・09:08 JST、`main` = `b792ae9`。#266 確定版と一致): linking 491 (121 本) / flapping 306 (94 本・焦点 8) / elision 293 (83 本・焦点 12) / weak-form 290 (65 本・焦点 10) / intrusion 285 (49 本・焦点 23) / assimilation 283 (38 本・焦点 25) / **reduction 281 (57 本・焦点 22)** / **palatalization 261 (52 本・焦点 22)**。実測で最薄は palatalization (第 28 波以降 4 波補強していない)、次点は reduction。前波 (reduction + intrusion) と異なる **口蓋化 2 本 + 縮約 2 本** を実施した (issue #269 に記録)。次版計画 `files/next-version-plan.md` は main にも作業コピーにも存在せず、プロンプト記載の候補 1 位を実施した。
+  - omp は 09:10 JST に `ZAI_API_KEY` なし・`~/.omp/agent/models.yml` 不在で停止することを確認し、指示の例外規定に従い DSH 本体で実施した。`generate_scripts.py` の Gemini API キーは gemini-billing-guard で意図的に無効化されたままなので復元せず、DSH 本体で執筆した台本を `validate_script` (focus `{type, minCount}` を含む) で検証した。独立レビューの結果は下記に記録する。
+  - `at-the-souvenir-shop` (会話・初級・お土産屋で母へのプレゼントを選ぶ): 口蓋化 10 件 (注釈計 14)
+  - `my-first-dance-class` (モノローグ・中級・初めてダンス教室に通った): 口蓋化 11 件 (注釈計 15)
+  - `at-the-deli-counter` (会話・初級・デリカテッセンのカウンターでランチを買う): 縮約 11 件 (注釈計 14)
+  - `my-first-thanksgiving-dinner` (モノローグ・中級・初めて友人を招いて感謝祭のディナーを作った): 縮約 13 件 (注釈計 14)
+  - 補強後の実測 (141 レッスン / 1,633 文 / 注釈 2,547 件・会話 79 / モノローグ 62、初級 74 / 中級 67): palatalization 261 → **282** (+21)、reduction 281 → **309** (+28)。その他 assimilation 283 / intrusion 287 / weak-form 291 / elision 293 / flapping 306 / linking 496 (最薄は assimilation 283 に移った)。
+  - TTS 使用量 (`tools/content/usage/monthly-2027-01.json`): 2027-01 累計 **4,159 文字 / 48 リクエスト** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 0.46%)。内訳は新規 4 本の初回生成のみ (お土産屋 856 / ダンス教室 1,161 / デリ 904 / 感謝祭 1,238)。前月 2026-12 は 151,158 文字のまま。
+  - 検証: `check_voice_consistency.py` は 4 本とも初回生成で GATE PASS (再生成なし)、`audit_word_timings.py` は新規 4 本 0 件 (TOTAL 10 件は main に以前からある分と同じ)、Watch 同期 282 ファイル (= 141 × 2)。提出経路・時刻・ゲート結果は申請記録 PR で追記する。
+- 提出経路の記録: 申請記録 PR で追記する。
+
+### 前版 v1.56 (build 68) の承認・公開 (2027-01-01 08:01:41 JST 公開 / 09:02 JST 監督側公開確認・09:08 JST 本セッション ASC 実物確認)
+
+- ASC API (09:08 JST): appStoreVersion `ef530933-eff9-4ecd-9e18-d4d9b0c635c5` = `appStoreState READY_FOR_SALE` / `appVersionState READY_FOR_DISTRIBUTION` / `releaseType AFTER_APPROVAL` (createdDate 2026-12-30T22:39:10-08:00)。割当て build = `458b5475-d5dd-472e-bc10-3623a818f4e6` (version 68、VALID、`uploadedDate = 2026-12-30T22:34:20-08:00` = `2026-12-31 15:34:20 JST`、`usesNonExemptEncryption = false`)。
+- reviewSubmission `ef99f44d-10d6-4efb-8a8a-aed1b7549dd6`: 09:16 JST の GET は単体・一覧とも HTTP 404 で読めなかった (完了済み submission の参照ができなくなっている。未確認項目)。承認の根拠は appStoreVersion = READY_FOR_SALE と公開日時。`submittedDate` は申請記録 PR #268 の記録 (`2026-12-31T06:41:00.985Z` = `2026-12-31 15:41:00 JST`) を踏襲。リジェクトを伝える新規 issue・run なし (最新 ASC metrics ledger run 53030750755 は App Analytics 取得失敗による failure のまま、App Store submit run 52917499194 success のまま)。
+- iTunes Lookup jp: version **1.56**、`currentVersionReleaseDate = 2026-12-31T23:01:41Z` (= `2027-01-01 08:01:41 JST`)。
+- 申請記録 PR #268 (docs/v1.56-submission-record、OPEN・MERGEABLE のまま残っていた) を本セッション開始後の 09:07 JST に squash マージ (前例 #265 と同じ扱い) → `main` = `b792ae9`。build 69 の uploads は無し (最大 build 68 の次は 69)。
+
 ## v1.56 (build 68) — 2026-12-31 (希少音変化レッスン拡充・第 32 波 #104 reduction 補強 + intrusion 補強 + v1.55 承認記録)
 
 - セッション開始: **2026-12-31 14:32 JST** (提出期限 17:32 JST)。v1.55 (build 67) の公開検知 (iTunes Lookup jp = 1.55 @ `currentVersionReleaseDate = 2026-12-31T04:53:03Z` = `2026-12-31 13:53:03 JST`、監督側 14:26 JST 定期チェック。本セッションが 14:40 JST に再確認) により自動開始 (オーナー決定 2026-12-07 / 2026-12-14)。release-prep #266。開始時の Mac mini 負荷は load averages 1.24 / 1.45 / 1.48 (上位は dsh node 19.1%、Virtualization VM 6.2%、mDNSResponder 3.1%。他作業のビルドは止めていない)。

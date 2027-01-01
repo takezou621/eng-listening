@@ -1,0 +1,1286 @@
+{
+ "id": "at-the-souvenir-shop",
+ "title": "At the Souvenir Shop",
+ "titleJa": "お土産屋で母へのプレゼントを選ぶ",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "souvenir-shop",
+ "audio": "audio.m4a",
+ "durationSec": 59.602,
+ "speakerNames": {
+  "female": "Tourist",
+  "male": "Clerk"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2027-01-01T00:14:05Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "female",
+   "startSec": 0.0,
+   "endSec": 4.286,
+   "text": "Good afternoon. Could you help me? I'm looking for a gift for my mother.",
+   "translationJa": "こんにちは。手伝っていただけますか。母へのプレゼントを探しています。",
+   "chunks": [
+    {
+     "text": "Good afternoon.",
+     "startSec": 0.0,
+     "endSec": 0.6
+    },
+    {
+     "text": "Could you help me?",
+     "startSec": 1.2,
+     "endSec": 1.84
+    },
+    {
+     "text": "I'm looking for a gift for my mother.",
+     "startSec": 2.16,
+     "endSec": 3.76
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 0.0,
+     "endSec": 0.16
+    },
+    {
+     "text": "afternoon.",
+     "startSec": 0.16,
+     "endSec": 0.6
+    },
+    {
+     "text": "Could",
+     "startSec": 1.2,
+     "endSec": 1.28
+    },
+    {
+     "text": "you",
+     "startSec": 1.28,
+     "endSec": 1.42
+    },
+    {
+     "text": "help",
+     "startSec": 1.42,
+     "endSec": 1.6
+    },
+    {
+     "text": "me?",
+     "startSec": 1.6,
+     "endSec": 1.84
+    },
+    {
+     "text": "I'm",
+     "startSec": 2.16,
+     "endSec": 2.36
+    },
+    {
+     "text": "looking",
+     "startSec": 2.36,
+     "endSec": 2.56
+    },
+    {
+     "text": "for",
+     "startSec": 2.56,
+     "endSec": 2.8
+    },
+    {
+     "text": "a",
+     "startSec": 2.8,
+     "endSec": 2.9
+    },
+    {
+     "text": "gift",
+     "startSec": 2.9,
+     "endSec": 3.04
+    },
+    {
+     "text": "for",
+     "startSec": 3.04,
+     "endSec": 3.32
+    },
+    {
+     "text": "my",
+     "startSec": 3.32,
+     "endSec": 3.46
+    },
+    {
+     "text": "mother.",
+     "startSec": 3.46,
+     "endSec": 3.76
+    }
+   ],
+   "linking": [
+    {
+     "span": "Could you",
+     "type": "palatalization",
+     "ipa": "/ˈkʊdʒu/",
+     "noteJa": "Could の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「クドゥ ユー」ではなく「クジュー」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "male",
+   "startSec": 4.786,
+   "endSec": 9.944,
+   "text": "Of course. Did you have anything in mind? T-shirts and magnets are very popular.",
+   "translationJa": "かしこまりました。何かイメージはありますか。T シャツとマグネットがとても人気です。",
+   "chunks": [
+    {
+     "text": "Of course.",
+     "startSec": 4.786,
+     "endSec": 5.126
+    },
+    {
+     "text": "Did you have anything in mind?",
+     "startSec": 5.626,
+     "endSec": 6.726
+    },
+    {
+     "text": "T-shirts and magnets are very popular.",
+     "startSec": 7.326,
+     "endSec": 9.306
+    }
+   ],
+   "words": [
+    {
+     "text": "Of",
+     "startSec": 4.786,
+     "endSec": 4.906
+    },
+    {
+     "text": "course.",
+     "startSec": 4.906,
+     "endSec": 5.126
+    },
+    {
+     "text": "Did",
+     "startSec": 5.626,
+     "endSec": 5.766
+    },
+    {
+     "text": "you",
+     "startSec": 5.766,
+     "endSec": 5.886
+    },
+    {
+     "text": "have",
+     "startSec": 5.886,
+     "endSec": 6.026
+    },
+    {
+     "text": "anything",
+     "startSec": 6.026,
+     "endSec": 6.226
+    },
+    {
+     "text": "in",
+     "startSec": 6.226,
+     "endSec": 6.506
+    },
+    {
+     "text": "mind?",
+     "startSec": 6.506,
+     "endSec": 6.726
+    },
+    {
+     "text": "T-shirts",
+     "startSec": 7.326,
+     "endSec": 7.766
+    },
+    {
+     "text": "and",
+     "startSec": 7.766,
+     "endSec": 8.006
+    },
+    {
+     "text": "magnets",
+     "startSec": 8.006,
+     "endSec": 8.366
+    },
+    {
+     "text": "are",
+     "startSec": 8.366,
+     "endSec": 8.646
+    },
+    {
+     "text": "very",
+     "startSec": 8.646,
+     "endSec": 8.826
+    },
+    {
+     "text": "popular.",
+     "startSec": 8.826,
+     "endSec": 9.306
+    }
+   ],
+   "linking": [
+    {
+     "span": "Did you",
+     "type": "palatalization",
+     "ipa": "/ˈdɪdʒu/",
+     "noteJa": "Did の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「ディドゥ ユー」ではなく「ディジュー」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "startSec": 10.444,
+   "endSec": 13.693,
+   "text": "She loves tea. Would you wrap it if I buy a box?",
+   "translationJa": "彼女はお茶が好きなんです。箱を買ったら包んでもらえますか。",
+   "chunks": [
+    {
+     "text": "She loves tea.",
+     "startSec": 10.444,
+     "endSec": 11.284
+    },
+    {
+     "text": "Would you wrap it if I buy a box?",
+     "startSec": 11.704,
+     "endSec": 12.984
+    }
+   ],
+   "words": [
+    {
+     "text": "She",
+     "startSec": 10.444,
+     "endSec": 10.624
+    },
+    {
+     "text": "loves",
+     "startSec": 10.624,
+     "endSec": 10.904
+    },
+    {
+     "text": "tea.",
+     "startSec": 10.904,
+     "endSec": 11.284
+    },
+    {
+     "text": "Would",
+     "startSec": 11.704,
+     "endSec": 11.784
+    },
+    {
+     "text": "you",
+     "startSec": 11.784,
+     "endSec": 11.904
+    },
+    {
+     "text": "wrap",
+     "startSec": 11.904,
+     "endSec": 12.104
+    },
+    {
+     "text": "it",
+     "startSec": 12.104,
+     "endSec": 12.284
+    },
+    {
+     "text": "if",
+     "startSec": 12.284,
+     "endSec": 12.424
+    },
+    {
+     "text": "I",
+     "startSec": 12.424,
+     "endSec": 12.504
+    },
+    {
+     "text": "buy",
+     "startSec": 12.504,
+     "endSec": 12.644
+    },
+    {
+     "text": "a",
+     "startSec": 12.644,
+     "endSec": 12.804
+    },
+    {
+     "text": "box?",
+     "startSec": 12.804,
+     "endSec": 12.984
+    }
+   ],
+   "linking": [
+    {
+     "span": "Would you",
+     "type": "palatalization",
+     "ipa": "/ˈwʊdʒu/",
+     "noteJa": "Would の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「ウドゥ ユー」ではなく「ウジュー」と聞こえます。"
+    },
+    {
+     "span": "if I",
+     "type": "intrusion",
+     "ipa": "/ɪf‿jaɪ/",
+     "noteJa": "if の母音と I の母音の間に /j/ が挟まれて、「イフ アイ」ではなく「イフヤイ」のようにつながって聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "startSec": 14.193,
+   "endSec": 19.014,
+   "text": "Sure. We have a green tea set for twelve dollars. I'll wrap the tea while you pay.",
+   "translationJa": "もちろんです。12 ドルの緑茶セットがあります。お会計の間にお茶をお包みします。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 14.193,
+     "endSec": 14.433
+    },
+    {
+     "text": "We have a green tea set for twelve dollars.",
+     "startSec": 14.733,
+     "endSec": 16.333
+    },
+    {
+     "text": "I'll wrap the tea while you pay.",
+     "startSec": 17.113,
+     "endSec": 18.473
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 14.193,
+     "endSec": 14.433
+    },
+    {
+     "text": "We",
+     "startSec": 14.733,
+     "endSec": 14.893
+    },
+    {
+     "text": "have",
+     "startSec": 14.893,
+     "endSec": 15.033
+    },
+    {
+     "text": "a",
+     "startSec": 15.033,
+     "endSec": 15.133
+    },
+    {
+     "text": "green",
+     "startSec": 15.133,
+     "endSec": 15.333
+    },
+    {
+     "text": "tea",
+     "startSec": 15.333,
+     "endSec": 15.593
+    },
+    {
+     "text": "set",
+     "startSec": 15.593,
+     "endSec": 15.853
+    },
+    {
+     "text": "for",
+     "startSec": 15.853,
+     "endSec": 16.033
+    },
+    {
+     "text": "twelve",
+     "startSec": 16.033,
+     "endSec": 16.162
+    },
+    {
+     "text": "dollars.",
+     "startSec": 16.162,
+     "endSec": 16.333
+    },
+    {
+     "text": "I'll",
+     "startSec": 17.113,
+     "endSec": 17.413
+    },
+    {
+     "text": "wrap",
+     "startSec": 17.413,
+     "endSec": 17.553
+    },
+    {
+     "text": "the",
+     "startSec": 17.553,
+     "endSec": 17.733
+    },
+    {
+     "text": "tea",
+     "startSec": 17.733,
+     "endSec": 17.893
+    },
+    {
+     "text": "while",
+     "startSec": 17.893,
+     "endSec": 18.093
+    },
+    {
+     "text": "you",
+     "startSec": 18.093,
+     "endSec": 18.233
+    },
+    {
+     "text": "pay.",
+     "startSec": 18.233,
+     "endSec": 18.473
+    }
+   ],
+   "linking": [
+    {
+     "span": "while you",
+     "type": "linking",
+     "ipa": "/waɪl‿ju/",
+     "noteJa": "while の語尾の /l/ が you の母音にそのままつながって、「ホワイル ユー」ではなく「ホワイリュ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "startSec": 19.514,
+   "endSec": 24.38,
+   "text": "That's kind of you. This year she turned seventy, so I want something special.",
+   "translationJa": "ご親切にありがとうございます。今年 70 歳になったので、何か特別なものをあげたいのです。",
+   "chunks": [
+    {
+     "text": "That's kind of you.",
+     "startSec": 19.514,
+     "endSec": 20.374
+    },
+    {
+     "text": "This year she turned seventy,",
+     "startSec": 20.674,
+     "endSec": 22.154
+    },
+    {
+     "text": "so I want something special.",
+     "startSec": 22.454,
+     "endSec": 23.814
+    }
+   ],
+   "words": [
+    {
+     "text": "That's",
+     "startSec": 19.514,
+     "endSec": 19.814
+    },
+    {
+     "text": "kind",
+     "startSec": 19.814,
+     "endSec": 19.974
+    },
+    {
+     "text": "of",
+     "startSec": 19.974,
+     "endSec": 20.194
+    },
+    {
+     "text": "you.",
+     "startSec": 20.194,
+     "endSec": 20.374
+    },
+    {
+     "text": "This",
+     "startSec": 20.674,
+     "endSec": 20.834
+    },
+    {
+     "text": "year",
+     "startSec": 20.834,
+     "endSec": 21.114
+    },
+    {
+     "text": "she",
+     "startSec": 21.114,
+     "endSec": 21.394
+    },
+    {
+     "text": "turned",
+     "startSec": 21.394,
+     "endSec": 21.614
+    },
+    {
+     "text": "seventy,",
+     "startSec": 21.614,
+     "endSec": 22.154
+    },
+    {
+     "text": "so",
+     "startSec": 22.454,
+     "endSec": 22.674
+    },
+    {
+     "text": "I",
+     "startSec": 22.674,
+     "endSec": 22.794
+    },
+    {
+     "text": "want",
+     "startSec": 22.794,
+     "endSec": 22.994
+    },
+    {
+     "text": "something",
+     "startSec": 22.994,
+     "endSec": 23.294
+    },
+    {
+     "text": "special.",
+     "startSec": 23.294,
+     "endSec": 23.814
+    }
+   ],
+   "linking": [
+    {
+     "span": "This year",
+     "type": "palatalization",
+     "ipa": "/ðɪʃ‿jɪr/",
+     "noteJa": "This の語尾の /s/ が year の /j/ と融合して /ʃ/ になり、「ディス イヤー」ではなく「ディシィヤー」と聞こえます。"
+    },
+    {
+     "span": "kind of",
+     "type": "reduction",
+     "ipa": "/ˈkaɪndə/",
+     "noteJa": "kind of が /kaɪnd əv/ から /ˈkaɪndə/ に縮まり、「カインド オブ」ではなく「カインダ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "startSec": 24.88,
+   "endSec": 30.18,
+   "text": "Then how about this picture frame? As you can see, it has a small painting of the harbor.",
+   "translationJa": "ではこの写真立てはいかがですか。ご覧のとおり、港の小さな絵が入っています。",
+   "chunks": [
+    {
+     "text": "Then how about this picture frame?",
+     "startSec": 24.88,
+     "endSec": 26.24
+    },
+    {
+     "text": "As you can see,",
+     "startSec": 26.7,
+     "endSec": 27.36
+    },
+    {
+     "text": "it has a small painting of the harbor.",
+     "startSec": 27.36,
+     "endSec": 29.16
+    }
+   ],
+   "words": [
+    {
+     "text": "Then",
+     "startSec": 24.88,
+     "endSec": 25.04
+    },
+    {
+     "text": "how",
+     "startSec": 25.04,
+     "endSec": 25.22
+    },
+    {
+     "text": "about",
+     "startSec": 25.22,
+     "endSec": 25.4
+    },
+    {
+     "text": "this",
+     "startSec": 25.4,
+     "endSec": 25.6
+    },
+    {
+     "text": "picture",
+     "startSec": 25.6,
+     "endSec": 25.9
+    },
+    {
+     "text": "frame?",
+     "startSec": 25.9,
+     "endSec": 26.24
+    },
+    {
+     "text": "As",
+     "startSec": 26.7,
+     "endSec": 26.78
+    },
+    {
+     "text": "you",
+     "startSec": 26.78,
+     "endSec": 26.9
+    },
+    {
+     "text": "can",
+     "startSec": 26.9,
+     "endSec": 27.04
+    },
+    {
+     "text": "see,",
+     "startSec": 27.04,
+     "endSec": 27.36
+    },
+    {
+     "text": "it",
+     "startSec": 27.36,
+     "endSec": 27.74
+    },
+    {
+     "text": "has",
+     "startSec": 27.74,
+     "endSec": 27.86
+    },
+    {
+     "text": "a",
+     "startSec": 27.86,
+     "endSec": 27.98
+    },
+    {
+     "text": "small",
+     "startSec": 27.98,
+     "endSec": 28.24
+    },
+    {
+     "text": "painting",
+     "startSec": 28.24,
+     "endSec": 28.62
+    },
+    {
+     "text": "of",
+     "startSec": 28.62,
+     "endSec": 28.86
+    },
+    {
+     "text": "the",
+     "startSec": 28.86,
+     "endSec": 28.94
+    },
+    {
+     "text": "harbor.",
+     "startSec": 28.94,
+     "endSec": 29.16
+    }
+   ],
+   "linking": [
+    {
+     "span": "As you",
+     "type": "palatalization",
+     "ipa": "/æʒ‿u/",
+     "noteJa": "As の語尾の /z/ が you の /j/ と融合して /ʒ/ になり、「アズ ユー」ではなく「アジュー」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "startSec": 30.68,
+   "endSec": 35.515,
+   "text": "It's beautiful. Actually, my parents met near this harbor forty years ago.",
+   "translationJa": "素敵です。実は、両親は 40 年前にこの港の近くで知り合ったんです。",
+   "chunks": [
+    {
+     "text": "It's beautiful.",
+     "startSec": 30.68,
+     "endSec": 31.22
+    },
+    {
+     "text": "Actually, my parents met near this harbor forty years ago.",
+     "startSec": 31.76,
+     "endSec": 35.0
+    }
+   ],
+   "words": [
+    {
+     "text": "It's",
+     "startSec": 30.68,
+     "endSec": 30.92
+    },
+    {
+     "text": "beautiful.",
+     "startSec": 30.92,
+     "endSec": 31.22
+    },
+    {
+     "text": "Actually,",
+     "startSec": 31.76,
+     "endSec": 32.22
+    },
+    {
+     "text": "my",
+     "startSec": 32.54,
+     "endSec": 32.66
+    },
+    {
+     "text": "parents",
+     "startSec": 32.66,
+     "endSec": 33.04
+    },
+    {
+     "text": "met",
+     "startSec": 33.04,
+     "endSec": 33.32
+    },
+    {
+     "text": "near",
+     "startSec": 33.32,
+     "endSec": 33.56
+    },
+    {
+     "text": "this",
+     "startSec": 33.56,
+     "endSec": 33.74
+    },
+    {
+     "text": "harbor",
+     "startSec": 33.74,
+     "endSec": 34.0
+    },
+    {
+     "text": "forty",
+     "startSec": 34.0,
+     "endSec": 34.42
+    },
+    {
+     "text": "years",
+     "startSec": 34.42,
+     "endSec": 34.7
+    },
+    {
+     "text": "ago.",
+     "startSec": 34.7,
+     "endSec": 35.0
+    }
+   ],
+   "linking": [
+    {
+     "span": "Actually,",
+     "type": "palatalization",
+     "ipa": "/ˈæktʃuəli/",
+     "noteJa": "Actually の /t/ が /j/ と融合して /tʃ/ になり、「アクトゥアリー」ではなく「アクチュアリー」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "startSec": 36.015,
+   "endSec": 41.112,
+   "text": "What a nice coincidence! I'll put your gift in a bigger bag so it's easy to carry.",
+   "translationJa": "いいご縁ですね！ではプレゼントを大きめの袋に入れて、持ちやすくします。",
+   "chunks": [
+    {
+     "text": "What a nice coincidence!",
+     "startSec": 36.015,
+     "endSec": 36.875
+    },
+    {
+     "text": "I'll put your gift in a bigger bag",
+     "startSec": 36.875,
+     "endSec": 38.975
+    },
+    {
+     "text": "so it's easy to carry.",
+     "startSec": 38.975,
+     "endSec": 40.195
+    }
+   ],
+   "words": [
+    {
+     "text": "What",
+     "startSec": 36.015,
+     "endSec": 36.135
+    },
+    {
+     "text": "a",
+     "startSec": 36.135,
+     "endSec": 36.215
+    },
+    {
+     "text": "nice",
+     "startSec": 36.215,
+     "endSec": 36.415
+    },
+    {
+     "text": "coincidence!",
+     "startSec": 36.415,
+     "endSec": 36.875
+    },
+    {
+     "text": "I'll",
+     "startSec": 36.875,
+     "endSec": 37.595
+    },
+    {
+     "text": "put",
+     "startSec": 37.595,
+     "endSec": 37.775
+    },
+    {
+     "text": "your",
+     "startSec": 37.775,
+     "endSec": 37.915
+    },
+    {
+     "text": "gift",
+     "startSec": 37.915,
+     "endSec": 38.155
+    },
+    {
+     "text": "in",
+     "startSec": 38.155,
+     "endSec": 38.355
+    },
+    {
+     "text": "a",
+     "startSec": 38.355,
+     "endSec": 38.435
+    },
+    {
+     "text": "bigger",
+     "startSec": 38.435,
+     "endSec": 38.635
+    },
+    {
+     "text": "bag",
+     "startSec": 38.635,
+     "endSec": 38.975
+    },
+    {
+     "text": "so",
+     "startSec": 38.975,
+     "endSec": 39.355
+    },
+    {
+     "text": "it's",
+     "startSec": 39.355,
+     "endSec": 39.555
+    },
+    {
+     "text": "easy",
+     "startSec": 39.555,
+     "endSec": 39.715
+    },
+    {
+     "text": "to",
+     "startSec": 39.715,
+     "endSec": 39.895
+    },
+    {
+     "text": "carry.",
+     "startSec": 39.895,
+     "endSec": 40.195
+    }
+   ],
+   "linking": [
+    {
+     "span": "put your",
+     "type": "palatalization",
+     "ipa": "/pʊtʃʊr/",
+     "noteJa": "put の語尾の /t/ が your の /j/ と融合して /tʃ/ になり、「プット ヨア」ではなく「プッチョ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "startSec": 41.612,
+   "endSec": 46.63,
+   "text": "Great. Can I pay with a card? I spent a lot of money at the market this morning.",
+   "translationJa": "いいですね。カードで払えますか。今朝市場でたくさんお金を使ってしまったんです。",
+   "chunks": [
+    {
+     "text": "Great.",
+     "startSec": 41.612,
+     "endSec": 41.912
+    },
+    {
+     "text": "Can I pay with a card?",
+     "startSec": 42.332,
+     "endSec": 43.372
+    },
+    {
+     "text": "I spent a lot of money at the market this morning.",
+     "startSec": 43.872,
+     "endSec": 46.072
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 41.612,
+     "endSec": 41.912
+    },
+    {
+     "text": "Can",
+     "startSec": 42.332,
+     "endSec": 42.492
+    },
+    {
+     "text": "I",
+     "startSec": 42.492,
+     "endSec": 42.632
+    },
+    {
+     "text": "pay",
+     "startSec": 42.632,
+     "endSec": 42.812
+    },
+    {
+     "text": "with",
+     "startSec": 42.812,
+     "endSec": 42.992
+    },
+    {
+     "text": "a",
+     "startSec": 42.992,
+     "endSec": 43.092
+    },
+    {
+     "text": "card?",
+     "startSec": 43.092,
+     "endSec": 43.372
+    },
+    {
+     "text": "I",
+     "startSec": 43.872,
+     "endSec": 43.972
+    },
+    {
+     "text": "spent",
+     "startSec": 43.972,
+     "endSec": 44.192
+    },
+    {
+     "text": "a",
+     "startSec": 44.192,
+     "endSec": 44.392
+    },
+    {
+     "text": "lot",
+     "startSec": 44.392,
+     "endSec": 44.552
+    },
+    {
+     "text": "of",
+     "startSec": 44.552,
+     "endSec": 44.712
+    },
+    {
+     "text": "money",
+     "startSec": 44.712,
+     "endSec": 44.872
+    },
+    {
+     "text": "at",
+     "startSec": 44.872,
+     "endSec": 45.112
+    },
+    {
+     "text": "the",
+     "startSec": 45.112,
+     "endSec": 45.212
+    },
+    {
+     "text": "market",
+     "startSec": 45.212,
+     "endSec": 45.432
+    },
+    {
+     "text": "this",
+     "startSec": 45.432,
+     "endSec": 45.712
+    },
+    {
+     "text": "morning.",
+     "startSec": 45.712,
+     "endSec": 46.072
+    }
+   ],
+   "linking": [
+    {
+     "span": "a lot of",
+     "type": "reduction",
+     "ipa": "/ə ˈlɑɾə/",
+     "noteJa": "a lot of が /ə lɑt əv/ から /ə ˈlɑɾə/ に縮まり、「ア ロット オブ」ではなく「ア ロラ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "startSec": 47.13,
+   "endSec": 50.769,
+   "text": "Yes, we take cards. Did you find everything you needed today?",
+   "translationJa": "はい、カードは使えます。本日お探しのものはすべて見つかりましたか。",
+   "chunks": [
+    {
+     "text": "Yes, we take cards.",
+     "startSec": 47.13,
+     "endSec": 48.25
+    },
+    {
+     "text": "Did you find everything you needed today?",
+     "startSec": 48.25,
+     "endSec": 50.29
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 47.13,
+     "endSec": 47.33
+    },
+    {
+     "text": "we",
+     "startSec": 47.33,
+     "endSec": 47.67
+    },
+    {
+     "text": "take",
+     "startSec": 47.67,
+     "endSec": 47.83
+    },
+    {
+     "text": "cards.",
+     "startSec": 47.83,
+     "endSec": 48.25
+    },
+    {
+     "text": "Did",
+     "startSec": 48.25,
+     "endSec": 48.89
+    },
+    {
+     "text": "you",
+     "startSec": 48.89,
+     "endSec": 49.01
+    },
+    {
+     "text": "find",
+     "startSec": 49.01,
+     "endSec": 49.17
+    },
+    {
+     "text": "everything",
+     "startSec": 49.17,
+     "endSec": 49.47
+    },
+    {
+     "text": "you",
+     "startSec": 49.47,
+     "endSec": 49.75
+    },
+    {
+     "text": "needed",
+     "startSec": 49.75,
+     "endSec": 49.91
+    },
+    {
+     "text": "today?",
+     "startSec": 49.91,
+     "endSec": 50.29
+    }
+   ],
+   "linking": [
+    {
+     "span": "Did you",
+     "type": "palatalization",
+     "ipa": "/ˈdɪdʒu/",
+     "noteJa": "Did の語尾の /d/ が you の /j/ と融合して /dʒ/ になり、「ディドゥ ユー」ではなく「ディジュー」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "startSec": 51.269,
+   "endSec": 56.337,
+   "text": "Almost. Last year I missed this shop, so I'm glad I found it today.",
+   "translationJa": "ほとんど。去年はこの店を見逃したので、今日見つかってよかったです。",
+   "chunks": [
+    {
+     "text": "Almost.",
+     "startSec": 51.269,
+     "endSec": 51.689
+    },
+    {
+     "text": "Last year I missed this shop,",
+     "startSec": 52.149,
+     "endSec": 53.649
+    },
+    {
+     "text": "so I'm glad I found it today.",
+     "startSec": 54.049,
+     "endSec": 55.489
+    }
+   ],
+   "words": [
+    {
+     "text": "Almost.",
+     "startSec": 51.269,
+     "endSec": 51.689
+    },
+    {
+     "text": "Last",
+     "startSec": 52.149,
+     "endSec": 52.409
+    },
+    {
+     "text": "year",
+     "startSec": 52.409,
+     "endSec": 52.709
+    },
+    {
+     "text": "I",
+     "startSec": 52.709,
+     "endSec": 52.889
+    },
+    {
+     "text": "missed",
+     "startSec": 52.889,
+     "endSec": 53.089
+    },
+    {
+     "text": "this",
+     "startSec": 53.089,
+     "endSec": 53.369
+    },
+    {
+     "text": "shop,",
+     "startSec": 53.369,
+     "endSec": 53.649
+    },
+    {
+     "text": "so",
+     "startSec": 54.049,
+     "endSec": 54.229
+    },
+    {
+     "text": "I'm",
+     "startSec": 54.229,
+     "endSec": 54.369
+    },
+    {
+     "text": "glad",
+     "startSec": 54.369,
+     "endSec": 54.589
+    },
+    {
+     "text": "I",
+     "startSec": 54.589,
+     "endSec": 54.769
+    },
+    {
+     "text": "found",
+     "startSec": 54.769,
+     "endSec": 55.009
+    },
+    {
+     "text": "it",
+     "startSec": 55.009,
+     "endSec": 55.169
+    },
+    {
+     "text": "today.",
+     "startSec": 55.169,
+     "endSec": 55.489
+    }
+   ],
+   "linking": [
+    {
+     "span": "Last year",
+     "type": "palatalization",
+     "ipa": "/læʃ‿jɪr/",
+     "noteJa": "Last の語尾の /t/ が落ち、残った /s/ が year の /j/ と融合して /ʃ/ になり、「ラスト イヤー」ではなく「ラシィヤー」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "male",
+   "startSec": 56.837,
+   "endSec": 59.602,
+   "text": "Come back next year! Have a safe trip home.",
+   "translationJa": "来年もまたお越しください。気をつけてお帰りください。",
+   "chunks": [
+    {
+     "text": "Come back next year!",
+     "startSec": 56.837,
+     "endSec": 57.717
+    },
+    {
+     "text": "Have a safe trip home.",
+     "startSec": 58.077,
+     "endSec": 59.117
+    }
+   ],
+   "words": [
+    {
+     "text": "Come",
+     "startSec": 56.837,
+     "endSec": 56.977
+    },
+    {
+     "text": "back",
+     "startSec": 56.977,
+     "endSec": 57.137
+    },
+    {
+     "text": "next",
+     "startSec": 57.137,
+     "endSec": 57.317
+    },
+    {
+     "text": "year!",
+     "startSec": 57.317,
+     "endSec": 57.717
+    },
+    {
+     "text": "Have",
+     "startSec": 58.077,
+     "endSec": 58.197
+    },
+    {
+     "text": "a",
+     "startSec": 58.197,
+     "endSec": 58.277
+    },
+    {
+     "text": "safe",
+     "startSec": 58.277,
+     "endSec": 58.497
+    },
+    {
+     "text": "trip",
+     "startSec": 58.497,
+     "endSec": 58.777
+    },
+    {
+     "text": "home.",
+     "startSec": 58.777,
+     "endSec": 59.117
+    }
+   ],
+   "linking": [
+    {
+     "span": "next year!",
+     "type": "palatalization",
+     "ipa": "/nɛkʃ‿jɪr/",
+     "noteJa": "next の語尾の /t/ が落ち、残った /s/ が year の /j/ と融合して /ʃ/ になり、「ネクスト イヤー」ではなく「ネクシィヤー」と聞こえます。"
+    }
+   ]
+  }
+ ]
+}
