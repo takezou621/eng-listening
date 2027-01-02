@@ -17,7 +17,21 @@
   - TTS 使用量 (`tools/content/usage/monthly-2027-01.json`): 2027-01 累計 **4,361 → 8,588 文字 / 50 → 108 リクエスト** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 0.95%)。内訳は新規 4 本の初回生成 3,689 文字 (文房具屋 769 / 小旅行 1,040 / 電器店 833 / 劇団 1,047) と、本文を変えた行の再生成 538 文字 (自主点検で小旅行 3 行 203 文字、独立レビュー対応で文房具屋 2 行 135 文字・小旅行 1 行 87 文字・劇団 1 行 113 文字)。Neural2 / `configHash = 1b1725b9a69efe25` 不変。前月 2026-12 は 151,158 文字のまま。
   - 検証: `check_voice_consistency.py` は 4 本とも初回生成・再生成後とも GATE PASS、`audit_word_timings.py` は新規 4 本 0 件 (TOTAL 10 件は main に以前からある分と同じ)、Watch 同期 290 ファイル (= 145 × 2)、`npm run lint` / `typecheck` / `test` (91 件) PASS。
 - 本版は UI 変更・Watch 構成変更を含まない (Watch は同梱レッスン 4 本の追加と `orderedIds` の登録のみ) ため、Light/Dark・W8・iPhone Duo の各ゲートは前版 (v1.57) と同じ画面構成で実施済みの結果を踏襲した (新規レッスンの表示は既存レッスンと同じ画面部品・同じスキーマで、`assertValidLesson` と `test` 91 件が通ることを確認)。
-- 提出経路の記録: 申請記録 PR で追記する。
+- 所要: セッション開始 13:05 JST → 提出 **14:33:04 JST** = **約 88 分** (期限内)。マージ 14:12 → 提出 14:33。
+- 提出経路の記録:
+
+| 工程 | 経路 | 時刻 (JST) | 結果 |
+|---|---|---|---|
+| PR | feat/v1.58-wave34 → PR #273 (squash)。独立レビュー (Claude Opus 5.5 via claude CLI で台本をレビューし Major 8 / Minor を反映。Gemini Neon は agy の認証エラー (authentication required) で未実施)。cubic・CodeRabbit のインライン指摘 (It took の t#t・lesson-plan の誤例 7 件・erase your の /z/+j・審査メモの版順・連結のカタカナ 2 件・注釈計) は実物で確認して修正し、判定が分かれた 2 件 (erase your / 長母音 ː) は理由を添えて返信。全スレッド resolved | 13:48 作成 → **14:12:10 マージ** | **MERGED** → `main` = `e17f4f5` |
+| upload | GitHub Actions `appstore.yml` `mode=upload` (version 1.58 / build 70)、**self-hosted ランナー `m1-eng-listening`** (step 2 のログで `runner.environment=self-hosted` を確認)、ref `main` = `e17f4f5` | 14:12:30–14:23:18 (run 53252633517、約 11 分) | **success** (1 回目)。`Archive and upload the iOS build` success、altool "No errors uploading archive" |
+| 用途文字列ゲート (最終バイナリ) | `appstore-upload.sh` の生成直後 `Info.plist` と [アーカイブ検証 OK: version=1.58 build=70] のアーカイブ済み `.app/Info.plist` の自動ゲート。run ログ (50,528 行) からアーカイブ済み .app の文面を実物で読んだ | 14:20 確認 | **PASS**。アーカイブ `NS*UsageDescription` は 2 件のみ: `NSMicrophoneUsageDescription` = 「シャドーイング練習であなたの発音を録音し、この端末の中でお手本の音声と聞き比べるために使用します。録音した音声が外部に送信されることはありません。」(確定文) / `NSLocalNetworkUsageDescription` = "Expo Dev Launcher uses the local network to discover and connect to development servers running on your computer." (Expo Dev Launcher 由来の既知の例外。v1.49〜v1.57 まで審査通過済みと同じ文)。プラグイン既定文 ("Allow … to access your …") はログ上 0 件。`.ipa` 自体はランナーの work dir が run 終了後のクリーンアップで消えるため取得していない (監査はアーカイブ済み .app の Info.plist で実施) |
+| build 70 | ASC API `builds?filter[app]`: `413317ce-c913-421c-af43-58404c83eb8b`、`uploadedDate = 2027-01-01T21:24:32-08:00` (= 14:24:32 JST) | 14:29:12 VALID 確認 | **VALID**、`usesNonExemptEncryption` は null → v1.51 で発生した型の再発を避けるため ASC API PATCH で事前に `false` (14:29:41、GET で確認) |
+| apply | `mode=apply` (run 53254327905): version 1.58 作成 (`bfb64c46-bad0-4588-8aea-712026dcb12c`)、AFTER_APPROVAL、build 70 割当、localizations・review notes 更新 | 14:29:20–14:32 | **success** |
+| submit | `mode=submit` (run 53254643408) — usesNonExemptEncryption=false 設定後 | **14:33:04** (`submittedDate = 2027-01-02T05:33:04.341Z`) | **version 1.58 = WAITING_FOR_REVIEW** (14:33:29 / 14:36 確認) / `appVersionState = WAITING_FOR_REVIEW` / `releaseType = AFTER_APPROVAL` / build 70 (VALID・`usesNonExemptEncryption = false`・`expired = false`) / reviewSubmission (IOS) `c83c0f06-08a7-4912-af67-3f7c2c324252` = `WAITING_FOR_REVIEW`、item 1 件 = `READY_FOR_REVIEW` (v1.51〜v1.57 と同じ形式)。usesNonExemptEncryption エラーは再発していない |
+| プロモーションテキスト | spec に含めない項目のため ASC API で ja localization (`bf88ab8f-…`) を PATCH (listing-ja-final.md の 145 レッスン・2,636 か所の文面) | 14:37:23 | 反映を GET で確認 (説明文・What's New も 145 / 2,636、appStoreReviewDetail の審査メモも 145 本・version 1.58 を確認) |
+
+- 使用した release spec: `dist/appstore/release-1.58.json` (workflow が `main` = `e17f4f5` の docs から生成。version 1.58 / build 70 / AFTER_APPROVAL。マージ前にローカルで `appstore-spec.py` → `asc_submit validate` no issues を確認済み)。build は ASC の実物 (v1.57 に割当てられた build 69・VALID、最大 build 69) の次の **70**。説明文・プロモーションテキスト・レビューノートの収録数を 145 本 / 2,636 か所 (会話 81・モノローグ 64・初級 76・中級 69) に更新した (効果の断言・競合への言及は追加していない)。What's New (ja) を追加。審査メモは 4,000 文字上限内 (ASCII 換算 3,914)。価格・課金・法務申告・アプリ本体コード (UI) の変更は無し。advanced レベルは導入していない。
+- 未確認項目: `files/next-version-plan.md` は存在せず未確認。KPI (タイプ別注釈バランス・新規レッスン完了率) の判定は実施後最初の月次 (分母 100 未満は判定不可)。ocr セルフレビューは LLM 接続が HTTP 429 (rate limited) で全 25 ファイル失敗したためスキップ (独立レビューは Claude Opus 5.5 で実施し、cubic・CodeRabbit の指摘にも対応)。
 
 ### 前版 v1.57 (build 69) の承認・公開 (2027-01-02 11:46:26 JST 公開 / 13:02 JST 監督側公開確認・13:22–13:28 JST 本セッション ASC 実物確認)
 
