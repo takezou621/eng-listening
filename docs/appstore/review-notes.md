@@ -11,7 +11,7 @@ Mimitore is an English listening practice app for Japanese speakers. Short
 English (linking, reduction, flapping, assimilation, palatalization, elision,
 intrusion, and weak forms) with karaoke-style word highlighting.
 
-- No account or sign-in is required. All 141 lessons are free, with no limit on
+- No account or sign-in is required. All 145 lessons are free, with no limit on
   the number of lessons per day.
 - The premium subscription unlocks only the detailed weakness analysis on the
   Progress tab. Billing goes through Apple in-app purchases managed with
@@ -41,6 +41,8 @@ New in version 1.3: manual customization for the personal curriculum on the home
 New in versions 1.6-1.55: a post-lesson mini listening quiz (1.6; missed phrases are saved locally to the difficult phrases review queue), an on-device resume prompt (1.7), an optional daily study reminder (1.25; local notifications, permission requested only after an in-app explanation when the user opts in; no new Info.plist usage descriptions), and pre-generated AI lessons expanded to 133, covering all eight sound-change types on iPhone and Apple Watch. The Japanese description and promotional text were updated to match. No changes to permissions, billing, or analytics.
 
 New in version 1.56: four additional pre-generated AI lessons (total 137) expand practice for reduction (words shrinking together, such as want to) and intrusion (glide sounds between vowels) on iPhone and Apple Watch. The Japanese description and promotional text were updated to match (137 lessons, 2,490 annotations). No changes to permissions, billing, or analytics.
+
+New in version 1.58: four additional pre-generated AI lessons (total 145) expand practice for palatalization (t or d blending with a following y sound, as in "Would you") and assimilation (a sound changing to match the next sound, as in "ten minutes"). The Japanese description and promotional text were updated to match (145 lessons, 2,638 annotations). No changes to permissions, billing, or analytics.
 
 New in version 1.57: four additional pre-generated AI lessons (total 141) expand practice for palatalization (t, d, s, or z blending with a following y sound, such as "Could you" sounding like "ku-joo") and reduction (words shrinking together, such as "out of") on iPhone and Apple Watch. The Japanese description and promotional text were updated to match (141 lessons, 2,547 annotations). No changes to permissions, billing, or analytics.
 

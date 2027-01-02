@@ -2,6 +2,28 @@
 
 ミミトレ (App ID 6837503600) の審査提出記録。run ID・時刻・ゲート結果を残す。
 
+## v1.58 (build 70) — 2027-01-02 (希少音変化レッスン拡充・第 34 波 #104 palatalization 補強 + assimilation 補強 + v1.57 承認記録)
+
+- セッション開始: **2027-01-02 13:05 JST** (提出期限 16:05 JST)。v1.57 (build 69) の公開検知 (iTunes Lookup jp = 1.57 @ `currentVersionReleaseDate = 2027-01-02T02:46:26Z` = `2027-01-02 11:46:26 JST`、監督側 13:02 JST 定期チェック。本セッションが 13:22 JST に再確認) により自動開始 (オーナー決定 2026-12-07 / 2026-12-14)。release-prep #272。開始時の Mac mini 負荷は load averages 1.42 / 1.59 / 1.85 (上位は Virtualization VM 51.5%、launchd 7.3%、node 6.6%。他作業のビルドは止めていない)。
+- 内容テーマ: **希少音変化レッスン拡充・第 34 波 (#104) — 第 12〜33 波棚卸し後の最薄タイプ palatalization (口蓋化) と assimilation (同化) の補強** および **v1.57 (build 69) の承認記録転記**。
+  - 根拠 (本版前の全 141 レッスン / 1,633 文 / 注釈 2,547 件の実物棚卸し・13:08 JST、`main` = `c3afe13`。#269 確定版と一致): linking 496 (124 本) / reduction 309 (61 本・焦点 24) / flapping 308 (96 本・焦点 8) / elision 293 (83 本・焦点 12) / weak-form 291 (66 本・焦点 10) / intrusion 285 (49 本・焦点 23) / **assimilation 283 (38 本・焦点 25)** / **palatalization 282 (54 本・焦点 24)**。実測で最薄は palatalization (第 33 波で +21 してもなお最小)、次点は assimilation (登場レッスン 38 本は全タイプ最少)。前波 (palatalization + reduction) と異なる **口蓋化 2 本 + 同化 2 本** を実施した (issue #272 に記録)。次版計画 `files/next-version-plan.md` は main にも作業コピーにも存在せず、プロンプト記載の候補 1 位を実施した。
+  - 台本の生成: omp は今回は `ZAI_API_KEY` (~/.zshrc) で動作したため、**既定モデル (zai/glm-5.4) の `omp -p` に `generate_scripts.py` の `build_prompt` / `response_schema` をそのまま渡して台本を生成し、変更していない `validate_script` (focus `{type, minCount}` を含む) で検証**した (4 本とも attempt 1 で PASS)。`generate_scripts.py` の Gemini API キーは gemini-billing-guard で意図的に無効化されたままなので復元していない。生成直後の自主点検で、子音の前の /t/ への flapping (got my)、弱形の and / for に付けた reduction、子音 + 子音の連結 (I'd like / good deal / it started)、会話の流れが繋がらない文 (ドライブスルー L07・ガソリン L09)、劇場 L11 の「登場時の拍手」を修正した。span はアプリの `wordLinkMap` と同じ「空白区切りの全トークン一致 (句読点・引用符を含む)」で全 90 注釈が一意に対応するよう揃えた。
+    - `at-the-stationery-shop` (会話・初級・文房具屋で新しいノートとペンを選ぶ): 口蓋化 9 件 (注釈計 24)
+    - `my-first-road-trip` (モノローグ・中級・初めて友達と車で小旅行に出かけた): 口蓋化 9 件 (注釈計 27)
+    - `at-the-electronics-store` (会話・初級・電器店で充電ケーブルとイヤホンを選ぶ): 同化 9 件 (注釈計 17)
+    - `my-first-community-theater` (モノローグ・中級・初めて町の劇団の舞台に立った): 同化 13 件 (注釈計 23)
+  - 補強後の実測 (145 レッスン / 1,684 文 / 注釈 2,638 件・会話 81 / モノローグ 64、初級 76 / 中級 69): palatalization 282 → **301** (+19)、assimilation 283 → **306** (+23)。その他 intrusion 285 / elision 296 / weak-form 305 / flapping 316 / reduction 311 / linking 518 (最薄は intrusion 285 に移った)。
+  - TTS 使用量 (`tools/content/usage/monthly-2027-01.json`): 2027-01 累計 **4,361 → 8,253 文字 / 50 → 104 リクエスト** (`pendingChars = 0`、上限 `monthlyStopChars = 900,000` 文字に対し 0.92%)。内訳は新規 4 本の初回生成 3,689 文字 (文房具屋 769 / 小旅行 1,040 / 電器店 833 / 劇団 1,047) と、自主点検で本文を変えた小旅行 3 行の再生成 203 文字。Neural2 / `configHash = 1b1725b9a69efe25` 不変。前月 2026-12 は 151,158 文字のまま。
+  - 検証: `check_voice_consistency.py` は 4 本とも初回生成・再生成後とも GATE PASS、`audit_word_timings.py` は新規 4 本 0 件 (TOTAL 10 件は main に以前からある分と同じ)、Watch 同期 290 ファイル (= 145 × 2)、`npm run lint` / `typecheck` / `test` (91 件) PASS。
+- 提出経路の記録: 申請記録 PR で追記する。
+
+### 前版 v1.57 (build 69) の承認・公開 (2027-01-02 11:46:26 JST 公開 / 13:02 JST 監督側公開確認・13:22–13:28 JST 本セッション ASC 実物確認)
+
+- ASC API: appStoreVersion `0568d83b-60e1-4b26-a1f1-c1ff16cbeddb` (1.57) = `appStoreState READY_FOR_SALE` / `appVersionState READY_FOR_DISTRIBUTION` / `releaseType AFTER_APPROVAL` (createdDate 2026-12-31T16:52:35-08:00)。build `0a5b8dee-9bba-41f1-97d0-bb9013ee308c` (version 69、VALID、`uploadedDate = 2026-12-31T16:49:19-08:00` = `2027-01-01 09:49:19 JST`、`usesNonExemptEncryption = false`)。
+- reviewSubmission `4a3879ca-51c7-4968-ae56-6cc5d19c3276` (IOS) = `COMPLETE`、`submittedDate = 2027-01-01T00:54:09.669Z` (= `2027-01-01 09:54:09 JST`)、item 1 件 = `APPROVED`。リジェクト無し。
+- iTunes Lookup jp: version **1.57**、`currentVersionReleaseDate = 2027-01-02T02:46:26Z` (= `2027-01-02 11:46:26 JST`)。
+- 申請記録 PR #271 (docs/v1.57-submission-record、OPEN・MERGEABLE・CLEAN、cubic NEUTRAL / GitGuardian SUCCESS / CodeRabbit NEUTRAL のまま残っていた) を本セッション開始後の 13:21 JST に squash マージ (前例 #268 と同じ扱い) → `main` = `00f99da`。build 70 の uploads は無し (最大 build 69 の次は 70)。リジェクトを伝える新規 issue・run なし (最新 ASC metrics ledger run 53192697693 は App Analytics 取得失敗による failure のまま、App Store submit run 53065203168 success のまま)。
+
 ## v1.57 (build 69) — 2027-01-01 (希少音変化レッスン拡充・第 33 波 #104 palatalization 補強 + reduction 補強 + v1.56 承認記録)
 
 - セッション開始: **2027-01-01 09:06 JST** (提出期限 12:06 JST)。v1.56 (build 68) の公開検知 (iTunes Lookup jp = 1.56 @ `currentVersionReleaseDate = 2026-12-31T23:01:41Z` = `2027-01-01 08:01:41 JST`、監督側 09:02 JST 定期チェック。本セッションが 09:07 JST に再確認) により自動開始 (オーナー決定 2026-12-07 / 2026-12-14)。release-prep #269。開始時の Mac mini 負荷は load averages 2.66 / 2.01 / 1.73 (上位は Docker Desktop Helper 29.1%、Virtualization VM 20.7%、syspolicyd 8.5%。他作業のビルドは止めていない)。

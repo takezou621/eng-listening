@@ -1,0 +1,127 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "at-the-stationery-shop",
+ "lines": {
+  "L01_female.wav": {
+   "index": 1,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Hi there! Did you find everything you need today?",
+   "chars": 49,
+   "durationSec": 2.914,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_male.wav": {
+   "index": 2,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Pretty much. I want a notebook in A5 size, and some pens for the new term.",
+   "chars": 74,
+   "durationSec": 5.06,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_female.wav": {
+   "index": 3,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Sure, we have notebooks in A5 and B5 sizes. What size do you want?",
+   "chars": 66,
+   "durationSec": 5.919,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_male.wav": {
+   "index": 4,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "A5 for me, please. Could you show me that one in blue?",
+   "chars": 54,
+   "durationSec": 3.637,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_female.wav": {
+   "index": 5,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Here's your blue notebook. It's really popular with students this year.",
+   "chars": 71,
+   "durationSec": 4.161,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_male.wav": {
+   "index": 6,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "They look nice. And I'd like the set of three pens over there.",
+   "chars": 62,
+   "durationSec": 3.569,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_female.wav": {
+   "index": 7,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Good choice. Would you like to try our erasable pens? You can erase your mistakes.",
+   "chars": 82,
+   "durationSec": 5.36,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_male.wav": {
+   "index": 8,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Oh, that's useful. I'll take one of those, too. Will it all fit in my bag?",
+   "chars": 74,
+   "durationSec": 4.64,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_female.wav": {
+   "index": 9,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "The notebook is thin, and the pens are small. Is your bag big enough for all that?",
+   "chars": 82,
+   "durationSec": 5.009,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_male.wav": {
+   "index": 10,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Yes, it's big enough. Then could I pay by card, please?",
+   "chars": 55,
+   "durationSec": 3.807,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_female.wav": {
+   "index": 11,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Of course. Let me get your pens. Here's your receipt.",
+   "chars": 53,
+   "durationSec": 3.821,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L12_male.wav": {
+   "index": 12,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Thanks! I'll come back next month for new pens.",
+   "chars": 47,
+   "durationSec": 2.873,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 769,
+  "lessonRequests": 12,
+  "monthChars": 5130,
+  "monthRequests": 62,
+  "monthlyStopChars": 900000
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "lessonId": "at-the-electronics-store",
+ "lines": {
+  "L01_female.wav": {
+   "index": 1,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Hi there! Can I help you find something today?",
+   "chars": 46,
+   "durationSec": 2.882,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L02_male.wav": {
+   "index": 2,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "My charging cable broke this morning. I need one in black for my Android phone.",
+   "chars": 79,
+   "durationSec": 4.939,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L03_female.wav": {
+   "index": 3,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Sure. This one is one meter, and it costs fifteen dollars.",
+   "chars": 58,
+   "durationSec": 4.321,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L04_male.wav": {
+   "index": 4,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "One meter is a little short. The two-meter one would be better, just in case.",
+   "chars": 77,
+   "durationSec": 4.829,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L05_female.wav": {
+   "index": 5,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "OK. The black two-meter one is twenty-two dollars. It's in the back, so I can bring it out.",
+   "chars": 91,
+   "durationSec": 6.302,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L06_male.wav": {
+   "index": 6,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "Thanks. Oh, are those wireless earbuds on sale? That model looks nice, and the sign says twenty dollars off.",
+   "chars": 108,
+   "durationSec": 7.141,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L07_female.wav": {
+   "index": 7,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Yes. They're sixty-six dollars, so they're forty-six today. And there's a one-year warranty.",
+   "chars": 92,
+   "durationSec": 6.138,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L08_male.wav": {
+   "index": 8,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "That's a good deal. Did you say one year? OK, I'll take the cable and the earbuds.",
+   "chars": 82,
+   "durationSec": 5.43,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L09_female.wav": {
+   "index": 9,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "Great. That comes to sixty-eight dollars together. How will you pay?",
+   "chars": 68,
+   "durationSec": 4.467,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L10_male.wav": {
+   "index": 10,
+   "speaker": "male",
+   "voice": "en-US-Neural2-D",
+   "text": "By card, please. And I don't need a bag.",
+   "chars": 40,
+   "durationSec": 2.828,
+   "configHash": "1b1725b9a69efe25"
+  },
+  "L11_female.wav": {
+   "index": 11,
+   "speaker": "female",
+   "voice": "en-US-Neural2-F",
+   "text": "No problem. The earbuds come in a white box, so you don't need one. Just tap your card here.",
+   "chars": 92,
+   "durationSec": 6.651,
+   "configHash": "1b1725b9a69efe25"
+  }
+ },
+ "totals": {
+  "lessonChars": 833,
+  "lessonRequests": 11,
+  "monthChars": 7206,
+  "monthRequests": 90,
+  "monthlyStopChars": 900000
+ }
+}

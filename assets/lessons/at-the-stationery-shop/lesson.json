@@ -1,0 +1,1336 @@
+{
+ "id": "at-the-stationery-shop",
+ "title": "At the Stationery Shop",
+ "titleJa": "文房具屋で新しいノートとペンを選ぶ",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "stationery-shop",
+ "audio": "audio.m4a",
+ "durationSec": 56.272,
+ "speakerNames": {
+  "female": "Clerk",
+  "male": "Student"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2027-01-02T04:29:57Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "female",
+   "startSec": 0.0,
+   "endSec": 2.914,
+   "text": "Hi there! Did you find everything you need today?",
+   "translationJa": "こんにちは!今日は必要なものは全部見つかりましたか?",
+   "chunks": [
+    {
+     "text": "Hi there!",
+     "startSec": 0.0,
+     "endSec": 0.54
+    },
+    {
+     "text": "Did you find",
+     "startSec": 0.8,
+     "endSec": 1.3
+    },
+    {
+     "text": "everything you need",
+     "startSec": 1.3,
+     "endSec": 2.1
+    },
+    {
+     "text": "today?",
+     "startSec": 2.1,
+     "endSec": 2.38
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi",
+     "startSec": 0.0,
+     "endSec": 0.22
+    },
+    {
+     "text": "there!",
+     "startSec": 0.22,
+     "endSec": 0.54
+    },
+    {
+     "text": "Did",
+     "startSec": 0.8,
+     "endSec": 0.96
+    },
+    {
+     "text": "you",
+     "startSec": 0.96,
+     "endSec": 1.1
+    },
+    {
+     "text": "find",
+     "startSec": 1.1,
+     "endSec": 1.3
+    },
+    {
+     "text": "everything",
+     "startSec": 1.3,
+     "endSec": 1.62
+    },
+    {
+     "text": "you",
+     "startSec": 1.62,
+     "endSec": 1.92
+    },
+    {
+     "text": "need",
+     "startSec": 1.92,
+     "endSec": 2.1
+    },
+    {
+     "text": "today?",
+     "startSec": 2.1,
+     "endSec": 2.38
+    }
+   ],
+   "linking": [
+    {
+     "span": "Did you",
+     "type": "palatalization",
+     "ipa": "/dɪdʒə/",
+     "noteJa": "did の語尾の d 音と you の y 音が混ざり、「ディッジュ」のように聞こえます。"
+    },
+    {
+     "span": "need today?",
+     "type": "elision",
+     "ipa": "/niː təˈdeɪ/",
+     "noteJa": "need の語尾の d 音が today の t 音と重なって、ほとんど聞こえません。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "male",
+   "startSec": 3.414,
+   "endSec": 8.475,
+   "text": "Pretty much. I want a notebook in A5 size, and some pens for the new term.",
+   "translationJa": "だいたい。新学期に向けて、A5サイズのノートを1冊と、ペンをいくつか欲しいんです。",
+   "chunks": [
+    {
+     "text": "Pretty much.",
+     "startSec": 3.414,
+     "endSec": 3.874
+    },
+    {
+     "text": "I want a notebook",
+     "startSec": 4.274,
+     "endSec": 4.974
+    },
+    {
+     "text": "in A5 size,",
+     "startSec": 4.974,
+     "endSec": 5.914
+    },
+    {
+     "text": "and some pens",
+     "startSec": 6.334,
+     "endSec": 6.854
+    },
+    {
+     "text": "for the new term.",
+     "startSec": 6.854,
+     "endSec": 7.634
+    }
+   ],
+   "words": [
+    {
+     "text": "Pretty",
+     "startSec": 3.414,
+     "endSec": 3.594
+    },
+    {
+     "text": "much.",
+     "startSec": 3.594,
+     "endSec": 3.874
+    },
+    {
+     "text": "I",
+     "startSec": 4.274,
+     "endSec": 4.414
+    },
+    {
+     "text": "want",
+     "startSec": 4.414,
+     "endSec": 4.574
+    },
+    {
+     "text": "a",
+     "startSec": 4.574,
+     "endSec": 4.694
+    },
+    {
+     "text": "notebook",
+     "startSec": 4.694,
+     "endSec": 4.974
+    },
+    {
+     "text": "in",
+     "startSec": 4.974,
+     "endSec": 5.234
+    },
+    {
+     "text": "A5",
+     "startSec": 5.234,
+     "endSec": 5.554
+    },
+    {
+     "text": "size,",
+     "startSec": 5.554,
+     "endSec": 5.914
+    },
+    {
+     "text": "and",
+     "startSec": 6.334,
+     "endSec": 6.434
+    },
+    {
+     "text": "some",
+     "startSec": 6.434,
+     "endSec": 6.594
+    },
+    {
+     "text": "pens",
+     "startSec": 6.594,
+     "endSec": 6.854
+    },
+    {
+     "text": "for",
+     "startSec": 6.854,
+     "endSec": 7.094
+    },
+    {
+     "text": "the",
+     "startSec": 7.094,
+     "endSec": 7.214
+    },
+    {
+     "text": "new",
+     "startSec": 7.214,
+     "endSec": 7.334
+    },
+    {
+     "text": "term.",
+     "startSec": 7.334,
+     "endSec": 7.634
+    }
+   ],
+   "linking": [
+    {
+     "span": "notebook in",
+     "type": "linking",
+     "ipa": "/ˈnoʊtbʊk‿ɪn/",
+     "noteJa": "notebook の語尾の k 音が in の母音につながって、「ノートブッキン」のように聞こえます。"
+    },
+    {
+     "span": "and some",
+     "type": "weak-form",
+     "ipa": "/ən səm/",
+     "noteJa": "and は弱くなって、「ン・サム」のように短く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "startSec": 8.975,
+   "endSec": 14.893,
+   "text": "Sure, we have notebooks in A5 and B5 sizes. What size do you want?",
+   "translationJa": "はい、ノートはA5とB5のサイズがあります。どんなサイズがいいですか?",
+   "chunks": [
+    {
+     "text": "Sure, we have notebooks",
+     "startSec": 8.975,
+     "endSec": 10.335
+    },
+    {
+     "text": "in A5 and B5 sizes.",
+     "startSec": 10.335,
+     "endSec": 12.155
+    },
+    {
+     "text": "What size",
+     "startSec": 12.795,
+     "endSec": 13.655
+    },
+    {
+     "text": "do you want?",
+     "startSec": 13.655,
+     "endSec": 14.295
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure,",
+     "startSec": 8.975,
+     "endSec": 9.255
+    },
+    {
+     "text": "we",
+     "startSec": 9.615,
+     "endSec": 9.795
+    },
+    {
+     "text": "have",
+     "startSec": 9.795,
+     "endSec": 9.995
+    },
+    {
+     "text": "notebooks",
+     "startSec": 9.995,
+     "endSec": 10.335
+    },
+    {
+     "text": "in",
+     "startSec": 10.335,
+     "endSec": 10.715
+    },
+    {
+     "text": "A5",
+     "startSec": 10.715,
+     "endSec": 11.115
+    },
+    {
+     "text": "and",
+     "startSec": 11.115,
+     "endSec": 11.315
+    },
+    {
+     "text": "B5",
+     "startSec": 11.315,
+     "endSec": 11.835
+    },
+    {
+     "text": "sizes.",
+     "startSec": 11.835,
+     "endSec": 12.155
+    },
+    {
+     "text": "What",
+     "startSec": 12.795,
+     "endSec": 13.395
+    },
+    {
+     "text": "size",
+     "startSec": 13.395,
+     "endSec": 13.655
+    },
+    {
+     "text": "do",
+     "startSec": 13.655,
+     "endSec": 13.955
+    },
+    {
+     "text": "you",
+     "startSec": 13.955,
+     "endSec": 14.055
+    },
+    {
+     "text": "want?",
+     "startSec": 14.055,
+     "endSec": 14.295
+    }
+   ],
+   "linking": [
+    {
+     "span": "in A5",
+     "type": "linking",
+     "ipa": "/ɪn‿eɪ faɪv/",
+     "noteJa": "in の語尾の n 音が A5 の母音につながって、「イネイ」のようにひとつなぎで聞こえます。"
+    },
+    {
+     "span": "do you",
+     "type": "palatalization",
+     "ipa": "/dʒə/",
+     "noteJa": "do の d 音と you の y 音が混ざって、「ジュ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "startSec": 15.393,
+   "endSec": 19.03,
+   "text": "A5 for me, please. Could you show me that one in blue?",
+   "translationJa": "A5でお願いします。あのノート、青いのも見せてもらえますか?",
+   "chunks": [
+    {
+     "text": "A5 for me, please.",
+     "startSec": 15.393,
+     "endSec": 16.593
+    },
+    {
+     "text": "Could you show me",
+     "startSec": 16.593,
+     "endSec": 17.773
+    },
+    {
+     "text": "that one",
+     "startSec": 17.773,
+     "endSec": 18.113
+    },
+    {
+     "text": "in blue?",
+     "startSec": 18.113,
+     "endSec": 18.473
+    }
+   ],
+   "words": [
+    {
+     "text": "A5",
+     "startSec": 15.393,
+     "endSec": 15.773
+    },
+    {
+     "text": "for",
+     "startSec": 15.773,
+     "endSec": 16.013
+    },
+    {
+     "text": "me,",
+     "startSec": 16.013,
+     "endSec": 16.153
+    },
+    {
+     "text": "please.",
+     "startSec": 16.393,
+     "endSec": 16.593
+    },
+    {
+     "text": "Could",
+     "startSec": 16.593,
+     "endSec": 17.333
+    },
+    {
+     "text": "you",
+     "startSec": 17.333,
+     "endSec": 17.453
+    },
+    {
+     "text": "show",
+     "startSec": 17.453,
+     "endSec": 17.653
+    },
+    {
+     "text": "me",
+     "startSec": 17.653,
+     "endSec": 17.773
+    },
+    {
+     "text": "that",
+     "startSec": 17.773,
+     "endSec": 17.953
+    },
+    {
+     "text": "one",
+     "startSec": 17.953,
+     "endSec": 18.113
+    },
+    {
+     "text": "in",
+     "startSec": 18.113,
+     "endSec": 18.253
+    },
+    {
+     "text": "blue?",
+     "startSec": 18.253,
+     "endSec": 18.473
+    }
+   ],
+   "linking": [
+    {
+     "span": "Could you",
+     "type": "palatalization",
+     "ipa": "/kʊdʒə/",
+     "noteJa": "could の語尾の d 音と you の y 音が混ざり、「クッジュ」のように聞こえます。"
+    },
+    {
+     "span": "for me,",
+     "type": "weak-form",
+     "ipa": "/fər mi/",
+     "noteJa": "for は弱くなって「フォー」でなく「ファー」のように短く聞こえ、me にそのままつながります。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "startSec": 19.53,
+   "endSec": 23.691,
+   "text": "Here's your blue notebook. It's really popular with students this year.",
+   "translationJa": "こちら、青いノートです。今年は学生さんにとても人気があるんですよ。",
+   "chunks": [
+    {
+     "text": "Here's your blue notebook.",
+     "startSec": 19.53,
+     "endSec": 20.53
+    },
+    {
+     "text": "It's really popular",
+     "startSec": 21.05,
+     "endSec": 21.85
+    },
+    {
+     "text": "with students",
+     "startSec": 21.85,
+     "endSec": 22.45
+    },
+    {
+     "text": "this year.",
+     "startSec": 22.45,
+     "endSec": 23.19
+    }
+   ],
+   "words": [
+    {
+     "text": "Here's",
+     "startSec": 19.53,
+     "endSec": 19.83
+    },
+    {
+     "text": "your",
+     "startSec": 19.83,
+     "endSec": 19.91
+    },
+    {
+     "text": "blue",
+     "startSec": 19.91,
+     "endSec": 20.11
+    },
+    {
+     "text": "notebook.",
+     "startSec": 20.11,
+     "endSec": 20.53
+    },
+    {
+     "text": "It's",
+     "startSec": 21.05,
+     "endSec": 21.25
+    },
+    {
+     "text": "really",
+     "startSec": 21.25,
+     "endSec": 21.41
+    },
+    {
+     "text": "popular",
+     "startSec": 21.41,
+     "endSec": 21.85
+    },
+    {
+     "text": "with",
+     "startSec": 21.85,
+     "endSec": 22.21
+    },
+    {
+     "text": "students",
+     "startSec": 22.21,
+     "endSec": 22.45
+    },
+    {
+     "text": "this",
+     "startSec": 22.45,
+     "endSec": 22.89
+    },
+    {
+     "text": "year.",
+     "startSec": 22.89,
+     "endSec": 23.19
+    }
+   ],
+   "linking": [
+    {
+     "span": "Here's your",
+     "type": "palatalization",
+     "ipa": "/hɪrʒʊr/",
+     "noteJa": "Here's の s 音が your の y 音と混ざって、「ヒアージュア」のように濁って聞こえます。"
+    },
+    {
+     "span": "this year.",
+     "type": "palatalization",
+     "ipa": "/ðɪʃɪr/",
+     "noteJa": "this の s 音が year の y 音と混ざり、「ディシア」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "startSec": 24.191,
+   "endSec": 27.761,
+   "text": "They look nice. And I'd like the set of three pens over there.",
+   "translationJa": "いいですね。それから、あちらにある3本セットのペンもください。",
+   "chunks": [
+    {
+     "text": "They look nice.",
+     "startSec": 24.191,
+     "endSec": 24.791
+    },
+    {
+     "text": "And I'd like",
+     "startSec": 25.271,
+     "endSec": 25.631
+    },
+    {
+     "text": "the set of three pens",
+     "startSec": 25.631,
+     "endSec": 26.671
+    },
+    {
+     "text": "over there.",
+     "startSec": 26.671,
+     "endSec": 27.291
+    }
+   ],
+   "words": [
+    {
+     "text": "They",
+     "startSec": 24.191,
+     "endSec": 24.291
+    },
+    {
+     "text": "look",
+     "startSec": 24.291,
+     "endSec": 24.451
+    },
+    {
+     "text": "nice.",
+     "startSec": 24.451,
+     "endSec": 24.791
+    },
+    {
+     "text": "And",
+     "startSec": 25.271,
+     "endSec": 25.371
+    },
+    {
+     "text": "I'd",
+     "startSec": 25.371,
+     "endSec": 25.531
+    },
+    {
+     "text": "like",
+     "startSec": 25.531,
+     "endSec": 25.631
+    },
+    {
+     "text": "the",
+     "startSec": 25.631,
+     "endSec": 25.791
+    },
+    {
+     "text": "set",
+     "startSec": 25.791,
+     "endSec": 25.991
+    },
+    {
+     "text": "of",
+     "startSec": 25.991,
+     "endSec": 26.131
+    },
+    {
+     "text": "three",
+     "startSec": 26.131,
+     "endSec": 26.371
+    },
+    {
+     "text": "pens",
+     "startSec": 26.371,
+     "endSec": 26.671
+    },
+    {
+     "text": "over",
+     "startSec": 26.671,
+     "endSec": 26.971
+    },
+    {
+     "text": "there.",
+     "startSec": 26.971,
+     "endSec": 27.291
+    }
+   ],
+   "linking": [
+    {
+     "span": "set of",
+     "type": "flapping",
+     "ipa": "/sɛɾ əv/",
+     "noteJa": "set の語尾の t 音が母音に挟まれて、「セラヴ」のように弾いた音に変わります。"
+    },
+    {
+     "span": "the set",
+     "type": "weak-form",
+     "ipa": "/ðə sɛt/",
+     "noteJa": "the は子音の前で弱く「ザー」でなく「ザ」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "startSec": 28.261,
+   "endSec": 33.621,
+   "text": "Good choice. Would you like to try our erasable pens? You can erase your mistakes.",
+   "translationJa": "いい選択ですね。消せるボールペンはいかがですか?間違えても消せるんですよ。",
+   "chunks": [
+    {
+     "text": "Good choice.",
+     "startSec": 28.261,
+     "endSec": 28.721
+    },
+    {
+     "text": "Would you like to try",
+     "startSec": 28.721,
+     "endSec": 30.101
+    },
+    {
+     "text": "our erasable pens?",
+     "startSec": 30.101,
+     "endSec": 31.001
+    },
+    {
+     "text": "You can erase your mistakes.",
+     "startSec": 31.701,
+     "endSec": 32.841
+    }
+   ],
+   "words": [
+    {
+     "text": "Good",
+     "startSec": 28.261,
+     "endSec": 28.461
+    },
+    {
+     "text": "choice.",
+     "startSec": 28.461,
+     "endSec": 28.721
+    },
+    {
+     "text": "Would",
+     "startSec": 28.721,
+     "endSec": 29.461
+    },
+    {
+     "text": "you",
+     "startSec": 29.461,
+     "endSec": 29.581
+    },
+    {
+     "text": "like",
+     "startSec": 29.581,
+     "endSec": 29.741
+    },
+    {
+     "text": "to",
+     "startSec": 29.741,
+     "endSec": 29.901
+    },
+    {
+     "text": "try",
+     "startSec": 29.901,
+     "endSec": 30.101
+    },
+    {
+     "text": "our",
+     "startSec": 30.101,
+     "endSec": 30.261
+    },
+    {
+     "text": "erasable",
+     "startSec": 30.261,
+     "endSec": 30.701
+    },
+    {
+     "text": "pens?",
+     "startSec": 30.701,
+     "endSec": 31.001
+    },
+    {
+     "text": "You",
+     "startSec": 31.701,
+     "endSec": 31.801
+    },
+    {
+     "text": "can",
+     "startSec": 31.801,
+     "endSec": 31.941
+    },
+    {
+     "text": "erase",
+     "startSec": 31.941,
+     "endSec": 32.161
+    },
+    {
+     "text": "your",
+     "startSec": 32.161,
+     "endSec": 32.481
+    },
+    {
+     "text": "mistakes.",
+     "startSec": 32.481,
+     "endSec": 32.841
+    }
+   ],
+   "linking": [
+    {
+     "span": "Would you",
+     "type": "palatalization",
+     "ipa": "/wʊdʒə/",
+     "noteJa": "would の語尾の d 音と you の y 音が混ざり、「ウッジュ」のように聞こえます。"
+    },
+    {
+     "span": "erase your",
+     "type": "palatalization",
+     "ipa": "/əˈreɪʒʊr/",
+     "noteJa": "erase の語尾の s 音が your の y 音と混ざって、「イレイージュア」のように濁って聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "startSec": 34.121,
+   "endSec": 38.761,
+   "text": "Oh, that's useful. I'll take one of those, too. Will it all fit in my bag?",
+   "translationJa": "おお、便利ですね。それも1本ください。全部かばんに入りますか?",
+   "chunks": [
+    {
+     "text": "Oh, that's useful.",
+     "startSec": 34.121,
+     "endSec": 35.041
+    },
+    {
+     "text": "I'll take one of those, too.",
+     "startSec": 35.461,
+     "endSec": 36.621
+    },
+    {
+     "text": "Will it all fit",
+     "startSec": 37.161,
+     "endSec": 37.741
+    },
+    {
+     "text": "in my bag?",
+     "startSec": 37.741,
+     "endSec": 38.221
+    }
+   ],
+   "words": [
+    {
+     "text": "Oh,",
+     "startSec": 34.121,
+     "endSec": 34.281
+    },
+    {
+     "text": "that's",
+     "startSec": 34.481,
+     "endSec": 34.721
+    },
+    {
+     "text": "useful.",
+     "startSec": 34.721,
+     "endSec": 35.041
+    },
+    {
+     "text": "I'll",
+     "startSec": 35.461,
+     "endSec": 35.561
+    },
+    {
+     "text": "take",
+     "startSec": 35.561,
+     "endSec": 35.721
+    },
+    {
+     "text": "one",
+     "startSec": 35.721,
+     "endSec": 35.921
+    },
+    {
+     "text": "of",
+     "startSec": 35.921,
+     "endSec": 36.021
+    },
+    {
+     "text": "those,",
+     "startSec": 36.021,
+     "endSec": 36.241
+    },
+    {
+     "text": "too.",
+     "startSec": 36.461,
+     "endSec": 36.621
+    },
+    {
+     "text": "Will",
+     "startSec": 37.161,
+     "endSec": 37.301
+    },
+    {
+     "text": "it",
+     "startSec": 37.301,
+     "endSec": 37.401
+    },
+    {
+     "text": "all",
+     "startSec": 37.401,
+     "endSec": 37.521
+    },
+    {
+     "text": "fit",
+     "startSec": 37.521,
+     "endSec": 37.741
+    },
+    {
+     "text": "in",
+     "startSec": 37.741,
+     "endSec": 37.881
+    },
+    {
+     "text": "my",
+     "startSec": 37.881,
+     "endSec": 38.001
+    },
+    {
+     "text": "bag?",
+     "startSec": 38.001,
+     "endSec": 38.221
+    }
+   ],
+   "linking": [
+    {
+     "span": "one of",
+     "type": "linking",
+     "ipa": "/wʌn‿əv/",
+     "noteJa": "one の語尾の n 音が of の母音につながって、「ワナヴ」のようにひと続きで聞こえます。"
+    },
+    {
+     "span": "fit in",
+     "type": "flapping",
+     "ipa": "/fɪɾ‿ɪn/",
+     "noteJa": "fit の語尾の t 音が in の母音に挟まれて、「フィリン」のように弾いた音に変わります。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "startSec": 39.261,
+   "endSec": 44.27,
+   "text": "The notebook is thin, and the pens are small. Is your bag big enough for all that?",
+   "translationJa": "ノートは薄いですし、ペンも小さいですよ。かばんはそれ全部が入る大きさですか?",
+   "chunks": [
+    {
+     "text": "The notebook is thin,",
+     "startSec": 39.261,
+     "endSec": 40.261
+    },
+    {
+     "text": "and the pens are small.",
+     "startSec": 40.561,
+     "endSec": 41.581
+    },
+    {
+     "text": "Is your bag",
+     "startSec": 42.141,
+     "endSec": 42.641
+    },
+    {
+     "text": "big enough for all that?",
+     "startSec": 42.641,
+     "endSec": 43.721
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 39.261,
+     "endSec": 39.361
+    },
+    {
+     "text": "notebook",
+     "startSec": 39.361,
+     "endSec": 39.621
+    },
+    {
+     "text": "is",
+     "startSec": 39.621,
+     "endSec": 39.961
+    },
+    {
+     "text": "thin,",
+     "startSec": 39.961,
+     "endSec": 40.261
+    },
+    {
+     "text": "and",
+     "startSec": 40.561,
+     "endSec": 40.721
+    },
+    {
+     "text": "the",
+     "startSec": 40.721,
+     "endSec": 40.801
+    },
+    {
+     "text": "pens",
+     "startSec": 40.801,
+     "endSec": 41.021
+    },
+    {
+     "text": "are",
+     "startSec": 41.021,
+     "endSec": 41.261
+    },
+    {
+     "text": "small.",
+     "startSec": 41.261,
+     "endSec": 41.581
+    },
+    {
+     "text": "Is",
+     "startSec": 42.141,
+     "endSec": 42.241
+    },
+    {
+     "text": "your",
+     "startSec": 42.241,
+     "endSec": 42.401
+    },
+    {
+     "text": "bag",
+     "startSec": 42.401,
+     "endSec": 42.641
+    },
+    {
+     "text": "big",
+     "startSec": 42.641,
+     "endSec": 42.901
+    },
+    {
+     "text": "enough",
+     "startSec": 42.901,
+     "endSec": 43.141
+    },
+    {
+     "text": "for",
+     "startSec": 43.141,
+     "endSec": 43.341
+    },
+    {
+     "text": "all",
+     "startSec": 43.341,
+     "endSec": 43.521
+    },
+    {
+     "text": "that?",
+     "startSec": 43.521,
+     "endSec": 43.721
+    }
+   ],
+   "linking": [
+    {
+     "span": "Is your",
+     "type": "palatalization",
+     "ipa": "/ɪʒʊr/",
+     "noteJa": "Is の s 音が your の y 音と混ざって、「イジュア」のように濁って聞こえます。"
+    },
+    {
+     "span": "for all",
+     "type": "weak-form",
+     "ipa": "/fər ɔl/",
+     "noteJa": "for は弱くなって、「ファー・オール」のように短く聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "startSec": 44.77,
+   "endSec": 48.577,
+   "text": "Yes, it's big enough. Then could I pay by card, please?",
+   "translationJa": "ええ、十分入ります。それでは、カードで支払ってもいいですか?",
+   "chunks": [
+    {
+     "text": "Yes, it's big enough.",
+     "startSec": 44.77,
+     "endSec": 45.89
+    },
+    {
+     "text": "Then could I",
+     "startSec": 46.47,
+     "endSec": 46.89
+    },
+    {
+     "text": "pay by card, please?",
+     "startSec": 46.89,
+     "endSec": 47.97
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes,",
+     "startSec": 44.77,
+     "endSec": 44.97
+    },
+    {
+     "text": "it's",
+     "startSec": 45.25,
+     "endSec": 45.41
+    },
+    {
+     "text": "big",
+     "startSec": 45.41,
+     "endSec": 45.57
+    },
+    {
+     "text": "enough.",
+     "startSec": 45.57,
+     "endSec": 45.89
+    },
+    {
+     "text": "Then",
+     "startSec": 46.47,
+     "endSec": 46.59
+    },
+    {
+     "text": "could",
+     "startSec": 46.59,
+     "endSec": 46.75
+    },
+    {
+     "text": "I",
+     "startSec": 46.75,
+     "endSec": 46.89
+    },
+    {
+     "text": "pay",
+     "startSec": 46.89,
+     "endSec": 47.05
+    },
+    {
+     "text": "by",
+     "startSec": 47.05,
+     "endSec": 47.25
+    },
+    {
+     "text": "card,",
+     "startSec": 47.25,
+     "endSec": 47.55
+    },
+    {
+     "text": "please?",
+     "startSec": 47.79,
+     "endSec": 47.97
+    }
+   ],
+   "linking": [
+    {
+     "span": "Then could",
+     "type": "assimilation",
+     "ipa": "/ðəŋ kʊd/",
+     "noteJa": "Then の語尾の n 音が次の k 音に引っ張られて、鼻音が変わって「セン(グ)クッド」のように聞こえます。"
+    },
+    {
+     "span": "could I",
+     "type": "flapping",
+     "ipa": "/kʊɾ‿aɪ/",
+     "noteJa": "could の語尾の d 音が I の母音に挟まれて、「クラアイ」のように弾いた音に変わります。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "startSec": 49.077,
+   "endSec": 52.899,
+   "text": "Of course. Let me get your pens. Here's your receipt.",
+   "translationJa": "もちろんです。ペンをお包みしますね。こちらがレシートです。",
+   "chunks": [
+    {
+     "text": "Of course.",
+     "startSec": 49.077,
+     "endSec": 49.477
+    },
+    {
+     "text": "Let me get your pens.",
+     "startSec": 49.997,
+     "endSec": 51.017
+    },
+    {
+     "text": "Here's your receipt.",
+     "startSec": 51.737,
+     "endSec": 52.417
+    }
+   ],
+   "words": [
+    {
+     "text": "Of",
+     "startSec": 49.077,
+     "endSec": 49.237
+    },
+    {
+     "text": "course.",
+     "startSec": 49.237,
+     "endSec": 49.477
+    },
+    {
+     "text": "Let",
+     "startSec": 49.997,
+     "endSec": 50.237
+    },
+    {
+     "text": "me",
+     "startSec": 50.237,
+     "endSec": 50.397
+    },
+    {
+     "text": "get",
+     "startSec": 50.397,
+     "endSec": 50.577
+    },
+    {
+     "text": "your",
+     "startSec": 50.577,
+     "endSec": 50.717
+    },
+    {
+     "text": "pens.",
+     "startSec": 50.717,
+     "endSec": 51.017
+    },
+    {
+     "text": "Here's",
+     "startSec": 51.737,
+     "endSec": 51.977
+    },
+    {
+     "text": "your",
+     "startSec": 51.977,
+     "endSec": 52.077
+    },
+    {
+     "text": "receipt.",
+     "startSec": 52.077,
+     "endSec": 52.417
+    }
+   ],
+   "linking": [
+    {
+     "span": "get your",
+     "type": "palatalization",
+     "ipa": "/ɡɛtʃʊr/",
+     "noteJa": "get の語尾の t 音と your の y 音が混ざって、「ゲッチュア」のように聞こえます。"
+    },
+    {
+     "span": "Let me",
+     "type": "reduction",
+     "ipa": "/ˈlɛmi/",
+     "noteJa": "Let me の t が落ちて、2 語が「レミ」という 1 語のように縮まって聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "male",
+   "startSec": 53.399,
+   "endSec": 56.272,
+   "text": "Thanks! I'll come back next month for new pens.",
+   "translationJa": "ありがとう!来月、また新しいペンを買いに来ます。",
+   "chunks": [
+    {
+     "text": "Thanks!",
+     "startSec": 53.399,
+     "endSec": 53.619
+    },
+    {
+     "text": "I'll come back",
+     "startSec": 53.999,
+     "endSec": 54.519
+    },
+    {
+     "text": "next month",
+     "startSec": 54.519,
+     "endSec": 55.019
+    },
+    {
+     "text": "for new pens.",
+     "startSec": 55.019,
+     "endSec": 55.619
+    }
+   ],
+   "words": [
+    {
+     "text": "Thanks!",
+     "startSec": 53.399,
+     "endSec": 53.619
+    },
+    {
+     "text": "I'll",
+     "startSec": 53.999,
+     "endSec": 54.199
+    },
+    {
+     "text": "come",
+     "startSec": 54.199,
+     "endSec": 54.339
+    },
+    {
+     "text": "back",
+     "startSec": 54.339,
+     "endSec": 54.519
+    },
+    {
+     "text": "next",
+     "startSec": 54.519,
+     "endSec": 54.719
+    },
+    {
+     "text": "month",
+     "startSec": 54.719,
+     "endSec": 55.019
+    },
+    {
+     "text": "for",
+     "startSec": 55.019,
+     "endSec": 55.219
+    },
+    {
+     "text": "new",
+     "startSec": 55.219,
+     "endSec": 55.359
+    },
+    {
+     "text": "pens.",
+     "startSec": 55.359,
+     "endSec": 55.619
+    }
+   ],
+   "linking": [
+    {
+     "span": "come back",
+     "type": "linking",
+     "ipa": "/kʌm‿bæk/",
+     "noteJa": "come の m 音と back がつながって、「カンバック」のように滑らかに聞こえます。"
+    },
+    {
+     "span": "next month",
+     "type": "elision",
+     "ipa": "/nɛks mʌnθ/",
+     "noteJa": "next の語尾の t 音が month の m 音の前でほとんど聞こえません。"
+    }
+   ]
+  }
+ ]
+}

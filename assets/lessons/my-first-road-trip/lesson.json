@@ -1,0 +1,1626 @@
+{
+ "id": "my-first-road-trip",
+ "title": "My First Road Trip",
+ "titleJa": "初めて友達と車で小旅行に出かけた",
+ "type": "monologue",
+ "level": "intermediate",
+ "category": "road-trip",
+ "audio": "audio.m4a",
+ "durationSec": 72.74,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2027-01-02T04:30:03Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 4.365,
+   "text": "The night before, I packed my bag and checked the map on my phone.",
+   "translationJa": "前の晩はバッグに荷物を詰めて、スマホで地図を確認しました。",
+   "chunks": [
+    {
+     "text": "The night before,",
+     "startSec": 0.0,
+     "endSec": 0.68
+    },
+    {
+     "text": "I packed my bag",
+     "startSec": 1.1,
+     "endSec": 1.94
+    },
+    {
+     "text": "and checked the map",
+     "startSec": 1.94,
+     "endSec": 2.82
+    },
+    {
+     "text": "on my phone.",
+     "startSec": 2.82,
+     "endSec": 3.5
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 0.0,
+     "endSec": 0.08
+    },
+    {
+     "text": "night",
+     "startSec": 0.08,
+     "endSec": 0.28
+    },
+    {
+     "text": "before,",
+     "startSec": 0.28,
+     "endSec": 0.68
+    },
+    {
+     "text": "I",
+     "startSec": 1.1,
+     "endSec": 1.2
+    },
+    {
+     "text": "packed",
+     "startSec": 1.2,
+     "endSec": 1.4
+    },
+    {
+     "text": "my",
+     "startSec": 1.4,
+     "endSec": 1.68
+    },
+    {
+     "text": "bag",
+     "startSec": 1.68,
+     "endSec": 1.94
+    },
+    {
+     "text": "and",
+     "startSec": 1.94,
+     "endSec": 2.22
+    },
+    {
+     "text": "checked",
+     "startSec": 2.22,
+     "endSec": 2.42
+    },
+    {
+     "text": "the",
+     "startSec": 2.42,
+     "endSec": 2.66
+    },
+    {
+     "text": "map",
+     "startSec": 2.66,
+     "endSec": 2.82
+    },
+    {
+     "text": "on",
+     "startSec": 2.82,
+     "endSec": 3.08
+    },
+    {
+     "text": "my",
+     "startSec": 3.08,
+     "endSec": 3.2
+    },
+    {
+     "text": "phone.",
+     "startSec": 3.2,
+     "endSec": 3.5
+    }
+   ],
+   "linking": [
+    {
+     "span": "and checked",
+     "type": "weak-form",
+     "ipa": "/ən tʃɛkt/",
+     "noteJa": "and は弱く「アンド」でなく「アン」に近い音になり、checked にそのままつながります。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 4.865,
+   "endSec": 8.947,
+   "text": "Ken picked me up at five and asked, \"Did you get any sleep?\"",
+   "translationJa": "ケンは朝5時に迎えに来てくれて、「よく眠れた?」と聞いてくれました。",
+   "chunks": [
+    {
+     "text": "Ken picked me up at five",
+     "startSec": 4.865,
+     "endSec": 6.245
+    },
+    {
+     "text": "and asked,",
+     "startSec": 6.245,
+     "endSec": 6.805
+    },
+    {
+     "text": "\"Did you get any sleep?\"",
+     "startSec": 7.145,
+     "endSec": 8.045
+    }
+   ],
+   "words": [
+    {
+     "text": "Ken",
+     "startSec": 4.865,
+     "endSec": 5.085
+    },
+    {
+     "text": "picked",
+     "startSec": 5.085,
+     "endSec": 5.345
+    },
+    {
+     "text": "me",
+     "startSec": 5.345,
+     "endSec": 5.585
+    },
+    {
+     "text": "up",
+     "startSec": 5.585,
+     "endSec": 5.765
+    },
+    {
+     "text": "at",
+     "startSec": 5.765,
+     "endSec": 5.925
+    },
+    {
+     "text": "five",
+     "startSec": 5.925,
+     "endSec": 6.245
+    },
+    {
+     "text": "and",
+     "startSec": 6.245,
+     "endSec": 6.465
+    },
+    {
+     "text": "asked,",
+     "startSec": 6.465,
+     "endSec": 6.805
+    },
+    {
+     "text": "\"Did",
+     "startSec": 7.145,
+     "endSec": 7.245
+    },
+    {
+     "text": "you",
+     "startSec": 7.245,
+     "endSec": 7.365
+    },
+    {
+     "text": "get",
+     "startSec": 7.365,
+     "endSec": 7.545
+    },
+    {
+     "text": "any",
+     "startSec": 7.545,
+     "endSec": 7.745
+    },
+    {
+     "text": "sleep?\"",
+     "startSec": 7.745,
+     "endSec": 8.045
+    }
+   ],
+   "linking": [
+    {
+     "span": "up at",
+     "type": "linking",
+     "ipa": "/ʌp‿ət/",
+     "noteJa": "up の語尾の p 音が at の母音につながって、「アップ・アット」が「アップァット」のように一息で聞こえます。"
+    },
+    {
+     "span": "\"Did you",
+     "type": "palatalization",
+     "ipa": "/dɪdʒə/",
+     "noteJa": "Did の語尾の /d/ と you の /j/ が混ざって /dʒ/ になり、「ディッド・ユー」でなく「ディッジュ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 9.447,
+   "endSec": 14.216,
+   "text": "His mom handed us sandwiches and asked, \"Would you like some coffee for the road?\"",
+   "translationJa": "ケンのお母さんはサンドイッチを持たせてくれて、「道中コーヒーはいかが?」と声をかけてくれました。",
+   "chunks": [
+    {
+     "text": "His mom handed us sandwiches",
+     "startSec": 9.447,
+     "endSec": 10.587
+    },
+    {
+     "text": "and asked,",
+     "startSec": 10.587,
+     "endSec": 11.407
+    },
+    {
+     "text": "\"Would you like some coffee for the road?\"",
+     "startSec": 11.787,
+     "endSec": 13.367
+    }
+   ],
+   "words": [
+    {
+     "text": "His",
+     "startSec": 9.447,
+     "endSec": 9.567
+    },
+    {
+     "text": "mom",
+     "startSec": 9.567,
+     "endSec": 9.807
+    },
+    {
+     "text": "handed",
+     "startSec": 9.807,
+     "endSec": 10.107
+    },
+    {
+     "text": "us",
+     "startSec": 10.107,
+     "endSec": 10.327
+    },
+    {
+     "text": "sandwiches",
+     "startSec": 10.327,
+     "endSec": 10.587
+    },
+    {
+     "text": "and",
+     "startSec": 10.587,
+     "endSec": 11.087
+    },
+    {
+     "text": "asked,",
+     "startSec": 11.087,
+     "endSec": 11.407
+    },
+    {
+     "text": "\"Would",
+     "startSec": 11.787,
+     "endSec": 11.907
+    },
+    {
+     "text": "you",
+     "startSec": 11.907,
+     "endSec": 12.047
+    },
+    {
+     "text": "like",
+     "startSec": 12.047,
+     "endSec": 12.207
+    },
+    {
+     "text": "some",
+     "startSec": 12.207,
+     "endSec": 12.407
+    },
+    {
+     "text": "coffee",
+     "startSec": 12.407,
+     "endSec": 12.687
+    },
+    {
+     "text": "for",
+     "startSec": 12.687,
+     "endSec": 13.027
+    },
+    {
+     "text": "the",
+     "startSec": 13.027,
+     "endSec": 13.147
+    },
+    {
+     "text": "road?\"",
+     "startSec": 13.147,
+     "endSec": 13.367
+    }
+   ],
+   "linking": [
+    {
+     "span": "handed us",
+     "type": "linking",
+     "ipa": "/hændɪd‿ʌs/",
+     "noteJa": "handed の語尾の d 音が us の母音につながって、「ハンディドゥ・アス」が「ハンディダス」のように一息で聞こえます。"
+    },
+    {
+     "span": "\"Would you",
+     "type": "palatalization",
+     "ipa": "/wʊdʒə/",
+     "noteJa": "Would の語尾の /d/ と you の /j/ が混ざって /dʒ/ になり、「ウッド・ユー」でなく「ウッジュ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 14.716,
+   "endSec": 19.519,
+   "text": "I got my license last year, so this was my first time on a big highway.",
+   "translationJa": "免許を取ったのは去年なので、大きな高速道路を走るのはこれが初めてでした。",
+   "chunks": [
+    {
+     "text": "I got my license last year,",
+     "startSec": 14.716,
+     "endSec": 16.236
+    },
+    {
+     "text": "so this was my first time",
+     "startSec": 16.496,
+     "endSec": 17.776
+    },
+    {
+     "text": "on a big highway.",
+     "startSec": 17.776,
+     "endSec": 18.536
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 14.716,
+     "endSec": 14.796
+    },
+    {
+     "text": "got",
+     "startSec": 14.796,
+     "endSec": 14.976
+    },
+    {
+     "text": "my",
+     "startSec": 14.976,
+     "endSec": 15.176
+    },
+    {
+     "text": "license",
+     "startSec": 15.176,
+     "endSec": 15.516
+    },
+    {
+     "text": "last",
+     "startSec": 15.516,
+     "endSec": 15.896
+    },
+    {
+     "text": "year,",
+     "startSec": 15.896,
+     "endSec": 16.236
+    },
+    {
+     "text": "so",
+     "startSec": 16.496,
+     "endSec": 16.596
+    },
+    {
+     "text": "this",
+     "startSec": 16.596,
+     "endSec": 16.756
+    },
+    {
+     "text": "was",
+     "startSec": 16.756,
+     "endSec": 16.916
+    },
+    {
+     "text": "my",
+     "startSec": 16.916,
+     "endSec": 17.136
+    },
+    {
+     "text": "first",
+     "startSec": 17.136,
+     "endSec": 17.396
+    },
+    {
+     "text": "time",
+     "startSec": 17.396,
+     "endSec": 17.776
+    },
+    {
+     "text": "on",
+     "startSec": 17.776,
+     "endSec": 17.956
+    },
+    {
+     "text": "a",
+     "startSec": 17.956,
+     "endSec": 18.056
+    },
+    {
+     "text": "big",
+     "startSec": 18.056,
+     "endSec": 18.256
+    },
+    {
+     "text": "highway.",
+     "startSec": 18.256,
+     "endSec": 18.536
+    }
+   ],
+   "linking": [
+    {
+     "span": "last year,",
+     "type": "palatalization",
+     "ipa": "/læstʃɪr/",
+     "noteJa": "last の語尾の /t/ と year の /j/ が混ざって /tʃ/ になり、「ラスト・イヤー」でなく「ラスチャー」のように聞こえます。"
+    },
+    {
+     "span": "on a",
+     "type": "linking",
+     "ipa": "/ɑn‿ə/",
+     "noteJa": "on の語尾の n 音が a の母音につながって、「オン・ア」が「オナ」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 20.019,
+   "endSec": 25.038,
+   "text": "But soon we got stuck in traffic, and Ken laughed and said, \"Take it easy.\"",
+   "translationJa": "でもすぐに渋滞にはまって、ケンは笑いながら「焦らないでよ」と言いました。",
+   "chunks": [
+    {
+     "text": "But soon we got stuck in traffic,",
+     "startSec": 20.019,
+     "endSec": 21.719
+    },
+    {
+     "text": "and Ken laughed and said,",
+     "startSec": 22.079,
+     "endSec": 23.299
+    },
+    {
+     "text": "\"Take it easy.\"",
+     "startSec": 23.599,
+     "endSec": 24.079
+    }
+   ],
+   "words": [
+    {
+     "text": "But",
+     "startSec": 20.019,
+     "endSec": 20.139
+    },
+    {
+     "text": "soon",
+     "startSec": 20.139,
+     "endSec": 20.399
+    },
+    {
+     "text": "we",
+     "startSec": 20.399,
+     "endSec": 20.659
+    },
+    {
+     "text": "got",
+     "startSec": 20.659,
+     "endSec": 20.819
+    },
+    {
+     "text": "stuck",
+     "startSec": 20.819,
+     "endSec": 21.099
+    },
+    {
+     "text": "in",
+     "startSec": 21.099,
+     "endSec": 21.319
+    },
+    {
+     "text": "traffic,",
+     "startSec": 21.319,
+     "endSec": 21.719
+    },
+    {
+     "text": "and",
+     "startSec": 22.079,
+     "endSec": 22.199
+    },
+    {
+     "text": "Ken",
+     "startSec": 22.199,
+     "endSec": 22.379
+    },
+    {
+     "text": "laughed",
+     "startSec": 22.379,
+     "endSec": 22.719
+    },
+    {
+     "text": "and",
+     "startSec": 22.719,
+     "endSec": 23.019
+    },
+    {
+     "text": "said,",
+     "startSec": 23.019,
+     "endSec": 23.299
+    },
+    {
+     "text": "\"Take",
+     "startSec": 23.599,
+     "endSec": 23.739
+    },
+    {
+     "text": "it",
+     "startSec": 23.739,
+     "endSec": 23.899
+    },
+    {
+     "text": "easy.\"",
+     "startSec": 23.899,
+     "endSec": 24.079
+    }
+   ],
+   "linking": [
+    {
+     "span": "stuck in",
+     "type": "linking",
+     "ipa": "/stʌk‿ɪn/",
+     "noteJa": "stuck の語尾と in がつながって /stʌkɪn/ とひと続きに聞こえます。"
+    },
+    {
+     "span": "it easy.\"",
+     "type": "flapping",
+     "ipa": "/ɪɾ‿izi/",
+     "noteJa": "it の /t/ が母音に挟まれて弾音 /ɾ/ になり、「イット・イージー」が「イリージー」のように一息で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 25.538,
+   "endSec": 30.583,
+   "text": "At noon we tried a drive-through for the first time and ordered burgers and fries.",
+   "translationJa": "正午に初めてドライブスルーを試して、バーガーとポテトを注文しました。",
+   "chunks": [
+    {
+     "text": "At noon",
+     "startSec": 25.538,
+     "endSec": 25.878
+    },
+    {
+     "text": "we tried a drive-through",
+     "startSec": 25.878,
+     "endSec": 27.258
+    },
+    {
+     "text": "for the first time",
+     "startSec": 27.258,
+     "endSec": 28.158
+    },
+    {
+     "text": "and ordered burgers and fries.",
+     "startSec": 28.158,
+     "endSec": 29.518
+    }
+   ],
+   "words": [
+    {
+     "text": "At",
+     "startSec": 25.538,
+     "endSec": 25.658
+    },
+    {
+     "text": "noon",
+     "startSec": 25.658,
+     "endSec": 25.878
+    },
+    {
+     "text": "we",
+     "startSec": 25.878,
+     "endSec": 26.258
+    },
+    {
+     "text": "tried",
+     "startSec": 26.258,
+     "endSec": 26.521
+    },
+    {
+     "text": "a",
+     "startSec": 26.521,
+     "endSec": 26.574
+    },
+    {
+     "text": "drive-through",
+     "startSec": 26.574,
+     "endSec": 27.258
+    },
+    {
+     "text": "for",
+     "startSec": 27.258,
+     "endSec": 27.458
+    },
+    {
+     "text": "the",
+     "startSec": 27.458,
+     "endSec": 27.538
+    },
+    {
+     "text": "first",
+     "startSec": 27.538,
+     "endSec": 27.778
+    },
+    {
+     "text": "time",
+     "startSec": 27.778,
+     "endSec": 28.158
+    },
+    {
+     "text": "and",
+     "startSec": 28.158,
+     "endSec": 28.378
+    },
+    {
+     "text": "ordered",
+     "startSec": 28.378,
+     "endSec": 28.618
+    },
+    {
+     "text": "burgers",
+     "startSec": 28.618,
+     "endSec": 28.918
+    },
+    {
+     "text": "and",
+     "startSec": 28.918,
+     "endSec": 29.258
+    },
+    {
+     "text": "fries.",
+     "startSec": 29.258,
+     "endSec": 29.518
+    }
+   ],
+   "linking": [
+    {
+     "span": "tried a",
+     "type": "linking",
+     "ipa": "/traɪd‿ə/",
+     "noteJa": "tried の語尾と a がつながって /traɪdə/ とひと続きに聞こえます。"
+    },
+    {
+     "span": "for the",
+     "type": "weak-form",
+     "ipa": "/fər ðə/",
+     "noteJa": "for は弱く「フォー」でなく「ファー」のように聞こえ、the も「ザー」でなく「ザ」になります。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 31.083,
+   "endSec": 36.293,
+   "text": "Ken asked the clerk, \"Could you grab some napkins?\" and the clerk said, \"Here you go.\"",
+   "translationJa": "ケンが店員さんに「ナプキンを取ってもらえますか？」と頼むと、店員さんは「どうぞ」と言いました。",
+   "chunks": [
+    {
+     "text": "Ken asked the clerk,",
+     "startSec": 31.083,
+     "endSec": 32.083
+    },
+    {
+     "text": "\"Could you grab some napkins?\"",
+     "startSec": 32.403,
+     "endSec": 33.603
+    },
+    {
+     "text": "and the clerk said,",
+     "startSec": 33.923,
+     "endSec": 34.683
+    },
+    {
+     "text": "\"Here you go.\"",
+     "startSec": 35.003,
+     "endSec": 35.483
+    }
+   ],
+   "words": [
+    {
+     "text": "Ken",
+     "startSec": 31.083,
+     "endSec": 31.263
+    },
+    {
+     "text": "asked",
+     "startSec": 31.263,
+     "endSec": 31.523
+    },
+    {
+     "text": "the",
+     "startSec": 31.523,
+     "endSec": 31.783
+    },
+    {
+     "text": "clerk,",
+     "startSec": 31.783,
+     "endSec": 32.083
+    },
+    {
+     "text": "\"Could",
+     "startSec": 32.403,
+     "endSec": 32.523
+    },
+    {
+     "text": "you",
+     "startSec": 32.523,
+     "endSec": 32.643
+    },
+    {
+     "text": "grab",
+     "startSec": 32.643,
+     "endSec": 32.883
+    },
+    {
+     "text": "some",
+     "startSec": 32.883,
+     "endSec": 33.123
+    },
+    {
+     "text": "napkins?\"",
+     "startSec": 33.123,
+     "endSec": 33.603
+    },
+    {
+     "text": "and",
+     "startSec": 33.923,
+     "endSec": 34.023
+    },
+    {
+     "text": "the",
+     "startSec": 34.023,
+     "endSec": 34.103
+    },
+    {
+     "text": "clerk",
+     "startSec": 34.103,
+     "endSec": 34.303
+    },
+    {
+     "text": "said,",
+     "startSec": 34.303,
+     "endSec": 34.683
+    },
+    {
+     "text": "\"Here",
+     "startSec": 35.003,
+     "endSec": 35.143
+    },
+    {
+     "text": "you",
+     "startSec": 35.143,
+     "endSec": 35.263
+    },
+    {
+     "text": "go.\"",
+     "startSec": 35.263,
+     "endSec": 35.483
+    }
+   ],
+   "linking": [
+    {
+     "span": "\"Could you",
+     "type": "palatalization",
+     "ipa": "/kʊdʒə/",
+     "noteJa": "Could の語尾の /d/ と you の /j/ が混ざって /dʒ/ になり、「クッド・ユー」でなく「クッジュ」のように聞こえます。"
+    },
+    {
+     "span": "and the",
+     "type": "weak-form",
+     "ipa": "/ən ðə/",
+     "noteJa": "and は弱く「アンド」でなく「アン」に近い音になり、the も「ザ」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 36.793,
+   "endSec": 42.607,
+   "text": "On the mountain road the gauge dropped, and I asked nervously, \"Did your dad check the gas?\"",
+   "translationJa": "山道で燃料計が下がったので、私は不安になって「お父さん、ガソリンのチェックはしてたの?」と聞きました。",
+   "chunks": [
+    {
+     "text": "On the mountain road",
+     "startSec": 36.793,
+     "endSec": 37.633
+    },
+    {
+     "text": "the gauge dropped,",
+     "startSec": 37.633,
+     "endSec": 38.573
+    },
+    {
+     "text": "and I asked nervously,",
+     "startSec": 38.573,
+     "endSec": 39.833
+    },
+    {
+     "text": "\"Did your dad check the gas?\"",
+     "startSec": 40.413,
+     "endSec": 41.613
+    }
+   ],
+   "words": [
+    {
+     "text": "On",
+     "startSec": 36.793,
+     "endSec": 36.913
+    },
+    {
+     "text": "the",
+     "startSec": 36.913,
+     "endSec": 37.013
+    },
+    {
+     "text": "mountain",
+     "startSec": 37.013,
+     "endSec": 37.313
+    },
+    {
+     "text": "road",
+     "startSec": 37.313,
+     "endSec": 37.633
+    },
+    {
+     "text": "the",
+     "startSec": 37.633,
+     "endSec": 37.873
+    },
+    {
+     "text": "gauge",
+     "startSec": 37.873,
+     "endSec": 38.113
+    },
+    {
+     "text": "dropped,",
+     "startSec": 38.113,
+     "endSec": 38.573
+    },
+    {
+     "text": "and",
+     "startSec": 38.573,
+     "endSec": 39.033
+    },
+    {
+     "text": "I",
+     "startSec": 39.033,
+     "endSec": 39.153
+    },
+    {
+     "text": "asked",
+     "startSec": 39.153,
+     "endSec": 39.433
+    },
+    {
+     "text": "nervously,",
+     "startSec": 39.433,
+     "endSec": 39.833
+    },
+    {
+     "text": "\"Did",
+     "startSec": 40.413,
+     "endSec": 40.513
+    },
+    {
+     "text": "your",
+     "startSec": 40.513,
+     "endSec": 40.633
+    },
+    {
+     "text": "dad",
+     "startSec": 40.633,
+     "endSec": 40.873
+    },
+    {
+     "text": "check",
+     "startSec": 40.873,
+     "endSec": 41.153
+    },
+    {
+     "text": "the",
+     "startSec": 41.153,
+     "endSec": 41.373
+    },
+    {
+     "text": "gas?\"",
+     "startSec": 41.373,
+     "endSec": 41.613
+    }
+   ],
+   "linking": [
+    {
+     "span": "the gas?\"",
+     "type": "weak-form",
+     "ipa": "/ðə ɡæs/",
+     "noteJa": "the は弱く /ðə/ になり、名詞の前にさらっと流れる音として聞こえます。"
+    },
+    {
+     "span": "\"Did your",
+     "type": "palatalization",
+     "ipa": "/dɪdʒər/",
+     "noteJa": "Did の語尾の /d/ と your の /j/ が混ざって /dʒ/ になり、「ディッド・ヤー」でなく「ディッジャー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 43.107,
+   "endSec": 47.175,
+   "text": "Ken laughed and said, \"I told you I filled the tank this morning.\"",
+   "translationJa": "ケンは笑って「今朝タンクを満タンにしたって言ったでしょ」と言いました。",
+   "chunks": [
+    {
+     "text": "Ken laughed and said,",
+     "startSec": 43.107,
+     "endSec": 44.187
+    },
+    {
+     "text": "\"I told you I filled the tank this morning.\"",
+     "startSec": 44.187,
+     "endSec": 46.327
+    }
+   ],
+   "words": [
+    {
+     "text": "Ken",
+     "startSec": 43.107,
+     "endSec": 43.287
+    },
+    {
+     "text": "laughed",
+     "startSec": 43.287,
+     "endSec": 43.627
+    },
+    {
+     "text": "and",
+     "startSec": 43.627,
+     "endSec": 43.907
+    },
+    {
+     "text": "said,",
+     "startSec": 43.907,
+     "endSec": 44.187
+    },
+    {
+     "text": "\"I",
+     "startSec": 44.187,
+     "endSec": 44.567
+    },
+    {
+     "text": "told",
+     "startSec": 44.567,
+     "endSec": 44.747
+    },
+    {
+     "text": "you",
+     "startSec": 44.747,
+     "endSec": 44.967
+    },
+    {
+     "text": "I",
+     "startSec": 44.967,
+     "endSec": 45.087
+    },
+    {
+     "text": "filled",
+     "startSec": 45.087,
+     "endSec": 45.307
+    },
+    {
+     "text": "the",
+     "startSec": 45.307,
+     "endSec": 45.527
+    },
+    {
+     "text": "tank",
+     "startSec": 45.527,
+     "endSec": 45.707
+    },
+    {
+     "text": "this",
+     "startSec": 45.707,
+     "endSec": 45.967
+    },
+    {
+     "text": "morning.\"",
+     "startSec": 45.967,
+     "endSec": 46.327
+    }
+   ],
+   "linking": [
+    {
+     "span": "laughed and",
+     "type": "linking",
+     "ipa": "/læft‿ən/",
+     "noteJa": "laughed の語尾と and がつながって /læft‿ən/ とひと続きに聞こえます。"
+    },
+    {
+     "span": "told you",
+     "type": "palatalization",
+     "ipa": "/toʊldʒə/",
+     "noteJa": "told の語尾の /d/ と you の /j/ が混ざって /dʒ/ になり、「トールド・ユー」でなく「トールジュ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 47.675,
+   "endSec": 52.805,
+   "text": "When we finally reached the seaside inn, the sunset over the water was amazing.",
+   "translationJa": "やっとの思いで海辺の宿に着くと、水面に沈む夕日がすごくきれいでした。",
+   "chunks": [
+    {
+     "text": "When we finally reached the seaside inn,",
+     "startSec": 47.675,
+     "endSec": 49.735
+    },
+    {
+     "text": "the sunset over the water",
+     "startSec": 50.015,
+     "endSec": 51.195
+    },
+    {
+     "text": "was amazing.",
+     "startSec": 51.195,
+     "endSec": 51.775
+    }
+   ],
+   "words": [
+    {
+     "text": "When",
+     "startSec": 47.675,
+     "endSec": 47.815
+    },
+    {
+     "text": "we",
+     "startSec": 47.815,
+     "endSec": 47.955
+    },
+    {
+     "text": "finally",
+     "startSec": 47.955,
+     "endSec": 48.315
+    },
+    {
+     "text": "reached",
+     "startSec": 48.315,
+     "endSec": 48.735
+    },
+    {
+     "text": "the",
+     "startSec": 48.735,
+     "endSec": 49.015
+    },
+    {
+     "text": "seaside",
+     "startSec": 49.015,
+     "endSec": 49.455
+    },
+    {
+     "text": "inn,",
+     "startSec": 49.455,
+     "endSec": 49.735
+    },
+    {
+     "text": "the",
+     "startSec": 50.015,
+     "endSec": 50.115
+    },
+    {
+     "text": "sunset",
+     "startSec": 50.115,
+     "endSec": 50.395
+    },
+    {
+     "text": "over",
+     "startSec": 50.395,
+     "endSec": 50.835
+    },
+    {
+     "text": "the",
+     "startSec": 50.835,
+     "endSec": 50.975
+    },
+    {
+     "text": "water",
+     "startSec": 50.975,
+     "endSec": 51.195
+    },
+    {
+     "text": "was",
+     "startSec": 51.195,
+     "endSec": 51.495
+    },
+    {
+     "text": "amazing.",
+     "startSec": 51.495,
+     "endSec": 51.775
+    }
+   ],
+   "linking": [
+    {
+     "span": "seaside inn,",
+     "type": "linking",
+     "ipa": "/siːsaɪd‿ɪn/",
+     "noteJa": "seaside の語尾と inn がつながって /siːsaɪdɪn/ とひと続きに聞こえます。"
+    },
+    {
+     "span": "water",
+     "type": "flapping",
+     "ipa": "/ˈwɔɾər/",
+     "noteJa": "water の真ん中の /t/ が母音に挟まれて /ɾ/ になり、「ウォーター」でなく「ウォラ(ー)」に近い音で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 53.305,
+   "endSec": 57.607,
+   "text": "As you can imagine, we talked about the trip until we fell asleep.",
+   "translationJa": "もちろん、その夜は旅の話をしながら眠りに落ちるまで語り明かしました。",
+   "chunks": [
+    {
+     "text": "As you can imagine,",
+     "startSec": 53.305,
+     "endSec": 54.185
+    },
+    {
+     "text": "we talked about the trip",
+     "startSec": 54.185,
+     "endSec": 55.445
+    },
+    {
+     "text": "until we fell asleep.",
+     "startSec": 55.445,
+     "endSec": 56.665
+    }
+   ],
+   "words": [
+    {
+     "text": "As",
+     "startSec": 53.305,
+     "endSec": 53.465
+    },
+    {
+     "text": "you",
+     "startSec": 53.465,
+     "endSec": 53.585
+    },
+    {
+     "text": "can",
+     "startSec": 53.585,
+     "endSec": 53.745
+    },
+    {
+     "text": "imagine,",
+     "startSec": 53.745,
+     "endSec": 54.185
+    },
+    {
+     "text": "we",
+     "startSec": 54.185,
+     "endSec": 54.545
+    },
+    {
+     "text": "talked",
+     "startSec": 54.545,
+     "endSec": 54.725
+    },
+    {
+     "text": "about",
+     "startSec": 54.725,
+     "endSec": 55.085
+    },
+    {
+     "text": "the",
+     "startSec": 55.085,
+     "endSec": 55.245
+    },
+    {
+     "text": "trip",
+     "startSec": 55.245,
+     "endSec": 55.445
+    },
+    {
+     "text": "until",
+     "startSec": 55.445,
+     "endSec": 55.865
+    },
+    {
+     "text": "we",
+     "startSec": 55.865,
+     "endSec": 56.065
+    },
+    {
+     "text": "fell",
+     "startSec": 56.065,
+     "endSec": 56.245
+    },
+    {
+     "text": "asleep.",
+     "startSec": 56.245,
+     "endSec": 56.665
+    }
+   ],
+   "linking": [
+    {
+     "span": "As you",
+     "type": "palatalization",
+     "ipa": "/æʒu/",
+     "noteJa": "as の語尾の /z/ と you の /j/ が混ざって /ʒ/ になり、「アズ・ユー」でなく「アジュ」に近い音で聞こえます。"
+    },
+    {
+     "span": "talked about",
+     "type": "linking",
+     "ipa": "/tɔkt‿əbaʊt/",
+     "noteJa": "talked の語尾と about がつながってひと続きに聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 58.107,
+   "endSec": 63.209,
+   "text": "The next morning it started to rain hard, and Ken said, \"Better safe than sorry.\"",
+   "translationJa": "翌朝は雨が本降りになり始めて、ケンは「安全第一だよ」と言いました。",
+   "chunks": [
+    {
+     "text": "The next morning",
+     "startSec": 58.107,
+     "endSec": 58.807
+    },
+    {
+     "text": "it started to rain hard,",
+     "startSec": 58.807,
+     "endSec": 59.987
+    },
+    {
+     "text": "and Ken said,",
+     "startSec": 60.287,
+     "endSec": 60.967
+    },
+    {
+     "text": "\"Better safe than sorry.\"",
+     "startSec": 61.227,
+     "endSec": 62.287
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 58.107,
+     "endSec": 58.187
+    },
+    {
+     "text": "next",
+     "startSec": 58.187,
+     "endSec": 58.367
+    },
+    {
+     "text": "morning",
+     "startSec": 58.367,
+     "endSec": 58.807
+    },
+    {
+     "text": "it",
+     "startSec": 58.807,
+     "endSec": 59.047
+    },
+    {
+     "text": "started",
+     "startSec": 59.047,
+     "endSec": 59.267
+    },
+    {
+     "text": "to",
+     "startSec": 59.267,
+     "endSec": 59.527
+    },
+    {
+     "text": "rain",
+     "startSec": 59.527,
+     "endSec": 59.687
+    },
+    {
+     "text": "hard,",
+     "startSec": 59.687,
+     "endSec": 59.987
+    },
+    {
+     "text": "and",
+     "startSec": 60.287,
+     "endSec": 60.407
+    },
+    {
+     "text": "Ken",
+     "startSec": 60.407,
+     "endSec": 60.587
+    },
+    {
+     "text": "said,",
+     "startSec": 60.587,
+     "endSec": 60.967
+    },
+    {
+     "text": "\"Better",
+     "startSec": 61.227,
+     "endSec": 61.387
+    },
+    {
+     "text": "safe",
+     "startSec": 61.387,
+     "endSec": 61.727
+    },
+    {
+     "text": "than",
+     "startSec": 61.727,
+     "endSec": 62.007
+    },
+    {
+     "text": "sorry.\"",
+     "startSec": 62.007,
+     "endSec": 62.287
+    }
+   ],
+   "linking": [
+    {
+     "span": "started to",
+     "type": "weak-form",
+     "ipa": "/ˈstɑrtɪd tə/",
+     "noteJa": "to は弱く「トゥ」でなく「タ」に近い音で、started にそのままつながって聞こえます。"
+    },
+    {
+     "span": "\"Better safe",
+     "type": "flapping",
+     "ipa": "/ˈbɛɾər seɪf/",
+     "noteJa": "Better の /t/ が母音に挟まれて /ɾ/ になり、「ベター」でなく「ベラ(ー)」に近い音で聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "speaker": "narrator",
+   "startSec": 63.709,
+   "endSec": 67.156,
+   "text": "On the way home I said, \"Did you plan all of this?\"",
+   "translationJa": "帰り道、私は「これ、全部計画してたの？」と聞きました。",
+   "chunks": [
+    {
+     "text": "On the way home I said,",
+     "startSec": 63.709,
+     "endSec": 64.869
+    },
+    {
+     "text": "\"Did you plan all of this?\"",
+     "startSec": 65.129,
+     "endSec": 66.229
+    }
+   ],
+   "words": [
+    {
+     "text": "On",
+     "startSec": 63.709,
+     "endSec": 63.829
+    },
+    {
+     "text": "the",
+     "startSec": 63.829,
+     "endSec": 63.949
+    },
+    {
+     "text": "way",
+     "startSec": 63.949,
+     "endSec": 64.129
+    },
+    {
+     "text": "home",
+     "startSec": 64.129,
+     "endSec": 64.389
+    },
+    {
+     "text": "I",
+     "startSec": 64.389,
+     "endSec": 64.549
+    },
+    {
+     "text": "said,",
+     "startSec": 64.549,
+     "endSec": 64.869
+    },
+    {
+     "text": "\"Did",
+     "startSec": 65.129,
+     "endSec": 65.249
+    },
+    {
+     "text": "you",
+     "startSec": 65.249,
+     "endSec": 65.369
+    },
+    {
+     "text": "plan",
+     "startSec": 65.369,
+     "endSec": 65.629
+    },
+    {
+     "text": "all",
+     "startSec": 65.629,
+     "endSec": 65.909
+    },
+    {
+     "text": "of",
+     "startSec": 65.909,
+     "endSec": 66.049
+    },
+    {
+     "text": "this?\"",
+     "startSec": 66.049,
+     "endSec": 66.229
+    }
+   ],
+   "linking": [
+    {
+     "span": "home I",
+     "type": "linking",
+     "ipa": "/hoʊm‿aɪ/",
+     "noteJa": "home の語尾と I がつながって /hoʊmaɪ/ とひと続きに聞こえます。"
+    },
+    {
+     "span": "\"Did you",
+     "type": "palatalization",
+     "ipa": "/dɪdʒə/",
+     "noteJa": "Did の語尾の /d/ と you の /j/ が混ざって /dʒ/ になり、「ディッド・ユー」でなく「ディッジュ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "speaker": "narrator",
+   "startSec": 67.656,
+   "endSec": 72.74,
+   "text": "This year I learned to enjoy the drive itself, and next year we'll go even farther.",
+   "translationJa": "今年は運転そのものを楽しむことを学んだので、来年はもっと遠くまで行こうと思っています。",
+   "chunks": [
+    {
+     "text": "This year I learned to enjoy the drive itself,",
+     "startSec": 67.656,
+     "endSec": 69.756
+    },
+    {
+     "text": "and next year",
+     "startSec": 70.176,
+     "endSec": 70.736
+    },
+    {
+     "text": "we'll go even farther.",
+     "startSec": 70.736,
+     "endSec": 71.676
+    }
+   ],
+   "words": [
+    {
+     "text": "This",
+     "startSec": 67.656,
+     "endSec": 67.876
+    },
+    {
+     "text": "year",
+     "startSec": 67.876,
+     "endSec": 68.076
+    },
+    {
+     "text": "I",
+     "startSec": 68.076,
+     "endSec": 68.296
+    },
+    {
+     "text": "learned",
+     "startSec": 68.296,
+     "endSec": 68.476
+    },
+    {
+     "text": "to",
+     "startSec": 68.476,
+     "endSec": 68.736
+    },
+    {
+     "text": "enjoy",
+     "startSec": 68.736,
+     "endSec": 68.936
+    },
+    {
+     "text": "the",
+     "startSec": 68.936,
+     "endSec": 69.156
+    },
+    {
+     "text": "drive",
+     "startSec": 69.156,
+     "endSec": 69.376
+    },
+    {
+     "text": "itself,",
+     "startSec": 69.376,
+     "endSec": 69.756
+    },
+    {
+     "text": "and",
+     "startSec": 70.176,
+     "endSec": 70.276
+    },
+    {
+     "text": "next",
+     "startSec": 70.276,
+     "endSec": 70.436
+    },
+    {
+     "text": "year",
+     "startSec": 70.436,
+     "endSec": 70.736
+    },
+    {
+     "text": "we'll",
+     "startSec": 70.736,
+     "endSec": 71.036
+    },
+    {
+     "text": "go",
+     "startSec": 71.036,
+     "endSec": 71.176
+    },
+    {
+     "text": "even",
+     "startSec": 71.176,
+     "endSec": 71.416
+    },
+    {
+     "text": "farther.",
+     "startSec": 71.416,
+     "endSec": 71.676
+    }
+   ],
+   "linking": [
+    {
+     "span": "enjoy the",
+     "type": "weak-form",
+     "ipa": "/ɪnˈdʒɔɪ ðə/",
+     "noteJa": "the は子音の前で弱く「ザー」でなく「ザ」と聞こえます。"
+    },
+    {
+     "span": "This year",
+     "type": "palatalization",
+     "ipa": "/ðɪʃɪr/",
+     "noteJa": "This の語尾の /s/ と year の /j/ が混ざって /ʃ/ になり、「ディス・イヤー」でなく「ディシ(ヤー)」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

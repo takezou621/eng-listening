@@ -1,0 +1,1240 @@
+{
+ "id": "at-the-electronics-store",
+ "title": "At the Electronics Store",
+ "titleJa": "電器店で充電ケーブルとイヤホンを選ぶ",
+ "type": "conversation",
+ "level": "beginner",
+ "category": "electronics-store",
+ "audio": "audio.m4a",
+ "durationSec": 60.928,
+ "speakerNames": {
+  "female": "Clerk",
+  "male": "Customer"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2027-01-02T04:30:09Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "female",
+   "startSec": 0.0,
+   "endSec": 2.882,
+   "text": "Hi there! Can I help you find something today?",
+   "translationJa": "こんにちは！今日は何かお探しですか？",
+   "chunks": [
+    {
+     "text": "Hi there!",
+     "startSec": 0.0,
+     "endSec": 0.52
+    },
+    {
+     "text": "Can I help you",
+     "startSec": 0.8,
+     "endSec": 1.44
+    },
+    {
+     "text": "find something today?",
+     "startSec": 1.44,
+     "endSec": 2.34
+    }
+   ],
+   "words": [
+    {
+     "text": "Hi",
+     "startSec": 0.0,
+     "endSec": 0.2
+    },
+    {
+     "text": "there!",
+     "startSec": 0.2,
+     "endSec": 0.52
+    },
+    {
+     "text": "Can",
+     "startSec": 0.8,
+     "endSec": 0.98
+    },
+    {
+     "text": "I",
+     "startSec": 0.98,
+     "endSec": 1.1
+    },
+    {
+     "text": "help",
+     "startSec": 1.1,
+     "endSec": 1.3
+    },
+    {
+     "text": "you",
+     "startSec": 1.3,
+     "endSec": 1.44
+    },
+    {
+     "text": "find",
+     "startSec": 1.44,
+     "endSec": 1.64
+    },
+    {
+     "text": "something",
+     "startSec": 1.64,
+     "endSec": 1.92
+    },
+    {
+     "text": "today?",
+     "startSec": 1.92,
+     "endSec": 2.34
+    }
+   ],
+   "linking": [
+    {
+     "span": "Can I",
+     "type": "linking",
+     "ipa": "/kən‿aɪ/",
+     "noteJa": "can の語尾の n と母音で始まる I がつながり、「キャンナイ」のようにひとつの言葉に聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "male",
+   "startSec": 3.382,
+   "endSec": 8.321,
+   "text": "My charging cable broke this morning. I need one in black for my Android phone.",
+   "translationJa": "充電ケーブルが今朝壊れてしまって。黒色のものを Android のスマホ用に探しています。",
+   "chunks": [
+    {
+     "text": "My charging cable broke this morning.",
+     "startSec": 3.382,
+     "endSec": 5.142
+    },
+    {
+     "text": "I need one in black",
+     "startSec": 5.542,
+     "endSec": 6.602
+    },
+    {
+     "text": "for my Android phone.",
+     "startSec": 6.602,
+     "endSec": 7.742
+    }
+   ],
+   "words": [
+    {
+     "text": "My",
+     "startSec": 3.382,
+     "endSec": 3.482
+    },
+    {
+     "text": "charging",
+     "startSec": 3.482,
+     "endSec": 3.802
+    },
+    {
+     "text": "cable",
+     "startSec": 3.802,
+     "endSec": 4.182
+    },
+    {
+     "text": "broke",
+     "startSec": 4.182,
+     "endSec": 4.562
+    },
+    {
+     "text": "this",
+     "startSec": 4.562,
+     "endSec": 4.762
+    },
+    {
+     "text": "morning.",
+     "startSec": 4.762,
+     "endSec": 5.142
+    },
+    {
+     "text": "I",
+     "startSec": 5.542,
+     "endSec": 5.702
+    },
+    {
+     "text": "need",
+     "startSec": 5.702,
+     "endSec": 5.822
+    },
+    {
+     "text": "one",
+     "startSec": 5.822,
+     "endSec": 6.122
+    },
+    {
+     "text": "in",
+     "startSec": 6.122,
+     "endSec": 6.322
+    },
+    {
+     "text": "black",
+     "startSec": 6.322,
+     "endSec": 6.602
+    },
+    {
+     "text": "for",
+     "startSec": 6.602,
+     "endSec": 6.902
+    },
+    {
+     "text": "my",
+     "startSec": 6.902,
+     "endSec": 7.022
+    },
+    {
+     "text": "Android",
+     "startSec": 7.022,
+     "endSec": 7.362
+    },
+    {
+     "text": "phone.",
+     "startSec": 7.362,
+     "endSec": 7.742
+    }
+   ],
+   "linking": [
+    {
+     "span": "in black",
+     "type": "assimilation",
+     "ipa": "/ɪm blæk/",
+     "noteJa": "in の語尾の n が、次の b に合わせて唇を閉じた m の音に変わり、「イム・ブラック」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "female",
+   "startSec": 8.821,
+   "endSec": 13.142,
+   "text": "Sure. This one is one meter, and it costs fifteen dollars.",
+   "translationJa": "こちらは 1 メートルのもので、15 ドルになります。",
+   "chunks": [
+    {
+     "text": "Sure.",
+     "startSec": 8.821,
+     "endSec": 9.101
+    },
+    {
+     "text": "This one is one meter,",
+     "startSec": 9.481,
+     "endSec": 10.621
+    },
+    {
+     "text": "and it costs fifteen dollars.",
+     "startSec": 11.021,
+     "endSec": 12.161
+    }
+   ],
+   "words": [
+    {
+     "text": "Sure.",
+     "startSec": 8.821,
+     "endSec": 9.101
+    },
+    {
+     "text": "This",
+     "startSec": 9.481,
+     "endSec": 9.641
+    },
+    {
+     "text": "one",
+     "startSec": 9.641,
+     "endSec": 9.921
+    },
+    {
+     "text": "is",
+     "startSec": 9.921,
+     "endSec": 10.081
+    },
+    {
+     "text": "one",
+     "startSec": 10.081,
+     "endSec": 10.301
+    },
+    {
+     "text": "meter,",
+     "startSec": 10.301,
+     "endSec": 10.621
+    },
+    {
+     "text": "and",
+     "startSec": 11.021,
+     "endSec": 11.141
+    },
+    {
+     "text": "it",
+     "startSec": 11.141,
+     "endSec": 11.241
+    },
+    {
+     "text": "costs",
+     "startSec": 11.241,
+     "endSec": 11.441
+    },
+    {
+     "text": "fifteen",
+     "startSec": 11.441,
+     "endSec": 11.777
+    },
+    {
+     "text": "dollars.",
+     "startSec": 11.777,
+     "endSec": 12.161
+    }
+   ],
+   "linking": [
+    {
+     "span": "one meter,",
+     "type": "assimilation",
+     "ipa": "/wʌm ˈmitər/",
+     "noteJa": "one の語尾の n が次の m に合わせて m に変わり、「ワン・ミーター」が「ワムミーター」のように聞こえます。"
+    },
+    {
+     "span": "it costs",
+     "type": "assimilation",
+     "ipa": "/ɪk kɔsts/",
+     "noteJa": "it の語尾の t が次の k に合わせて k の音に変わり、「イッ・コスツ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "male",
+   "startSec": 13.642,
+   "endSec": 18.47,
+   "text": "One meter is a little short. The two-meter one would be better, just in case.",
+   "translationJa": "1 メートルではちょっと短いんです。念のため、2 メートルのほうがいいでしょうね。",
+   "chunks": [
+    {
+     "text": "One meter is a little short.",
+     "startSec": 13.642,
+     "endSec": 15.062
+    },
+    {
+     "text": "The two-meter one would be better,",
+     "startSec": 15.562,
+     "endSec": 17.022
+    },
+    {
+     "text": "just in case.",
+     "startSec": 17.022,
+     "endSec": 17.842
+    }
+   ],
+   "words": [
+    {
+     "text": "One",
+     "startSec": 13.642,
+     "endSec": 13.842
+    },
+    {
+     "text": "meter",
+     "startSec": 13.842,
+     "endSec": 14.062
+    },
+    {
+     "text": "is",
+     "startSec": 14.062,
+     "endSec": 14.382
+    },
+    {
+     "text": "a",
+     "startSec": 14.382,
+     "endSec": 14.482
+    },
+    {
+     "text": "little",
+     "startSec": 14.482,
+     "endSec": 14.662
+    },
+    {
+     "text": "short.",
+     "startSec": 14.662,
+     "endSec": 15.062
+    },
+    {
+     "text": "The",
+     "startSec": 15.562,
+     "endSec": 15.642
+    },
+    {
+     "text": "two-meter",
+     "startSec": 15.642,
+     "endSec": 16.197
+    },
+    {
+     "text": "one",
+     "startSec": 16.197,
+     "endSec": 16.382
+    },
+    {
+     "text": "would",
+     "startSec": 16.382,
+     "endSec": 16.582
+    },
+    {
+     "text": "be",
+     "startSec": 16.582,
+     "endSec": 16.722
+    },
+    {
+     "text": "better,",
+     "startSec": 16.722,
+     "endSec": 17.022
+    },
+    {
+     "text": "just",
+     "startSec": 17.022,
+     "endSec": 17.382
+    },
+    {
+     "text": "in",
+     "startSec": 17.382,
+     "endSec": 17.582
+    },
+    {
+     "text": "case.",
+     "startSec": 17.582,
+     "endSec": 17.842
+    }
+   ],
+   "linking": [
+    {
+     "span": "would be",
+     "type": "assimilation",
+     "ipa": "/wʊb bi/",
+     "noteJa": "would の語尾の d が次の b に合わせて b の音に変わり、「ウッ・ビー」のように聞こえます。"
+    },
+    {
+     "span": "in case.",
+     "type": "assimilation",
+     "ipa": "/ɪŋ keɪs/",
+     "noteJa": "in の語尾の n が次の k に合わせて「ン」が鼻にかかる音に変わり、「イング・ケイス」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "female",
+   "startSec": 18.97,
+   "endSec": 25.273,
+   "text": "OK. The black two-meter one is twenty-two dollars. It's in the back, so I can bring it out.",
+   "translationJa": "かしこまりました。黒の 2 メートルは 22 ドルです。奥にありますので、お持ちしますね。",
+   "chunks": [
+    {
+     "text": "OK.",
+     "startSec": 18.97,
+     "endSec": 19.27
+    },
+    {
+     "text": "The black two-meter one is twenty-two dollars.",
+     "startSec": 19.63,
+     "endSec": 21.65
+    },
+    {
+     "text": "It's in the back,",
+     "startSec": 22.45,
+     "endSec": 23.33
+    },
+    {
+     "text": "so I can bring it out.",
+     "startSec": 23.63,
+     "endSec": 24.73
+    }
+   ],
+   "words": [
+    {
+     "text": "OK.",
+     "startSec": 18.97,
+     "endSec": 19.27
+    },
+    {
+     "text": "The",
+     "startSec": 19.63,
+     "endSec": 19.81
+    },
+    {
+     "text": "black",
+     "startSec": 19.81,
+     "endSec": 20.03
+    },
+    {
+     "text": "two-meter",
+     "startSec": 20.03,
+     "endSec": 20.675
+    },
+    {
+     "text": "one",
+     "startSec": 20.675,
+     "endSec": 20.89
+    },
+    {
+     "text": "is",
+     "startSec": 20.89,
+     "endSec": 21.09
+    },
+    {
+     "text": "twenty-two",
+     "startSec": 21.09,
+     "endSec": 21.401
+    },
+    {
+     "text": "dollars.",
+     "startSec": 21.401,
+     "endSec": 21.65
+    },
+    {
+     "text": "It's",
+     "startSec": 22.45,
+     "endSec": 22.83
+    },
+    {
+     "text": "in",
+     "startSec": 22.83,
+     "endSec": 22.93
+    },
+    {
+     "text": "the",
+     "startSec": 22.93,
+     "endSec": 23.05
+    },
+    {
+     "text": "back,",
+     "startSec": 23.05,
+     "endSec": 23.33
+    },
+    {
+     "text": "so",
+     "startSec": 23.63,
+     "endSec": 23.85
+    },
+    {
+     "text": "I",
+     "startSec": 23.85,
+     "endSec": 23.99
+    },
+    {
+     "text": "can",
+     "startSec": 23.99,
+     "endSec": 24.13
+    },
+    {
+     "text": "bring",
+     "startSec": 24.13,
+     "endSec": 24.33
+    },
+    {
+     "text": "it",
+     "startSec": 24.33,
+     "endSec": 24.49
+    },
+    {
+     "text": "out.",
+     "startSec": 24.49,
+     "endSec": 24.73
+    }
+   ],
+   "linking": [
+    {
+     "span": "can bring",
+     "type": "assimilation",
+     "ipa": "/kəm bɹɪŋ/",
+     "noteJa": "can の語尾の n が次の b に合わせて m に変わり、「キャン・ブリング」が「カムブリング」のように聞こえます。"
+    },
+    {
+     "span": "it out.",
+     "type": "flapping",
+     "ipa": "/ɪɾ‿aʊt/",
+     "noteJa": "it の語尾の t が母音に挟まれてはねる音になり、「イッ・アウト」が「イラウト」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "male",
+   "startSec": 25.773,
+   "endSec": 32.914,
+   "text": "Thanks. Oh, are those wireless earbuds on sale? That model looks nice, and the sign says twenty dollars off.",
+   "translationJa": "ありがとう。あのワイヤレスイヤホンはセール中ですか？あのモデルいいですね、20 ドル引きって書いてあります。",
+   "chunks": [
+    {
+     "text": "Thanks.",
+     "startSec": 25.773,
+     "endSec": 26.053
+    },
+    {
+     "text": "Oh, are those wireless earbuds on sale?",
+     "startSec": 26.433,
+     "endSec": 28.453
+    },
+    {
+     "text": "That model looks nice,",
+     "startSec": 28.453,
+     "endSec": 30.033
+    },
+    {
+     "text": "and the sign says twenty dollars off.",
+     "startSec": 30.033,
+     "endSec": 32.033
+    }
+   ],
+   "words": [
+    {
+     "text": "Thanks.",
+     "startSec": 25.773,
+     "endSec": 26.053
+    },
+    {
+     "text": "Oh,",
+     "startSec": 26.433,
+     "endSec": 26.593
+    },
+    {
+     "text": "are",
+     "startSec": 26.593,
+     "endSec": 26.933
+    },
+    {
+     "text": "those",
+     "startSec": 26.933,
+     "endSec": 27.133
+    },
+    {
+     "text": "wireless",
+     "startSec": 27.133,
+     "endSec": 27.353
+    },
+    {
+     "text": "earbuds",
+     "startSec": 27.353,
+     "endSec": 28.013
+    },
+    {
+     "text": "on",
+     "startSec": 28.013,
+     "endSec": 28.213
+    },
+    {
+     "text": "sale?",
+     "startSec": 28.213,
+     "endSec": 28.453
+    },
+    {
+     "text": "That",
+     "startSec": 28.453,
+     "endSec": 29.113
+    },
+    {
+     "text": "model",
+     "startSec": 29.113,
+     "endSec": 29.353
+    },
+    {
+     "text": "looks",
+     "startSec": 29.353,
+     "endSec": 29.713
+    },
+    {
+     "text": "nice,",
+     "startSec": 29.713,
+     "endSec": 30.033
+    },
+    {
+     "text": "and",
+     "startSec": 30.033,
+     "endSec": 30.473
+    },
+    {
+     "text": "the",
+     "startSec": 30.473,
+     "endSec": 30.553
+    },
+    {
+     "text": "sign",
+     "startSec": 30.553,
+     "endSec": 30.733
+    },
+    {
+     "text": "says",
+     "startSec": 30.733,
+     "endSec": 31.053
+    },
+    {
+     "text": "twenty",
+     "startSec": 31.053,
+     "endSec": 31.238
+    },
+    {
+     "text": "dollars",
+     "startSec": 31.238,
+     "endSec": 31.453
+    },
+    {
+     "text": "off.",
+     "startSec": 31.453,
+     "endSec": 32.033
+    }
+   ],
+   "linking": [
+    {
+     "span": "That model",
+     "type": "assimilation",
+     "ipa": "/ðæp ˈmɑdəl/",
+     "noteJa": "That の語尾の t が次の m に合わせて唇を閉じる p の音に変わり、「ザット・モデル」が「ザップモデル」のように聞こえます。"
+    },
+    {
+     "span": "earbuds on",
+     "type": "linking",
+     "ipa": "/ˈɪɹbʌdz‿ɑn/",
+     "noteJa": "earbuds の語尾と母音で始まる on がつながり、「イヤバヅォン」のように一続きに聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "female",
+   "startSec": 33.414,
+   "endSec": 39.552,
+   "text": "Yes. They're sixty-six dollars, so they're forty-six today. And there's a one-year warranty.",
+   "translationJa": "ええ、66 ドルなので、今日は 46 ドルになります。1 年間の保証も付いています。",
+   "chunks": [
+    {
+     "text": "Yes.",
+     "startSec": 33.414,
+     "endSec": 33.654
+    },
+    {
+     "text": "They're sixty-six dollars,",
+     "startSec": 34.094,
+     "endSec": 34.834
+    },
+    {
+     "text": "so they're forty-six today.",
+     "startSec": 35.794,
+     "endSec": 37.134
+    },
+    {
+     "text": "And there's a one-year warranty.",
+     "startSec": 37.134,
+     "endSec": 38.954
+    }
+   ],
+   "words": [
+    {
+     "text": "Yes.",
+     "startSec": 33.414,
+     "endSec": 33.654
+    },
+    {
+     "text": "They're",
+     "startSec": 34.094,
+     "endSec": 34.394
+    },
+    {
+     "text": "sixty-six",
+     "startSec": 34.394,
+     "endSec": 34.627
+    },
+    {
+     "text": "dollars,",
+     "startSec": 34.627,
+     "endSec": 34.834
+    },
+    {
+     "text": "so",
+     "startSec": 35.794,
+     "endSec": 36.014
+    },
+    {
+     "text": "they're",
+     "startSec": 36.014,
+     "endSec": 36.134
+    },
+    {
+     "text": "forty-six",
+     "startSec": 36.134,
+     "endSec": 36.514
+    },
+    {
+     "text": "today.",
+     "startSec": 36.514,
+     "endSec": 37.134
+    },
+    {
+     "text": "And",
+     "startSec": 37.134,
+     "endSec": 37.754
+    },
+    {
+     "text": "there's",
+     "startSec": 37.754,
+     "endSec": 37.994
+    },
+    {
+     "text": "a",
+     "startSec": 37.994,
+     "endSec": 38.094
+    },
+    {
+     "text": "one-year",
+     "startSec": 38.094,
+     "endSec": 38.534
+    },
+    {
+     "text": "warranty.",
+     "startSec": 38.534,
+     "endSec": 38.954
+    }
+   ],
+   "linking": [
+    {
+     "span": "there's a",
+     "type": "linking",
+     "ipa": "/ðɛɹz‿ə/",
+     "noteJa": "there's の語尾の z と a がつながり、「デアズァ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "male",
+   "startSec": 40.052,
+   "endSec": 45.483,
+   "text": "That's a good deal. Did you say one year? OK, I'll take the cable and the earbuds.",
+   "translationJa": "それはお買い得ですね。保証が 1 年とおっしゃいましたか。では、ケーブルとイヤホンをください。",
+   "chunks": [
+    {
+     "text": "That's a good deal.",
+     "startSec": 40.052,
+     "endSec": 40.892
+    },
+    {
+     "text": "Did you say one year?",
+     "startSec": 41.252,
+     "endSec": 42.132
+    },
+    {
+     "text": "OK, I'll take the cable and the earbuds.",
+     "startSec": 42.612,
+     "endSec": 44.872
+    }
+   ],
+   "words": [
+    {
+     "text": "That's",
+     "startSec": 40.052,
+     "endSec": 40.292
+    },
+    {
+     "text": "a",
+     "startSec": 40.292,
+     "endSec": 40.352
+    },
+    {
+     "text": "good",
+     "startSec": 40.352,
+     "endSec": 40.512
+    },
+    {
+     "text": "deal.",
+     "startSec": 40.512,
+     "endSec": 40.892
+    },
+    {
+     "text": "Did",
+     "startSec": 41.252,
+     "endSec": 41.352
+    },
+    {
+     "text": "you",
+     "startSec": 41.352,
+     "endSec": 41.492
+    },
+    {
+     "text": "say",
+     "startSec": 41.492,
+     "endSec": 41.672
+    },
+    {
+     "text": "one",
+     "startSec": 41.672,
+     "endSec": 41.892
+    },
+    {
+     "text": "year?",
+     "startSec": 41.892,
+     "endSec": 42.132
+    },
+    {
+     "text": "OK,",
+     "startSec": 42.612,
+     "endSec": 42.852
+    },
+    {
+     "text": "I'll",
+     "startSec": 43.312,
+     "endSec": 43.532
+    },
+    {
+     "text": "take",
+     "startSec": 43.532,
+     "endSec": 43.692
+    },
+    {
+     "text": "the",
+     "startSec": 43.692,
+     "endSec": 43.832
+    },
+    {
+     "text": "cable",
+     "startSec": 43.832,
+     "endSec": 44.112
+    },
+    {
+     "text": "and",
+     "startSec": 44.112,
+     "endSec": 44.372
+    },
+    {
+     "text": "the",
+     "startSec": 44.372,
+     "endSec": 44.452
+    },
+    {
+     "text": "earbuds.",
+     "startSec": 44.452,
+     "endSec": 44.872
+    }
+   ],
+   "linking": [
+    {
+     "span": "and the",
+     "type": "weak-form",
+     "ipa": "/ən ðə/",
+     "noteJa": "and は弱く「アンド」でなく「アン」に近い音になり、the も「ザー」でなく「ザ」と聞こえます。"
+    },
+    {
+     "span": "Did you",
+     "type": "palatalization",
+     "ipa": "/dɪdʒə/",
+     "noteJa": "Did の語尾の d と you の y が混ざって「ジ」の音に変わり、「ディジュー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "female",
+   "startSec": 45.983,
+   "endSec": 50.449,
+   "text": "Great. That comes to sixty-eight dollars together. How will you pay?",
+   "translationJa": "ありがとうございます。合計で 68 ドルになります。お支払いはいかになさいますか？",
+   "chunks": [
+    {
+     "text": "Great.",
+     "startSec": 45.983,
+     "endSec": 46.243
+    },
+    {
+     "text": "That comes to sixty-eight dollars together.",
+     "startSec": 46.663,
+     "endSec": 48.683
+    },
+    {
+     "text": "How will you pay?",
+     "startSec": 49.283,
+     "endSec": 50.023
+    }
+   ],
+   "words": [
+    {
+     "text": "Great.",
+     "startSec": 45.983,
+     "endSec": 46.243
+    },
+    {
+     "text": "That",
+     "startSec": 46.663,
+     "endSec": 46.883
+    },
+    {
+     "text": "comes",
+     "startSec": 46.883,
+     "endSec": 47.163
+    },
+    {
+     "text": "to",
+     "startSec": 47.163,
+     "endSec": 47.383
+    },
+    {
+     "text": "sixty-eight",
+     "startSec": 47.383,
+     "endSec": 47.863
+    },
+    {
+     "text": "dollars",
+     "startSec": 47.863,
+     "endSec": 48.303
+    },
+    {
+     "text": "together.",
+     "startSec": 48.303,
+     "endSec": 48.683
+    },
+    {
+     "text": "How",
+     "startSec": 49.283,
+     "endSec": 49.483
+    },
+    {
+     "text": "will",
+     "startSec": 49.483,
+     "endSec": 49.663
+    },
+    {
+     "text": "you",
+     "startSec": 49.663,
+     "endSec": 49.803
+    },
+    {
+     "text": "pay?",
+     "startSec": 49.803,
+     "endSec": 50.023
+    }
+   ],
+   "linking": [
+    {
+     "span": "That comes",
+     "type": "assimilation",
+     "ipa": "/ðæk kʌmz/",
+     "noteJa": "That の語尾の t が次の k に合わせて k の音に変わり、「ザット・カムズ」が「ザックカムズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "male",
+   "startSec": 50.949,
+   "endSec": 53.777,
+   "text": "By card, please. And I don't need a bag.",
+   "translationJa": "カードでお願いします。それと、袋は結構です。",
+   "chunks": [
+    {
+     "text": "By card, please.",
+     "startSec": 50.949,
+     "endSec": 51.829
+    },
+    {
+     "text": "And I don't need a bag.",
+     "startSec": 52.309,
+     "endSec": 53.229
+    }
+   ],
+   "words": [
+    {
+     "text": "By",
+     "startSec": 50.949,
+     "endSec": 51.049
+    },
+    {
+     "text": "card,",
+     "startSec": 51.049,
+     "endSec": 51.389
+    },
+    {
+     "text": "please.",
+     "startSec": 51.609,
+     "endSec": 51.829
+    },
+    {
+     "text": "And",
+     "startSec": 52.309,
+     "endSec": 52.429
+    },
+    {
+     "text": "I",
+     "startSec": 52.429,
+     "endSec": 52.529
+    },
+    {
+     "text": "don't",
+     "startSec": 52.529,
+     "endSec": 52.749
+    },
+    {
+     "text": "need",
+     "startSec": 52.749,
+     "endSec": 52.849
+    },
+    {
+     "text": "a",
+     "startSec": 52.849,
+     "endSec": 52.989
+    },
+    {
+     "text": "bag.",
+     "startSec": 52.989,
+     "endSec": 53.229
+    }
+   ],
+   "linking": [
+    {
+     "span": "need a",
+     "type": "linking",
+     "ipa": "/nid‿ə/",
+     "noteJa": "need の語尾の d と a がつながり、「ニーダ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "female",
+   "startSec": 54.277,
+   "endSec": 60.928,
+   "text": "No problem. The earbuds come in a white box, so you don't need one. Just tap your card here.",
+   "translationJa": "かしこまりました。イヤホンは白い箱に入っていますので、袋はご不用ですね。こちらにカードをタップしてください。",
+   "chunks": [
+    {
+     "text": "No problem.",
+     "startSec": 54.277,
+     "endSec": 54.917
+    },
+    {
+     "text": "The earbuds come in a white box,",
+     "startSec": 55.297,
+     "endSec": 56.917
+    },
+    {
+     "text": "so you don't need one.",
+     "startSec": 57.357,
+     "endSec": 58.437
+    },
+    {
+     "text": "Just tap your card here.",
+     "startSec": 59.077,
+     "endSec": 60.457
+    }
+   ],
+   "words": [
+    {
+     "text": "No",
+     "startSec": 54.277,
+     "endSec": 54.457
+    },
+    {
+     "text": "problem.",
+     "startSec": 54.457,
+     "endSec": 54.917
+    },
+    {
+     "text": "The",
+     "startSec": 55.297,
+     "endSec": 55.437
+    },
+    {
+     "text": "earbuds",
+     "startSec": 55.437,
+     "endSec": 55.897
+    },
+    {
+     "text": "come",
+     "startSec": 55.897,
+     "endSec": 56.157
+    },
+    {
+     "text": "in",
+     "startSec": 56.157,
+     "endSec": 56.317
+    },
+    {
+     "text": "a",
+     "startSec": 56.317,
+     "endSec": 56.397
+    },
+    {
+     "text": "white",
+     "startSec": 56.397,
+     "endSec": 56.557
+    },
+    {
+     "text": "box,",
+     "startSec": 56.557,
+     "endSec": 56.917
+    },
+    {
+     "text": "so",
+     "startSec": 57.357,
+     "endSec": 57.517
+    },
+    {
+     "text": "you",
+     "startSec": 57.517,
+     "endSec": 57.657
+    },
+    {
+     "text": "don't",
+     "startSec": 57.657,
+     "endSec": 57.937
+    },
+    {
+     "text": "need",
+     "startSec": 57.937,
+     "endSec": 58.097
+    },
+    {
+     "text": "one.",
+     "startSec": 58.097,
+     "endSec": 58.437
+    },
+    {
+     "text": "Just",
+     "startSec": 59.077,
+     "endSec": 59.477
+    },
+    {
+     "text": "tap",
+     "startSec": 59.477,
+     "endSec": 59.737
+    },
+    {
+     "text": "your",
+     "startSec": 59.737,
+     "endSec": 59.937
+    },
+    {
+     "text": "card",
+     "startSec": 59.937,
+     "endSec": 60.157
+    },
+    {
+     "text": "here.",
+     "startSec": 60.157,
+     "endSec": 60.457
+    }
+   ],
+   "linking": [
+    {
+     "span": "white box,",
+     "type": "assimilation",
+     "ipa": "/waɪp bɑks/",
+     "noteJa": "white の語尾の t が次の b に合わせて唇を閉じる p の音に変わり、「ホワイト・ボックス」が「ホワイップボックス」のように聞こえます。"
+    },
+    {
+     "span": "come in",
+     "type": "linking",
+     "ipa": "/kʌm‿ɪn/",
+     "noteJa": "come の語尾の m と in がつながり、「カミン」のようにひとつの言葉に聞こえます。"
+    }
+   ]
+  }
+ ]
+}
