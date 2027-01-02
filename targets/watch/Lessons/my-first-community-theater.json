@@ -1,0 +1,1615 @@
+{
+ "id": "my-first-community-theater",
+ "title": "My First Community Theater",
+ "titleJa": "初めて町の劇団の舞台に立った",
+ "type": "monologue",
+ "level": "intermediate",
+ "category": "community-theater",
+ "audio": "audio.m4a",
+ "durationSec": 74.696,
+ "speakerNames": {
+  "narrator": "Narrator"
+ },
+ "configHash": "1b1725b9a69efe25",
+ "engine": "google-cloud-tts",
+ "voices": {
+  "female": "en-US-Neural2-F",
+  "male": "en-US-Neural2-D",
+  "narrator": "en-US-Neural2-A"
+ },
+ "generatedAtUtc": "2027-01-02T05:01:41Z",
+ "sentences": [
+  {
+   "index": 0,
+   "speaker": "narrator",
+   "startSec": 0.0,
+   "endSec": 4.905,
+   "text": "Last spring, my friend Kate asked me to try out for the town theater group.",
+   "translationJa": "昨年春、友人のケイトに誘われて、町の劇団のオーディションを受けることになりました。",
+   "chunks": [
+    {
+     "text": "Last spring,",
+     "startSec": 0.0,
+     "endSec": 0.64
+    },
+    {
+     "text": "my friend Kate asked me",
+     "startSec": 0.98,
+     "endSec": 2.32
+    },
+    {
+     "text": "to try out",
+     "startSec": 2.32,
+     "endSec": 2.9
+    },
+    {
+     "text": "for the town theater group.",
+     "startSec": 2.9,
+     "endSec": 4.06
+    }
+   ],
+   "words": [
+    {
+     "text": "Last",
+     "startSec": 0.0,
+     "endSec": 0.22
+    },
+    {
+     "text": "spring,",
+     "startSec": 0.22,
+     "endSec": 0.64
+    },
+    {
+     "text": "my",
+     "startSec": 0.98,
+     "endSec": 1.12
+    },
+    {
+     "text": "friend",
+     "startSec": 1.12,
+     "endSec": 1.38
+    },
+    {
+     "text": "Kate",
+     "startSec": 1.38,
+     "endSec": 1.7
+    },
+    {
+     "text": "asked",
+     "startSec": 1.7,
+     "endSec": 2.08
+    },
+    {
+     "text": "me",
+     "startSec": 2.08,
+     "endSec": 2.32
+    },
+    {
+     "text": "to",
+     "startSec": 2.32,
+     "endSec": 2.46
+    },
+    {
+     "text": "try",
+     "startSec": 2.46,
+     "endSec": 2.68
+    },
+    {
+     "text": "out",
+     "startSec": 2.68,
+     "endSec": 2.9
+    },
+    {
+     "text": "for",
+     "startSec": 2.9,
+     "endSec": 3.06
+    },
+    {
+     "text": "the",
+     "startSec": 3.06,
+     "endSec": 3.18
+    },
+    {
+     "text": "town",
+     "startSec": 3.18,
+     "endSec": 3.36
+    },
+    {
+     "text": "theater",
+     "startSec": 3.36,
+     "endSec": 3.62
+    },
+    {
+     "text": "group.",
+     "startSec": 3.62,
+     "endSec": 4.06
+    }
+   ],
+   "linking": [
+    {
+     "span": "asked me",
+     "type": "elision",
+     "ipa": "/æsk mi/",
+     "noteJa": "asked の語尾の /t/ が落ちて、「アスクト ミー」ではなく「アスク ミー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "speaker": "narrator",
+   "startSec": 5.405,
+   "endSec": 10.072,
+   "text": "I had never been on stage before, so my hands were shaking a little.",
+   "translationJa": "それまで舞台に立ったことがなかったので、手が少し震えていました。",
+   "chunks": [
+    {
+     "text": "I had never been on stage before,",
+     "startSec": 5.405,
+     "endSec": 7.205
+    },
+    {
+     "text": "so my hands",
+     "startSec": 7.585,
+     "endSec": 8.225
+    },
+    {
+     "text": "were shaking a little.",
+     "startSec": 8.225,
+     "endSec": 9.245
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 5.405,
+     "endSec": 5.485
+    },
+    {
+     "text": "had",
+     "startSec": 5.485,
+     "endSec": 5.665
+    },
+    {
+     "text": "never",
+     "startSec": 5.665,
+     "endSec": 5.965
+    },
+    {
+     "text": "been",
+     "startSec": 5.965,
+     "endSec": 6.245
+    },
+    {
+     "text": "on",
+     "startSec": 6.245,
+     "endSec": 6.385
+    },
+    {
+     "text": "stage",
+     "startSec": 6.385,
+     "endSec": 6.705
+    },
+    {
+     "text": "before,",
+     "startSec": 6.705,
+     "endSec": 7.205
+    },
+    {
+     "text": "so",
+     "startSec": 7.585,
+     "endSec": 7.705
+    },
+    {
+     "text": "my",
+     "startSec": 7.705,
+     "endSec": 7.885
+    },
+    {
+     "text": "hands",
+     "startSec": 7.885,
+     "endSec": 8.225
+    },
+    {
+     "text": "were",
+     "startSec": 8.225,
+     "endSec": 8.465
+    },
+    {
+     "text": "shaking",
+     "startSec": 8.465,
+     "endSec": 8.765
+    },
+    {
+     "text": "a",
+     "startSec": 8.765,
+     "endSec": 9.025
+    },
+    {
+     "text": "little.",
+     "startSec": 9.025,
+     "endSec": 9.245
+    }
+   ],
+   "linking": [
+    {
+     "span": "been on",
+     "type": "linking",
+     "ipa": "/bɪn‿ɑn/",
+     "noteJa": "been の語尾の n 音が on の母音につながって、「ビン・オン」が「ビノン」のように一息で聞こえます。"
+    },
+    {
+     "span": "little.",
+     "type": "flapping",
+     "ipa": "/ˈlɪɾəl/",
+     "noteJa": "tt が舌先ではじく /ɾ/ の音に変わり、「リトル」ではなく「リラル」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "narrator",
+   "startSec": 10.572,
+   "endSec": 14.961,
+   "text": "At the audition, I stood in front of the director and read a short scene.",
+   "translationJa": "オーディションでは、演出家の前に立って、短い場面を台本どおりに読みました。",
+   "chunks": [
+    {
+     "text": "At the audition,",
+     "startSec": 10.572,
+     "endSec": 11.152
+    },
+    {
+     "text": "I stood in front of the director",
+     "startSec": 11.552,
+     "endSec": 12.832
+    },
+    {
+     "text": "and read a short scene.",
+     "startSec": 12.832,
+     "endSec": 14.092
+    }
+   ],
+   "words": [
+    {
+     "text": "At",
+     "startSec": 10.572,
+     "endSec": 10.692
+    },
+    {
+     "text": "the",
+     "startSec": 10.692,
+     "endSec": 10.792
+    },
+    {
+     "text": "audition,",
+     "startSec": 10.792,
+     "endSec": 11.152
+    },
+    {
+     "text": "I",
+     "startSec": 11.552,
+     "endSec": 11.652
+    },
+    {
+     "text": "stood",
+     "startSec": 11.652,
+     "endSec": 11.892
+    },
+    {
+     "text": "in",
+     "startSec": 11.892,
+     "endSec": 12.072
+    },
+    {
+     "text": "front",
+     "startSec": 12.072,
+     "endSec": 12.292
+    },
+    {
+     "text": "of",
+     "startSec": 12.292,
+     "endSec": 12.472
+    },
+    {
+     "text": "the",
+     "startSec": 12.472,
+     "endSec": 12.572
+    },
+    {
+     "text": "director",
+     "startSec": 12.572,
+     "endSec": 12.832
+    },
+    {
+     "text": "and",
+     "startSec": 12.832,
+     "endSec": 13.212
+    },
+    {
+     "text": "read",
+     "startSec": 13.212,
+     "endSec": 13.392
+    },
+    {
+     "text": "a",
+     "startSec": 13.392,
+     "endSec": 13.532
+    },
+    {
+     "text": "short",
+     "startSec": 13.532,
+     "endSec": 13.752
+    },
+    {
+     "text": "scene.",
+     "startSec": 13.752,
+     "endSec": 14.092
+    }
+   ],
+   "linking": [
+    {
+     "span": "At the",
+     "type": "weak-form",
+     "ipa": "/ət ðə/",
+     "noteJa": "at と the は弱く短くなり、「アット ザ」よりも「アッ ザ」に近い音で聞こえます。"
+    },
+    {
+     "span": "in front",
+     "type": "assimilation",
+     "ipa": "/ɪm frʌnt/",
+     "noteJa": "in の語尾の /n/ が唇の音 /f/ の前で /m/ になり、「イン フロント」ではなく「イム フロント」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "narrator",
+   "startSec": 15.461,
+   "endSec": 20.214,
+   "text": "It took about ten minutes, and then the director said, \"Let's try it again.\"",
+   "translationJa": "かかったのは10分ほどで、そのあと演出家が「もう一度やってみましょう」と言いました。",
+   "chunks": [
+    {
+     "text": "It took about ten minutes,",
+     "startSec": 15.461,
+     "endSec": 16.741
+    },
+    {
+     "text": "and then the director said,",
+     "startSec": 17.081,
+     "endSec": 18.181
+    },
+    {
+     "text": "\"Let's try it again.\"",
+     "startSec": 18.461,
+     "endSec": 19.301
+    }
+   ],
+   "words": [
+    {
+     "text": "It",
+     "startSec": 15.461,
+     "endSec": 15.561
+    },
+    {
+     "text": "took",
+     "startSec": 15.561,
+     "endSec": 15.741
+    },
+    {
+     "text": "about",
+     "startSec": 15.741,
+     "endSec": 16.041
+    },
+    {
+     "text": "ten",
+     "startSec": 16.041,
+     "endSec": 16.381
+    },
+    {
+     "text": "minutes,",
+     "startSec": 16.381,
+     "endSec": 16.741
+    },
+    {
+     "text": "and",
+     "startSec": 17.081,
+     "endSec": 17.161
+    },
+    {
+     "text": "then",
+     "startSec": 17.161,
+     "endSec": 17.301
+    },
+    {
+     "text": "the",
+     "startSec": 17.301,
+     "endSec": 17.461
+    },
+    {
+     "text": "director",
+     "startSec": 17.461,
+     "endSec": 17.701
+    },
+    {
+     "text": "said,",
+     "startSec": 17.701,
+     "endSec": 18.181
+    },
+    {
+     "text": "\"Let's",
+     "startSec": 18.461,
+     "endSec": 18.701
+    },
+    {
+     "text": "try",
+     "startSec": 18.701,
+     "endSec": 18.861
+    },
+    {
+     "text": "it",
+     "startSec": 18.861,
+     "endSec": 19.041
+    },
+    {
+     "text": "again.\"",
+     "startSec": 19.041,
+     "endSec": 19.301
+    }
+   ],
+   "linking": [
+    {
+     "span": "ten minutes,",
+     "type": "assimilation",
+     "ipa": "/tɛm ˈmɪnɪts/",
+     "noteJa": "ten の語尾の /n/ が /m/ の前で /m/ になり、「テン ミニッツ」ではなく「テム ミニッツ」のようにつながって聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "narrator",
+   "startSec": 20.714,
+   "endSec": 25.769,
+   "text": "A week later, I got a good part in the show, but it only had four lines.",
+   "translationJa": "1週間後、劇の中で良い役をいただいたのですが、セリフはわずか4行だけでした。",
+   "chunks": [
+    {
+     "text": "A week later,",
+     "startSec": 20.714,
+     "endSec": 21.414
+    },
+    {
+     "text": "I got a good part in the show,",
+     "startSec": 21.634,
+     "endSec": 23.014
+    },
+    {
+     "text": "but it only had four lines.",
+     "startSec": 23.354,
+     "endSec": 24.734
+    }
+   ],
+   "words": [
+    {
+     "text": "A",
+     "startSec": 20.714,
+     "endSec": 20.794
+    },
+    {
+     "text": "week",
+     "startSec": 20.794,
+     "endSec": 20.994
+    },
+    {
+     "text": "later,",
+     "startSec": 20.994,
+     "endSec": 21.414
+    },
+    {
+     "text": "I",
+     "startSec": 21.634,
+     "endSec": 21.734
+    },
+    {
+     "text": "got",
+     "startSec": 21.734,
+     "endSec": 21.894
+    },
+    {
+     "text": "a",
+     "startSec": 21.894,
+     "endSec": 22.014
+    },
+    {
+     "text": "good",
+     "startSec": 22.014,
+     "endSec": 22.194
+    },
+    {
+     "text": "part",
+     "startSec": 22.194,
+     "endSec": 22.434
+    },
+    {
+     "text": "in",
+     "startSec": 22.434,
+     "endSec": 22.634
+    },
+    {
+     "text": "the",
+     "startSec": 22.634,
+     "endSec": 22.734
+    },
+    {
+     "text": "show,",
+     "startSec": 22.734,
+     "endSec": 23.014
+    },
+    {
+     "text": "but",
+     "startSec": 23.354,
+     "endSec": 23.494
+    },
+    {
+     "text": "it",
+     "startSec": 23.494,
+     "endSec": 23.594
+    },
+    {
+     "text": "only",
+     "startSec": 23.594,
+     "endSec": 23.734
+    },
+    {
+     "text": "had",
+     "startSec": 23.734,
+     "endSec": 24.094
+    },
+    {
+     "text": "four",
+     "startSec": 24.094,
+     "endSec": 24.374
+    },
+    {
+     "text": "lines.",
+     "startSec": 24.374,
+     "endSec": 24.734
+    }
+   ],
+   "linking": [
+    {
+     "span": "good part",
+     "type": "assimilation",
+     "ipa": "/ɡʊb pɑrt/",
+     "noteJa": "good の語尾の /d/ が唇の /p/ の前で /b/ に変わり、「グッド パート」ではなく「グブ パート」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "narrator",
+   "startSec": 26.269,
+   "endSec": 30.908,
+   "text": "We practiced twice a week, so I had been studying my lines every evening.",
+   "translationJa": "練習は週に2回あったので、毎晩セリフを暗記していました。",
+   "chunks": [
+    {
+     "text": "We practiced twice a week,",
+     "startSec": 26.269,
+     "endSec": 27.629
+    },
+    {
+     "text": "so I had been studying my lines",
+     "startSec": 27.869,
+     "endSec": 29.309
+    },
+    {
+     "text": "every evening.",
+     "startSec": 29.309,
+     "endSec": 30.049
+    }
+   ],
+   "words": [
+    {
+     "text": "We",
+     "startSec": 26.269,
+     "endSec": 26.369
+    },
+    {
+     "text": "practiced",
+     "startSec": 26.369,
+     "endSec": 26.669
+    },
+    {
+     "text": "twice",
+     "startSec": 26.669,
+     "endSec": 27.089
+    },
+    {
+     "text": "a",
+     "startSec": 27.089,
+     "endSec": 27.349
+    },
+    {
+     "text": "week,",
+     "startSec": 27.349,
+     "endSec": 27.629
+    },
+    {
+     "text": "so",
+     "startSec": 27.869,
+     "endSec": 27.969
+    },
+    {
+     "text": "I",
+     "startSec": 27.969,
+     "endSec": 28.109
+    },
+    {
+     "text": "had",
+     "startSec": 28.109,
+     "endSec": 28.269
+    },
+    {
+     "text": "been",
+     "startSec": 28.269,
+     "endSec": 28.449
+    },
+    {
+     "text": "studying",
+     "startSec": 28.449,
+     "endSec": 28.789
+    },
+    {
+     "text": "my",
+     "startSec": 28.789,
+     "endSec": 29.029
+    },
+    {
+     "text": "lines",
+     "startSec": 29.029,
+     "endSec": 29.309
+    },
+    {
+     "text": "every",
+     "startSec": 29.309,
+     "endSec": 29.669
+    },
+    {
+     "text": "evening.",
+     "startSec": 29.669,
+     "endSec": 30.049
+    }
+   ],
+   "linking": [
+    {
+     "span": "twice a",
+     "type": "linking",
+     "ipa": "/twaɪs‿ə/",
+     "noteJa": "twice の語尾の子音と a がそのままつながり、「トゥワイス・ア」がひと続きの音に聞こえます。"
+    },
+    {
+     "span": "had been",
+     "type": "assimilation",
+     "ipa": "/hæb bɪn/",
+     "noteJa": "had の語尾の /d/ が /b/ に引き寄せられて /b/ になり、「ハッド ビン」ではなく「ハブ ビン」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "narrator",
+   "startSec": 31.408,
+   "endSec": 36.705,
+   "text": "The day before the show, I put my script down, and my mind went totally blank.",
+   "translationJa": "本番の前日、台本を閉じたら頭が真っ白になってしまいました。",
+   "chunks": [
+    {
+     "text": "The day before the show,",
+     "startSec": 31.408,
+     "endSec": 32.548
+    },
+    {
+     "text": "I put my script down,",
+     "startSec": 32.548,
+     "endSec": 33.908
+    },
+    {
+     "text": "and my mind went totally blank.",
+     "startSec": 34.228,
+     "endSec": 35.748
+    }
+   ],
+   "words": [
+    {
+     "text": "The",
+     "startSec": 31.408,
+     "endSec": 31.488
+    },
+    {
+     "text": "day",
+     "startSec": 31.488,
+     "endSec": 31.668
+    },
+    {
+     "text": "before",
+     "startSec": 31.668,
+     "endSec": 32.008
+    },
+    {
+     "text": "the",
+     "startSec": 32.008,
+     "endSec": 32.208
+    },
+    {
+     "text": "show,",
+     "startSec": 32.208,
+     "endSec": 32.548
+    },
+    {
+     "text": "I",
+     "startSec": 32.548,
+     "endSec": 32.908
+    },
+    {
+     "text": "put",
+     "startSec": 32.908,
+     "endSec": 33.108
+    },
+    {
+     "text": "my",
+     "startSec": 33.108,
+     "endSec": 33.268
+    },
+    {
+     "text": "script",
+     "startSec": 33.268,
+     "endSec": 33.568
+    },
+    {
+     "text": "down,",
+     "startSec": 33.568,
+     "endSec": 33.908
+    },
+    {
+     "text": "and",
+     "startSec": 34.228,
+     "endSec": 34.328
+    },
+    {
+     "text": "my",
+     "startSec": 34.328,
+     "endSec": 34.448
+    },
+    {
+     "text": "mind",
+     "startSec": 34.448,
+     "endSec": 34.828
+    },
+    {
+     "text": "went",
+     "startSec": 34.828,
+     "endSec": 35.048
+    },
+    {
+     "text": "totally",
+     "startSec": 35.048,
+     "endSec": 35.388
+    },
+    {
+     "text": "blank.",
+     "startSec": 35.388,
+     "endSec": 35.748
+    }
+   ],
+   "linking": [
+    {
+     "span": "put my",
+     "type": "assimilation",
+     "ipa": "/pʊp maɪ/",
+     "noteJa": "put の語尾の /t/ が唇の /m/ に合わせて /p/ に変わり、「プット マイ」ではなく「プップ マイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "narrator",
+   "startSec": 37.205,
+   "endSec": 41.636,
+   "text": "I called my friend and said, \"I might be the worst actor in this town.\"",
+   "translationJa": "友人に電話して、「私はこの町でいちばん下手な役者かもしれない」と言いました。",
+   "chunks": [
+    {
+     "text": "I called my friend and said,",
+     "startSec": 37.205,
+     "endSec": 38.585
+    },
+    {
+     "text": "\"I might be the worst actor",
+     "startSec": 38.845,
+     "endSec": 40.005
+    },
+    {
+     "text": "in this town.\"",
+     "startSec": 40.005,
+     "endSec": 40.765
+    }
+   ],
+   "words": [
+    {
+     "text": "I",
+     "startSec": 37.205,
+     "endSec": 37.285
+    },
+    {
+     "text": "called",
+     "startSec": 37.285,
+     "endSec": 37.545
+    },
+    {
+     "text": "my",
+     "startSec": 37.545,
+     "endSec": 37.745
+    },
+    {
+     "text": "friend",
+     "startSec": 37.745,
+     "endSec": 38.065
+    },
+    {
+     "text": "and",
+     "startSec": 38.065,
+     "endSec": 38.285
+    },
+    {
+     "text": "said,",
+     "startSec": 38.285,
+     "endSec": 38.585
+    },
+    {
+     "text": "\"I",
+     "startSec": 38.845,
+     "endSec": 38.965
+    },
+    {
+     "text": "might",
+     "startSec": 38.965,
+     "endSec": 39.125
+    },
+    {
+     "text": "be",
+     "startSec": 39.125,
+     "endSec": 39.325
+    },
+    {
+     "text": "the",
+     "startSec": 39.325,
+     "endSec": 39.465
+    },
+    {
+     "text": "worst",
+     "startSec": 39.465,
+     "endSec": 39.725
+    },
+    {
+     "text": "actor",
+     "startSec": 39.725,
+     "endSec": 40.005
+    },
+    {
+     "text": "in",
+     "startSec": 40.005,
+     "endSec": 40.325
+    },
+    {
+     "text": "this",
+     "startSec": 40.325,
+     "endSec": 40.445
+    },
+    {
+     "text": "town.\"",
+     "startSec": 40.445,
+     "endSec": 40.765
+    }
+   ],
+   "linking": [
+    {
+     "span": "might be",
+     "type": "assimilation",
+     "ipa": "/maɪp bi/",
+     "noteJa": "might の語尾の /t/ が唇の /b/ の前で /p/ に変わり、「マイト ビー」ではなく「マイプ ビー」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "narrator",
+   "startSec": 42.136,
+   "endSec": 46.385,
+   "text": "She laughed and told me, \"Take your little cards, just in case.\"",
+   "translationJa": "彼女は笑って、「小さなカードを持って行きなさいよ、念のため」と言ってくれました。",
+   "chunks": [
+    {
+     "text": "She laughed and told me,",
+     "startSec": 42.136,
+     "endSec": 43.276
+    },
+    {
+     "text": "\"Take your little cards,",
+     "startSec": 43.536,
+     "endSec": 44.416
+    },
+    {
+     "text": "just in case.\"",
+     "startSec": 44.756,
+     "endSec": 45.396
+    }
+   ],
+   "words": [
+    {
+     "text": "She",
+     "startSec": 42.136,
+     "endSec": 42.276
+    },
+    {
+     "text": "laughed",
+     "startSec": 42.276,
+     "endSec": 42.576
+    },
+    {
+     "text": "and",
+     "startSec": 42.576,
+     "endSec": 42.816
+    },
+    {
+     "text": "told",
+     "startSec": 42.816,
+     "endSec": 43.016
+    },
+    {
+     "text": "me,",
+     "startSec": 43.016,
+     "endSec": 43.276
+    },
+    {
+     "text": "\"Take",
+     "startSec": 43.536,
+     "endSec": 43.656
+    },
+    {
+     "text": "your",
+     "startSec": 43.656,
+     "endSec": 43.836
+    },
+    {
+     "text": "little",
+     "startSec": 43.836,
+     "endSec": 44.016
+    },
+    {
+     "text": "cards,",
+     "startSec": 44.016,
+     "endSec": 44.416
+    },
+    {
+     "text": "just",
+     "startSec": 44.756,
+     "endSec": 44.896
+    },
+    {
+     "text": "in",
+     "startSec": 44.896,
+     "endSec": 45.116
+    },
+    {
+     "text": "case.\"",
+     "startSec": 45.116,
+     "endSec": 45.396
+    }
+   ],
+   "linking": [
+    {
+     "span": "in case.\"",
+     "type": "assimilation",
+     "ipa": "/ɪŋ keɪs/",
+     "noteJa": "in の語尾の /n/ が後ろの /k/ に合わせて /ŋ/ になり、「イン ケイス」ではなく「イング ケイス」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "narrator",
+   "startSec": 46.885,
+   "endSec": 51.659,
+   "text": "That night I could hardly sleep, but the next evening, I put on my costume.",
+   "translationJa": "その夜はほとんど眠れませんでしたが、翌日の夕方、衣装を身につけました。",
+   "chunks": [
+    {
+     "text": "That night I could hardly sleep,",
+     "startSec": 46.885,
+     "endSec": 48.325
+    },
+    {
+     "text": "but the next evening,",
+     "startSec": 48.325,
+     "endSec": 49.445
+    },
+    {
+     "text": "I put on my costume.",
+     "startSec": 49.445,
+     "endSec": 50.645
+    }
+   ],
+   "words": [
+    {
+     "text": "That",
+     "startSec": 46.885,
+     "endSec": 47.065
+    },
+    {
+     "text": "night",
+     "startSec": 47.065,
+     "endSec": 47.285
+    },
+    {
+     "text": "I",
+     "startSec": 47.285,
+     "endSec": 47.505
+    },
+    {
+     "text": "could",
+     "startSec": 47.505,
+     "endSec": 47.645
+    },
+    {
+     "text": "hardly",
+     "startSec": 47.645,
+     "endSec": 47.865
+    },
+    {
+     "text": "sleep,",
+     "startSec": 47.865,
+     "endSec": 48.325
+    },
+    {
+     "text": "but",
+     "startSec": 48.325,
+     "endSec": 48.745
+    },
+    {
+     "text": "the",
+     "startSec": 48.745,
+     "endSec": 48.865
+    },
+    {
+     "text": "next",
+     "startSec": 48.865,
+     "endSec": 49.065
+    },
+    {
+     "text": "evening,",
+     "startSec": 49.065,
+     "endSec": 49.445
+    },
+    {
+     "text": "I",
+     "startSec": 49.445,
+     "endSec": 49.845
+    },
+    {
+     "text": "put",
+     "startSec": 49.845,
+     "endSec": 50.025
+    },
+    {
+     "text": "on",
+     "startSec": 50.025,
+     "endSec": 50.185
+    },
+    {
+     "text": "my",
+     "startSec": 50.185,
+     "endSec": 50.325
+    },
+    {
+     "text": "costume.",
+     "startSec": 50.325,
+     "endSec": 50.645
+    }
+   ],
+   "linking": [
+    {
+     "span": "night I",
+     "type": "linking",
+     "ipa": "/naɪt‿aɪ/",
+     "noteJa": "night の語尾の t 音が I の母音につながって、「ナイト・アイ」が「ナイタイ」のようにつながって聞こえます。"
+    },
+    {
+     "span": "put on",
+     "type": "linking",
+     "ipa": "/pʊt‿ɑn/",
+     "noteJa": "put の語尾の t 音が on の母音につながって、「プット・オン」が「プットン」のようにつながって聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "narrator",
+   "startSec": 52.159,
+   "endSec": 58.983,
+   "text": "When I stepped into the light, my first line came out clearly. And the audience laughed at all the right moments.",
+   "translationJa": "舞台の照明の中へ歩いて行くと、最初のセリフがすらっと出ました。そして観客はいいタイミングで笑ってくれました。",
+   "chunks": [
+    {
+     "text": "When I stepped into the light,",
+     "startSec": 52.159,
+     "endSec": 53.399
+    },
+    {
+     "text": "my first line came out clearly.",
+     "startSec": 53.699,
+     "endSec": 55.219
+    },
+    {
+     "text": "And the audience laughed at all the right moments.",
+     "startSec": 56.239,
+     "endSec": 58.359
+    }
+   ],
+   "words": [
+    {
+     "text": "When",
+     "startSec": 52.159,
+     "endSec": 52.279
+    },
+    {
+     "text": "I",
+     "startSec": 52.279,
+     "endSec": 52.419
+    },
+    {
+     "text": "stepped",
+     "startSec": 52.419,
+     "endSec": 52.679
+    },
+    {
+     "text": "into",
+     "startSec": 52.679,
+     "endSec": 52.979
+    },
+    {
+     "text": "the",
+     "startSec": 52.979,
+     "endSec": 53.119
+    },
+    {
+     "text": "light,",
+     "startSec": 53.119,
+     "endSec": 53.399
+    },
+    {
+     "text": "my",
+     "startSec": 53.699,
+     "endSec": 53.819
+    },
+    {
+     "text": "first",
+     "startSec": 53.819,
+     "endSec": 54.119
+    },
+    {
+     "text": "line",
+     "startSec": 54.119,
+     "endSec": 54.419
+    },
+    {
+     "text": "came",
+     "startSec": 54.419,
+     "endSec": 54.719
+    },
+    {
+     "text": "out",
+     "startSec": 54.719,
+     "endSec": 54.919
+    },
+    {
+     "text": "clearly.",
+     "startSec": 54.919,
+     "endSec": 55.219
+    },
+    {
+     "text": "And",
+     "startSec": 56.239,
+     "endSec": 56.319
+    },
+    {
+     "text": "the",
+     "startSec": 56.319,
+     "endSec": 56.459
+    },
+    {
+     "text": "audience",
+     "startSec": 56.459,
+     "endSec": 56.739
+    },
+    {
+     "text": "laughed",
+     "startSec": 56.739,
+     "endSec": 57.159
+    },
+    {
+     "text": "at",
+     "startSec": 57.159,
+     "endSec": 57.459
+    },
+    {
+     "text": "all",
+     "startSec": 57.459,
+     "endSec": 57.659
+    },
+    {
+     "text": "the",
+     "startSec": 57.659,
+     "endSec": 57.799
+    },
+    {
+     "text": "right",
+     "startSec": 57.799,
+     "endSec": 57.979
+    },
+    {
+     "text": "moments.",
+     "startSec": 57.979,
+     "endSec": 58.359
+    }
+   ],
+   "linking": [
+    {
+     "span": "line came",
+     "type": "assimilation",
+     "ipa": "/laɪŋ keɪm/",
+     "noteJa": "line の語尾の /n/ が後ろの /k/ に合わせて /ŋ/ になり、「ライン ケイム」ではなく「ライング ケイム」のように聞こえます。"
+    },
+    {
+     "span": "And the",
+     "type": "weak-form",
+     "ipa": "/ən ðə/",
+     "noteJa": "and は弱く「アンド」でなく「アン」に近い音になり、the も「ザー」でなく「ザ」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "narrator",
+   "startSec": 59.483,
+   "endSec": 64.081,
+   "text": "After the show, the whole cast went out for noodles and told stories.",
+   "translationJa": "終演のあとは、キャスト全員で麺を食べに出かけて、いろいろな話で盛り上がりました。",
+   "chunks": [
+    {
+     "text": "After the show,",
+     "startSec": 59.483,
+     "endSec": 60.203
+    },
+    {
+     "text": "the whole cast went out for noodles",
+     "startSec": 60.203,
+     "endSec": 62.083
+    },
+    {
+     "text": "and told stories.",
+     "startSec": 62.083,
+     "endSec": 63.083
+    }
+   ],
+   "words": [
+    {
+     "text": "After",
+     "startSec": 59.483,
+     "endSec": 59.743
+    },
+    {
+     "text": "the",
+     "startSec": 59.743,
+     "endSec": 59.883
+    },
+    {
+     "text": "show,",
+     "startSec": 59.883,
+     "endSec": 60.203
+    },
+    {
+     "text": "the",
+     "startSec": 60.203,
+     "endSec": 60.543
+    },
+    {
+     "text": "whole",
+     "startSec": 60.543,
+     "endSec": 60.723
+    },
+    {
+     "text": "cast",
+     "startSec": 60.723,
+     "endSec": 61.123
+    },
+    {
+     "text": "went",
+     "startSec": 61.123,
+     "endSec": 61.463
+    },
+    {
+     "text": "out",
+     "startSec": 61.463,
+     "endSec": 61.663
+    },
+    {
+     "text": "for",
+     "startSec": 61.663,
+     "endSec": 61.823
+    },
+    {
+     "text": "noodles",
+     "startSec": 61.823,
+     "endSec": 62.083
+    },
+    {
+     "text": "and",
+     "startSec": 62.083,
+     "endSec": 62.443
+    },
+    {
+     "text": "told",
+     "startSec": 62.443,
+     "endSec": 62.623
+    },
+    {
+     "text": "stories.",
+     "startSec": 62.623,
+     "endSec": 63.083
+    }
+   ],
+   "linking": [
+    {
+     "span": "went out",
+     "type": "linking",
+     "ipa": "/wɛn‿taʊt/",
+     "noteJa": "went の語尾の子音が out の母音に直接つながり、「ウェンナウト」のようにひと続きに聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "speaker": "narrator",
+   "startSec": 64.581,
+   "endSec": 69.642,
+   "text": "At the party, our director raised a glass and said, \"That was one good show.\"",
+   "translationJa": "打ち上げのパーティーで、演出家がグラスを掲げて「いい舞台だったね」と言いました。",
+   "chunks": [
+    {
+     "text": "At the party,",
+     "startSec": 64.581,
+     "endSec": 65.121
+    },
+    {
+     "text": "our director raised a glass and said,",
+     "startSec": 65.401,
+     "endSec": 67.341
+    },
+    {
+     "text": "\"That was one good show.\"",
+     "startSec": 67.621,
+     "endSec": 68.781
+    }
+   ],
+   "words": [
+    {
+     "text": "At",
+     "startSec": 64.581,
+     "endSec": 64.661
+    },
+    {
+     "text": "the",
+     "startSec": 64.661,
+     "endSec": 64.781
+    },
+    {
+     "text": "party,",
+     "startSec": 64.781,
+     "endSec": 65.121
+    },
+    {
+     "text": "our",
+     "startSec": 65.401,
+     "endSec": 65.501
+    },
+    {
+     "text": "director",
+     "startSec": 65.501,
+     "endSec": 65.901
+    },
+    {
+     "text": "raised",
+     "startSec": 65.901,
+     "endSec": 66.261
+    },
+    {
+     "text": "a",
+     "startSec": 66.261,
+     "endSec": 66.461
+    },
+    {
+     "text": "glass",
+     "startSec": 66.461,
+     "endSec": 66.761
+    },
+    {
+     "text": "and",
+     "startSec": 66.761,
+     "endSec": 67.061
+    },
+    {
+     "text": "said,",
+     "startSec": 67.061,
+     "endSec": 67.341
+    },
+    {
+     "text": "\"That",
+     "startSec": 67.621,
+     "endSec": 67.761
+    },
+    {
+     "text": "was",
+     "startSec": 67.761,
+     "endSec": 67.921
+    },
+    {
+     "text": "one",
+     "startSec": 67.921,
+     "endSec": 68.181
+    },
+    {
+     "text": "good",
+     "startSec": 68.181,
+     "endSec": 68.441
+    },
+    {
+     "text": "show.\"",
+     "startSec": 68.441,
+     "endSec": 68.781
+    }
+   ],
+   "linking": [
+    {
+     "span": "raised a",
+     "type": "linking",
+     "ipa": "/reɪzd‿ə/",
+     "noteJa": "raised の語尾の子音が a にそのままつながり、「レイズダ」のようにひと続きに聞こえます。"
+    },
+    {
+     "span": "one good",
+     "type": "assimilation",
+     "ipa": "/wʌŋ ɡʊd/",
+     "noteJa": "one の語尾の /n/ が /ɡ/ の前で /ŋ/ になり、「ワン グッド」ではなく「ワング グッド」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "speaker": "narrator",
+   "startSec": 70.142,
+   "endSec": 74.696,
+   "text": "One more thing: next year, I want to try out for a bigger role.",
+   "translationJa": "もうひとつ付け加えると、来年はもっと大きな役に挑戦してみたいと思っています。",
+   "chunks": [
+    {
+     "text": "One more thing:",
+     "startSec": 70.142,
+     "endSec": 70.882
+    },
+    {
+     "text": "next year,",
+     "startSec": 70.882,
+     "endSec": 71.882
+    },
+    {
+     "text": "I want to try out",
+     "startSec": 72.162,
+     "endSec": 72.982
+    },
+    {
+     "text": "for a bigger role.",
+     "startSec": 72.982,
+     "endSec": 73.822
+    }
+   ],
+   "words": [
+    {
+     "text": "One",
+     "startSec": 70.142,
+     "endSec": 70.322
+    },
+    {
+     "text": "more",
+     "startSec": 70.322,
+     "endSec": 70.522
+    },
+    {
+     "text": "thing:",
+     "startSec": 70.522,
+     "endSec": 70.882
+    },
+    {
+     "text": "next",
+     "startSec": 70.882,
+     "endSec": 71.462
+    },
+    {
+     "text": "year,",
+     "startSec": 71.462,
+     "endSec": 71.882
+    },
+    {
+     "text": "I",
+     "startSec": 72.162,
+     "endSec": 72.262
+    },
+    {
+     "text": "want",
+     "startSec": 72.262,
+     "endSec": 72.422
+    },
+    {
+     "text": "to",
+     "startSec": 72.422,
+     "endSec": 72.542
+    },
+    {
+     "text": "try",
+     "startSec": 72.542,
+     "endSec": 72.742
+    },
+    {
+     "text": "out",
+     "startSec": 72.742,
+     "endSec": 72.982
+    },
+    {
+     "text": "for",
+     "startSec": 72.982,
+     "endSec": 73.162
+    },
+    {
+     "text": "a",
+     "startSec": 73.162,
+     "endSec": 73.262
+    },
+    {
+     "text": "bigger",
+     "startSec": 73.262,
+     "endSec": 73.462
+    },
+    {
+     "text": "role.",
+     "startSec": 73.462,
+     "endSec": 73.822
+    }
+   ],
+   "linking": [
+    {
+     "span": "One more",
+     "type": "assimilation",
+     "ipa": "/wʌm mɔr/",
+     "noteJa": "One の語尾の /n/ が /m/ の前で /m/ になり、「ワン モア」ではなく「ワム モア」のように聞こえます。"
+    },
+    {
+     "span": "want to",
+     "type": "reduction",
+     "ipa": "/wɑnə/",
+     "noteJa": "want to が縮まって「ワナ(wanna)」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}

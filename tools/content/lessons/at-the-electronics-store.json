@@ -1,0 +1,262 @@
+{
+ "id": "at-the-electronics-store",
+ "category": "electronics-store",
+ "title": "At the Electronics Store",
+ "titleJa": "電器店で充電ケーブルとイヤホンを選ぶ",
+ "type": "conversation",
+ "level": "beginner",
+ "speakerNames": {
+  "female": "Clerk",
+  "male": "Customer"
+ },
+ "lines": [
+  {
+   "index": 1,
+   "speaker": "female",
+   "text": "Hi there! Can I help you find something today?",
+   "chunks": [
+    "Hi there!",
+    "Can I help you",
+    "find something today?"
+   ],
+   "translationJa": "こんにちは！今日は何かお探しですか？",
+   "linking": [
+    {
+     "span": "Can I",
+     "type": "linking",
+     "ipa": "/kən‿aɪ/",
+     "noteJa": "can は弱く「キャン」でなく「カン」に近い音になり、I の母音にそのままつながって「カナイ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "speaker": "male",
+   "text": "My charging cable broke this morning. I need one in black for my Android phone.",
+   "chunks": [
+    "My charging cable broke this morning.",
+    "I need one in black",
+    "for my Android phone."
+   ],
+   "translationJa": "充電ケーブルが今朝壊れてしまって。黒色のものを Android のスマホ用に探しています。",
+   "linking": [
+    {
+     "span": "in black",
+     "type": "assimilation",
+     "ipa": "/ɪm blæk/",
+     "noteJa": "in の語尾の n が、次の b に合わせて唇を閉じた m の音に変わり、「イム・ブラック」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "speaker": "female",
+   "text": "Sure. This one is one meter, and it costs fifteen dollars.",
+   "chunks": [
+    "Sure.",
+    "This one is one meter,",
+    "and it costs fifteen dollars."
+   ],
+   "translationJa": "こちらは 1 メートルのもので、15 ドルになります。",
+   "linking": [
+    {
+     "span": "one meter,",
+     "type": "assimilation",
+     "ipa": "/wʌm ˈmitər/",
+     "noteJa": "one の語尾の n が次の m に合わせて m に変わり、「ワン・ミーター」が「ワムミーター」のように聞こえます。"
+    },
+    {
+     "span": "it costs",
+     "type": "assimilation",
+     "ipa": "/ɪk kɔsts/",
+     "noteJa": "it の語尾の t が次の k に合わせて k の音に変わり、「イット・コスツ」ではなく「イク・コスツ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "speaker": "male",
+   "text": "One meter is a little short. The two-meter one would be better, just in case.",
+   "chunks": [
+    "One meter is a little short.",
+    "The two-meter one would be better,",
+    "just in case."
+   ],
+   "translationJa": "1 メートルではちょっと短いんです。念のため、2 メートルのほうがいいんですが。",
+   "linking": [
+    {
+     "span": "would be",
+     "type": "assimilation",
+     "ipa": "/wʊb bi/",
+     "noteJa": "would の語尾の d が次の b に合わせて b の音に変わり、「ウッ・ビー」のように聞こえます。"
+    },
+    {
+     "span": "in case.",
+     "type": "assimilation",
+     "ipa": "/ɪŋ keɪs/",
+     "noteJa": "in の語尾の n が次の k に合わせて「ン」が鼻にかかる音に変わり、「イング・ケイス」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "speaker": "female",
+   "text": "OK. The black two-meter one is twenty-two dollars. It's in the back, so I can bring it out.",
+   "chunks": [
+    "OK.",
+    "The black two-meter one is twenty-two dollars.",
+    "It's in the back,",
+    "so I can bring it out."
+   ],
+   "translationJa": "かしこまりました。黒の 2 メートルは 22 ドルです。奥にありますので、お持ちしますね。",
+   "linking": [
+    {
+     "span": "can bring",
+     "type": "assimilation",
+     "ipa": "/kəm brɪŋ/",
+     "noteJa": "can の語尾の n が次の b に合わせて m に変わり、「キャン・ブリング」が「カムブリング」のように聞こえます。"
+    },
+    {
+     "span": "it out.",
+     "type": "flapping",
+     "ipa": "/ɪɾ‿aʊt/",
+     "noteJa": "it の語尾の t が母音に挟まれてはねる音になり、「イッ・アウト」が「イラウト」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "speaker": "male",
+   "text": "Thanks. Oh, are those wireless earbuds on sale? That model looks nice, and the sign says twenty dollars off.",
+   "chunks": [
+    "Thanks.",
+    "Oh, are those wireless earbuds on sale?",
+    "That model looks nice,",
+    "and the sign says twenty dollars off."
+   ],
+   "translationJa": "ありがとう。あのワイヤレスイヤホンはセール中ですか？あのモデルいいですね、20 ドル引きって書いてあります。",
+   "linking": [
+    {
+     "span": "earbuds on",
+     "type": "linking",
+     "ipa": "/ˈɪrbʌdz‿ɑn/",
+     "noteJa": "earbuds の語尾の z 音が on の母音につながって、「イヤーバッズ・オン」が「イヤバッズォン」のように一続きで聞こえます。"
+    },
+    {
+     "span": "That model",
+     "type": "assimilation",
+     "ipa": "/ðæp ˈmɑdəl/",
+     "noteJa": "That の語尾の t が次の m に合わせて唇を閉じる p の音に変わり、「ザット・モデル」が「ザップモデル」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "speaker": "female",
+   "text": "Yes. They're sixty-six dollars, so they're forty-six today. And there's a one-year warranty.",
+   "chunks": [
+    "Yes.",
+    "They're sixty-six dollars,",
+    "so they're forty-six today.",
+    "And there's a one-year warranty."
+   ],
+   "translationJa": "ええ、66 ドルなので、今日は 46 ドルになります。1 年間の保証も付いています。",
+   "linking": [
+    {
+     "span": "there's a",
+     "type": "linking",
+     "ipa": "/ðɛrz‿ə/",
+     "noteJa": "there's の語尾の z と a がつながり、「デアズァ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "speaker": "male",
+   "text": "That's a good deal. Did you say one year? OK, I'll take the cable and the earbuds.",
+   "chunks": [
+    "That's a good deal.",
+    "Did you say one year?",
+    "OK, I'll take the cable and the earbuds."
+   ],
+   "translationJa": "それはお買い得ですね。保証が 1 年とおっしゃいましたか。では、ケーブルとイヤホンをください。",
+   "linking": [
+    {
+     "span": "Did you",
+     "type": "palatalization",
+     "ipa": "/dɪdʒə/",
+     "noteJa": "Did の語尾の d と you の y が混ざって「ジ」の音に変わり、「ディジュー」のように聞こえます。"
+    },
+    {
+     "span": "and the",
+     "type": "weak-form",
+     "ipa": "/ən ðə/",
+     "noteJa": "and は弱く「アンド」でなく「アン」に近い音になり、the も「ザー」でなく「ザ」と聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "speaker": "female",
+   "text": "Great. That comes to sixty-eight dollars together. How will you pay?",
+   "chunks": [
+    "Great.",
+    "That comes to sixty-eight dollars together.",
+    "How will you pay?"
+   ],
+   "translationJa": "ありがとうございます。合計で 68 ドルになります。お支払いはいかになさいますか？",
+   "linking": [
+    {
+     "span": "That comes",
+     "type": "assimilation",
+     "ipa": "/ðæk kʌmz/",
+     "noteJa": "That の語尾の t が次の k に合わせて k の音に変わり、「ザット・カムズ」が「ザックカムズ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "speaker": "male",
+   "text": "By card, please. And I don't need a bag.",
+   "chunks": [
+    "By card, please.",
+    "And I don't need a bag."
+   ],
+   "translationJa": "カードでお願いします。それと、袋は結構です。",
+   "linking": [
+    {
+     "span": "need a",
+     "type": "linking",
+     "ipa": "/nid‿ə/",
+     "noteJa": "need の語尾の d と a がつながり、「ニーダ」のように聞こえます。"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "speaker": "female",
+   "text": "No problem. The earbuds come in a white box, so you don't need one. Just tap your card here.",
+   "chunks": [
+    "No problem.",
+    "The earbuds come in a white box,",
+    "so you don't need one.",
+    "Just tap your card here."
+   ],
+   "translationJa": "かしこまりました。イヤホンは白い箱に入っていますので、袋はご不用ですね。こちらにカードをタップしてください。",
+   "linking": [
+    {
+     "span": "come in",
+     "type": "linking",
+     "ipa": "/kʌm‿ɪn/",
+     "noteJa": "come の語尾の m と in がつながり、「カミン」のようにひとつの言葉に聞こえます。"
+    },
+    {
+     "span": "white box,",
+     "type": "assimilation",
+     "ipa": "/waɪp bɑks/",
+     "noteJa": "white の語尾の t が次の b に合わせて唇を閉じる p の音に変わり、「ホワイト・ボックス」が「ホワイップボックス」のように聞こえます。"
+    }
+   ]
+  }
+ ]
+}
