@@ -42,8 +42,8 @@ New in versions 1.6-1.55: a post-lesson mini listening quiz (1.6; missed phrases
 
 New in version 1.56: four additional pre-generated AI lessons (total 137) expand practice for reduction (words shrinking together, such as want to) and intrusion (glide sounds between vowels) on iPhone and Apple Watch. The Japanese description and promotional text were updated to match (137 lessons, 2,490 annotations). No changes to permissions, billing, or analytics.
 
-New in version 1.58: four additional pre-generated AI lessons (total 145) expand practice for palatalization (t or d blending with a following y sound, as in "Would you") and assimilation (a sound changing to match the next sound, as in "ten minutes"). The Japanese description and promotional text were updated to match (145 lessons, 2,637 annotations). No changes to permissions, billing, or analytics.
-
 New in version 1.57: four additional pre-generated AI lessons (total 141) expand practice for palatalization (t, d, s, or z blending with a following y sound, such as "Could you" sounding like "ku-joo") and reduction (words shrinking together, such as "out of") on iPhone and Apple Watch. The Japanese description and promotional text were updated to match (141 lessons, 2,547 annotations). No changes to permissions, billing, or analytics.
+
+New in version 1.58: four additional pre-generated AI lessons (total 145) expand practice for palatalization (t or d blending with a following y sound, as in "Would you") and assimilation (a sound changing to match the next sound, as in "ten minutes"). The Japanese description and promotional text were updated to match (145 lessons, 2,636 annotations). No changes to permissions, billing, or analytics.
 
 ---
