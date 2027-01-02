@@ -20,7 +20,7 @@
     "everything you need",
     "today?"
    ],
-   "translationJa": "こんにちは!今日は必要なものは全部見つかりましたか?",
+   "translationJa": "こんにちは！今日は必要なものは全部見つかりましたか？",
    "linking": [
     {
      "span": "Did you",
@@ -39,21 +39,20 @@
   {
    "index": 2,
    "speaker": "male",
-   "text": "Pretty much. I want a notebook in A5 size, and some pens for the new term.",
+   "text": "Pretty much. I want a notebook, and some pens for the new term.",
    "chunks": [
     "Pretty much.",
-    "I want a notebook",
-    "in A5 size,",
+    "I want a notebook,",
     "and some pens",
     "for the new term."
    ],
-   "translationJa": "だいたい。新学期に向けて、A5サイズのノートを1冊と、ペンをいくつか欲しいんです。",
+   "translationJa": "だいたい。新学期に向けて、ノートを1冊と、ペンをいくつか欲しいんです。",
    "linking": [
     {
-     "span": "notebook in",
-     "type": "linking",
-     "ipa": "/ˈnoʊtbʊk‿ɪn/",
-     "noteJa": "notebook の語尾の k 音が in の母音につながって、「ノートブッキン」のように聞こえます。"
+     "span": "want a",
+     "type": "reduction",
+     "ipa": "/wɑnə/",
+     "noteJa": "want a が 1 語のように縮まり、「ウォント・ア」でなく「ウォナ」と聞こえます。"
     },
     {
      "span": "and some",
@@ -73,7 +72,7 @@
     "What size",
     "do you want?"
    ],
-   "translationJa": "はい、ノートはA5とB5のサイズがあります。どんなサイズがいいですか?",
+   "translationJa": "はい、ノートはA5とB5のサイズがあります。どんなサイズがいいですか？",
    "linking": [
     {
      "span": "in A5",
@@ -99,19 +98,19 @@
     "that one",
     "in blue?"
    ],
-   "translationJa": "A5でお願いします。あのノート、青いのも見せてもらえますか?",
+   "translationJa": "A5でお願いします。あの青いノートを見せてもらえますか？",
    "linking": [
-    {
-     "span": "Could you",
-     "type": "palatalization",
-     "ipa": "/kʊdʒə/",
-     "noteJa": "could の語尾の d 音と you の y 音が混ざり、「クッジュ」のように聞こえます。"
-    },
     {
      "span": "for me,",
      "type": "weak-form",
      "ipa": "/fər mi/",
      "noteJa": "for は弱くなって「フォー」でなく「ファー」のように短く聞こえ、me にそのままつながります。"
+    },
+    {
+     "span": "Could you",
+     "type": "palatalization",
+     "ipa": "/kʊdʒə/",
+     "noteJa": "could の語尾の d 音と you の y 音が混ざって、「クッジュ」のように聞こえます。"
     }
    ]
   },
@@ -131,7 +130,7 @@
      "span": "Here's your",
      "type": "palatalization",
      "ipa": "/hɪrʒʊr/",
-     "noteJa": "Here's の s 音が your の y 音と混ざって、「ヒアージュア」のように濁って聞こえます。"
+     "noteJa": "Here's の z 音が your の y 音と混ざって、「ヒアージュア」のように濁って聞こえます。"
     },
     {
      "span": "this year.",
@@ -144,26 +143,24 @@
   {
    "index": 6,
    "speaker": "male",
-   "text": "They look nice. And I'd like the set of three pens over there.",
+   "text": "Those pens look nice. I'd like the set of three pens over there, please.",
    "chunks": [
-    "They look nice.",
-    "And I'd like",
-    "the set of three pens",
-    "over there."
+    "Those pens look nice.",
+    "I'd like the set of three pens over there, please."
    ],
-   "translationJa": "いいですね。それから、あちらにある3本セットのペンもください。",
+   "translationJa": "いいですね。あちらにある3本セットのペンをください。",
    "linking": [
-    {
-     "span": "set of",
-     "type": "flapping",
-     "ipa": "/sɛɾ əv/",
-     "noteJa": "set の語尾の t 音が母音に挟まれて、「セラヴ」のように弾いた音に変わります。"
-    },
     {
      "span": "the set",
      "type": "weak-form",
      "ipa": "/ðə sɛt/",
      "noteJa": "the は子音の前で弱く「ザー」でなく「ザ」と聞こえます。"
+    },
+    {
+     "span": "set of",
+     "type": "flapping",
+     "ipa": "/sɛɾ əv/",
+     "noteJa": "set の語尾の t 音が母音に挟まれて、「セラヴ」のように弾いた音に変わります。"
     }
    ]
   },
@@ -177,7 +174,7 @@
     "our erasable pens?",
     "You can erase your mistakes."
    ],
-   "translationJa": "いい選択ですね。消せるボールペンはいかがですか?間違えても消せるんですよ。",
+   "translationJa": "いい選択ですね。消せるボールペンはいかがですか？間違えても消せるんですよ。",
    "linking": [
     {
      "span": "Would you",
@@ -189,7 +186,7 @@
      "span": "erase your",
      "type": "palatalization",
      "ipa": "/əˈreɪʒʊr/",
-     "noteJa": "erase の語尾の s 音が your の y 音と混ざって、「イレイージュア」のように濁って聞こえます。"
+     "noteJa": "erase の語尾の z 音が your の y 音と混ざって、「イレイジュア」のように濁って聞こえます。"
     }
    ]
   },
@@ -203,7 +200,7 @@
     "Will it all fit",
     "in my bag?"
    ],
-   "translationJa": "おお、便利ですね。それも1本ください。全部かばんに入りますか?",
+   "translationJa": "おお、便利ですね。それも1本ください。全部かばんに入りますか？",
    "linking": [
     {
      "span": "one of",
@@ -229,13 +226,13 @@
     "Is your bag",
     "big enough for all that?"
    ],
-   "translationJa": "ノートは薄いですし、ペンも小さいですよ。かばんはそれ全部が入る大きさですか?",
+   "translationJa": "ノートは薄いですし、ペンも小さいですよ。かばんはそれ全部が入る大きさですか？",
    "linking": [
     {
      "span": "Is your",
      "type": "palatalization",
      "ipa": "/ɪʒʊr/",
-     "noteJa": "Is の s 音が your の y 音と混ざって、「イジュア」のように濁って聞こえます。"
+     "noteJa": "Is の z 音が your の y 音と混ざって、「イジュア」のように濁って聞こえます。"
     },
     {
      "span": "for all",
@@ -254,13 +251,13 @@
     "Then could I",
     "pay by card, please?"
    ],
-   "translationJa": "ええ、十分入ります。それでは、カードで支払ってもいいですか?",
+   "translationJa": "ええ、十分入ります。それでは、カードで支払ってもいいですか？",
    "linking": [
     {
      "span": "Then could",
      "type": "assimilation",
-     "ipa": "/ðəŋ kʊd/",
-     "noteJa": "Then の語尾の n 音が次の k 音に引っ張られて、鼻音が変わって「セン(グ)クッド」のように聞こえます。"
+     "ipa": "/ðɛŋ kʊd/",
+     "noteJa": "Then の語尾の n 音が次の k 音に引っ張られて鼻音が変わり、「ゼンクッド」のように聞こえます。"
     },
     {
      "span": "could I",
@@ -279,19 +276,19 @@
     "Let me get your pens.",
     "Here's your receipt."
    ],
-   "translationJa": "もちろんです。ペンをお包みしますね。こちらがレシートです。",
+   "translationJa": "もちろんです。ペンをお取りしますね。こちらがレシートです。",
    "linking": [
-    {
-     "span": "get your",
-     "type": "palatalization",
-     "ipa": "/ɡɛtʃʊr/",
-     "noteJa": "get の語尾の t 音と your の y 音が混ざって、「ゲッチュア」のように聞こえます。"
-    },
     {
      "span": "Let me",
      "type": "reduction",
      "ipa": "/ˈlɛmi/",
      "noteJa": "Let me の t が落ちて、2 語が「レミ」という 1 語のように縮まって聞こえます。"
+    },
+    {
+     "span": "get your",
+     "type": "palatalization",
+     "ipa": "/ɡɛtʃʊr/",
+     "noteJa": "get の語尾の t 音と your の y 音が混ざって、「ゲッチュア」のように聞こえます。"
     }
    ]
   },
@@ -305,19 +302,19 @@
     "next month",
     "for new pens."
    ],
-   "translationJa": "ありがとう!来月、また新しいペンを買いに来ます。",
+   "translationJa": "ありがとう！来月、また新しいペンを買いに来ます。",
    "linking": [
-    {
-     "span": "come back",
-     "type": "linking",
-     "ipa": "/kʌm‿bæk/",
-     "noteJa": "come の m 音と back がつながって、「カンバック」のように滑らかに聞こえます。"
-    },
     {
      "span": "next month",
      "type": "elision",
      "ipa": "/nɛks mʌnθ/",
      "noteJa": "next の語尾の t 音が month の m 音の前でほとんど聞こえません。"
+    },
+    {
+     "span": "for new",
+     "type": "weak-form",
+     "ipa": "/fər nu/",
+     "noteJa": "for は弱くなって「フォー」でなく「ファー」のように短く聞こえます。"
     }
    ]
   }

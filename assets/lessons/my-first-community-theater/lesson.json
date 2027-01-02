@@ -6,7 +6,7 @@
  "level": "intermediate",
  "category": "community-theater",
  "audio": "audio.m4a",
- "durationSec": 74.504,
+ "durationSec": 74.696,
  "speakerNames": {
   "narrator": "Narrator"
  },
@@ -17,7 +17,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2027-01-02T04:32:42Z",
+ "generatedAtUtc": "2027-01-02T04:49:27Z",
  "sentences": [
   {
    "index": 0,
@@ -232,10 +232,10 @@
    ],
    "linking": [
     {
-     "span": "on stage",
-     "type": "assimilation",
-     "ipa": "/ɑm steɪdʒ/",
-     "noteJa": "on の語尾の /n/ が後ろの音に合わせて /m/ になり、「オン ステージ」ではなく「オム ステージ」のように聞こえます。"
+     "span": "been on",
+     "type": "linking",
+     "ipa": "/bɪn‿ɑn/",
+     "noteJa": "been の語尾の n 音が on の母音につながって、「ビン・オン」が「ビノン」のように一息で聞こえます。"
     },
     {
      "span": "little.",
@@ -251,7 +251,7 @@
    "startSec": 10.572,
    "endSec": 14.961,
    "text": "At the audition, I stood in front of the director and read a short scene.",
-   "translationJa": "オーディションでは、監督の前に立って、短い場面を台本どおりに読みました。",
+   "translationJa": "オーディションでは、演出家の前に立って、短い場面を台本どおりに読みました。",
    "chunks": [
     {
      "text": "At the audition,",
@@ -348,16 +348,16 @@
    ],
    "linking": [
     {
-     "span": "in front",
-     "type": "assimilation",
-     "ipa": "/ɪm frʌnt/",
-     "noteJa": "in の語尾の /n/ が唇の音 /f/ の前で /m/ になり、「イン フロント」ではなく「イム フロント」のように聞こえます。"
-    },
-    {
      "span": "At the",
      "type": "weak-form",
      "ipa": "/ət ðə/",
      "noteJa": "at と the は弱く短くなり、「アット ザ」よりも「アッ ザ」に近い音で聞こえます。"
+    },
+    {
+     "span": "in front",
+     "type": "assimilation",
+     "ipa": "/ɪm frʌnt/",
+     "noteJa": "in の語尾の /n/ が唇の音 /f/ の前で /m/ になり、「イン フロント」ではなく「イム フロント」のように聞こえます。"
     }
    ]
   },
@@ -367,7 +367,7 @@
    "startSec": 15.461,
    "endSec": 20.214,
    "text": "It took about ten minutes, and then the director said, \"Let's try it again.\"",
-   "translationJa": "かかったのは10分ほどで、そのあと監督が「もう一度やってみましょう」と言いました。",
+   "translationJa": "かかったのは10分ほどで、そのあと演出家が「もう一度やってみましょう」と言いました。",
    "chunks": [
     {
      "text": "It took about ten minutes,",
@@ -1126,16 +1126,16 @@
    ],
    "linking": [
     {
-     "span": "That night",
-     "type": "assimilation",
-     "ipa": "/ðæk naɪt/",
-     "noteJa": "That の語尾の /t/ が後ろの音に合わせて /k/ に変わり、「ザット ナイト」ではなく「ザック ナイト」のように聞こえます。"
+     "span": "night I",
+     "type": "linking",
+     "ipa": "/naɪt‿aɪ/",
+     "noteJa": "night の語尾の t 音が I の母音につながって、「ナイト・アイ」が「ナイタイ」のようにつながって聞こえます。"
     },
     {
      "span": "put on",
      "type": "linking",
      "ipa": "/pʊt‿ɑn/",
-     "noteJa": "put の語尾の /t/ が次の母音に滑らかに乗り、「プットゥ・オン」のようにひと続きに聞こえます。"
+     "noteJa": "put の語尾の t 音が on の母音につながって、「プット・オン」が「プットン」のようにつながって聞こえます。"
     }
    ]
   },
@@ -1143,9 +1143,9 @@
    "index": 10,
    "speaker": "narrator",
    "startSec": 52.159,
-   "endSec": 58.791,
-   "text": "When I stepped into the light, my first line came out clearly, and the audience laughed at all the right moments.",
-   "translationJa": "舞台の照明の中へ歩いて行くと、最初のセリフがすらっと出て、観客はいいタイミングで笑ってくれました。",
+   "endSec": 58.983,
+   "text": "When I stepped into the light, my first line came out clearly. And the audience laughed at all the right moments.",
+   "translationJa": "舞台の照明の中へ歩いて行くと、最初のセリフがすらっと出ました。そして観客はいいタイミングで笑ってくれました。",
    "chunks": [
     {
      "text": "When I stepped into the light,",
@@ -1153,14 +1153,14 @@
      "endSec": 53.399
     },
     {
-     "text": "my first line came out clearly,",
-     "startSec": 53.679,
+     "text": "my first line came out clearly.",
+     "startSec": 53.699,
      "endSec": 55.219
     },
     {
-     "text": "and the audience laughed at all the right moments.",
-     "startSec": 55.699,
-     "endSec": 57.819
+     "text": "And the audience laughed at all the right moments.",
+     "startSec": 56.239,
+     "endSec": 58.359
     }
    ],
    "words": [
@@ -1182,26 +1182,26 @@
     {
      "text": "into",
      "startSec": 52.679,
-     "endSec": 52.999
+     "endSec": 52.979
     },
     {
      "text": "the",
-     "startSec": 52.999,
-     "endSec": 53.139
+     "startSec": 52.979,
+     "endSec": 53.119
     },
     {
      "text": "light,",
-     "startSec": 53.139,
+     "startSec": 53.119,
      "endSec": 53.399
     },
     {
      "text": "my",
-     "startSec": 53.679,
-     "endSec": 53.799
+     "startSec": 53.699,
+     "endSec": 53.819
     },
     {
      "text": "first",
-     "startSec": 53.799,
+     "startSec": 53.819,
      "endSec": 54.119
     },
     {
@@ -1212,62 +1212,62 @@
     {
      "text": "came",
      "startSec": 54.419,
-     "endSec": 54.699
+     "endSec": 54.719
     },
     {
      "text": "out",
-     "startSec": 54.699,
-     "endSec": 54.899
+     "startSec": 54.719,
+     "endSec": 54.919
     },
     {
-     "text": "clearly,",
-     "startSec": 54.899,
+     "text": "clearly.",
+     "startSec": 54.919,
      "endSec": 55.219
     },
     {
-     "text": "and",
-     "startSec": 55.699,
-     "endSec": 55.839
+     "text": "And",
+     "startSec": 56.239,
+     "endSec": 56.319
     },
     {
      "text": "the",
-     "startSec": 55.839,
-     "endSec": 55.959
+     "startSec": 56.319,
+     "endSec": 56.459
     },
     {
      "text": "audience",
-     "startSec": 55.959,
-     "endSec": 56.199
+     "startSec": 56.459,
+     "endSec": 56.739
     },
     {
      "text": "laughed",
-     "startSec": 56.199,
-     "endSec": 56.639
+     "startSec": 56.739,
+     "endSec": 57.159
     },
     {
      "text": "at",
-     "startSec": 56.639,
-     "endSec": 56.939
+     "startSec": 57.159,
+     "endSec": 57.459
     },
     {
      "text": "all",
-     "startSec": 56.939,
-     "endSec": 57.119
+     "startSec": 57.459,
+     "endSec": 57.659
     },
     {
      "text": "the",
-     "startSec": 57.119,
-     "endSec": 57.259
+     "startSec": 57.659,
+     "endSec": 57.799
     },
     {
      "text": "right",
-     "startSec": 57.259,
-     "endSec": 57.419
+     "startSec": 57.799,
+     "endSec": 57.979
     },
     {
      "text": "moments.",
-     "startSec": 57.419,
-     "endSec": 57.819
+     "startSec": 57.979,
+     "endSec": 58.359
     }
    ],
    "linking": [
@@ -1278,13 +1278,7 @@
      "noteJa": "line の語尾の /n/ が後ろの /k/ に合わせて /ŋ/ になり、「ライン ケイム」ではなく「ライング ケイム」のように聞こえます。"
     },
     {
-     "span": "at all",
-     "type": "weak-form",
-     "ipa": "/ət ɔl/",
-     "noteJa": "at は弱く「アット」でなく「アット」より短い「ァット」に近い音で、all にそのままつながります。"
-    },
-    {
-     "span": "and the",
+     "span": "And the",
      "type": "weak-form",
      "ipa": "/ən ðə/",
      "noteJa": "and は弱く「アンド」でなく「アン」に近い音になり、the も「ザー」でなく「ザ」と聞こえます。"
@@ -1294,92 +1288,92 @@
   {
    "index": 11,
    "speaker": "narrator",
-   "startSec": 59.291,
-   "endSec": 63.889,
+   "startSec": 59.483,
+   "endSec": 64.081,
    "text": "After the show, the whole cast went out for noodles and told stories.",
    "translationJa": "終演のあとは、キャスト全員で麺を食べに出かけて、いろいろな話で盛り上がりました。",
    "chunks": [
     {
      "text": "After the show,",
-     "startSec": 59.291,
-     "endSec": 60.011
+     "startSec": 59.483,
+     "endSec": 60.203
     },
     {
      "text": "the whole cast went out for noodles",
-     "startSec": 60.011,
-     "endSec": 61.891
+     "startSec": 60.203,
+     "endSec": 62.083
     },
     {
      "text": "and told stories.",
-     "startSec": 61.891,
-     "endSec": 62.891
+     "startSec": 62.083,
+     "endSec": 63.083
     }
    ],
    "words": [
     {
      "text": "After",
-     "startSec": 59.291,
-     "endSec": 59.551
+     "startSec": 59.483,
+     "endSec": 59.743
     },
     {
      "text": "the",
-     "startSec": 59.551,
-     "endSec": 59.691
+     "startSec": 59.743,
+     "endSec": 59.883
     },
     {
      "text": "show,",
-     "startSec": 59.691,
-     "endSec": 60.011
+     "startSec": 59.883,
+     "endSec": 60.203
     },
     {
      "text": "the",
-     "startSec": 60.011,
-     "endSec": 60.351
+     "startSec": 60.203,
+     "endSec": 60.543
     },
     {
      "text": "whole",
-     "startSec": 60.351,
-     "endSec": 60.531
+     "startSec": 60.543,
+     "endSec": 60.723
     },
     {
      "text": "cast",
-     "startSec": 60.531,
-     "endSec": 60.931
+     "startSec": 60.723,
+     "endSec": 61.123
     },
     {
      "text": "went",
-     "startSec": 60.931,
-     "endSec": 61.271
+     "startSec": 61.123,
+     "endSec": 61.463
     },
     {
      "text": "out",
-     "startSec": 61.271,
-     "endSec": 61.471
+     "startSec": 61.463,
+     "endSec": 61.663
     },
     {
      "text": "for",
-     "startSec": 61.471,
-     "endSec": 61.631
+     "startSec": 61.663,
+     "endSec": 61.823
     },
     {
      "text": "noodles",
-     "startSec": 61.631,
-     "endSec": 61.891
+     "startSec": 61.823,
+     "endSec": 62.083
     },
     {
      "text": "and",
-     "startSec": 61.891,
-     "endSec": 62.251
+     "startSec": 62.083,
+     "endSec": 62.443
     },
     {
      "text": "told",
-     "startSec": 62.251,
-     "endSec": 62.431
+     "startSec": 62.443,
+     "endSec": 62.623
     },
     {
      "text": "stories.",
-     "startSec": 62.431,
-     "endSec": 62.891
+     "startSec": 62.623,
+     "endSec": 63.083
     }
    ],
    "linking": [
@@ -1394,218 +1388,218 @@
   {
    "index": 12,
    "speaker": "narrator",
-   "startSec": 64.389,
-   "endSec": 69.45,
+   "startSec": 64.581,
+   "endSec": 69.642,
    "text": "At the party, our director raised a glass and said, \"That was one good show.\"",
-   "translationJa": "打ち上げのパーティーで、監督がグラスを掲げて「いい舞台だったね」と言いました。",
+   "translationJa": "打ち上げのパーティーで、演出家がグラスを掲げて「いい舞台だったね」と言いました。",
    "chunks": [
     {
      "text": "At the party,",
-     "startSec": 64.389,
-     "endSec": 64.929
+     "startSec": 64.581,
+     "endSec": 65.121
     },
     {
      "text": "our director raised a glass and said,",
-     "startSec": 65.209,
-     "endSec": 67.149
+     "startSec": 65.401,
+     "endSec": 67.341
     },
     {
      "text": "\"That was one good show.\"",
-     "startSec": 67.429,
-     "endSec": 68.589
+     "startSec": 67.621,
+     "endSec": 68.781
     }
    ],
    "words": [
     {
      "text": "At",
-     "startSec": 64.389,
-     "endSec": 64.469
+     "startSec": 64.581,
+     "endSec": 64.661
     },
     {
      "text": "the",
-     "startSec": 64.469,
-     "endSec": 64.589
+     "startSec": 64.661,
+     "endSec": 64.781
     },
     {
      "text": "party,",
-     "startSec": 64.589,
-     "endSec": 64.929
+     "startSec": 64.781,
+     "endSec": 65.121
     },
     {
      "text": "our",
-     "startSec": 65.209,
-     "endSec": 65.309
+     "startSec": 65.401,
+     "endSec": 65.501
     },
     {
      "text": "director",
-     "startSec": 65.309,
-     "endSec": 65.709
+     "startSec": 65.501,
+     "endSec": 65.901
     },
     {
      "text": "raised",
-     "startSec": 65.709,
-     "endSec": 66.069
+     "startSec": 65.901,
+     "endSec": 66.261
     },
     {
      "text": "a",
-     "startSec": 66.069,
-     "endSec": 66.269
+     "startSec": 66.261,
+     "endSec": 66.461
     },
     {
      "text": "glass",
-     "startSec": 66.269,
-     "endSec": 66.569
+     "startSec": 66.461,
+     "endSec": 66.761
     },
     {
      "text": "and",
-     "startSec": 66.569,
-     "endSec": 66.869
+     "startSec": 66.761,
+     "endSec": 67.061
     },
     {
      "text": "said,",
-     "startSec": 66.869,
-     "endSec": 67.149
+     "startSec": 67.061,
+     "endSec": 67.341
     },
     {
      "text": "\"That",
-     "startSec": 67.429,
-     "endSec": 67.569
+     "startSec": 67.621,
+     "endSec": 67.761
     },
     {
      "text": "was",
-     "startSec": 67.569,
-     "endSec": 67.729
+     "startSec": 67.761,
+     "endSec": 67.921
     },
     {
      "text": "one",
-     "startSec": 67.729,
-     "endSec": 67.989
+     "startSec": 67.921,
+     "endSec": 68.181
     },
     {
      "text": "good",
-     "startSec": 67.989,
-     "endSec": 68.249
+     "startSec": 68.181,
+     "endSec": 68.441
     },
     {
      "text": "show.\"",
-     "startSec": 68.249,
-     "endSec": 68.589
+     "startSec": 68.441,
+     "endSec": 68.781
     }
    ],
    "linking": [
-    {
-     "span": "one good",
-     "type": "assimilation",
-     "ipa": "/wʌŋ ɡʊd/",
-     "noteJa": "one の語尾の /n/ が /ɡ/ の前で /ŋ/ になり、「ワン グッド」ではなく「ワング グッド」のように聞こえます。"
-    },
     {
      "span": "raised a",
      "type": "linking",
      "ipa": "/reɪzd‿ə/",
      "noteJa": "raised の語尾の子音が a にそのままつながり、「レイズダ」のようにひと続きに聞こえます。"
+    },
+    {
+     "span": "one good",
+     "type": "assimilation",
+     "ipa": "/wʌŋ ɡʊd/",
+     "noteJa": "one の語尾の /n/ が /ɡ/ の前で /ŋ/ になり、「ワン グッド」ではなく「ワング グッド」のように聞こえます。"
     }
    ]
   },
   {
    "index": 13,
    "speaker": "narrator",
-   "startSec": 69.95,
-   "endSec": 74.504,
+   "startSec": 70.142,
+   "endSec": 74.696,
    "text": "One more thing: next year, I want to try out for a bigger role.",
    "translationJa": "もうひとつ付け加えると、来年はもっと大きな役に挑戦してみたいと思っています。",
    "chunks": [
     {
      "text": "One more thing:",
-     "startSec": 69.95,
-     "endSec": 70.69
+     "startSec": 70.142,
+     "endSec": 70.882
     },
     {
      "text": "next year,",
-     "startSec": 70.69,
-     "endSec": 71.69
+     "startSec": 70.882,
+     "endSec": 71.882
     },
     {
      "text": "I want to try out",
-     "startSec": 71.97,
-     "endSec": 72.79
+     "startSec": 72.162,
+     "endSec": 72.982
     },
     {
      "text": "for a bigger role.",
-     "startSec": 72.79,
-     "endSec": 73.63
+     "startSec": 72.982,
+     "endSec": 73.822
     }
    ],
    "words": [
     {
      "text": "One",
-     "startSec": 69.95,
-     "endSec": 70.13
+     "startSec": 70.142,
+     "endSec": 70.322
     },
     {
      "text": "more",
-     "startSec": 70.13,
-     "endSec": 70.33
+     "startSec": 70.322,
+     "endSec": 70.522
     },
     {
      "text": "thing:",
-     "startSec": 70.33,
-     "endSec": 70.69
+     "startSec": 70.522,
+     "endSec": 70.882
     },
     {
      "text": "next",
-     "startSec": 70.69,
-     "endSec": 71.27
+     "startSec": 70.882,
+     "endSec": 71.462
     },
     {
      "text": "year,",
-     "startSec": 71.27,
-     "endSec": 71.69
+     "startSec": 71.462,
+     "endSec": 71.882
     },
     {
      "text": "I",
-     "startSec": 71.97,
-     "endSec": 72.07
+     "startSec": 72.162,
+     "endSec": 72.262
     },
     {
      "text": "want",
-     "startSec": 72.07,
-     "endSec": 72.23
+     "startSec": 72.262,
+     "endSec": 72.422
     },
     {
      "text": "to",
-     "startSec": 72.23,
-     "endSec": 72.35
+     "startSec": 72.422,
+     "endSec": 72.542
     },
     {
      "text": "try",
-     "startSec": 72.35,
-     "endSec": 72.55
+     "startSec": 72.542,
+     "endSec": 72.742
     },
     {
      "text": "out",
-     "startSec": 72.55,
-     "endSec": 72.79
+     "startSec": 72.742,
+     "endSec": 72.982
     },
     {
      "text": "for",
-     "startSec": 72.79,
-     "endSec": 72.97
+     "startSec": 72.982,
+     "endSec": 73.162
     },
     {
      "text": "a",
-     "startSec": 72.97,
-     "endSec": 73.07
+     "startSec": 73.162,
+     "endSec": 73.262
     },
     {
      "text": "bigger",
-     "startSec": 73.07,
-     "endSec": 73.27
+     "startSec": 73.262,
+     "endSec": 73.462
     },
     {
      "text": "role.",
-     "startSec": 73.27,
-     "endSec": 73.63
+     "startSec": 73.462,
+     "endSec": 73.822
     }
    ],
    "linking": [

@@ -18,7 +18,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2027-01-02T04:30:09Z",
+ "generatedAtUtc": "2027-01-02T04:49:18Z",
  "sentences": [
   {
    "index": 0,
@@ -96,7 +96,7 @@
      "span": "Can I",
      "type": "linking",
      "ipa": "/kən‿aɪ/",
-     "noteJa": "can の語尾の n と母音で始まる I がつながり、「キャンナイ」のようにひとつの言葉に聞こえます。"
+     "noteJa": "can は弱く「キャン」でなく「カン」に近い音になり、I の母音にそのままつながって「カナイ」のように聞こえます。"
     }
    ]
   },
@@ -302,7 +302,7 @@
      "span": "it costs",
      "type": "assimilation",
      "ipa": "/ɪk kɔsts/",
-     "noteJa": "it の語尾の t が次の k に合わせて k の音に変わり、「イッ・コスツ」のように聞こえます。"
+     "noteJa": "it の語尾の t が次の k に合わせて k の音に変わり、「イット・コスツ」ではなく「イク・コスツ」のように聞こえます。"
     }
    ]
   },
@@ -312,7 +312,7 @@
    "startSec": 13.642,
    "endSec": 18.47,
    "text": "One meter is a little short. The two-meter one would be better, just in case.",
-   "translationJa": "1 メートルではちょっと短いんです。念のため、2 メートルのほうがいいでしょうね。",
+   "translationJa": "1 メートルではちょっと短いんです。念のため、2 メートルのほうがいいんですが。",
    "chunks": [
     {
      "text": "One meter is a little short.",
@@ -547,7 +547,7 @@
     {
      "span": "can bring",
      "type": "assimilation",
-     "ipa": "/kəm bɹɪŋ/",
+     "ipa": "/kəm brɪŋ/",
      "noteJa": "can の語尾の n が次の b に合わせて m に変わり、「キャン・ブリング」が「カムブリング」のように聞こえます。"
     },
     {
@@ -686,16 +686,16 @@
    ],
    "linking": [
     {
+     "span": "earbuds on",
+     "type": "linking",
+     "ipa": "/ˈɪrbʌdz‿ɑn/",
+     "noteJa": "earbuds の語尾の z 音が on の母音につながって、「イヤーバッズ・オン」が「イヤバッズォン」のように一続きで聞こえます。"
+    },
+    {
      "span": "That model",
      "type": "assimilation",
      "ipa": "/ðæp ˈmɑdəl/",
      "noteJa": "That の語尾の t が次の m に合わせて唇を閉じる p の音に変わり、「ザット・モデル」が「ザップモデル」のように聞こえます。"
-    },
-    {
-     "span": "earbuds on",
-     "type": "linking",
-     "ipa": "/ˈɪɹbʌdz‿ɑn/",
-     "noteJa": "earbuds の語尾と母音で始まる on がつながり、「イヤバヅォン」のように一続きに聞こえます。"
     }
    ]
   },
@@ -799,7 +799,7 @@
     {
      "span": "there's a",
      "type": "linking",
-     "ipa": "/ðɛɹz‿ə/",
+     "ipa": "/ðɛrz‿ə/",
      "noteJa": "there's の語尾の z と a がつながり、「デアズァ」のように聞こえます。"
     }
    ]
@@ -917,16 +917,16 @@
    ],
    "linking": [
     {
-     "span": "and the",
-     "type": "weak-form",
-     "ipa": "/ən ðə/",
-     "noteJa": "and は弱く「アンド」でなく「アン」に近い音になり、the も「ザー」でなく「ザ」と聞こえます。"
-    },
-    {
      "span": "Did you",
      "type": "palatalization",
      "ipa": "/dɪdʒə/",
      "noteJa": "Did の語尾の d と you の y が混ざって「ジ」の音に変わり、「ディジュー」のように聞こえます。"
+    },
+    {
+     "span": "and the",
+     "type": "weak-form",
+     "ipa": "/ən ðə/",
+     "noteJa": "and は弱く「アンド」でなく「アン」に近い音になり、the も「ザー」でなく「ザ」と聞こえます。"
     }
    ]
   },
@@ -1223,16 +1223,16 @@
    ],
    "linking": [
     {
-     "span": "white box,",
-     "type": "assimilation",
-     "ipa": "/waɪp bɑks/",
-     "noteJa": "white の語尾の t が次の b に合わせて唇を閉じる p の音に変わり、「ホワイト・ボックス」が「ホワイップボックス」のように聞こえます。"
-    },
-    {
      "span": "come in",
      "type": "linking",
      "ipa": "/kʌm‿ɪn/",
      "noteJa": "come の語尾の m と in がつながり、「カミン」のようにひとつの言葉に聞こえます。"
+    },
+    {
+     "span": "white box,",
+     "type": "assimilation",
+     "ipa": "/waɪp bɑks/",
+     "noteJa": "white の語尾の t が次の b に合わせて唇を閉じる p の音に変わり、「ホワイト・ボックス」が「ホワイップボックス」のように聞こえます。"
     }
    ]
   }

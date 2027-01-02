@@ -6,7 +6,7 @@
  "level": "beginner",
  "category": "stationery-shop",
  "audio": "audio.m4a",
- "durationSec": 56.272,
+ "durationSec": 56.104,
  "speakerNames": {
   "female": "Clerk",
   "male": "Student"
@@ -18,7 +18,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2027-01-02T04:29:57Z",
+ "generatedAtUtc": "2027-01-02T04:49:04Z",
  "sentences": [
   {
    "index": 0,
@@ -26,7 +26,7 @@
    "startSec": 0.0,
    "endSec": 2.914,
    "text": "Hi there! Did you find everything you need today?",
-   "translationJa": "こんにちは!今日は必要なものは全部見つかりましたか?",
+   "translationJa": "こんにちは！今日は必要なものは全部見つかりましたか？",
    "chunks": [
     {
      "text": "Hi there!",
@@ -115,46 +115,41 @@
    "index": 1,
    "speaker": "male",
    "startSec": 3.414,
-   "endSec": 8.475,
-   "text": "Pretty much. I want a notebook in A5 size, and some pens for the new term.",
-   "translationJa": "だいたい。新学期に向けて、A5サイズのノートを1冊と、ペンをいくつか欲しいんです。",
+   "endSec": 7.486,
+   "text": "Pretty much. I want a notebook, and some pens for the new term.",
+   "translationJa": "だいたい。新学期に向けて、ノートを1冊と、ペンをいくつか欲しいんです。",
    "chunks": [
     {
      "text": "Pretty much.",
      "startSec": 3.414,
-     "endSec": 3.874
+     "endSec": 3.894
     },
     {
-     "text": "I want a notebook",
+     "text": "I want a notebook,",
      "startSec": 4.274,
-     "endSec": 4.974
-    },
-    {
-     "text": "in A5 size,",
-     "startSec": 4.974,
-     "endSec": 5.914
+     "endSec": 5.034
     },
     {
      "text": "and some pens",
-     "startSec": 6.334,
-     "endSec": 6.854
+     "startSec": 5.034,
+     "endSec": 5.874
     },
     {
      "text": "for the new term.",
-     "startSec": 6.854,
-     "endSec": 7.634
+     "startSec": 5.874,
+     "endSec": 6.634
     }
    ],
    "words": [
     {
      "text": "Pretty",
      "startSec": 3.414,
-     "endSec": 3.594
+     "endSec": 3.574
     },
     {
      "text": "much.",
-     "startSec": 3.594,
-     "endSec": 3.874
+     "startSec": 3.574,
+     "endSec": 3.894
     },
     {
      "text": "I",
@@ -172,67 +167,52 @@
      "endSec": 4.694
     },
     {
-     "text": "notebook",
+     "text": "notebook,",
      "startSec": 4.694,
-     "endSec": 4.974
-    },
-    {
-     "text": "in",
-     "startSec": 4.974,
-     "endSec": 5.234
-    },
-    {
-     "text": "A5",
-     "startSec": 5.234,
-     "endSec": 5.554
-    },
-    {
-     "text": "size,",
-     "startSec": 5.554,
-     "endSec": 5.914
+     "endSec": 5.034
     },
     {
      "text": "and",
-     "startSec": 6.334,
-     "endSec": 6.434
+     "startSec": 5.034,
+     "endSec": 5.414
     },
     {
      "text": "some",
-     "startSec": 6.434,
-     "endSec": 6.594
+     "startSec": 5.414,
+     "endSec": 5.594
     },
     {
      "text": "pens",
-     "startSec": 6.594,
-     "endSec": 6.854
+     "startSec": 5.594,
+     "endSec": 5.874
     },
     {
      "text": "for",
-     "startSec": 6.854,
-     "endSec": 7.094
+     "startSec": 5.874,
+     "endSec": 6.094
     },
     {
      "text": "the",
-     "startSec": 7.094,
-     "endSec": 7.214
+     "startSec": 6.094,
+     "endSec": 6.214
     },
     {
      "text": "new",
-     "startSec": 7.214,
-     "endSec": 7.334
+     "startSec": 6.214,
+     "endSec": 6.354
     },
     {
      "text": "term.",
-     "startSec": 7.334,
-     "endSec": 7.634
+     "startSec": 6.354,
+     "endSec": 6.634
     }
    ],
    "linking": [
     {
-     "span": "notebook in",
-     "type": "linking",
-     "ipa": "/ˈnoʊtbʊk‿ɪn/",
-     "noteJa": "notebook の語尾の k 音が in の母音につながって、「ノートブッキン」のように聞こえます。"
+     "span": "want a",
+     "type": "reduction",
+     "ipa": "/wɑnə/",
+     "noteJa": "want a が 1 語のように縮まり、「ウォント・ア」でなく「ウォナ」と聞こえます。"
     },
     {
      "span": "and some",
@@ -245,102 +225,102 @@
   {
    "index": 2,
    "speaker": "female",
-   "startSec": 8.975,
-   "endSec": 14.893,
+   "startSec": 7.986,
+   "endSec": 13.905,
    "text": "Sure, we have notebooks in A5 and B5 sizes. What size do you want?",
-   "translationJa": "はい、ノートはA5とB5のサイズがあります。どんなサイズがいいですか?",
+   "translationJa": "はい、ノートはA5とB5のサイズがあります。どんなサイズがいいですか？",
    "chunks": [
     {
      "text": "Sure, we have notebooks",
-     "startSec": 8.975,
-     "endSec": 10.335
+     "startSec": 7.986,
+     "endSec": 9.346
     },
     {
      "text": "in A5 and B5 sizes.",
-     "startSec": 10.335,
-     "endSec": 12.155
+     "startSec": 9.346,
+     "endSec": 11.166
     },
     {
      "text": "What size",
-     "startSec": 12.795,
-     "endSec": 13.655
+     "startSec": 11.806,
+     "endSec": 12.666
     },
     {
      "text": "do you want?",
-     "startSec": 13.655,
-     "endSec": 14.295
+     "startSec": 12.666,
+     "endSec": 13.306
     }
    ],
    "words": [
     {
      "text": "Sure,",
-     "startSec": 8.975,
-     "endSec": 9.255
+     "startSec": 7.986,
+     "endSec": 8.266
     },
     {
      "text": "we",
-     "startSec": 9.615,
-     "endSec": 9.795
+     "startSec": 8.626,
+     "endSec": 8.806
     },
     {
      "text": "have",
-     "startSec": 9.795,
-     "endSec": 9.995
+     "startSec": 8.806,
+     "endSec": 9.006
     },
     {
      "text": "notebooks",
-     "startSec": 9.995,
-     "endSec": 10.335
+     "startSec": 9.006,
+     "endSec": 9.346
     },
     {
      "text": "in",
-     "startSec": 10.335,
-     "endSec": 10.715
+     "startSec": 9.346,
+     "endSec": 9.726
     },
     {
      "text": "A5",
-     "startSec": 10.715,
-     "endSec": 11.115
+     "startSec": 9.726,
+     "endSec": 10.126
     },
     {
      "text": "and",
-     "startSec": 11.115,
-     "endSec": 11.315
+     "startSec": 10.126,
+     "endSec": 10.326
     },
     {
      "text": "B5",
-     "startSec": 11.315,
-     "endSec": 11.835
+     "startSec": 10.326,
+     "endSec": 10.846
     },
     {
      "text": "sizes.",
-     "startSec": 11.835,
-     "endSec": 12.155
+     "startSec": 10.846,
+     "endSec": 11.166
     },
     {
      "text": "What",
-     "startSec": 12.795,
-     "endSec": 13.395
+     "startSec": 11.806,
+     "endSec": 12.406
     },
     {
      "text": "size",
-     "startSec": 13.395,
-     "endSec": 13.655
+     "startSec": 12.406,
+     "endSec": 12.666
     },
     {
      "text": "do",
-     "startSec": 13.655,
-     "endSec": 13.955
+     "startSec": 12.666,
+     "endSec": 12.966
     },
     {
      "text": "you",
-     "startSec": 13.955,
-     "endSec": 14.055
+     "startSec": 12.966,
+     "endSec": 13.066
     },
     {
      "text": "want?",
-     "startSec": 14.055,
-     "endSec": 14.295
+     "startSec": 13.066,
+     "endSec": 13.306
     }
    ],
    "linking": [
@@ -361,193 +341,193 @@
   {
    "index": 3,
    "speaker": "male",
-   "startSec": 15.393,
-   "endSec": 19.03,
+   "startSec": 14.405,
+   "endSec": 18.042,
    "text": "A5 for me, please. Could you show me that one in blue?",
-   "translationJa": "A5でお願いします。あのノート、青いのも見せてもらえますか?",
+   "translationJa": "A5でお願いします。あの青いノートを見せてもらえますか？",
    "chunks": [
     {
      "text": "A5 for me, please.",
-     "startSec": 15.393,
-     "endSec": 16.593
+     "startSec": 14.405,
+     "endSec": 15.605
     },
     {
      "text": "Could you show me",
-     "startSec": 16.593,
-     "endSec": 17.773
+     "startSec": 15.605,
+     "endSec": 16.785
     },
     {
      "text": "that one",
-     "startSec": 17.773,
-     "endSec": 18.113
+     "startSec": 16.785,
+     "endSec": 17.125
     },
     {
      "text": "in blue?",
-     "startSec": 18.113,
-     "endSec": 18.473
+     "startSec": 17.125,
+     "endSec": 17.485
     }
    ],
    "words": [
     {
      "text": "A5",
-     "startSec": 15.393,
-     "endSec": 15.773
+     "startSec": 14.405,
+     "endSec": 14.785
     },
     {
      "text": "for",
-     "startSec": 15.773,
-     "endSec": 16.013
+     "startSec": 14.785,
+     "endSec": 15.025
     },
     {
      "text": "me,",
-     "startSec": 16.013,
-     "endSec": 16.153
+     "startSec": 15.025,
+     "endSec": 15.165
     },
     {
      "text": "please.",
-     "startSec": 16.393,
-     "endSec": 16.593
+     "startSec": 15.405,
+     "endSec": 15.605
     },
     {
      "text": "Could",
-     "startSec": 16.593,
-     "endSec": 17.333
+     "startSec": 15.605,
+     "endSec": 16.345
     },
     {
      "text": "you",
-     "startSec": 17.333,
-     "endSec": 17.453
+     "startSec": 16.345,
+     "endSec": 16.465
     },
     {
      "text": "show",
-     "startSec": 17.453,
-     "endSec": 17.653
+     "startSec": 16.465,
+     "endSec": 16.665
     },
     {
      "text": "me",
-     "startSec": 17.653,
-     "endSec": 17.773
+     "startSec": 16.665,
+     "endSec": 16.785
     },
     {
      "text": "that",
-     "startSec": 17.773,
-     "endSec": 17.953
+     "startSec": 16.785,
+     "endSec": 16.965
     },
     {
      "text": "one",
-     "startSec": 17.953,
-     "endSec": 18.113
+     "startSec": 16.965,
+     "endSec": 17.125
     },
     {
      "text": "in",
-     "startSec": 18.113,
-     "endSec": 18.253
+     "startSec": 17.125,
+     "endSec": 17.265
     },
     {
      "text": "blue?",
-     "startSec": 18.253,
-     "endSec": 18.473
+     "startSec": 17.265,
+     "endSec": 17.485
     }
    ],
    "linking": [
-    {
-     "span": "Could you",
-     "type": "palatalization",
-     "ipa": "/kʊdʒə/",
-     "noteJa": "could の語尾の d 音と you の y 音が混ざり、「クッジュ」のように聞こえます。"
-    },
     {
      "span": "for me,",
      "type": "weak-form",
      "ipa": "/fər mi/",
      "noteJa": "for は弱くなって「フォー」でなく「ファー」のように短く聞こえ、me にそのままつながります。"
+    },
+    {
+     "span": "Could you",
+     "type": "palatalization",
+     "ipa": "/kʊdʒə/",
+     "noteJa": "could の語尾の d 音と you の y 音が混ざって、「クッジュ」のように聞こえます。"
     }
    ]
   },
   {
    "index": 4,
    "speaker": "female",
-   "startSec": 19.53,
-   "endSec": 23.691,
+   "startSec": 18.542,
+   "endSec": 22.703,
    "text": "Here's your blue notebook. It's really popular with students this year.",
    "translationJa": "こちら、青いノートです。今年は学生さんにとても人気があるんですよ。",
    "chunks": [
     {
      "text": "Here's your blue notebook.",
-     "startSec": 19.53,
-     "endSec": 20.53
+     "startSec": 18.542,
+     "endSec": 19.542
     },
     {
      "text": "It's really popular",
-     "startSec": 21.05,
-     "endSec": 21.85
+     "startSec": 20.062,
+     "endSec": 20.862
     },
     {
      "text": "with students",
-     "startSec": 21.85,
-     "endSec": 22.45
+     "startSec": 20.862,
+     "endSec": 21.462
     },
     {
      "text": "this year.",
-     "startSec": 22.45,
-     "endSec": 23.19
+     "startSec": 21.462,
+     "endSec": 22.202
     }
    ],
    "words": [
     {
      "text": "Here's",
-     "startSec": 19.53,
-     "endSec": 19.83
+     "startSec": 18.542,
+     "endSec": 18.842
     },
     {
      "text": "your",
-     "startSec": 19.83,
-     "endSec": 19.91
+     "startSec": 18.842,
+     "endSec": 18.922
     },
     {
      "text": "blue",
-     "startSec": 19.91,
-     "endSec": 20.11
+     "startSec": 18.922,
+     "endSec": 19.122
     },
     {
      "text": "notebook.",
-     "startSec": 20.11,
-     "endSec": 20.53
+     "startSec": 19.122,
+     "endSec": 19.542
     },
     {
      "text": "It's",
-     "startSec": 21.05,
-     "endSec": 21.25
+     "startSec": 20.062,
+     "endSec": 20.262
     },
     {
      "text": "really",
-     "startSec": 21.25,
-     "endSec": 21.41
+     "startSec": 20.262,
+     "endSec": 20.422
     },
     {
      "text": "popular",
-     "startSec": 21.41,
-     "endSec": 21.85
+     "startSec": 20.422,
+     "endSec": 20.862
     },
     {
      "text": "with",
-     "startSec": 21.85,
-     "endSec": 22.21
+     "startSec": 20.862,
+     "endSec": 21.222
     },
     {
      "text": "students",
-     "startSec": 22.21,
-     "endSec": 22.45
+     "startSec": 21.222,
+     "endSec": 21.462
     },
     {
      "text": "this",
-     "startSec": 22.45,
-     "endSec": 22.89
+     "startSec": 21.462,
+     "endSec": 21.902
     },
     {
      "text": "year.",
-     "startSec": 22.89,
-     "endSec": 23.19
+     "startSec": 21.902,
+     "endSec": 22.202
     }
    ],
    "linking": [
@@ -555,7 +535,7 @@
      "span": "Here's your",
      "type": "palatalization",
      "ipa": "/hɪrʒʊr/",
-     "noteJa": "Here's の s 音が your の y 音と混ざって、「ヒアージュア」のように濁って聞こえます。"
+     "noteJa": "Here's の z 音が your の y 音と混ざって、「ヒアージュア」のように濁って聞こえます。"
     },
     {
      "span": "this year.",
@@ -568,218 +548,213 @@
   {
    "index": 5,
    "speaker": "male",
-   "startSec": 24.191,
-   "endSec": 27.761,
-   "text": "They look nice. And I'd like the set of three pens over there.",
-   "translationJa": "いいですね。それから、あちらにある3本セットのペンもください。",
+   "startSec": 23.203,
+   "endSec": 27.594,
+   "text": "Those pens look nice. I'd like the set of three pens over there, please.",
+   "translationJa": "いいですね。あちらにある3本セットのペンをください。",
    "chunks": [
     {
-     "text": "They look nice.",
-     "startSec": 24.191,
-     "endSec": 24.791
+     "text": "Those pens look nice.",
+     "startSec": 23.203,
+     "endSec": 24.243
     },
     {
-     "text": "And I'd like",
-     "startSec": 25.271,
-     "endSec": 25.631
-    },
-    {
-     "text": "the set of three pens",
-     "startSec": 25.631,
-     "endSec": 26.671
-    },
-    {
-     "text": "over there.",
-     "startSec": 26.671,
-     "endSec": 27.291
+     "text": "I'd like the set of three pens over there, please.",
+     "startSec": 24.683,
+     "endSec": 26.923
     }
    ],
    "words": [
     {
-     "text": "They",
-     "startSec": 24.191,
-     "endSec": 24.291
-    },
-    {
-     "text": "look",
-     "startSec": 24.291,
-     "endSec": 24.451
-    },
-    {
-     "text": "nice.",
-     "startSec": 24.451,
-     "endSec": 24.791
-    },
-    {
-     "text": "And",
-     "startSec": 25.271,
-     "endSec": 25.371
-    },
-    {
-     "text": "I'd",
-     "startSec": 25.371,
-     "endSec": 25.531
-    },
-    {
-     "text": "like",
-     "startSec": 25.531,
-     "endSec": 25.631
-    },
-    {
-     "text": "the",
-     "startSec": 25.631,
-     "endSec": 25.791
-    },
-    {
-     "text": "set",
-     "startSec": 25.791,
-     "endSec": 25.991
-    },
-    {
-     "text": "of",
-     "startSec": 25.991,
-     "endSec": 26.131
-    },
-    {
-     "text": "three",
-     "startSec": 26.131,
-     "endSec": 26.371
+     "text": "Those",
+     "startSec": 23.203,
+     "endSec": 23.383
     },
     {
      "text": "pens",
-     "startSec": 26.371,
-     "endSec": 26.671
+     "startSec": 23.383,
+     "endSec": 23.603
+    },
+    {
+     "text": "look",
+     "startSec": 23.603,
+     "endSec": 23.903
+    },
+    {
+     "text": "nice.",
+     "startSec": 23.903,
+     "endSec": 24.243
+    },
+    {
+     "text": "I'd",
+     "startSec": 24.683,
+     "endSec": 24.843
+    },
+    {
+     "text": "like",
+     "startSec": 24.843,
+     "endSec": 24.923
+    },
+    {
+     "text": "the",
+     "startSec": 24.923,
+     "endSec": 25.083
+    },
+    {
+     "text": "set",
+     "startSec": 25.083,
+     "endSec": 25.263
+    },
+    {
+     "text": "of",
+     "startSec": 25.263,
+     "endSec": 25.403
+    },
+    {
+     "text": "three",
+     "startSec": 25.403,
+     "endSec": 25.663
+    },
+    {
+     "text": "pens",
+     "startSec": 25.663,
+     "endSec": 25.963
     },
     {
      "text": "over",
-     "startSec": 26.671,
-     "endSec": 26.971
+     "startSec": 25.963,
+     "endSec": 26.263
     },
     {
-     "text": "there.",
-     "startSec": 26.971,
-     "endSec": 27.291
+     "text": "there,",
+     "startSec": 26.263,
+     "endSec": 26.503
+    },
+    {
+     "text": "please.",
+     "startSec": 26.743,
+     "endSec": 26.923
     }
    ],
    "linking": [
-    {
-     "span": "set of",
-     "type": "flapping",
-     "ipa": "/sɛɾ əv/",
-     "noteJa": "set の語尾の t 音が母音に挟まれて、「セラヴ」のように弾いた音に変わります。"
-    },
     {
      "span": "the set",
      "type": "weak-form",
      "ipa": "/ðə sɛt/",
      "noteJa": "the は子音の前で弱く「ザー」でなく「ザ」と聞こえます。"
+    },
+    {
+     "span": "set of",
+     "type": "flapping",
+     "ipa": "/sɛɾ əv/",
+     "noteJa": "set の語尾の t 音が母音に挟まれて、「セラヴ」のように弾いた音に変わります。"
     }
    ]
   },
   {
    "index": 6,
    "speaker": "female",
-   "startSec": 28.261,
-   "endSec": 33.621,
+   "startSec": 28.094,
+   "endSec": 33.454,
    "text": "Good choice. Would you like to try our erasable pens? You can erase your mistakes.",
-   "translationJa": "いい選択ですね。消せるボールペンはいかがですか?間違えても消せるんですよ。",
+   "translationJa": "いい選択ですね。消せるボールペンはいかがですか？間違えても消せるんですよ。",
    "chunks": [
     {
      "text": "Good choice.",
-     "startSec": 28.261,
-     "endSec": 28.721
+     "startSec": 28.094,
+     "endSec": 28.554
     },
     {
      "text": "Would you like to try",
-     "startSec": 28.721,
-     "endSec": 30.101
+     "startSec": 28.554,
+     "endSec": 29.934
     },
     {
      "text": "our erasable pens?",
-     "startSec": 30.101,
-     "endSec": 31.001
+     "startSec": 29.934,
+     "endSec": 30.834
     },
     {
      "text": "You can erase your mistakes.",
-     "startSec": 31.701,
-     "endSec": 32.841
+     "startSec": 31.534,
+     "endSec": 32.674
     }
    ],
    "words": [
     {
      "text": "Good",
-     "startSec": 28.261,
-     "endSec": 28.461
+     "startSec": 28.094,
+     "endSec": 28.294
     },
     {
      "text": "choice.",
-     "startSec": 28.461,
-     "endSec": 28.721
+     "startSec": 28.294,
+     "endSec": 28.554
     },
     {
      "text": "Would",
-     "startSec": 28.721,
-     "endSec": 29.461
+     "startSec": 28.554,
+     "endSec": 29.294
     },
     {
      "text": "you",
-     "startSec": 29.461,
-     "endSec": 29.581
+     "startSec": 29.294,
+     "endSec": 29.414
     },
     {
      "text": "like",
-     "startSec": 29.581,
-     "endSec": 29.741
+     "startSec": 29.414,
+     "endSec": 29.574
     },
     {
      "text": "to",
-     "startSec": 29.741,
-     "endSec": 29.901
+     "startSec": 29.574,
+     "endSec": 29.734
     },
     {
      "text": "try",
-     "startSec": 29.901,
-     "endSec": 30.101
+     "startSec": 29.734,
+     "endSec": 29.934
     },
     {
      "text": "our",
-     "startSec": 30.101,
-     "endSec": 30.261
+     "startSec": 29.934,
+     "endSec": 30.094
     },
     {
      "text": "erasable",
-     "startSec": 30.261,
-     "endSec": 30.701
+     "startSec": 30.094,
+     "endSec": 30.534
     },
     {
      "text": "pens?",
-     "startSec": 30.701,
-     "endSec": 31.001
+     "startSec": 30.534,
+     "endSec": 30.834
     },
     {
      "text": "You",
-     "startSec": 31.701,
-     "endSec": 31.801
+     "startSec": 31.534,
+     "endSec": 31.634
     },
     {
      "text": "can",
-     "startSec": 31.801,
-     "endSec": 31.941
+     "startSec": 31.634,
+     "endSec": 31.774
     },
     {
      "text": "erase",
-     "startSec": 31.941,
-     "endSec": 32.161
+     "startSec": 31.774,
+     "endSec": 31.994
     },
     {
      "text": "your",
-     "startSec": 32.161,
-     "endSec": 32.481
+     "startSec": 31.994,
+     "endSec": 32.314
     },
     {
      "text": "mistakes.",
-     "startSec": 32.481,
-     "endSec": 32.841
+     "startSec": 32.314,
+     "endSec": 32.674
     }
    ],
    "linking": [
@@ -793,119 +768,119 @@
      "span": "erase your",
      "type": "palatalization",
      "ipa": "/əˈreɪʒʊr/",
-     "noteJa": "erase の語尾の s 音が your の y 音と混ざって、「イレイージュア」のように濁って聞こえます。"
+     "noteJa": "erase の語尾の z 音が your の y 音と混ざって、「イレイジュア」のように濁って聞こえます。"
     }
    ]
   },
   {
    "index": 7,
    "speaker": "male",
-   "startSec": 34.121,
-   "endSec": 38.761,
+   "startSec": 33.954,
+   "endSec": 38.594,
    "text": "Oh, that's useful. I'll take one of those, too. Will it all fit in my bag?",
-   "translationJa": "おお、便利ですね。それも1本ください。全部かばんに入りますか?",
+   "translationJa": "おお、便利ですね。それも1本ください。全部かばんに入りますか？",
    "chunks": [
     {
      "text": "Oh, that's useful.",
-     "startSec": 34.121,
-     "endSec": 35.041
+     "startSec": 33.954,
+     "endSec": 34.874
     },
     {
      "text": "I'll take one of those, too.",
-     "startSec": 35.461,
-     "endSec": 36.621
+     "startSec": 35.294,
+     "endSec": 36.454
     },
     {
      "text": "Will it all fit",
-     "startSec": 37.161,
-     "endSec": 37.741
+     "startSec": 36.994,
+     "endSec": 37.574
     },
     {
      "text": "in my bag?",
-     "startSec": 37.741,
-     "endSec": 38.221
+     "startSec": 37.574,
+     "endSec": 38.054
     }
    ],
    "words": [
     {
      "text": "Oh,",
-     "startSec": 34.121,
-     "endSec": 34.281
+     "startSec": 33.954,
+     "endSec": 34.114
     },
     {
      "text": "that's",
-     "startSec": 34.481,
-     "endSec": 34.721
+     "startSec": 34.314,
+     "endSec": 34.554
     },
     {
      "text": "useful.",
-     "startSec": 34.721,
-     "endSec": 35.041
+     "startSec": 34.554,
+     "endSec": 34.874
     },
     {
      "text": "I'll",
-     "startSec": 35.461,
-     "endSec": 35.561
+     "startSec": 35.294,
+     "endSec": 35.394
     },
     {
      "text": "take",
-     "startSec": 35.561,
-     "endSec": 35.721
+     "startSec": 35.394,
+     "endSec": 35.554
     },
     {
      "text": "one",
-     "startSec": 35.721,
-     "endSec": 35.921
+     "startSec": 35.554,
+     "endSec": 35.754
     },
     {
      "text": "of",
-     "startSec": 35.921,
-     "endSec": 36.021
+     "startSec": 35.754,
+     "endSec": 35.854
     },
     {
      "text": "those,",
-     "startSec": 36.021,
-     "endSec": 36.241
+     "startSec": 35.854,
+     "endSec": 36.074
     },
     {
      "text": "too.",
-     "startSec": 36.461,
-     "endSec": 36.621
+     "startSec": 36.294,
+     "endSec": 36.454
     },
     {
      "text": "Will",
-     "startSec": 37.161,
-     "endSec": 37.301
+     "startSec": 36.994,
+     "endSec": 37.134
     },
     {
      "text": "it",
-     "startSec": 37.301,
-     "endSec": 37.401
+     "startSec": 37.134,
+     "endSec": 37.234
     },
     {
      "text": "all",
-     "startSec": 37.401,
-     "endSec": 37.521
+     "startSec": 37.234,
+     "endSec": 37.354
     },
     {
      "text": "fit",
-     "startSec": 37.521,
-     "endSec": 37.741
+     "startSec": 37.354,
+     "endSec": 37.574
     },
     {
      "text": "in",
-     "startSec": 37.741,
-     "endSec": 37.881
+     "startSec": 37.574,
+     "endSec": 37.714
     },
     {
      "text": "my",
-     "startSec": 37.881,
-     "endSec": 38.001
+     "startSec": 37.714,
+     "endSec": 37.834
     },
     {
      "text": "bag?",
-     "startSec": 38.001,
-     "endSec": 38.221
+     "startSec": 37.834,
+     "endSec": 38.054
     }
    ],
    "linking": [
@@ -926,117 +901,117 @@
   {
    "index": 8,
    "speaker": "female",
-   "startSec": 39.261,
-   "endSec": 44.27,
+   "startSec": 39.094,
+   "endSec": 44.103,
    "text": "The notebook is thin, and the pens are small. Is your bag big enough for all that?",
-   "translationJa": "ノートは薄いですし、ペンも小さいですよ。かばんはそれ全部が入る大きさですか?",
+   "translationJa": "ノートは薄いですし、ペンも小さいですよ。かばんはそれ全部が入る大きさですか？",
    "chunks": [
     {
      "text": "The notebook is thin,",
-     "startSec": 39.261,
-     "endSec": 40.261
+     "startSec": 39.094,
+     "endSec": 40.094
     },
     {
      "text": "and the pens are small.",
-     "startSec": 40.561,
-     "endSec": 41.581
+     "startSec": 40.394,
+     "endSec": 41.414
     },
     {
      "text": "Is your bag",
-     "startSec": 42.141,
-     "endSec": 42.641
+     "startSec": 41.974,
+     "endSec": 42.474
     },
     {
      "text": "big enough for all that?",
-     "startSec": 42.641,
-     "endSec": 43.721
+     "startSec": 42.474,
+     "endSec": 43.554
     }
    ],
    "words": [
     {
      "text": "The",
-     "startSec": 39.261,
-     "endSec": 39.361
+     "startSec": 39.094,
+     "endSec": 39.194
     },
     {
      "text": "notebook",
-     "startSec": 39.361,
-     "endSec": 39.621
+     "startSec": 39.194,
+     "endSec": 39.454
     },
     {
      "text": "is",
-     "startSec": 39.621,
-     "endSec": 39.961
+     "startSec": 39.454,
+     "endSec": 39.794
     },
     {
      "text": "thin,",
-     "startSec": 39.961,
-     "endSec": 40.261
+     "startSec": 39.794,
+     "endSec": 40.094
     },
     {
      "text": "and",
-     "startSec": 40.561,
-     "endSec": 40.721
+     "startSec": 40.394,
+     "endSec": 40.554
     },
     {
      "text": "the",
-     "startSec": 40.721,
-     "endSec": 40.801
+     "startSec": 40.554,
+     "endSec": 40.634
     },
     {
      "text": "pens",
-     "startSec": 40.801,
-     "endSec": 41.021
+     "startSec": 40.634,
+     "endSec": 40.854
     },
     {
      "text": "are",
-     "startSec": 41.021,
-     "endSec": 41.261
+     "startSec": 40.854,
+     "endSec": 41.094
     },
     {
      "text": "small.",
-     "startSec": 41.261,
-     "endSec": 41.581
+     "startSec": 41.094,
+     "endSec": 41.414
     },
     {
      "text": "Is",
-     "startSec": 42.141,
-     "endSec": 42.241
+     "startSec": 41.974,
+     "endSec": 42.074
     },
     {
      "text": "your",
-     "startSec": 42.241,
-     "endSec": 42.401
+     "startSec": 42.074,
+     "endSec": 42.234
     },
     {
      "text": "bag",
-     "startSec": 42.401,
-     "endSec": 42.641
+     "startSec": 42.234,
+     "endSec": 42.474
     },
     {
      "text": "big",
-     "startSec": 42.641,
-     "endSec": 42.901
+     "startSec": 42.474,
+     "endSec": 42.734
     },
     {
      "text": "enough",
-     "startSec": 42.901,
-     "endSec": 43.141
+     "startSec": 42.734,
+     "endSec": 42.974
     },
     {
      "text": "for",
-     "startSec": 43.141,
-     "endSec": 43.341
+     "startSec": 42.974,
+     "endSec": 43.174
     },
     {
      "text": "all",
-     "startSec": 43.341,
-     "endSec": 43.521
+     "startSec": 43.174,
+     "endSec": 43.354
     },
     {
      "text": "that?",
-     "startSec": 43.521,
-     "endSec": 43.721
+     "startSec": 43.354,
+     "endSec": 43.554
     }
    ],
    "linking": [
@@ -1044,7 +1019,7 @@
      "span": "Is your",
      "type": "palatalization",
      "ipa": "/ɪʒʊr/",
-     "noteJa": "Is の s 音が your の y 音と混ざって、「イジュア」のように濁って聞こえます。"
+     "noteJa": "Is の z 音が your の y 音と混ざって、「イジュア」のように濁って聞こえます。"
     },
     {
      "span": "for all",
@@ -1057,90 +1032,90 @@
   {
    "index": 9,
    "speaker": "male",
-   "startSec": 44.77,
-   "endSec": 48.577,
+   "startSec": 44.603,
+   "endSec": 48.41,
    "text": "Yes, it's big enough. Then could I pay by card, please?",
-   "translationJa": "ええ、十分入ります。それでは、カードで支払ってもいいですか?",
+   "translationJa": "ええ、十分入ります。それでは、カードで支払ってもいいですか？",
    "chunks": [
     {
      "text": "Yes, it's big enough.",
-     "startSec": 44.77,
-     "endSec": 45.89
+     "startSec": 44.603,
+     "endSec": 45.723
     },
     {
      "text": "Then could I",
-     "startSec": 46.47,
-     "endSec": 46.89
+     "startSec": 46.303,
+     "endSec": 46.723
     },
     {
      "text": "pay by card, please?",
-     "startSec": 46.89,
-     "endSec": 47.97
+     "startSec": 46.723,
+     "endSec": 47.803
     }
    ],
    "words": [
     {
      "text": "Yes,",
-     "startSec": 44.77,
-     "endSec": 44.97
+     "startSec": 44.603,
+     "endSec": 44.803
     },
     {
      "text": "it's",
-     "startSec": 45.25,
-     "endSec": 45.41
+     "startSec": 45.083,
+     "endSec": 45.243
     },
     {
      "text": "big",
-     "startSec": 45.41,
-     "endSec": 45.57
+     "startSec": 45.243,
+     "endSec": 45.403
     },
     {
      "text": "enough.",
-     "startSec": 45.57,
-     "endSec": 45.89
+     "startSec": 45.403,
+     "endSec": 45.723
     },
     {
      "text": "Then",
-     "startSec": 46.47,
-     "endSec": 46.59
+     "startSec": 46.303,
+     "endSec": 46.423
     },
     {
      "text": "could",
-     "startSec": 46.59,
-     "endSec": 46.75
+     "startSec": 46.423,
+     "endSec": 46.583
     },
     {
      "text": "I",
-     "startSec": 46.75,
-     "endSec": 46.89
+     "startSec": 46.583,
+     "endSec": 46.723
     },
     {
      "text": "pay",
-     "startSec": 46.89,
-     "endSec": 47.05
+     "startSec": 46.723,
+     "endSec": 46.883
     },
     {
      "text": "by",
-     "startSec": 47.05,
-     "endSec": 47.25
+     "startSec": 46.883,
+     "endSec": 47.083
     },
     {
      "text": "card,",
-     "startSec": 47.25,
-     "endSec": 47.55
+     "startSec": 47.083,
+     "endSec": 47.383
     },
     {
      "text": "please?",
-     "startSec": 47.79,
-     "endSec": 47.97
+     "startSec": 47.623,
+     "endSec": 47.803
     }
    ],
    "linking": [
     {
      "span": "Then could",
      "type": "assimilation",
-     "ipa": "/ðəŋ kʊd/",
-     "noteJa": "Then の語尾の n 音が次の k 音に引っ張られて、鼻音が変わって「セン(グ)クッド」のように聞こえます。"
+     "ipa": "/ðɛŋ kʊd/",
+     "noteJa": "Then の語尾の n 音が次の k 音に引っ張られて鼻音が変わり、「ゼンクッド」のように聞こえます。"
     },
     {
      "span": "could I",
@@ -1153,182 +1128,182 @@
   {
    "index": 10,
    "speaker": "female",
-   "startSec": 49.077,
-   "endSec": 52.899,
+   "startSec": 48.91,
+   "endSec": 52.732,
    "text": "Of course. Let me get your pens. Here's your receipt.",
-   "translationJa": "もちろんです。ペンをお包みしますね。こちらがレシートです。",
+   "translationJa": "もちろんです。ペンをお取りしますね。こちらがレシートです。",
    "chunks": [
     {
      "text": "Of course.",
-     "startSec": 49.077,
-     "endSec": 49.477
+     "startSec": 48.91,
+     "endSec": 49.31
     },
     {
      "text": "Let me get your pens.",
-     "startSec": 49.997,
-     "endSec": 51.017
+     "startSec": 49.83,
+     "endSec": 50.85
     },
     {
      "text": "Here's your receipt.",
-     "startSec": 51.737,
-     "endSec": 52.417
+     "startSec": 51.57,
+     "endSec": 52.25
     }
    ],
    "words": [
     {
      "text": "Of",
-     "startSec": 49.077,
-     "endSec": 49.237
+     "startSec": 48.91,
+     "endSec": 49.07
     },
     {
      "text": "course.",
-     "startSec": 49.237,
-     "endSec": 49.477
+     "startSec": 49.07,
+     "endSec": 49.31
     },
     {
      "text": "Let",
-     "startSec": 49.997,
-     "endSec": 50.237
+     "startSec": 49.83,
+     "endSec": 50.07
     },
     {
      "text": "me",
-     "startSec": 50.237,
-     "endSec": 50.397
+     "startSec": 50.07,
+     "endSec": 50.23
     },
     {
      "text": "get",
-     "startSec": 50.397,
-     "endSec": 50.577
+     "startSec": 50.23,
+     "endSec": 50.41
     },
     {
      "text": "your",
-     "startSec": 50.577,
-     "endSec": 50.717
+     "startSec": 50.41,
+     "endSec": 50.55
     },
     {
      "text": "pens.",
-     "startSec": 50.717,
-     "endSec": 51.017
+     "startSec": 50.55,
+     "endSec": 50.85
     },
     {
      "text": "Here's",
-     "startSec": 51.737,
-     "endSec": 51.977
+     "startSec": 51.57,
+     "endSec": 51.81
     },
     {
      "text": "your",
-     "startSec": 51.977,
-     "endSec": 52.077
+     "startSec": 51.81,
+     "endSec": 51.91
     },
     {
      "text": "receipt.",
-     "startSec": 52.077,
-     "endSec": 52.417
+     "startSec": 51.91,
+     "endSec": 52.25
     }
    ],
    "linking": [
-    {
-     "span": "get your",
-     "type": "palatalization",
-     "ipa": "/ɡɛtʃʊr/",
-     "noteJa": "get の語尾の t 音と your の y 音が混ざって、「ゲッチュア」のように聞こえます。"
-    },
     {
      "span": "Let me",
      "type": "reduction",
      "ipa": "/ˈlɛmi/",
      "noteJa": "Let me の t が落ちて、2 語が「レミ」という 1 語のように縮まって聞こえます。"
+    },
+    {
+     "span": "get your",
+     "type": "palatalization",
+     "ipa": "/ɡɛtʃʊr/",
+     "noteJa": "get の語尾の t 音と your の y 音が混ざって、「ゲッチュア」のように聞こえます。"
     }
    ]
   },
   {
    "index": 11,
    "speaker": "male",
-   "startSec": 53.399,
-   "endSec": 56.272,
+   "startSec": 53.232,
+   "endSec": 56.104,
    "text": "Thanks! I'll come back next month for new pens.",
-   "translationJa": "ありがとう!来月、また新しいペンを買いに来ます。",
+   "translationJa": "ありがとう！来月、また新しいペンを買いに来ます。",
    "chunks": [
     {
      "text": "Thanks!",
-     "startSec": 53.399,
-     "endSec": 53.619
+     "startSec": 53.232,
+     "endSec": 53.452
     },
     {
      "text": "I'll come back",
-     "startSec": 53.999,
-     "endSec": 54.519
+     "startSec": 53.832,
+     "endSec": 54.352
     },
     {
      "text": "next month",
-     "startSec": 54.519,
-     "endSec": 55.019
+     "startSec": 54.352,
+     "endSec": 54.852
     },
     {
      "text": "for new pens.",
-     "startSec": 55.019,
-     "endSec": 55.619
+     "startSec": 54.852,
+     "endSec": 55.452
     }
    ],
    "words": [
     {
      "text": "Thanks!",
-     "startSec": 53.399,
-     "endSec": 53.619
+     "startSec": 53.232,
+     "endSec": 53.452
     },
     {
      "text": "I'll",
-     "startSec": 53.999,
-     "endSec": 54.199
+     "startSec": 53.832,
+     "endSec": 54.032
     },
     {
      "text": "come",
-     "startSec": 54.199,
-     "endSec": 54.339
+     "startSec": 54.032,
+     "endSec": 54.172
     },
     {
      "text": "back",
-     "startSec": 54.339,
-     "endSec": 54.519
+     "startSec": 54.172,
+     "endSec": 54.352
     },
     {
      "text": "next",
-     "startSec": 54.519,
-     "endSec": 54.719
+     "startSec": 54.352,
+     "endSec": 54.552
     },
     {
      "text": "month",
-     "startSec": 54.719,
-     "endSec": 55.019
+     "startSec": 54.552,
+     "endSec": 54.852
     },
     {
      "text": "for",
-     "startSec": 55.019,
-     "endSec": 55.219
+     "startSec": 54.852,
+     "endSec": 55.052
     },
     {
      "text": "new",
-     "startSec": 55.219,
-     "endSec": 55.359
+     "startSec": 55.052,
+     "endSec": 55.192
     },
     {
      "text": "pens.",
-     "startSec": 55.359,
-     "endSec": 55.619
+     "startSec": 55.192,
+     "endSec": 55.452
     }
    ],
    "linking": [
-    {
-     "span": "come back",
-     "type": "linking",
-     "ipa": "/kʌm‿bæk/",
-     "noteJa": "come の m 音と back がつながって、「カンバック」のように滑らかに聞こえます。"
-    },
     {
      "span": "next month",
      "type": "elision",
      "ipa": "/nɛks mʌnθ/",
      "noteJa": "next の語尾の t 音が month の m 音の前でほとんど聞こえません。"
+    },
+    {
+     "span": "for new",
+     "type": "weak-form",
+     "ipa": "/fər nu/",
+     "noteJa": "for は弱くなって「フォー」でなく「ファー」のように短く聞こえます。"
     }
    ]
   }

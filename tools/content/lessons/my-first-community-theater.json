@@ -41,10 +41,10 @@
    "translationJa": "それまで舞台に立ったことがなかったので、手が少し震えていました。",
    "linking": [
     {
-     "span": "on stage",
-     "type": "assimilation",
-     "ipa": "/ɑm steɪdʒ/",
-     "noteJa": "on の語尾の /n/ が後ろの音に合わせて /m/ になり、「オン ステージ」ではなく「オム ステージ」のように聞こえます。"
+     "span": "been on",
+     "type": "linking",
+     "ipa": "/bɪn‿ɑn/",
+     "noteJa": "been の語尾の n 音が on の母音につながって、「ビン・オン」が「ビノン」のように一息で聞こえます。"
     },
     {
      "span": "little.",
@@ -63,19 +63,19 @@
     "I stood in front of the director",
     "and read a short scene."
    ],
-   "translationJa": "オーディションでは、監督の前に立って、短い場面を台本どおりに読みました。",
+   "translationJa": "オーディションでは、演出家の前に立って、短い場面を台本どおりに読みました。",
    "linking": [
-    {
-     "span": "in front",
-     "type": "assimilation",
-     "ipa": "/ɪm frʌnt/",
-     "noteJa": "in の語尾の /n/ が唇の音 /f/ の前で /m/ になり、「イン フロント」ではなく「イム フロント」のように聞こえます。"
-    },
     {
      "span": "At the",
      "type": "weak-form",
      "ipa": "/ət ðə/",
      "noteJa": "at と the は弱く短くなり、「アット ザ」よりも「アッ ザ」に近い音で聞こえます。"
+    },
+    {
+     "span": "in front",
+     "type": "assimilation",
+     "ipa": "/ɪm frʌnt/",
+     "noteJa": "in の語尾の /n/ が唇の音 /f/ の前で /m/ になり、「イン フロント」ではなく「イム フロント」のように聞こえます。"
     }
    ]
   },
@@ -88,7 +88,7 @@
     "and then the director said,",
     "\"Let's try it again.\""
    ],
-   "translationJa": "かかったのは10分ほどで、そのあと監督が「もう一度やってみましょう」と言いました。",
+   "translationJa": "かかったのは10分ほどで、そのあと演出家が「もう一度やってみましょう」と言いました。",
    "linking": [
     {
      "span": "It took",
@@ -217,29 +217,29 @@
    "translationJa": "その夜はほとんど眠れませんでしたが、翌日の夕方、衣装を身につけました。",
    "linking": [
     {
-     "span": "That night",
-     "type": "assimilation",
-     "ipa": "/ðæk naɪt/",
-     "noteJa": "That の語尾の /t/ が後ろの音に合わせて /k/ に変わり、「ザット ナイト」ではなく「ザック ナイト」のように聞こえます。"
+     "span": "night I",
+     "type": "linking",
+     "ipa": "/naɪt‿aɪ/",
+     "noteJa": "night の語尾の t 音が I の母音につながって、「ナイト・アイ」が「ナイタイ」のようにつながって聞こえます。"
     },
     {
      "span": "put on",
      "type": "linking",
      "ipa": "/pʊt‿ɑn/",
-     "noteJa": "put の語尾の /t/ が次の母音に滑らかに乗り、「プットゥ・オン」のようにひと続きに聞こえます。"
+     "noteJa": "put の語尾の t 音が on の母音につながって、「プット・オン」が「プットン」のようにつながって聞こえます。"
     }
    ]
   },
   {
    "index": 11,
    "speaker": "narrator",
-   "text": "When I stepped into the light, my first line came out clearly, and the audience laughed at all the right moments.",
+   "text": "When I stepped into the light, my first line came out clearly. And the audience laughed at all the right moments.",
    "chunks": [
     "When I stepped into the light,",
-    "my first line came out clearly,",
-    "and the audience laughed at all the right moments."
+    "my first line came out clearly.",
+    "And the audience laughed at all the right moments."
    ],
-   "translationJa": "舞台の照明の中へ歩いて行くと、最初のセリフがすらっと出て、観客はいいタイミングで笑ってくれました。",
+   "translationJa": "舞台の照明の中へ歩いて行くと、最初のセリフがすらっと出ました。そして観客はいいタイミングで笑ってくれました。",
    "linking": [
     {
      "span": "line came",
@@ -248,13 +248,7 @@
      "noteJa": "line の語尾の /n/ が後ろの /k/ に合わせて /ŋ/ になり、「ライン ケイム」ではなく「ライング ケイム」のように聞こえます。"
     },
     {
-     "span": "at all",
-     "type": "weak-form",
-     "ipa": "/ət ɔl/",
-     "noteJa": "at は弱く「アット」でなく「アット」より短い「ァット」に近い音で、all にそのままつながります。"
-    },
-    {
-     "span": "and the",
+     "span": "And the",
      "type": "weak-form",
      "ipa": "/ən ðə/",
      "noteJa": "and は弱く「アンド」でなく「アン」に近い音になり、the も「ザー」でなく「ザ」と聞こえます。"
@@ -289,19 +283,19 @@
     "our director raised a glass and said,",
     "\"That was one good show.\""
    ],
-   "translationJa": "打ち上げのパーティーで、監督がグラスを掲げて「いい舞台だったね」と言いました。",
+   "translationJa": "打ち上げのパーティーで、演出家がグラスを掲げて「いい舞台だったね」と言いました。",
    "linking": [
-    {
-     "span": "one good",
-     "type": "assimilation",
-     "ipa": "/wʌŋ ɡʊd/",
-     "noteJa": "one の語尾の /n/ が /ɡ/ の前で /ŋ/ になり、「ワン グッド」ではなく「ワング グッド」のように聞こえます。"
-    },
     {
      "span": "raised a",
      "type": "linking",
      "ipa": "/reɪzd‿ə/",
      "noteJa": "raised の語尾の子音が a にそのままつながり、「レイズダ」のようにひと続きに聞こえます。"
+    },
+    {
+     "span": "one good",
+     "type": "assimilation",
+     "ipa": "/wʌŋ ɡʊd/",
+     "noteJa": "one の語尾の /n/ が /ɡ/ の前で /ŋ/ になり、「ワン グッド」ではなく「ワング グッド」のように聞こえます。"
     }
    ]
   },

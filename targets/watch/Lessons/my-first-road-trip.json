@@ -6,7 +6,7 @@
  "level": "intermediate",
  "category": "road-trip",
  "audio": "audio.m4a",
- "durationSec": 72.74,
+ "durationSec": 72.397,
  "speakerNames": {
   "narrator": "Narrator"
  },
@@ -17,7 +17,7 @@
   "male": "en-US-Neural2-D",
   "narrator": "en-US-Neural2-A"
  },
- "generatedAtUtc": "2027-01-02T04:30:03Z",
+ "generatedAtUtc": "2027-01-02T04:49:12Z",
  "sentences": [
   {
    "index": 0,
@@ -135,7 +135,7 @@
    "startSec": 4.865,
    "endSec": 8.947,
    "text": "Ken picked me up at five and asked, \"Did you get any sleep?\"",
-   "translationJa": "ケンは朝5時に迎えに来てくれて、「よく眠れた?」と聞いてくれました。",
+   "translationJa": "ケンは朝5時に迎えに来てくれて、「よく眠れた？」と聞いてくれました。",
    "chunks": [
     {
      "text": "Ken picked me up at five",
@@ -241,7 +241,7 @@
    "startSec": 9.447,
    "endSec": 14.216,
    "text": "His mom handed us sandwiches and asked, \"Would you like some coffee for the road?\"",
-   "translationJa": "ケンのお母さんはサンドイッチを持たせてくれて、「道中コーヒーはいかが?」と声をかけてくれました。",
+   "translationJa": "ケンのお母さんはサンドイッチを持たせてくれて、「道中コーヒーはいかが？」と声をかけてくれました。",
    "chunks": [
     {
      "text": "His mom handed us sandwiches",
@@ -578,7 +578,7 @@
      "span": "stuck in",
      "type": "linking",
      "ipa": "/stʌk‿ɪn/",
-     "noteJa": "stuck の語尾と in がつながって /stʌkɪn/ とひと続きに聞こえます。"
+     "noteJa": "stuck の語尾が次の母音につながって、「スタッカン」のように一息で聞こえます。"
     },
     {
      "span": "it easy.\"",
@@ -699,7 +699,7 @@
      "span": "tried a",
      "type": "linking",
      "ipa": "/traɪd‿ə/",
-     "noteJa": "tried の語尾と a がつながって /traɪdə/ とひと続きに聞こえます。"
+     "noteJa": "tried の語尾が次の母音につながって、「トライダ」のように一息で聞こえます。"
     },
     {
      "span": "for the",
@@ -839,29 +839,24 @@
    "index": 7,
    "speaker": "narrator",
    "startSec": 36.793,
-   "endSec": 42.607,
-   "text": "On the mountain road the gauge dropped, and I asked nervously, \"Did your dad check the gas?\"",
-   "translationJa": "山道で燃料計が下がったので、私は不安になって「お父さん、ガソリンのチェックはしてたの?」と聞きました。",
+   "endSec": 42.264,
+   "text": "On the mountain road the gauge dropped, and I asked nervously, \"Did you check the gas?\"",
+   "translationJa": "山道で燃料計が下がったので、私は不安になって「ガソリン、ちゃんとチェックしたの？」と聞きました。",
    "chunks": [
     {
-     "text": "On the mountain road",
+     "text": "On the mountain road the gauge dropped,",
      "startSec": 36.793,
-     "endSec": 37.633
-    },
-    {
-     "text": "the gauge dropped,",
-     "startSec": 37.633,
      "endSec": 38.573
     },
     {
      "text": "and I asked nervously,",
      "startSec": 38.573,
-     "endSec": 39.833
+     "endSec": 39.713
     },
     {
-     "text": "\"Did your dad check the gas?\"",
-     "startSec": 40.413,
-     "endSec": 41.613
+     "text": "\"Did you check the gas?\"",
+     "startSec": 39.713,
+     "endSec": 41.273
     }
    ],
    "words": [
@@ -878,26 +873,26 @@
     {
      "text": "mountain",
      "startSec": 37.013,
-     "endSec": 37.313
+     "endSec": 37.293
     },
     {
      "text": "road",
-     "startSec": 37.313,
+     "startSec": 37.293,
      "endSec": 37.633
     },
     {
      "text": "the",
      "startSec": 37.633,
-     "endSec": 37.873
+     "endSec": 37.893
     },
     {
      "text": "gauge",
-     "startSec": 37.873,
-     "endSec": 38.113
+     "startSec": 37.893,
+     "endSec": 38.093
     },
     {
      "text": "dropped,",
-     "startSec": 38.113,
+     "startSec": 38.093,
      "endSec": 38.573
     },
     {
@@ -908,148 +903,143 @@
     {
      "text": "I",
      "startSec": 39.033,
-     "endSec": 39.153
+     "endSec": 39.173
     },
     {
      "text": "asked",
-     "startSec": 39.153,
-     "endSec": 39.433
+     "startSec": 39.173,
+     "endSec": 39.453
     },
     {
      "text": "nervously,",
-     "startSec": 39.433,
-     "endSec": 39.833
+     "startSec": 39.453,
+     "endSec": 39.713
     },
     {
      "text": "\"Did",
-     "startSec": 40.413,
+     "startSec": 39.713,
      "endSec": 40.513
     },
     {
-     "text": "your",
+     "text": "you",
      "startSec": 40.513,
-     "endSec": 40.633
-    },
-    {
-     "text": "dad",
-     "startSec": 40.633,
-     "endSec": 40.873
+     "endSec": 40.653
     },
     {
      "text": "check",
-     "startSec": 40.873,
-     "endSec": 41.153
+     "startSec": 40.653,
+     "endSec": 40.853
     },
     {
      "text": "the",
-     "startSec": 41.153,
-     "endSec": 41.373
+     "startSec": 40.853,
+     "endSec": 41.033
     },
     {
      "text": "gas?\"",
-     "startSec": 41.373,
-     "endSec": 41.613
+     "startSec": 41.033,
+     "endSec": 41.273
     }
    ],
    "linking": [
+    {
+     "span": "\"Did you",
+     "type": "palatalization",
+     "ipa": "/dɪdʒə/",
+     "noteJa": "Did の語尾の /d/ と you の /j/ が混ざって /dʒ/ になり、「ディッド・ユー」でなく「ディッジュ」のように聞こえます。"
+    },
     {
      "span": "the gas?\"",
      "type": "weak-form",
      "ipa": "/ðə ɡæs/",
      "noteJa": "the は弱く /ðə/ になり、名詞の前にさらっと流れる音として聞こえます。"
-    },
-    {
-     "span": "\"Did your",
-     "type": "palatalization",
-     "ipa": "/dɪdʒər/",
-     "noteJa": "Did の語尾の /d/ と your の /j/ が混ざって /dʒ/ になり、「ディッド・ヤー」でなく「ディッジャー」のように聞こえます。"
     }
    ]
   },
   {
    "index": 8,
    "speaker": "narrator",
-   "startSec": 43.107,
-   "endSec": 47.175,
+   "startSec": 42.764,
+   "endSec": 46.833,
    "text": "Ken laughed and said, \"I told you I filled the tank this morning.\"",
    "translationJa": "ケンは笑って「今朝タンクを満タンにしたって言ったでしょ」と言いました。",
    "chunks": [
     {
      "text": "Ken laughed and said,",
-     "startSec": 43.107,
-     "endSec": 44.187
+     "startSec": 42.764,
+     "endSec": 43.844
     },
     {
      "text": "\"I told you I filled the tank this morning.\"",
-     "startSec": 44.187,
-     "endSec": 46.327
+     "startSec": 43.844,
+     "endSec": 45.984
     }
    ],
    "words": [
     {
      "text": "Ken",
-     "startSec": 43.107,
-     "endSec": 43.287
+     "startSec": 42.764,
+     "endSec": 42.944
     },
     {
      "text": "laughed",
-     "startSec": 43.287,
-     "endSec": 43.627
+     "startSec": 42.944,
+     "endSec": 43.284
     },
     {
      "text": "and",
-     "startSec": 43.627,
-     "endSec": 43.907
+     "startSec": 43.284,
+     "endSec": 43.564
     },
     {
      "text": "said,",
-     "startSec": 43.907,
-     "endSec": 44.187
+     "startSec": 43.564,
+     "endSec": 43.844
     },
     {
      "text": "\"I",
-     "startSec": 44.187,
-     "endSec": 44.567
+     "startSec": 43.844,
+     "endSec": 44.224
     },
     {
      "text": "told",
-     "startSec": 44.567,
-     "endSec": 44.747
+     "startSec": 44.224,
+     "endSec": 44.404
     },
     {
      "text": "you",
-     "startSec": 44.747,
-     "endSec": 44.967
+     "startSec": 44.404,
+     "endSec": 44.624
     },
     {
      "text": "I",
-     "startSec": 44.967,
-     "endSec": 45.087
+     "startSec": 44.624,
+     "endSec": 44.744
     },
     {
      "text": "filled",
-     "startSec": 45.087,
-     "endSec": 45.307
+     "startSec": 44.744,
+     "endSec": 44.964
     },
     {
      "text": "the",
-     "startSec": 45.307,
-     "endSec": 45.527
+     "startSec": 44.964,
+     "endSec": 45.184
     },
     {
      "text": "tank",
-     "startSec": 45.527,
-     "endSec": 45.707
+     "startSec": 45.184,
+     "endSec": 45.364
     },
     {
      "text": "this",
-     "startSec": 45.707,
-     "endSec": 45.967
+     "startSec": 45.364,
+     "endSec": 45.624
     },
     {
      "text": "morning.\"",
-     "startSec": 45.967,
-     "endSec": 46.327
+     "startSec": 45.624,
+     "endSec": 45.984
     }
    ],
    "linking": [
@@ -1057,7 +1047,7 @@
      "span": "laughed and",
      "type": "linking",
      "ipa": "/læft‿ən/",
-     "noteJa": "laughed の語尾と and がつながって /læft‿ən/ とひと続きに聞こえます。"
+     "noteJa": "laughed の語尾が次の母音につながって、「ラフタン」のように一息で聞こえます。"
     },
     {
      "span": "told you",
@@ -1070,105 +1060,105 @@
   {
    "index": 9,
    "speaker": "narrator",
-   "startSec": 47.675,
-   "endSec": 52.805,
+   "startSec": 47.333,
+   "endSec": 52.462,
    "text": "When we finally reached the seaside inn, the sunset over the water was amazing.",
    "translationJa": "やっとの思いで海辺の宿に着くと、水面に沈む夕日がすごくきれいでした。",
    "chunks": [
     {
      "text": "When we finally reached the seaside inn,",
-     "startSec": 47.675,
-     "endSec": 49.735
+     "startSec": 47.333,
+     "endSec": 49.393
     },
     {
      "text": "the sunset over the water",
-     "startSec": 50.015,
-     "endSec": 51.195
+     "startSec": 49.673,
+     "endSec": 50.853
     },
     {
      "text": "was amazing.",
-     "startSec": 51.195,
-     "endSec": 51.775
+     "startSec": 50.853,
+     "endSec": 51.433
     }
    ],
    "words": [
     {
      "text": "When",
-     "startSec": 47.675,
-     "endSec": 47.815
+     "startSec": 47.333,
+     "endSec": 47.473
     },
     {
      "text": "we",
-     "startSec": 47.815,
-     "endSec": 47.955
+     "startSec": 47.473,
+     "endSec": 47.613
     },
     {
      "text": "finally",
-     "startSec": 47.955,
-     "endSec": 48.315
+     "startSec": 47.613,
+     "endSec": 47.973
     },
     {
      "text": "reached",
-     "startSec": 48.315,
-     "endSec": 48.735
+     "startSec": 47.973,
+     "endSec": 48.393
     },
     {
      "text": "the",
-     "startSec": 48.735,
-     "endSec": 49.015
+     "startSec": 48.393,
+     "endSec": 48.673
     },
     {
      "text": "seaside",
-     "startSec": 49.015,
-     "endSec": 49.455
+     "startSec": 48.673,
+     "endSec": 49.113
     },
     {
      "text": "inn,",
-     "startSec": 49.455,
-     "endSec": 49.735
+     "startSec": 49.113,
+     "endSec": 49.393
     },
     {
      "text": "the",
-     "startSec": 50.015,
-     "endSec": 50.115
+     "startSec": 49.673,
+     "endSec": 49.773
     },
     {
      "text": "sunset",
-     "startSec": 50.115,
-     "endSec": 50.395
+     "startSec": 49.773,
+     "endSec": 50.053
     },
     {
      "text": "over",
-     "startSec": 50.395,
-     "endSec": 50.835
+     "startSec": 50.053,
+     "endSec": 50.493
     },
     {
      "text": "the",
-     "startSec": 50.835,
-     "endSec": 50.975
+     "startSec": 50.493,
+     "endSec": 50.633
     },
     {
      "text": "water",
-     "startSec": 50.975,
-     "endSec": 51.195
+     "startSec": 50.633,
+     "endSec": 50.853
     },
     {
      "text": "was",
-     "startSec": 51.195,
-     "endSec": 51.495
+     "startSec": 50.853,
+     "endSec": 51.153
     },
     {
      "text": "amazing.",
-     "startSec": 51.495,
-     "endSec": 51.775
+     "startSec": 51.153,
+     "endSec": 51.433
     }
    ],
    "linking": [
     {
      "span": "seaside inn,",
      "type": "linking",
-     "ipa": "/siːsaɪd‿ɪn/",
-     "noteJa": "seaside の語尾と inn がつながって /siːsaɪdɪn/ とひと続きに聞こえます。"
+     "ipa": "/sisaɪd‿ɪn/",
+     "noteJa": "seaside の語尾が次の母音につながって、「シーサイディン」のように一息で聞こえます。"
     },
     {
      "span": "water",
@@ -1181,92 +1171,92 @@
   {
    "index": 10,
    "speaker": "narrator",
-   "startSec": 53.305,
-   "endSec": 57.607,
+   "startSec": 52.962,
+   "endSec": 57.264,
    "text": "As you can imagine, we talked about the trip until we fell asleep.",
-   "translationJa": "もちろん、その夜は旅の話をしながら眠りに落ちるまで語り明かしました。",
+   "translationJa": "お察しのとおり、その夜は旅の話をしながら眠りに落ちるまで語り明かしました。",
    "chunks": [
     {
      "text": "As you can imagine,",
-     "startSec": 53.305,
-     "endSec": 54.185
+     "startSec": 52.962,
+     "endSec": 53.842
     },
     {
      "text": "we talked about the trip",
-     "startSec": 54.185,
-     "endSec": 55.445
+     "startSec": 53.842,
+     "endSec": 55.102
     },
     {
      "text": "until we fell asleep.",
-     "startSec": 55.445,
-     "endSec": 56.665
+     "startSec": 55.102,
+     "endSec": 56.322
     }
    ],
    "words": [
     {
      "text": "As",
-     "startSec": 53.305,
-     "endSec": 53.465
+     "startSec": 52.962,
+     "endSec": 53.122
     },
     {
      "text": "you",
-     "startSec": 53.465,
-     "endSec": 53.585
+     "startSec": 53.122,
+     "endSec": 53.242
     },
     {
      "text": "can",
-     "startSec": 53.585,
-     "endSec": 53.745
+     "startSec": 53.242,
+     "endSec": 53.402
     },
     {
      "text": "imagine,",
-     "startSec": 53.745,
-     "endSec": 54.185
+     "startSec": 53.402,
+     "endSec": 53.842
     },
     {
      "text": "we",
-     "startSec": 54.185,
-     "endSec": 54.545
+     "startSec": 53.842,
+     "endSec": 54.202
     },
     {
      "text": "talked",
-     "startSec": 54.545,
-     "endSec": 54.725
+     "startSec": 54.202,
+     "endSec": 54.382
     },
     {
      "text": "about",
-     "startSec": 54.725,
-     "endSec": 55.085
+     "startSec": 54.382,
+     "endSec": 54.742
     },
     {
      "text": "the",
-     "startSec": 55.085,
-     "endSec": 55.245
+     "startSec": 54.742,
+     "endSec": 54.902
     },
     {
      "text": "trip",
-     "startSec": 55.245,
-     "endSec": 55.445
+     "startSec": 54.902,
+     "endSec": 55.102
     },
     {
      "text": "until",
-     "startSec": 55.445,
-     "endSec": 55.865
+     "startSec": 55.102,
+     "endSec": 55.522
     },
     {
      "text": "we",
-     "startSec": 55.865,
-     "endSec": 56.065
+     "startSec": 55.522,
+     "endSec": 55.722
     },
     {
      "text": "fell",
-     "startSec": 56.065,
-     "endSec": 56.245
+     "startSec": 55.722,
+     "endSec": 55.902
     },
     {
      "text": "asleep.",
-     "startSec": 56.245,
-     "endSec": 56.665
+     "startSec": 55.902,
+     "endSec": 56.322
     }
    ],
    "linking": [
@@ -1280,114 +1270,114 @@
      "span": "talked about",
      "type": "linking",
      "ipa": "/tɔkt‿əbaʊt/",
-     "noteJa": "talked の語尾と about がつながってひと続きに聞こえます。"
+     "noteJa": "talked の語尾が次の母音につながって、「トーカバウト」のように一息で聞こえます。"
     }
    ]
   },
   {
    "index": 11,
    "speaker": "narrator",
-   "startSec": 58.107,
-   "endSec": 63.209,
+   "startSec": 57.764,
+   "endSec": 62.866,
    "text": "The next morning it started to rain hard, and Ken said, \"Better safe than sorry.\"",
    "translationJa": "翌朝は雨が本降りになり始めて、ケンは「安全第一だよ」と言いました。",
    "chunks": [
     {
      "text": "The next morning",
-     "startSec": 58.107,
-     "endSec": 58.807
+     "startSec": 57.764,
+     "endSec": 58.464
     },
     {
      "text": "it started to rain hard,",
-     "startSec": 58.807,
-     "endSec": 59.987
+     "startSec": 58.464,
+     "endSec": 59.644
     },
     {
      "text": "and Ken said,",
-     "startSec": 60.287,
-     "endSec": 60.967
+     "startSec": 59.944,
+     "endSec": 60.624
     },
     {
      "text": "\"Better safe than sorry.\"",
-     "startSec": 61.227,
-     "endSec": 62.287
+     "startSec": 60.884,
+     "endSec": 61.944
     }
    ],
    "words": [
     {
      "text": "The",
-     "startSec": 58.107,
-     "endSec": 58.187
+     "startSec": 57.764,
+     "endSec": 57.844
     },
     {
      "text": "next",
-     "startSec": 58.187,
-     "endSec": 58.367
+     "startSec": 57.844,
+     "endSec": 58.024
     },
     {
      "text": "morning",
-     "startSec": 58.367,
-     "endSec": 58.807
+     "startSec": 58.024,
+     "endSec": 58.464
     },
     {
      "text": "it",
-     "startSec": 58.807,
-     "endSec": 59.047
+     "startSec": 58.464,
+     "endSec": 58.704
     },
     {
      "text": "started",
-     "startSec": 59.047,
-     "endSec": 59.267
+     "startSec": 58.704,
+     "endSec": 58.924
     },
     {
      "text": "to",
-     "startSec": 59.267,
-     "endSec": 59.527
+     "startSec": 58.924,
+     "endSec": 59.184
     },
     {
      "text": "rain",
-     "startSec": 59.527,
-     "endSec": 59.687
+     "startSec": 59.184,
+     "endSec": 59.344
     },
     {
      "text": "hard,",
-     "startSec": 59.687,
-     "endSec": 59.987
+     "startSec": 59.344,
+     "endSec": 59.644
     },
     {
      "text": "and",
-     "startSec": 60.287,
-     "endSec": 60.407
+     "startSec": 59.944,
+     "endSec": 60.064
     },
     {
      "text": "Ken",
-     "startSec": 60.407,
-     "endSec": 60.587
+     "startSec": 60.064,
+     "endSec": 60.244
     },
     {
      "text": "said,",
-     "startSec": 60.587,
-     "endSec": 60.967
+     "startSec": 60.244,
+     "endSec": 60.624
     },
     {
      "text": "\"Better",
-     "startSec": 61.227,
-     "endSec": 61.387
+     "startSec": 60.884,
+     "endSec": 61.044
     },
     {
      "text": "safe",
-     "startSec": 61.387,
-     "endSec": 61.727
+     "startSec": 61.044,
+     "endSec": 61.384
     },
     {
      "text": "than",
-     "startSec": 61.727,
-     "endSec": 62.007
+     "startSec": 61.384,
+     "endSec": 61.664
     },
     {
      "text": "sorry.\"",
-     "startSec": 62.007,
-     "endSec": 62.287
+     "startSec": 61.664,
+     "endSec": 61.944
     }
    ],
    "linking": [
@@ -1408,82 +1398,82 @@
   {
    "index": 12,
    "speaker": "narrator",
-   "startSec": 63.709,
-   "endSec": 67.156,
+   "startSec": 63.366,
+   "endSec": 66.814,
    "text": "On the way home I said, \"Did you plan all of this?\"",
    "translationJa": "帰り道、私は「これ、全部計画してたの？」と聞きました。",
    "chunks": [
     {
      "text": "On the way home I said,",
-     "startSec": 63.709,
-     "endSec": 64.869
+     "startSec": 63.366,
+     "endSec": 64.526
     },
     {
      "text": "\"Did you plan all of this?\"",
-     "startSec": 65.129,
-     "endSec": 66.229
+     "startSec": 64.786,
+     "endSec": 65.886
     }
    ],
    "words": [
     {
      "text": "On",
-     "startSec": 63.709,
-     "endSec": 63.829
+     "startSec": 63.366,
+     "endSec": 63.486
     },
     {
      "text": "the",
-     "startSec": 63.829,
-     "endSec": 63.949
+     "startSec": 63.486,
+     "endSec": 63.606
     },
     {
      "text": "way",
-     "startSec": 63.949,
-     "endSec": 64.129
+     "startSec": 63.606,
+     "endSec": 63.786
     },
     {
      "text": "home",
-     "startSec": 64.129,
-     "endSec": 64.389
+     "startSec": 63.786,
+     "endSec": 64.046
     },
     {
      "text": "I",
-     "startSec": 64.389,
-     "endSec": 64.549
+     "startSec": 64.046,
+     "endSec": 64.206
     },
     {
      "text": "said,",
-     "startSec": 64.549,
-     "endSec": 64.869
+     "startSec": 64.206,
+     "endSec": 64.526
     },
     {
      "text": "\"Did",
-     "startSec": 65.129,
-     "endSec": 65.249
+     "startSec": 64.786,
+     "endSec": 64.906
     },
     {
      "text": "you",
-     "startSec": 65.249,
-     "endSec": 65.369
+     "startSec": 64.906,
+     "endSec": 65.026
     },
     {
      "text": "plan",
-     "startSec": 65.369,
-     "endSec": 65.629
+     "startSec": 65.026,
+     "endSec": 65.286
     },
     {
      "text": "all",
-     "startSec": 65.629,
-     "endSec": 65.909
+     "startSec": 65.286,
+     "endSec": 65.566
     },
     {
      "text": "of",
-     "startSec": 65.909,
-     "endSec": 66.049
+     "startSec": 65.566,
+     "endSec": 65.706
     },
     {
      "text": "this?\"",
-     "startSec": 66.049,
-     "endSec": 66.229
+     "startSec": 65.706,
+     "endSec": 65.886
     }
    ],
    "linking": [
@@ -1491,7 +1481,7 @@
      "span": "home I",
      "type": "linking",
      "ipa": "/hoʊm‿aɪ/",
-     "noteJa": "home の語尾と I がつながって /hoʊmaɪ/ とひと続きに聞こえます。"
+     "noteJa": "home の語尾が次の母音につながって、「ホーマイ」のように一息で聞こえます。"
     },
     {
      "span": "\"Did you",
@@ -1504,121 +1494,121 @@
   {
    "index": 13,
    "speaker": "narrator",
-   "startSec": 67.656,
-   "endSec": 72.74,
+   "startSec": 67.314,
+   "endSec": 72.397,
    "text": "This year I learned to enjoy the drive itself, and next year we'll go even farther.",
    "translationJa": "今年は運転そのものを楽しむことを学んだので、来年はもっと遠くまで行こうと思っています。",
    "chunks": [
     {
      "text": "This year I learned to enjoy the drive itself,",
-     "startSec": 67.656,
-     "endSec": 69.756
+     "startSec": 67.314,
+     "endSec": 69.414
     },
     {
      "text": "and next year",
-     "startSec": 70.176,
-     "endSec": 70.736
+     "startSec": 69.834,
+     "endSec": 70.394
     },
     {
      "text": "we'll go even farther.",
-     "startSec": 70.736,
-     "endSec": 71.676
+     "startSec": 70.394,
+     "endSec": 71.334
     }
    ],
    "words": [
     {
      "text": "This",
-     "startSec": 67.656,
-     "endSec": 67.876
+     "startSec": 67.314,
+     "endSec": 67.534
     },
     {
      "text": "year",
-     "startSec": 67.876,
-     "endSec": 68.076
+     "startSec": 67.534,
+     "endSec": 67.734
     },
     {
      "text": "I",
-     "startSec": 68.076,
-     "endSec": 68.296
+     "startSec": 67.734,
+     "endSec": 67.954
     },
     {
      "text": "learned",
-     "startSec": 68.296,
-     "endSec": 68.476
+     "startSec": 67.954,
+     "endSec": 68.134
     },
     {
      "text": "to",
-     "startSec": 68.476,
-     "endSec": 68.736
+     "startSec": 68.134,
+     "endSec": 68.394
     },
     {
      "text": "enjoy",
-     "startSec": 68.736,
-     "endSec": 68.936
+     "startSec": 68.394,
+     "endSec": 68.594
     },
     {
      "text": "the",
-     "startSec": 68.936,
-     "endSec": 69.156
+     "startSec": 68.594,
+     "endSec": 68.814
     },
     {
      "text": "drive",
-     "startSec": 69.156,
-     "endSec": 69.376
+     "startSec": 68.814,
+     "endSec": 69.034
     },
     {
      "text": "itself,",
-     "startSec": 69.376,
-     "endSec": 69.756
+     "startSec": 69.034,
+     "endSec": 69.414
     },
     {
      "text": "and",
-     "startSec": 70.176,
-     "endSec": 70.276
+     "startSec": 69.834,
+     "endSec": 69.934
     },
     {
      "text": "next",
-     "startSec": 70.276,
-     "endSec": 70.436
+     "startSec": 69.934,
+     "endSec": 70.094
     },
     {
      "text": "year",
-     "startSec": 70.436,
-     "endSec": 70.736
+     "startSec": 70.094,
+     "endSec": 70.394
     },
     {
      "text": "we'll",
-     "startSec": 70.736,
-     "endSec": 71.036
+     "startSec": 70.394,
+     "endSec": 70.694
     },
     {
      "text": "go",
-     "startSec": 71.036,
-     "endSec": 71.176
+     "startSec": 70.694,
+     "endSec": 70.834
     },
     {
      "text": "even",
-     "startSec": 71.176,
-     "endSec": 71.416
+     "startSec": 70.834,
+     "endSec": 71.074
     },
     {
      "text": "farther.",
-     "startSec": 71.416,
-     "endSec": 71.676
+     "startSec": 71.074,
+     "endSec": 71.334
     }
    ],
    "linking": [
-    {
-     "span": "enjoy the",
-     "type": "weak-form",
-     "ipa": "/ɪnˈdʒɔɪ ðə/",
-     "noteJa": "the は子音の前で弱く「ザー」でなく「ザ」と聞こえます。"
-    },
     {
      "span": "This year",
      "type": "palatalization",
      "ipa": "/ðɪʃɪr/",
      "noteJa": "This の語尾の /s/ と year の /j/ が混ざって /ʃ/ になり、「ディス・イヤー」でなく「ディシ(ヤー)」のように聞こえます。"
+    },
+    {
+     "span": "enjoy the",
+     "type": "weak-form",
+     "ipa": "/ɪnˈdʒɔɪ ðə/",
+     "noteJa": "the は子音の前で弱く「ザー」でなく「ザ」と聞こえます。"
     }
    ]
   }
